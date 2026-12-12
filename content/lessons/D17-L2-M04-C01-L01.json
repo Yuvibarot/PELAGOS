@@ -1,0 +1,702 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L2-M04-C01-L01",
+  "title": {
+    "en": "Fluid Statics",
+    "hinglish": "Fluid Statics"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L2",
+  "moduleId": "D17-L2-M04",
+  "chapterId": "D17-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D17-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Fluid Statics using units and a stated system boundary.",
+      "hinglish": "Fluid Statics ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Fluid Statics example and interpret the result without hiding assumptions.",
+      "hinglish": "Fluid Statics ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Fluid Statics model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Fluid Statics model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Fluid statics asks what pressure and force fields look like when the fluid has no relative motion in the chosen frame. It provides the first mathematical bridge from a pressure column to vessel loading, buoyancy and stability—while also showing exactly where a static model stops.",
+      "sections": [
+        {
+          "id": "D17-M04-S01",
+          "heading": "Hydrostatic pressure field",
+          "paragraphs": [
+            "For a liquid at rest under uniform gravity, pressure gradients balance body force. In a vertical column this becomes dp/dz=−ρg, and integrating with a constant ρ gives a linear pressure change with depth.",
+            "The sign depends on the vertical coordinate convention. A pressure profile is not just a list of values: it needs the zero/reference, datum, density profile, gravity choice and whether gauge or absolute pressure is being plotted."
+          ]
+        },
+        {
+          "id": "D17-M04-S02",
+          "heading": "Forces on surfaces and buoyancy",
+          "paragraphs": [
+            "Pressure acts normal to a surface. On a horizontal plate at one depth, a uniform-pressure approximation gives force pA; on a vertical or curved surface, pressure varies and the resultant line of action matters.",
+            "Buoyant force can be obtained by integrating the pressure field over a closed surface. Archimedes’ result is powerful because the surface details collapse into displaced volume under the stated assumptions, but stability needs moments, not only net force."
+          ]
+        },
+        {
+          "id": "D17-M04-S03",
+          "heading": "Static models and real vessels",
+          "paragraphs": [
+            "A vessel, float or instrument package may be locally static while waves, currents and acceleration produce additional effective forces. In a non-inertial frame, apparent forces may be useful bookkeeping devices, but the frame must be stated.",
+            "Use static equations to build intuition and check order of magnitude. Stop and upgrade the model when the object accelerates, the free surface moves, the density stratifies, the geometry changes or the question concerns dynamic stability or structural stress."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Fluid statics poochta hai ki chosen frame mein fluid relative motion na kare to pressure aur force fields kaise dikhte hain. Yeh pressure column se vessel loading, buoyancy aur stability tak first mathematical bridge hai—aur yeh bhi dikhata hai ki static model kahan stop hota hai.",
+      "sections": [
+        {
+          "id": "D17-M04-S01",
+          "heading": "Hydrostatic pressure field",
+          "paragraphs": [
+            "Uniform gravity ke under liquid at rest ho to pressure gradients body force ko balance karte hain. Vertical column mein dp/dz=−ρg hota hai, aur constant ρ integrate karne par depth ke saath linear pressure change milta hai.",
+            "Sign vertical coordinate convention par depend karta hai. Pressure profile sirf values ki list nahi: zero/reference, datum, density profile, gravity choice aur gauge/absolute label chahiye."
+          ]
+        },
+        {
+          "id": "D17-M04-S02",
+          "heading": "Forces on surfaces and buoyancy",
+          "paragraphs": [
+            "Pressure surface par normal act karta hai. Ek depth par horizontal plate ke liye uniform-pressure approximation pA force deta hai; vertical ya curved surface par pressure vary karta hai aur resultant line of action matter karti hai.",
+            "Closed surface par pressure field integrate karke buoyant force mil sakta hai. Stated assumptions ke under Archimedes result surface details ko displaced volume mein collapse karta hai, lekin stability ke liye moments chahiye, sirf net force nahi."
+          ]
+        },
+        {
+          "id": "D17-M04-S03",
+          "heading": "Static models and real vessels",
+          "paragraphs": [
+            "Vessel, float ya instrument package locally static ho sakta hai jab waves, currents aur acceleration additional effective forces produce karte hain. Non-inertial frame mein apparent forces useful bookkeeping devices ho sakte hain, lekin frame state karna zaroori hai.",
+            "Static equations intuition aur order-of-magnitude check ke liye use karo. Object accelerate kare, free surface move kare, density stratify ho, geometry change ho ya question dynamic stability/structural stress ka ho to model upgrade karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Hydrostatic balance",
+      "definition": {
+        "en": "Pressure-gradient force balancing body force in a fluid at rest.",
+        "hinglish": "Fluid at rest mein pressure-gradient force ka body force ko balance karna."
+      }
+    },
+    {
+      "term": "Resultant force",
+      "definition": {
+        "en": "The single force that represents the combined effect of a distributed pressure field in a stated model.",
+        "hinglish": "Stated model mein distributed pressure field ke combined effect ko represent karne wali single force."
+      }
+    },
+    {
+      "term": "Line of action",
+      "definition": {
+        "en": "The geometric line through which a resultant force acts.",
+        "hinglish": "Woh geometric line jiske through resultant force act karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M04-EQ01",
+      "latex": "\\frac{dp}{dz}=-\\rho g",
+      "caption": {
+        "en": "Hydrostatic pressure-gradient balance for z positive upward.",
+        "hinglish": "z positive upward hone par hydrostatic pressure-gradient balance."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": {
+            "en": "pressure",
+            "hinglish": "pressure"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "local fluid pressure",
+            "hinglish": "local fluid pressure"
+          }
+        },
+        {
+          "symbol": "z",
+          "name": {
+            "en": "vertical coordinate",
+            "hinglish": "vertical coordinate"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "coordinate increasing upward",
+            "hinglish": "upar increase hota coordinate"
+          }
+        },
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "local fluid density",
+            "hinglish": "local fluid density"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M04-EQ02",
+      "latex": "F_B=\\int_S -p\\mathbf{n}\\,dA=\\rho_f V_d\\mathbf{g}",
+      "caption": {
+        "en": "Surface-pressure integral represented by the Archimedean displaced-volume result.",
+        "hinglish": "Surface-pressure integral ko Archimedean displaced-volume result se represent karna."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "F_B",
+          "name": {
+            "en": "buoyant force",
+            "hinglish": "buoyant force"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "resultant pressure force",
+            "hinglish": "resultant pressure force"
+          }
+        },
+        {
+          "symbol": "S",
+          "name": {
+            "en": "closed surface",
+            "hinglish": "closed surface"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "surface around the body",
+            "hinglish": "body ke around surface"
+          }
+        },
+        {
+          "symbol": "V_d",
+          "name": {
+            "en": "displaced volume",
+            "hinglish": "displaced volume"
+          },
+          "unit": "m³",
+          "meaning": {
+            "en": "fluid volume displaced",
+            "hinglish": "displaced fluid volume"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M04-X01",
+      "title": {
+        "en": "Pressure force on a plate",
+        "hinglish": "Plate par pressure force"
+      },
+      "knownValues": [
+        {
+          "en": "p=50 kPa gauge; A=0.40 m².",
+          "hinglish": "p=50 kPa gauge; A=0.40 m²."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Convert p=50,000 Pa.",
+          "hinglish": "p=50,000 Pa convert karo."
+        },
+        {
+          "en": "Use F=pA=50,000×0.40=20,000 N.",
+          "hinglish": "F=pA=50,000×0.40=20,000 N use karo."
+        },
+        {
+          "en": "State that the pressure is treated as uniform over the plate.",
+          "hinglish": "State karo ki plate par pressure uniform treat hua hai."
+        }
+      ],
+      "result": {
+        "en": "F=20 kN normal to the plate",
+        "hinglish": "F=20 kN plate ke normal direction mein"
+      },
+      "interpretation": {
+        "en": "A real plate may have pressure variation, curvature, supports and dynamic loads.",
+        "hinglish": "Real plate mein pressure variation, curvature, supports aur dynamic loads ho sakte hain."
+      },
+      "significantFigures": {
+        "en": "The area and pressure are given to about two significant figures.",
+        "hinglish": "Area aur pressure lagbhag two significant figures mein diye gaye hain."
+      }
+    },
+    {
+      "id": "D17-M04-X02",
+      "title": {
+        "en": "Layered pressure difference",
+        "hinglish": "Layered pressure difference"
+      },
+      "knownValues": [
+        {
+          "en": "Layer 1: ρ=1000 kg/m³, h=3 m; layer 2: ρ=1030 kg/m³, h=2 m; g=9.81 m/s².",
+          "hinglish": "Layer 1: ρ=1000 kg/m³, h=3 m; layer 2: ρ=1030 kg/m³, h=2 m; g=9.81 m/s²."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute Δp₁=1000×9.81×3=29,430 Pa.",
+          "hinglish": "Δp₁=1000×9.81×3=29,430 Pa compute karo."
+        },
+        {
+          "en": "Compute Δp₂=1030×9.81×2=20,208.6 Pa.",
+          "hinglish": "Δp₂=1030×9.81×2=20,208.6 Pa compute karo."
+        },
+        {
+          "en": "Add: Δp_total=49,638.6 Pa≈49.6 kPa.",
+          "hinglish": "Add karo: Δp_total=49,638.6 Pa≈49.6 kPa."
+        }
+      ],
+      "result": {
+        "en": "Δp≈49.6 kPa",
+        "hinglish": "Δp≈49.6 kPa"
+      },
+      "interpretation": {
+        "en": "Layering matters when density is not constant; the reference and interface depths must be documented.",
+        "hinglish": "Density constant na ho to layering matter karti hai; reference aur interface depths document karo."
+      },
+      "significantFigures": {
+        "en": "Round after summing the layer contributions.",
+        "hinglish": "Layer contributions sum karne ke baad round karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Fluid Statics: a bounded physical visual",
+        "hinglish": "Fluid Statics: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Fluid Statics with labelled stages.",
+        "hinglish": "Fluid Statics ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L2-M04-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Fluid Statics visual model",
+        "hinglish": "Fluid Statics visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Hydrostatic integration supports pressure transducer interpretation, tank tests, instrument housings and first-order vessel load reasoning.",
+      "hinglish": "Hydrostatic integration pressure transducer interpretation, tank tests, instrument housings aur first-order vessel load reasoning support karta hai."
+    },
+    {
+      "en": "Aircraft and spacecraft tanks also use pressure gradients, but acceleration, gas compressibility and thermal fields can change the balance.",
+      "hinglish": "Aircraft aur spacecraft tanks bhi pressure gradients use karte hain, lekin acceleration, gas compressibility aur thermal fields balance change kar sakte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Manometer, pressure array or labelled vertical density profile.",
+      "hinglish": "Manometer, pressure array ya labelled vertical density profile."
+    },
+    {
+      "en": "Pressure-column laboratory used with a declared gauge/absolute convention.",
+      "hinglish": "Declared gauge/absolute convention ke saath pressure-column laboratory."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The fluid is stationary in the selected frame and gravity is uniform.",
+      "hinglish": "Selected frame mein fluid stationary hai aur gravity uniform hai."
+    },
+    {
+      "en": "Surface forces are evaluated from pressure without structural deformation.",
+      "hinglish": "Surface forces pressure se evaluate hote hain aur structural deformation ignore hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No dynamic stability, sloshing, wave loading, pressure-hull or structural certification is provided.",
+      "hinglish": "Dynamic stability, sloshing, wave loading, pressure-hull ya structural certification provide nahi hai."
+    },
+    {
+      "en": "Compressibility, salinity/temperature profiles and acceleration require a richer model.",
+      "hinglish": "Compressibility, salinity/temperature profiles aur acceleration ko richer model chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "For a uniform 1000 kg/m³ fluid, g=9.8 m/s² and 4 m depth, what is Δp?",
+        "hinglish": "Uniform 1000 kg/m³ fluid, g=9.8 m/s² aur 4 m depth ke liye Δp kya hai?"
+      },
+      "answer": 39200,
+      "unit": "Pa",
+      "tolerance": 1,
+      "explanation": {
+        "en": "Δp=ρgh=1000×9.8×4=39200 Pa.",
+        "hinglish": "Δp=ρgh=1000×9.8×4=39200 Pa."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M04-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What changes when density is layered with depth?",
+        "hinglish": "Density depth ke saath layered ho to kya change hota hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The constant-density shortcut needs revision",
+            "hinglish": "Constant-density shortcut revise karna hoga"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Units disappear",
+            "hinglish": "Units disappear ho jati hain"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Pressure becomes a vector",
+            "hinglish": "Pressure vector ban jata hai"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "Pressure change must be accumulated layer by layer or through an integral.",
+        "hinglish": "Pressure change ko layer by layer ya integral se accumulate karna hoga."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M04-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A pressure force is balanced but a platform rotates after a disturbance. What must be added?",
+        "hinglish": "Pressure force balanced hai lekin disturbance ke baad platform rotate karta hai. Kya add karna hoga?"
+      },
+      "answer": "moment",
+      "explanation": {
+        "en": "Add the pressure resultant’s line of action, restoring moments, geometry and the disturbance dynamics.",
+        "hinglish": "Pressure resultant ki line of action, restoring moments, geometry aur disturbance dynamics add karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Hydrostatic equations are pressure-gradient balances with coordinate conventions.",
+      "Distributed pressure can create both force and moment.",
+      "Static force balance is not a complete stability or structural model."
+    ],
+    "hinglish": [
+      "Hydrostatic equations coordinate conventions ke saath pressure-gradient balances hain.",
+      "Distributed pressure force aur moment dono create kar sakta hai.",
+      "Static force balance complete stability ya structural model nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M04-F01",
+      "front": {
+        "en": "What does dp/dz=-ρg assume?",
+        "hinglish": "dp/dz=-ρg kya assume karta hai?"
+      },
+      "back": {
+        "en": "Hydrostatic balance with z upward and a stated density field.",
+        "hinglish": "z upward aur stated density field ke saath hydrostatic balance."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M04-F02",
+      "front": {
+        "en": "Why does line of action matter?",
+        "hinglish": "Line of action matter kyun karti hai?"
+      },
+      "back": {
+        "en": "A resultant force can create a torque depending on where it acts.",
+        "hinglish": "Resultant force jahan act kare uske according torque create kar sakta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M04-F03",
+      "front": {
+        "en": "What is a gauge reference?",
+        "hinglish": "Gauge reference kya hai?"
+      },
+      "back": {
+        "en": "The pressure baseline relative to which a gauge value is reported.",
+        "hinglish": "Woh pressure baseline jiske relative gauge value report hoti hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-PRESSURE-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How does pressure change with ocean depth?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/pressure.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-HYDROSTATIC"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA gives public ocean-depth pressure context; field pressure, density and datum conventions still need instrument-specific review.",
+        "hinglish": "NOAA ocean-depth pressure context deta hai; field pressure, density aur datum conventions ko instrument-specific review chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-BUOYANCY-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "Boat Building Challenge",
+      "urlOrDoi": "https://oceanservice.noaa.gov/education/dyw-boat-building.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-BUOYANCY",
+        "D17-C-STABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains displacement and buoyancy qualitatively; it is not a vessel stability approval or operating procedure.",
+        "hinglish": "NOAA displacement aur buoyancy ko qualitatively explain karta hai; yeh vessel stability approval ya operating procedure nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D17-L1-M02-C01-L01",
+    "D17-L2-M05-C01-L01"
+  ]
+}

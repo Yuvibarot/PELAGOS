@@ -1,0 +1,713 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L3-M09-C01-L01",
+  "title": {
+    "en": "Modeling and Dimensionless Numbers",
+    "hinglish": "Modeling aur Dimensionless Numbers"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L3",
+  "moduleId": "D17-L3-M09",
+  "chapterId": "D17-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 75,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D17-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Modeling and Dimensionless Numbers using units and a stated system boundary.",
+      "hinglish": "Modeling aur Dimensionless Numbers ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Modeling and Dimensionless Numbers example and interpret the result without hiding assumptions.",
+      "hinglish": "Modeling aur Dimensionless Numbers ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Modeling and Dimensionless Numbers model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Modeling aur Dimensionless Numbers model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A physical model is a deliberate reduction: it keeps relationships needed for a question and discards others with a stated justification. Dimensionless numbers, scaling and error budgets help decide whether that reduction is defensible for an ocean, vehicle, aircraft or spacecraft problem.",
+      "sections": [
+        {
+          "id": "D17-M09-S01",
+          "heading": "From equations to scales",
+          "paragraphs": [
+            "Nondimensionalization divides a problem by characteristic scales so that relative terms become visible. Reynolds number compares inertia and viscosity; Froude number compares inertia and gravity in free-surface flow; Mach number compares speed and sound speed in compressible flow.",
+            "A dimensionless number is not a measurement-free truth. Its definition depends on chosen scales, properties, frame and question. Two systems can match one number and still differ in geometry, forcing, boundary conditions or another important ratio."
+          ]
+        },
+        {
+          "id": "D17-M09-S02",
+          "heading": "Scaling a physical experiment",
+          "paragraphs": [
+            "A model experiment is useful when the measured quantity and dominant mechanisms are similar enough for the question. Scale effects may change viscosity, surface tension, compressibility, roughness, turbulence or heat transfer even when a visual appearance looks similar.",
+            "Write a scale ledger: length, speed, density, viscosity, gravity, surface tension, temperature, time and which dimensionless ratios are matched. This turns “looks similar” into a testable argument."
+          ]
+        },
+        {
+          "id": "D17-M09-S03",
+          "heading": "Uncertainty and model discrepancy",
+          "paragraphs": [
+            "Measurement uncertainty describes limitations in observed quantities; model discrepancy describes systematic difference between a model and reality; numerical error describes computation. These are related but cannot be merged into one unexplained error bar.",
+            "A physically informed validation plot includes units, reference, residuals and regime. If the discrepancy has a pattern, changing the coefficient alone may hide the missing mechanism instead of improving the model."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Physical model deliberate reduction hai: question ke liye required relationships rakhta hai aur doosre relationships ko stated justification ke saath discard karta hai. Dimensionless numbers, scaling aur error budgets help karte hain decide karne mein ki reduction ocean, vehicle, aircraft ya spacecraft problem ke liye defensible hai ya nahi.",
+      "sections": [
+        {
+          "id": "D17-M09-S01",
+          "heading": "From equations to scales",
+          "paragraphs": [
+            "Nondimensionalization problem ko characteristic scales se divide karta hai, taaki relative terms visible ho. Reynolds inertia/viscosity, Froude free-surface flow mein inertia/gravity aur Mach compressible flow mein speed/sound speed compare karta hai.",
+            "Dimensionless number measurement-free truth nahi. Definition chosen scales, properties, frame aur question par depend karti hai. Do systems one number match karke bhi geometry, forcing, boundary conditions ya doosre important ratio mein different ho sakte hain."
+          ]
+        },
+        {
+          "id": "D17-M09-S02",
+          "heading": "Scaling a physical experiment",
+          "paragraphs": [
+            "Model experiment useful tab hota hai jab measured quantity aur dominant mechanisms question ke liye sufficiently similar hon. Scale effects viscosity, surface tension, compressibility, roughness, turbulence ya heat transfer change kar sakte hain, visual appearance similar ho tab bhi.",
+            "Scale ledger likho: length, speed, density, viscosity, gravity, surface tension, temperature, time aur kaunse dimensionless ratios match hain. Isse “looks similar” testable argument ban jata hai."
+          ]
+        },
+        {
+          "id": "D17-M09-S03",
+          "heading": "Uncertainty and model discrepancy",
+          "paragraphs": [
+            "Measurement uncertainty observed quantities ki limitations describe karti hai; model discrepancy model aur reality ke systematic difference ko; numerical error computation ko. Yeh related hain lekin ek unexplained error bar mein merge nahi kar sakte.",
+            "Physically informed validation plot mein units, reference, residuals aur regime include karo. Discrepancy pattern show kare to sirf coefficient change karna missing mechanism hide kar sakta hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Nondimensionalization",
+      "definition": {
+        "en": "Rescaling variables so that relative mechanisms appear as dimensionless groups.",
+        "hinglish": "Variables rescale karna taaki relative mechanisms dimensionless groups mein appear hon."
+      }
+    },
+    {
+      "term": "Froude number",
+      "definition": {
+        "en": "A scale ratio comparing inertial and gravity effects in a selected free-surface problem.",
+        "hinglish": "Selected free-surface problem mein inertial aur gravity effects compare karne wala scale ratio."
+      }
+    },
+    {
+      "term": "Model discrepancy",
+      "definition": {
+        "en": "A structured difference caused by model inadequacy, not only measurement noise.",
+        "hinglish": "Sirf measurement noise nahi, model inadequacy se caused structured difference."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M09-EQ01",
+      "latex": "Fr=\\frac{V}{\\sqrt{gL}}",
+      "caption": {
+        "en": "Froude number for an inertial/gravity scale comparison.",
+        "hinglish": "Inertial/gravity scale comparison ke liye Froude number."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "Fr",
+          "name": {
+            "en": "Froude number",
+            "hinglish": "Froude number"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "inertia-to-gravity scale",
+            "hinglish": "inertia-to-gravity scale"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "characteristic speed",
+            "hinglish": "characteristic speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "chosen flow speed",
+            "hinglish": "chosen flow speed"
+          }
+        },
+        {
+          "symbol": "L",
+          "name": {
+            "en": "characteristic length",
+            "hinglish": "characteristic length"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "chosen geometry scale",
+            "hinglish": "chosen geometry scale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M09-EQ02",
+      "latex": "y_{obs}=y_{model}+\\varepsilon+\\delta",
+      "caption": {
+        "en": "Observation, measurement variation and model discrepancy as separate terms.",
+        "hinglish": "Observation, measurement variation aur model discrepancy ko separate terms ki tarah likhna."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "yobs",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "recorded quantity",
+            "hinglish": "recorded quantity"
+          }
+        },
+        {
+          "symbol": "ε",
+          "name": {
+            "en": "measurement variation",
+            "hinglish": "measurement variation"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "measurement contribution",
+            "hinglish": "measurement contribution"
+          }
+        },
+        {
+          "symbol": "δ",
+          "name": {
+            "en": "model discrepancy",
+            "hinglish": "model discrepancy"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "structural model difference",
+            "hinglish": "structural model difference"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M09-X01",
+      "title": {
+        "en": "Froude number",
+        "hinglish": "Froude number"
+      },
+      "knownValues": [
+        {
+          "en": "V=2 m/s; L=4 m; g=9.81 m/s².",
+          "hinglish": "V=2 m/s; L=4 m; g=9.81 m/s²."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute √(gL)=√(9.81×4)=6.26 m/s.",
+          "hinglish": "√(gL)=√(9.81×4)=6.26 m/s compute karo."
+        },
+        {
+          "en": "Fr=2/6.26=0.319.",
+          "hinglish": "Fr=2/6.26=0.319."
+        },
+        {
+          "en": "State the free-surface and length convention.",
+          "hinglish": "Free-surface aur length convention state karo."
+        }
+      ],
+      "result": {
+        "en": "Fr≈0.319",
+        "hinglish": "Fr≈0.319"
+      },
+      "interpretation": {
+        "en": "The value compares selected scales; it does not certify wave similarity by itself.",
+        "hinglish": "Value selected scales compare karta hai; akela wave similarity certify nahi karta."
+      },
+      "significantFigures": {
+        "en": "Three significant figures are enough for the teaching estimate.",
+        "hinglish": "Teaching estimate ke liye three significant figures enough hain."
+      }
+    },
+    {
+      "id": "D17-M09-X02",
+      "title": {
+        "en": "Separate an observation error ledger",
+        "hinglish": "Observation error ledger separate karna"
+      },
+      "knownValues": [
+        {
+          "en": "Observed depth=100.0 m; instrument uncertainty=±0.5 m; model discrepancy estimate=+1.2 m.",
+          "hinglish": "Observed depth=100.0 m; instrument uncertainty=±0.5 m; model discrepancy estimate=+1.2 m."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Record 100.0 m as the observed value.",
+          "hinglish": "100.0 m observed value record karo."
+        },
+        {
+          "en": "Keep ±0.5 m as a measurement statement, not a hidden correction.",
+          "hinglish": "±0.5 m ko measurement statement rakho, hidden correction nahi."
+        },
+        {
+          "en": "Record +1.2 m as a model discrepancy hypothesis with its evidence.",
+          "hinglish": "+1.2 m ko evidence ke saath model discrepancy hypothesis record karo."
+        }
+      ],
+      "result": {
+        "en": "Observation, uncertainty and discrepancy remain separate records",
+        "hinglish": "Observation, uncertainty aur discrepancy separate records rehte hain"
+      },
+      "interpretation": {
+        "en": "Combining terms requires a stated statistical/model convention; simple addition is not automatically justified.",
+        "hinglish": "Terms combine karne ke liye stated statistical/model convention chahiye; simple addition automatically justified nahi."
+      },
+      "significantFigures": {
+        "en": "This is a reporting structure rather than a single numerical calculation.",
+        "hinglish": "Yeh reporting structure hai, single numerical calculation nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Modeling and Dimensionless Numbers: a bounded physical visual",
+        "hinglish": "Modeling aur Dimensionless Numbers: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Modeling and Dimensionless Numbers with labelled stages.",
+        "hinglish": "Modeling aur Dimensionless Numbers ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L3-M09-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Modeling and Dimensionless Numbers visual model",
+        "hinglish": "Modeling aur Dimensionless Numbers visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Scale analysis supports tow-tank design, wave-basin interpretation, propeller studies and atmospheric vehicle experiments.",
+      "hinglish": "Scale analysis tow-tank design, wave-basin interpretation, propeller studies aur atmospheric vehicle experiments support karta hai."
+    },
+    {
+      "en": "Ocean models and spacecraft simulations need a ledger of scales, boundary conditions, numerical resolution and validation data.",
+      "hinglish": "Ocean models aur spacecraft simulations ko scales, boundary conditions, numerical resolution aur validation data ka ledger chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Scale model with measured length, speed, fluid properties and free-surface observations.",
+      "hinglish": "Measured length, speed, fluid properties aur free-surface observations wala scale model."
+    },
+    {
+      "en": "Validation plot with residuals, units, regime and source metadata.",
+      "hinglish": "Residuals, units, regime aur source metadata wala validation plot."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The selected dimensionless group represents the dominant comparison for the stated question.",
+      "hinglish": "Selected dimensionless group stated question ke dominant comparison ko represent karta hai."
+    },
+    {
+      "en": "The model/observation separation is maintained throughout the example.",
+      "hinglish": "Example mein model/observation separation maintain hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No single dimensionless number guarantees full-scale similarity or predictive skill.",
+      "hinglish": "Koi single dimensionless number full-scale similarity ya predictive skill guarantee nahi karta."
+    },
+    {
+      "en": "Model discrepancy needs data and domain expertise, not only algebraic adjustment.",
+      "hinglish": "Model discrepancy ko data aur domain expertise chahiye, sirf algebraic adjustment nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "For V=3 m/s, L=9 m and g=9 m/s², what is Fr?",
+        "hinglish": "V=3 m/s, L=9 m aur g=9 m/s² ho to Fr kya hai?"
+      },
+      "answer": 0.333333,
+      "unit": "dimensionless",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "Fr=3/√(9×9)=3/9=1/3.",
+        "hinglish": "Fr=3/√(9×9)=3/9=1/3."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M09-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What does matching one dimensionless number fail to guarantee?",
+        "hinglish": "One dimensionless number match karna kya guarantee nahi karta?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "That units exist",
+            "hinglish": "Ki units exist karti hain"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "That data were collected",
+            "hinglish": "Ki data collect hua"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Full physical similarity",
+            "hinglish": "Full physical similarity"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "en": "Other scales, geometry, boundary conditions and mechanisms may still differ.",
+        "hinglish": "Other scales, geometry, boundary conditions aur mechanisms different ho sakte hain."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M09-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "Residuals grow only when waves are present. What should be investigated?",
+        "hinglish": "Residuals sirf waves ke time grow karte hain. Kya investigate karna chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Investigate an omitted wave/free-surface mechanism, regime changes, sampling timing, boundary conditions and uncertainty before refitting blindly.",
+        "hinglish": "Omitted wave/free-surface mechanism, regime changes, sampling timing, boundary conditions aur uncertainty investigate karo; blindly refit mat karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Dimensionless groups expose relative mechanisms after a scale choice.",
+      "Physical scaling needs a ledger of matched and unmatched effects.",
+      "Measurement uncertainty, numerical error and model discrepancy are different."
+    ],
+    "hinglish": [
+      "Scale choice ke baad dimensionless groups relative mechanisms expose karte hain.",
+      "Physical scaling ko matched aur unmatched effects ka ledger chahiye.",
+      "Measurement uncertainty, numerical error aur model discrepancy different hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M09-F01",
+      "front": {
+        "en": "What is a dimensionless number?",
+        "hinglish": "Dimensionless number kya hai?"
+      },
+      "back": {
+        "en": "A ratio of scales with no physical unit under its definition.",
+        "hinglish": "Definition ke under units ke bina scales ka ratio."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M09-F02",
+      "front": {
+        "en": "What is model discrepancy?",
+        "hinglish": "Model discrepancy kya hai?"
+      },
+      "back": {
+        "en": "Structured difference between model output and reality due to model inadequacy.",
+        "hinglish": "Model inadequacy se model output aur reality ka structured difference."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M09-F03",
+      "front": {
+        "en": "Why keep a scale ledger?",
+        "hinglish": "Scale ledger kyun rakhte hain?"
+      },
+      "back": {
+        "en": "To make matched and unmatched mechanisms explicit in an experiment.",
+        "hinglish": "Experiment mein matched aur unmatched mechanisms explicit karne ke liye."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-THERMO",
+        "D17-C-ELECTRICITY",
+        "D17-C-MAGNETISM",
+        "D17-C-OPTICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers thermodynamics, electricity, magnetism and electromagnetic topics; it is not an instrument certification reference.",
+        "hinglish": "Open textbook thermodynamics, electricity, magnetism aur electromagnetic topics cover karta hai; yeh instrument certification reference nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-DRAG-2026",
+      "authority": "NASA Glenn Research Center",
+      "title": "Drag Equation",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-DRAG",
+        "D17-C-REYNOLDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA presents the drag equation and explains that coefficient, reference area and flow similarity matter; coefficients are not universal constants.",
+        "hinglish": "NASA drag equation aur coefficient/reference area/flow similarity explain karta hai; coefficients universal constants nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L3-M09-C01-L01",
+    "D17-L4-M10-C01-L01"
+  ]
+}

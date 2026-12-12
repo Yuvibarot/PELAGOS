@@ -1,0 +1,707 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L1-M03-C01-L01",
+  "title": {
+    "en": "Fluids in Nature",
+    "hinglish": "Fluids in Nature"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L1",
+  "moduleId": "D17-L1-M03",
+  "chapterId": "D17-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 45,
+  "prerequisites": [
+    {
+      "id": "D17-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Fluids in Nature using units and a stated system boundary.",
+      "hinglish": "Fluids in Nature ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Fluids in Nature example and interpret the result without hiding assumptions.",
+      "hinglish": "Fluids in Nature ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Fluids in Nature model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Fluids in Nature model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Fluids move, deform and transfer momentum. Ocean currents, a vessel wake, an AUV propeller jet and air around an aircraft are all fluid problems, but the correct equation depends on viscosity, scale, boundaries and whether the flow is steady or changing.",
+      "sections": [
+        {
+          "id": "D17-M03-S01",
+          "heading": "Fluid properties and viscosity",
+          "paragraphs": [
+            "A fluid yields to shear rather than maintaining a fixed shape. Density controls inertia and hydrostatic weight; dynamic viscosity measures resistance to deformation in a constitutive model. Kinematic viscosity is dynamic viscosity divided by density, and the units must remain visible.",
+            "Temperature, salinity, pressure and composition can change fluid properties. A water-tank demonstration may use a constant value, while a deep-ocean or cryogenic spacecraft model needs a property source and range."
+          ]
+        },
+        {
+          "id": "D17-M03-S02",
+          "heading": "Flow, drag and wakes",
+          "paragraphs": [
+            "A moving body exchanges momentum with the fluid. Drag is often represented by one-half density times speed squared times reference area and a coefficient, but the coefficient contains shape, orientation, surface and regime information.",
+            "A wake is not simply “lost water”. It is a spatial and temporal pattern of velocity, pressure, vorticity and turbulence. Instruments such as ADCPs, particle imagers and load cells observe parts of that pattern with sampling and calibration limits."
+          ]
+        },
+        {
+          "id": "D17-M03-S03",
+          "heading": "When a first model stops being enough",
+          "paragraphs": [
+            "A constant-density, steady, one-dimensional or inviscid equation can be useful for intuition. It ceases to be adequate when the omitted term is comparable to the retained term, when boundaries dominate or when the measured residuals show a pattern.",
+            "The scientific habit is not to reject simple equations. It is to state their assumptions, check a dimensionless scale, compare with observations and upgrade the model only when evidence demands it."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Fluids move, deform aur momentum transfer karte hain. Ocean currents, vessel wake, AUV propeller jet aur aircraft ke around air sab fluid problems hain, lekin correct equation viscosity, scale, boundaries aur flow steady ya changing hone par depend karti hai.",
+      "sections": [
+        {
+          "id": "D17-M03-S01",
+          "heading": "Fluid properties and viscosity",
+          "paragraphs": [
+            "Fluid fixed shape maintain karne ke bajay shear par deform hota hai. Density inertia aur hydrostatic weight control karti hai; dynamic viscosity constitutive model mein deformation resistance measure karti hai. Kinematic viscosity dynamic viscosity divided by density hai, units visible rehni chahiye.",
+            "Temperature, salinity, pressure aur composition fluid properties change kar sakte hain. Water-tank demonstration constant value use kar sakta hai, lekin deep-ocean ya cryogenic spacecraft model ko property source aur range chahiye."
+          ]
+        },
+        {
+          "id": "D17-M03-S02",
+          "heading": "Flow, drag and wakes",
+          "paragraphs": [
+            "Moving body fluid ke saath momentum exchange karta hai. Drag ko often one-half density times speed squared times reference area aur coefficient se represent karte hain, lekin coefficient shape, orientation, surface aur regime information contain karta hai.",
+            "Wake sirf “lost water” nahi hai. Yeh velocity, pressure, vorticity aur turbulence ka spatial-temporal pattern hai. ADCPs, particle imagers aur load cells us pattern ke parts observe karte hain, sampling aur calibration limits ke saath."
+          ]
+        },
+        {
+          "id": "D17-M03-S03",
+          "heading": "When a first model stops being enough",
+          "paragraphs": [
+            "Constant-density, steady, one-dimensional ya inviscid equation intuition ke liye useful ho sakti hai. Jab omitted term retained term ke comparable ho, boundaries dominate karein ya residuals pattern show karein, tab yeh adequate nahi rehti.",
+            "Scientific habit simple equations reject karna nahi hai. Assumptions state karo, dimensionless scale check karo, observations se compare karo aur evidence demand kare to model upgrade karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Viscosity",
+      "definition": {
+        "en": "A material property describing resistance to shear in a constitutive model.",
+        "hinglish": "Constitutive model mein shear resistance describe karne wali material property."
+      }
+    },
+    {
+      "term": "Drag coefficient",
+      "definition": {
+        "en": "A dimensionless coefficient that collects shape and flow dependencies for a chosen reference area.",
+        "hinglish": "Chosen reference area ke liye shape aur flow dependencies collect karne wala dimensionless coefficient."
+      }
+    },
+    {
+      "term": "Wake",
+      "definition": {
+        "en": "The disturbed flow region downstream of a body or device.",
+        "hinglish": "Body ya device ke downstream disturbed flow region."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M03-EQ01",
+      "latex": "\\nu=\\frac{\\mu}{\\rho}",
+      "caption": {
+        "en": "Kinematic viscosity as dynamic viscosity divided by density.",
+        "hinglish": "Dynamic viscosity ko density se divide karke kinematic viscosity."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "ν",
+          "name": {
+            "en": "kinematic viscosity",
+            "hinglish": "kinematic viscosity"
+          },
+          "unit": "m²/s",
+          "meaning": {
+            "en": "momentum diffusivity scale",
+            "hinglish": "momentum diffusivity scale"
+          }
+        },
+        {
+          "symbol": "μ",
+          "name": {
+            "en": "dynamic viscosity",
+            "hinglish": "dynamic viscosity"
+          },
+          "unit": "Pa·s",
+          "meaning": {
+            "en": "shear resistance coefficient",
+            "hinglish": "shear resistance coefficient"
+          }
+        },
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "mass per volume",
+            "hinglish": "mass per volume"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M03-EQ02",
+      "latex": "D=\\frac12 C_D\\rho V^2 A",
+      "caption": {
+        "en": "Quadratic drag estimate with a stated coefficient and reference area.",
+        "hinglish": "Stated coefficient aur reference area ke saath quadratic drag estimate."
+      },
+      "modelType": "empirical",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": {
+            "en": "drag",
+            "hinglish": "drag"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "fluid resistance force magnitude",
+            "hinglish": "fluid resistance force magnitude"
+          }
+        },
+        {
+          "symbol": "C_D",
+          "name": {
+            "en": "drag coefficient",
+            "hinglish": "drag coefficient"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "shape/regime factor",
+            "hinglish": "shape/regime factor"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "relative speed",
+            "hinglish": "relative speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "body-fluid speed difference",
+            "hinglish": "body-fluid speed difference"
+          }
+        },
+        {
+          "symbol": "A",
+          "name": {
+            "en": "reference area",
+            "hinglish": "reference area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "area convention used with coefficient",
+            "hinglish": "coefficient ke saath used area convention"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M03-X01",
+      "title": {
+        "en": "Kinematic viscosity",
+        "hinglish": "Kinematic viscosity"
+      },
+      "knownValues": [
+        {
+          "en": "μ=0.0012 Pa·s; ρ=1025 kg/m³.",
+          "hinglish": "μ=0.0012 Pa·s; ρ=1025 kg/m³."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use ν=μ/ρ.",
+          "hinglish": "ν=μ/ρ use karo."
+        },
+        {
+          "en": "ν=0.0012/1025=1.17×10⁻⁶ m²/s.",
+          "hinglish": "ν=0.0012/1025=1.17×10⁻⁶ m²/s."
+        },
+        {
+          "en": "Carry the fluid-property temperature and salinity context with the value.",
+          "hinglish": "Fluid-property temperature aur salinity context value ke saath carry karo."
+        }
+      ],
+      "result": {
+        "en": "ν≈1.17×10⁻⁶ m²/s",
+        "hinglish": "ν≈1.17×10⁻⁶ m²/s"
+      },
+      "interpretation": {
+        "en": "The arithmetic is clear, but the property is not universal across all seawater conditions.",
+        "hinglish": "Arithmetic clear hai, lekin property sab seawater conditions ke liye universal nahi."
+      },
+      "significantFigures": {
+        "en": "Keep at least three significant figures in the intermediate calculation.",
+        "hinglish": "Intermediate calculation mein at least three significant figures rakho."
+      }
+    },
+    {
+      "id": "D17-M03-X02",
+      "title": {
+        "en": "Quadratic drag estimate",
+        "hinglish": "Quadratic drag estimate"
+      },
+      "knownValues": [
+        {
+          "en": "CD=0.8; ρ=1025 kg/m³; V=2 m/s; A=0.20 m².",
+          "hinglish": "CD=0.8; ρ=1025 kg/m³; V=2 m/s; A=0.20 m²."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute V²=4 m²/s².",
+          "hinglish": "V²=4 m²/s² compute karo."
+        },
+        {
+          "en": "D=0.5×0.8×1025×4×0.20=328 N.",
+          "hinglish": "D=0.5×0.8×1025×4×0.20=328 N."
+        },
+        {
+          "en": "State that CD and reference area define the meaning of the result.",
+          "hinglish": "State karo ki CD aur reference area result ka meaning define karte hain."
+        }
+      ],
+      "result": {
+        "en": "D≈328 N",
+        "hinglish": "D≈328 N"
+      },
+      "interpretation": {
+        "en": "This is a model estimate, not a measured thrust requirement or vehicle rating.",
+        "hinglish": "Yeh model estimate hai, measured thrust requirement ya vehicle rating nahi."
+      },
+      "significantFigures": {
+        "en": "Round to the precision justified by CD and the fluid property.",
+        "hinglish": "CD aur fluid property ki justified precision par round karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Fluids in Nature: a bounded physical visual",
+        "hinglish": "Fluids in Nature: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Fluids in Nature with labelled stages.",
+        "hinglish": "Fluids in Nature ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L1-M03-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Fluids in Nature visual model",
+        "hinglish": "Fluids in Nature visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Viscosity and wakes affect ADCP interpretation, AUV endurance, vessel resistance and sampling-pump behavior.",
+      "hinglish": "Viscosity aur wakes ADCP interpretation, AUV endurance, vessel resistance aur sampling-pump behavior affect karte hain."
+    },
+    {
+      "en": "Aircraft drag and spacecraft atmospheric entry add compressibility, heating, Mach number and changing density beyond this introduction.",
+      "hinglish": "Aircraft drag aur spacecraft atmospheric entry is introduction se aage compressibility, heating, Mach number aur changing density add karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Viscometer, flow loop, dye visualization or an ADCP velocity profile.",
+      "hinglish": "Viscometer, flow loop, dye visualization ya ADCP velocity profile."
+    },
+    {
+      "en": "Load cell or tow measurement with speed, area, fluid-property and coefficient metadata.",
+      "hinglish": "Speed, area, fluid-property aur coefficient metadata wala load cell ya tow measurement."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The fluid is treated as a continuum and the selected property values are locally constant.",
+      "hinglish": "Fluid continuum treat kiya gaya hai aur selected property values locally constant hain."
+    },
+    {
+      "en": "Drag coefficient is a declared empirical input rather than a universal constant.",
+      "hinglish": "Drag coefficient declared empirical input hai, universal constant nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No turbulence closure, propeller interaction, free-surface wave drag or full boundary layer is solved.",
+      "hinglish": "Turbulence closure, propeller interaction, free-surface wave drag ya full boundary layer solve nahi hota."
+    },
+    {
+      "en": "Field interpretation needs geometry, calibration, sampling and regime-specific evidence.",
+      "hinglish": "Field interpretation ko geometry, calibration, sampling aur regime-specific evidence chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "If μ=0.002 Pa·s and ρ=1000 kg/m³, what is ν?",
+        "hinglish": "μ=0.002 Pa·s aur ρ=1000 kg/m³ ho to ν kya hai?"
+      },
+      "answer": 0.000002,
+      "unit": "m²/s",
+      "tolerance": 1e-8,
+      "explanation": {
+        "en": "ν=μ/ρ=0.002/1000=2×10⁻⁶ m²/s.",
+        "hinglish": "ν=μ/ρ=0.002/1000=2×10⁻⁶ m²/s."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M03-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Which change multiplies a fixed-CD drag estimate by four?",
+        "hinglish": "Fixed-CD drag estimate ko four times kaunsa change karta hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Double speed",
+            "hinglish": "Speed double karo"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Double time",
+            "hinglish": "Time double karo"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Halve density and double area",
+            "hinglish": "Density half aur area double"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "Doubling speed multiplies V² by four.",
+        "hinglish": "Speed double karne se V² four times hota hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M03-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A dye wake looks smooth in a small tank but a field wake is unsteady. What should be checked?",
+        "hinglish": "Small tank mein dye wake smooth hai lekin field wake unsteady hai. Kya check karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Check scale, Reynolds number, boundary conditions, inflow, surface effects, sampling and whether the tank reproduces the relevant regime.",
+        "hinglish": "Scale, Reynolds number, boundary conditions, inflow, surface effects, sampling aur tank relevant regime reproduce karta hai ya nahi check karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Viscosity is a property whose value and units must be stated.",
+      "Drag coefficients collect complex dependencies and depend on convention.",
+      "Simple flow pictures need scale, boundary and residual checks before generalization."
+    ],
+    "hinglish": [
+      "Viscosity ek property hai jiska value aur units state karna zaroori hai.",
+      "Drag coefficients complex dependencies collect karte hain aur convention par depend karte hain.",
+      "Simple flow pictures ko generalize karne se pehle scale, boundary aur residual checks chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M03-F01",
+      "front": {
+        "en": "What is kinematic viscosity?",
+        "hinglish": "Kinematic viscosity kya hai?"
+      },
+      "back": {
+        "en": "Dynamic viscosity divided by density, with units m²/s.",
+        "hinglish": "Dynamic viscosity divided by density, units m²/s."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M03-F02",
+      "front": {
+        "en": "Why is CD not universal?",
+        "hinglish": "CD universal kyun nahi hai?"
+      },
+      "back": {
+        "en": "It depends on shape, reference area, orientation and flow regime.",
+        "hinglish": "Shape, reference area, orientation aur flow regime par depend karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M03-F03",
+      "front": {
+        "en": "What is a wake?",
+        "hinglish": "Wake kya hai?"
+      },
+      "back": {
+        "en": "The disturbed downstream flow region behind a body.",
+        "hinglish": "Body ke peeche downstream disturbed flow region."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-SI-811-2026",
+      "authority": "NIST",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "urlOrDoi": "https://doi.org/10.6028/NIST.SP.811e2008",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-SI",
+        "D17-C-UNITS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST SP 811 supports SI notation and unit conventions; it does not choose a physical model for every ocean measurement.",
+        "hinglish": "NIST SP 811 SI notation aur units support karta hai; har ocean measurement ke physical model ko choose nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-DRAG-2026",
+      "authority": "NASA Glenn Research Center",
+      "title": "Drag Equation",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-DRAG",
+        "D17-C-REYNOLDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA presents the drag equation and explains that coefficient, reference area and flow similarity matter; coefficients are not universal constants.",
+        "hinglish": "NASA drag equation aur coefficient/reference area/flow similarity explain karta hai; coefficients universal constants nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D06-L2-M05-C01-L01",
+    "D17-L2-M05-C01-L01"
+  ]
+}

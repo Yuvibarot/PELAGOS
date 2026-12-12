@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 01 model register; simulations not implemented
-**Version:** 0.2.0
+**Status:** Phase 05 model register; D17 bounded educational experiments implemented, shared scientific-model extraction remains planned
+**Version:** 0.6.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -51,4 +51,18 @@ Every simulator must ship with model name, equations or algorithm description, u
 - A static figure or tabular output is available without Canvas/WebGL.
 - Test fixtures cover at least one known value and one limit case.
 - Sources and review status are recorded before publication.
+
+## Phase 05 D17 experiment records
+
+These experiments are implemented inline in validated lesson records and rendered by the local scientific laboratory adapter. They remain educational models until pure model functions, limit fixtures and human review are added.
+
+| ID | Experiment | Model basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `LAB-D17-M01-ROTATION` | Torque and rotational motion | τ=rF sinθ, α=τ/I, K=½Iω² | N, m, N·m, kg·m², rad/s | Fixed-axis rigid-body model; no friction, flexible modes or control limits |
+| `LAB-D17-M02-HYDROSTATIC` | Hydrostatic pressure | p=ρgh | Pa, kg/m³, m, m/s² | Constant density/gravity; no compressibility, datum or structural loads |
+| `LAB-D17-M02-BUOYANCY` | Buoyancy and force balance | F_B=ρVg versus mg | N, kg/m³, m³, kg | Quasi-static force balance; no stability, waves, free surfaces or hull analysis |
+| `LAB-D17-M05-FLOW` | Continuity and Bernoulli flow | Q=Av and restricted same-height Bernoulli | m³/s, m², m/s, Pa | Steady incompressible inviscid teaching model; losses and turbulence omitted |
+| `LAB-D17-M06-WAVES` | Wave and oscillation | c=λf, T=1/f, single harmonic | m, Hz, s, m/s | Linear single harmonic; no dispersion, breaking, current or boundaries |
+| `LAB-D17-M07-DRAG` | Drag and Reynolds number | D=½C_DρV²A and Re=ρVL/μ | N, kg/m³, m/s, m², Pa·s | Coefficient held fixed; shape, separation and regime transfer require evidence |
+| `LAB-D17-M10-REFRACTION` | Refraction at a boundary | n₁sinθ₁=n₂sinθ₂ | dimensionless, degree | Flat isotropic interface; no scattering, absorption, roughness or calibration |
 

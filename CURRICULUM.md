@@ -11,7 +11,7 @@ This is the academic contract for all 24 departments. The machine-readable manif
 
 The 264 lesson records in the generated manifest are **inventory blueprints**, not 264 authored lessons. Each module currently has one integrated lesson blueprint so the hierarchy and dependency graph are explicit without producing superficial definition pages. `authoredLessonCount` remains `0` until a substantive bilingual content package passes review.
 
-The current authored set is deliberately smaller than the blueprint: five reference lessons plus one D16 Engineering Mathematics lesson per module (11 packages). All authored packages remain `needs-verification` until the human scientific, bilingual and accessibility review gate is recorded.
+The current authored set is deliberately smaller than the blueprint: five reference lessons plus one D16 Engineering Mathematics lesson per module and one D17 Applied Physics & Fluid Mechanics lesson per module (27 packages total). All authored packages remain `needs-verification` until the human scientific, bilingual and accessibility review gate is recorded.
 
 ## Stable ID convention
 

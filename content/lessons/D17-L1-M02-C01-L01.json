@@ -1,0 +1,898 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L1-M02-C01-L01",
+  "title": {
+    "en": "Pressure, Density and Buoyancy",
+    "hinglish": "Pressure, Density aur Buoyancy"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L1",
+  "moduleId": "D17-L1-M02",
+  "chapterId": "D17-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 45,
+  "prerequisites": [
+    {
+      "id": "D17-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Pressure, Density and Buoyancy using units and a stated system boundary.",
+      "hinglish": "Pressure, Density aur Buoyancy ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Pressure, Density and Buoyancy example and interpret the result without hiding assumptions.",
+      "hinglish": "Pressure, Density aur Buoyancy ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Pressure, Density and Buoyancy model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Pressure, Density aur Buoyancy model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A fluid pushes perpendicular to surfaces and carries mass through its density. These ideas explain why a pressure sensor changes with depth, why a research vessel floats and why an underwater vehicle must balance weight and displaced water before any motion model begins.",
+      "sections": [
+        {
+          "id": "D17-M02-S01",
+          "heading": "Density, pressure and gauge language",
+          "paragraphs": [
+            "Density is mass per volume, ρ=m/V. Pressure is normal force per area, p=F/A. Gauge pressure is measured relative to a reference such as atmosphere; absolute pressure includes that reference. Mixing these labels can create a correct-looking number with the wrong meaning.",
+            "In a constant-density liquid column, the change in pressure with depth is approximately ρgh. Real seawater has temperature, salinity and compressibility structure, and a field record also needs sensor calibration, reference pressure, depth convention and time."
+          ]
+        },
+        {
+          "id": "D17-M02-S02",
+          "heading": "Archimedes and floating equilibrium",
+          "paragraphs": [
+            "Archimedes’ principle says the buoyant force equals the weight of the displaced fluid in the idealized static case. A body floats when the displaced volume adjusts so buoyant force balances weight; it is not necessary that the entire body be submerged.",
+            "For a vehicle, neutral buoyancy is a force balance at a state, not a guarantee of stable attitude. Stability depends on the relative geometry of center of gravity, center of buoyancy, metacentric effects, free surfaces, waves and control action."
+          ]
+        },
+        {
+          "id": "D17-M02-S03",
+          "heading": "Pressure and instruments",
+          "paragraphs": [
+            "A CTD, pressure transducer or submersible depth record is a measurement chain: sensing element, calibration, conversion, timestamp, reference and quality flags. A formula can convert a pressure difference to an approximate depth only after density and gravity assumptions are visible.",
+            "Do not turn a teaching result into a pressure-hull, diving or life-support instruction. The educational goal is to read units and model boundaries, not to certify a structure or operating decision."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Fluid surfaces par perpendicular push karta hai aur density ke through mass carry karta hai. Yeh ideas explain karte hain ki pressure sensor depth ke saath kyun change hota hai, research vessel kyun float karta hai aur underwater vehicle ko motion model se pehle weight aur displaced water balance kyun karna hota hai.",
+      "sections": [
+        {
+          "id": "D17-M02-S01",
+          "heading": "Density, pressure and gauge language",
+          "paragraphs": [
+            "Density mass per volume hai, ρ=m/V. Pressure normal force per area hai, p=F/A. Gauge pressure atmosphere jaise reference ke relative measured hota hai; absolute pressure reference ko include karta hai. Labels mix karne se right-looking number wrong meaning de sakta hai.",
+            "Constant-density liquid column mein depth ke saath pressure change approximately ρgh hota hai. Real seawater mein temperature, salinity aur compressibility structure hota hai, aur field record ko calibration, reference pressure, depth convention aur time chahiye."
+          ]
+        },
+        {
+          "id": "D17-M02-S02",
+          "heading": "Archimedes and floating equilibrium",
+          "paragraphs": [
+            "Archimedes principle idealized static case mein buoyant force ko displaced fluid ke weight ke equal batata hai. Body float tab karta hai jab displaced volume buoyant force ko weight ke balance tak adjust kare; poora body submerged hona zaroori nahi.",
+            "Vehicle ke liye neutral buoyancy ek state par force balance hai, stable attitude ki guarantee nahi. Stability center of gravity, center of buoyancy, metacentric effects, free surfaces, waves aur control action ki geometry par depend karti hai."
+          ]
+        },
+        {
+          "id": "D17-M02-S03",
+          "heading": "Pressure and instruments",
+          "paragraphs": [
+            "CTD, pressure transducer ya submersible depth record ek measurement chain hai: sensing element, calibration, conversion, timestamp, reference aur quality flags. Formula pressure difference ko approximate depth mein convert kar sakta hai jab density aur gravity assumptions visible hon.",
+            "Teaching result ko pressure-hull, diving ya life-support instruction mat banao. Educational goal units aur model boundaries read karna hai, structure ya operating decision certify karna nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Density",
+      "definition": {
+        "en": "Mass per unit volume, ρ=m/V.",
+        "hinglish": "Mass per unit volume, ρ=m/V."
+      }
+    },
+    {
+      "term": "Gauge pressure",
+      "definition": {
+        "en": "Pressure measured relative to a stated reference pressure.",
+        "hinglish": "Stated reference pressure ke relative measured pressure."
+      }
+    },
+    {
+      "term": "Buoyant force",
+      "definition": {
+        "en": "The idealized upward force associated with displaced fluid weight.",
+        "hinglish": "Displaced fluid ke weight se associated idealized upward force."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M02-EQ01",
+      "latex": "\\rho=\\frac{m}{V}",
+      "caption": {
+        "en": "Density as mass per volume.",
+        "hinglish": "Mass per volume ke roop mein density."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "mass per unit volume",
+            "hinglish": "mass per unit volume"
+          }
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "en": "mass",
+            "hinglish": "mass"
+          },
+          "unit": "kg",
+          "meaning": {
+            "en": "amount of matter",
+            "hinglish": "matter ki amount"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "volume",
+            "hinglish": "volume"
+          },
+          "unit": "m³",
+          "meaning": {
+            "en": "occupied or displaced volume",
+            "hinglish": "occupied ya displaced volume"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M02-EQ02",
+      "latex": "p_g=\\rho gh,\\quad F_B=\\rho_f V_d g",
+      "caption": {
+        "en": "Constant-density hydrostatic gauge pressure and Archimedean buoyancy models.",
+        "hinglish": "Constant-density hydrostatic gauge pressure aur Archimedean buoyancy models."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p_g",
+          "name": {
+            "en": "gauge pressure",
+            "hinglish": "gauge pressure"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "pressure change in a column",
+            "hinglish": "column mein pressure change"
+          }
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "en": "depth",
+            "hinglish": "depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "vertical depth below reference",
+            "hinglish": "reference ke neeche vertical depth"
+          }
+        },
+        {
+          "symbol": "F_B",
+          "name": {
+            "en": "buoyant force",
+            "hinglish": "buoyant force"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "idealized displaced-fluid force",
+            "hinglish": "idealized displaced-fluid force"
+          }
+        },
+        {
+          "symbol": "V_d",
+          "name": {
+            "en": "displaced volume",
+            "hinglish": "displaced volume"
+          },
+          "unit": "m³",
+          "meaning": {
+            "en": "fluid volume displaced",
+            "hinglish": "displaced fluid volume"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M02-X01",
+      "title": {
+        "en": "Pressure increase in seawater",
+        "hinglish": "Seawater mein pressure increase"
+      },
+      "knownValues": [
+        {
+          "en": "ρ=1025 kg/m³; g=9.81 m/s²; h=20 m.",
+          "hinglish": "ρ=1025 kg/m³; g=9.81 m/s²; h=20 m."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use Δp=ρgh.",
+          "hinglish": "Δp=ρgh use karo."
+        },
+        {
+          "en": "Δp=1025×9.81×20=201105 Pa.",
+          "hinglish": "Δp=1025×9.81×20=201105 Pa."
+        },
+        {
+          "en": "Convert: Δp≈201 kPa gauge, before any atmospheric reference is added.",
+          "hinglish": "Convert karo: Δp≈201 kPa gauge; atmospheric reference add nahi kiya gaya."
+        }
+      ],
+      "result": {
+        "en": "Δp≈201 kPa",
+        "hinglish": "Δp≈201 kPa"
+      },
+      "interpretation": {
+        "en": "This is a constant-density teaching estimate, not a pressure-sensor calibration or hull-load result.",
+        "hinglish": "Yeh constant-density teaching estimate hai, pressure-sensor calibration ya hull-load result nahi."
+      },
+      "significantFigures": {
+        "en": "Use about three significant figures because density and model precision are limited.",
+        "hinglish": "Lagbhag three significant figures use karo kyunki density aur model precision limited hai."
+      }
+    },
+    {
+      "id": "D17-M02-X02",
+      "title": {
+        "en": "Buoyant force on a displaced volume",
+        "hinglish": "Displaced volume par buoyant force"
+      },
+      "knownValues": [
+        {
+          "en": "ρf=1025 kg/m³; Vd=0.010 m³; g=9.81 m/s².",
+          "hinglish": "ρf=1025 kg/m³; Vd=0.010 m³; g=9.81 m/s²."
+        }
+      ],
+      "steps": [
+        {
+          "en": "FB=ρfVdg.",
+          "hinglish": "FB=ρfVdg."
+        },
+        {
+          "en": "FB=1025×0.010×9.81=100.55 N.",
+          "hinglish": "FB=1025×0.010×9.81=100.55 N."
+        },
+        {
+          "en": "Compare this with weight only after defining the object mass and force direction.",
+          "hinglish": "Object mass aur force direction define karne ke baad weight se compare karo."
+        }
+      ],
+      "result": {
+        "en": "FB≈101 N upward",
+        "hinglish": "FB≈101 N upward"
+      },
+      "interpretation": {
+        "en": "The result uses the displaced volume, not automatically the total geometric volume.",
+        "hinglish": "Result displaced volume use karta hai, automatically total geometric volume nahi."
+      },
+      "significantFigures": {
+        "en": "Report the volume precision and state that water properties are simplified.",
+        "hinglish": "Volume precision report karo aur water properties simplified state karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Pressure, Density and Buoyancy: a bounded physical visual",
+        "hinglish": "Pressure, Density aur Buoyancy: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Pressure, Density and Buoyancy with labelled stages.",
+        "hinglish": "Pressure, Density aur Buoyancy ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L1-M02-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Pressure, Density and Buoyancy visual model",
+        "hinglish": "Pressure, Density aur Buoyancy visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D17-M02-HYDROSTATIC",
+      "kind": "hydrostatic-pressure",
+      "title": {
+        "en": "Hydrostatic pressure column",
+        "hinglish": "Hydrostatic pressure column"
+      },
+      "purpose": {
+        "en": "Change depth and density to see how gauge pressure scales in a constant-density teaching model.",
+        "hinglish": "Depth aur density change karke dekho ki constant-density teaching model mein gauge pressure kaise scale hota hai."
+      },
+      "instructions": [
+        {
+          "en": "Change depth and density, then keep the pressure unit visible.",
+          "hinglish": "Depth aur density change karo, pressure unit visible rakho."
+        },
+        {
+          "en": "Compare gauge pressure with the illustrative atmospheric reference.",
+          "hinglish": "Gauge pressure ko illustrative atmospheric reference se compare karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depth",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 10000,
+          "step": 1,
+          "defaultValue": 100,
+          "unit": "m"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Fluid density",
+            "hinglish": "Fluid density"
+          },
+          "type": "number",
+          "min": 800,
+          "max": 1300,
+          "step": 1,
+          "defaultValue": 1025,
+          "unit": "kg/m³"
+        },
+        {
+          "id": "gravity",
+          "label": {
+            "en": "Gravity",
+            "hinglish": "Gravity"
+          },
+          "type": "number",
+          "min": 9.5,
+          "max": 10,
+          "step": 0.01,
+          "defaultValue": 9.81,
+          "unit": "m/s²"
+        }
+      ],
+      "staticFallback": {
+        "en": "A labelled vertical fluid column with a depth marker is the static fallback.",
+        "hinglish": "Depth marker wali labelled vertical fluid column static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "Density and gravity are constant through the column.",
+          "hinglish": "Column mein density aur gravity constant hain."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Compressibility, tides, salinity gradients, pressure sensors and structural loads are not modelled.",
+          "hinglish": "Compressibility, tides, salinity gradients, pressure sensors aur structural loads model nahi kiye gaye."
+        }
+      ],
+      "sourceRequirement": "OpenStax fluid statics and NOAA pressure context; verify field conventions before publication."
+    },
+    {
+      "id": "LAB-D17-M02-BUOYANCY",
+      "kind": "buoyancy",
+      "title": {
+        "en": "Buoyancy and force balance",
+        "hinglish": "Buoyancy aur force balance"
+      },
+      "purpose": {
+        "en": "Compare idealized buoyant force with weight for a displaced volume; this is not a stability or ballast calculator.",
+        "hinglish": "Displaced volume ke idealized buoyant force ko weight se compare karo; yeh stability ya ballast calculator nahi hai."
+      },
+      "instructions": [
+        {
+          "en": "Change displaced volume, fluid density and object mass.",
+          "hinglish": "Displaced volume, fluid density aur object mass change karo."
+        },
+        {
+          "en": "Explain why zero net force does not by itself establish dynamic stability.",
+          "hinglish": "Explain karo ki zero net force apne aap dynamic stability establish nahi karta."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "volume",
+          "label": {
+            "en": "Displaced volume",
+            "hinglish": "Displaced volume"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "step": 0.001,
+          "defaultValue": 0.02,
+          "unit": "m³"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Fluid density",
+            "hinglish": "Fluid density"
+          },
+          "type": "number",
+          "min": 800,
+          "max": 1300,
+          "step": 1,
+          "defaultValue": 1025,
+          "unit": "kg/m³"
+        },
+        {
+          "id": "mass",
+          "label": {
+            "en": "Object mass",
+            "hinglish": "Object mass"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2000,
+          "step": 0.1,
+          "defaultValue": 15,
+          "unit": "kg"
+        },
+        {
+          "id": "gravity",
+          "label": {
+            "en": "Gravity",
+            "hinglish": "Gravity"
+          },
+          "type": "number",
+          "min": 9.5,
+          "max": 10,
+          "step": 0.01,
+          "defaultValue": 9.81,
+          "unit": "m/s²"
+        }
+      ],
+      "staticFallback": {
+        "en": "A floating block with upward and downward force arrows is the static fallback.",
+        "hinglish": "Upward aur downward force arrows wala floating block static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The displaced volume is known and the fluid is uniform.",
+          "hinglish": "Displaced volume known hai aur fluid uniform hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Metacentric height, free-surface effects, waves, ballast dynamics and hull strength are excluded.",
+          "hinglish": "Metacentric height, free-surface effects, waves, ballast dynamics aur hull strength exclude hain."
+        }
+      ],
+      "sourceRequirement": "NOAA buoyancy context and OpenStax Archimedes principle; no operational stability claim."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Pressure and buoyancy explain the first-order behavior of CTD packages, floats, AUVs and research-vessel displacement.",
+      "hinglish": "Pressure aur buoyancy CTD packages, floats, AUVs aur research-vessel displacement ka first-order behavior explain karte hain."
+    },
+    {
+      "en": "Aircraft and spacecraft use density, pressure and buoyant or aerodynamic forces differently across atmospheres and regimes.",
+      "hinglish": "Aircraft aur spacecraft atmospheres aur regimes ke across density, pressure aur buoyant/aerodynamic forces differently use karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Pressure transducer, CTD pressure channel, manometer diagram or calibrated test column.",
+      "hinglish": "Pressure transducer, CTD pressure channel, manometer diagram ya calibrated test column."
+    },
+    {
+      "en": "Buoyancy laboratory with displaced volume, fluid density and mass inputs.",
+      "hinglish": "Displaced volume, fluid density aur mass inputs wala buoyancy laboratory."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The pressure example uses constant density, constant gravity and a clear reference.",
+      "hinglish": "Pressure example constant density, constant gravity aur clear reference use karta hai."
+    },
+    {
+      "en": "The buoyancy example is quasi-static and treats the displaced volume as known.",
+      "hinglish": "Buoyancy example quasi-static hai aur displaced volume known treat karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No result is a depth rating, pressure-hull calculation, ballast instruction or diving guidance.",
+      "hinglish": "Koi result depth rating, pressure-hull calculation, ballast instruction ya diving guidance nahi hai."
+    },
+    {
+      "en": "Real stability needs geometry, moments, free-surface effects, waves and validated standards.",
+      "hinglish": "Real stability ko geometry, moments, free-surface effects, waves aur validated standards chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "What gauge pressure does ρ=1000 kg/m³, g=9.8 m/s² and h=5 m give?",
+        "hinglish": "ρ=1000 kg/m³, g=9.8 m/s² aur h=5 m se gauge pressure kya milega?"
+      },
+      "answer": 49000,
+      "unit": "Pa",
+      "tolerance": 1,
+      "explanation": {
+        "en": "p=ρgh=1000×9.8×5=49000 Pa.",
+        "hinglish": "p=ρgh=1000×9.8×5=49000 Pa."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M02-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Buoyant force is related to which quantity?",
+        "hinglish": "Buoyant force kis quantity se related hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The object colour",
+            "hinglish": "Object ka colour"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Only the object’s total mass",
+            "hinglish": "Sirf object ka total mass"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Displaced fluid volume and density",
+            "hinglish": "Displaced fluid volume aur density"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "en": "It equals the weight of displaced fluid in the idealized Archimedean model.",
+        "hinglish": "Idealized Archimedean model mein yeh displaced fluid ke weight ke equal hota hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M02-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A floating vehicle is force-balanced but rolls after a small disturbance. What concept is missing?",
+        "hinglish": "Floating vehicle force-balanced hai lekin small disturbance ke baad roll karta hai. Kaunsa concept missing hai?"
+      },
+      "answer": "stability",
+      "explanation": {
+        "en": "Static force balance is not sufficient; restoring moments and geometry such as centers and metacentric effects must be considered.",
+        "hinglish": "Static force balance sufficient nahi; restoring moments aur centers/metacentric effects ki geometry consider karni hogi."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Density and pressure require units and a stated reference.",
+      "Archimedes links buoyancy to displaced fluid, not automatically total object volume.",
+      "Neutral buoyancy and stability are related but different questions."
+    ],
+    "hinglish": [
+      "Density aur pressure ko units aur stated reference chahiye.",
+      "Archimedes buoyancy ko displaced fluid se link karta hai, automatically total object volume se nahi.",
+      "Neutral buoyancy aur stability related hain lekin different questions hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M02-F01",
+      "front": {
+        "en": "What is gauge pressure?",
+        "hinglish": "Gauge pressure kya hai?"
+      },
+      "back": {
+        "en": "Pressure relative to a stated reference pressure.",
+        "hinglish": "Stated reference pressure ke relative pressure."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M02-F02",
+      "front": {
+        "en": "What volume appears in buoyancy?",
+        "hinglish": "Buoyancy mein kaunsa volume aata hai?"
+      },
+      "back": {
+        "en": "The displaced fluid volume.",
+        "hinglish": "Displaced fluid volume."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M02-F03",
+      "front": {
+        "en": "Does equilibrium prove stability?",
+        "hinglish": "Kya equilibrium stability prove karta hai?"
+      },
+      "back": {
+        "en": "No; restoring moments and disturbance response must also be considered.",
+        "hinglish": "Nahi; restoring moments aur disturbance response bhi consider karna hoga."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-SI-811-2026",
+      "authority": "NIST",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "urlOrDoi": "https://doi.org/10.6028/NIST.SP.811e2008",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-SI",
+        "D17-C-UNITS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST SP 811 supports SI notation and unit conventions; it does not choose a physical model for every ocean measurement.",
+        "hinglish": "NIST SP 811 SI notation aur units support karta hai; har ocean measurement ke physical model ko choose nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-PRESSURE-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How does pressure change with ocean depth?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/pressure.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-HYDROSTATIC"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA gives public ocean-depth pressure context; field pressure, density and datum conventions still need instrument-specific review.",
+        "hinglish": "NOAA ocean-depth pressure context deta hai; field pressure, density aur datum conventions ko instrument-specific review chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-BUOYANCY-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "Boat Building Challenge",
+      "urlOrDoi": "https://oceanservice.noaa.gov/education/dyw-boat-building.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-BUOYANCY",
+        "D17-C-STABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains displacement and buoyancy qualitatively; it is not a vessel stability approval or operating procedure.",
+        "hinglish": "NOAA displacement aur buoyancy ko qualitatively explain karta hai; yeh vessel stability approval ya operating procedure nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D09-L1-M01-C01-L01",
+    "D17-L2-M04-C01-L01"
+  ]
+}

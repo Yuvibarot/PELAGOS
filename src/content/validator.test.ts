@@ -4,12 +4,18 @@ import { validateContentRecord } from './validator';
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(16);
-    expect(lessonRegistry.size).toBe(16);
+    expect(contentIntegrity.recordCount).toBe(27);
+    expect(lessonRegistry.size).toBe(27);
     expect(lessonRegistry.has('D16-L4-M11-C01-L01')).toBe(true);
     expect(lessonRegistry.get('D16-L1-M03-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['vector-addition', 'coordinate-transform']);
     expect(lessonRegistry.get('D16-L2-M04-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['differentiation', 'integration']);
     expect(lessonRegistry.get('D16-L3-M07-C01-L01')?.laboratories?.[0].kind).toBe('regression');
+    expect(lessonRegistry.get('D17-L1-M01-C01-L01')?.laboratories?.[0].kind).toBe('rotational-motion');
+    expect(lessonRegistry.get('D17-L1-M02-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['hydrostatic-pressure', 'buoyancy']);
+    expect(lessonRegistry.get('D17-L2-M05-C01-L01')?.laboratories?.[0].kind).toBe('fluid-flow');
+    expect(lessonRegistry.get('D17-L3-M07-C01-L01')?.laboratories?.[0].kind).toBe('drag');
+    expect(lessonRegistry.get('D17-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('waves');
+    expect(lessonRegistry.get('D17-L4-M10-C01-L01')?.laboratories?.[0].kind).toBe('refraction');
   });
 
   it('rejects malformed content instead of allowing a silent render failure', () => {

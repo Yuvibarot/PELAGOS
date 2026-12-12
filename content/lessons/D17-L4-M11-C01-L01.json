@@ -1,0 +1,754 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L4-M11-C01-L01",
+  "title": {
+    "en": "Physical Modeling and Validation",
+    "hinglish": "Physical Modeling aur Validation"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L4",
+  "moduleId": "D17-L4-M11",
+  "chapterId": "D17-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 90,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D17-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Physical Modeling and Validation using units and a stated system boundary.",
+      "hinglish": "Physical Modeling aur Validation ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Physical Modeling and Validation example and interpret the result without hiding assumptions.",
+      "hinglish": "Physical Modeling aur Validation ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Physical Modeling and Validation model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Physical Modeling aur Validation model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Research-level physics is not a contest to use the longest equation. It is a disciplined loop: define the phenomenon, choose a model, solve or measure, compare with evidence, expose discrepancy and decide what the next experiment can distinguish.",
+      "sections": [
+        {
+          "id": "D17-M11-S01",
+          "heading": "A physical question and model boundary",
+          "paragraphs": [
+            "A good question identifies a measurand, scale, reference frame, time window and decision about what evidence would count. “How does an AUV move?” is too broad; “How does changing projected area alter the towing-force residual within this speed range?” is testable.",
+            "Model boundaries protect against overclaiming. Separate established law, simplified equation, empirical coefficient, estimate, hypothesis and future technology. Put the boundary next to the result, not in a hidden appendix."
+          ]
+        },
+        {
+          "id": "D17-M11-S02",
+          "heading": "Validation, verification and uncertainty",
+          "paragraphs": [
+            "Verification asks whether the equations and numerical implementation were solved as intended. Validation asks whether the model represents the intended physical phenomenon for the stated purpose. Measurement uncertainty describes the evidence; model discrepancy describes what the model misses.",
+            "A validation table should include input range, units, frame, calibration, resolution, residuals, excluded regimes and source. A model that fits one transect or one wind-tunnel run has a scope, not a universal license."
+          ]
+        },
+        {
+          "id": "D17-M11-S03",
+          "heading": "Design the next measurement",
+          "paragraphs": [
+            "When two models make different predictions, an informative experiment measures the quantity on which they disagree. In ocean work this might be a vertical profile, wake transect, synchronized pressure/velocity record or optical calibration target.",
+            "The experiment must be feasible and safe within qualified procedures. PELAGOS can teach the reasoning and evidence ledger; it does not replace vessel, aircraft, spacecraft, diving, laboratory or instrument training."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Research-level physics longest equation use karne ka contest nahi. Yeh disciplined loop hai: phenomenon define karo, model choose karo, solve ya measure karo, evidence se compare karo, discrepancy expose karo aur decide karo next experiment kya distinguish kar sakta hai.",
+      "sections": [
+        {
+          "id": "D17-M11-S01",
+          "heading": "A physical question and model boundary",
+          "paragraphs": [
+            "Good question measurand, scale, reference frame, time window aur evidence criterion identify karta hai. “AUV kaise move karta hai?” broad hai; “Speed range ke andar projected area change towing-force residual ko kaise alter karta hai?” testable hai.",
+            "Model boundaries overclaiming se protect karti hain. Established law, simplified equation, empirical coefficient, estimate, hypothesis aur future technology separate rakho. Boundary result ke paas rakho, hidden appendix mein nahi."
+          ]
+        },
+        {
+          "id": "D17-M11-S02",
+          "heading": "Validation, verification and uncertainty",
+          "paragraphs": [
+            "Verification poochta hai equations aur numerical implementation intended tareeke se solve hue ya nahi. Validation poochta hai model stated purpose ke physical phenomenon ko represent karta hai ya nahi. Measurement uncertainty evidence describe karti hai; model discrepancy model ka miss describe karti hai.",
+            "Validation table mein input range, units, frame, calibration, resolution, residuals, excluded regimes aur source include karo. One transect ya one wind-tunnel run fit karna scope deta hai, universal license nahi."
+          ]
+        },
+        {
+          "id": "D17-M11-S03",
+          "heading": "Design the next measurement",
+          "paragraphs": [
+            "Do models different predictions dein to informative experiment woh quantity measure karta hai jahan disagreement hai. Ocean work mein vertical profile, wake transect, synchronized pressure/velocity record ya optical calibration target ho sakta hai.",
+            "Experiment qualified procedures ke andar feasible aur safe hona chahiye. PELAGOS reasoning aur evidence ledger teach kar sakta hai; vessel, aircraft, spacecraft, diving, laboratory ya instrument training replace nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Verification",
+      "definition": {
+        "en": "Checking that an implementation solves the stated mathematical problem correctly.",
+        "hinglish": "Implementation stated mathematical problem correctly solve karta hai ya nahi check karna."
+      }
+    },
+    {
+      "term": "Validation",
+      "definition": {
+        "en": "Checking that a model represents the intended phenomenon for a stated purpose.",
+        "hinglish": "Model stated purpose ke liye intended phenomenon represent karta hai ya nahi check karna."
+      }
+    },
+    {
+      "term": "Residual",
+      "definition": {
+        "en": "Observed value minus the corresponding model or fitted value under a declared convention.",
+        "hinglish": "Declared convention ke under observed value minus model ya fitted value."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M11-EQ01",
+      "latex": "r_i=y_i-\\hat{y}_i",
+      "caption": {
+        "en": "Residual definition for an observation and model prediction.",
+        "hinglish": "Observation aur model prediction ke liye residual definition."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "r_i",
+          "name": {
+            "en": "residual",
+            "hinglish": "residual"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "observed minus predicted value",
+            "hinglish": "observed minus predicted value"
+          }
+        },
+        {
+          "symbol": "y_i",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "recorded measurement",
+            "hinglish": "recorded measurement"
+          }
+        },
+        {
+          "symbol": "ŷ_i",
+          "name": {
+            "en": "prediction",
+            "hinglish": "prediction"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "model output",
+            "hinglish": "model output"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M11-EQ02",
+      "latex": "E=\\sum_i w_i r_i^2",
+      "caption": {
+        "en": "A weighted squared-residual objective; weights require justification.",
+        "hinglish": "Weighted squared-residual objective; weights ko justification chahiye."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": {
+            "en": "objective",
+            "hinglish": "objective"
+          },
+          "unit": "squared y-unit",
+          "meaning": {
+            "en": "chosen comparison score",
+            "hinglish": "chosen comparison score"
+          }
+        },
+        {
+          "symbol": "w_i",
+          "name": {
+            "en": "weight",
+            "hinglish": "weight"
+          },
+          "unit": "inverse-variance-like",
+          "meaning": {
+            "en": "relative emphasis",
+            "hinglish": "relative emphasis"
+          }
+        },
+        {
+          "symbol": "r_i",
+          "name": {
+            "en": "residual",
+            "hinglish": "residual"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "observation-model difference",
+            "hinglish": "observation-model difference"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M11-X01",
+      "title": {
+        "en": "Residual and relative error",
+        "hinglish": "Residual aur relative error"
+      },
+      "knownValues": [
+        {
+          "en": "Observed drag=110 N; model drag=100 N.",
+          "hinglish": "Observed drag=110 N; model drag=100 N."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Residual r=110−100=10 N.",
+          "hinglish": "Residual r=110−100=10 N."
+        },
+        {
+          "en": "Relative residual=10/100=0.10=10%.",
+          "hinglish": "Relative residual=10/100=0.10=10%."
+        },
+        {
+          "en": "Record whether the 100 N denominator and comparison direction are the chosen convention.",
+          "hinglish": "100 N denominator aur comparison direction chosen convention hain ya nahi record karo."
+        }
+      ],
+      "result": {
+        "en": "r=10 N; relative residual=10%",
+        "hinglish": "r=10 N; relative residual=10%"
+      },
+      "interpretation": {
+        "en": "The result is a diagnostic, not a proof that drag coefficient alone is wrong.",
+        "hinglish": "Yeh diagnostic hai, drag coefficient alone wrong hai iska proof nahi."
+      },
+      "significantFigures": {
+        "en": "Keep the observation/model provenance with the residual.",
+        "hinglish": "Observation/model provenance residual ke saath rakho."
+      }
+    },
+    {
+      "id": "D17-M11-X02",
+      "title": {
+        "en": "Choose a discriminating measurement",
+        "hinglish": "Discriminating measurement choose karna"
+      },
+      "knownValues": [
+        {
+          "en": "Model A predicts 2.0 m/s current at 20 m; Model B predicts 1.2 m/s.",
+          "hinglish": "Model A 20 m par 2.0 m/s current predict karta hai; Model B 1.2 m/s."
+        }
+      ],
+      "steps": [
+        {
+          "en": "The prediction difference is 0.8 m/s.",
+          "hinglish": "Prediction difference 0.8 m/s hai."
+        },
+        {
+          "en": "A measurement with uncertainty much smaller than 0.8 m/s could distinguish the predictions in principle.",
+          "hinglish": "Principle mein 0.8 m/s se much smaller uncertainty wali measurement predictions distinguish kar sakti hai."
+        },
+        {
+          "en": "Also check whether both models refer to the same frame, time, depth and measurand.",
+          "hinglish": "Check karo dono models same frame, time, depth aur measurand refer karte hain ya nahi."
+        }
+      ],
+      "result": {
+        "en": "A targeted measurement can be more informative than more data of the wrong kind.",
+        "hinglish": "Targeted measurement wrong kind ke more data se zyada informative ho sakti hai."
+      },
+      "interpretation": {
+        "en": "This is an experimental-design reasoning example, not a guaranteed detection threshold.",
+        "hinglish": "Yeh experimental-design reasoning example hai, guaranteed detection threshold nahi."
+      },
+      "significantFigures": {
+        "en": "State precision and scope from the example inputs and model.",
+        "hinglish": "Example inputs aur model se precision aur scope state karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Physical Modeling and Validation: a bounded physical visual",
+        "hinglish": "Physical Modeling aur Validation: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Physical Modeling and Validation with labelled stages.",
+        "hinglish": "Physical Modeling aur Validation ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L4-M11-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Physical Modeling and Validation visual model",
+        "hinglish": "Physical Modeling aur Validation visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Model-validation ledgers connect pressure, buoyancy, drag, waves, optics and instrument physics to reproducible ocean evidence.",
+      "hinglish": "Model-validation ledgers pressure, buoyancy, drag, waves, optics aur instrument physics ko reproducible ocean evidence se connect karte hain."
+    },
+    {
+      "en": "The same workflow supports aircraft testing, spacecraft thermal/attitude studies and research-vessel measurement campaigns.",
+      "hinglish": "Same workflow aircraft testing, spacecraft thermal/attitude studies aur research-vessel measurement campaigns support karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Versioned notebook with equations, source passages, calibration records and residual plots.",
+      "hinglish": "Equations, source passages, calibration records aur residual plots wala versioned notebook."
+    },
+    {
+      "en": "Independent validation transect, test article or calibration target selected for the model disagreement.",
+      "hinglish": "Model disagreement ke liye selected independent validation transect, test article ya calibration target."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The example separates verification, validation, uncertainty and discrepancy.",
+      "hinglish": "Example verification, validation, uncertainty aur discrepancy separate rakhta hai."
+    },
+    {
+      "en": "Safety and operations remain outside this educational modeling exercise.",
+      "hinglish": "Safety aur operations is educational modeling exercise ke bahar remain karte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson can certify a vehicle, experiment, instrument, flight, dive or mission.",
+      "hinglish": "Koi lesson vehicle, experiment, instrument, flight, dive ya mission certify nahi kar sakta."
+    },
+    {
+      "en": "Real validation needs domain experts, complete data, calibration and documented procedures.",
+      "hinglish": "Real validation ko domain experts, complete data, calibration aur documented procedures chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Observed value is 108 and model value is 100. What is the residual?",
+        "hinglish": "Observed value 108 aur model value 100 ho to residual kya hai?"
+      },
+      "answer": 8,
+      "unit": "output unit",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "r=y−ŷ=108−100=8 in the output unit.",
+        "hinglish": "r=y−ŷ=108−100=8 output unit mein."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M11-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What is validation asking?",
+        "hinglish": "Validation kya poochta hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Whether a number is pretty",
+            "hinglish": "Number pretty hai ya nahi"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Whether the model represents the intended phenomenon",
+            "hinglish": "Model intended phenomenon represent karta hai ya nahi"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Whether units can be omitted",
+            "hinglish": "Units omit ho sakti hain ya nahi"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "en": "Whether the model represents the intended physical phenomenon for the stated purpose.",
+        "hinglish": "Kya model stated purpose ke liye intended physical phenomenon represent karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M11-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "Two models disagree only at depths that were never sampled. What is the next scientific step?",
+        "hinglish": "Do models sirf un depths par disagree karte hain jahan sample hi nahi hua. Next scientific step kya hai?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Design a qualified measurement that covers the disagreement while recording frame, timing, calibration, uncertainty and safety boundaries.",
+        "hinglish": "Disagreement cover karne wali qualified measurement design karo, frame, timing, calibration, uncertainty aur safety boundaries record karke."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "A model is a scoped argument, not the whole physical system.",
+      "Verification, validation, uncertainty and discrepancy answer different questions.",
+      "The next measurement should target where competing models disagree."
+    ],
+    "hinglish": [
+      "Model scoped argument hai, poora physical system nahi.",
+      "Verification, validation, uncertainty aur discrepancy different questions answer karte hain.",
+      "Next measurement ko target karna chahiye jahan competing models disagree karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M11-F01",
+      "front": {
+        "en": "What is verification?",
+        "hinglish": "Verification kya hai?"
+      },
+      "back": {
+        "en": "Checking the implementation against the stated mathematical problem.",
+        "hinglish": "Implementation ko stated mathematical problem ke against check karna."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M11-F02",
+      "front": {
+        "en": "What is validation?",
+        "hinglish": "Validation kya hai?"
+      },
+      "back": {
+        "en": "Checking representation of the intended physical phenomenon for a purpose.",
+        "hinglish": "Purpose ke liye intended physical phenomenon ki representation check karna."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M11-F03",
+      "front": {
+        "en": "What is a residual?",
+        "hinglish": "Residual kya hai?"
+      },
+      "back": {
+        "en": "Observed minus predicted under a declared convention.",
+        "hinglish": "Declared convention ke under observed minus predicted."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-THERMO",
+        "D17-C-ELECTRICITY",
+        "D17-C-MAGNETISM",
+        "D17-C-OPTICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers thermodynamics, electricity, magnetism and electromagnetic topics; it is not an instrument certification reference.",
+        "hinglish": "Open textbook thermodynamics, electricity, magnetism aur electromagnetic topics cover karta hai; yeh instrument certification reference nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-DRAG-2026",
+      "authority": "NASA Glenn Research Center",
+      "title": "Drag Equation",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-DRAG",
+        "D17-C-REYNOLDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA presents the drag equation and explains that coefficient, reference area and flow similarity matter; coefficients are not universal constants.",
+        "hinglish": "NASA drag equation aur coefficient/reference area/flow similarity explain karta hai; coefficients universal constants nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-BERNOULLI-2026",
+      "authority": "NASA Glenn Research Center",
+      "title": "Bernoulli's Equation",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoullis-equation-1/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-CONTINUITY",
+        "D17-C-BERNOULLI"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA states restrictions for the displayed Bernoulli form, including steady, incompressible and inviscid assumptions.",
+        "hinglish": "NASA displayed Bernoulli form ke restrictions batata hai, jaise steady, incompressible aur inviscid assumptions."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-PRESSURE-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How does pressure change with ocean depth?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/pressure.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-HYDROSTATIC"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA gives public ocean-depth pressure context; field pressure, density and datum conventions still need instrument-specific review.",
+        "hinglish": "NOAA ocean-depth pressure context deta hai; field pressure, density aur datum conventions ko instrument-specific review chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L4-M11-C01-L01",
+    "D17-L3-M09-C01-L01"
+  ]
+}

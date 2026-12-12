@@ -1,0 +1,811 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L2-M05-C01-L01",
+  "title": {
+    "en": "Fluid Dynamics",
+    "hinglish": "Fluid Dynamics"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L2",
+  "moduleId": "D17-L2-M05",
+  "chapterId": "D17-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 65,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D17-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Fluid Dynamics using units and a stated system boundary.",
+      "hinglish": "Fluid Dynamics ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Fluid Dynamics example and interpret the result without hiding assumptions.",
+      "hinglish": "Fluid Dynamics ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Fluid Dynamics model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Fluid Dynamics model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Fluid dynamics follows mass, momentum and energy while fluid crosses a control volume. Continuity explains how area and speed relate; Bernoulli provides a restricted mechanical-energy relation; viscosity and turbulence explain why real flow loses energy and develops structure.",
+      "sections": [
+        {
+          "id": "D17-M05-S01",
+          "heading": "Continuity and flux",
+          "paragraphs": [
+            "For steady incompressible one-dimensional flow through a tube, volumetric flow rate Q=Av remains constant. The equation is a bookkeeping statement about volume crossing sections, not a promise that every real flow is one-dimensional.",
+            "A narrowing passage increases average speed if Q is held fixed. An instrument reading also depends on profile shape, sensor location, swirl, boundary layers and whether the measured quantity is local or cross-sectional average."
+          ]
+        },
+        {
+          "id": "D17-M05-S02",
+          "heading": "Bernoulli as a restricted energy relation",
+          "paragraphs": [
+            "A common Bernoulli form p+½ρv²+ρgz=constant applies only under declared restrictions such as steady, incompressible, inviscid flow along a streamline with no relevant work or heat addition. It is not a universal pressure-speed rule.",
+            "In a research vessel pipe, pumps, bends, roughness and valves add head losses. In ocean currents, stratification, rotation, shear and unsteady forcing matter. Use the equation as a comparison model and name what was omitted."
+          ]
+        },
+        {
+          "id": "D17-M05-S03",
+          "heading": "Laminar, transitional and turbulent clues",
+          "paragraphs": [
+            "Reynolds number compares inertial and viscous scales, Re=ρVL/μ. It helps organise similarity questions, but the transition range depends on geometry, disturbances and the chosen characteristic length.",
+            "Turbulence is not simply “random error”. It contains organized eddies, fluctuating transport and a closure problem when averaged equations are used. A smooth classroom result can coexist with a turbulent field if the scale and boundary conditions differ."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Fluid dynamics control volume cross karte fluid ke mass, momentum aur energy follow karti hai. Continuity area aur speed relate karti hai; Bernoulli restricted mechanical-energy relation deta hai; viscosity aur turbulence explain karte hain ki real flow energy lose karke structure develop kyun karta hai.",
+      "sections": [
+        {
+          "id": "D17-M05-S01",
+          "heading": "Continuity and flux",
+          "paragraphs": [
+            "Steady incompressible one-dimensional tube flow mein volumetric flow rate Q=Av constant rehta hai. Equation volume crossing sections ka bookkeeping statement hai, har real flow one-dimensional hai aisi promise nahi.",
+            "Narrowing passage Q fixed ho to average speed increase karta hai. Instrument reading profile shape, sensor location, swirl, boundary layers aur local/cross-sectional average par depend karti hai."
+          ]
+        },
+        {
+          "id": "D17-M05-S02",
+          "heading": "Bernoulli as a restricted energy relation",
+          "paragraphs": [
+            "Common Bernoulli form p+½ρv²+ρgz=constant declared restrictions ke under apply hota hai, jaise steady, incompressible, inviscid streamline flow aur no relevant work/heat addition. Yeh universal pressure-speed rule nahi.",
+            "Research-vessel pipe mein pumps, bends, roughness aur valves head losses add karte hain. Ocean currents mein stratification, rotation, shear aur unsteady forcing matter karte hain. Equation ko comparison model ki tarah use karo aur omitted terms name karo."
+          ]
+        },
+        {
+          "id": "D17-M05-S03",
+          "heading": "Laminar, transitional and turbulent clues",
+          "paragraphs": [
+            "Reynolds number inertial aur viscous scales compare karta hai, Re=ρVL/μ. Yeh similarity questions organise karta hai, lekin transition range geometry, disturbances aur chosen characteristic length par depend karti hai.",
+            "Turbulence sirf “random error” nahi. Ismein organized eddies, fluctuating transport aur averaged equations use karne par closure problem hota hai. Smooth classroom result turbulent field ke saath coexist kar sakta hai agar scale aur boundaries different hon."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Continuity",
+      "definition": {
+        "en": "Conservation of mass or volume under a stated flow model.",
+        "hinglish": "Stated flow model ke under mass ya volume conservation."
+      }
+    },
+    {
+      "term": "Bernoulli equation",
+      "definition": {
+        "en": "A restricted mechanical-energy relation for fluid flow.",
+        "hinglish": "Fluid flow ke liye restricted mechanical-energy relation."
+      }
+    },
+    {
+      "term": "Reynolds number",
+      "definition": {
+        "en": "A dimensionless ratio comparing inertial and viscous effects for a chosen scale.",
+        "hinglish": "Chosen scale ke liye inertial aur viscous effects compare karne wala dimensionless ratio."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M05-EQ01",
+      "latex": "Q=Av",
+      "caption": {
+        "en": "Volumetric flow rate for a uniform section.",
+        "hinglish": "Uniform section ke liye volumetric flow rate."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": {
+            "en": "volume flow rate",
+            "hinglish": "volume flow rate"
+          },
+          "unit": "m³/s",
+          "meaning": {
+            "en": "volume crossing per time",
+            "hinglish": "time per crossing volume"
+          }
+        },
+        {
+          "symbol": "A",
+          "name": {
+            "en": "cross-sectional area",
+            "hinglish": "cross-sectional area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "flow section area",
+            "hinglish": "flow section area"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "average speed",
+            "hinglish": "average speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "section-averaged speed",
+            "hinglish": "section-averaged speed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M05-EQ02",
+      "latex": "p+\\frac12\\rho v^2+\\rho gz=\\text{constant}",
+      "caption": {
+        "en": "Restricted Bernoulli mechanical-energy form.",
+        "hinglish": "Restricted Bernoulli mechanical-energy form."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": {
+            "en": "pressure",
+            "hinglish": "pressure"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "static pressure",
+            "hinglish": "static pressure"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "speed",
+            "hinglish": "speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "flow speed",
+            "hinglish": "flow speed"
+          }
+        },
+        {
+          "symbol": "z",
+          "name": {
+            "en": "height",
+            "hinglish": "height"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "elevation coordinate",
+            "hinglish": "elevation coordinate"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M05-X01",
+      "title": {
+        "en": "Flow through a narrowed section",
+        "hinglish": "Narrowed section mein flow"
+      },
+      "knownValues": [
+        {
+          "en": "A1=0.020 m²; v1=1.5 m/s; A2=0.010 m².",
+          "hinglish": "A1=0.020 m²; v1=1.5 m/s; A2=0.010 m²."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Q=A1v1=0.020×1.5=0.030 m³/s.",
+          "hinglish": "Q=A1v1=0.020×1.5=0.030 m³/s."
+        },
+        {
+          "en": "Use Q=A2v2, so v2=0.030/0.010=3.0 m/s.",
+          "hinglish": "Q=A2v2 use karo, isliye v2=0.030/0.010=3.0 m/s."
+        },
+        {
+          "en": "This is a section-average continuity result.",
+          "hinglish": "Yeh section-average continuity result hai."
+        }
+      ],
+      "result": {
+        "en": "v2=3.0 m/s",
+        "hinglish": "v2=3.0 m/s"
+      },
+      "interpretation": {
+        "en": "The speed doubles because the area halves under the selected model.",
+        "hinglish": "Selected model mein area half hone se speed double hoti hai."
+      },
+      "significantFigures": {
+        "en": "Retain two significant figures from the inputs.",
+        "hinglish": "Inputs ki two significant figures retain karo."
+      }
+    },
+    {
+      "id": "D17-M05-X02",
+      "title": {
+        "en": "Same-height Bernoulli comparison",
+        "hinglish": "Same-height Bernoulli comparison"
+      },
+      "knownValues": [
+        {
+          "en": "ρ=1000 kg/m³; v1=1 m/s; v2=3 m/s; p1=200 kPa.",
+          "hinglish": "ρ=1000 kg/m³; v1=1 m/s; v2=3 m/s; p1=200 kPa."
+        }
+      ],
+      "steps": [
+        {
+          "en": "At equal height, p1+½ρv1²=p2+½ρv2².",
+          "hinglish": "Equal height par p1+½ρv1²=p2+½ρv2²."
+        },
+        {
+          "en": "p2=200000+0.5×1000×(1−9)=196000 Pa.",
+          "hinglish": "p2=200000+0.5×1000×(1−9)=196000 Pa."
+        },
+        {
+          "en": "So p2≈196 kPa in the inviscid comparison.",
+          "hinglish": "Inviscid comparison mein p2≈196 kPa."
+        }
+      ],
+      "result": {
+        "en": "p2≈196 kPa",
+        "hinglish": "p2≈196 kPa"
+      },
+      "interpretation": {
+        "en": "Real pipe losses would reduce the pressure differently and need a loss model.",
+        "hinglish": "Real pipe losses pressure ko differently change karenge aur loss model chahiye."
+      },
+      "significantFigures": {
+        "en": "Pressure values are shown to three significant figures.",
+        "hinglish": "Pressure values three significant figures par shown hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Fluid Dynamics: a bounded physical visual",
+        "hinglish": "Fluid Dynamics: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Fluid Dynamics with labelled stages.",
+        "hinglish": "Fluid Dynamics ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L2-M05-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Fluid Dynamics visual model",
+        "hinglish": "Fluid Dynamics visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D17-M05-FLOW",
+      "kind": "fluid-flow",
+      "title": {
+        "en": "Continuity and Bernoulli flow tube",
+        "hinglish": "Continuity aur Bernoulli flow tube"
+      },
+      "purpose": {
+        "en": "Change tube areas and inlet speed to inspect continuity and a same-height inviscid Bernoulli estimate.",
+        "hinglish": "Tube areas aur inlet speed change karke continuity aur same-height inviscid Bernoulli estimate inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Keep Q=A v and the pressure unit visible as the tube narrows.",
+          "hinglish": "Tube narrow hone par Q=A v aur pressure unit visible rakho."
+        },
+        {
+          "en": "List the omitted losses before treating a pressure change as a real instrument result.",
+          "hinglish": "Pressure change ko real instrument result treat karne se pehle omitted losses list karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "area1",
+          "label": {
+            "en": "Inlet area",
+            "hinglish": "Inlet area"
+          },
+          "type": "number",
+          "min": 0.001,
+          "max": 0.2,
+          "step": 0.001,
+          "defaultValue": 0.02,
+          "unit": "m²"
+        },
+        {
+          "id": "velocity1",
+          "label": {
+            "en": "Inlet speed",
+            "hinglish": "Inlet speed"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 20,
+          "step": 0.1,
+          "defaultValue": 1,
+          "unit": "m/s"
+        },
+        {
+          "id": "area2",
+          "label": {
+            "en": "Downstream area",
+            "hinglish": "Downstream area"
+          },
+          "type": "number",
+          "min": 0.001,
+          "max": 0.2,
+          "step": 0.001,
+          "defaultValue": 0.01,
+          "unit": "m²"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Fluid density",
+            "hinglish": "Fluid density"
+          },
+          "type": "number",
+          "min": 800,
+          "max": 1300,
+          "step": 1,
+          "defaultValue": 1025,
+          "unit": "kg/m³"
+        },
+        {
+          "id": "pressure1",
+          "label": {
+            "en": "Inlet pressure",
+            "hinglish": "Inlet pressure"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 500000,
+          "step": 1000,
+          "defaultValue": 200000,
+          "unit": "Pa"
+        }
+      ],
+      "staticFallback": {
+        "en": "A variable-width tube with inlet and downstream velocity labels is the static fallback.",
+        "hinglish": "Inlet aur downstream velocity labels wali variable-width tube static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The flow is steady, incompressible, one-dimensional and at equal height.",
+          "hinglish": "Flow steady, incompressible, one-dimensional aur equal height par hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Viscosity, turbulence, pumps, boundary layers, losses and three-dimensional geometry are excluded.",
+          "hinglish": "Viscosity, turbulence, pumps, boundary layers, losses aur three-dimensional geometry exclude hain."
+        }
+      ],
+      "sourceRequirement": "OpenStax fluid dynamics and NASA Bernoulli restrictions; verify losses for any field use."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Continuity and pressure-loss reasoning appears in sampling lines, pumps, ballast systems, propulsors and research-vessel plumbing.",
+      "hinglish": "Continuity aur pressure-loss reasoning sampling lines, pumps, ballast systems, propulsors aur research-vessel plumbing mein appear hoti hai."
+    },
+    {
+      "en": "Aircraft nozzles and spacecraft fluid systems use the same conservation language but often require compressible, thermal and control-volume work terms.",
+      "hinglish": "Aircraft nozzles aur spacecraft fluid systems same conservation language use karte hain, lekin compressible, thermal aur control-volume work terms chahiye ho sakte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Flow loop with area changes, pressure taps and a calibrated flow meter.",
+      "hinglish": "Area changes, pressure taps aur calibrated flow meter wala flow loop."
+    },
+    {
+      "en": "ADCP, pump curve, pipe profile or particle-tracking visualization with metadata.",
+      "hinglish": "Metadata wala ADCP, pump curve, pipe profile ya particle-tracking visualization."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The laboratory uses steady incompressible flow and equal elevation.",
+      "hinglish": "Laboratory steady incompressible flow aur equal elevation use karta hai."
+    },
+    {
+      "en": "Reynolds number uses one selected length and viscosity convention.",
+      "hinglish": "Reynolds number ek selected length aur viscosity convention use karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Bernoulli output excludes losses, pumps, turbulence, compressibility and three-dimensional effects.",
+      "hinglish": "Bernoulli output losses, pumps, turbulence, compressibility aur three-dimensional effects exclude karta hai."
+    },
+    {
+      "en": "Flow regime labels are not universal without geometry and disturbance information.",
+      "hinglish": "Geometry aur disturbance information ke bina flow regime labels universal nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "If A=0.01 m² and v=2 m/s, what is Q?",
+        "hinglish": "A=0.01 m² aur v=2 m/s ho to Q kya hai?"
+      },
+      "answer": 0.02,
+      "unit": "m³/s",
+      "tolerance": 0.0001,
+      "explanation": {
+        "en": "Q=Av=0.01×2=0.02 m³/s.",
+        "hinglish": "Q=Av=0.01×2=0.02 m³/s."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M05-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Which is an assumption of the simplest Bernoulli form?",
+        "hinglish": "Simplest Bernoulli form ki assumption kaunsi hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "All losses are automatically included",
+            "hinglish": "Sab losses automatically included"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Viscous loss is neglected",
+            "hinglish": "Viscous loss neglect hota hai"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Density must be zero",
+            "hinglish": "Density zero honi chahiye"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "en": "The displayed form uses restrictions such as steady, incompressible and inviscid flow.",
+        "hinglish": "Displayed form steady, incompressible aur inviscid flow jaise restrictions use karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M05-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A flow meter and continuity calculation disagree. What should be checked before changing the equation?",
+        "hinglish": "Flow meter aur continuity calculation disagree karte hain. Equation change karne se pehle kya check karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Check calibration, area definition, velocity averaging, density, sampling time, leaks, profile distortion and units before changing the model.",
+        "hinglish": "Equation change karne se pehle calibration, area definition, velocity averaging, density, sampling time, leaks, profile distortion aur units check karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Continuity accounts for flow through changing sections.",
+      "Bernoulli is a restricted mechanical-energy model, not a universal rule.",
+      "Reynolds number guides similarity but does not replace geometry or evidence."
+    ],
+    "hinglish": [
+      "Continuity changing sections ke through flow account karti hai.",
+      "Bernoulli restricted mechanical-energy model hai, universal rule nahi.",
+      "Reynolds number similarity guide karta hai, geometry ya evidence replace nahi karta."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M05-F01",
+      "front": {
+        "en": "What does Q=Av describe?",
+        "hinglish": "Q=Av kya describe karta hai?"
+      },
+      "back": {
+        "en": "Flow rate as area times section-average speed.",
+        "hinglish": "Area times section-average speed ke roop mein flow rate."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M05-F02",
+      "front": {
+        "en": "What does Bernoulli omit in its simplest form?",
+        "hinglish": "Simplest Bernoulli form kya omit karta hai?"
+      },
+      "back": {
+        "en": "Viscous losses and other terms outside its restrictions.",
+        "hinglish": "Viscous losses aur restrictions ke bahar ke terms."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M05-F03",
+      "front": {
+        "en": "What does Reynolds number compare?",
+        "hinglish": "Reynolds number kya compare karta hai?"
+      },
+      "back": {
+        "en": "Inertial and viscous effects for a chosen scale.",
+        "hinglish": "Chosen scale ke liye inertial aur viscous effects."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-BERNOULLI-2026",
+      "authority": "NASA Glenn Research Center",
+      "title": "Bernoulli's Equation",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoullis-equation-1/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-CONTINUITY",
+        "D17-C-BERNOULLI"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA states restrictions for the displayed Bernoulli form, including steady, incompressible and inviscid assumptions.",
+        "hinglish": "NASA displayed Bernoulli form ke restrictions batata hai, jaise steady, incompressible aur inviscid assumptions."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-DRAG-2026",
+      "authority": "NASA Glenn Research Center",
+      "title": "Drag Equation",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-DRAG",
+        "D17-C-REYNOLDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA presents the drag equation and explains that coefficient, reference area and flow similarity matter; coefficients are not universal constants.",
+        "hinglish": "NASA drag equation aur coefficient/reference area/flow similarity explain karta hai; coefficients universal constants nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L3-M07-C01-L01",
+    "D17-L3-M07-C01-L01"
+  ]
+}

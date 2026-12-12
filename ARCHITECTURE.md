@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 05 D16 authoring batch implemented and automatically validated; human review and device-specific release hardening remain
-**Version:** 0.5.0
+**Status:** Phase 05 D17 authoring batch implemented and automatically validated; human review and device-specific release hardening remain
+**Version:** 0.6.0
 **Date:** 2026-12-12
 
 ## Architecture principles
@@ -122,7 +122,7 @@ AppShell
 
 Content components receive validated records and do not fetch sources or write IndexedDB directly. Pure model functions have no React, DOM, network or persistence imports. `src/data/learnerDb.ts` owns typed IndexedDB operations; feature components call repository functions rather than reaching into stores. A component must not render an enabled-looking control without behavior.
 
-Authored content currently lives in `content/lessons/*.json`, is validated at runtime with Ajv 2020-12 and loaded through `src/content/registry.ts`. Invalid records are excluded from the registry and render a truthful integrity error route. KaTeX and the lesson registry are lazy-loaded so the shell does not pay the lesson bundle cost on initial entry. D16 laboratory records remain content data; `src/components/MathLaboratory.tsx` owns only the bounded presentation/calculation adapter and exposes the model boundary to learners.
+Authored content currently lives in `content/lessons/*.json`, is validated at runtime with Ajv 2020-12 and loaded through `src/content/registry.ts`. Invalid records are excluded from the registry and render a truthful integrity error route. KaTeX and the lesson registry are lazy-loaded so the shell does not pay the lesson bundle cost on initial entry. D16 mathematics and D17 physics laboratory records remain content data; `src/components/MathLaboratory.tsx` owns only the bounded presentation/calculation adapter and exposes the model boundary to learners.
 
 ## Offline and PWA strategy
 

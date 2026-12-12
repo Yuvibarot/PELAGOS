@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0 — Phase 05 D17 Applied Physics & Fluid Mechanics batch — 2026-12-12
+
+- Added 11 schema-validated bilingual D17 lessons spanning mechanics, Newton’s laws, momentum, energy, torque, rotation, gravitation, fluid properties, hydrostatics, buoyancy, stability, viscosity, drag, continuity, Bernoulli, laminar/turbulent flow, Reynolds number, waves, sound, thermodynamics, heat transfer, optics, refraction, electricity, magnetism and physical-model validation.
+- Connected D17 to underwater vehicles, research vessels, ocean currents, scientific instruments, aircraft and spacecraft.
+- Added seven bounded interactive physics experiments with local inputs, SVG visuals, bilingual calculations, static fallbacks, assumptions and limitations.
+- Added D17 source candidates from NIST, OpenStax, NASA Glenn and NOAA with access dates and explicit `needs-verification` review boundaries.
+- Added registry and Playwright coverage for the D17 content and experiment routes.
+
 ## 0.5.0 — Phase 05 D16 Engineering Mathematics batch — 2026-12-12
 
 - Added 11 schema-validated bilingual D16 lessons spanning quantities and units, algebra/functions/logarithms/trigonometry, vectors and frames, calculus, linear algebra/eigenvalues, differential equations/probability, numerical methods/regression, vector calculus/Fourier analysis, uncertainty/optimization, mathematical modelling and derivation review.

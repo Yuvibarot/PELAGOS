@@ -1,0 +1,782 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L2-M06-C01-L01",
+  "title": {
+    "en": "Waves and Oscillations",
+    "hinglish": "Waves aur Oscillations"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L2",
+  "moduleId": "D17-L2-M06",
+  "chapterId": "D17-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D17-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Waves and Oscillations using units and a stated system boundary.",
+      "hinglish": "Waves aur Oscillations ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Waves and Oscillations example and interpret the result without hiding assumptions.",
+      "hinglish": "Waves aur Oscillations ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Waves and Oscillations model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Waves aur Oscillations model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Oscillation is repeated change around an equilibrium; a wave is a pattern that carries disturbance and energy through space and time. Ocean surface waves, moorings, acoustic signals and instrument vibrations use related mathematics but not identical physical models.",
+      "sections": [
+        {
+          "id": "D17-M06-S01",
+          "heading": "Simple harmonic motion",
+          "paragraphs": [
+            "A harmonic oscillator has a restoring tendency proportional to displacement in the ideal model. Amplitude, period, frequency and phase describe different properties: amplitude is size, period is time per cycle, frequency is cycles per time and phase locates the cycle.",
+            "A real sensor mount can show damping, forcing, nonlinear stiffness and multiple modes. The ideal sinusoid is valuable for identifying a baseline and residuals, not for declaring that a measured platform is a perfect oscillator."
+          ]
+        },
+        {
+          "id": "D17-M06-S02",
+          "heading": "Waves and sound",
+          "paragraphs": [
+            "For a travelling sinusoidal wave, c=λf relates speed, wavelength and frequency. Sound is a mechanical wave that needs a medium; its speed depends on the medium’s properties and conditions. Surface waves also involve fluid motion, gravity, capillarity and depth.",
+            "A sonar-like timing calculation must distinguish source frequency, propagation speed, wavelength, travel path and echo convention. The equation c=λf is not a complete underwater acoustic propagation model."
+          ]
+        },
+        {
+          "id": "D17-M06-S03",
+          "heading": "Resonance and measurement",
+          "paragraphs": [
+            "Resonance occurs when forcing aligns with a system response, often producing a large response in a lightly damped idealization. A large amplitude can be useful for detection but dangerous or misleading if saturation, nonlinearities or structural modes are ignored.",
+            "Record sampling rate, anti-aliasing, window, sensor location and calibration when analysing waves. A spectrum or waveform is evidence about a measurement; it is not automatically evidence of causation."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Oscillation equilibrium ke around repeated change hai; wave space aur time ke through disturbance aur energy carry karne wala pattern hai. Ocean surface waves, moorings, acoustic signals aur instrument vibrations related mathematics use karte hain, lekin identical physical models nahi.",
+      "sections": [
+        {
+          "id": "D17-M06-S01",
+          "heading": "Simple harmonic motion",
+          "paragraphs": [
+            "Ideal model mein harmonic oscillator ki restoring tendency displacement ke proportional hoti hai. Amplitude size, period cycle ka time, frequency cycles per time aur phase cycle ki location describe karte hain.",
+            "Real sensor mount damping, forcing, nonlinear stiffness aur multiple modes show kar sakta hai. Ideal sinusoid baseline aur residuals identify karne ke liye useful hai, perfect oscillator declare karne ke liye nahi."
+          ]
+        },
+        {
+          "id": "D17-M06-S02",
+          "heading": "Waves and sound",
+          "paragraphs": [
+            "Travelling sinusoidal wave ke liye c=λf speed, wavelength aur frequency relate karta hai. Sound mechanical wave hai aur medium chahiye; speed medium properties aur conditions par depend karti hai. Surface waves mein fluid motion, gravity, capillarity aur depth bhi matter karte hain.",
+            "Sonar-like timing calculation mein source frequency, propagation speed, wavelength, travel path aur echo convention distinguish karo. c=λf complete underwater acoustic propagation model nahi hai."
+          ]
+        },
+        {
+          "id": "D17-M06-S03",
+          "heading": "Resonance and measurement",
+          "paragraphs": [
+            "Resonance tab hota hai jab forcing system response ke saath align kare, often lightly damped idealization mein large response produce karta hai. Large amplitude detection ke liye useful ho sakti hai lekin saturation, nonlinearities ya structural modes ignore karna misleading ya unsafe ho sakta hai.",
+            "Waves analyse karte waqt sampling rate, anti-aliasing, window, sensor location aur calibration record karo. Spectrum ya waveform measurement ka evidence hai; causation ka automatic evidence nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Amplitude",
+      "definition": {
+        "en": "A measure of maximum displacement from an equilibrium value in a stated wave model.",
+        "hinglish": "Stated wave model mein equilibrium se maximum displacement ka measure."
+      }
+    },
+    {
+      "term": "Frequency",
+      "definition": {
+        "en": "Number of cycles per unit time, measured in hertz for cycles per second.",
+        "hinglish": "Unit time mein cycles ki number; cycles per second ke liye hertz."
+      }
+    },
+    {
+      "term": "Resonance",
+      "definition": {
+        "en": "Enhanced response near a system’s natural response under forcing.",
+        "hinglish": "Forcing ke under system ke natural response ke paas enhanced response."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M06-EQ01",
+      "latex": "c=\\lambda f,\\quad T=\\frac{1}{f}",
+      "caption": {
+        "en": "Wave-speed, wavelength, frequency and period relationships.",
+        "hinglish": "Wave-speed, wavelength, frequency aur period relationships."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "c",
+          "name": {
+            "en": "wave speed",
+            "hinglish": "wave speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "propagation speed",
+            "hinglish": "propagation speed"
+          }
+        },
+        {
+          "symbol": "λ",
+          "name": {
+            "en": "wavelength",
+            "hinglish": "wavelength"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "distance per cycle in space",
+            "hinglish": "space mein cycle ki distance"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "frequency",
+            "hinglish": "frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "cycles per time",
+            "hinglish": "time mein cycles"
+          }
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "en": "period",
+            "hinglish": "period"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time per cycle",
+            "hinglish": "cycle ka time"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M06-EQ02",
+      "latex": "x(t)=A\\cos(\\omega t+\\phi)",
+      "caption": {
+        "en": "Ideal single-frequency oscillator representation.",
+        "hinglish": "Ideal single-frequency oscillator representation."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": {
+            "en": "amplitude",
+            "hinglish": "amplitude"
+          },
+          "unit": "m or signal unit",
+          "meaning": {
+            "en": "maximum displacement",
+            "hinglish": "maximum displacement"
+          }
+        },
+        {
+          "symbol": "ω",
+          "name": {
+            "en": "angular frequency",
+            "hinglish": "angular frequency"
+          },
+          "unit": "rad/s",
+          "meaning": {
+            "en": "2πf",
+            "hinglish": "2πf"
+          }
+        },
+        {
+          "symbol": "φ",
+          "name": {
+            "en": "phase",
+            "hinglish": "phase"
+          },
+          "unit": "rad",
+          "meaning": {
+            "en": "cycle offset",
+            "hinglish": "cycle offset"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M06-X01",
+      "title": {
+        "en": "Wave speed",
+        "hinglish": "Wave speed"
+      },
+      "knownValues": [
+        {
+          "en": "λ=12 m; f=0.5 Hz.",
+          "hinglish": "λ=12 m; f=0.5 Hz."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use c=λf.",
+          "hinglish": "c=λf use karo."
+        },
+        {
+          "en": "c=12×0.5=6 m/s.",
+          "hinglish": "c=12×0.5=6 m/s."
+        },
+        {
+          "en": "Period is T=1/f=2 s.",
+          "hinglish": "Period T=1/f=2 s hai."
+        }
+      ],
+      "result": {
+        "en": "c=6 m/s, T=2 s",
+        "hinglish": "c=6 m/s, T=2 s"
+      },
+      "interpretation": {
+        "en": "The relationships are kinematic; a physical medium still determines whether the chosen wave can exist.",
+        "hinglish": "Relationships kinematic hain; physical medium decide karta hai ki chosen wave exist kar sakti hai ya nahi."
+      },
+      "significantFigures": {
+        "en": "Inputs support two significant figures.",
+        "hinglish": "Inputs two significant figures support karte hain."
+      }
+    },
+    {
+      "id": "D17-M06-X02",
+      "title": {
+        "en": "Frequency from period",
+        "hinglish": "Period se frequency"
+      },
+      "knownValues": [
+        {
+          "en": "A vibration period is T=0.25 s.",
+          "hinglish": "Vibration period T=0.25 s hai."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use f=1/T.",
+          "hinglish": "f=1/T use karo."
+        },
+        {
+          "en": "f=1/0.25=4 Hz.",
+          "hinglish": "f=1/0.25=4 Hz."
+        },
+        {
+          "en": "If sampling is used, the sampling rate must be adequate for the frequency of interest.",
+          "hinglish": "Sampling use ho to sampling rate frequency of interest ke liye adequate honi chahiye."
+        }
+      ],
+      "result": {
+        "en": "f=4 Hz",
+        "hinglish": "f=4 Hz"
+      },
+      "interpretation": {
+        "en": "This does not identify the source of the vibration or its damping.",
+        "hinglish": "Yeh vibration ka source ya damping identify nahi karta."
+      },
+      "significantFigures": {
+        "en": "The reciprocal is exact for the stated period.",
+        "hinglish": "Stated period ke liye reciprocal exact hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Waves and Oscillations: a bounded physical visual",
+        "hinglish": "Waves aur Oscillations: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Waves and Oscillations with labelled stages.",
+        "hinglish": "Waves aur Oscillations ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L2-M06-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L2-M06-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Waves and Oscillations visual model",
+        "hinglish": "Waves aur Oscillations visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D17-M06-WAVES",
+      "kind": "waves",
+      "title": {
+        "en": "Wave and oscillation experiment",
+        "hinglish": "Wave aur oscillation experiment"
+      },
+      "purpose": {
+        "en": "Change amplitude, wavelength and frequency to distinguish wave speed, period and amplitude.",
+        "hinglish": "Amplitude, wavelength aur frequency change karke wave speed, period aur amplitude distinguish karo."
+      },
+      "instructions": [
+        {
+          "en": "Change wavelength and frequency while checking c=λf.",
+          "hinglish": "Wavelength aur frequency change karo aur c=λf check karo."
+        },
+        {
+          "en": "Explain why a wave plot is not automatically a current or sound-speed forecast.",
+          "hinglish": "Explain karo ki wave plot automatically current ya sound-speed forecast nahi hai."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "amplitude",
+          "label": {
+            "en": "Amplitude",
+            "hinglish": "Amplitude"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "step": 0.01,
+          "defaultValue": 0.5,
+          "unit": "m"
+        },
+        {
+          "id": "wavelength",
+          "label": {
+            "en": "Wavelength",
+            "hinglish": "Wavelength"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 8,
+          "unit": "m"
+        },
+        {
+          "id": "frequency",
+          "label": {
+            "en": "Frequency",
+            "hinglish": "Frequency"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 10,
+          "step": 0.01,
+          "defaultValue": 0.25,
+          "unit": "Hz"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static sinusoid with labelled amplitude and wavelength is the fallback.",
+        "hinglish": "Labelled amplitude aur wavelength wali static sinusoid fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The wave is linear and represented by a single harmonic.",
+          "hinglish": "Wave linear hai aur single harmonic se represented hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Dispersion, breaking, currents, boundaries, bathymetry and nonlinear wave shape are not modelled.",
+          "hinglish": "Dispersion, breaking, currents, boundaries, bathymetry aur nonlinear wave shape model nahi kiye gaye."
+        }
+      ],
+      "sourceRequirement": "OpenStax waves and sound foundations; physical-oceanography interpretation requires separate review."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Waves describe mooring motion, surface-wave observations, sonar signals, hydrophone data and instrument vibration.",
+      "hinglish": "Waves mooring motion, surface-wave observations, sonar signals, hydrophone data aur instrument vibration describe karti hain."
+    },
+    {
+      "en": "Aircraft flutter, spacecraft structure modes and communication signals use wave/oscillation concepts with additional structural or electromagnetic physics.",
+      "hinglish": "Aircraft flutter, spacecraft structure modes aur communication signals wave/oscillation concepts use karte hain, additional structural ya electromagnetic physics ke saath."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Wave buoy, hydrophone, accelerometer or local time-series recorder.",
+      "hinglish": "Wave buoy, hydrophone, accelerometer ya local time-series recorder."
+    },
+    {
+      "en": "Wave laboratory with amplitude, wavelength and frequency controls.",
+      "hinglish": "Amplitude, wavelength aur frequency controls wala wave laboratory."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The laboratory uses one linear harmonic component in a uniform medium.",
+      "hinglish": "Laboratory uniform medium mein one linear harmonic component use karta hai."
+    },
+    {
+      "en": "Amplitude and frequency are treated as independent inputs for the teaching visualization.",
+      "hinglish": "Teaching visualization mein amplitude aur frequency independent inputs treat hote hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Dispersion, nonlinear breaking, current advection, scattering and multi-mode coupling are not represented.",
+      "hinglish": "Dispersion, nonlinear breaking, current advection, scattering aur multi-mode coupling represent nahi hote."
+    },
+    {
+      "en": "Sound-speed, sonar and structural decisions need source, sampling and calibration review.",
+      "hinglish": "Sound-speed, sonar aur structural decisions ko source, sampling aur calibration review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "If λ=5 m and f=2 Hz, what is c?",
+        "hinglish": "λ=5 m aur f=2 Hz ho to c kya hai?"
+      },
+      "answer": 10,
+      "unit": "m/s",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "c=λf=5×2=10 m/s.",
+        "hinglish": "c=λf=5×2=10 m/s."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M06-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What is the relationship between period and frequency?",
+        "hinglish": "Period aur frequency ka relationship kya hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "T=1/f",
+            "hinglish": "T=1/f"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "T=f",
+            "hinglish": "T=f"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "T=f²",
+            "hinglish": "T=f²"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "They are reciprocals: T=1/f.",
+        "hinglish": "Dono reciprocals hain: T=1/f."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M06-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A hydrophone peak changes when the sampling window changes. What should be checked?",
+        "hinglish": "Sampling window change karne par hydrophone peak change hota hai. Kya check karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Check windowing, leakage, stationarity, sample rate, sensor response and whether the peak persists across independent segments.",
+        "hinglish": "Windowing, leakage, stationarity, sample rate, sensor response aur independent segments mein peak persistence check karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Oscillation variables describe size, timing and phase, not the whole mechanism.",
+      "Wave speed relates wavelength and frequency within a stated medium/model.",
+      "Sampling and damping determine how a measured wave should be interpreted."
+    ],
+    "hinglish": [
+      "Oscillation variables size, timing aur phase describe karte hain, poora mechanism nahi.",
+      "Stated medium/model mein wave speed wavelength aur frequency se relate hoti hai.",
+      "Sampling aur damping determine karte hain ki measured wave kaise interpret karni hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M06-F01",
+      "front": {
+        "en": "What is frequency?",
+        "hinglish": "Frequency kya hai?"
+      },
+      "back": {
+        "en": "Cycles per unit time.",
+        "hinglish": "Unit time mein cycles."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M06-F02",
+      "front": {
+        "en": "What does c=λf require?",
+        "hinglish": "c=λf ko kya chahiye?"
+      },
+      "back": {
+        "en": "A stated wave, medium/model and consistent wavelength/frequency units.",
+        "hinglish": "Stated wave, medium/model aur consistent wavelength/frequency units."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M06-F03",
+      "front": {
+        "en": "What is resonance?",
+        "hinglish": "Resonance kya hai?"
+      },
+      "back": {
+        "en": "Enhanced response near a natural response under forcing.",
+        "hinglish": "Forcing ke under natural response ke paas enhanced response."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-THERMO",
+        "D17-C-ELECTRICITY",
+        "D17-C-MAGNETISM",
+        "D17-C-OPTICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers thermodynamics, electricity, magnetism and electromagnetic topics; it is not an instrument certification reference.",
+        "hinglish": "Open textbook thermodynamics, electricity, magnetism aur electromagnetic topics cover karta hai; yeh instrument certification reference nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D06-L1-M02-C01-L01",
+    "D17-L3-M07-C01-L01"
+  ]
+}

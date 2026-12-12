@@ -1,0 +1,774 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L4-M10-C01-L01",
+  "title": {
+    "en": "Computational Fluid Concepts",
+    "hinglish": "Computational Fluid Concepts"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L4",
+  "moduleId": "D17-L4-M10",
+  "chapterId": "D17-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 90,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D17-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the physical vocabulary, units or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required physical vocabulary, units ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Computational Fluid Concepts using units and a stated system boundary.",
+      "hinglish": "Computational Fluid Concepts ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Computational Fluid Concepts example and interpret the result without hiding assumptions.",
+      "hinglish": "Computational Fluid Concepts ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Computational Fluid Concepts model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Computational Fluid Concepts model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Computational physics turns conservation laws and constitutive relations into discrete calculations. A grid, timestep, boundary condition and numerical scheme become part of the model. The same discipline applies to fluid solvers, thermal sensors, optical paths, electrical circuits and magnetic fields.",
+      "sections": [
+        {
+          "id": "D17-M10-S01",
+          "heading": "From conservation law to discrete update",
+          "paragraphs": [
+            "A computational fluid model commonly starts from mass, momentum and energy conservation plus a relation for stress, heat flux or equation of state. Discretization replaces derivatives with finite differences, finite volumes or another method, introducing truncation and stability questions.",
+            "A numerical result can be precise-looking while converging to the wrong boundary-value problem. Record grid, timestep, solver tolerance, boundary conditions, initial state, property values and convergence evidence."
+          ]
+        },
+        {
+          "id": "D17-M10-S02",
+          "heading": "Optics and refraction in instruments",
+          "paragraphs": [
+            "Snell’s law relates ray directions across an ideal interface. An underwater camera, laser line, optical turbidity sensor or satellite instrument also depends on wavelength, absorption, scattering, window geometry, calibration and detector response.",
+            "The refraction laboratory shows a geometric boundary, not an image-correction pipeline. When a simple ray model ceases to be accurate, add a spectral property model, scattering/absorption data, surface roughness and the instrument’s calibration chain."
+          ]
+        },
+        {
+          "id": "D17-M10-S03",
+          "heading": "Electricity and magnetism as instrument physics",
+          "paragraphs": [
+            "Electric fields drive charge motion in circuits; magnetic fields act on moving charges and currents; induction links changing magnetic flux to an electromotive effect. Conductivity, grounding, shielding, electrode geometry and frequency determine what a marine instrument actually measures.",
+            "A CTD conductivity channel, magnetometer, current meter, acoustic transducer and optical sensor each have a forward model and a calibration boundary. A computational model is evidence only when its parameters, units and validation data are traceable."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Computational physics conservation laws aur constitutive relations ko discrete calculations mein turn karti hai. Grid, timestep, boundary condition aur numerical scheme model ka part ban jate hain. Same discipline fluid solvers, thermal sensors, optical paths, electrical circuits aur magnetic fields par apply hoti hai.",
+      "sections": [
+        {
+          "id": "D17-M10-S01",
+          "heading": "From conservation law to discrete update",
+          "paragraphs": [
+            "Computational fluid model mass, momentum aur energy conservation plus stress, heat flux ya equation of state relation se start hota hai. Discretization derivatives ko finite differences, finite volumes ya doosre method se replace karti hai, truncation aur stability questions introduce karti hai.",
+            "Numerical result precise-looking ho sakta hai lekin wrong boundary-value problem ki taraf converge kar sakta hai. Grid, timestep, solver tolerance, boundary conditions, initial state, property values aur convergence evidence record karo."
+          ]
+        },
+        {
+          "id": "D17-M10-S02",
+          "heading": "Optics and refraction in instruments",
+          "paragraphs": [
+            "Snell law ideal interface par ray directions relate karta hai. Underwater camera, laser line, optical turbidity sensor ya satellite instrument wavelength, absorption, scattering, window geometry, calibration aur detector response par bhi depend karta hai.",
+            "Refraction laboratory geometric boundary show karta hai, image-correction pipeline nahi. Simple ray model inaccurate ho to spectral property model, scattering/absorption data, surface roughness aur instrument calibration chain add karo."
+          ]
+        },
+        {
+          "id": "D17-M10-S03",
+          "heading": "Electricity and magnetism as instrument physics",
+          "paragraphs": [
+            "Electric fields circuits mein charge motion drive karte hain; magnetic fields moving charges aur currents par act karte hain; induction changing magnetic flux ko electromotive effect se link karti hai. Conductivity, grounding, shielding, electrode geometry aur frequency determine karte hain instrument kya measure karta hai.",
+            "CTD conductivity channel, magnetometer, current meter, acoustic transducer aur optical sensor ke forward model aur calibration boundary hote hain. Computational model tabhi evidence hai jab parameters, units aur validation data traceable hon."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Discretization",
+      "definition": {
+        "en": "Replacing a continuous equation with a finite set of algebraic unknowns and operations.",
+        "hinglish": "Continuous equation ko finite algebraic unknowns aur operations se replace karna."
+      }
+    },
+    {
+      "term": "Boundary condition",
+      "definition": {
+        "en": "A prescribed value, flux or relation at the edge of a model domain.",
+        "hinglish": "Model domain ke edge par prescribed value, flux ya relation."
+      }
+    },
+    {
+      "term": "Refraction",
+      "definition": {
+        "en": "Change in ray direction caused by a change in propagation speed across an interface.",
+        "hinglish": "Interface cross karte propagation speed change se ray direction ka change."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M10-EQ01",
+      "latex": "\\frac{\\partial \\rho}{\\partial t}+\\nabla\\cdot(\\rho\\mathbf{u})=0",
+      "caption": {
+        "en": "Continuity equation in conservative differential form.",
+        "hinglish": "Conservative differential form mein continuity equation."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "mass per volume",
+            "hinglish": "mass per volume"
+          }
+        },
+        {
+          "symbol": "u",
+          "name": {
+            "en": "velocity field",
+            "hinglish": "velocity field"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "fluid velocity",
+            "hinglish": "fluid velocity"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time coordinate",
+            "hinglish": "time coordinate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M10-EQ02",
+      "latex": "n_1\\sin\\theta_1=n_2\\sin\\theta_2",
+      "caption": {
+        "en": "Snell’s law for an ideal planar interface.",
+        "hinglish": "Ideal planar interface ke liye Snell law."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "n1,n2",
+          "name": {
+            "en": "refractive indices",
+            "hinglish": "refractive indices"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "propagation-speed ratios",
+            "hinglish": "propagation-speed ratios"
+          }
+        },
+        {
+          "symbol": "θ1,θ2",
+          "name": {
+            "en": "ray angles",
+            "hinglish": "ray angles"
+          },
+          "unit": "degree or rad",
+          "meaning": {
+            "en": "angles from the normal",
+            "hinglish": "normal se angles"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M10-X01",
+      "title": {
+        "en": "Snell-law angle",
+        "hinglish": "Snell law angle"
+      },
+      "knownValues": [
+        {
+          "en": "n1=1.33; n2=1.50; θ1=30°.",
+          "hinglish": "n1=1.33; n2=1.50; θ1=30°."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute sinθ2=(n1/n2)sin30°=(1.33/1.50)×0.5=0.4433.",
+          "hinglish": "sinθ2=(n1/n2)sin30°=(1.33/1.50)×0.5=0.4433 compute karo."
+        },
+        {
+          "en": "Take inverse sine: θ2≈26.3°.",
+          "hinglish": "Inverse sine lo: θ2≈26.3°."
+        },
+        {
+          "en": "State that angles are measured from the normal.",
+          "hinglish": "State karo ki angles normal se measured hain."
+        }
+      ],
+      "result": {
+        "en": "θ2≈26.3°",
+        "hinglish": "θ2≈26.3°"
+      },
+      "interpretation": {
+        "en": "The ideal ray bends toward the normal in the higher-index medium.",
+        "hinglish": "Higher-index medium mein ideal ray normal ki taraf bend hoti hai."
+      },
+      "significantFigures": {
+        "en": "Keep the index and angle conventions visible.",
+        "hinglish": "Index aur angle conventions visible rakho."
+      }
+    },
+    {
+      "id": "D17-M10-X02",
+      "title": {
+        "en": "Finite-difference time step",
+        "hinglish": "Finite-difference timestep"
+      },
+      "knownValues": [
+        {
+          "en": "A signal changes by 0.8 units over Δt=0.2 s in a first-difference estimate.",
+          "hinglish": "Signal Δt=0.2 s mein 0.8 units change hota hai."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use slope≈Δq/Δt.",
+          "hinglish": "slope≈Δq/Δt use karo."
+        },
+        {
+          "en": "slope≈0.8/0.2=4 units/s.",
+          "hinglish": "slope≈0.8/0.2=4 units/s."
+        },
+        {
+          "en": "A finer timestep may change the estimate if curvature or noise is present.",
+          "hinglish": "Curvature ya noise ho to finer timestep estimate change kar sakta hai."
+        }
+      ],
+      "result": {
+        "en": "slope≈4 units/s",
+        "hinglish": "slope≈4 units/s"
+      },
+      "interpretation": {
+        "en": "This is a numerical estimate, not a proof of a smooth derivative.",
+        "hinglish": "Yeh numerical estimate hai, smooth derivative ka proof nahi."
+      },
+      "significantFigures": {
+        "en": "Report the sampling interval with the slope.",
+        "hinglish": "Slope ke saath sampling interval report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Computational Fluid Concepts: a bounded physical visual",
+        "hinglish": "Computational Fluid Concepts: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Computational Fluid Concepts with labelled stages.",
+        "hinglish": "Computational Fluid Concepts ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L4-M10-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L4-M10-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Computational Fluid Concepts visual model",
+        "hinglish": "Computational Fluid Concepts visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D17-M10-REFRACTION",
+      "kind": "refraction",
+      "title": {
+        "en": "Refraction at a boundary",
+        "hinglish": "Boundary par refraction"
+      },
+      "purpose": {
+        "en": "Change refractive indices and incident angle to inspect Snell’s law and the total-internal-reflection boundary.",
+        "hinglish": "Refractive indices aur incident angle change karke Snell law aur total-internal-reflection boundary inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Change n₁, n₂ and θ₁; keep degrees separate from the equation’s sine function.",
+          "hinglish": "n₁, n₂ aur θ₁ change karo; degrees ko equation ke sine function se separate rakho."
+        },
+        {
+          "en": "State why a water-column optical path needs wavelength, scattering and boundary information.",
+          "hinglish": "State karo ki water-column optical path ko wavelength, scattering aur boundary information kyun chahiye."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "n1",
+          "label": {
+            "en": "First refractive index",
+            "hinglish": "First refractive index"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 2,
+          "step": 0.01,
+          "defaultValue": 1.33,
+          "unit": "dimensionless"
+        },
+        {
+          "id": "n2",
+          "label": {
+            "en": "Second refractive index",
+            "hinglish": "Second refractive index"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 2,
+          "step": 0.01,
+          "defaultValue": 1,
+          "unit": "dimensionless"
+        },
+        {
+          "id": "angle1",
+          "label": {
+            "en": "Incident angle",
+            "hinglish": "Incident angle"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 89,
+          "step": 1,
+          "defaultValue": 30,
+          "unit": "degree"
+        }
+      ],
+      "staticFallback": {
+        "en": "A boundary, normal and two labelled rays are the static fallback.",
+        "hinglish": "Boundary, normal aur do labelled rays static fallback hain."
+      },
+      "assumptions": [
+        {
+          "en": "The interface is flat, isotropic and geometrical optics is sufficient.",
+          "hinglish": "Interface flat aur isotropic hai, aur geometrical optics sufficient hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Wavelength-dependent index, absorption, scattering, roughness, polarization and camera calibration are excluded.",
+          "hinglish": "Wavelength-dependent index, absorption, scattering, roughness, polarization aur camera calibration exclude hain."
+        }
+      ],
+      "sourceRequirement": "OpenStax geometric optics; any underwater instrument interpretation needs its optical design documentation."
+    }
+  ],
+  "applications": [
+    {
+      "en": "CFD concepts support flow around AUVs, research vessels, aircraft wings, spacecraft thermal shields and ocean instruments.",
+      "hinglish": "CFD concepts AUVs, research vessels, aircraft wings, spacecraft thermal shields aur ocean instruments ke around flow support karte hain."
+    },
+    {
+      "en": "Optical, electrical and magnetic forward models connect physical fields to sensor voltages, counts, images or spectra.",
+      "hinglish": "Optical, electrical aur magnetic forward models physical fields ko sensor voltages, counts, images ya spectra se connect karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Local finite-difference worksheet or solver output with grid and timestep metadata.",
+      "hinglish": "Grid aur timestep metadata wala local finite-difference worksheet ya solver output."
+    },
+    {
+      "en": "Optical window, refractive-index diagram, conductivity cell or magnetometer calibration record.",
+      "hinglish": "Optical window, refractive-index diagram, conductivity cell ya magnetometer calibration record."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The computational examples use stable, bounded teaching cases and do not execute user code.",
+      "hinglish": "Computational examples stable, bounded teaching cases use karte hain aur user code execute nahi karte."
+    },
+    {
+      "en": "Snell’s law example uses a flat interface and scalar refractive indices.",
+      "hinglish": "Snell law example flat interface aur scalar refractive indices use karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No code here is a production CFD solver, instrument calibration package or mission tool.",
+      "hinglish": "Yahan koi code production CFD solver, instrument calibration package ya mission tool nahi."
+    },
+    {
+      "en": "Numerical convergence, optical scattering and electromagnetic coupling require domain-specific tests and data.",
+      "hinglish": "Numerical convergence, optical scattering aur electromagnetic coupling ko domain-specific tests aur data chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "For n1=1, n2=1.5 and θ1=30°, what is θ2 approximately?",
+        "hinglish": "n1=1, n2=1.5 aur θ1=30° ho to θ2 approximately kya hai?"
+      },
+      "answer": 19.47,
+      "unit": "degree",
+      "tolerance": 0.05,
+      "explanation": {
+        "en": "sinθ2=(1/1.5)sin30=1/3, so θ2≈19.47°.",
+        "hinglish": "sinθ2=(1/1.5)sin30=1/3, isliye θ2≈19.47°."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M10-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What must be recorded for a numerical result to be reproducible?",
+        "hinglish": "Numerical result reproducible banane ke liye kya record karna chahiye?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Only the final plot",
+            "hinglish": "Sirf final plot"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Only the computer model name",
+            "hinglish": "Sirf computer model name"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Model, discretization and conditions",
+            "hinglish": "Model, discretization aur conditions"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "en": "Grid, timestep, equations, parameters, boundary/initial conditions and solver choices.",
+        "hinglish": "Grid, timestep, equations, parameters, boundary/initial conditions aur solver choices record karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M10-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "An underwater image is shifted by a flat-interface correction but residual error grows with depth. What should be investigated?",
+        "hinglish": "Underwater image flat-interface correction se shift hoti hai lekin depth ke saath residual error grow karta hai. Kya investigate karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Check wavelength dependence, scattering, window geometry, calibration, refraction profile, alignment and depth-varying water properties.",
+        "hinglish": "Wavelength dependence, scattering, window geometry, calibration, refraction profile, alignment aur depth-varying water properties check karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Computational physics adds discretization, stability and convergence to physical equations.",
+      "Optical, electrical and magnetic measurements need forward models and calibration boundaries.",
+      "A numerical or ray result is only as reproducible as its conditions and metadata."
+    ],
+    "hinglish": [
+      "Computational physics physical equations mein discretization, stability aur convergence add karti hai.",
+      "Optical, electrical aur magnetic measurements ko forward models aur calibration boundaries chahiye.",
+      "Numerical ya ray result utna hi reproducible hai jitni uski conditions aur metadata."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M10-F01",
+      "front": {
+        "en": "What is discretization?",
+        "hinglish": "Discretization kya hai?"
+      },
+      "back": {
+        "en": "Representing a continuous problem with finite algebraic operations.",
+        "hinglish": "Continuous problem ko finite algebraic operations se represent karna."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M10-F02",
+      "front": {
+        "en": "What does Snell’s law relate?",
+        "hinglish": "Snell law kya relate karta hai?"
+      },
+      "back": {
+        "en": "Indices and ray angles across an ideal interface.",
+        "hinglish": "Ideal interface ke across indices aur ray angles."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M10-F03",
+      "front": {
+        "en": "Why record boundary conditions?",
+        "hinglish": "Boundary conditions record kyun karein?"
+      },
+      "back": {
+        "en": "They help define which mathematical problem the computation actually solves.",
+        "hinglish": "Yeh define karte hain ki computation actually kaunsa mathematical problem solve karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-THERMO",
+        "D17-C-ELECTRICITY",
+        "D17-C-MAGNETISM",
+        "D17-C-OPTICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers thermodynamics, electricity, magnetism and electromagnetic topics; it is not an instrument certification reference.",
+        "hinglish": "Open textbook thermodynamics, electricity, magnetism aur electromagnetic topics cover karta hai; yeh instrument certification reference nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D04-L2-M05-C01-L01",
+    "D17-L4-M11-C01-L01"
+  ]
+}

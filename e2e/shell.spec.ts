@@ -56,6 +56,28 @@ test('D16 vectors lesson renders vector and coordinate laboratories', async ({ p
   await expect(page.getByRole('heading', { name: /Coordinate transformation lab/i })).toBeVisible();
 });
 
+test('D17 pressure lesson renders hydrostatic and buoyancy experiments', async ({ page }) => {
+  await page.goto('/lessons/D17-L1-M02-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: 'Pressure, Density and Buoyancy' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Hydrostatic pressure column/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Buoyancy and force balance/i })).toBeVisible();
+  await expect(page.getByText(/Gauge pressure =/).first()).toBeVisible();
+});
+
+test('D17 fluid, wave, drag, refraction and rotation experiments render', async ({ page }) => {
+  const routesAndHeadings = [
+    ['/lessons/D17-L2-M05-C01-L01', /Continuity and Bernoulli flow tube/i],
+    ['/lessons/D17-L3-M07-C01-L01', /Drag and Reynolds-number experiment/i],
+    ['/lessons/D17-L2-M06-C01-L01', /Wave and oscillation experiment/i],
+    ['/lessons/D17-L4-M10-C01-L01', /Refraction at a boundary/i],
+    ['/lessons/D17-L1-M01-C01-L01', /Torque and rotational-motion experiment/i],
+  ] as const;
+  for (const [route, heading] of routesAndHeadings) {
+    await page.goto(route);
+    await expect(page.getByRole('heading', { name: heading })).toBeVisible();
+  }
+});
+
 test('dashboard starts with truthful local empty state', async ({ page }) => {
   await page.goto('/dashboard');
   await expect(page.getByRole('heading', { name: /Your learning signal/i })).toBeVisible();

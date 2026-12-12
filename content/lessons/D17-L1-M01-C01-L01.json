@@ -1,0 +1,812 @@
+{
+  "contentType": "lesson",
+  "id": "D17-L1-M01-C01-L01",
+  "title": {
+    "en": "Forces, Energy and Motion",
+    "hinglish": "Forces, Energy aur Motion"
+  },
+  "departmentId": "D17",
+  "levelId": "D17-L1",
+  "moduleId": "D17-L1-M01",
+  "chapterId": "D17-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 40,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "en": "Explain the central physical ideas in Forces, Energy and Motion using units and a stated system boundary.",
+      "hinglish": "Forces, Energy aur Motion ke central physical ideas ko units aur stated system boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Forces, Energy and Motion example and interpret the result without hiding assumptions.",
+      "hinglish": "Forces, Energy aur Motion ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Forces, Energy and Motion model ceases to be accurate for an ocean, vehicle, aircraft or spacecraft application.",
+      "hinglish": "Ocean, vehicle, aircraft ya spacecraft application ke liye Forces, Energy aur Motion model kahan inaccurate hota hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Physics begins by describing a system, its surroundings, the quantities measured and the frame used. A research vessel accelerating, an AUV changing heading, a propeller turning or a spacecraft coasting all become more intelligible when force, momentum, energy and torque are kept distinct.",
+      "sections": [
+        {
+          "id": "D17-M01-S01",
+          "heading": "Units, vectors and a free-body picture",
+          "paragraphs": [
+            "Choose the system boundary before writing an equation. Mass is a scalar, velocity and force are vectors, and every numerical result needs units. A free-body diagram shows the external forces included in the selected boundary; it is not a photograph of every microscopic interaction.",
+            "For an underwater vehicle, thrust, drag, weight and buoyancy may act in different directions. Newton’s second law applies to their vector sum, but a vertical equilibrium calculation does not by itself describe yaw, pitch, flexible structure or control response."
+          ],
+          "bullets": [
+            "Keep the frame and positive directions beside the diagram.",
+            "Diagram ke saath frame aur positive directions likho."
+          ]
+        },
+        {
+          "id": "D17-M01-S02",
+          "heading": "Newton, momentum and energy",
+          "paragraphs": [
+            "Newton’s first law describes inertial motion, the second links net force to acceleration, and the third concerns interaction pairs on different bodies. Linear momentum p=mv is useful when forces act over time or during a collision-like event; work and energy provide another accounting route.",
+            "A vessel changing speed consumes or transfers energy through propulsion, drag, waves and internal systems. Energy conservation is a bookkeeping principle, not a promise that useful mechanical energy survives losses as useful output."
+          ]
+        },
+        {
+          "id": "D17-M01-S03",
+          "heading": "Torque, rotation and gravitation",
+          "paragraphs": [
+            "Torque measures the turning effect of a force about an axis: the perpendicular component matters. Rotational inertia depends on how mass is distributed, so two bodies with the same mass can respond differently to the same torque. Angular quantities need their own units and sign convention.",
+            "Near Earth, weight is approximated by mg. Newton’s gravitation law explains the inverse-square dependence between masses, while aircraft and spacecraft models add atmosphere, attitude, orbital perturbations and control. A classroom torque model is a starting language, not a flight or vehicle-control procedure."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Physics system, surroundings, measured quantities aur frame describe karne se start hoti hai. Research vessel accelerate kare, AUV heading change kare, propeller turn kare ya spacecraft coast kare—force, momentum, energy aur torque ko distinct rakhne se samajh aata hai.",
+      "sections": [
+        {
+          "id": "D17-M01-S01",
+          "heading": "Units, vectors and a free-body picture",
+          "paragraphs": [
+            "Equation se pehle system boundary choose karo. Mass scalar hai, velocity aur force vectors hain, aur har numerical result ko units chahiye. Free-body diagram selected boundary par included external forces dikhata hai; yeh har microscopic interaction ki photograph nahi hai.",
+            "Underwater vehicle par thrust, drag, weight aur buoyancy different directions mein act kar sakte hain. Newton second law vector sum par apply hota hai, lekin vertical equilibrium calculation akela yaw, pitch, flexible structure ya control response describe nahi karta."
+          ]
+        },
+        {
+          "id": "D17-M01-S02",
+          "heading": "Newton, momentum and energy",
+          "paragraphs": [
+            "Newton first law inertial motion, second net force ko acceleration se link karta hai, aur third different bodies ke interaction pairs ke baare mein hai. Linear momentum p=mv time-integrated force ya collision-like event mein useful hai; work aur energy doosra accounting route dete hain.",
+            "Vessel speed change karte waqt propulsion, drag, waves aur internal systems ke through energy transfer hoti hai. Energy conservation bookkeeping principle hai; losses ke baad useful mechanical energy same rahe, yeh guarantee nahi."
+          ]
+        },
+        {
+          "id": "D17-M01-S03",
+          "heading": "Torque, rotation and gravitation",
+          "paragraphs": [
+            "Torque axis ke around force ka turning effect measure karta hai: perpendicular component matter karta hai. Rotational inertia mass distribution par depend karta hai, isliye same mass ke do bodies same torque par different response de sakte hain. Angular quantities ki apni units aur sign convention hoti hai.",
+            "Earth ke paas weight ko mg se approximate karte hain. Newton gravitation law masses ke beech inverse-square dependence explain karta hai, jabki aircraft aur spacecraft models atmosphere, attitude, orbital perturbations aur control add karte hain. Classroom torque model starting language hai, flight ya vehicle-control procedure nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Net force",
+      "definition": {
+        "en": "The vector sum of external forces on the chosen system.",
+        "hinglish": "Chosen system par external forces ka vector sum."
+      }
+    },
+    {
+      "term": "Momentum",
+      "definition": {
+        "en": "Mass multiplied by velocity, with direction inherited from velocity.",
+        "hinglish": "Mass ko velocity se multiply karne par milne wali directional quantity."
+      }
+    },
+    {
+      "term": "Torque",
+      "definition": {
+        "en": "The turning effect of a force about a chosen axis.",
+        "hinglish": "Chosen axis ke around force ka turning effect."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D17-M01-EQ01",
+      "latex": "\\sum\\mathbf{F}=m\\mathbf{a}",
+      "caption": {
+        "en": "Newton’s second law for a stated inertial-frame model.",
+        "hinglish": "Stated inertial-frame model ke liye Newton second law."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": {
+            "en": "net force",
+            "hinglish": "net force"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "vector sum of external forces",
+            "hinglish": "external forces ka vector sum"
+          }
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "en": "mass",
+            "hinglish": "mass"
+          },
+          "unit": "kg",
+          "meaning": {
+            "en": "inertial mass",
+            "hinglish": "inertial mass"
+          }
+        },
+        {
+          "symbol": "a",
+          "name": {
+            "en": "acceleration",
+            "hinglish": "acceleration"
+          },
+          "unit": "m/s²",
+          "meaning": {
+            "en": "rate of velocity change",
+            "hinglish": "velocity change ki rate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D17-M01-EQ02",
+      "latex": "\\tau=rF\\sin\\theta",
+      "caption": {
+        "en": "Torque magnitude for a force applied at a lever arm.",
+        "hinglish": "Lever arm par applied force ka torque magnitude."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "τ",
+          "name": {
+            "en": "torque",
+            "hinglish": "torque"
+          },
+          "unit": "N·m",
+          "meaning": {
+            "en": "turning effect",
+            "hinglish": "turning effect"
+          }
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "en": "lever arm",
+            "hinglish": "lever arm"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "axis-to-point distance",
+            "hinglish": "axis se point ki distance"
+          }
+        },
+        {
+          "symbol": "F",
+          "name": {
+            "en": "force",
+            "hinglish": "force"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "applied force magnitude",
+            "hinglish": "applied force magnitude"
+          }
+        },
+        {
+          "symbol": "θ",
+          "name": {
+            "en": "force angle",
+            "hinglish": "force angle"
+          },
+          "unit": "degree or rad",
+          "meaning": {
+            "en": "angle between r and F",
+            "hinglish": "r aur F ke beech angle"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D17-M01-X01",
+      "title": {
+        "en": "Net force on an instrument sled",
+        "hinglish": "Instrument sled par net force"
+      },
+      "knownValues": [
+        {
+          "en": "Thrust = 120 N forward; drag = 80 N backward; mass = 20 kg.",
+          "hinglish": "Thrust = 120 N forward; drag = 80 N backward; mass = 20 kg."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Choose forward as positive: Fnet = 120 − 80 = 40 N.",
+          "hinglish": "Forward ko positive choose karo: Fnet = 120 − 80 = 40 N."
+        },
+        {
+          "en": "Use a = Fnet/m = 40/20 = 2 m/s².",
+          "hinglish": "a = Fnet/m = 40/20 = 2 m/s² use karo."
+        },
+        {
+          "en": "State that the result is one-dimensional and ignores changing drag.",
+          "hinglish": "State karo ki result one-dimensional hai aur changing drag ignore karta hai."
+        }
+      ],
+      "result": {
+        "en": "a = 2 m/s² forward",
+        "hinglish": "a = 2 m/s² forward"
+      },
+      "interpretation": {
+        "en": "The acceleration is an instantaneous model result at the stated forces, not a complete mission prediction.",
+        "hinglish": "Acceleration stated forces par instantaneous model result hai, complete mission prediction nahi."
+      },
+      "significantFigures": {
+        "en": "Inputs have two significant figures; report the acceleration consistently.",
+        "hinglish": "Inputs mein two significant figures hain; acceleration ko consistent precision par report karo."
+      }
+    },
+    {
+      "id": "D17-M01-X02",
+      "title": {
+        "en": "Torque on a sampling arm",
+        "hinglish": "Sampling arm par torque"
+      },
+      "knownValues": [
+        {
+          "en": "Force F = 30 N; lever arm r = 0.50 m; θ = 90°.",
+          "hinglish": "Force F = 30 N; lever arm r = 0.50 m; θ = 90°."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use τ = rF sinθ.",
+          "hinglish": "τ = rF sinθ use karo."
+        },
+        {
+          "en": "sin90° = 1, so τ = 0.50 × 30 × 1 = 15 N·m.",
+          "hinglish": "sin90° = 1, isliye τ = 0.50 × 30 × 1 = 15 N·m."
+        },
+        {
+          "en": "If the force line passes through the axis, r or the perpendicular component becomes zero.",
+          "hinglish": "Agar force line axis se pass ho, r ya perpendicular component zero ho jata hai."
+        }
+      ],
+      "result": {
+        "en": "τ = 15 N·m",
+        "hinglish": "τ = 15 N·m"
+      },
+      "interpretation": {
+        "en": "The sign of torque still requires a chosen rotation convention.",
+        "hinglish": "Torque ka sign chosen rotation convention require karta hai."
+      },
+      "significantFigures": {
+        "en": "The result is exact for the idealized values, not a bearing-load specification.",
+        "hinglish": "Idealized values ke liye result exact hai, bearing-load specification nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D17-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected physical relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected physical relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Forces, Energy and Motion: a bounded physical visual",
+        "hinglish": "Forces, Energy aur Motion: bounded physical visual"
+      },
+      "altText": {
+        "en": "A procedural physical visual for Forces, Energy and Motion with labelled stages.",
+        "hinglish": "Forces, Energy aur Motion ke liye labelled stages wala procedural physical visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D17-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D17-L1-M01-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Forces, Energy and Motion visual model",
+        "hinglish": "Forces, Energy aur Motion visual model"
+      },
+      "mechanism": {
+        "en": "This visual isolates one physical relationship so the learner can inspect variables before adding real-world complexity.",
+        "hinglish": "Yeh visual ek physical relationship isolate karta hai taaki learner real-world complexity add karne se pehle variables inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the system, frame, variables and units.",
+            "hinglish": "System, frame, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected equation while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue selected equation apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Check",
+            "hinglish": "Check karo"
+          },
+          "detail": {
+            "en": "Compare limits, units and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, units aur evidence compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The equation, variables, worked example and laboratory remain available without animation.",
+        "hinglish": "Animation ke bina equation, variables, worked example aur laboratory available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, vehicle display or predictive ocean/atmosphere model.",
+          "hinglish": "Yeh procedural visual calibrated instrument, vehicle display ya predictive ocean/atmosphere model nahi hai."
+        },
+        {
+          "en": "Field effects are omitted unless explicitly stated in the lesson or laboratory.",
+          "hinglish": "Field effects omit hain jab tak lesson ya laboratory mein explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D17-M01-ROTATION",
+      "kind": "rotational-motion",
+      "title": {
+        "en": "Torque and rotational-motion experiment",
+        "hinglish": "Torque aur rotational-motion experiment"
+      },
+      "purpose": {
+        "en": "Change force, lever arm and angle to inspect torque, angular acceleration and rotational kinetic energy.",
+        "hinglish": "Force, lever arm aur angle change karke torque, angular acceleration aur rotational kinetic energy inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Set the force angle and identify the perpendicular component.",
+          "hinglish": "Force angle set karo aur perpendicular component identify karo."
+        },
+        {
+          "en": "Compare torque and rotational energy without confusing angular speed with linear speed.",
+          "hinglish": "Torque aur rotational energy compare karo, angular speed ko linear speed se confuse mat karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "force",
+          "label": {
+            "en": "Applied force",
+            "hinglish": "Applied force"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 10,
+          "unit": "N"
+        },
+        {
+          "id": "arm",
+          "label": {
+            "en": "Lever arm",
+            "hinglish": "Lever arm"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 5,
+          "step": 0.01,
+          "defaultValue": 0.4,
+          "unit": "m"
+        },
+        {
+          "id": "angle",
+          "label": {
+            "en": "Force angle",
+            "hinglish": "Force angle"
+          },
+          "type": "number",
+          "min": -180,
+          "max": 180,
+          "step": 1,
+          "defaultValue": 90,
+          "unit": "degree"
+        },
+        {
+          "id": "inertia",
+          "label": {
+            "en": "Moment of inertia",
+            "hinglish": "Moment of inertia"
+          },
+          "type": "number",
+          "min": 0.01,
+          "max": 100,
+          "step": 0.01,
+          "defaultValue": 2,
+          "unit": "kg·m²"
+        },
+        {
+          "id": "angularSpeed",
+          "label": {
+            "en": "Angular speed",
+            "hinglish": "Angular speed"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 30,
+          "step": 0.1,
+          "defaultValue": 3,
+          "unit": "rad/s"
+        }
+      ],
+      "staticFallback": {
+        "en": "A rotating disk with a force arrow and lever arm is the static fallback.",
+        "hinglish": "Force arrow aur lever arm wali rotating disk static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The body rotates about a fixed axis and the applied force is idealized.",
+          "hinglish": "Body fixed axis ke around rotate karta hai aur applied force idealized hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Bearing friction, flexible structures, fluid coupling, gyroscopic effects and control limits are excluded.",
+          "hinglish": "Bearing friction, flexible structures, fluid coupling, gyroscopic effects aur control limits exclude hain."
+        }
+      ],
+      "sourceRequirement": "OpenStax rotation and energy chapters; not a machinery, vessel-control or spacecraft-operation calculator."
+    }
+  ],
+  "applications": [
+    {
+      "en": "A vehicle force balance separates thrust, drag, weight and buoyancy before control or navigation interpretation.",
+      "hinglish": "Vehicle force balance control ya navigation interpretation se pehle thrust, drag, weight aur buoyancy separate karta hai."
+    },
+    {
+      "en": "Aircraft and spacecraft use the same mechanics vocabulary but require additional atmosphere, gravity-field, attitude and control models.",
+      "hinglish": "Aircraft aur spacecraft same mechanics vocabulary use karte hain, lekin atmosphere, gravity-field, attitude aur control models add karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Free-body diagram, force sensor or load cell with a declared axis.",
+      "hinglish": "Declared axis wala free-body diagram, force sensor ya load cell."
+    },
+    {
+      "en": "Rotational-motion laboratory with force angle, lever arm and inertia inputs.",
+      "hinglish": "Force angle, lever arm aur inertia inputs wala rotational-motion laboratory."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A familiar equation remains accurate after its assumptions are forgotten.",
+        "hinglish": "Familiar equation assumptions bhoolne ke baad bhi accurate rehti hai."
+      },
+      "correction": {
+        "en": "Every model has a domain: state the fluid, frame, scale, boundary conditions and neglected effects.",
+        "hinglish": "Har model ka domain hota hai: fluid, frame, scale, boundary conditions aur neglected effects state karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger calculated force automatically means a safer or better vehicle.",
+        "hinglish": "Badi calculated force automatically safer ya better vehicle ka matlab hai."
+      },
+      "correction": {
+        "en": "Interpret force with direction, constraints, stability, uncertainty and the purpose of the model.",
+        "hinglish": "Force ko direction, constraints, stability, uncertainty aur model purpose ke saath interpret karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth plot proves the ocean or vehicle behaves like the equation.",
+        "hinglish": "Smooth plot prove karta hai ki ocean ya vehicle equation jaisa behave karta hai."
+      },
+      "correction": {
+        "en": "A plot is a representation; validation needs independent evidence, units, residuals and boundary checks.",
+        "hinglish": "Plot representation hai; validation ko independent evidence, units, residuals aur boundary checks chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The examples use a fixed Cartesian frame and ideal point or rigid-body approximations.",
+      "hinglish": "Examples fixed Cartesian frame aur ideal point ya rigid-body approximations use karte hain."
+    },
+    {
+      "en": "Mass, force and velocity are measured or specified consistently in SI units.",
+      "hinglish": "Mass, force aur velocity SI units mein consistently measured ya specified hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No result is a propulsion, structural, flight, orbital or safety limit.",
+      "hinglish": "Koi result propulsion, structural, flight, orbital ya safety limit nahi hai."
+    },
+    {
+      "en": "Real systems include time-varying forces, moments, flexible bodies, uncertainty and feedback.",
+      "hinglish": "Real systems time-varying forces, moments, flexible bodies, uncertainty aur feedback include karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses forces, fluid properties, sensors and units to collect defensible observations.",
+        "hinglish": "Forces, fluid properties, sensors aur units se defensible observations collect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects buoyancy, drag, flow, rotation and instrument physics to vehicle design models.",
+        "hinglish": "Buoyancy, drag, flow, rotation aur instrument physics ko vehicle design models se connect karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Chooses equations with explicit assumptions and distinguishes observations from simplified models.",
+        "hinglish": "Explicit assumptions wali equations choose karta hai aur observations ko simplified models se distinguish karta hai."
+      }
+    },
+    {
+      "role": "Aerospace Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers mechanics, fluids, thermodynamics, waves and electromagnetism into aircraft and spacecraft contexts.",
+        "hinglish": "Mechanics, fluids, thermodynamics, waves aur electromagnetism ko aircraft aur spacecraft contexts mein transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D17-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "A 15 kg cart has a net force of 30 N. What is its acceleration?",
+        "hinglish": "15 kg cart par 30 N net force ho to acceleration kya hai?"
+      },
+      "answer": 2,
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "a=F/m=30/15=2 m/s².",
+        "hinglish": "a=F/m=30/15=2 m/s²."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M01-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Which quantity must be treated as a vector in a force balance?",
+        "hinglish": "Force balance mein kaunsi quantity vector treat karni chahiye?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Mass",
+            "hinglish": "Mass"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Force",
+            "hinglish": "Force"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "en": "Force has magnitude and direction, so components and frame matter.",
+        "hinglish": "Force ka magnitude aur direction hota hai, isliye components aur frame matter karte hain."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    },
+    {
+      "id": "D17-M01-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A vehicle model predicts acceleration but omits drag changing with speed. What must be stated?",
+        "hinglish": "Vehicle model acceleration predict karta hai lekin speed ke saath changing drag omit karta hai. Kya state karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the force model and domain; do not present the result as a full trajectory or performance prediction.",
+        "hinglish": "Force model aur domain state karo; result ko full trajectory ya performance prediction ki tarah present mat karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D17 references."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Choose a system, frame and units before applying Newton’s laws.",
+      "Momentum, energy and torque answer different accounting questions.",
+      "A simplified force model must expose omitted forces and moments."
+    ],
+    "hinglish": [
+      "Newton laws apply karne se pehle system, frame aur units choose karo.",
+      "Momentum, energy aur torque different accounting questions answer karte hain.",
+      "Simplified force model ko omitted forces aur moments visible rakhne chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D17-M01-F01",
+      "front": {
+        "en": "What is net force?",
+        "hinglish": "Net force kya hai?"
+      },
+      "back": {
+        "en": "The vector sum of external forces on a chosen system.",
+        "hinglish": "Chosen system par external forces ka vector sum."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M01-F02",
+      "front": {
+        "en": "What sets torque magnitude?",
+        "hinglish": "Torque magnitude kis se set hota hai?"
+      },
+      "back": {
+        "en": "Force, lever arm and the perpendicular component through sinθ.",
+        "hinglish": "Force, lever arm aur sinθ ke through perpendicular component."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    },
+    {
+      "id": "D17-M01-F03",
+      "front": {
+        "en": "Why is energy not the same as power?",
+        "hinglish": "Energy power ke same kyun nahi hai?"
+      },
+      "back": {
+        "en": "Energy is transferred/available work; power is rate of energy transfer.",
+        "hinglish": "Energy transferred/available work hai; power energy transfer ki rate hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D17 references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-SI-811-2026",
+      "authority": "NIST",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "urlOrDoi": "https://doi.org/10.6028/NIST.SP.811e2008",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-SI",
+        "D17-C-UNITS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST SP 811 supports SI notation and unit conventions; it does not choose a physical model for every ocean measurement.",
+        "hinglish": "NIST SP 811 SI notation aur units support karta hai; har ocean measurement ke physical model ko choose nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP1-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 1",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-MECHANICS",
+        "D17-C-FLUIDS",
+        "D17-C-WAVES"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers mechanics, rotation, gravitation, fluids, oscillations, waves and sound; examples here are adapted and scope-limited.",
+        "hinglish": "Open textbook mechanics, rotation, gravitation, fluids, oscillations, waves aur sound cover karta hai; yahan examples adapted aur scope-limited hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D17-C-THERMO",
+        "D17-C-ELECTRICITY",
+        "D17-C-MAGNETISM",
+        "D17-C-OPTICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook covers thermodynamics, electricity, magnetism and electromagnetic topics; it is not an instrument certification reference.",
+        "hinglish": "Open textbook thermodynamics, electricity, magnetism aur electromagnetic topics cover karta hai; yeh instrument certification reference nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D17 authored batch: 3 explanatory sections, calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L1-M03-C01-L01",
+    "D17-L1-M02-C01-L01"
+  ]
+}

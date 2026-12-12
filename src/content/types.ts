@@ -78,7 +78,7 @@ export interface AnimationFrame {
 
 export interface AnimationRecord {
   id: string;
-  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion';
+  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'physics-process';
   title: LocalizedText;
   mechanism: LocalizedText;
   controls: Array<'play' | 'pause' | 'restart' | 'step-forward' | 'step-back' | 'speed'>;
@@ -96,7 +96,14 @@ export type LaboratoryKind =
   | 'integration'
   | 'probability-distribution'
   | 'regression'
-  | 'measurement-uncertainty';
+  | 'measurement-uncertainty'
+  | 'hydrostatic-pressure'
+  | 'buoyancy'
+  | 'fluid-flow'
+  | 'drag'
+  | 'waves'
+  | 'refraction'
+  | 'rotational-motion';
 
 export interface LaboratoryParameterOption {
   value: string;
