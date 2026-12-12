@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://pelagos.local/schema/content.json",
-  "title": "PELAGOS validated content record",
-  "description": "Presentation-independent contract for bilingual scientific learning content. This schema defines shape; scientific review is a separate status gate.",
+  "title": "PELAGOS content record",
+  "description": "Presentation-independent contract for bilingual scientific content. Structure validation does not replace scientific or translation review.",
   "oneOf": [
     { "$ref": "#/$defs/lesson" },
     { "$ref": "#/$defs/formula" },
@@ -37,22 +37,15 @@
         "reason": { "$ref": "#/$defs/localizedText" }
       }
     },
-    "reference": {
+    "equationVariable": {
       "type": "object",
-      "required": ["contentType", "id", "authority", "title", "urlOrDoi", "sourceType", "accessedDate", "scopeAndLimitations", "reviewStatus"],
+      "required": ["symbol", "name", "unit", "meaning"],
       "additionalProperties": false,
       "properties": {
-        "contentType": { "const": "reference" },
-        "id": { "type": "string", "pattern": "^REF-[A-Z0-9-]+$" },
-        "authority": { "type": "string", "minLength": 1 },
-        "title": { "type": "string", "minLength": 1 },
-        "urlOrDoi": { "type": "string", "format": "uri-reference", "minLength": 1 },
-        "sourceType": { "enum": ["standard", "official-data", "technical-doc", "peer-reviewed", "educational"] },
-        "publicationOrVersionDate": { "type": "string" },
-        "accessedDate": { "type": "string", "format": "date" },
-        "scopeAndLimitations": { "$ref": "#/$defs/localizedText" },
-        "supportsClaimIds": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
-        "reviewStatus": { "enum": ["candidate", "checked", "approved", "superseded"] }
+        "symbol": { "type": "string", "minLength": 1 },
+        "name": { "$ref": "#/$defs/localizedText" },
+        "unit": { "type": "string", "minLength": 1 },
+        "meaning": { "$ref": "#/$defs/localizedText" }
       }
     },
     "equation": {
@@ -64,137 +57,149 @@
         "latex": { "type": "string", "minLength": 1 },
         "caption": { "$ref": "#/$defs/localizedText" },
         "modelType": { "enum": ["simplified", "standard", "empirical", "hypothesis"] },
-        "variables": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "type": "object",
-            "required": ["symbol", "name", "unit", "meaning"],
-            "additionalProperties": false,
-            "properties": {
-              "symbol": { "type": "string", "minLength": 1 },
-              "name": { "$ref": "#/$defs/localizedText" },
-              "unit": { "type": "string", "minLength": 1 },
-              "meaning": { "$ref": "#/$defs/localizedText" }
-            }
-          }
-        }
+        "variables": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/equationVariable" } }
       }
     },
-    "visual": {
+    "lessonSection": {
       "type": "object",
-      "required": ["contentType", "id", "kind", "purpose", "caption", "altText", "staticFallback", "sourceCredit"],
+      "required": ["id", "heading", "paragraphs"],
       "additionalProperties": false,
       "properties": {
-        "contentType": { "const": "visual" },
-        "id": { "type": "string", "pattern": "^(FIG|MEDIA)-[A-Z0-9-]+$" },
+        "id": { "type": "string", "minLength": 1 },
+        "heading": { "type": "string", "minLength": 1 },
+        "paragraphs": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "bullets": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "lessonBody": {
+      "type": "object",
+      "required": ["introduction", "sections"],
+      "additionalProperties": false,
+      "properties": {
+        "introduction": { "type": "string", "minLength": 1 },
+        "sections": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/lessonSection" } }
+      }
+    },
+    "workedExample": {
+      "type": "object",
+      "required": ["id", "title", "knownValues", "steps", "result", "interpretation", "significantFigures"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "$ref": "#/$defs/localizedText" },
+        "knownValues": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } },
+        "steps": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/localizedText" } },
+        "result": { "$ref": "#/$defs/localizedText" },
+        "interpretation": { "$ref": "#/$defs/localizedText" },
+        "significantFigures": { "$ref": "#/$defs/localizedText" }
+      }
+    },
+    "media": {
+      "type": "object",
+      "required": ["id", "kind", "purpose", "caption", "altText", "staticFallback", "sourceCredit"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
         "kind": { "enum": ["annotated-diagram", "interactive-animation", "static-figure", "chart", "map"] },
         "purpose": { "$ref": "#/$defs/localizedText" },
         "caption": { "$ref": "#/$defs/localizedText" },
         "altText": { "$ref": "#/$defs/localizedText" },
         "staticFallback": { "$ref": "#/$defs/localizedText" },
         "sourceCredit": { "type": "string", "minLength": 1 },
-        "controls": { "type": "array", "items": { "enum": ["play", "pause", "restart", "step-forward", "step-back", "speed"] } },
-        "reducedMotion": { "$ref": "#/$defs/localizedText" }
+        "animationId": { "type": "string", "minLength": 1 }
       }
     },
-    "simulation": {
+    "animationFrame": {
       "type": "object",
-      "required": ["contentType", "id", "title", "model", "units", "assumptions", "limitations", "sourceRequirements", "safetyBoundary"],
+      "required": ["id", "label", "detail"],
       "additionalProperties": false,
       "properties": {
-        "contentType": { "const": "simulation" },
-        "id": { "type": "string", "pattern": "^LAB-\\d{2}$" },
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "$ref": "#/$defs/localizedText" },
+        "detail": { "$ref": "#/$defs/localizedText" },
+        "value": { "type": "number" }
+      }
+    },
+    "animation": {
+      "type": "object",
+      "required": ["id", "type", "title", "mechanism", "controls", "frames", "reducedMotion", "staticFallback", "limitations"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": { "enum": ["pressure-column", "buoyancy-forces", "sonar-echo", "coordinate-grid", "navigation-fusion"] },
         "title": { "$ref": "#/$defs/localizedText" },
-        "model": { "$ref": "#/$defs/localizedText" },
-        "equations": { "type": "array", "items": { "$ref": "#/$defs/equation" } },
-        "units": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
-        "assumptions": { "type": "array", "items": { "$ref": "#/$defs/localizedText" }, "minItems": 1 },
-        "limitations": { "type": "array", "items": { "$ref": "#/$defs/localizedText" }, "minItems": 1 },
-        "sourceRequirements": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
-        "safetyBoundary": { "$ref": "#/$defs/localizedText" }
+        "mechanism": { "$ref": "#/$defs/localizedText" },
+        "controls": { "type": "array", "minItems": 3, "items": { "enum": ["play", "pause", "restart", "step-forward", "step-back", "speed"] } },
+        "frames": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/animationFrame" } },
+        "reducedMotion": { "$ref": "#/$defs/localizedText" },
+        "staticFallback": { "$ref": "#/$defs/localizedText" },
+        "limitations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } }
+      }
+    },
+    "careerRelevance": {
+      "type": "object",
+      "required": ["role", "classification", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "role": { "type": "string", "minLength": 1 },
+        "classification": { "enum": ["Essential", "Recommended", "Optional", "Specialist-only"] },
+        "reason": { "$ref": "#/$defs/localizedText" }
       }
     },
     "assessmentItem": {
       "type": "object",
-      "required": ["id", "type", "prompt", "answer", "explanation", "difficulty", "gradingMode"],
+      "required": ["id", "type", "prompt", "answer", "explanation", "difficulty", "gradingMode", "sourceRequirement"],
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string", "minLength": 1 },
-        "type": { "enum": ["single-choice", "multiple-answer", "true-false", "numeric", "matching", "diagram-identification", "scenario", "descriptive", "practical"] },
+        "type": { "enum": ["single-choice", "true-false", "numeric", "scenario"] },
         "prompt": { "$ref": "#/$defs/localizedText" },
-        "options": { "type": "array", "items": { "$ref": "#/$defs/localizedText" } },
-        "answer": {},
-        "tolerance": { "type": "number", "minimum": 0 },
+        "options": { "type": "array", "minItems": 2, "items": { "type": "object", "required": ["id", "label"], "additionalProperties": false, "properties": { "id": { "type": "string" }, "label": { "$ref": "#/$defs/localizedText" } } } },
+        "answer": { "oneOf": [{ "type": "string" }, { "type": "number" }] },
         "unit": { "type": "string" },
+        "tolerance": { "type": "number", "minimum": 0 },
         "explanation": { "$ref": "#/$defs/localizedText" },
-        "rubric": { "type": "array", "items": { "$ref": "#/$defs/localizedText" } },
         "difficulty": { "enum": ["introductory", "intermediate", "advanced", "research"] },
         "gradingMode": { "enum": ["automatic", "self-assessed", "reviewer-assessed"] },
-        "sourceRequirement": { "type": "string" }
+        "sourceRequirement": { "type": "string", "minLength": 1 }
       }
     },
-    "assessment": {
+    "flashcard": {
       "type": "object",
-      "required": ["contentType", "id", "title", "items", "assessmentBoundary"],
+      "required": ["id", "front", "back", "sourceRequirement"],
       "additionalProperties": false,
       "properties": {
-        "contentType": { "const": "assessment" },
-        "id": { "type": "string", "pattern": "^(ASSESS|EXAM|CAPSTONE)-[A-Z0-9-]+$" },
-        "title": { "$ref": "#/$defs/localizedText" },
-        "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/assessmentItem" } },
-        "assessmentBoundary": { "$ref": "#/$defs/localizedText" }
+        "id": { "type": "string", "minLength": 1 },
+        "front": { "$ref": "#/$defs/localizedText" },
+        "back": { "$ref": "#/$defs/localizedText" },
+        "sourceRequirement": { "type": "string", "minLength": 1 }
       }
     },
-    "flashcardSet": {
+    "reference": {
       "type": "object",
-      "required": ["contentType", "id", "title", "cards"],
+      "required": ["id", "authority", "title", "urlOrDoi", "sourceType", "accessedDate", "supportsClaimIds", "scopeAndLimitations", "reviewStatus"],
       "additionalProperties": false,
       "properties": {
-        "contentType": { "const": "flashcard-set" },
-        "id": { "type": "string", "pattern": "^FLASH-[A-Z0-9-]+$" },
-        "title": { "$ref": "#/$defs/localizedText" },
-        "cards": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "type": "object",
-            "required": ["id", "front", "back", "sourceRequirement"],
-            "additionalProperties": false,
-            "properties": {
-              "id": { "type": "string", "minLength": 1 },
-              "front": { "$ref": "#/$defs/localizedText" },
-              "back": { "$ref": "#/$defs/localizedText" },
-              "sourceRequirement": { "type": "string", "minLength": 1 }
-            }
-          }
-        }
-      }
-    },
-    "practicalProject": {
-      "type": "object",
-      "required": ["contentType", "id", "title", "brief", "prerequisites", "deliverables", "rubric", "safetyBoundary", "sourceRequirements"],
-      "additionalProperties": false,
-      "properties": {
-        "contentType": { "const": "practical-project" },
-        "id": { "type": "string", "pattern": "^PROJECT-[A-Z0-9-]+$" },
-        "title": { "$ref": "#/$defs/localizedText" },
-        "brief": { "$ref": "#/$defs/localizedText" },
-        "prerequisites": { "type": "array", "items": { "$ref": "#/$defs/prerequisite" } },
-        "deliverables": { "type": "array", "items": { "$ref": "#/$defs/localizedText" }, "minItems": 1 },
-        "rubric": { "type": "array", "items": { "$ref": "#/$defs/localizedText" }, "minItems": 1 },
-        "safetyBoundary": { "$ref": "#/$defs/localizedText" },
-        "sourceRequirements": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+        "id": { "type": "string", "pattern": "^REF-[A-Z0-9-]+$" },
+        "authority": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "urlOrDoi": { "type": "string", "format": "uri-reference", "minLength": 1 },
+        "sourceType": { "enum": ["standard", "official-data", "technical-doc", "peer-reviewed", "educational"] },
+        "publicationOrVersionDate": { "type": "string" },
+        "accessedDate": { "type": "string", "format": "date" },
+        "supportsClaimIds": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "scopeAndLimitations": { "$ref": "#/$defs/localizedText" },
+        "reviewStatus": { "enum": ["candidate", "checked", "approved", "superseded"] }
       }
     },
     "lesson": {
       "type": "object",
-      "required": ["contentType", "id", "title", "departmentId", "levelId", "moduleId", "chapterId", "status", "difficulty", "estimatedMinutes", "prerequisites", "objectives", "language", "terminology", "equations", "examples", "visualIds", "applications", "equipment", "misconceptions", "assumptions", "limitations", "careerRelevance", "assessmentIds", "flashcardSetId", "references", "review"],
+      "required": ["contentType", "id", "title", "departmentId", "levelId", "moduleId", "chapterId", "status", "difficulty", "estimatedMinutes", "prerequisites", "objectives", "language", "terminology", "equations", "examples", "media", "animations", "applications", "equipment", "misconceptions", "assumptions", "limitations", "careerRelevance", "assessments", "revisionSummary", "flashcards", "references", "review", "relatedLessonIds"],
       "additionalProperties": false,
       "properties": {
         "contentType": { "const": "lesson" },
         "id": { "type": "string", "pattern": "^D\\d{2}-L[1-4]-M\\d{2}-C\\d{2}-L\\d{2}$" },
-        "title": { "type": "string", "minLength": 1 },
+        "title": { "$ref": "#/$defs/localizedText" },
         "departmentId": { "type": "string", "pattern": "^D\\d{2}$" },
         "levelId": { "type": "string", "pattern": "^D\\d{2}-L[1-4]$" },
         "moduleId": { "type": "string", "pattern": "^D\\d{2}-L[1-4]-M\\d{2}$" },
@@ -204,30 +209,31 @@
         "estimatedMinutes": { "type": "integer", "minimum": 10 },
         "prerequisites": { "type": "array", "items": { "$ref": "#/$defs/prerequisite" } },
         "objectives": { "type": "array", "minItems": 3, "items": { "$ref": "#/$defs/localizedText" } },
-        "language": {
-          "type": "object",
-          "required": ["en", "hinglish"],
-          "additionalProperties": false,
-          "properties": {
-            "en": { "$ref": "#/$defs/localizedText" },
-            "hinglish": { "$ref": "#/$defs/localizedText" }
-          }
-        },
-        "terminology": { "type": "array", "items": { "required": ["term", "definition"], "type": "object", "additionalProperties": false, "properties": { "term": { "type": "string" }, "definition": { "$ref": "#/$defs/localizedText" } } } },
-        "equations": { "type": "array", "items": { "$ref": "#/$defs/equation" } },
-        "examples": { "type": "array", "items": { "type": "object", "required": ["id", "knownValues", "steps", "result", "interpretation"], "additionalProperties": false, "properties": { "id": { "type": "string" }, "knownValues": { "type": "array", "items": { "type": "string" }, "minItems": 1 }, "steps": { "type": "array", "items": { "$ref": "#/$defs/localizedText" }, "minItems": 1 }, "result": { "$ref": "#/$defs/localizedText" }, "interpretation": { "$ref": "#/$defs/localizedText" } } } },
-        "visualIds": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-        "applications": { "type": "array", "items": { "$ref": "#/$defs/localizedText" } },
-        "equipment": { "type": "array", "items": { "type": "string" } },
-        "misconceptions": { "type": "array", "items": { "required": ["misconception", "correction"], "type": "object", "additionalProperties": false, "properties": { "misconception": { "$ref": "#/$defs/localizedText" }, "correction": { "$ref": "#/$defs/localizedText" } } } },
-        "assumptions": { "type": "array", "items": { "$ref": "#/$defs/localizedText" } },
-        "limitations": { "type": "array", "items": { "$ref": "#/$defs/localizedText" } },
-        "careerRelevance": { "type": "array", "minItems": 1, "items": { "required": ["role", "classification", "reason"], "type": "object", "additionalProperties": false, "properties": { "role": { "type": "string" }, "classification": { "enum": ["Essential", "Recommended", "Optional", "Specialist-only"] }, "reason": { "$ref": "#/$defs/localizedText" } } } },
-        "assessmentIds": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-        "flashcardSetId": { "type": "string", "pattern": "^FLASH-[A-Z0-9-]+$" },
-        "references": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^REF-[A-Z0-9-]+$" } },
-        "review": { "type": "object", "required": ["status", "lastReviewedDate", "reviewer", "notes"], "additionalProperties": false, "properties": { "status": { "$ref": "#/$defs/status" }, "lastReviewedDate": { "type": "string", "format": "date" }, "reviewer": { "type": "string" }, "notes": { "type": "string" } } }
+        "language": { "type": "object", "required": ["en", "hinglish"], "additionalProperties": false, "properties": { "en": { "$ref": "#/$defs/lessonBody" }, "hinglish": { "$ref": "#/$defs/lessonBody" } } },
+        "terminology": { "type": "array", "minItems": 2, "items": { "type": "object", "required": ["term", "definition"], "additionalProperties": false, "properties": { "term": { "type": "string", "minLength": 1 }, "definition": { "$ref": "#/$defs/localizedText" } } } },
+        "equations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/equation" } },
+        "examples": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/workedExample" } },
+        "media": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/media" } },
+        "animations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/animation" } },
+        "applications": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/localizedText" } },
+        "equipment": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } },
+        "misconceptions": { "type": "array", "minItems": 2, "items": { "type": "object", "required": ["misconception", "correction"], "additionalProperties": false, "properties": { "misconception": { "$ref": "#/$defs/localizedText" }, "correction": { "$ref": "#/$defs/localizedText" } } } },
+        "assumptions": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/localizedText" } },
+        "limitations": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/localizedText" } },
+        "careerRelevance": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/careerRelevance" } },
+        "assessments": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/assessmentItem" } },
+        "revisionSummary": { "type": "object", "required": ["en", "hinglish"], "additionalProperties": false, "properties": { "en": { "type": "array", "minItems": 3, "items": { "type": "string", "minLength": 1 } }, "hinglish": { "type": "array", "minItems": 3, "items": { "type": "string", "minLength": 1 } } } },
+        "flashcards": { "type": "array", "minItems": 3, "items": { "$ref": "#/$defs/flashcard" } },
+        "references": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/reference" } },
+        "review": { "type": "object", "required": ["status", "lastReviewedDate", "reviewer", "notes"], "additionalProperties": false, "properties": { "status": { "$ref": "#/$defs/status" }, "lastReviewedDate": { "type": "string", "format": "date" }, "reviewer": { "type": "string", "minLength": 1 }, "notes": { "type": "string", "minLength": 1 } } },
+        "relatedLessonIds": { "type": "array", "items": { "type": "string", "pattern": "^D\\d{2}-L[1-4]-M\\d{2}-C\\d{2}-L\\d{2}$" } }
       }
-    }
+    },
+    "formula": { "type": "object", "required": ["contentType", "id", "equation"], "additionalProperties": false, "properties": { "contentType": { "const": "formula" }, "id": { "type": "string" }, "equation": { "$ref": "#/$defs/equation" } } },
+    "visual": { "type": "object", "required": ["contentType", "id", "media"], "additionalProperties": false, "properties": { "contentType": { "const": "visual" }, "id": { "type": "string" }, "media": { "$ref": "#/$defs/media" } } },
+    "simulation": { "type": "object", "required": ["contentType", "id", "title", "model", "units", "assumptions", "limitations", "sourceRequirements", "safetyBoundary"], "additionalProperties": false, "properties": { "contentType": { "const": "simulation" }, "id": { "type": "string" }, "title": { "$ref": "#/$defs/localizedText" }, "model": { "$ref": "#/$defs/localizedText" }, "units": { "type": "array", "minItems": 1, "items": { "type": "string" } }, "assumptions": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } }, "limitations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } }, "sourceRequirements": { "type": "array", "minItems": 1, "items": { "type": "string" } }, "safetyBoundary": { "$ref": "#/$defs/localizedText" } } },
+    "assessment": { "type": "object", "required": ["contentType", "id", "title", "items", "assessmentBoundary"], "additionalProperties": false, "properties": { "contentType": { "const": "assessment" }, "id": { "type": "string" }, "title": { "$ref": "#/$defs/localizedText" }, "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/assessmentItem" } }, "assessmentBoundary": { "$ref": "#/$defs/localizedText" } } },
+    "flashcardSet": { "type": "object", "required": ["contentType", "id", "title", "cards"], "additionalProperties": false, "properties": { "contentType": { "const": "flashcard-set" }, "id": { "type": "string" }, "title": { "$ref": "#/$defs/localizedText" }, "cards": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/flashcard" } } } },
+    "practicalProject": { "type": "object", "required": ["contentType", "id", "title", "brief", "prerequisites", "deliverables", "rubric", "safetyBoundary", "sourceRequirements"], "additionalProperties": false, "properties": { "contentType": { "const": "practical-project" }, "id": { "type": "string" }, "title": { "$ref": "#/$defs/localizedText" }, "brief": { "$ref": "#/$defs/localizedText" }, "prerequisites": { "type": "array", "items": { "$ref": "#/$defs/prerequisite" } }, "deliverables": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } }, "rubric": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } }, "safetyBoundary": { "$ref": "#/$defs/localizedText" }, "sourceRequirements": { "type": "array", "minItems": 1, "items": { "type": "string" } } } }
   }
 }

@@ -1,0 +1,434 @@
+{
+  "contentType": "lesson",
+  "id": "D04-L1-M01-C01-L01",
+  "title": {
+    "en": "Geographical Coordinates: Latitude, Longitude and Reference",
+    "hinglish": "Geographical Coordinates: Latitude, Longitude aur Reference"
+  },
+  "departmentId": "D04",
+  "levelId": "D04-L1",
+  "moduleId": "D04-L1-M01",
+  "chapterId": "D04-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 28,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "Coordinates combine angular quantities with hemispheres, signs and notation.",
+        "hinglish": "Coordinates angular quantities ko hemispheres, signs aur notation ke saath combine karte hain."
+      }
+    },
+    {
+      "id": "FOUNDATION-GEOMETRY-SPACE",
+      "kind": "concept",
+      "reason": {
+        "en": "A global position is represented on a curved Earth using reference lines and a coordinate convention.",
+        "hinglish": "Curved Earth par global position reference lines aur coordinate convention se represent hoti hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Define latitude and longitude using the equator and prime meridian.",
+      "hinglish": "Equator aur prime meridian use karke latitude aur longitude define karna."
+    },
+    {
+      "en": "Convert a simple degrees–minutes–seconds coordinate to decimal degrees.",
+      "hinglish": "Simple degrees–minutes–seconds coordinate ko decimal degrees mein convert karna."
+    },
+    {
+      "en": "Explain why a coordinate is incomplete without a datum, reference convention and order.",
+      "hinglish": "Explain karna ki datum, reference convention aur order ke bina coordinate incomplete kyun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A coordinate is a compact answer to “where?” It is not just two numbers: it depends on reference lines, units, hemisphere or sign convention, coordinate order and often a geodetic datum.",
+      "sections": [
+        {
+          "id": "latitude",
+          "heading": "Latitude measures north and south",
+          "paragraphs": [
+            "Latitude is the angular position north or south of the equator. The equator is 0°, and latitude approaches 90° at either pole. Parallels circle the Earth east–west and remain separated from one another.",
+            "A north/south label or a signed convention is essential. For example, 18° N and +18° latitude communicate the same hemisphere only when the sign convention has been stated."
+          ]
+        },
+        {
+          "id": "longitude",
+          "heading": "Longitude measures east and west",
+          "paragraphs": [
+            "Longitude is the angular position east or west of the prime meridian, defined as 0° through Greenwich. Meridians run from pole to pole and meet at the poles, so the physical spacing between meridians changes with latitude.",
+            "Longitude is commonly written from 0° to 180° E/W or as a signed value. A coordinate pair must state whether it is latitude–longitude or longitude–latitude; swapping the order can place a point in a different region."
+          ]
+        },
+        {
+          "id": "reference",
+          "heading": "Coordinates need a reference context",
+          "paragraphs": [
+            "A geodetic datum describes how a coordinate reference system represents the Earth. Two coordinate strings with the same numbers but different datums can map to slightly different physical locations. Digital GIS work also names the coordinate reference system and units.",
+            "Coordinates locate a reference point or feature; they do not by themselves provide depth, uncertainty, time, or a safe route. Those are additional observations or attributes."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Coordinate “where?” ka compact answer hai. Yeh sirf do numbers nahi hote: reference lines, units, hemisphere ya sign convention, coordinate order aur often geodetic datum par depend karte hain.",
+      "sections": [
+        {
+          "id": "latitude",
+          "heading": "Latitude north aur south measure karta hai",
+          "paragraphs": [
+            "Latitude equator ke north ya south angular position hai. Equator 0° hai aur poles par latitude 90° ke paas hota hai. Parallels Earth ko east–west circle karte hain aur ek doosre se separated rehte hain.",
+            "North/south label ya signed convention essential hai. Jaise 18° N aur +18° latitude same hemisphere communicate karte hain, lekin tabhi jab sign convention stated ho."
+          ]
+        },
+        {
+          "id": "longitude",
+          "heading": "Longitude east aur west measure karta hai",
+          "paragraphs": [
+            "Longitude prime meridian, jo Greenwich se 0° define hota hai, ke east ya west angular position hai. Meridians pole se pole tak jaate hain aur poles par meet karte hain, isliye meridians ka physical spacing latitude ke saath change hota hai.",
+            "Longitude ko commonly 0° se 180° E/W ya signed value ke roop mein likhte hain. Coordinate pair ko yeh state karna chahiye ki order latitude–longitude hai ya longitude–latitude; order swap karne se point alag region mein chala ja sakta hai."
+          ]
+        },
+        {
+          "id": "reference",
+          "heading": "Coordinates ko reference context chahiye",
+          "paragraphs": [
+            "Geodetic datum batata hai ki coordinate reference system Earth ko kaise represent karta hai. Same numbers different datums mein slightly different physical locations map kar sakte hain. Digital GIS work coordinate reference system aur units bhi name karta hai.",
+            "Coordinates ek reference point ya feature locate karte hain; apne aap depth, uncertainty, time ya safe route provide nahi karte. Yeh additional observations ya attributes hote hain."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Latitude",
+      "definition": {
+        "en": "Angular position north or south of the equator.",
+        "hinglish": "Equator ke north ya south angular position."
+      }
+    },
+    {
+      "term": "Longitude",
+      "definition": {
+        "en": "Angular position east or west of the prime meridian.",
+        "hinglish": "Prime meridian ke east ya west angular position."
+      }
+    },
+    {
+      "term": "Geodetic datum",
+      "definition": {
+        "en": "A reference model and convention used to represent positions on Earth.",
+        "hinglish": "Earth par positions represent karne ke liye reference model aur convention."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-COORD-DMS",
+      "latex": "d_{decimal} = d + \\frac{m}{60} + \\frac{s}{3600}",
+      "caption": {
+        "en": "Degrees–minutes–seconds to decimal degrees conversion; apply the hemisphere sign after stating the convention.",
+        "hinglish": "Degrees–minutes–seconds se decimal degrees conversion; convention state karne ke baad hemisphere sign apply karo."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "d_decimal",
+          "name": { "en": "decimal degree value", "hinglish": "decimal degree value" },
+          "unit": "degree",
+          "meaning": { "en": "coordinate expressed as one decimal angular value", "hinglish": "one decimal angular value ke roop mein coordinate" }
+        },
+        {
+          "symbol": "d",
+          "name": { "en": "whole degrees", "hinglish": "whole degrees" },
+          "unit": "degree",
+          "meaning": { "en": "degree component", "hinglish": "degree component" }
+        },
+        {
+          "symbol": "m",
+          "name": { "en": "arc minutes", "hinglish": "arc minutes" },
+          "unit": "arcmin",
+          "meaning": { "en": "minute component from 0 to less than 60", "hinglish": "0 se less than 60 minute component" }
+        },
+        {
+          "symbol": "s",
+          "name": { "en": "arc seconds", "hinglish": "arc seconds" },
+          "unit": "arcsec",
+          "meaning": { "en": "second component from 0 to less than 60", "hinglish": "0 se less than 60 second component" }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-COORD-DMS",
+      "title": {
+        "en": "Convert 18° 30′ 00″ S",
+        "hinglish": "18° 30′ 00″ S convert karo"
+      },
+      "knownValues": [
+        { "en": "d = 18°, m = 30′, s = 00″", "hinglish": "d = 18°, m = 30′, s = 00″" },
+        { "en": "Hemisphere is south, so use a negative signed value in this convention.", "hinglish": "Hemisphere south hai, is convention mein negative signed value use karo." }
+      ],
+      "steps": [
+        { "en": "Compute the magnitude: 18 + 30/60 + 0/3600 = 18.5°.", "hinglish": "Magnitude compute karo: 18 + 30/60 + 0/3600 = 18.5°." },
+        { "en": "Apply the south sign: latitude = −18.5°.", "hinglish": "South sign apply karo: latitude = −18.5°." },
+        { "en": "Record the order and datum with the coordinate in a real dataset.", "hinglish": "Real dataset mein coordinate ke saath order aur datum record karo." }
+      ],
+      "result": {
+        "en": "18° 30′ 00″ S equals −18.5° latitude under the stated signed convention.",
+        "hinglish": "Stated signed convention mein 18° 30′ 00″ S, −18.5° latitude ke equal hai."
+      },
+      "interpretation": {
+        "en": "The conversion changes notation, not the underlying angular position. It does not add a datum, depth or uncertainty.",
+        "hinglish": "Conversion notation change karta hai, underlying angular position nahi. Isse datum, depth ya uncertainty add nahi hoti."
+      },
+      "significantFigures": {
+        "en": "The input has minute-level precision; do not report more physical precision than the measurement supports.",
+        "hinglish": "Input minute-level precision ka hai; measurement se supported precision se zyada report mat karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "FIG-COORD-GRID",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Show perpendicular latitude parallels and longitude meridians with a labelled reference point.",
+        "hinglish": "Perpendicular latitude parallels aur longitude meridians ko labelled reference point ke saath dikhana."
+      },
+      "caption": {
+        "en": "A globe-like grid separates latitude from longitude and shows the equator and prime meridian.",
+        "hinglish": "Globe-like grid latitude ko longitude se separate karta hai aur equator aur prime meridian show karta hai."
+      },
+      "altText": {
+        "en": "An annotated globe with horizontal latitude lines, vertical meridians, the equator, prime meridian and a highlighted point.",
+        "hinglish": "Annotated globe jisme horizontal latitude lines, vertical meridians, equator, prime meridian aur highlighted point hain."
+      },
+      "staticFallback": {
+        "en": "Read the labelled grid: latitude is north/south of the equator; longitude is east/west of the prime meridian.",
+        "hinglish": "Labelled grid read karo: latitude equator ke north/south hai; longitude prime meridian ke east/west hai."
+      },
+      "sourceCredit": "Original PELAGOS SVG visualization; coordinate definitions cross-checked with NOAA Nautical Charts Tutorial.",
+      "animationId": "ANIM-COORD-GRID"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-COORD-GRID",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Locate a point on the global grid",
+        "hinglish": "Global grid par point locate karo"
+      },
+      "mechanism": {
+        "en": "The frames reveal the equator, prime meridian, latitude band, longitude meridian and reference point in sequence.",
+        "hinglish": "Frames sequence mein equator, prime meridian, latitude band, longitude meridian aur reference point reveal karte hain."
+      },
+      "controls": ["play", "pause", "restart", "step-forward", "step-back", "speed"],
+      "frames": [
+        { "id": "equator", "label": { "en": "Equator", "hinglish": "Equator" }, "detail": { "en": "Latitude reference is 0° at the equator.", "hinglish": "Equator par latitude reference 0° hai." }, "value": 0 },
+        { "id": "meridian", "label": { "en": "Prime meridian", "hinglish": "Prime meridian" }, "detail": { "en": "Longitude reference is 0° at the prime meridian.", "hinglish": "Prime meridian par longitude reference 0° hai." }, "value": 50 },
+        { "id": "point", "label": { "en": "Coordinate point", "hinglish": "Coordinate point" }, "detail": { "en": "A point is specified only after order and convention are clear.", "hinglish": "Order aur convention clear hone ke baad hi point specified hota hai." }, "value": 100 }
+      ],
+      "reducedMotion": {
+        "en": "Step through the reference layers instead of using automatic movement.",
+        "hinglish": "Automatic movement ke bajay reference layers ko step karke dekho."
+      },
+      "staticFallback": {
+        "en": "Use the annotated grid and the coordinate-order note as the static explanation.",
+        "hinglish": "Annotated grid aur coordinate-order note ko static explanation ke roop mein use karo."
+      },
+      "limitations": [
+        { "en": "The globe is schematic and does not display a projection or datum transformation.", "hinglish": "Globe schematic hai aur projection ya datum transformation display nahi karta." },
+        { "en": "The visual locates a point conceptually; it is not a navigation or survey output.", "hinglish": "Visual point ko conceptually locate karta hai; navigation ya survey output nahi hai." }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "GIS layers use coordinate reference systems to combine observations, coastlines, bathymetry and survey data.",
+      "hinglish": "GIS layers coordinate reference systems use karke observations, coastlines, bathymetry aur survey data combine karte hain."
+    },
+    {
+      "en": "Hydrographic work records positions with enough reference information that later users can interpret the measurements correctly.",
+      "hinglish": "Hydrographic work positions ko enough reference information ke saath record karta hai taaki later users measurements correctly interpret kar saken."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "GNSS receiver: can provide a position estimate at the surface when signals and corrections are available.",
+      "hinglish": "GNSS receiver: surface par signals aur corrections available hon toh position estimate de sakta hai."
+    },
+    {
+      "en": "Chart or GIS software: displays coordinates with an explicitly selected reference system and order.",
+      "hinglish": "Chart ya GIS software: explicitly selected reference system aur order ke saath coordinates display karta hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Latitude lines are the same thing as longitude lines.",
+        "hinglish": "Latitude lines aur longitude lines same cheez hain."
+      },
+      "correction": {
+        "en": "Latitude measures north/south from the equator; longitude measures east/west from the prime meridian.",
+        "hinglish": "Latitude equator se north/south measure karta hai; longitude prime meridian se east/west measure karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A coordinate pair is universally interpretable without metadata.",
+        "hinglish": "Coordinate pair metadata ke bina universally interpretable hota hai."
+      },
+      "correction": {
+        "en": "Order, hemisphere or sign convention, datum/CRS, units and precision must be stated.",
+        "hinglish": "Order, hemisphere ya sign convention, datum/CRS, units aur precision state karni chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses a conceptual Earth grid and a signed decimal-degree convention for the example.",
+      "hinglish": "Lesson conceptual Earth grid aur example ke liye signed decimal-degree convention use karta hai."
+    },
+    {
+      "en": "The coordinate is treated as a point location rather than a complete time-tagged observation.",
+      "hinglish": "Coordinate ko complete time-tagged observation ke bajay point location treat kiya gaya hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No map projection, datum transformation, uncertainty ellipse or depth reference is modelled.",
+      "hinglish": "Map projection, datum transformation, uncertainty ellipse ya depth reference model nahi kiya gaya."
+    },
+    {
+      "en": "A coordinate explanation is not an operational navigation route or chart-safety instruction.",
+      "hinglish": "Coordinate explanation operational navigation route ya chart-safety instruction nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "GIS and geospatial analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Reference systems, coordinate order and metadata are basic quality checks for spatial data.",
+        "hinglish": "Reference systems, coordinate order aur metadata spatial data ke basic quality checks hain."
+      }
+    },
+    {
+      "role": "Hydrographic data technician",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Survey observations need positions that can be related to charting and mapping references.",
+        "hinglish": "Survey observations ko aise positions chahiye jo charting aur mapping references se relate ho saken."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-COORD-01",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Which reference is used for 0° latitude?",
+        "hinglish": "0° latitude ke liye kaunsa reference use hota hai?"
+      },
+      "options": [
+        { "id": "a", "label": { "en": "The equator", "hinglish": "The equator" } },
+        { "id": "b", "label": { "en": "The prime meridian", "hinglish": "The prime meridian" } },
+        { "id": "c", "label": { "en": "The North Pole only", "hinglish": "Sirf North Pole" } }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "The equator is the 0° latitude reference; the prime meridian is the 0° longitude reference.",
+        "hinglish": "Equator 0° latitude reference hai; prime meridian 0° longitude reference hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Coordinate definitions: REF-NOAA-COORDINATES-2026."
+    },
+    {
+      "id": "ASSESS-COORD-02",
+      "type": "numeric",
+      "prompt": {
+        "en": "Convert 12° 30′ 00″ to decimal degrees. Use the magnitude only.",
+        "hinglish": "12° 30′ 00″ ko decimal degrees mein convert karo. Sirf magnitude use karo."
+      },
+      "answer": 12.5,
+      "unit": "degree",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "12 + 30/60 + 0/3600 = 12.5°.",
+        "hinglish": "12 + 30/60 + 0/3600 = 12.5°."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Equation structure: EQ-COORD-DMS."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Latitude is north/south of the equator; longitude is east/west of the prime meridian.",
+      "DMS conversion uses d + m/60 + s/3600, then a stated hemisphere sign convention.",
+      "Order, datum/CRS, units, time and uncertainty determine how useful a coordinate is."
+    ],
+    "hinglish": [
+      "Latitude equator ke north/south hai; longitude prime meridian ke east/west hai.",
+      "DMS conversion d + m/60 + s/3600 use karta hai, phir stated hemisphere sign convention.",
+      "Order, datum/CRS, units, time aur uncertainty decide karte hain ki coordinate kitna useful hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FLASH-COORD-01",
+      "front": { "en": "What does latitude measure?", "hinglish": "Latitude kya measure karta hai?" },
+      "back": { "en": "Angular position north or south of the equator.", "hinglish": "Equator ke north ya south angular position." },
+      "sourceRequirement": "REF-NOAA-COORDINATES-2026"
+    },
+    {
+      "id": "FLASH-COORD-02",
+      "front": { "en": "What does longitude measure?", "hinglish": "Longitude kya measure karta hai?" },
+      "back": { "en": "Angular position east or west of the prime meridian.", "hinglish": "Prime meridian ke east ya west angular position." },
+      "sourceRequirement": "REF-NOAA-COORDINATES-2026"
+    },
+    {
+      "id": "FLASH-COORD-03",
+      "front": { "en": "Why must coordinate order be stated?", "hinglish": "Coordinate order state karna kyun zaroori hai?" },
+      "back": { "en": "Latitude–longitude and longitude–latitude can place the same two numbers in different locations.", "hinglish": "Latitude–longitude aur longitude–latitude same two numbers ko different locations par place kar sakte hain." },
+      "sourceRequirement": "MODEL-LIMIT-COORDINATE-01"
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-COORDINATES-2026",
+      "authority": "NOAA National Ocean Service",
+      "title": "Nautical Charts Tutorial: What are latitude and longitude?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts02_information_2b.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": ["LATITUDE-EQUATOR", "LONGITUDE-PRIME-MERIDIAN", "COORDINATE-GRID"],
+      "scopeAndLimitations": {
+        "en": "Official chart tutorial supporting definitions and reference lines; datum transformations and precision standards require additional sources.",
+        "hinglish": "Official chart tutorial definitions aur reference lines support karta hai; datum transformations aur precision standards ke liye additional sources chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "NOAA definitions checked and DMS arithmetic independently reproduced. Human scientific and bilingual review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M02-C01-L01",
+    "D09-L1-M02-C01-L01",
+    "D06-L1-M02-C01-L01",
+    "D07-L1-M01-C01-L01"
+  ]
+}

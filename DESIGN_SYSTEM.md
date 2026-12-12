@@ -1,7 +1,7 @@
 # PELAGOS — Design System
 
-**Status:** Phase 02 shell implementation and component demonstration complete
-**Version:** 0.3.0
+**Status:** Phase 04 shell, lesson and local-learning components implemented; scientific review remains visible
+**Version:** 0.4.0
 
 ## Experience modes
 
@@ -61,6 +61,8 @@ The Phase 02 shell uses a bundled-system-font stack with readable fallbacks rath
 `AppShell`, `SkipLink`, `DepartmentCard`, `LevelRail`, `Breadcrumbs`, `LessonHeader`, `ProgressMeter`, `PrerequisiteGraph`, `BilingualBlock`, `EquationCard`, `ScientificFigure`, `SimulationPanel`, `PlaybackControls`, `SourceList`, `ReviewBadge`, `AssessmentItem`, `Flashcard`, `NoteEditor`, `OfflinePackageCard`, `CareerRelevanceTable`, `EmptyState`, `ErrorState`.
 
 Components must expose semantic states rather than accept arbitrary decoration-only props. A control that is visually present must work or be clearly disabled with an explanation.
+
+Phase 03/04 additions include `LessonHeader`, `BilingualBlock`, `EquationCard`, `ScientificFigure`, `AnimationPlayer`, `AssessmentItem`, `Flashcard`, `StudyTools`, `DashboardMetric`, `OfflinePackageCard`, `PlannerGoal` and `DataSafetyPanel`. All learner-data surfaces are explicitly local; empty states are preferred to invented progress.
 
 ## Typography and scientific notation
 

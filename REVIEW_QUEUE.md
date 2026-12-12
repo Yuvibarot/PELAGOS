@@ -25,4 +25,9 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-016 | Curriculum | Blueprint objectives are planning requirements, not learner-facing prose | Author substantive objectives and bilingual parity checks per lesson batch | Open |
 | RQ-017 | Prerequisites | Foundation concepts currently exist as graph nodes without lesson packages | Define and review concept records before any dependent lesson is published | Open |
 | RQ-018 | Graph | Department dependency edges are explanatory rather than a rigid timetable | Validate against actual lesson prerequisites as content expands; preserve acyclicity | Open |
+| RQ-019 | Phase 03 lessons | Human scientific review of the pressure, buoyancy, sonar, coordinates and underwater-navigation lesson packages | Check equations, units, model assumptions, source passages, scope and safety boundaries; record reviewer and date | Open |
+| RQ-020 | Phase 03 bilingual | Natural Roman-script Hinglish parity has not received a human language review | Compare objectives, numerical values, equations, terminology and explanations in both modes | Open |
+| RQ-021 | Phase 03 accessibility | Lesson visual and animation fallbacks have automated rendering coverage but not a human screen-reader/zoom audit | Review captions, alt text, focus order, reduced motion and 200% zoom | Open |
+| RQ-022 | Phase 04 data | IndexedDB v2 has no historical learner-data migration fixture because the store is new | Exercise v1→v2 and backup-before-import paths with browser-generated fixtures before public release | Open |
+| RQ-023 | Phase 04 offline | Package quota, update prompt and removal behavior need a device-level audit | Measure on the target MacBook Air and verify interrupted downloads do not claim ready | Open |
 

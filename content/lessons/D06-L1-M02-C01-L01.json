@@ -1,0 +1,442 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L1-M02-C01-L01",
+  "title": {
+    "en": "Sonar: Turning Echo Travel Time into Range",
+    "hinglish": "Sonar: Echo Travel Time ko Range mein Badalna"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L1",
+  "moduleId": "D06-L1-M02",
+  "chapterId": "D06-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 34,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "The range estimate depends on distance, time and sound speed in compatible units.",
+        "hinglish": "Range estimate distance, time aur sound speed ko compatible units mein use karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-ALGEBRA-RELATIONSHIPS",
+      "kind": "concept",
+      "reason": {
+        "en": "The echo model is a proportional relationship with a two-way path.",
+        "hinglish": "Echo model two-way path ke saath proportional relationship hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain the difference between active and passive sonar.",
+      "hinglish": "Active aur passive sonar ka difference explain karna."
+    },
+    {
+      "en": "Use R = ct/2 for a simplified echo-ranging estimate and explain the factor of two.",
+      "hinglish": "Simplified echo-ranging estimate ke liye R = ct/2 use karna aur factor two explain karna."
+    },
+    {
+      "en": "Identify how sound speed, target geometry and signal processing limit a first range estimate.",
+      "hinglish": "Identify karna ki sound speed, target geometry aur signal processing first range estimate ko kaise limit karte hain."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Sonar is an acoustic measurement system. An active system sends a pulse and listens for an echo; a passive system listens to sound already present. The first active-sonar model asks a simple question: how far did the pulse travel before returning?",
+      "sections": [
+        {
+          "id": "active-passive",
+          "heading": "Active and passive listening",
+          "paragraphs": [
+            "A transducer can convert electrical energy to acoustic energy and, in a receiving mode, convert returning pressure variations into a signal. Active sonar measures a transmit-to-receive event. Passive sonar does not create the pulse; it analyses sound arriving from a source.",
+            "The two modes answer different questions. Active sonar can estimate range from a timed echo under a model, while passive listening can provide direction or character but does not determine range from one receiver alone."
+          ]
+        },
+        {
+          "id": "range-model",
+          "heading": "The two-way travel-time model",
+          "paragraphs": [
+            "If a pulse travels at speed c for a measured round-trip time t, the total path length is ct. For a single target on a simple straight path, the one-way range is $R = ct/2$. The division by two matters because the pulse travels from the transducer to the target and back.",
+            "For an illustrative sound speed of 1500 m/s and a 0.20 s echo time, the estimate is 150 m. This is a teaching calculation, not a calibrated depth or charting result."
+          ]
+        },
+        {
+          "id": "interpretation",
+          "heading": "Why the first estimate is not the final measurement",
+          "paragraphs": [
+            "Sound speed changes with temperature, salinity and pressure, and the acoustic path may bend rather than remain straight. A target can have a broad or angled surface, multiple reflectors can produce overlapping echoes, and the transducer has beamwidth and detection thresholds.",
+            "Operational sonar systems therefore combine calibration, signal processing, geometry, sound-speed information and quality control. This lesson keeps the model deliberately small so the timing idea stays visible."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Sonar ek acoustic measurement system hai. Active system pulse send karke echo listen karta hai; passive system already present sound ko listen karta hai. First active-sonar model ek simple question poochta hai: pulse return hone se pehle kitna travel hua?",
+      "sections": [
+        {
+          "id": "active-passive",
+          "heading": "Active aur passive listening",
+          "paragraphs": [
+            "Transducer electrical energy ko acoustic energy mein convert kar sakta hai aur receiving mode mein returning pressure variations ko signal mein badal sakta hai. Active sonar transmit-to-receive event measure karta hai. Passive sonar pulse create nahi karta; woh source se aane wali sound analyse karta hai.",
+            "Dono modes different questions answer karte hain. Active sonar model ke under timed echo se range estimate kar sakta hai, jabki passive listening direction ya sound character de sakta hai, lekin ek receiver se alone range nahi de sakta."
+          ]
+        },
+        {
+          "id": "range-model",
+          "heading": "Two-way travel-time model",
+          "paragraphs": [
+            "Agar pulse speed c par measured round-trip time t ke liye travel kare, total path length ct hoga. Single target aur simple straight path ke liye one-way range $R = ct/2$ hota hai. Division by two important hai kyunki pulse transducer se target tak aur wapas travel karta hai.",
+            "Illustrative sound speed 1500 m/s aur 0.20 s echo time par estimate 150 m aata hai. Yeh teaching calculation hai, calibrated depth ya charting result nahi."
+          ]
+        },
+        {
+          "id": "interpretation",
+          "heading": "First estimate final measurement kyun nahi hai",
+          "paragraphs": [
+            "Sound speed temperature, salinity aur pressure ke saath change hota hai, aur acoustic path straight rehne ke bajay bend ho sakta hai. Target broad ya angled surface ho sakta hai, multiple reflectors overlapping echoes de sakte hain, aur transducer ki beamwidth aur detection thresholds hoti hain.",
+            "Operational sonar systems calibration, signal processing, geometry, sound-speed information aur quality control combine karte hain. Yeh lesson model ko deliberately small rakhta hai taaki timing idea clear rahe."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Sonar",
+      "definition": {
+        "en": "Sound Navigation and Ranging: using sound propagation to detect, locate or measure underwater features.",
+        "hinglish": "Sound Navigation and Ranging: sound propagation se underwater features detect, locate ya measure karna."
+      }
+    },
+    {
+      "term": "Transducer",
+      "definition": {
+        "en": "A device that converts energy from one form to another, such as electrical and acoustic energy.",
+        "hinglish": "Aisa device jo electrical aur acoustic energy jaise energy forms ko convert karta hai."
+      }
+    },
+    {
+      "term": "Echo",
+      "definition": {
+        "en": "A received acoustic signal produced when transmitted sound is reflected or scattered back.",
+        "hinglish": "Transmitted sound reflect ya scatter hokar wapas aane par received acoustic signal."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-SONAR-RANGE",
+      "latex": "R = \\frac{ct}{2}",
+      "caption": {
+        "en": "Simplified one-way range from a measured two-way echo time.",
+        "hinglish": "Measured two-way echo time se simplified one-way range."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": { "en": "one-way range", "hinglish": "one-way range" },
+          "unit": "m",
+          "meaning": { "en": "distance from transducer to the reflecting feature", "hinglish": "transducer se reflecting feature tak distance" }
+        },
+        {
+          "symbol": "c",
+          "name": { "en": "sound speed", "hinglish": "sound speed" },
+          "unit": "m/s",
+          "meaning": { "en": "assumed or measured acoustic propagation speed", "hinglish": "assumed ya measured acoustic propagation speed" }
+        },
+        {
+          "symbol": "t",
+          "name": { "en": "round-trip time", "hinglish": "round-trip time" },
+          "unit": "s",
+          "meaning": { "en": "time from transmission to received echo", "hinglish": "transmission se received echo tak ka time" }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-SONAR-150M",
+      "title": {
+        "en": "Range from a 0.20 s echo",
+        "hinglish": "0.20 s echo se range"
+      },
+      "knownValues": [
+        { "en": "c = 1500 m/s (illustrative sound speed)", "hinglish": "c = 1500 m/s (illustrative sound speed)" },
+        { "en": "t = 0.20 s round-trip time", "hinglish": "t = 0.20 s round-trip time" }
+      ],
+      "steps": [
+        { "en": "Use R = ct/2 because the measured time includes the outbound and return paths.", "hinglish": "R = ct/2 use karo kyunki measured time outbound aur return dono paths include karta hai." },
+        { "en": "Substitute: R = (1500 m/s)(0.20 s)/2.", "hinglish": "Substitute karo: R = (1500 m/s)(0.20 s)/2." },
+        { "en": "Cancel seconds and compute: R = 150 m.", "hinglish": "Seconds cancel karke compute karo: R = 150 m." }
+      ],
+      "result": {
+        "en": "The simplified range estimate is 150 m.",
+        "hinglish": "Simplified range estimate 150 m hai."
+      },
+      "interpretation": {
+        "en": "The estimate is only as representative as the assumed sound speed and single-reflector straight-path model.",
+        "hinglish": "Estimate utna hi representative hai jitna assumed sound speed aur single-reflector straight-path model hai."
+      },
+      "significantFigures": {
+        "en": "Two to three significant figures are reasonable for this illustrative input, but this does not imply survey accuracy.",
+        "hinglish": "Illustrative input ke liye two to three significant figures reasonable hain, lekin survey accuracy imply nahi hoti."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "FIG-SONAR-ECHO",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the outbound and return legs visible so the factor of two is not hidden in the formula.",
+        "hinglish": "Outbound aur return legs visible banana taaki formula ka factor two hidden na rahe."
+      },
+      "caption": {
+        "en": "A sonar pulse travels to a reflector and returns to the transducer while the timer advances.",
+        "hinglish": "Sonar pulse reflector tak travel karke transducer par return hota hai aur timer advance karta hai."
+      },
+      "altText": {
+        "en": "A transducer at left sends a pulse to a seafloor target at right; a return path and two-way timer are labelled.",
+        "hinglish": "Left par transducer right ke seafloor target ko pulse bhejta hai; return path aur two-way timer labelled hain."
+      },
+      "staticFallback": {
+        "en": "A two-arrow diagram labels outbound distance R, return distance R and total path 2R = ct.",
+        "hinglish": "Two-arrow diagram outbound distance R, return distance R aur total path 2R = ct label karta hai."
+      },
+      "sourceCredit": "Original PELAGOS SVG visualization; sonar concepts cross-checked with NOAA Ocean Service.",
+      "animationId": "ANIM-SONAR-ECHO"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-SONAR-ECHO",
+      "type": "sonar-echo",
+      "title": {
+        "en": "Watch the echo path",
+        "hinglish": "Echo path dekho"
+      },
+      "mechanism": {
+        "en": "A pulse moves from transducer to target and back; the current frame reports the conceptual elapsed path.",
+        "hinglish": "Pulse transducer se target tak aur wapas move karta hai; current frame conceptual elapsed path report karta hai."
+      },
+      "controls": ["play", "pause", "restart", "step-forward", "step-back", "speed"],
+      "frames": [
+        { "id": "transmit", "label": { "en": "Transmit", "hinglish": "Transmit" }, "detail": { "en": "The transducer emits an active acoustic pulse.", "hinglish": "Transducer active acoustic pulse emit karta hai." }, "value": 0 },
+        { "id": "outbound", "label": { "en": "Outbound leg", "hinglish": "Outbound leg" }, "detail": { "en": "The pulse is travelling toward the reflecting feature.", "hinglish": "Pulse reflecting feature ki taraf travel kar raha hai." }, "value": 50 },
+        { "id": "return", "label": { "en": "Return echo", "hinglish": "Return echo" }, "detail": { "en": "The echo returns; total time represents two path lengths.", "hinglish": "Echo return karta hai; total time do path lengths represent karta hai." }, "value": 100 }
+      ],
+      "reducedMotion": {
+        "en": "Inspect the three step states without continuous movement.",
+        "hinglish": "Continuous movement ke bina three step states inspect karo."
+      },
+      "staticFallback": {
+        "en": "Read the labelled R, R and 2R paths in the diagram.",
+        "hinglish": "Diagram mein labelled R, R aur 2R paths read karo."
+      },
+      "limitations": [
+        { "en": "The model assumes a single straight path and a known representative sound speed.", "hinglish": "Model single straight path aur known representative sound speed assume karta hai." },
+        { "en": "It does not model refraction, beam pattern, scattering, noise, detection thresholds or bottom texture.", "hinglish": "Yeh refraction, beam pattern, scattering, noise, detection thresholds ya bottom texture model nahi karta." }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Echo sounders use travel-time measurements to estimate water depth when sound-speed and geometry corrections are handled appropriately.",
+      "hinglish": "Echo sounders travel-time measurements se water depth estimate karte hain jab sound-speed aur geometry corrections appropriately handle hon."
+    },
+    {
+      "en": "Research sonar supports seafloor mapping, hazard detection and object search, with different systems optimized for different products.",
+      "hinglish": "Research sonar seafloor mapping, hazard detection aur object search support karta hai, aur different systems different products ke liye optimized hote hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Acoustic transducer: transmits or receives sound energy in water.",
+      "hinglish": "Acoustic transducer: water mein sound energy transmit ya receive karta hai."
+    },
+    {
+      "en": "Hydrophone: an underwater receiver used for passive listening or acoustic measurements.",
+      "hinglish": "Hydrophone: underwater receiver jo passive listening ya acoustic measurements ke liye use hota hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sonar is just underwater radar with the same propagation behaviour.",
+        "hinglish": "Sonar bas underwater radar hai aur same propagation behaviour follow karta hai."
+      },
+      "correction": {
+        "en": "Sonar uses sound; underwater sound has its own speed, refraction, noise and biological context, while radio and light behave differently.",
+        "hinglish": "Sonar sound use karta hai; underwater sound ka speed, refraction, noise aur biological context alag hota hai, radio aur light differently behave karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "The echo formula alone produces an accurate map.",
+        "hinglish": "Sirf echo formula accurate map bana deta hai."
+      },
+      "correction": {
+        "en": "Mapping also needs calibration, platform position, beam geometry, sound-speed information, processing and quality control.",
+        "hinglish": "Mapping ke liye calibration, platform position, beam geometry, sound-speed information, processing aur quality control bhi chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A single target produces a clearly identifiable return.",
+      "hinglish": "Single target clearly identifiable return produce karta hai."
+    },
+    {
+      "en": "Sound travels along a straight path at a representative constant speed for the example.",
+      "hinglish": "Example mein sound representative constant speed par straight path se travel karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Temperature, salinity and pressure can change sound speed and bend acoustic paths.",
+      "hinglish": "Temperature, salinity aur pressure sound speed change karke acoustic paths bend kar sakte hain."
+    },
+    {
+      "en": "This lesson is not a charting, navigation, detection or operational sonar procedure.",
+      "hinglish": "Yeh lesson charting, navigation, detection ya operational sonar procedure nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Sonar data analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Travel-time, sound-speed and target-geometry reasoning underpins interpretation of acoustic records.",
+        "hinglish": "Acoustic records interpret karne ke liye travel-time, sound-speed aur target-geometry reasoning foundational hai."
+      }
+    },
+    {
+      "role": "Hydrographic survey engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "The timing idea is a prerequisite for later bathymetry and survey-quality topics.",
+        "hinglish": "Timing idea later bathymetry aur survey-quality topics ka prerequisite hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-SONAR-01",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Why is the simplified range formula divided by two?",
+        "hinglish": "Simplified range formula ko two se divide kyun kiya jaata hai?"
+      },
+      "options": [
+        { "id": "a", "label": { "en": "The measured time includes the outward and return paths.", "hinglish": "Measured time outward aur return paths dono include karta hai." } },
+        { "id": "b", "label": { "en": "Sound speed is always half its value underwater.", "hinglish": "Sound speed underwater hamesha half hoti hai." } },
+        { "id": "c", "label": { "en": "The transducer emits two unrelated pulses.", "hinglish": "Transducer two unrelated pulses emit karta hai." } }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "The total distance is ct = 2R for a single straight-path reflector.",
+        "hinglish": "Single straight-path reflector ke liye total distance ct = 2R hota hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Active sonar timing: REF-NOAA-SONAR-2026."
+    },
+    {
+      "id": "ASSESS-SONAR-02",
+      "type": "numeric",
+      "prompt": {
+        "en": "At c = 1500 m/s and t = 0.10 s, what is the simplified one-way range in metres?",
+        "hinglish": "c = 1500 m/s aur t = 0.10 s par simplified one-way range metres mein kitni hai?"
+      },
+      "answer": 75,
+      "unit": "m",
+      "tolerance": 0.5,
+      "explanation": {
+        "en": "R = ct/2 = 1500 × 0.10 / 2 = 75 m.",
+        "hinglish": "R = ct/2 = 1500 × 0.10 / 2 = 75 m."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Equation structure: EQ-SONAR-RANGE."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Active sonar transmits and receives; passive sonar listens without transmitting its own pulse.",
+      "For a simple single reflector, R = ct/2 because the measured path is two-way.",
+      "Sound speed, refraction, geometry, noise and processing determine how much trust a range estimate deserves."
+    ],
+    "hinglish": [
+      "Active sonar transmit aur receive karta hai; passive sonar apna pulse transmit kiye bina listen karta hai.",
+      "Simple single reflector ke liye R = ct/2 hota hai kyunki measured path two-way hai.",
+      "Sound speed, refraction, geometry, noise aur processing decide karte hain ki range estimate par kitna trust karna chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FLASH-SONAR-01",
+      "front": { "en": "What does sonar stand for?", "hinglish": "Sonar ka full form kya hai?" },
+      "back": { "en": "Sound Navigation and Ranging.", "hinglish": "Sound Navigation and Ranging." },
+      "sourceRequirement": "REF-NOAA-SONAR-2026"
+    },
+    {
+      "id": "FLASH-SONAR-02",
+      "front": { "en": "What is the simple active-sonar range formula?", "hinglish": "Simple active-sonar range formula kya hai?" },
+      "back": { "en": "R = ct/2 for a single straight-path echo.", "hinglish": "Single straight-path echo ke liye R = ct/2." },
+      "sourceRequirement": "EQ-SONAR-RANGE"
+    },
+    {
+      "id": "FLASH-SONAR-03",
+      "front": { "en": "Name one reason a real sonar path may not be straight.", "hinglish": "Ek reason batao jisse real sonar path straight nahi ho sakta." },
+      "back": { "en": "Sound-speed variation with temperature, salinity and pressure can cause refraction.", "hinglish": "Temperature, salinity aur pressure ke saath sound-speed variation refraction cause kar sakta hai." },
+      "sourceRequirement": "REF-NOAA-SOUND-2026"
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-SONAR-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is sonar?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/sonar.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": ["SONAR-DEFINITION", "ACTIVE-PASSIVE-SONAR", "SONAR-USES"],
+      "scopeAndLimitations": {
+        "en": "Official explainer supporting sonar terminology and active/passive distinction; detailed sonar calibration and survey standards require additional sources.",
+        "hinglish": "Official explainer sonar terminology aur active/passive distinction support karta hai; detailed calibration aur survey standards ke liye additional sources chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How far does sound travel in the ocean?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/sound.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": ["SOUND-SPEED-ENVIRONMENT"],
+      "scopeAndLimitations": {
+        "en": "Official explainer for environmental influences on ocean sound; it is not a full propagation model.",
+        "hinglish": "Official explainer ocean sound par environmental influences ke liye hai; yeh full propagation model nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "NOAA terminology and environmental context checked; timing example is a simplified model. Human scientific and bilingual review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M02-C01-L01",
+    "D09-L1-M02-C01-L01",
+    "D04-L1-M01-C01-L01",
+    "D07-L1-M01-C01-L01"
+  ]
+}

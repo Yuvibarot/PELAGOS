@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 01 verification framework and source requirements established; individual lesson claims not yet reviewed
-**Version:** 0.2.0
+**Status:** Phase 04 verification framework active; five reference lessons carry checked candidates but none are scientifically approved
+**Version:** 0.4.0
 **Date:** 2026-12-12
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -64,7 +64,23 @@ Careers, salaries, scholarships, admissions, professional requirements, equipmen
 
 ## Current registry status
 
-No individual scientific claim is marked approved in this foundation phase. The curriculum manifest assigns source-family requirements to every department, module and lesson blueprint. Those requirements are an authoring queue, not a citation or a scientific review.
+No individual scientific claim is marked approved. The five Phase 03 reference lessons record checked source candidates and explicit scope limitations; `needs-verification` remains the learner-facing status until a human scientific and bilingual review is recorded. The curriculum manifest still assigns source-family requirements to every department, module and lesson blueprint. Those requirements are an authoring queue, not a citation or a scientific review.
+
+## Phase 03 checked source records
+
+These records were opened and checked on **2026-12-12** while authoring the first lesson batch. “Checked” means the page was reachable and relevant to the stated introductory claim; it does not mean PELAGOS content has been scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NOAA-PRESSURE-2026` | NOAA Ocean Service | [How does pressure change with ocean depth?](https://oceanservice.noaa.gov/facts/pressure.html) | Qualitative increase of hydrostatic pressure with depth | Checked; human review queued |
+| `REF-NOAA-BUOYANCY-2026` | NOAA Ocean Service | [Build a boat](https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat) | Displacement, buoyant force and Archimedes principle | Checked; human review queued |
+| `REF-NOAA-SONAR-2026` | NOAA Ocean Service | [What is sonar?](https://oceanservice.noaa.gov/facts/sonar.html) | Sonar definition and active/passive distinction | Checked; human review queued |
+| `REF-NOAA-SOUND-2026` | NOAA Ocean Service | [How far does sound travel in the ocean?](https://oceanservice.noaa.gov/facts/sound.html) | Environmental influences on underwater sound speed | Checked; human review queued |
+| `REF-NOAA-COORDINATES-2026` | NOAA National Ocean Service | [What are latitude and longitude?](https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts02_information_2b.html) | Latitude, longitude, equator and prime meridian | Checked; human review queued |
+| `REF-NOAA-UNDERWATER-NAV-2026` | NOAA Ocean Exploration | [Positioning for Science](https://oceanexplorer.noaa.gov/expedition-feature/19microbial-stowaways-logs-july1-2/) | Submerged positioning context and USBL | Checked; human review queued |
+| `REF-WHOI-NAV-2026` | WHOI National Deep Submergence Facility | [AUV Sentry](https://ndsf.whoi.edu/sentry/) | Example of DVL, INS and acoustic navigation aid families on one research AUV | Checked; vehicle-specific scope only |
+
+The lesson JSON records in `content/lessons/` carry these source IDs, access dates, claim IDs and limitations. A checked web page is not a reviewer identity, a peer-review decision or permission to generalize a vehicle-specific specification.
 
 ## Phase 01 source decisions
 

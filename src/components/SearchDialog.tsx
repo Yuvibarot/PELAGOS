@@ -1,21 +1,24 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { searchPelagos, type SearchRecord } from '../lib/search';
+import { searchPelagos, searchPelagosWithLessons, type SearchRecord } from '../lib/search';
 import { Icon } from './Icon';
 
 export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const [query, setQuery] = useState('');
   const inputRef = useRef<HTMLInputElement>(null);
-  const results = searchPelagos(query);
+  const [results, setResults] = useState<SearchRecord[]>(() => searchPelagos(''));
 
   useEffect(() => {
     if (!open) return undefined;
     setQuery('');
+    void searchPelagosWithLessons('').then(setResults).catch(() => setResults(searchPelagos('')));
     window.setTimeout(() => inputRef.current?.focus(), 20);
     const handleKeyDown = (event: KeyboardEvent) => { if (event.key === 'Escape') onClose(); };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [open, onClose]);
+
+  useEffect(() => { let active = true; void searchPelagosWithLessons(query).then((next) => { if (active) setResults(next); }).catch(() => undefined); return () => { active = false; }; }, [query]);
 
   if (!open) return null;
   return <div className="search-overlay" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>

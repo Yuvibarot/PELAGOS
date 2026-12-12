@@ -1,0 +1,462 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L1-M02-C01-L01",
+  "title": {
+    "en": "Ocean Pressure: A Column of Water Above You",
+    "hinglish": "Ocean Pressure: Tumhare Upar Paani ka Column"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L1",
+  "moduleId": "D01-L1-M02",
+  "chapterId": "D01-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 30,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "Pressure calculations require consistent SI units and a clear distinction between force and area.",
+        "hinglish": "Pressure calculate karne ke liye SI units consistent rakhni hain aur force aur area ko alag samajhna hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-ALGEBRA-RELATIONSHIPS",
+      "kind": "concept",
+      "reason": {
+        "en": "The hydrostatic model is a proportional relationship between depth, density, gravity and pressure.",
+        "hinglish": "Hydrostatic model depth, density, gravity aur pressure ke beech proportional relationship hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain why hydrostatic pressure increases with depth.",
+      "hinglish": "Samjhaana ki hydrostatic pressure depth ke saath kyun badhta hai."
+    },
+    {
+      "en": "Use p = p₀ + ρgh with SI units and identify the assumptions behind the model.",
+      "hinglish": "p = p₀ + ρgh ko SI units ke saath use karna aur model ki assumptions identify karna."
+    },
+    {
+      "en": "Interpret a pressure estimate without confusing absolute pressure, gauge pressure or structural safety.",
+      "hinglish": "Pressure estimate ko samajhna bina absolute pressure, gauge pressure aur structural safety ko mix kiye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Imagine a narrow vertical column of seawater above a sensor. As the sensor moves deeper, the column becomes taller and its weight is supported over the sensor area. That added load is the intuition behind hydrostatic pressure.",
+      "sections": [
+        {
+          "id": "pressure-force-area",
+          "heading": "Pressure is force distributed over area",
+          "paragraphs": [
+            "Pressure describes how much normal force acts on each unit of area. In a fluid at rest, pressure acts in all directions, not only downward. The downward weight of water creates a gradient: lower points support the water above and therefore have higher pressure.",
+            "At the sea surface, the surrounding atmosphere contributes a reference pressure p₀. The water contribution is called gauge pressure in this simple model. The total, or absolute, pressure is the atmospheric reference plus the hydrostatic increase."
+          ],
+          "bullets": [
+            "Pressure unit: pascal (Pa), equal to newton per square metre (N/m²).",
+            "Depth h is measured vertically below the chosen reference surface, in metres.",
+            "Density ρ is mass per volume, in kilograms per cubic metre (kg/m³)."
+          ]
+        },
+        {
+          "id": "model",
+          "heading": "The hydrostatic model",
+          "paragraphs": [
+            "For a fluid with approximately constant density and gravitational acceleration, the model is $p = p_0 + \\rho g h$. The pressure increase alone is $\\Delta p = \\rho g h$. The deeper the point, the larger h and therefore the larger the pressure contribution from the water column.",
+            "Real seawater changes density with temperature, salinity and pressure. At introductory level, treating ρ as constant lets us see the dominant relationship without pretending that the ocean is uniform."
+          ],
+          "bullets": [
+            "This is a static model: it does not describe waves, currents or a rapidly moving vehicle.",
+            "A sensor reports pressure using a calibration and a chosen reference; always check whether the reading is gauge or absolute.",
+            "Pressure is not itself a prediction that a hull, seal or human body is safe."
+          ]
+        },
+        {
+          "id": "meaning",
+          "heading": "What the estimate can and cannot tell you",
+          "paragraphs": [
+            "A pressure estimate is useful for interpreting CTD profiles, selecting sensor ranges and understanding why deep-ocean instruments need pressure-rated housings. It is not a substitute for material testing, engineering analysis or a certified operational limit.",
+            "For a vertical change of 10 metres, the increase is approximately ρg times 10. The exact value depends on the water properties and the local reference, so a rounded estimate should be labelled as an estimate."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ek narrow vertical seawater column imagine karo jo sensor ke upar hai. Sensor jitna deep jaata hai, column utna tall hota hai aur uska weight sensor area par support hota hai. Isi added load se hydrostatic pressure ka basic intuition milta hai.",
+      "sections": [
+        {
+          "id": "pressure-force-area",
+          "heading": "Pressure ka matlab force per area hai",
+          "paragraphs": [
+            "Pressure batata hai ki har unit area par kitna normal force act kar raha hai. Rest mein fluid pressure sirf neeche nahi, har direction mein act karta hai. Water ka downward weight ek gradient banata hai: lower points upar ke water ko support karte hain, isliye wahan pressure zyada hota hai.",
+            "Sea surface par surrounding atmosphere ek reference pressure p₀ deta hai. Is simple model mein water ka contribution gauge pressure kehlaata hai. Total, yaani absolute, pressure atmospheric reference aur hydrostatic increase ka sum hota hai."
+          ],
+          "bullets": [
+            "Pressure ki SI unit pascal (Pa) hai, jo newton per square metre (N/m²) ke equal hai.",
+            "Depth h chosen reference surface se vertically neeche metres mein measure hoti hai.",
+            "Density ρ mass per volume hai, jiska unit kilogram per cubic metre (kg/m³) hai."
+          ]
+        },
+        {
+          "id": "model",
+          "heading": "Hydrostatic model",
+          "paragraphs": [
+            "Agar fluid ki density aur gravitational acceleration approximately constant hon, model $p = p_0 + \\rho g h$ hota hai. Sirf water ki wajah se pressure increase $\\Delta p = \\rho g h$ hai. Point jitna deep hoga, h utna bada hoga aur water-column contribution bhi utna badhega.",
+            "Actual seawater ki density temperature, salinity aur pressure ke saath change hoti hai. Introductory level par ρ ko constant maan kar dominant relationship samajhte hain, lekin ocean ko perfectly uniform claim nahi karte."
+          ],
+          "bullets": [
+            "Yeh static model hai: waves, currents ya rapidly moving vehicle ko describe nahi karta.",
+            "Sensor pressure calibration aur reference par depend karta hai; reading gauge hai ya absolute, pehle check karo.",
+            "Pressure estimate se yeh decide nahi hota ki hull, seal ya human body automatically safe hai."
+          ]
+        },
+        {
+          "id": "meaning",
+          "heading": "Estimate kya bata sakta hai aur kya nahi",
+          "paragraphs": [
+            "Pressure estimate CTD profiles samajhne, sensor range choose karne aur pressure-rated instrument housings ki need dekhne mein useful hai. Yeh material testing, engineering analysis ya certified operational limit ka substitute nahi hai.",
+            "10 metres vertical change ke liye increase roughly ρg times 10 hoga. Exact value water properties aur local reference par depend karti hai, isliye rounded number ko estimate ke roop mein label karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Hydrostatic pressure",
+      "definition": {
+        "en": "Pressure in a fluid at rest caused by the weight of the fluid and any reference pressure.",
+        "hinglish": "Rest mein fluid ka pressure jo fluid ke weight aur reference pressure se aata hai."
+      }
+    },
+    {
+      "term": "Gauge pressure",
+      "definition": {
+        "en": "Pressure measured relative to a chosen reference, commonly the surrounding atmosphere.",
+        "hinglish": "Chosen reference ke comparison mein measured pressure, commonly surrounding atmosphere ke relative."
+      }
+    },
+    {
+      "term": "Absolute pressure",
+      "definition": {
+        "en": "Pressure measured relative to an ideal vacuum; it includes the reference atmospheric contribution.",
+        "hinglish": "Ideal vacuum ke relative pressure; ismein atmospheric reference contribution include hota hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-PRESSURE-HYDROSTATIC",
+      "latex": "p = p_0 + \\rho g h",
+      "caption": {
+        "en": "Simplified hydrostatic pressure model for a fluid whose density is treated as constant.",
+        "hinglish": "Simplified hydrostatic pressure model jahan fluid density ko constant treat kiya gaya hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": { "en": "absolute pressure", "hinglish": "absolute pressure" },
+          "unit": "Pa",
+          "meaning": { "en": "pressure at depth h", "hinglish": "depth h par pressure" }
+        },
+        {
+          "symbol": "p₀",
+          "name": { "en": "reference pressure", "hinglish": "reference pressure" },
+          "unit": "Pa",
+          "meaning": { "en": "pressure at the reference surface", "hinglish": "reference surface par pressure" }
+        },
+        {
+          "symbol": "ρ",
+          "name": { "en": "fluid density", "hinglish": "fluid density" },
+          "unit": "kg/m³",
+          "meaning": { "en": "mass per unit volume", "hinglish": "per unit volume mass" }
+        },
+        {
+          "symbol": "g",
+          "name": { "en": "gravitational acceleration", "hinglish": "gravitational acceleration" },
+          "unit": "m/s²",
+          "meaning": { "en": "local gravitational acceleration used in the estimate", "hinglish": "estimate mein use ki gayi local gravitational acceleration" }
+        },
+        {
+          "symbol": "h",
+          "name": { "en": "vertical depth", "hinglish": "vertical depth" },
+          "unit": "m",
+          "meaning": { "en": "distance below the reference surface", "hinglish": "reference surface se neeche distance" }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-PRESSURE-100M",
+      "title": {
+        "en": "Estimate the pressure increase at 100 m",
+        "hinglish": "100 m par pressure increase estimate karo"
+      },
+      "knownValues": [
+        { "en": "ρ = 1025 kg/m³ (illustrative seawater value)", "hinglish": "ρ = 1025 kg/m³ (illustrative seawater value)" },
+        { "en": "g = 9.81 m/s²", "hinglish": "g = 9.81 m/s²" },
+        { "en": "h = 100 m", "hinglish": "h = 100 m" },
+        { "en": "We calculate Δp, not absolute pressure p.", "hinglish": "Hum Δp calculate kar rahe hain, absolute pressure p nahi." }
+      ],
+      "steps": [
+        { "en": "Use Δp = ρgh because the atmospheric reference is not part of the requested increase.", "hinglish": "Δp = ρgh use karo kyunki requested increase mein atmospheric reference include nahi hai." },
+        { "en": "Substitute: Δp = (1025 kg/m³)(9.81 m/s²)(100 m) = 1,005,525 Pa.", "hinglish": "Substitute karo: Δp = (1025 kg/m³)(9.81 m/s²)(100 m) = 1,005,525 Pa." },
+        { "en": "Convert: 1,005,525 Pa ≈ 1.01 MPa.", "hinglish": "Convert karo: 1,005,525 Pa ≈ 1.01 MPa." }
+      ],
+      "result": {
+        "en": "The estimated water-column pressure increase is 1.01 MPa, or about 10.1 bar.",
+        "hinglish": "Estimated water-column pressure increase 1.01 MPa, yaani roughly 10.1 bar hai."
+      },
+      "interpretation": {
+        "en": "The three significant figures reflect the supplied values, but the rounded seawater density and constant-density model limit the physical precision.",
+        "hinglish": "Teen significant figures supplied values ko follow karte hain, lekin rounded seawater density aur constant-density model physical precision ko limit karte hain."
+      },
+      "significantFigures": {
+        "en": "Report 1.01 MPa rather than many extra digits because the inputs are illustrative and the model is simplified.",
+        "hinglish": "Bahut extra digits ke bajay 1.01 MPa report karo, kyunki inputs illustrative hain aur model simplified hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "FIG-PRESSURE-COLUMN",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Show that increasing the vertical water column increases the pressure contribution.",
+        "hinglish": "Dikhaana ki vertical water column badhne par pressure contribution badhta hai."
+      },
+      "caption": {
+        "en": "A sensor descends through a water column while the model reports the added pressure.",
+        "hinglish": "Sensor water column mein descend karta hai aur model added pressure report karta hai."
+      },
+      "altText": {
+        "en": "Annotated vertical ocean column with a sensor, surface reference and increasing pressure labels at deeper frames.",
+        "hinglish": "Annotated vertical ocean column jisme sensor, surface reference aur deeper frames par increasing pressure labels hain."
+      },
+      "staticFallback": {
+        "en": "At 0 m, 50 m and 100 m, the same equation shows a larger Δp as h increases.",
+        "hinglish": "0 m, 50 m aur 100 m par same equation dikhati hai ki h badhne par Δp bada hota hai."
+      },
+      "sourceCredit": "Original PELAGOS SVG visualization; equation scope informed by NOAA Ocean Service pressure explainer.",
+      "animationId": "ANIM-PRESSURE-COLUMN"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-PRESSURE-COLUMN",
+      "type": "pressure-column",
+      "title": {
+        "en": "Descend through the pressure column",
+        "hinglish": "Pressure column mein descend karo"
+      },
+      "mechanism": {
+        "en": "The frame changes depth and recomputes the simplified water-column pressure increase.",
+        "hinglish": "Frame depth change karta hai aur simplified water-column pressure increase ko recompute karta hai."
+      },
+      "controls": ["play", "pause", "restart", "step-forward", "step-back", "speed"],
+      "frames": [
+        { "id": "surface", "label": { "en": "Surface", "hinglish": "Surface" }, "detail": { "en": "h = 0 m; water contribution is approximately zero.", "hinglish": "h = 0 m; water contribution approximately zero hai." }, "value": 0 },
+        { "id": "mid", "label": { "en": "Mid-water", "hinglish": "Mid-water" }, "detail": { "en": "h = 50 m; the water column adds pressure.", "hinglish": "h = 50 m; water column pressure add karta hai." }, "value": 50 },
+        { "id": "deep", "label": { "en": "Deep frame", "hinglish": "Deep frame" }, "detail": { "en": "h = 100 m; the model gives a larger pressure increase.", "hinglish": "h = 100 m; model larger pressure increase deta hai." }, "value": 100 }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls; no automatic movement is required.",
+        "hinglish": "Step controls use karo; automatic movement ki zaroorat nahi hai."
+      },
+      "staticFallback": {
+        "en": "Compare the three labelled depth states and their equation values.",
+        "hinglish": "Teen labelled depth states aur unki equation values compare karo."
+      },
+      "limitations": [
+        { "en": "Density is treated as constant; real seawater varies with temperature, salinity and pressure.", "hinglish": "Density constant treat ki gayi hai; real seawater temperature, salinity aur pressure ke saath vary karta hai." },
+        { "en": "This is an educational estimate, not a hull, seal or human-safety calculator.", "hinglish": "Yeh educational estimate hai, hull, seal ya human-safety calculator nahi." }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "CTD instruments use pressure-related measurements to estimate depth while recording conductivity and temperature profiles.",
+      "hinglish": "CTD instruments pressure-related measurements se depth estimate karte hain aur conductivity-temperature profiles record karte hain."
+    },
+    {
+      "en": "Deep-ocean sensor packages need pressure-rated housings and calibration plans appropriate to their deployment depth.",
+      "hinglish": "Deep-ocean sensor packages ko deployment depth ke hisaab se pressure-rated housings aur calibration plans chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Pressure transducer: converts pressure into a measurable electrical signal after calibration.",
+      "hinglish": "Pressure transducer: calibration ke baad pressure ko measurable electrical signal mein convert karta hai."
+    },
+    {
+      "en": "CTD rosette: carries sensors through a water column to sample ocean properties.",
+      "hinglish": "CTD rosette: water column mein sensors carry karke ocean properties sample karti hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Pressure in water acts only downward.",
+        "hinglish": "Water mein pressure sirf downward act karta hai."
+      },
+      "correction": {
+        "en": "Fluid pressure at rest acts in all directions; the depth gradient is what creates the net effects we calculate.",
+        "hinglish": "Resting fluid pressure har direction mein act karta hai; depth gradient net effects create karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "The formula gives the exact pressure for every ocean location.",
+        "hinglish": "Formula har ocean location ka exact pressure deta hai."
+      },
+      "correction": {
+        "en": "It is a constant-density teaching model; real profiles require measured or modelled water properties and a reference.",
+        "hinglish": "Yeh constant-density teaching model hai; real profiles ke liye measured ya modelled water properties aur reference chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The fluid is approximately at rest and density is treated as constant over the depth interval.",
+      "hinglish": "Fluid approximately rest mein hai aur depth interval par density ko constant treat kiya gaya hai."
+    },
+    {
+      "en": "Local gravitational acceleration is represented by 9.81 m/s² for the worked example.",
+      "hinglish": "Worked example mein local gravitational acceleration ko 9.81 m/s² represent kiya gaya hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Waves, currents, compressibility, density stratification and instrument calibration are outside this first model.",
+      "hinglish": "Waves, currents, compressibility, density stratification aur instrument calibration is first model ke scope se bahar hain."
+    },
+    {
+      "en": "No pressure number here establishes an operational limit for a vehicle, pressure vessel or diver.",
+      "hinglish": "Yahan koi pressure number vehicle, pressure vessel ya diver ki operational limit establish nahi karta."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic instrument technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Depth and pressure reasoning supports sensor selection, calibration and data-quality checks.",
+        "hinglish": "Depth aur pressure reasoning sensor selection, calibration aur data-quality checks mein help karti hai."
+      }
+    },
+    {
+      "role": "Subsea systems engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "The concept is a prerequisite for later discussions of rated housings and subsea equipment limits.",
+        "hinglish": "Yeh rated housings aur subsea equipment limits ke future discussions ka prerequisite hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-PRESSURE-01",
+      "type": "single-choice",
+      "prompt": {
+        "en": "In the constant-density model, what happens to water-column pressure increase when depth doubles?",
+        "hinglish": "Constant-density model mein depth double hone par water-column pressure increase ka kya hota hai?"
+      },
+      "options": [
+        { "id": "a", "label": { "en": "It approximately doubles.", "hinglish": "Woh approximately double hota hai." } },
+        { "id": "b", "label": { "en": "It becomes zero.", "hinglish": "Woh zero ho jaata hai." } },
+        { "id": "c", "label": { "en": "It is independent of depth.", "hinglish": "Woh depth se independent hota hai." } }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "With ρ and g fixed, Δp = ρgh is proportional to h.",
+        "hinglish": "ρ aur g fixed hone par Δp = ρgh, h ke proportional hota hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Claim pressure rises with depth: REF-NOAA-PRESSURE-2026."
+    },
+    {
+      "id": "ASSESS-PRESSURE-02",
+      "type": "numeric",
+      "prompt": {
+        "en": "Using ρ = 1000 kg/m³, g = 10 m/s² and h = 2 m, enter the water-column pressure increase in pascals.",
+        "hinglish": "ρ = 1000 kg/m³, g = 10 m/s² aur h = 2 m use karke water-column pressure increase pascals mein enter karo."
+      },
+      "answer": 20000,
+      "unit": "Pa",
+      "tolerance": 1,
+      "explanation": {
+        "en": "Δp = ρgh = 1000 × 10 × 2 = 20,000 Pa.",
+        "hinglish": "Δp = ρgh = 1000 × 10 × 2 = 20,000 Pa."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Equation structure: EQ-PRESSURE-HYDROSTATIC."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Hydrostatic pressure increases with vertical depth because the supported fluid column becomes larger.",
+      "The simplified model is p = p₀ + ρgh; Δp = ρgh is the water-only increase.",
+      "Use SI units and label estimates, references, assumptions and safety boundaries."
+    ],
+    "hinglish": [
+      "Hydrostatic pressure vertical depth ke saath badhta hai kyunki supported fluid column bada hota hai.",
+      "Simplified model p = p₀ + ρgh hai; Δp = ρgh sirf water ka increase hai.",
+      "SI units use karo aur estimates, references, assumptions aur safety boundaries label karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FLASH-PRESSURE-01",
+      "front": { "en": "What does hydrostatic pressure describe?", "hinglish": "Hydrostatic pressure kya describe karta hai?" },
+      "back": { "en": "Pressure in a fluid at rest arising from the fluid weight and a reference pressure.", "hinglish": "Resting fluid ka pressure jo fluid weight aur reference pressure se arise hota hai." },
+      "sourceRequirement": "REF-NOAA-PRESSURE-2026"
+    },
+    {
+      "id": "FLASH-PRESSURE-02",
+      "front": { "en": "What is the water-only pressure increase in the simple model?", "hinglish": "Simple model mein water-only pressure increase kya hai?" },
+      "back": { "en": "Δp = ρgh, with density, gravity and vertical depth in consistent units.", "hinglish": "Δp = ρgh, jahan density, gravity aur vertical depth consistent units mein hon." },
+      "sourceRequirement": "EQ-PRESSURE-HYDROSTATIC"
+    },
+    {
+      "id": "FLASH-PRESSURE-03",
+      "front": { "en": "Why is this not a structural safety calculator?", "hinglish": "Yeh structural safety calculator kyun nahi hai?" },
+      "back": { "en": "It omits material, geometry, defects, dynamics, certification and real water-property variation.", "hinglish": "Ismein material, geometry, defects, dynamics, certification aur real water-property variation included nahi hain." },
+      "sourceRequirement": "MODEL-LIMIT-PRESSURE-01"
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-PRESSURE-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How does pressure change with ocean depth?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/pressure.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": ["PRESSURE-INCREASES-WITH-DEPTH", "HYDROSTATIC-PRESSURE"],
+      "scopeAndLimitations": {
+        "en": "Official educational explainer supporting the qualitative depth relationship; it is not a complete equation-of-state or engineering design standard.",
+        "hinglish": "Official educational explainer qualitative depth relationship support karta hai; yeh complete equation-of-state ya engineering design standard nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "Source page checked and calculation independently reproduced. Human scientific and bilingual review is still required before publication."
+  },
+  "relatedLessonIds": [
+    "D09-L1-M02-C01-L01",
+    "D06-L1-M02-C01-L01",
+    "D04-L1-M01-C01-L01",
+    "D07-L1-M01-C01-L01"
+  ]
+}

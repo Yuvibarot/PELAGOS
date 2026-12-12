@@ -1,0 +1,184 @@
+export type ReviewStatus =
+  | 'planned'
+  | 'draft'
+  | 'needs-verification'
+  | 'scientifically-reviewed'
+  | 'published'
+  | 'retired';
+
+export type LanguageMode = 'english' | 'hinglish' | 'bilingual';
+
+export interface LocalizedText {
+  en: string;
+  hinglish: string;
+}
+
+export interface LessonSection {
+  id: string;
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
+export interface LessonBody {
+  introduction: string;
+  sections: LessonSection[];
+}
+
+export interface Prerequisite {
+  id: string;
+  kind: 'concept' | 'lesson' | 'module' | 'skill';
+  reason: LocalizedText;
+}
+
+export interface EquationVariable {
+  symbol: string;
+  name: LocalizedText;
+  unit: string;
+  meaning: LocalizedText;
+}
+
+export interface EquationRecord {
+  id: string;
+  latex: string;
+  caption: LocalizedText;
+  modelType: 'simplified' | 'standard' | 'empirical' | 'hypothesis';
+  variables: EquationVariable[];
+}
+
+export interface WorkedExample {
+  id: string;
+  title: LocalizedText;
+  knownValues: LocalizedText[];
+  steps: LocalizedText[];
+  result: LocalizedText;
+  interpretation: LocalizedText;
+  significantFigures: LocalizedText;
+}
+
+export type MediaKind = 'annotated-diagram' | 'interactive-animation' | 'static-figure' | 'chart' | 'map';
+
+export interface MediaRecord {
+  id: string;
+  kind: MediaKind;
+  purpose: LocalizedText;
+  caption: LocalizedText;
+  altText: LocalizedText;
+  staticFallback: LocalizedText;
+  sourceCredit: string;
+  animationId?: string;
+}
+
+export interface AnimationFrame {
+  id: string;
+  label: LocalizedText;
+  detail: LocalizedText;
+  value?: number;
+}
+
+export interface AnimationRecord {
+  id: string;
+  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion';
+  title: LocalizedText;
+  mechanism: LocalizedText;
+  controls: Array<'play' | 'pause' | 'restart' | 'step-forward' | 'step-back' | 'speed'>;
+  frames: AnimationFrame[];
+  reducedMotion: LocalizedText;
+  staticFallback: LocalizedText;
+  limitations: LocalizedText[];
+}
+
+export interface CareerRelevance {
+  role: string;
+  classification: 'Essential' | 'Recommended' | 'Optional' | 'Specialist-only';
+  reason: LocalizedText;
+}
+
+export interface AssessmentOption {
+  id: string;
+  label: LocalizedText;
+}
+
+export interface AssessmentItem {
+  id: string;
+  type: 'single-choice' | 'true-false' | 'numeric' | 'scenario';
+  prompt: LocalizedText;
+  options?: AssessmentOption[];
+  answer: string | number;
+  unit?: string;
+  tolerance?: number;
+  explanation: LocalizedText;
+  difficulty: 'introductory' | 'intermediate' | 'advanced' | 'research';
+  gradingMode: 'automatic' | 'self-assessed' | 'reviewer-assessed';
+  sourceRequirement: string;
+}
+
+export interface FlashcardRecord {
+  id: string;
+  front: LocalizedText;
+  back: LocalizedText;
+  sourceRequirement: string;
+}
+
+export interface ReferenceRecord {
+  id: string;
+  authority: string;
+  title: string;
+  urlOrDoi: string;
+  sourceType: 'standard' | 'official-data' | 'technical-doc' | 'peer-reviewed' | 'educational';
+  publicationOrVersionDate?: string;
+  accessedDate: string;
+  supportsClaimIds: string[];
+  scopeAndLimitations: LocalizedText;
+  reviewStatus: 'candidate' | 'checked' | 'approved' | 'superseded';
+}
+
+export interface LessonReview {
+  status: ReviewStatus;
+  lastReviewedDate: string;
+  reviewer: string;
+  notes: string;
+}
+
+export interface LessonRecord {
+  contentType: 'lesson';
+  id: string;
+  title: LocalizedText;
+  departmentId: string;
+  levelId: string;
+  moduleId: string;
+  chapterId: string;
+  status: ReviewStatus;
+  difficulty: 'introductory' | 'intermediate' | 'advanced' | 'research';
+  estimatedMinutes: number;
+  prerequisites: Prerequisite[];
+  objectives: LocalizedText[];
+  language: {
+    en: LessonBody;
+    hinglish: LessonBody;
+  };
+  terminology: Array<{ term: string; definition: LocalizedText }>;
+  equations: EquationRecord[];
+  examples: WorkedExample[];
+  media: MediaRecord[];
+  animations: AnimationRecord[];
+  applications: LocalizedText[];
+  equipment: LocalizedText[];
+  misconceptions: Array<{ misconception: LocalizedText; correction: LocalizedText }>;
+  assumptions: LocalizedText[];
+  limitations: LocalizedText[];
+  careerRelevance: CareerRelevance[];
+  assessments: AssessmentItem[];
+  revisionSummary: { en: string[]; hinglish: string[] };
+  flashcards: FlashcardRecord[];
+  references: ReferenceRecord[];
+  review: LessonReview;
+  relatedLessonIds: string[];
+}
+
+export interface ContentValidationError {
+  file: string;
+  id?: string;
+  message: string;
+  path?: string;
+}

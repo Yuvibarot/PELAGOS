@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** Phase 02 visual identity and application shell complete; Phase 03 queued
+**Status:** Phase 04 personal learning dashboard and offline infrastructure complete; Phase 05 queued
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -32,20 +32,23 @@
 
 ## Phase 03 — executable content foundation and first authored batch
 
-- [ ] Implement content/schema fixture validation in the runtime toolchain.
-- [ ] Implement versioned IndexedDB repositories, migration fixtures and export/import.
-- [ ] Author one complete D01 L1 lesson from a reviewed inventory record.
-- [ ] Add English, Hinglish and bilingual lesson reading modes.
-- [ ] Implement the lesson’s meaningful scientific visual/simulation with equations, units, assumptions, controls and static fallback.
-- [ ] Add one objective assessment and one flashcard set with answer explanations.
+- [x] Implement content/schema fixture validation in the runtime toolchain.
+- [x] Author five complete reference lessons: pressure, buoyancy, sonar, coordinates and underwater navigation.
+- [x] Add English, Hinglish and bilingual lesson reading modes.
+- [x] Implement KaTeX equations, worked examples, terminology, visuals, animations, applications, misconceptions, careers, assessments, summaries, flashcards and references.
+- [x] Implement lesson hierarchy routes, reading progress, table of contents, previous/next navigation and related topics.
+- [x] Add accessible animation playback with play, pause, restart, step and speed controls plus reduced-motion text/static fallback.
 
-## Phase 04 — core learning loop
+## Phase 04 — personal learning dashboard and offline infrastructure
 
-- [ ] Dashboard based only on real activity.
-- [ ] Curriculum explorer and prerequisite graph.
-- [ ] Progress, sessions, notes, bookmarks, resume state and goals.
-- [ ] Quiz engine, examination history and flashcard scheduling.
-- [ ] Explicit offline content-package management.
+- [x] Dashboard based only on real activity and truthful empty states.
+- [x] Preserve progress, sessions, notes, bookmarks, quiz checks, flashcard reviews and goals in native IndexedDB.
+- [x] Add versioned schema migration path, internal recovery points, JSON export/import and restore validation.
+- [x] Add prerequisite-aware recommendations and a local study planner.
+- [x] Add installable metadata, versioned service-worker caches and offline fallback behavior.
+- [x] Add explicit department package estimates, download status and removal controls for authored content.
+- [x] Bundle KaTeX assets and original visual assets locally; no CDN or external API is required.
+- [x] Test a cached reference lesson with the network disabled.
 
 ## Phase 05 — ocean core authoring
 

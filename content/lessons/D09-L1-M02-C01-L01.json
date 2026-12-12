@@ -1,0 +1,435 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L1-M02-C01-L01",
+  "title": {
+    "en": "Buoyancy: Balancing Weight and Displaced Water",
+    "hinglish": "Buoyancy: Weight aur Displaced Water ka Balance"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L1",
+  "moduleId": "D09-L1-M02",
+  "chapterId": "D09-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 32,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "Force, mass, volume and density must be kept distinct and expressed with compatible units.",
+        "hinglish": "Force, mass, volume aur density ko alag rakhna hai aur compatible units mein express karna hai."
+      }
+    },
+    {
+      "id": "D01-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Pressure increasing with depth explains why the lower surface of an immersed object experiences a larger upward pressure contribution.",
+        "hinglish": "Depth ke saath pressure increase samajhne se clear hota hai ki immersed object ki lower surface par upward pressure contribution zyada kyun hota hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Describe buoyancy as a net upward force caused by a pressure difference in a fluid.",
+      "hinglish": "Buoyancy ko fluid pressure difference se aane wale net upward force ke roop mein describe karna."
+    },
+    {
+      "en": "Apply F_B = ρ_f g V_displaced and compare it with weight using SI units.",
+      "hinglish": "F_B = ρ_f g V_displaced apply karna aur usko weight se SI units mein compare karna."
+    },
+    {
+      "en": "Distinguish floating equilibrium from a complete vehicle stability or safety analysis.",
+      "hinglish": "Floating equilibrium ko complete vehicle stability ya safety analysis se alag samajhna."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A floating body is not held up by a mysterious upward pull. Water pressure is slightly larger on lower surfaces than on upper surfaces, so the pressure forces do not cancel. Their resultant is buoyancy.",
+      "sections": [
+        {
+          "id": "pressure-origin",
+          "heading": "Where the upward force comes from",
+          "paragraphs": [
+            "An object placed in water displaces some water. Because pressure increases with depth, the water pressure acting on the lower parts can exceed the pressure acting on the upper parts. Adding all pressure forces gives a net upward force.",
+            "Archimedes' principle states that the buoyant force equals the weight of the displaced fluid. The object floats at rest when buoyant force and weight balance, though stability also depends on how the forces act and how the object responds to a small tilt."
+          ]
+        },
+        {
+          "id": "density-and-volume",
+          "heading": "Density and displaced volume",
+          "paragraphs": [
+            "The model $F_B = \\rho_f g V_{displaced}$ contains fluid density, gravitational acceleration and displaced volume. A hollow hull can float because its external volume displaces enough water even when the material itself is denser than water.",
+            "For a fully submerged object, the displaced volume is approximately the object's external volume. For a floating object, only the submerged part contributes to displacement. Adding mass makes the body sink farther until the larger displaced volume restores balance, unless the body reaches the surface limit."
+          ]
+        },
+        {
+          "id": "engineering-boundary",
+          "heading": "Why buoyancy is not the whole design",
+          "paragraphs": [
+            "A vehicle can have enough average buoyancy and still be unstable, difficult to control or unsuitable for its mission. Engineers also consider centre of mass, centre of buoyancy, trim, free-surface effects, drag, structural loads and changes in density.",
+            "This lesson uses a static idealization. It is useful for first reasoning about floats, submersibles and instrument packages, but it does not approve a design or provide an operating procedure."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Floating body ko koi mysterious upward pull hold nahi karta. Lower surfaces par water pressure upper surfaces se thoda zyada hota hai, isliye pressure forces cancel nahi hote. Unka resultant buoyancy hota hai.",
+      "sections": [
+        {
+          "id": "pressure-origin",
+          "heading": "Upward force kahan se aata hai",
+          "paragraphs": [
+            "Object ko water mein rakhne par woh kuch water displace karta hai. Kyunki depth ke saath pressure badhta hai, lower parts par water pressure upper parts se zyada ho sakta hai. Saare pressure forces add karne par net upward force milta hai.",
+            "Archimedes' principle kehta hai ki buoyant force displaced fluid ke weight ke equal hota hai. Body rest mein tab float karti hai jab buoyant force aur weight balance hon, lekin stability force locations aur small tilt ke response par bhi depend karti hai."
+          ]
+        },
+        {
+          "id": "density-and-volume",
+          "heading": "Density aur displaced volume",
+          "paragraphs": [
+            "Model $F_B = \\rho_f g V_{displaced}$ mein fluid density, gravitational acceleration aur displaced volume hote hain. Hollow hull float kar sakta hai kyunki uska external volume enough water displace karta hai, chahe material water se denser ho.",
+            "Fully submerged object ke liye displaced volume approximately object ke external volume ke equal hota hai. Floating object mein sirf submerged part displacement deta hai. Mass add karne par body aur sink karti hai, jab tak larger displaced volume balance restore na kare, ya body surface limit tak na pahunch jaaye."
+          ]
+        },
+        {
+          "id": "engineering-boundary",
+          "heading": "Buoyancy complete design kyun nahi hai",
+          "paragraphs": [
+            "Vehicle ke paas enough average buoyancy ho sakti hai, phir bhi woh unstable, difficult to control ya mission ke liye unsuitable ho sakta hai. Engineers centre of mass, centre of buoyancy, trim, free-surface effects, drag, structural loads aur density changes bhi consider karte hain.",
+            "Yeh lesson static idealization use karta hai. Floats, submersibles aur instrument packages ke first reasoning ke liye useful hai, lekin design approve nahi karta aur operating procedure provide nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Buoyant force",
+      "definition": {
+        "en": "The net upward force exerted by a fluid on an immersed object.",
+        "hinglish": "Fluid ka immersed object par lagaya gaya net upward force."
+      }
+    },
+    {
+      "term": "Displacement",
+      "definition": {
+        "en": "The volume of fluid moved aside by an immersed object.",
+        "hinglish": "Immersed object ke place karne se side mein move hua fluid volume."
+      }
+    },
+    {
+      "term": "Floating equilibrium",
+      "definition": {
+        "en": "A static condition in which upward buoyant force balances the object's downward weight.",
+        "hinglish": "Static condition jahan upward buoyant force object ke downward weight ko balance karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-BUOYANCY-ARCHIMEDES",
+      "latex": "F_B = \\rho_f g V_{\\text{displaced}}",
+      "caption": {
+        "en": "Archimedes' principle in a static, simplified form: buoyant force equals the weight of displaced fluid.",
+        "hinglish": "Static, simplified form mein Archimedes' principle: buoyant force displaced fluid ke weight ke equal hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "F_B",
+          "name": { "en": "buoyant force", "hinglish": "buoyant force" },
+          "unit": "N",
+          "meaning": { "en": "net upward fluid force", "hinglish": "net upward fluid force" }
+        },
+        {
+          "symbol": "ρ_f",
+          "name": { "en": "fluid density", "hinglish": "fluid density" },
+          "unit": "kg/m³",
+          "meaning": { "en": "mass per unit volume of the surrounding fluid", "hinglish": "surrounding fluid ka mass per unit volume" }
+        },
+        {
+          "symbol": "g",
+          "name": { "en": "gravitational acceleration", "hinglish": "gravitational acceleration" },
+          "unit": "m/s²",
+          "meaning": { "en": "acceleration used to convert mass to weight", "hinglish": "mass ko weight mein convert karne wali acceleration" }
+        },
+        {
+          "symbol": "V_displaced",
+          "name": { "en": "displaced volume", "hinglish": "displaced volume" },
+          "unit": "m³",
+          "meaning": { "en": "volume of fluid moved aside", "hinglish": "side mein move hua fluid volume" }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-BUOYANCY-FLOAT",
+      "title": {
+        "en": "A 0.020 m³ volume in seawater",
+        "hinglish": "Seawater mein 0.020 m³ volume"
+      },
+      "knownValues": [
+        { "en": "ρ_f = 1025 kg/m³ (illustrative seawater value)", "hinglish": "ρ_f = 1025 kg/m³ (illustrative seawater value)" },
+        { "en": "g = 9.81 m/s²", "hinglish": "g = 9.81 m/s²" },
+        { "en": "V_displaced = 0.020 m³", "hinglish": "V_displaced = 0.020 m³" }
+      ],
+      "steps": [
+        { "en": "Use F_B = ρ_f g V_displaced.", "hinglish": "F_B = ρ_f g V_displaced use karo." },
+        { "en": "Substitute: F_B = 1025 × 9.81 × 0.020 = 201.1 N.", "hinglish": "Substitute karo: F_B = 1025 × 9.81 × 0.020 = 201.1 N." },
+        { "en": "Compare this upward force with the object's weight; equal forces indicate static vertical balance.", "hinglish": "Is upward force ko object ke weight se compare karo; equal forces static vertical balance indicate karte hain." }
+      ],
+      "result": {
+        "en": "The illustrative buoyant force is approximately 201 N.",
+        "hinglish": "Illustrative buoyant force approximately 201 N hai."
+      },
+      "interpretation": {
+        "en": "If the object's weight is about 201 N and the geometry remains stable, the vertical forces can balance. Stability and structure still require separate analysis.",
+        "hinglish": "Agar object ka weight about 201 N ho aur geometry stable rahe, vertical forces balance ho sakte hain. Stability aur structure ke liye separate analysis chahiye."
+      },
+      "significantFigures": {
+        "en": "Report 201 N to three significant figures; density is an illustrative rounded input.",
+        "hinglish": "201 N ko three significant figures mein report karo; density illustrative rounded input hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "FIG-BUOYANCY-FORCES",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Show how displaced volume changes the upward force and how weight competes with it.",
+        "hinglish": "Dikhaana ki displaced volume upward force ko kaise change karta hai aur weight usse kaise compete karta hai."
+      },
+      "caption": {
+        "en": "A floating body displaces water while arrows represent weight and buoyant force.",
+        "hinglish": "Floating body water displace karti hai aur arrows weight aur buoyant force represent karte hain."
+      },
+      "altText": {
+        "en": "A block enters a water surface; the submerged volume and upward buoyant arrow increase until balance.",
+        "hinglish": "Ek block water surface mein enter karta hai; submerged volume aur upward buoyant arrow balance tak increase hote hain."
+      },
+      "staticFallback": {
+        "en": "Compare a fully submerged frame with a floating equilibrium frame; the displaced volume is visible in both.",
+        "hinglish": "Fully submerged frame aur floating equilibrium frame compare karo; dono mein displaced volume visible hai."
+      },
+      "sourceCredit": "Original PELAGOS SVG visualization; principle cross-checked with NOAA education material.",
+      "animationId": "ANIM-BUOYANCY-FORCES"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-BUOYANCY-FORCES",
+      "type": "buoyancy-forces",
+      "title": {
+        "en": "Find the floating balance",
+        "hinglish": "Floating balance dhoondo"
+      },
+      "mechanism": {
+        "en": "The object descends into the fluid, increasing displaced volume and buoyant force until the frame represents balance.",
+        "hinglish": "Object fluid mein descend karta hai, displaced volume aur buoyant force increase hoti hai, aur frame balance represent karta hai."
+      },
+      "controls": ["play", "pause", "restart", "step-forward", "step-back", "speed"],
+      "frames": [
+        { "id": "air", "label": { "en": "Before immersion", "hinglish": "Immersion se pehle" }, "detail": { "en": "No water is displaced in this teaching frame.", "hinglish": "Is teaching frame mein water displace nahi hua." }, "value": 0 },
+        { "id": "partial", "label": { "en": "Partial immersion", "hinglish": "Partial immersion" }, "detail": { "en": "Some volume is displaced; buoyant force is present.", "hinglish": "Kuch volume displace hua; buoyant force present hai." }, "value": 50 },
+        { "id": "balance", "label": { "en": "Floating balance", "hinglish": "Floating balance" }, "detail": { "en": "The illustrative upward force matches the downward weight.", "hinglish": "Illustrative upward force downward weight se match karta hai." }, "value": 100 }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls to inspect each displacement state.",
+        "hinglish": "Har displacement state inspect karne ke liye step controls use karo."
+      },
+      "staticFallback": {
+        "en": "Read the force arrows and displaced-volume labels for each frame.",
+        "hinglish": "Har frame ke force arrows aur displaced-volume labels read karo."
+      },
+      "limitations": [
+        { "en": "The animation does not model rotational stability, waves, drag or structural loads.", "hinglish": "Animation rotational stability, waves, drag ya structural loads model nahi karta." },
+        { "en": "The force arrows are explanatory, not a measured vehicle design output.", "hinglish": "Force arrows explanatory hain, measured vehicle design output nahi." }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Submersibles use buoyancy and ballast concepts to control vertical position, while control systems also account for dynamics and trim.",
+      "hinglish": "Submersibles vertical position control karne ke liye buoyancy aur ballast concepts use karte hain, aur control systems dynamics aur trim bhi account karte hain."
+    },
+    {
+      "en": "Oceanographic floats are designed so their average density and displaced volume support a planned observing depth.",
+      "hinglish": "Oceanographic floats aise design hote hain ki average density aur displaced volume planned observing depth support kare."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Buoyancy foam or float body: provides displacement while resisting the surrounding environment within its rated scope.",
+      "hinglish": "Buoyancy foam ya float body: displacement provide karti hai aur rated scope ke andar surrounding environment resist karti hai."
+    },
+    {
+      "en": "Ballast system: changes mass or displaced volume in a controlled engineering design; this lesson does not give operating instructions.",
+      "hinglish": "Ballast system: controlled engineering design mein mass ya displaced volume change karta hai; yeh lesson operating instructions nahi deta."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Only light materials can float.",
+        "hinglish": "Sirf light materials float kar sakte hain."
+      },
+      "correction": {
+        "en": "Average density and displaced external volume matter; a hollow metal hull can displace enough water to float.",
+        "hinglish": "Average density aur displaced external volume matter karte hain; hollow metal hull enough water displace karke float kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "If something floats, it is automatically stable.",
+        "hinglish": "Agar koi cheez float karti hai, toh woh automatically stable hai."
+      },
+      "correction": {
+        "en": "Floating is a vertical force balance; stability under tilt is a separate question involving geometry and force locations.",
+        "hinglish": "Floating vertical force balance hai; tilt ke under stability separate question hai jo geometry aur force locations par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The fluid is static and the displaced volume is known.",
+      "hinglish": "Fluid static hai aur displaced volume known hai."
+    },
+    {
+      "en": "The worked example uses an illustrative constant seawater density and standard gravity.",
+      "hinglish": "Worked example illustrative constant seawater density aur standard gravity use karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The model omits waves, viscosity, drag, compressibility, free-surface effects and rotational stability.",
+      "hinglish": "Model waves, viscosity, drag, compressibility, free-surface effects aur rotational stability omit karta hai."
+    },
+    {
+      "en": "This educational lesson is not a pressure-hull, ballast, diving or vehicle-safety design method.",
+      "hinglish": "Yeh educational lesson pressure-hull, ballast, diving ya vehicle-safety design method nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine robotics engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Buoyancy and trim are foundational when interpreting underwater vehicle motion and payload changes.",
+        "hinglish": "Underwater vehicle motion aur payload changes samajhne ke liye buoyancy aur trim foundational hain."
+      }
+    },
+    {
+      "role": "Ocean instrumentation engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Float packages and sensor deployments require a clear displacement and mass budget.",
+        "hinglish": "Float packages aur sensor deployments ke liye displacement aur mass budget clear hona chahiye."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-BUOYANCY-01",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What directly determines the buoyant force in the simple Archimedes model?",
+        "hinglish": "Simple Archimedes model mein buoyant force directly kis par depend karta hai?"
+      },
+      "options": [
+        { "id": "a", "label": { "en": "Fluid density, gravity and displaced volume", "hinglish": "Fluid density, gravity aur displaced volume" } },
+        { "id": "b", "label": { "en": "Object colour and surface finish only", "hinglish": "Object colour aur surface finish only" } },
+        { "id": "c", "label": { "en": "Depth alone, with no volume", "hinglish": "Sirf depth, volume ke bina" } }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "The model is F_B = ρ_f g V_displaced; stability and drag are separate concerns.",
+        "hinglish": "Model F_B = ρ_f g V_displaced hai; stability aur drag separate concerns hain."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Claim and principle: REF-NOAA-BUOYANCY-2026."
+    },
+    {
+      "id": "ASSESS-BUOYANCY-02",
+      "type": "numeric",
+      "prompt": {
+        "en": "If ρ_f = 1000 kg/m³, g = 10 m/s² and V_displaced = 0.005 m³, what is F_B in newtons?",
+        "hinglish": "Agar ρ_f = 1000 kg/m³, g = 10 m/s² aur V_displaced = 0.005 m³ ho, toh F_B newtons mein kitna hai?"
+      },
+      "answer": 50,
+      "unit": "N",
+      "tolerance": 0.5,
+      "explanation": {
+        "en": "F_B = 1000 × 10 × 0.005 = 50 N.",
+        "hinglish": "F_B = 1000 × 10 × 0.005 = 50 N."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Equation structure: EQ-BUOYANCY-ARCHIMEDES."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Buoyancy is the net upward force from unequal fluid pressure on an immersed body.",
+      "Archimedes' model gives F_B = ρ_f g V_displaced.",
+      "Floating balance does not by itself establish stability, structural integrity or operational safety."
+    ],
+    "hinglish": [
+      "Buoyancy immersed body par unequal fluid pressure se aane wala net upward force hai.",
+      "Archimedes model F_B = ρ_f g V_displaced deta hai.",
+      "Floating balance se stability, structural integrity ya operational safety automatically establish nahi hoti."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FLASH-BUOYANCY-01",
+      "front": { "en": "What is buoyancy?", "hinglish": "Buoyancy kya hai?" },
+      "back": { "en": "The net upward force a fluid exerts on an immersed object.", "hinglish": "Fluid ka immersed object par lagaya gaya net upward force." },
+      "sourceRequirement": "REF-NOAA-BUOYANCY-2026"
+    },
+    {
+      "id": "FLASH-BUOYANCY-02",
+      "front": { "en": "What is displaced volume?", "hinglish": "Displaced volume kya hai?" },
+      "back": { "en": "The volume of fluid moved aside by an immersed object.", "hinglish": "Immersed object ke place karne se side mein move hua fluid volume." },
+      "sourceRequirement": "EQ-BUOYANCY-ARCHIMEDES"
+    },
+    {
+      "id": "FLASH-BUOYANCY-03",
+      "front": { "en": "Why is floating not the same as stability?", "hinglish": "Floating stability ke same kyun nahi hai?" },
+      "back": { "en": "Floating compares vertical forces; stability also depends on torque, geometry and force locations.", "hinglish": "Floating vertical forces compare karta hai; stability torque, geometry aur force locations par bhi depend karti hai." },
+      "sourceRequirement": "MODEL-LIMIT-BUOYANCY-01"
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-BUOYANCY-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "Build a boat",
+      "urlOrDoi": "https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": ["ARCHIMEDES-BUOYANT-FORCE", "DISPLACED-VOLUME"],
+      "scopeAndLimitations": {
+        "en": "Official educational activity supporting the principle and introductory design intuition; it is not a vessel stability or certification standard.",
+        "hinglish": "Official educational activity principle aur introductory design intuition support karti hai; yeh vessel stability ya certification standard nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "NOAA principle checked and numerical example independently reproduced. Human scientific and bilingual review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M02-C01-L01",
+    "D06-L1-M02-C01-L01",
+    "D04-L1-M01-C01-L01",
+    "D07-L1-M01-C01-L01"
+  ]
+}

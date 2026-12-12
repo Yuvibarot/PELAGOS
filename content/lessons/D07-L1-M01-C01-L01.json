@@ -1,0 +1,461 @@
+{
+  "contentType": "lesson",
+  "id": "D07-L1-M01-C01-L01",
+  "title": {
+    "en": "Underwater Navigation: Frames, Sensors and Drift",
+    "hinglish": "Underwater Navigation: Frames, Sensors aur Drift"
+  },
+  "departmentId": "D07",
+  "levelId": "D07-L1",
+  "moduleId": "D07-L1-M01",
+  "chapterId": "D07-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 36,
+  "prerequisites": [
+    {
+      "id": "D04-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Underwater position estimates are interpreted in a geographic reference context.",
+        "hinglish": "Underwater position estimates ko geographic reference context mein interpret karna hota hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-VECTORS-FRAMES",
+      "kind": "concept",
+      "reason": {
+        "en": "Navigation combines direction, speed and time across reference frames.",
+        "hinglish": "Navigation reference frames ke across direction, speed aur time combine karta hai."
+      }
+    },
+    {
+      "id": "D06-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Acoustic timing is one family of measurements used to aid underwater localization.",
+        "hinglish": "Acoustic timing underwater localization ko aid karne wali ek measurement family hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain why submerged vehicles combine multiple navigation sources instead of relying on one universal position signal.",
+      "hinglish": "Explain karna ki submerged vehicles ek universal position signal par rely karne ke bajay multiple navigation sources kyun combine karte hain."
+    },
+    {
+      "en": "Use a two-dimensional dead-reckoning update to show how small velocity or heading errors accumulate.",
+      "hinglish": "Two-dimensional dead-reckoning update use karke dikhana ki small velocity ya heading errors accumulate kaise hote hain."
+    },
+    {
+      "en": "Distinguish a conceptual estimate from a certified navigation solution and name common aiding sources.",
+      "hinglish": "Conceptual estimate ko certified navigation solution se alag karna aur common aiding sources name karna."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Underwater navigation is an estimation problem: a vehicle must infer where it is from motion, sensors, references and uncertainty. Satellite radio navigation used at the surface is not directly available deep underwater, so systems combine inertial, acoustic, velocity and depth-related information.",
+      "sections": [
+        {
+          "id": "frames",
+          "heading": "A position depends on a frame",
+          "paragraphs": [
+            "A navigation system distinguishes a vehicle frame, a local earth-fixed frame and sometimes a global geographic frame. Heading tells how the vehicle frame is oriented relative to a reference; velocity must be expressed in a compatible frame before it updates position.",
+            "The same physical motion can have different components in north–east coordinates depending on heading. Clear frame names and sign conventions prevent a correct measurement from being inserted into the wrong calculation."
+          ]
+        },
+        {
+          "id": "dead-reckoning",
+          "heading": "Dead reckoning is useful and imperfect",
+          "paragraphs": [
+            "In a small horizontal teaching model, position is advanced from speed, heading and time: $x_{k+1} = x_k + v_k \\Delta t \\cos(\\psi_k)$ and $y_{k+1} = y_k + v_k \\Delta t \\sin(\\psi_k)$. This is dead reckoning.",
+            "Any bias in speed, heading, timing or current assumptions can accumulate into position error. The estimate can be smooth and internally consistent while still drifting away from the true position."
+          ]
+        },
+        {
+          "id": "aiding",
+          "heading": "Aiding sources and honest boundaries",
+          "paragraphs": [
+            "Underwater platforms may combine inertial measurements with acoustic positioning such as USBL or LBL, Doppler velocity measurements, depth and heading observations, and surface updates when available. Research vehicles and missions choose combinations according to environment, vehicle, range and accuracy needs.",
+            "This lesson shows the logic of sensor fusion without implementing a navigation-grade estimator. It is a conceptual study aid, not a route planner, collision-avoidance system or operational control instruction."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Underwater navigation ek estimation problem hai: vehicle motion, sensors, references aur uncertainty se infer karta hai ki woh kahan hai. Surface par use hone wala satellite radio navigation deep underwater directly available nahi hota, isliye systems inertial, acoustic, velocity aur depth-related information combine karte hain.",
+      "sections": [
+        {
+          "id": "frames",
+          "heading": "Position frame par depend karti hai",
+          "paragraphs": [
+            "Navigation system vehicle frame, local earth-fixed frame aur kabhi global geographic frame distinguish karta hai. Heading batata hai ki vehicle frame reference ke respect mein kaise oriented hai; position update se pehle velocity compatible frame mein honi chahiye.",
+            "Same physical motion north–east coordinates mein different components de sakta hai, depending on heading. Clear frame names aur sign conventions correct measurement ko wrong calculation mein insert hone se bachate hain."
+          ]
+        },
+        {
+          "id": "dead-reckoning",
+          "heading": "Dead reckoning useful bhi hai aur imperfect bhi",
+          "paragraphs": [
+            "Small horizontal teaching model mein position speed, heading aur time se advance hoti hai: $x_{k+1} = x_k + v_k \\Delta t \\cos(\\psi_k)$ aur $y_{k+1} = y_k + v_k \\Delta t \\sin(\\psi_k)$. Isse dead reckoning kehte hain.",
+            "Speed, heading, timing ya current assumptions mein koi bhi bias position error ko accumulate kar sakta hai. Estimate smooth aur internally consistent ho sakta hai, phir bhi true position se drift kar sakta hai."
+          ]
+        },
+        {
+          "id": "aiding",
+          "heading": "Aiding sources aur honest boundaries",
+          "paragraphs": [
+            "Underwater platforms inertial measurements ko acoustic positioning jaise USBL ya LBL, Doppler velocity measurements, depth aur heading observations, aur available hone par surface updates ke saath combine kar sakte hain. Research vehicles aur missions environment, vehicle, range aur accuracy needs ke hisaab se combinations choose karte hain.",
+            "Yeh lesson sensor fusion ki logic dikhata hai bina navigation-grade estimator implement kiye. Yeh conceptual study aid hai, route planner, collision-avoidance system ya operational control instruction nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Dead reckoning",
+      "definition": {
+        "en": "Updating an estimated position from a previous position, measured motion and elapsed time.",
+        "hinglish": "Previous position, measured motion aur elapsed time se estimated position update karna."
+      }
+    },
+    {
+      "term": "Inertial navigation",
+      "definition": {
+        "en": "Estimating motion using inertial sensors such as accelerometers and gyroscopes, with errors that generally need aiding or correction.",
+        "hinglish": "Accelerometers aur gyroscopes jaise inertial sensors se motion estimate karna, jisme errors ko generally aiding ya correction chahiye."
+      }
+    },
+    {
+      "term": "Sensor fusion",
+      "definition": {
+        "en": "Combining measurements and a model to form a state estimate with uncertainty.",
+        "hinglish": "Measurements aur model ko combine karke uncertainty ke saath state estimate banana."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-NAV-DEAD-RECKONING",
+      "latex": "\\begin{aligned}x_{k+1} &= x_k + v_k \\Delta t \\cos(\\psi_k) \\\\ y_{k+1} &= y_k + v_k \\Delta t \\sin(\\psi_k)\\end{aligned}",
+      "caption": {
+        "en": "Simplified two-dimensional dead-reckoning update in a local frame.",
+        "hinglish": "Local frame mein simplified two-dimensional dead-reckoning update."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "x, y",
+          "name": { "en": "horizontal position components", "hinglish": "horizontal position components" },
+          "unit": "m",
+          "meaning": { "en": "coordinates in the chosen local frame", "hinglish": "chosen local frame ke coordinates" }
+        },
+        {
+          "symbol": "v",
+          "name": { "en": "speed", "hinglish": "speed" },
+          "unit": "m/s",
+          "meaning": { "en": "assumed horizontal speed over the time step", "hinglish": "time step ke dauraan assumed horizontal speed" }
+        },
+        {
+          "symbol": "Δt",
+          "name": { "en": "time step", "hinglish": "time step" },
+          "unit": "s",
+          "meaning": { "en": "elapsed time between updates", "hinglish": "updates ke beech elapsed time" }
+        },
+        {
+          "symbol": "ψ",
+          "name": { "en": "heading angle", "hinglish": "heading angle" },
+          "unit": "rad",
+          "meaning": { "en": "orientation used to resolve speed into frame components", "hinglish": "speed ko frame components mein resolve karne wali orientation" }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-NAV-UPDATE",
+      "title": {
+        "en": "One simple eastward update",
+        "hinglish": "Ek simple eastward update"
+      },
+      "knownValues": [
+        { "en": "x₀ = 0 m, y₀ = 0 m", "hinglish": "x₀ = 0 m, y₀ = 0 m" },
+        { "en": "v = 2 m/s, Δt = 10 s", "hinglish": "v = 2 m/s, Δt = 10 s" },
+        { "en": "ψ = 0 rad means the chosen x-axis points along motion.", "hinglish": "ψ = 0 rad ka matlab chosen x-axis motion ke along point karti hai." }
+      ],
+      "steps": [
+        { "en": "Compute x₁ = 0 + 2 × 10 × cos(0) = 20 m.", "hinglish": "x₁ compute karo = 0 + 2 × 10 × cos(0) = 20 m." },
+        { "en": "Compute y₁ = 0 + 2 × 10 × sin(0) = 0 m.", "hinglish": "y₁ compute karo = 0 + 2 × 10 × sin(0) = 0 m." },
+        { "en": "The estimate advances 20 m along the x-axis during this step.", "hinglish": "Is step mein estimate x-axis ke along 20 m advance hota hai." }
+      ],
+      "result": {
+        "en": "The conceptual updated position is (20 m, 0 m).",
+        "hinglish": "Conceptual updated position (20 m, 0 m) hai."
+      },
+      "interpretation": {
+        "en": "This is a kinematic update, not proof that the vehicle actually travelled there; sensor bias and currents are not represented.",
+        "hinglish": "Yeh kinematic update hai, proof nahi ki vehicle actually wahan travel hua; sensor bias aur currents represent nahi kiye gaye."
+      },
+      "significantFigures": {
+        "en": "The result is shown to the precision of the simple illustrative inputs, not as a navigation accuracy claim.",
+        "hinglish": "Result simple illustrative inputs ki precision par shown hai, navigation accuracy claim ke roop mein nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "FIG-NAV-FUSION",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Show a drifting dead-reckoning track and the conceptual effect of an aiding position fix.",
+        "hinglish": "Drifting dead-reckoning track aur aiding position fix ka conceptual effect dikhana."
+      },
+      "caption": {
+        "en": "A vehicle track advances from motion, then an external aid narrows the position estimate.",
+        "hinglish": "Vehicle track motion se advance hota hai, phir external aid position estimate ko narrow karta hai."
+      },
+      "altText": {
+        "en": "A local coordinate grid shows a nominal track, a drifting estimate and a later reference fix connected by an uncertainty band.",
+        "hinglish": "Local coordinate grid nominal track, drifting estimate aur later reference fix ko uncertainty band ke saath show karta hai."
+      },
+      "staticFallback": {
+        "en": "Compare three frames: initial estimate, accumulated drift and an aiding observation that corrects the conceptual state.",
+        "hinglish": "Three frames compare karo: initial estimate, accumulated drift aur conceptual state correct karne wali aiding observation."
+      },
+      "sourceCredit": "Original PELAGOS SVG visualization; underwater navigation context cross-checked with NOAA Ocean Exploration and WHOI material.",
+      "animationId": "ANIM-NAV-FUSION"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-NAV-FUSION",
+      "type": "navigation-fusion",
+      "title": {
+        "en": "See drift and aiding",
+        "hinglish": "Drift aur aiding dekho"
+      },
+      "mechanism": {
+        "en": "Frames progress from a starting fix through dead reckoning to a conceptual correction from an external aid.",
+        "hinglish": "Frames starting fix se dead reckoning aur phir external aid ki conceptual correction tak progress karte hain."
+      },
+      "controls": ["play", "pause", "restart", "step-forward", "step-back", "speed"],
+      "frames": [
+        { "id": "start", "label": { "en": "Starting fix", "hinglish": "Starting fix" }, "detail": { "en": "The estimate begins with a reference position and stated frame.", "hinglish": "Estimate reference position aur stated frame se start hota hai." }, "value": 0 },
+        { "id": "drift", "label": { "en": "Accumulated drift", "hinglish": "Accumulated drift" }, "detail": { "en": "Small motion errors widen the difference between estimate and true position.", "hinglish": "Small motion errors estimate aur true position ka difference widen karte hain." }, "value": 50 },
+        { "id": "aid", "label": { "en": "Aiding observation", "hinglish": "Aiding observation" }, "detail": { "en": "A conceptual acoustic or surface reference narrows the estimate; real filters quantify uncertainty.", "hinglish": "Conceptual acoustic ya surface reference estimate ko narrow karta hai; real filters uncertainty quantify karte hain." }, "value": 100 }
+      ],
+      "reducedMotion": {
+        "en": "Use the step states; the estimate does not need to move continuously.",
+        "hinglish": "Step states use karo; estimate ko continuously move karne ki zaroorat nahi."
+      },
+      "staticFallback": {
+        "en": "Read the track, drift and aiding labels in the three-frame diagram.",
+        "hinglish": "Three-frame diagram mein track, drift aur aiding labels read karo."
+      },
+      "limitations": [
+        { "en": "This is a conceptual animation, not an estimator with covariance, sensor models or real measurements.", "hinglish": "Yeh conceptual animation hai, covariance, sensor models ya real measurements wala estimator nahi." },
+        { "en": "It does not recommend a sensor suite, route, control action or mission procedure.", "hinglish": "Yeh sensor suite, route, control action ya mission procedure recommend nahi karta." }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "AUV mapping missions combine navigation estimates with sonar observations so measurements can be assigned to positions.",
+      "hinglish": "AUV mapping missions navigation estimates ko sonar observations ke saath combine karte hain taaki measurements ko positions assign ki ja saken."
+    },
+    {
+      "en": "ROV and submersible teams use acoustic tracking and vehicle sensors to maintain a shared picture of an underwater platform's estimated location.",
+      "hinglish": "ROV aur submersible teams acoustic tracking aur vehicle sensors se underwater platform ki estimated location ka shared picture maintain karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Inertial measurement unit: senses angular rate and acceleration for motion estimation.",
+      "hinglish": "Inertial measurement unit: motion estimation ke liye angular rate aur acceleration sense karta hai."
+    },
+    {
+      "en": "Doppler velocity log: can provide velocity-related measurements relative to water or bottom within its operating conditions.",
+      "hinglish": "Doppler velocity log: operating conditions ke andar water ya bottom ke relative velocity-related measurements de sakta hai."
+    },
+    {
+      "en": "USBL/LBL acoustic positioning: uses acoustic timing or geometry to aid underwater localization in a configured system.",
+      "hinglish": "USBL/LBL acoustic positioning: configured system mein acoustic timing ya geometry se underwater localization ko aid karta hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A smooth position track must be an accurate track.",
+        "hinglish": "Smooth position track zaroor accurate track hota hai."
+      },
+      "correction": {
+        "en": "A smooth estimate can drift; accuracy needs references, uncertainty analysis and validation.",
+        "hinglish": "Smooth estimate drift kar sakta hai; accuracy ke liye references, uncertainty analysis aur validation chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "One underwater sensor can always provide absolute position.",
+        "hinglish": "Ek underwater sensor hamesha absolute position provide kar sakta hai."
+      },
+      "correction": {
+        "en": "Sensors observe different quantities and have coverage and error limits; systems combine them in context.",
+        "hinglish": "Sensors different quantities observe karte hain aur unki coverage/error limits hoti hain; systems context mein combine karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The worked example uses a flat local frame and constant speed over a short interval.",
+      "hinglish": "Worked example flat local frame aur short interval par constant speed use karta hai."
+    },
+    {
+      "en": "Heading angle is expressed in radians and the x/y convention is explicitly stated.",
+      "hinglish": "Heading angle radians mein express hai aur x/y convention explicitly stated hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The lesson omits Earth curvature, vehicle dynamics, currents, sensor bias models, covariance and estimator tuning.",
+      "hinglish": "Lesson Earth curvature, vehicle dynamics, currents, sensor bias models, covariance aur estimator tuning omit karta hai."
+    },
+    {
+      "en": "This is educational awareness, not operational navigation, collision avoidance, piloting or emergency guidance.",
+      "hinglish": "Yeh educational awareness hai, operational navigation, collision avoidance, piloting ya emergency guidance nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine robotics navigation engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Frame conventions, drift and aiding are core ideas for underwater state estimation.",
+        "hinglish": "Frame conventions, drift aur aiding underwater state estimation ke core ideas hain."
+      }
+    },
+    {
+      "role": "Ocean mapping data scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Position uncertainty determines how confidently sonar observations can be assigned to a map.",
+        "hinglish": "Position uncertainty decide karti hai ki sonar observations ko map par kitne confidence se assign kiya ja sakta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-NAV-01",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What is a common problem with long dead-reckoning periods?",
+        "hinglish": "Long dead-reckoning periods ki common problem kya hai?"
+      },
+      "options": [
+        { "id": "a", "label": { "en": "Small motion errors can accumulate into position drift.", "hinglish": "Small motion errors position drift mein accumulate ho sakte hain." } },
+        { "id": "b", "label": { "en": "The estimate becomes independent of all sensors.", "hinglish": "Estimate sabhi sensors se independent ho jaata hai." } },
+        { "id": "c", "label": { "en": "The vehicle automatically gains a global reference.", "hinglish": "Vehicle automatically global reference gain kar leta hai." } }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "Bias and noise in speed, heading or timing can integrate over time.",
+        "hinglish": "Speed, heading ya timing ka bias aur noise time ke saath integrate ho sakta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Navigation context: REF-NOAA-UNDERWATER-NAV-2026 and REF-WHOI-NAV-2026."
+    },
+    {
+      "id": "ASSESS-NAV-02",
+      "type": "numeric",
+      "prompt": {
+        "en": "For v = 3 m/s, Δt = 4 s and ψ = 0, what is the x displacement in the simplified model?",
+        "hinglish": "v = 3 m/s, Δt = 4 s aur ψ = 0 par simplified model mein x displacement kitna hai?"
+      },
+      "answer": 12,
+      "unit": "m",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "Δx = vΔt cos(0) = 3 × 4 × 1 = 12 m.",
+        "hinglish": "Δx = vΔt cos(0) = 3 × 4 × 1 = 12 m."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Equation structure: EQ-NAV-DEAD-RECKONING."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Underwater navigation estimates state from frames, motion, sensors, references and uncertainty.",
+      "Dead reckoning updates position but motion errors can accumulate as drift.",
+      "Acoustic, inertial, Doppler, depth and surface aids are complementary; none is a universal guarantee."
+    ],
+    "hinglish": [
+      "Underwater navigation frames, motion, sensors, references aur uncertainty se state estimate karta hai.",
+      "Dead reckoning position update karta hai, lekin motion errors drift ke roop mein accumulate ho sakte hain.",
+      "Acoustic, inertial, Doppler, depth aur surface aids complementary hain; koi universal guarantee nahi."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FLASH-NAV-01",
+      "front": { "en": "What is dead reckoning?", "hinglish": "Dead reckoning kya hai?" },
+      "back": { "en": "Updating an estimated position from a previous state, measured motion and elapsed time.", "hinglish": "Previous state, measured motion aur elapsed time se estimated position update karna." },
+      "sourceRequirement": "EQ-NAV-DEAD-RECKONING"
+    },
+    {
+      "id": "FLASH-NAV-02",
+      "front": { "en": "Why are frames important?", "hinglish": "Frames important kyun hain?" },
+      "back": { "en": "Direction and velocity components depend on the reference frame and sign convention.", "hinglish": "Direction aur velocity components reference frame aur sign convention par depend karte hain." },
+      "sourceRequirement": "MODEL-FRAME-NAV-01"
+    },
+    {
+      "id": "FLASH-NAV-03",
+      "front": { "en": "Name two underwater aiding sources.", "hinglish": "Do underwater aiding sources name karo." },
+      "back": { "en": "Examples include acoustic positioning and Doppler velocity measurements; inertial and depth data can also contribute.", "hinglish": "Examples acoustic positioning aur Doppler velocity measurements hain; inertial aur depth data bhi contribute kar sakte hain." },
+      "sourceRequirement": "REF-WHOI-NAV-2026"
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-UNDERWATER-NAV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Positioning for Science",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/expedition-feature/19microbial-stowaways-logs-july1-2/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": ["UNDERWATER-GPS-LIMIT", "USBL-AID"],
+      "scopeAndLimitations": {
+        "en": "Mission education page supporting the context that submerged systems use acoustic aids and surface coordinates; it is not a universal navigation performance specification.",
+        "hinglish": "Mission education page submerged systems ke acoustic aids aur surface coordinates context ko support karta hai; yeh universal navigation performance specification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-NAV-2026",
+      "authority": "Woods Hole Oceanographic Institution National Deep Submergence Facility",
+      "title": "AUV Sentry",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": ["DVL-INS-ACOUSTIC-AIDS"],
+      "scopeAndLimitations": {
+        "en": "Vehicle information page showing one research AUV's navigation sensor families; it must not be generalized into every vehicle or mission.",
+        "hinglish": "Vehicle information page ek research AUV ki navigation sensor families dikhata hai; ise har vehicle ya mission par generalize nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "NOAA and WHOI context checked; dead-reckoning example is a simplified teaching model. Human scientific, safety and bilingual review remains required."
+  },
+  "relatedLessonIds": [
+    "D04-L1-M01-C01-L01",
+    "D06-L1-M02-C01-L01",
+    "D01-L1-M02-C01-L01",
+    "D09-L1-M02-C01-L01"
+  ]
+}

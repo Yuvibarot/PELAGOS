@@ -1,8 +1,8 @@
 # PELAGOS — IndexedDB User-Data Schema
 
-**Status:** Phase 01 design; no runtime database yet
-**Database name:** `pelagos-local`
-**Current target version:** `3`
+**Status:** Phase 04 native runtime implementation
+**Database name:** `pelagos-learner-data`
+**Current runtime version:** `2`
 
 Learner data is local by default. Educational content packages are versioned separately from private learner records. Any future sync must be opt-in and must not be required for study.
 
@@ -10,25 +10,18 @@ Learner data is local by default. Educational content packages are versioned sep
 
 | Store | Key | Purpose | Required fields |
 |---|---|---|---|
-| `schema_meta` | `key` | Current schema and migration audit | `key`, `schemaVersion`, `updatedAt` |
-| `learner_profile` | `id` | Optional local profile | `id`, `schemaVersion`, `createdAt`, `updatedAt` |
-| `preferences` | `key` | Language mode, theme, motion and reading settings | `key`, `value`, `updatedAt` |
-| `progress` | `lessonId` | Completion and resume state | `lessonId`, `status`, `percent`, `lastPosition`, `updatedAt` |
-| `study_sessions` | `id` | Active study-time intervals | `id`, `lessonId`, `startedAt`, `endedAt`, `durationSeconds` |
-| `goals` | `id` | Daily/weekly goals | `id`, `period`, `target`, `completed`, `updatedAt` |
-| `plans` | `id` | Custom study plans | `id`, `title`, `itemIds`, `updatedAt` |
-| `quiz_attempts` | `id` | Objective assessment history | `id`, `assessmentId`, `answers`, `score`, `submittedAt` |
-| `exam_attempts` | `id` | Examination history | `id`, `examId`, `answers`, `score`, `submittedAt` |
-| `projects` | `id` | Practical-project progress | `id`, `projectId`, `status`, `notesRef`, `updatedAt` |
-| `flashcards` | `cardId` | Spaced-repetition state | `cardId`, `dueAt`, `intervalDays`, `ease`, `lapses`, `updatedAt` |
-| `notes` | `id` | Private learner notes | `id`, `contentId`, `body`, `createdAt`, `updatedAt` |
-| `bookmarks` | `id` | Saved content locations | `id`, `contentId`, `location`, `createdAt` |
-| `content_packages` | `packageId` | Installed content manifest metadata | `packageId`, `version`, `sizeBytes`, `installedAt` |
-| `search_documents` | `contentId` | Local retrieval index source records | `contentId`, `title`, `tokens`, `packageId` |
-| `offline_downloads` | `packageId` | Download state and errors | `packageId`, `status`, `requestedAt`, `completedAt`, `error` |
-| `exports` | `id` | Export audit metadata only; not a backup substitute | `id`, `schemaVersion`, `createdAt`, `sha256` |
+| `progress` | `lessonId` | Completion and resume state | `lessonId`, `progressPercent`, `completed`, `lastOpenedAt`, `updatedAt` |
+| `studySessions` | `id` | Measured active study intervals | `id`, `lessonId`, `startedAt`, `endedAt`, `durationSeconds` |
+| `quizResults` | `id` | Objective assessment history | `id`, `lessonId`, `assessmentId`, `answer`, `correct`, `submittedAt` |
+| `bookmarks` | `id` | Saved lesson locations | `id`, `lessonId`, `createdAt` |
+| `notes` | `id` | Private learner notes | `id`, `lessonId`, `body`, `updatedAt` |
+| `flashcards` | `id` | Flashcard review state | `id`, `lessonId`, `cardId`, `reviewCount`, `lastReviewedAt` |
+| `goals` | `id` | Private learning goals | `id`, `title`, `targetLessonIds`, `completed`, `createdAt` |
+| `offlinePackages` | `departmentId` | Explicit package status and estimate | `departmentId`, `packageVersion`, `status`, `byteEstimate`, `lessonIds` |
+| `backups` | `id` | Internal recovery points | `id`, `createdAt`, `schemaVersion`, `stores` |
+| `meta` | `key` | Reserved migration metadata | `key`, `value` |
 
-All records carry `schemaVersion`, `createdAt` where applicable, `updatedAt` where mutable, and an `origin` field for imported data. Notes and profile data are private local data.
+Mutable records carry timestamps appropriate to their store. The backup envelope carries `schemaVersion`; imported records retain their record fields and are not silently discarded. Notes, progress, goals and backup data are private local data.
 
 ## Migration strategy
 
@@ -40,11 +33,12 @@ All records carry `schemaVersion`, `createdAt` where applicable, `updatedAt` whe
 6. Test every migration from a fixture of the immediately previous version and at least one older version.
 7. Export/import before public release; imports validate schema, reject unknown dangerous values and never overwrite silently.
 
-### Planned versions
+### Runtime versions
 
-- **v1:** `preferences`, `progress`, `schema_meta`.
-- **v2:** `study_sessions`, `notes`, `bookmarks`, `exports`; add timestamps and progress position.
-- **v3:** goals, plans, assessments, projects, flashcards, content packages, search documents and offline-download state.
+- **v1:** initial progress, session, quiz, bookmark, note, flashcard, goal and offline-package stores.
+- **v2:** add `backups` and `meta` stores without deleting v1 learner data. This is the current runtime version.
+
+The implementation is in [`src/data/learnerDb.ts`](../src/data/learnerDb.ts). `onupgradeneeded` applies only forward migrations. Imports validate the backup envelope and create a fresh internal backup before merging. Restore clears and repopulates only learner stores from a selected internal backup; it never touches content packages or preferences.
 
 ## Data safety requirements
 

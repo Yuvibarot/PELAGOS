@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; no lesson is yet published
-**Version:** 0.2.0
+**Status:** Authoring contract backed by `content/schema.json`; five reference lessons are `needs-verification`, none published
+**Version:** 0.4.0
 
 ## Lesson completeness contract
 
@@ -70,6 +70,8 @@ interface LessonRecord {
 }
 ```
 
+The Phase 03 runtime representation uses localized titles and full inline arrays for media, animations, assessments, flashcards and references. `content/schema.json` is authoritative for the exact JSON shape. `src/content/validator.ts` compiles the draft 2020-12 schema with Ajv and the registry excludes invalid records instead of rendering them silently.
+
 Every text field shown to learners must have an English and Hinglish value unless the field is a proper name, equation, unit or source title. Hinglish is Roman-script Hindi naturally mixed with English scientific vocabulary; it is not word-for-word translation.
 
 ## Equations and numerical examples
@@ -118,4 +120,8 @@ Each item must include a rationale for every answer path, difficulty, prerequisi
 ## Schema authority
 
 The machine-readable contract is [`content/schema.json`](content/schema.json). It covers lesson, formula, visual, simulation, assessment, flashcard-set, reference and practical-project records. This JSON Schema validates structure; it does not by itself establish scientific truth or translation quality. Those remain human review gates.
+
+## Phase 04 learner-data boundary
+
+Lesson content is immutable package data. Completion, progress, study sessions, quiz attempts, bookmarks, notes, flashcard review state, goals, offline package records and backups belong to the versioned local IndexedDB layer. Content components call typed repositories; content JSON never embeds private learner data. Dashboard numbers are derived from stored records and empty states are shown when no activity exists.
 

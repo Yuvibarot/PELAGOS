@@ -2,9 +2,9 @@
 
 **From the Abyss to the Cosmos.**
 
-## Phase 02 status
+## Phase 04 status
 
-The PELAGOS visual identity and responsive application shell are now implemented. Substantive academic content remains intentionally unimplemented and governed by the Phase 01 blueprint.
+The PELAGOS visual identity, responsive application shell, schema-driven lesson engine and local-first learning infrastructure are implemented. Five substantive reference lessons are available with `needs-verification` status; the rest of the curriculum remains governed by the Phase 01 blueprint.
 
 The repository includes:
 
@@ -20,8 +20,12 @@ The repository includes:
 - original SVG wordmark, favicon and procedural ocean-to-cosmos landing scene;
 - department directory, department blueprint pages, academic navigation, local search, settings and design-system demonstration;
 - unit and Playwright shell tests.
+- five bilingual reference lessons with KaTeX, animations, assessments and flashcards;
+- native IndexedDB progress, sessions, notes, bookmarks, goals, backups and migration boundary;
+- dashboard, planner, prerequisite-aware recommendations and explicit offline department package controls;
+- installable web app metadata, versioned service-worker caches and offline fallback.
 
-The blueprint still contains no substantive published lessons. Inventory entries are not placeholders for learner-facing pages; they are authoring contracts that must be replaced by reviewed bilingual content in later batches.
+No lesson is published yet. Inventory entries are not placeholders for learner-facing pages; they are authoring contracts that must be replaced by reviewed bilingual content in later batches.
 
 ## Start with the project
 

@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-12
-**Phase:** Phase 02 — visual identity and application shell
-**Overall status:** `Shell implemented; substantive academic content intentionally not started`
+**Phase:** Phase 04 — personal learning dashboard and offline infrastructure
+**Overall status:** `Phase 03 content engine and Phase 04 local learning infrastructure implemented; scientific review and broad authoring remain queued`
 
 ## Repository baseline
 
@@ -11,6 +11,8 @@
 - Phase 01 adds a reproducible curriculum generator, generated manifest, dependency graph, content schema, IndexedDB design and architecture/test strategy.
 - Phase 02 adds the React/TypeScript/Vite runtime, visual identity, responsive shell, local search, theme/motion preferences and reusable design-system demonstration.
 - The full manifest is lazy-loaded; a generated lightweight summary powers the initial shell and directory/search surfaces.
+- Phase 03 adds validated schema-driven bilingual lesson packages, KaTeX equations, accessible animation playback, hierarchy routes and five complete reference lessons.
+- Phase 04 adds native IndexedDB repositories, migration/versioning, progress/check persistence, dashboard/planner/recommendations, explicit offline package controls, PWA metadata/service worker and backup/recovery actions.
 
 ## Phase 01 and Phase 02 completed
 
@@ -34,11 +36,11 @@
 
 ## Explicitly not completed
 
-- No substantive bilingual lesson is authored or published.
-- No scientific claim is marked `scientifically-reviewed`.
-- No scientific simulator or lesson animation is implemented; the landing scene is a procedural orientation visual, not a scientific model.
-- PWA packaging, IndexedDB learner-data adapter and offline content downloads are not implemented.
-- Academic routes outside the Phase 02 shell remain truthful planned/queued states.
+- No lesson is published or marked `scientifically-reviewed`; the five reference lessons are `needs-verification` with checked source candidates.
+- The five reference animations are educational SVG/state models, not certified simulators or operational tools.
+- Only five lessons have authored packages; the remaining curriculum manifest records are still blueprints.
+- PWA shell caching and explicit authored-lesson package storage are implemented; package update UX, quota measurement and multi-version migration fixtures remain future hardening.
+- The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
 ## Decisions
 
@@ -51,8 +53,11 @@
 | D-005 | Phase 02 locks a lean React/Vite shell toolchain without adding heavy scientific dependencies | Keeps the shell maintainable on the target device while leaving model-specific packages for later phases | Accepted |
 | D-006 | Full curriculum manifest is dynamically loaded; summary is bundled | Keeps the initial shell light while preserving the complete catalogue for academic routes | Accepted |
 | D-007 | Phase 02 uses original SVG/procedural visuals only | Avoids external asset licensing and CDN dependencies during shell work | Accepted |
+| D-008 | Phase 03 stores complete lesson packages as validated JSON and lazy-loads the content registry | Keeps scientific truth in structured records and protects the initial shell bundle | Accepted |
+| D-009 | Phase 04 uses native IndexedDB plus Cache Storage instead of a wrapper or backend | Keeps learner data local, auditable and dependency-light | Accepted |
+| D-010 | Dashboard metrics are computed only from stored activity | Prevents fabricated progress, streaks or study-time claims | Accepted |
 
 ## Recommended next phase
 
-**Phase 03 — executable content foundation and first authored batch.** Add the validated content loader, versioned IndexedDB adapter and one complete bilingual D01 lesson only after its source records and scientific visual model are reviewed. Do not author the remaining blueprint records automatically.
+**Phase 05 — reviewed ocean-core authoring and learning-loop hardening.** Human-review the five reference packages, add source passage mappings, measure package quotas/update behavior and author the next deliberate lesson batch without converting blueprints into filler.
 

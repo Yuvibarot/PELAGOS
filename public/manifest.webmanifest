@@ -1,0 +1,13 @@
+{
+  "name": "PELAGOS — Institute of Ocean, Earth & Beyond",
+  "short_name": "PELAGOS",
+  "description": "Offline-first bilingual learning for ocean, Earth and beyond disciplines.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06151b",
+  "theme_color": "#06151b",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

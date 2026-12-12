@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 02 shell implemented; academic content and offline data layers deferred
-**Version:** 0.3.0-shell
+**Status:** Phase 04 personal learning and offline infrastructure implemented; review and scale hardening remain
+**Version:** 0.4.0
 **Date:** 2026-12-12
 
 ## Architecture principles
@@ -120,16 +120,18 @@ AppShell
     └── ReferenceDirectory / CareerRecords / OfflinePackageManager
 ```
 
-Content components receive validated records and do not fetch sources or write IndexedDB directly. Pure model functions have no React, DOM, network or persistence imports. Repositories expose typed operations to feature hooks. A component must not render an enabled-looking control without behavior.
+Content components receive validated records and do not fetch sources or write IndexedDB directly. Pure model functions have no React, DOM, network or persistence imports. `src/data/learnerDb.ts` owns typed IndexedDB operations; feature components call repository functions rather than reaching into stores. A component must not render an enabled-looking control without behavior.
+
+Phase 03 content currently lives in `content/lessons/*.json`, is validated at runtime with Ajv 2020-12 and loaded through `src/content/registry.ts`. Invalid records are excluded from the registry and render a truthful integrity error route. KaTeX and the lesson registry are lazy-loaded so the shell does not pay the lesson bundle cost on initial entry.
 
 ## Offline and PWA strategy
 
-1. Cache the small application shell and bundled essential assets.
+1. Cache the small application shell and bundled essential assets with the versioned `public/sw.js` service worker.
 2. Offer explicit department/content-package downloads with package version, byte estimate, last-review date and offline coverage.
-3. Store packages in Cache Storage or IndexedDB according to asset type; never silently download a large dataset.
+3. Store explicit authored department packages in Cache Storage and the `offlinePackages` IndexedDB store; never silently download a large dataset.
 4. Keep private progress, notes, bookmarks and preferences in IndexedDB; service-worker updates never clear them.
-5. External maps, live data, paper links and optional AI degrade to a cited offline explanation.
-6. Provide export/import before public release and test updates against old local data.
+5. External maps, live data, paper links and optional AI degrade to a cited offline explanation; the built shell does not require them.
+6. Provide internal recovery points and JSON export/import before public release; imports validate and create a safety copy first.
 7. PWA installability is useful but not a prerequisite for reading core content after an explicit package download.
 
 ## Asset organization

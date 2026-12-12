@@ -6,6 +6,7 @@ import { Icon } from './Icon';
 import { SearchDialog } from './SearchDialog';
 
 const navItems = [
+  { href: '/dashboard', label: 'Dashboard' },
   { href: '/curriculum', label: 'Curriculum' },
   { href: '/departments', label: 'Departments' },
   { href: '/labs', label: 'Laboratories' },

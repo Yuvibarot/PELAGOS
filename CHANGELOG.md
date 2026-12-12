@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0 — Phase 03 content engine and Phase 04 local learning infrastructure — 2026-12-12
+
+- Added schema-driven bilingual lesson packages and Ajv 2020-12 runtime validation with malformed-content blocking.
+- Added five `needs-verification` reference lessons for ocean pressure, buoyancy, sonar, geographical coordinates and underwater navigation.
+- Added English, Hinglish and bilingual rendering, KaTeX equations, worked examples, accessible animation controls, lesson TOC/progress/navigation, assessments, flashcards and source boundaries.
+- Added native IndexedDB v2 stores for progress, sessions, quiz results, bookmarks, notes, flashcards, goals, offline packages, backups and metadata.
+- Added personal dashboard, prerequisite-aware recommendations, local study planner, lesson notes/bookmarks and data-safety export/import/recovery UI.
+- Added installable web app metadata, versioned service-worker caches, offline fallback and explicit department package controls.
+- Added unit/content/data tests and production Playwright coverage for cached lesson reload with network disabled.
+
 ## 2026-12-12 — 0.3.0 / Phase 02 visual identity and application shell
 
 - Added a production React/TypeScript/Vite shell with a lean locked dependency set.
