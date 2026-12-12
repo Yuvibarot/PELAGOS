@@ -1,0 +1,771 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L2-M06-C01-L01",
+  "title": {
+    "en": "Control Fundamentals",
+    "hinglish": "Control Fundamentals"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L2",
+  "moduleId": "D18-L2-M06",
+  "chapterId": "D18-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 45,
+  "prerequisites": [
+    {
+      "id": "D18-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Control Fundamentals using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Control Fundamentals ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Control Fundamentals example and interpret the result with assumptions visible.",
+      "hinglish": "Control Fundamentals ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Control Fundamentals model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Control Fundamentals model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Control engineering connects a model of a physical system to a decision that changes its future state. Proportional, integral and derivative terms are ways to use present error, accumulated error and error trend. The mathematics is accessible, but safe control requires plant dynamics, actuator limits, sampling, delays, stability analysis and qualified testing.",
+      "sections": [
+        {
+          "id": "D18-M06-S01",
+          "heading": "From error to action",
+          "paragraphs": [
+            "The proportional term responds to present error, the integral term accumulates error over time and the derivative term responds to a change in error. Their units and gains must be consistent with the actuator command. A PID expression is a controller structure, not a promise that every gain choice will work.",
+            "In an AUV depth loop, the measured variable may be pressure-derived depth while the actuator is a thruster or buoyancy command. Between them are vehicle dynamics, flow, saturation and delay. In an ROV heading loop, joystick input, compass bias and tether effects change the problem."
+          ]
+        },
+        {
+          "id": "D18-M06-S02",
+          "heading": "Sampling, noise and saturation",
+          "paragraphs": [
+            "A digital controller acts at discrete times. The derivative term can amplify measurement noise, while the integral term can wind up when an actuator is saturated. Practical systems use filtering, rate limits, anti-windup and state checks, but each addition changes the model and needs verification.",
+            "A single numerical output is deliberately insufficient for judging stability. Inspect a time series, input limits, overshoot, settling, steady-state error, disturbance response and failure behavior. Never tune a real vehicle, pressure system or propulsion system from this teaching laboratory."
+          ]
+        },
+        {
+          "id": "D18-M06-S03",
+          "heading": "Control as a safety-aware discipline",
+          "paragraphs": [
+            "A controller should have a defined operating envelope, a fallback state and a way to detect invalid sensor data. Electrical isolation, watchdogs, command arbitration and independent limits can reduce common risks, but they do not remove the need for system-level hazard analysis.",
+            "For conceptual work, use a toy plant and document every assumption. For optional low-voltage projects, use only bench hardware with current limiting, no exposed hazardous energy and a supervisor. Professional marine control adds certification, environmental qualification, fault analysis and acceptance testing."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Control engineering physical system ke model ko aise decision se connect karta hai jo future state change karta hai. Proportional, integral aur derivative terms present error, accumulated error aur error trend use karne ke tareeke hain. Mathematics accessible hai, lekin safe control ko plant dynamics, actuator limits, sampling, delays, stability analysis aur qualified testing chahiye.",
+      "sections": [
+        {
+          "id": "D18-M06-S01",
+          "heading": "Error se action tak",
+          "paragraphs": [
+            "Proportional term present error respond karta hai, integral term time ke saath error accumulate karta hai, derivative term error change respond karta hai. Units aur gains actuator command ke saath consistent hone chahiye. PID expression controller structure hai, every gain choice work karegi aisa promise nahi.",
+            "AUV depth loop mein measured variable pressure-derived depth ho sakta hai aur actuator thruster ya buoyancy command. Beech mein vehicle dynamics, flow, saturation aur delay hote hain. ROV heading loop mein joystick input, compass bias aur tether effects problem change karte hain."
+          ]
+        },
+        {
+          "id": "D18-M06-S02",
+          "heading": "Sampling, noise aur saturation",
+          "paragraphs": [
+            "Digital controller discrete times par act karta hai. Derivative term measurement noise amplify kar sakta hai, integral term actuator saturation mein wind up kar sakta hai. Practical systems filtering, rate limits, anti-windup aur state checks use karte hain, lekin each addition model change karta hai aur verification chahiye.",
+            "Single numerical output stability judge karne ke liye deliberately insufficient hai. Time series, input limits, overshoot, settling, steady-state error, disturbance response aur failure behavior inspect karo. Real vehicle, pressure system ya propulsion system ko teaching laboratory se tune mat karo."
+          ]
+        },
+        {
+          "id": "D18-M06-S03",
+          "heading": "Control ko safety-aware discipline ki tarah dekhna",
+          "paragraphs": [
+            "Controller ko defined operating envelope, fallback state aur invalid sensor data detect karne ka tareeka chahiye. Electrical isolation, watchdogs, command arbitration aur independent limits common risks reduce kar sakte hain, lekin system-level hazard analysis ki need remove nahi karte.",
+            "Conceptual work ke liye toy plant use karo aur every assumption document karo. Optional low-voltage projects bench hardware, current limiting, no exposed hazardous energy aur supervisor ke saath karo. Professional marine control certification, environmental qualification, fault analysis aur acceptance testing add karta hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "PID",
+      "definition": {
+        "en": "Controller structure combining proportional, integral and derivative error terms.",
+        "hinglish": "Proportional, integral aur derivative error terms combine karne wala controller structure."
+      }
+    },
+    {
+      "term": "Overshoot",
+      "definition": {
+        "en": "Response amount that passes beyond the target before returning.",
+        "hinglish": "Response ka target se aage nikalna aur phir return karna."
+      }
+    },
+    {
+      "term": "Settling time",
+      "definition": {
+        "en": "Time for a response to remain within a stated band around its target.",
+        "hinglish": "Response ko target ke around stated band mein remain karne ka time."
+      }
+    },
+    {
+      "term": "Anti-windup",
+      "definition": {
+        "en": "A strategy that limits integral accumulation when the actuator cannot follow the command.",
+        "hinglish": "Actuator command follow na kar sake to integral accumulation limit karne wali strategy."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M06-EQ01",
+      "latex": "u(t)=K_pe(t)+K_i\\int e(t)dt+K_d\\frac{de}{dt}",
+      "caption": {
+        "en": "Continuous-time PID structure; implementation needs discretization and bounds.",
+        "hinglish": "Continuous-time PID structure; implementation ko discretization aur bounds chahiye."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "u",
+          "name": {
+            "en": "control output",
+            "hinglish": "control output"
+          },
+          "unit": "command unit",
+          "meaning": {
+            "en": "actuator command",
+            "hinglish": "actuator command"
+          }
+        },
+        {
+          "symbol": "e",
+          "name": {
+            "en": "error",
+            "hinglish": "error"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "reference minus measurement",
+            "hinglish": "reference minus measurement"
+          }
+        },
+        {
+          "symbol": "K_p",
+          "name": {
+            "en": "proportional gain",
+            "hinglish": "proportional gain"
+          },
+          "unit": "command/output",
+          "meaning": {
+            "en": "present-error gain",
+            "hinglish": "present-error gain"
+          }
+        },
+        {
+          "symbol": "K_i",
+          "name": {
+            "en": "integral gain",
+            "hinglish": "integral gain"
+          },
+          "unit": "command/(output·s)",
+          "meaning": {
+            "en": "accumulated-error gain",
+            "hinglish": "accumulated-error gain"
+          }
+        },
+        {
+          "symbol": "K_d",
+          "name": {
+            "en": "derivative gain",
+            "hinglish": "derivative gain"
+          },
+          "unit": "command·s/output",
+          "meaning": {
+            "en": "error-rate gain",
+            "hinglish": "error-rate gain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M06-EQ02",
+      "latex": "e_k=r_k-y_k",
+      "caption": {
+        "en": "Discrete-time tracking error.",
+        "hinglish": "Discrete-time tracking error."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "e_k",
+          "name": {
+            "en": "sampled error",
+            "hinglish": "sampled error"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "error at sample k",
+            "hinglish": "sample k ka error"
+          }
+        },
+        {
+          "symbol": "r_k",
+          "name": {
+            "en": "sampled reference",
+            "hinglish": "sampled reference"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "reference at sample k",
+            "hinglish": "reference at sample k"
+          }
+        },
+        {
+          "symbol": "y_k",
+          "name": {
+            "en": "sampled output",
+            "hinglish": "sampled output"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "measurement at sample k",
+            "hinglish": "sample k ki measurement"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M06-X01",
+      "title": {
+        "en": "One discrete PID action",
+        "hinglish": "One discrete PID action"
+      },
+      "knownValues": [
+        {
+          "en": "Setpoint=10; measurement=7; Kp=1; Ki=0.2; Kd=0.1; Δt=0.5 s.",
+          "hinglish": "Setpoint=10; measurement=7; Kp=1; Ki=0.2; Kd=0.1; Δt=0.5 s."
+        }
+      ],
+      "steps": [
+        {
+          "en": "e=10−7=3.",
+          "hinglish": "e=10−7=3."
+        },
+        {
+          "en": "Integral approximation eΔt=3×0.5=1.5; one-step derivative approximation e/Δt=6.",
+          "hinglish": "Integral approximation eΔt=3×0.5=1.5; one-step derivative approximation e/Δt=6."
+        },
+        {
+          "en": "u≈1×3+0.2×1.5+0.1×6=4.5 command units.",
+          "hinglish": "u≈1×3+0.2×1.5+0.1×6=4.5 command units."
+        }
+      ],
+      "result": {
+        "en": "One-step illustrative output u≈4.5 command units.",
+        "hinglish": "One-step illustrative output u≈4.5 command units."
+      },
+      "interpretation": {
+        "en": "This approximation has no plant response, saturation, previous-error history or stability evidence.",
+        "hinglish": "Is approximation mein plant response, saturation, previous-error history ya stability evidence nahi hai."
+      },
+      "significantFigures": {
+        "en": "The result is intentionally rounded to two significant figures because gains and time step are illustrative.",
+        "hinglish": "Result intentionally two significant figures mein rounded hai kyunki gains aur time step illustrative hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Control Fundamentals: a bounded systems visual",
+        "hinglish": "Control Fundamentals: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Control Fundamentals with labelled stages, variables and boundaries.",
+        "hinglish": "Control Fundamentals ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L2-M06-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L2-M06-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Control Fundamentals visual model",
+        "hinglish": "Control Fundamentals visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D18-M06-PID",
+      "kind": "pid-control",
+      "title": {
+        "en": "Single-step PID control",
+        "hinglish": "Single-step PID control"
+      },
+      "purpose": {
+        "en": "Change a setpoint, measurement and gains to inspect one discrete PID action.",
+        "hinglish": "Setpoint, measurement aur gains change karke one discrete PID action inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Change the setpoint, measurement, gains and time step.",
+          "hinglish": "Setpoint, measurement, gains aur time step change karo."
+        },
+        {
+          "en": "State why one output sample cannot establish stability or safe tuning for a vehicle.",
+          "hinglish": "State karo ki one output sample vehicle ki stability ya safe tuning establish kyun nahi kar sakta."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "setpoint",
+          "label": {
+            "en": "Setpoint",
+            "hinglish": "Setpoint"
+          },
+          "type": "number",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 10,
+          "unit": "unit"
+        },
+        {
+          "id": "measured",
+          "label": {
+            "en": "Measured value",
+            "hinglish": "Measured value"
+          },
+          "type": "number",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 7,
+          "unit": "unit"
+        },
+        {
+          "id": "kp",
+          "label": {
+            "en": "Proportional gain",
+            "hinglish": "Proportional gain"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 10,
+          "step": 0.01,
+          "defaultValue": 1,
+          "unit": "—"
+        },
+        {
+          "id": "ki",
+          "label": {
+            "en": "Integral gain",
+            "hinglish": "Integral gain"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 10,
+          "step": 0.01,
+          "defaultValue": 0.2,
+          "unit": "1/s"
+        },
+        {
+          "id": "kd",
+          "label": {
+            "en": "Derivative gain",
+            "hinglish": "Derivative gain"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 10,
+          "step": 0.01,
+          "defaultValue": 0.1,
+          "unit": "s"
+        },
+        {
+          "id": "dt",
+          "label": {
+            "en": "Time step",
+            "hinglish": "Time step"
+          },
+          "type": "number",
+          "min": 0.01,
+          "max": 10,
+          "step": 0.01,
+          "defaultValue": 0.5,
+          "unit": "s"
+        }
+      ],
+      "staticFallback": {
+        "en": "A measured-value marker, setpoint marker and control-action arrow are the static fallback.",
+        "hinglish": "Measured-value marker, setpoint marker aur control-action arrow static fallback hain."
+      },
+      "assumptions": [
+        {
+          "en": "The derivative term uses a one-step error approximation and integral windup is not modelled.",
+          "hinglish": "Derivative term one-step error approximation use karta hai aur integral windup model nahi hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Plant dynamics, actuator saturation, delays, rate limits, noise filtering, anti-windup and stability margins are excluded.",
+          "hinglish": "Plant dynamics, actuator saturation, delays, rate limits, noise filtering, anti-windup aur stability margins exclude hain."
+        }
+      ],
+      "sourceRequirement": "University of Michigan PID tutorial; this is a single-step educational model, not a vehicle tuning tool."
+    }
+  ],
+  "applications": [
+    {
+      "en": "AUV depth, heading or velocity loops use measured state and actuator commands with explicit delay and saturation handling.",
+      "hinglish": "AUV depth, heading ya velocity loops measured state aur actuator commands use karte hain, explicit delay aur saturation handling ke saath."
+    },
+    {
+      "en": "ROV pilots and navigation systems may combine human commands, feedback loops and supervisory limits.",
+      "hinglish": "ROV pilots aur navigation systems human commands, feedback loops aur supervisory limits combine kar sakte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Toy plant response plot with sampled sensor and actuator limits.",
+      "hinglish": "Sampled sensor aur actuator limits ke saath toy plant response plot."
+    },
+    {
+      "en": "Pressure, inertial and motor-state telemetry used only as labelled educational examples.",
+      "hinglish": "Labelled educational examples ke roop mein pressure, inertial aur motor-state telemetry."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lab shows one discrete update and uses a simplified derivative approximation.",
+      "hinglish": "Lab one discrete update show karta hai aur simplified derivative approximation use karta hai."
+    },
+    {
+      "en": "No gain is presented as safe or tuned for a real vehicle.",
+      "hinglish": "Koi gain real vehicle ke liye safe ya tuned present nahi kiya gaya."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Closed-loop stability requires the plant, sampling, delays and controller to be analyzed together.",
+      "hinglish": "Closed-loop stability ko plant, sampling, delays aur controller ko saath analyze karna hota hai."
+    },
+    {
+      "en": "Control commands must be bounded and qualified before any physical test.",
+      "hinglish": "Physical test se pehle control commands bounded aur qualified hone chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L2-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Control Fundamentals relationship to compute the requested quantity.",
+        "hinglish": "Worked Control Fundamentals relationship use karke requested quantity compute karo."
+      },
+      "answer": 4.5,
+      "unit": "command units",
+      "tolerance": 0.045,
+      "explanation": {
+        "en": "The worked example gives 4.5 command units; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 4.5 command units deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M06-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Control Fundamentals to a real marine system?",
+        "hinglish": "Real marine system par Control Fundamentals apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Control Fundamentals is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Control Fundamentals scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L2-M06-F01",
+      "front": {
+        "en": "What boundary should be stated in Control Fundamentals?",
+        "hinglish": "Control Fundamentals mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M06-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M06-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-UMICH-PID-2026",
+      "authority": "University of Michigan",
+      "title": "Control Tutorials: PID Controller Design",
+      "urlOrDoi": "https://ctms.engin.umich.edu/CTMS/index.php?example=Introduction&section=ControlDigital&section=ControlPID",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-FEEDBACK",
+        "D18-C-PID",
+        "D18-C-STABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The tutorial introduces feedback and PID behavior in a modeled system; its examples are not tuned marine-vehicle controllers.",
+        "hinglish": "Tutorial modeled system mein feedback aur PID behavior introduce karta hai; examples tuned marine-vehicle controllers nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NI-SAMPLING-2026",
+      "authority": "National Instruments",
+      "title": "Acquiring an Analog Signal: Bandwidth, Nyquist Sampling Theorem, and Aliasing",
+      "urlOrDoi": "https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-SAMPLING",
+        "D18-C-FILTERING",
+        "D18-C-DATA-ACQUISITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The article explains sampling, aliasing, resolution and anti-alias filtering; actual acquisition needs device-specific specifications and validation.",
+        "hinglish": "Article sampling, aliasing, resolution aur anti-alias filtering explain karta hai; actual acquisition ko device-specific specifications aur validation chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L2-M05-C01-L01",
+    "D17-L2-M06-C01-L01"
+  ]
+}

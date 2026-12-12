@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-12
-**Phase:** Phase 05 — D17 Applied Physics & Fluid Mechanics authoring batch
-**Overall status:** `D17 bounded authoring batch and seven physics experiments implemented; scientific, bilingual and accessibility review remains queued`
+**Phase:** Phase 05 — D18 Electronics, Control & Instrumentation authoring batch
+**Overall status:** `D18 bounded authoring batch and five electronics/control laboratories implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -15,6 +15,7 @@
 - Phase 04 adds native IndexedDB repositories, migration/versioning, progress/check persistence, dashboard/planner/recommendations, explicit offline package controls, PWA metadata/service worker and backup/recovery actions.
 - The D16 batch adds 11 structured bilingual lesson packages spanning school-level revision through master's preparation, with eight local mathematics laboratories and marine applications.
 - The D17 batch adds 11 structured bilingual lesson packages covering mechanics, fluid statics/dynamics, waves, thermal transport, optics, electricity, magnetism and physical-model validation, with seven local physics experiments.
+- The D18 batch adds 11 structured bilingual lesson packages covering circuits, components, embedded systems, interfaces, sampling, signal processing, feedback, state-space control, fault detection, marine reliability and research-prototyping boundaries, with five local electronics/control laboratories.
 
 ## Phase 01 and Phase 02 completed
 
@@ -38,13 +39,15 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 27 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 38 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Twenty-seven lessons now have authored packages: five reference lessons, eleven D16 mathematics lessons and eleven D17 physics lessons. The remaining 237 curriculum manifest records are still blueprints.
+- Thirty-eight lessons now have authored packages: five reference lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 226 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
+- D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
 - D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - D17 experiments are bounded educational models with static SVG fallbacks; they are not vessel, aircraft, spacecraft, pressure-hull, propulsion or instrument-certification tools.
+- D18 laboratories are bounded educational models with static SVG fallbacks; they are not electrical design, marine connector qualification, pressure-system, propulsion, vehicle-tuning or instrument-certification tools.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -67,8 +70,9 @@
 | D-013 | D16 is authored as one substantive lesson package per curriculum module before deeper chapter splitting | Preserves breadth without superficial lesson counts while establishing a reusable mathematical quality standard | Accepted |
 | D-014 | Mathematics laboratories keep calculation logic local to the validated lesson contract and expose assumptions/limitations beside the visual | Makes the educational model inspectable and keeps scientific computation separate from persistence and route code | Accepted |
 | D-015 | D17 uses the same lesson-level laboratory contract for bounded physics experiments | Keeps interactive mechanics and fluid reasoning data-driven, accessible and visibly limited without introducing a heavy simulation dependency | Accepted |
+| D-016 | D18 uses five explicit lesson-level laboratory kinds for circuit, calibration, sampling, filtering and PID intuition | Covers the requested electronics/control mechanisms while keeping calculations inspectable, low-memory and clearly non-operational | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D17 packages and seven experiments, alongside the still-open D16 review: verify equations, units, numerical examples, source passages, Roman-script Hinglish parity, keyboard/screen-reader behavior and static fallbacks. Do not begin another department until these review gates are recorded.
+**Exact next action:** Human-review the 11 D18 packages and five laboratories together with the still-open D16 and D17 gates: verify circuit/control equations, numerical answers, source passages, Roman-script Hinglish parity, electrical safety boundaries, marine reliability wording, keyboard/screen-reader behavior and static fallbacks. Do not begin another department until these review gates are recorded.
 

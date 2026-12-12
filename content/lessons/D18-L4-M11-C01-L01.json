@@ -1,0 +1,668 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L4-M11-C01-L01",
+  "title": {
+    "en": "Research Instrument Prototyping Boundaries",
+    "hinglish": "Research Instrument Prototyping Boundaries"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L4",
+  "moduleId": "D18-L4-M11",
+  "chapterId": "D18-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 75,
+  "prerequisites": [
+    {
+      "id": "D18-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D18-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Research Instrument Prototyping Boundaries using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Research Instrument Prototyping Boundaries ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Research Instrument Prototyping Boundaries example and interpret the result with assumptions visible.",
+      "hinglish": "Research Instrument Prototyping Boundaries ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Research Instrument Prototyping Boundaries model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Research Instrument Prototyping Boundaries model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Research instrumentation is not only a circuit or a model. It is a chain from question to measurand, sensor, interface, calibration, data record, uncertainty statement and decision. Prototyping is valuable when it makes that chain testable. It becomes dangerous when a bench demonstration is mistaken for a pressure-rated, electrically qualified or mission-ready system.",
+      "sections": [
+        {
+          "id": "D18-M11-S01",
+          "heading": "From research question to instrument requirement",
+          "paragraphs": [
+            "A useful requirement names the measurand, range, resolution, bandwidth, uncertainty target, environment, time base, data product and acceptance evidence. “Build an ocean sensor” is not a requirement; “estimate conductivity over a stated range under a documented temperature and pressure envelope” is closer, but still needs a method and reference.",
+            "Start with a measurement architecture: sensor, excitation, analog front end, isolation, ADC, processor, storage, telemetry and metadata. Mark which elements are conceptual, which are prototype-only and which require an approved standard or qualified supplier."
+          ]
+        },
+        {
+          "id": "D18-M11-S02",
+          "heading": "Marine environmental protection and reliability",
+          "paragraphs": [
+            "Protection is a layered argument: compatible materials and coatings, enclosure and sealing concept, cable and connector management, galvanic compatibility, contamination control, thermal path, vibration awareness and an inspection/maintenance record. The exact design depends on exposure, depth, pressure, mission duration and applicable qualification requirements.",
+            "Electrical isolation can manage reference differences and fault paths, but it does not automatically prevent corrosion, leakage, electromagnetic interference or mechanical failure. Do not build or modify pressure vessels, penetrators, high-energy batteries or propulsion systems from this educational material."
+          ]
+        },
+        {
+          "id": "D18-M11-S03",
+          "heading": "Verification, validation and optional low-voltage work",
+          "paragraphs": [
+            "Verification asks whether the implementation follows the stated design; validation asks whether the instrument answers the intended scientific question. A low-voltage bench project can verify a conversion, timestamp, packet parser or filter with simulated input. It cannot validate ocean deployment, pressure tolerance, corrosion life or mission safety.",
+            "A good project report includes the requirement, schematic at a safe conceptual level, data dictionary, calibration references, uncertainty budget, test cases, failure observations and a clear “not for deployment” boundary. The value is in disciplined evidence, not in pretending a prototype is a product."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Research instrumentation sirf circuit ya model nahi. Yeh question se measurand, sensor, interface, calibration, data record, uncertainty statement aur decision tak ki chain hai. Prototyping tab valuable hai jab chain testable bane. Bench demonstration ko pressure-rated, electrically qualified ya mission-ready system samajhna dangerous ho sakta hai.",
+      "sections": [
+        {
+          "id": "D18-M11-S01",
+          "heading": "Research question se instrument requirement tak",
+          "paragraphs": [
+            "Useful requirement measurand, range, resolution, bandwidth, uncertainty target, environment, time base, data product aur acceptance evidence name karta hai. “Build an ocean sensor” requirement nahi; “documented temperature/pressure envelope mein stated range ki conductivity estimate karna” closer hai, par method aur reference phir bhi chahiye.",
+            "Measurement architecture se start karo: sensor, excitation, analog front end, isolation, ADC, processor, storage, telemetry aur metadata. Mark karo kaun conceptual hai, kaun prototype-only aur kaun approved standard ya qualified supplier maangta hai."
+          ]
+        },
+        {
+          "id": "D18-M11-S02",
+          "heading": "Marine environmental protection aur reliability",
+          "paragraphs": [
+            "Protection layered argument hai: compatible materials/coatings, enclosure/sealing concept, cable/connector management, galvanic compatibility, contamination control, thermal path, vibration awareness aur inspection/maintenance record. Exact design exposure, depth, pressure, mission duration aur applicable qualification requirements par depend karta hai.",
+            "Electrical isolation reference differences aur fault paths manage kar sakti hai, lekin corrosion, leakage, electromagnetic interference ya mechanical failure automatically prevent nahi karti. Is educational material se pressure vessels, penetrators, high-energy batteries ya propulsion systems build/modify mat karo."
+          ]
+        },
+        {
+          "id": "D18-M11-S03",
+          "heading": "Verification, validation aur optional low-voltage work",
+          "paragraphs": [
+            "Verification poochta hai implementation stated design follow karta hai ya nahi; validation poochta hai instrument intended scientific question answer karta hai ya nahi. Low-voltage bench project simulated input se conversion, timestamp, packet parser ya filter verify kar sakta hai. Ocean deployment, pressure tolerance, corrosion life ya mission safety validate nahi kar sakta.",
+            "Good project report requirement, safe conceptual-level schematic, data dictionary, calibration references, uncertainty budget, test cases, failure observations aur clear “not for deployment” boundary include karta hai. Value disciplined evidence mein hai, prototype ko product pretend karne mein nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Measurand",
+      "definition": {
+        "en": "Quantity intended to be measured in a defined measurement problem.",
+        "hinglish": "Defined measurement problem mein intended measured quantity."
+      }
+    },
+    {
+      "term": "Verification",
+      "definition": {
+        "en": "Evidence that an implementation meets its stated design or calculation requirements.",
+        "hinglish": "Implementation stated design ya calculation requirements meet karta hai iska evidence."
+      }
+    },
+    {
+      "term": "Validation",
+      "definition": {
+        "en": "Evidence that a method or instrument represents the intended phenomenon for its purpose.",
+        "hinglish": "Method ya instrument apne purpose ke liye intended phenomenon represent karta hai iska evidence."
+      }
+    },
+    {
+      "term": "Reliability",
+      "definition": {
+        "en": "Ability to perform a required function under stated conditions for a stated time.",
+        "hinglish": "Stated conditions aur time ke liye required function perform karne ki ability."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M11-EQ01",
+      "latex": "y=mx+b",
+      "caption": {
+        "en": "Calibration relation that must travel with range, conditions and uncertainty.",
+        "hinglish": "Range, conditions aur uncertainty ke saath travel karne wala calibration relation."
+      },
+      "modelType": "empirical",
+      "variables": [
+        {
+          "symbol": "y",
+          "name": {
+            "en": "estimated measurand",
+            "hinglish": "estimated measurand"
+          },
+          "unit": "physical unit",
+          "meaning": {
+            "en": "converted output",
+            "hinglish": "converted output"
+          }
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "en": "sensitivity",
+            "hinglish": "sensitivity"
+          },
+          "unit": "output/input",
+          "meaning": {
+            "en": "calibration slope",
+            "hinglish": "calibration slope"
+          }
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "en": "indication",
+            "hinglish": "indication"
+          },
+          "unit": "instrument unit",
+          "meaning": {
+            "en": "raw or indicated value",
+            "hinglish": "raw ya indicated value"
+          }
+        },
+        {
+          "symbol": "b",
+          "name": {
+            "en": "offset",
+            "hinglish": "offset"
+          },
+          "unit": "physical unit",
+          "meaning": {
+            "en": "zero offset",
+            "hinglish": "zero offset"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M11-EQ02",
+      "latex": "u_c=\\sqrt{u_1^2+u_2^2+\\cdots}",
+      "caption": {
+        "en": "Illustrative combined standard uncertainty for independent components.",
+        "hinglish": "Independent components ke liye illustrative combined standard uncertainty."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "u_c",
+          "name": {
+            "en": "combined uncertainty",
+            "hinglish": "combined uncertainty"
+          },
+          "unit": "measurement unit",
+          "meaning": {
+            "en": "combined standard uncertainty",
+            "hinglish": "combined standard uncertainty"
+          }
+        },
+        {
+          "symbol": "u_i",
+          "name": {
+            "en": "component uncertainty",
+            "hinglish": "component uncertainty"
+          },
+          "unit": "measurement unit",
+          "meaning": {
+            "en": "one uncertainty contribution",
+            "hinglish": "one uncertainty contribution"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M11-X01",
+      "title": {
+        "en": "A two-source uncertainty sketch",
+        "hinglish": "Two-source uncertainty sketch"
+      },
+      "knownValues": [
+        {
+          "en": "u_1=0.20 unit; u_2=0.30 unit; independent illustrative components.",
+          "hinglish": "u_1=0.20 unit; u_2=0.30 unit; independent illustrative components."
+        }
+      ],
+      "steps": [
+        {
+          "en": "u_c=√(0.20²+0.30²)=√0.13.",
+          "hinglish": "u_c=√(0.20²+0.30²)=√0.13."
+        },
+        {
+          "en": "u_c≈0.36 unit.",
+          "hinglish": "u_c≈0.36 unit."
+        },
+        {
+          "en": "Attach the result to a measurand, calibration condition and coverage convention; do not call it a field accuracy claim.",
+          "hinglish": "Result ko measurand, calibration condition aur coverage convention se attach karo; field accuracy claim mat bolo."
+        }
+      ],
+      "result": {
+        "en": "u_c≈0.36 unit in the stated simplified model.",
+        "hinglish": "Stated simplified model mein u_c≈0.36 unit."
+      },
+      "interpretation": {
+        "en": "Uncertainty arithmetic is only one part of instrument validation.",
+        "hinglish": "Uncertainty arithmetic instrument validation ka sirf one part hai."
+      },
+      "significantFigures": {
+        "en": "Report 0.36 unit to two significant figures and preserve the component assumptions.",
+        "hinglish": "0.36 unit two significant figures mein report karo aur component assumptions preserve karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Research Instrument Prototyping Boundaries: a bounded systems visual",
+        "hinglish": "Research Instrument Prototyping Boundaries: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Research Instrument Prototyping Boundaries with labelled stages, variables and boundaries.",
+        "hinglish": "Research Instrument Prototyping Boundaries ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L4-M11-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Research Instrument Prototyping Boundaries visual model",
+        "hinglish": "Research Instrument Prototyping Boundaries visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A research vessel instrument plan links the scientific question to sensors, connectors, telemetry, calibration and recovery records.",
+      "hinglish": "Research vessel instrument plan scientific question ko sensors, connectors, telemetry, calibration aur recovery records se link karta hai."
+    },
+    {
+      "en": "AUV and ROV prototypes can use simulated sonar, navigation or environmental signals to test data contracts before qualified hardware integration.",
+      "hinglish": "AUV aur ROV prototypes qualified hardware integration se pehle simulated sonar, navigation ya environmental signals se data contracts test kar sakte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Requirement table, data dictionary, calibration record, uncertainty budget and failure log.",
+      "hinglish": "Requirement table, data dictionary, calibration record, uncertainty budget aur failure log."
+    },
+    {
+      "en": "Isolated low-voltage bench electronics only when supervised and explicitly marked not for deployment.",
+      "hinglish": "Supervised isolated low-voltage bench electronics, explicitly not for deployment marked."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Uncertainty components are treated as independent only for the illustrative calculation.",
+      "hinglish": "Illustrative calculation mein uncertainty components independent treat kiye gaye hain."
+    },
+    {
+      "en": "Environmental protection is discussed as an awareness checklist, not as a construction specification.",
+      "hinglish": "Environmental protection awareness checklist ki tarah discussed hai, construction specification ki tarah nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Real reliability evidence needs materials, qualification tests, maintenance and domain review.",
+      "hinglish": "Real reliability evidence ko materials, qualification tests, maintenance aur domain review chahiye."
+    },
+    {
+      "en": "No project here authorizes electrical, pressure-system, diving, propulsion or mission operations.",
+      "hinglish": "Koi project electrical, pressure-system, diving, propulsion ya mission operations authorize nahi karta."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L4-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Research Instrument Prototyping Boundaries relationship to compute the requested quantity.",
+        "hinglish": "Worked Research Instrument Prototyping Boundaries relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.36,
+      "unit": "unit",
+      "tolerance": 0.0036,
+      "explanation": {
+        "en": "The worked example gives 0.36 unit; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 0.36 unit deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L4-M11-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Research Instrument Prototyping Boundaries to a real marine system?",
+        "hinglish": "Real marine system par Research Instrument Prototyping Boundaries apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Research Instrument Prototyping Boundaries is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Research Instrument Prototyping Boundaries scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L4-M11-F01",
+      "front": {
+        "en": "What boundary should be stated in Research Instrument Prototyping Boundaries?",
+        "hinglish": "Research Instrument Prototyping Boundaries mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L4-M11-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L4-M11-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-TRACEABILITY-2026",
+      "authority": "NIST",
+      "title": "Metrological Traceability: Frequently Asked Questions and NIST Policy",
+      "urlOrDoi": "https://www.nist.gov/metrology/metrological-traceability",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CALIBRATION",
+        "D18-C-RELIABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST explains documented calibration chains and uncertainty; traceability alone does not guarantee fitness for every purpose.",
+        "hinglish": "NIST documented calibration chains aur uncertainty explain karta hai; traceability akeli har purpose ke liye fitness guarantee nahi karti."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CTD-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "CTD",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/ctd/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CTD",
+        "D18-C-INSTRUMENTATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CTD packages as electronic instruments measuring conductivity, temperature and depth; instrument-specific calibration and deployment procedures are outside this lesson.",
+        "hinglish": "NOAA CTD packages ko conductivity, temperature aur depth measure karne wale electronic instruments ke roop mein describe karta hai; instrument-specific calibration aur deployment procedures is lesson ke bahar hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ARDUINO-API-2026",
+      "authority": "Arduino",
+      "title": "Arduino Language Reference",
+      "urlOrDoi": "https://docs.arduino.cc/language-reference/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-ADC",
+        "D18-C-MICROCONTROLLERS",
+        "D18-C-SERIAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "Arduino documents API behavior such as analog I/O and Serial; board-specific voltage, resolution and electrical limits must be checked in the current board documentation.",
+        "hinglish": "Arduino analog I/O aur Serial jaise API behavior document karta hai; board-specific voltage, resolution aur electrical limits current board documentation se check karne chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-RPI-HARDWARE-2026",
+      "authority": "Raspberry Pi",
+      "title": "Raspberry Pi computer hardware documentation",
+      "urlOrDoi": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-RPI",
+        "D18-C-PROTOCOLS",
+        "D18-C-GPIO-SAFETY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The documentation describes GPIO, UART, SPI, I2C and 3.3 V boundaries for Raspberry Pi hardware; it is not permission to connect unknown loads.",
+        "hinglish": "Documentation Raspberry Pi hardware ke GPIO, UART, SPI, I2C aur 3.3 V boundaries batata hai; unknown loads connect karne ki permission nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L3-M09-C01-L01",
+    "D17-L4-M11-C01-L01"
+  ]
+}

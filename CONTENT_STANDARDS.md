@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 27 lessons are `needs-verification`, none published
-**Version:** 0.6.0
+**Status:** Authoring contract backed by `content/schema.json`; 38 lessons are `needs-verification`, none published
+**Version:** 0.7.0
 
 ## Lesson completeness contract
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — Phase 05 D18 Electronics, Control & Instrumentation batch — 2026-12-12
+
+- Added 11 schema-validated bilingual D18 lessons spanning circuit fundamentals, components, ADCs, embedded systems, Arduino/Raspberry Pi interfaces, telemetry, sampling, filtering, feedback, PID, state-space control, fault detection, calibration, marine connectors, corrosion, isolation, reliability and research-prototyping boundaries.
+- Connected D18 to sonar, AUVs, ROVs, navigation systems, CTD/ocean monitoring and research-vessel telemetry.
+- Added five bounded interactive laboratories with local controls, SVG visuals, bilingual calculations, static fallbacks, assumptions and limitations: circuit, sensor calibration, sampling, filtering and PID control.
+- Added checked D18 source candidates from NIST, OpenStax, Arduino, Raspberry Pi, NOAA Ocean Exploration, University of Michigan and National Instruments; all packages remain `needs-verification` pending human review.
+- Added registry, unit and Playwright coverage for D18 records and laboratory routes.
+
 ## 0.6.0 — Phase 05 D17 Applied Physics & Fluid Mechanics batch — 2026-12-12
 
 - Added 11 schema-validated bilingual D17 lessons spanning mechanics, Newton’s laws, momentum, energy, torque, rotation, gravitation, fluid properties, hydrostatics, buoyancy, stability, viscosity, drag, continuity, Bernoulli, laminar/turbulent flow, Reynolds number, waves, sound, thermodynamics, heat transfer, optics, refraction, electricity, magnetism and physical-model validation.

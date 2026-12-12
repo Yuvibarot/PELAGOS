@@ -1,0 +1,646 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L3-M07-C01-L01",
+  "title": {
+    "en": "State-Space Control",
+    "hinglish": "State-Space Control"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L3",
+  "moduleId": "D18-L3-M07",
+  "chapterId": "D18-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D18-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L3-M05-C01-L01",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain State-Space Control using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "State-Space Control ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical State-Space Control example and interpret the result with assumptions visible.",
+      "hinglish": "State-Space Control ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the State-Space Control model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye State-Space Control model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "State-space models describe a dynamic system with a vector of internal variables, inputs and measured outputs. They are useful when a marine vehicle has coupled motion, several sensors, actuator allocation or a need to reason about observability and controllability. They are also easy to overtrust: a neat matrix is still a model with a frame, scale, operating point and uncertainty.",
+      "sections": [
+        {
+          "id": "D18-M07-S01",
+          "heading": "States, inputs and outputs",
+          "paragraphs": [
+            "A state contains enough information, under the chosen model, to predict future behavior when future inputs are known. For a simple vehicle model, state might include position and velocity; for an instrument, it might include a sensor bias or filter memory. Different models choose different states.",
+            "The matrices A, B, C and D encode local relationships: A evolves the state, B maps inputs, C maps state to outputs and D represents direct input-to-output coupling. Units matter in every row and column; mixing degrees, radians, meters and counts silently can invalidate a derivation."
+          ]
+        },
+        {
+          "id": "D18-M07-S02",
+          "heading": "Eigenvalues and stability intuition",
+          "paragraphs": [
+            "For a continuous linear model, eigenvalues of A describe natural modes near an operating point. Negative real parts indicate decay in the simplest continuous-time interpretation; a zero or positive real part requires more careful analysis. Discrete-time systems use different conditions, and nonlinear or time-varying systems cannot be reduced to one slogan.",
+            "A marine vehicle model can change with speed, depth, payload, tether tension, current and actuator saturation. Linearization is a local approximation. Validate the operating region and compare model predictions with sensor data before using an eigenvalue result to make a design decision."
+          ]
+        },
+        {
+          "id": "D18-M07-S03",
+          "heading": "Observability and controllability",
+          "paragraphs": [
+            "An unmeasured state may still affect a sensor indirectly, and an actuator may influence only some modes. Observability asks whether internal state can be reconstructed from outputs; controllability asks whether inputs can move the state in the model. These are structural questions, not claims that a real sensor or actuator is healthy.",
+            "For sonar, navigation and ocean-monitoring systems, state estimates inherit sensor calibration, timing and noise. A mathematically observable model can become practically weak when sensors are poorly placed, correlated, delayed or unavailable."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "State-space models dynamic system ko internal variables, inputs aur measured outputs ke vector se describe karte hain. Marine vehicle coupled motion, several sensors, actuator allocation ya observability/controllability reasoning maangta ho to useful hote hain. Inhe overtrust karna easy hai: neat matrix bhi frame, scale, operating point aur uncertainty wala model hai.",
+      "sections": [
+        {
+          "id": "D18-M07-S01",
+          "heading": "States, inputs aur outputs",
+          "paragraphs": [
+            "State chosen model ke under future behavior predict karne ke liye enough information contain karta hai jab future inputs known hon. Simple vehicle model mein position aur velocity ho sakte hain; instrument mein sensor bias ya filter memory ho sakta hai. Different models different states choose karte hain.",
+            "Matrices A, B, C aur D local relationships encode karte hain: A state evolve karta hai, B inputs map karta hai, C state ko outputs mein map karta hai aur D direct input-to-output coupling represent karta hai. Har row/column mein units matter karte hain; degrees, radians, meters aur counts mix karna derivation invalidate kar sakta hai."
+          ]
+        },
+        {
+          "id": "D18-M07-S02",
+          "heading": "Eigenvalues aur stability intuition",
+          "paragraphs": [
+            "Continuous linear model mein A ke eigenvalues operating point ke paas natural modes describe karte hain. Simplest continuous-time interpretation mein negative real parts decay indicate karte hain; zero ya positive real part ko careful analysis chahiye. Discrete-time systems ki conditions different hoti hain, nonlinear ya time-varying system ko one slogan se reduce nahi kar sakte.",
+            "Marine vehicle model speed, depth, payload, tether tension, current aur actuator saturation ke saath change kar sakta hai. Linearization local approximation hai. Eigenvalue result se design decision lene se pehle operating region validate aur model predictions ko sensor data se compare karo."
+          ]
+        },
+        {
+          "id": "D18-M07-S03",
+          "heading": "Observability aur controllability",
+          "paragraphs": [
+            "Unmeasured state sensor ko indirectly affect kar sakta hai, aur actuator sirf kuch modes influence kar sakta hai. Observability poochti hai internal state outputs se reconstruct ho sakta hai ya nahi; controllability poochti hai inputs model mein state move kar sakte hain ya nahi. Yeh structural questions hain, sensor/actuator health claims nahi.",
+            "Sonar, navigation aur ocean-monitoring systems mein state estimates sensor calibration, timing aur noise inherit karte hain. Mathematically observable model practical mein weak ho sakta hai jab sensors poorly placed, correlated, delayed ya unavailable hon."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "State vector",
+      "definition": {
+        "en": "Ordered variables chosen to represent the dynamic condition of a model.",
+        "hinglish": "Model ki dynamic condition represent karne ke liye chosen ordered variables."
+      }
+    },
+    {
+      "term": "Eigenvalue",
+      "definition": {
+        "en": "A scalar associated with a matrix mode under a stated eigenproblem.",
+        "hinglish": "Stated eigenproblem ke under matrix mode se associated scalar."
+      }
+    },
+    {
+      "term": "Observability",
+      "definition": {
+        "en": "Whether internal state information can be inferred from available outputs in a model.",
+        "hinglish": "Model mein available outputs se internal state information infer ho sakti hai ya nahi."
+      }
+    },
+    {
+      "term": "Controllability",
+      "definition": {
+        "en": "Whether model inputs can move the state as required over a stated horizon.",
+        "hinglish": "Stated horizon mein model inputs state ko required tareeke se move kar sakte hain ya nahi."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M07-EQ01",
+      "latex": "\\dot{x}=Ax+Bu,\\quad y=Cx+Du",
+      "caption": {
+        "en": "Linear continuous-time state-space model.",
+        "hinglish": "Linear continuous-time state-space model."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": {
+            "en": "state vector",
+            "hinglish": "state vector"
+          },
+          "unit": "mixed units",
+          "meaning": {
+            "en": "internal model variables",
+            "hinglish": "internal model variables"
+          }
+        },
+        {
+          "symbol": "u",
+          "name": {
+            "en": "input vector",
+            "hinglish": "input vector"
+          },
+          "unit": "input units",
+          "meaning": {
+            "en": "commands or disturbances",
+            "hinglish": "commands ya disturbances"
+          }
+        },
+        {
+          "symbol": "y",
+          "name": {
+            "en": "output vector",
+            "hinglish": "output vector"
+          },
+          "unit": "output units",
+          "meaning": {
+            "en": "measured outputs",
+            "hinglish": "measured outputs"
+          }
+        },
+        {
+          "symbol": "A,B,C,D",
+          "name": {
+            "en": "system matrices",
+            "hinglish": "system matrices"
+          },
+          "unit": "derived units",
+          "meaning": {
+            "en": "local model maps",
+            "hinglish": "local model maps"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M07-EQ02",
+      "latex": "A v=\\lambda v",
+      "caption": {
+        "en": "Eigenvalue equation for a nonzero mode vector.",
+        "hinglish": "Nonzero mode vector ke liye eigenvalue equation."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": {
+            "en": "state matrix",
+            "hinglish": "state matrix"
+          },
+          "unit": "derived units",
+          "meaning": {
+            "en": "state dynamics",
+            "hinglish": "state dynamics"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "mode vector",
+            "hinglish": "mode vector"
+          },
+          "unit": "state units",
+          "meaning": {
+            "en": "nonzero direction",
+            "hinglish": "nonzero direction"
+          }
+        },
+        {
+          "symbol": "λ",
+          "name": {
+            "en": "eigenvalue",
+            "hinglish": "eigenvalue"
+          },
+          "unit": "1/s",
+          "meaning": {
+            "en": "mode rate in continuous time",
+            "hinglish": "continuous time mein mode rate"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M07-X01",
+      "title": {
+        "en": "A scalar state mode",
+        "hinglish": "Scalar state mode"
+      },
+      "knownValues": [
+        {
+          "en": "A=[−0.4] s⁻¹; x(0)=2.0 units.",
+          "hinglish": "A=[−0.4] s⁻¹; x(0)=2.0 units."
+        }
+      ],
+      "steps": [
+        {
+          "en": "The only eigenvalue is λ=−0.4 s⁻¹.",
+          "hinglish": "Only eigenvalue λ=−0.4 s⁻¹ hai."
+        },
+        {
+          "en": "For the local continuous model, the mode decays with time scale 1/0.4=2.5 s.",
+          "hinglish": "Local continuous model ke liye mode 1/0.4=2.5 s time scale par decay karta hai."
+        },
+        {
+          "en": "This conclusion applies only near the model assumptions and does not certify a vehicle response.",
+          "hinglish": "Yeh conclusion sirf model assumptions ke paas apply hota hai aur vehicle response certify nahi karta."
+        }
+      ],
+      "result": {
+        "en": "λ=−0.4 s⁻¹; local decay time ≈2.5 s.",
+        "hinglish": "λ=−0.4 s⁻¹; local decay time ≈2.5 s."
+      },
+      "interpretation": {
+        "en": "The reciprocal gives a characteristic scale, not the time to reach exactly zero.",
+        "hinglish": "Reciprocal characteristic scale deta hai, exactly zero tak pahunchne ka time nahi."
+      },
+      "significantFigures": {
+        "en": "Keep the negative sign and units because they carry the stability interpretation.",
+        "hinglish": "Negative sign aur units rakho kyunki stability interpretation un par depend karti hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L3-M07-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "State-Space Control: a bounded systems visual",
+        "hinglish": "State-Space Control: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for State-Space Control with labelled stages, variables and boundaries.",
+        "hinglish": "State-Space Control ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L3-M07-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L3-M07-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "State-Space Control visual model",
+        "hinglish": "State-Space Control visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "AUV coupled surge, heave and yaw models can expose which modes are weakly damped near an operating point.",
+      "hinglish": "AUV coupled surge, heave aur yaw models operating point ke paas weakly damped modes expose kar sakte hain."
+    },
+    {
+      "en": "Navigation and sonar fusion can use state estimates, but observability depends on sensor placement, calibration and timing.",
+      "hinglish": "Navigation aur sonar fusion state estimates use kar sakte hain, lekin observability sensor placement, calibration aur timing par depend karti hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "State-estimation block diagram with pressure, inertial and velocity observations.",
+      "hinglish": "Pressure, inertial aur velocity observations wala state-estimation block diagram."
+    },
+    {
+      "en": "Eigenvalue table with units, operating point and validation range.",
+      "hinglish": "Units, operating point aur validation range wali eigenvalue table."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The model is linear and local around a declared operating point.",
+      "hinglish": "Model declared operating point ke around linear aur local hai."
+    },
+    {
+      "en": "Matrix units and state definitions are explicit.",
+      "hinglish": "Matrix units aur state definitions explicit hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Eigenvalues of a simplified model do not prove nonlinear vehicle stability.",
+      "hinglish": "Simplified model ke eigenvalues nonlinear vehicle stability prove nahi karte."
+    },
+    {
+      "en": "Practical observability and controllability need sensor/actuator health, noise and timing evidence.",
+      "hinglish": "Practical observability aur controllability ko sensor/actuator health, noise aur timing evidence chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L3-M07-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked State-Space Control relationship to compute the requested quantity.",
+        "hinglish": "Worked State-Space Control relationship use karke requested quantity compute karo."
+      },
+      "answer": 2.5,
+      "unit": "s",
+      "tolerance": 0.025,
+      "explanation": {
+        "en": "The worked example gives 2.5 s; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 2.5 s deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M07-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying State-Space Control to a real marine system?",
+        "hinglish": "Real marine system par State-Space Control apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "State-Space Control is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "State-Space Control scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L3-M07-F01",
+      "front": {
+        "en": "What boundary should be stated in State-Space Control?",
+        "hinglish": "State-Space Control mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M07-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M07-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-UMICH-PID-2026",
+      "authority": "University of Michigan",
+      "title": "Control Tutorials: PID Controller Design",
+      "urlOrDoi": "https://ctms.engin.umich.edu/CTMS/index.php?example=Introduction&section=ControlDigital&section=ControlPID",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-FEEDBACK",
+        "D18-C-PID",
+        "D18-C-STABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The tutorial introduces feedback and PID behavior in a modeled system; its examples are not tuned marine-vehicle controllers.",
+        "hinglish": "Tutorial modeled system mein feedback aur PID behavior introduce karta hai; examples tuned marine-vehicle controllers nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-ELECTRICAL",
+        "D18-C-CIRCUITS",
+        "D18-C-COMPONENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook supports introductory electricity, circuits, capacitors, current, resistance, diodes and magnetic topics; it is not a marine design standard.",
+        "hinglish": "Open textbook electricity, circuits, capacitors, current, resistance, diodes aur magnetic topics support karta hai; yeh marine design standard nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L2-M06-C01-L01",
+    "D16-L3-M05-C01-L01"
+  ]
+}

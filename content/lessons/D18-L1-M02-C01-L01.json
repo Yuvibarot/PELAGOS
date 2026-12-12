@@ -1,0 +1,578 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L1-M02-C01-L01",
+  "title": {
+    "en": "Feedback Intuition",
+    "hinglish": "Feedback Intuition"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L1",
+  "moduleId": "D18-L1-M02",
+  "chapterId": "D18-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 25,
+  "prerequisites": [
+    {
+      "id": "D18-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Feedback Intuition using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Feedback Intuition ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Feedback Intuition example and interpret the result with assumptions visible.",
+      "hinglish": "Feedback Intuition ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Feedback Intuition model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Feedback Intuition model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Feedback is a way to compare an intended condition with a measured condition and use the difference to decide an action. A thermostat, an AUV depth loop, an ROV camera pan system and a CTD winch monitor can all be discussed with the same conceptual loop: reference, sensor, controller, actuator, plant and feedback path.",
+      "sections": [
+        {
+          "id": "D18-M02-S01",
+          "heading": "Open loop and closed loop",
+          "paragraphs": [
+            "An open-loop action does not measure the outcome before deciding the next action. A closed-loop system measures an output and uses the error e=r−y to adjust an input. The word “closed” describes the information path, not a guarantee that the physical system is stable or safe.",
+            "Feedback can reject some disturbances, but only if the sensor observes the relevant variable, the timing is adequate and the actuator has authority. A depth controller that measures pressure but ignores a delayed or biased sensor can respond confidently to the wrong state."
+          ]
+        },
+        {
+          "id": "D18-M02-S02",
+          "heading": "Delay, saturation and stability intuition",
+          "paragraphs": [
+            "A controller acts through a physical plant with inertia, friction, fluid forces, sensor filtering and communication delays. If an action arrives after the system has already changed, the correction can overshoot. If an actuator saturates, more command does not produce more response, and an integrator may continue accumulating error.",
+            "Stability is a property of the connected dynamics, not of a gain value in isolation. Use plots, step responses and bounded models to build intuition; do not treat a toy response as evidence that an AUV, ROV, winch or propulsion system is tuned."
+          ]
+        },
+        {
+          "id": "D18-M02-S03",
+          "heading": "Feedback in ocean observation",
+          "paragraphs": [
+            "A CTD operator or autonomous platform may use sensor quality flags, cross-checks and mission constraints as a supervisory feedback loop even when no motor is being controlled. This broader view prevents the common mistake of reducing instrumentation to “read a number and trust it.”",
+            "In a research record, keep the reference, measured value, timestamp, correction, sensor status and decision visible. A feedback diagram is a scientific communication tool as well as a control concept."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Feedback intended condition ko measured condition se compare karke difference ke basis par action decide karne ka tareeka hai. Thermostat, AUV depth loop, ROV camera pan system aur CTD winch monitor ko same conceptual loop se discuss kar sakte hain: reference, sensor, controller, actuator, plant aur feedback path.",
+      "sections": [
+        {
+          "id": "D18-M02-S01",
+          "heading": "Open loop aur closed loop",
+          "paragraphs": [
+            "Open-loop action outcome measure kiye bina next action decide karta hai. Closed-loop system output measure karke error e=r−y se input adjust karta hai. “Closed” information path describe karta hai, stability ya safety guarantee nahi.",
+            "Feedback kuch disturbances reject kar sakta hai, lekin tabhi jab sensor relevant variable observe kare, timing adequate ho aur actuator ke paas authority ho. Pressure measure karne wala depth controller delayed ya biased sensor ko wrong state samajh kar confidently respond kar sakta hai."
+          ]
+        },
+        {
+          "id": "D18-M02-S02",
+          "heading": "Delay, saturation aur stability intuition",
+          "paragraphs": [
+            "Controller physical plant ke through act karta hai jahan inertia, friction, fluid forces, sensor filtering aur communication delays hote hain. Action late aaye to correction overshoot kar sakta hai. Actuator saturate ho to more command more response nahi deta, aur integrator error accumulate karta reh sakta hai.",
+            "Stability connected dynamics ki property hai, isolated gain value ki nahi. Plots, step responses aur bounded models se intuition banao; toy response ko AUV, ROV, winch ya propulsion tuning ka evidence mat samjho."
+          ]
+        },
+        {
+          "id": "D18-M02-S03",
+          "heading": "Ocean observation mein feedback",
+          "paragraphs": [
+            "CTD operator ya autonomous platform sensor quality flags, cross-checks aur mission constraints ko supervisory feedback loop ki tarah use kar sakta hai, chahe motor control na ho. Is broader view se “number read karo aur trust karo” wali mistake avoid hoti hai.",
+            "Research record mein reference, measured value, timestamp, correction, sensor status aur decision visible rakho. Feedback diagram scientific communication tool bhi hai aur control concept bhi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Reference",
+      "definition": {
+        "en": "Desired value or trajectory supplied to a feedback system.",
+        "hinglish": "Feedback system ko diya gaya desired value ya trajectory."
+      }
+    },
+    {
+      "term": "Error",
+      "definition": {
+        "en": "Difference between reference and measured output under a declared sign convention.",
+        "hinglish": "Declared sign convention ke under reference aur measured output ka difference."
+      }
+    },
+    {
+      "term": "Plant",
+      "definition": {
+        "en": "Physical process or system being influenced by a controller.",
+        "hinglish": "Controller jise influence karta hai woh physical process ya system."
+      }
+    },
+    {
+      "term": "Saturation",
+      "definition": {
+        "en": "A bound beyond which an actuator or signal cannot increase.",
+        "hinglish": "Woh bound jiske baad actuator ya signal increase nahi kar sakta."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M02-EQ01",
+      "latex": "e(t)=r(t)-y(t)",
+      "caption": {
+        "en": "Tracking error for a chosen reference and output convention.",
+        "hinglish": "Chosen reference aur output convention ka tracking error."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "e",
+          "name": {
+            "en": "error",
+            "hinglish": "error"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "reference minus measured output",
+            "hinglish": "reference minus measured output"
+          }
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "en": "reference",
+            "hinglish": "reference"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "desired value",
+            "hinglish": "desired value"
+          }
+        },
+        {
+          "symbol": "y",
+          "name": {
+            "en": "output",
+            "hinglish": "output"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "measured or observed value",
+            "hinglish": "measured ya observed value"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M02-X01",
+      "title": {
+        "en": "Depth error",
+        "hinglish": "Depth error"
+      },
+      "knownValues": [
+        {
+          "en": "Desired depth r=20 m; measured depth y=18.5 m.",
+          "hinglish": "Desired depth r=20 m; measured depth y=18.5 m."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Choose positive error as “desired minus measured.”",
+          "hinglish": "Positive error ko “desired minus measured” choose karo."
+        },
+        {
+          "en": "e=20−18.5=1.5 m.",
+          "hinglish": "e=20−18.5=1.5 m."
+        },
+        {
+          "en": "A controller would need a plant model and actuator limits before turning this error into a command.",
+          "hinglish": "Is error ko command mein turn karne se pehle controller ko plant model aur actuator limits chahiye."
+        }
+      ],
+      "result": {
+        "en": "e=1.5 m.",
+        "hinglish": "e=1.5 m."
+      },
+      "interpretation": {
+        "en": "The error is an information quantity, not automatically a safe motor command.",
+        "hinglish": "Error information quantity hai, automatically safe motor command nahi."
+      },
+      "significantFigures": {
+        "en": "The measurement is reported to the nearest 0.1 m, so keep one decimal place.",
+        "hinglish": "Measurement nearest 0.1 m par reported hai, isliye one decimal place rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Feedback Intuition: a bounded systems visual",
+        "hinglish": "Feedback Intuition: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Feedback Intuition with labelled stages, variables and boundaries.",
+        "hinglish": "Feedback Intuition ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L1-M02-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Feedback Intuition visual model",
+        "hinglish": "Feedback Intuition visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "AUV depth-hold and heading-hold systems compare desired and measured state, then account for delay and actuator limits.",
+      "hinglish": "AUV depth-hold aur heading-hold systems desired aur measured state compare karte hain, phir delay aur actuator limits account karte hain."
+    },
+    {
+      "en": "Ocean monitoring uses quality flags and independent sensors as supervisory feedback on data reliability.",
+      "hinglish": "Ocean monitoring data reliability par supervisory feedback ke liye quality flags aur independent sensors use karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Pressure sensor, inertial sensor, actuator command log and timestamped telemetry record.",
+      "hinglish": "Pressure sensor, inertial sensor, actuator command log aur timestamped telemetry record."
+    },
+    {
+      "en": "Closed-loop block diagram with a static step-response plot.",
+      "hinglish": "Static step-response plot ke saath closed-loop block diagram."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The reference, measured output and sign convention are explicit.",
+      "hinglish": "Reference, measured output aur sign convention explicit hain."
+    },
+    {
+      "en": "The example does not specify a vehicle, actuator or operating procedure.",
+      "hinglish": "Example kisi vehicle, actuator ya operating procedure ko specify nahi karta."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Toy feedback diagrams omit nonlinear dynamics, delays, saturation and failure modes.",
+      "hinglish": "Toy feedback diagrams nonlinear dynamics, delays, saturation aur failure modes omit karte hain."
+    },
+    {
+      "en": "Stability requires analysis of the connected system and evidence from qualified testing.",
+      "hinglish": "Stability ko connected system analysis aur qualified testing evidence chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L1-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Feedback Intuition relationship to compute the requested quantity.",
+        "hinglish": "Worked Feedback Intuition relationship use karke requested quantity compute karo."
+      },
+      "answer": 1.5,
+      "unit": "m",
+      "tolerance": 0.015,
+      "explanation": {
+        "en": "The worked example gives 1.5 m; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 1.5 m deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Feedback Intuition to a real marine system?",
+        "hinglish": "Real marine system par Feedback Intuition apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Feedback Intuition is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Feedback Intuition scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L1-M02-F01",
+      "front": {
+        "en": "What boundary should be stated in Feedback Intuition?",
+        "hinglish": "Feedback Intuition mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M02-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M02-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-UMICH-PID-2026",
+      "authority": "University of Michigan",
+      "title": "Control Tutorials: PID Controller Design",
+      "urlOrDoi": "https://ctms.engin.umich.edu/CTMS/index.php?example=Introduction&section=ControlDigital&section=ControlPID",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-FEEDBACK",
+        "D18-C-PID",
+        "D18-C-STABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The tutorial introduces feedback and PID behavior in a modeled system; its examples are not tuned marine-vehicle controllers.",
+        "hinglish": "Tutorial modeled system mein feedback aur PID behavior introduce karta hai; examples tuned marine-vehicle controllers nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CTD-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "CTD",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/ctd/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CTD",
+        "D18-C-INSTRUMENTATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CTD packages as electronic instruments measuring conductivity, temperature and depth; instrument-specific calibration and deployment procedures are outside this lesson.",
+        "hinglish": "NOAA CTD packages ko conductivity, temperature aur depth measure karne wale electronic instruments ke roop mein describe karta hai; instrument-specific calibration aur deployment procedures is lesson ke bahar hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L1-M01-C01-L01",
+    "D17-L1-M04-C01-L01"
+  ]
+}

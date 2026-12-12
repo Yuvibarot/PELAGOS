@@ -1,0 +1,809 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L2-M04-C01-L01",
+  "title": {
+    "en": "Analog and Digital Electronics",
+    "hinglish": "Analog aur Digital Electronics"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L2",
+  "moduleId": "D18-L2-M04",
+  "chapterId": "D18-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 45,
+  "prerequisites": [
+    {
+      "id": "D18-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Analog and Digital Electronics using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Analog aur Digital Electronics ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Analog and Digital Electronics example and interpret the result with assumptions visible.",
+      "hinglish": "Analog aur Digital Electronics ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Analog and Digital Electronics model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Analog aur Digital Electronics model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Analog electronics preserves continuously varying signals; digital electronics represents sampled states and decisions. Marine instrumentation uses both: a hydrophone front end may amplify an analog pressure variation, a filter may limit noise, an ADC may digitize it, and a processor may classify or transmit the record. Components matter because they shape time response, frequency response, isolation and failure behavior.",
+      "sections": [
+        {
+          "id": "D18-M04-S01",
+          "heading": "Capacitors, inductors, diodes and transistors",
+          "paragraphs": [
+            "A capacitor stores energy in an electric field and resists sudden voltage change in a dynamic model. An inductor stores energy in a magnetic field and resists sudden current change. A diode is direction-dependent in its conduction behavior, while a transistor can act as a switch or an amplifier when biased inside a stated model.",
+            "The same component can serve different roles. Capacitors can decouple a supply or form a filter; inductors can shape current in converters; diodes can protect against polarity or clamp a signal; transistors can drive a logic-level interface. “It works in a breadboard” is not evidence of marine reliability."
+          ]
+        },
+        {
+          "id": "D18-M04-S02",
+          "heading": "Signal conditioning and calibration",
+          "paragraphs": [
+            "Before an ADC, a signal may need scaling, buffering, filtering, isolation or protection. A sensor calibration relates a raw code to a reference quantity under known conditions. A two-point straight line is useful for learning, but real sensors can have offset, gain error, hysteresis, drift, cross-sensitivity, saturation and temperature dependence.",
+            "Calibration is a comparison, not a magic correction. Record the measurand, reference, environmental conditions, date, uncertainty, coefficients and valid range. For a seawater conductivity sensor, pressure, temperature, fouling and cell geometry can influence the result, so a generic line should never be presented as a field certificate."
+          ]
+        },
+        {
+          "id": "D18-M04-S03",
+          "heading": "Digital logic as an instrumentation decision",
+          "paragraphs": [
+            "Logic gates and transistors let an instrument make repeatable decisions such as “within range,” “packet valid” or “sensor fault flag.” That decision still inherits the analog chain, threshold choice and software assumptions. A binary status can be precise about a rule and still wrong about the physical world.",
+            "Electrical isolation can prevent a fault or ground potential from travelling between subsystems, but isolation components have ratings, parasitics and transfer limits. In a marine package, connector sealing, galvanic compatibility, strain relief and inspection belong in the reliability argument."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Analog electronics continuously varying signals preserve karta hai; digital electronics sampled states aur decisions represent karta hai. Marine instrumentation dono use karta hai: hydrophone front end analog pressure variation amplify kar sakta hai, filter noise limit kar sakta hai, ADC digitize kar sakta hai, aur processor record classify ya transmit kar sakta hai. Components time response, frequency response, isolation aur failure behavior shape karte hain.",
+      "sections": [
+        {
+          "id": "D18-M04-S01",
+          "heading": "Capacitors, inductors, diodes aur transistors",
+          "paragraphs": [
+            "Capacitor electric field mein energy store karta hai aur dynamic model mein sudden voltage change resist karta hai. Inductor magnetic field mein energy store karta hai aur sudden current change resist karta hai. Diode conduction mein direction-dependent hota hai, transistor stated bias model ke andar switch ya amplifier ban sakta hai.",
+            "Same component different roles serve kar sakta hai. Capacitors supply decouple ya filter bana sakte hain; inductors converters mein current shape kar sakte hain; diodes polarity protection ya signal clamp kar sakte hain; transistors logic-level interface drive kar sakte hain. “Breadboard par kaam karta hai” marine reliability ka evidence nahi."
+          ]
+        },
+        {
+          "id": "D18-M04-S02",
+          "heading": "Signal conditioning aur calibration",
+          "paragraphs": [
+            "ADC se pehle signal ko scaling, buffering, filtering, isolation ya protection ki need ho sakti hai. Sensor calibration raw code ko known conditions ke reference quantity se relate karta hai. Two-point straight line learning ke liye useful hai, lekin real sensors mein offset, gain error, hysteresis, drift, cross-sensitivity, saturation aur temperature dependence ho sakte hain.",
+            "Calibration comparison hai, magic correction nahi. Measurand, reference, environmental conditions, date, uncertainty, coefficients aur valid range record karo. Seawater conductivity sensor mein pressure, temperature, fouling aur cell geometry result affect kar sakte hain, isliye generic line field certificate nahi."
+          ]
+        },
+        {
+          "id": "D18-M04-S03",
+          "heading": "Digital logic ko instrumentation decision ki tarah dekhna",
+          "paragraphs": [
+            "Logic gates aur transistors instrument ko repeatable decisions lene dete hain jaise “within range,” “packet valid” ya “sensor fault flag.” Decision analog chain, threshold choice aur software assumptions inherit karta hai. Binary status rule ke baare mein precise ho sakta hai, physical world ke baare mein phir bhi wrong.",
+            "Electrical isolation fault ya ground potential ko subsystems ke beech travel karne se rok sakta hai, lekin isolation components ki ratings, parasitics aur transfer limits hoti hain. Marine package mein connector sealing, galvanic compatibility, strain relief aur inspection reliability argument ka part hain."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Capacitance",
+      "definition": {
+        "en": "Charge-storage parameter relating charge and voltage in a capacitor model.",
+        "hinglish": "Capacitor model mein charge aur voltage ko relate karne wala charge-storage parameter."
+      }
+    },
+    {
+      "term": "Inductance",
+      "definition": {
+        "en": "Parameter relating flux linkage and current change in an inductor model.",
+        "hinglish": "Inductor model mein flux linkage aur current change ko relate karne wala parameter."
+      }
+    },
+    {
+      "term": "Calibration",
+      "definition": {
+        "en": "A documented comparison between an indication and a reference under stated conditions.",
+        "hinglish": "Stated conditions ke under indication aur reference ka documented comparison."
+      }
+    },
+    {
+      "term": "Isolation",
+      "definition": {
+        "en": "A deliberate barrier that reduces direct conductive coupling between subsystems.",
+        "hinglish": "Subsystems ke beech direct conductive coupling reduce karne wali deliberate barrier."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M04-EQ01",
+      "latex": "Q=CV",
+      "caption": {
+        "en": "Capacitor charge model.",
+        "hinglish": "Capacitor charge model."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": {
+            "en": "charge",
+            "hinglish": "charge"
+          },
+          "unit": "C",
+          "meaning": {
+            "en": "stored charge",
+            "hinglish": "stored charge"
+          }
+        },
+        {
+          "symbol": "C",
+          "name": {
+            "en": "capacitance",
+            "hinglish": "capacitance"
+          },
+          "unit": "F",
+          "meaning": {
+            "en": "charge per volt",
+            "hinglish": "charge per volt"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "voltage",
+            "hinglish": "voltage"
+          },
+          "unit": "V",
+          "meaning": {
+            "en": "potential difference",
+            "hinglish": "potential difference"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M04-EQ02",
+      "latex": "\\tau=RC",
+      "caption": {
+        "en": "First-order RC time constant in a simplified circuit.",
+        "hinglish": "Simplified circuit ka first-order RC time constant."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "τ",
+          "name": {
+            "en": "time constant",
+            "hinglish": "time constant"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "response scale",
+            "hinglish": "response scale"
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "resistance",
+            "hinglish": "resistance"
+          },
+          "unit": "Ω",
+          "meaning": {
+            "en": "resistive parameter",
+            "hinglish": "resistive parameter"
+          }
+        },
+        {
+          "symbol": "C",
+          "name": {
+            "en": "capacitance",
+            "hinglish": "capacitance"
+          },
+          "unit": "F",
+          "meaning": {
+            "en": "capacitive parameter",
+            "hinglish": "capacitive parameter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M04-EQ03",
+      "latex": "y=mx+b",
+      "caption": {
+        "en": "Two-point linear calibration model.",
+        "hinglish": "Two-point linear calibration model."
+      },
+      "modelType": "empirical",
+      "variables": [
+        {
+          "symbol": "y",
+          "name": {
+            "en": "calibrated output",
+            "hinglish": "calibrated output"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "estimated measurand",
+            "hinglish": "estimated measurand"
+          }
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "en": "gain",
+            "hinglish": "gain"
+          },
+          "unit": "output/raw",
+          "meaning": {
+            "en": "slope",
+            "hinglish": "slope"
+          }
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "en": "raw reading",
+            "hinglish": "raw reading"
+          },
+          "unit": "raw unit",
+          "meaning": {
+            "en": "sensor indication",
+            "hinglish": "sensor indication"
+          }
+        },
+        {
+          "symbol": "b",
+          "name": {
+            "en": "offset",
+            "hinglish": "offset"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "intercept",
+            "hinglish": "intercept"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M04-X01",
+      "title": {
+        "en": "RC response scale",
+        "hinglish": "RC response scale"
+      },
+      "knownValues": [
+        {
+          "en": "R=10 kΩ; C=10 μF.",
+          "hinglish": "R=10 kΩ; C=10 μF."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Convert units: 10 kΩ=10,000 Ω and 10 μF=0.000010 F.",
+          "hinglish": "Units convert karo: 10 kΩ=10,000 Ω aur 10 μF=0.000010 F."
+        },
+        {
+          "en": "τ=RC=10,000×0.000010=0.10 s.",
+          "hinglish": "τ=RC=10,000×0.000010=0.10 s."
+        },
+        {
+          "en": "After one time constant, the first-order response has moved part-way toward its final value; the exact fraction depends on the circuit model.",
+          "hinglish": "One time constant ke baad first-order response final value ki taraf part-way move karta hai; exact fraction circuit model par depend karta hai."
+        }
+      ],
+      "result": {
+        "en": "τ=0.10 s.",
+        "hinglish": "τ=0.10 s."
+      },
+      "interpretation": {
+        "en": "The time constant is a response scale, not a complete filter specification or marine qualification.",
+        "hinglish": "Time constant response scale hai, complete filter specification ya marine qualification nahi."
+      },
+      "significantFigures": {
+        "en": "Report the time constant to two significant figures because both inputs are approximate.",
+        "hinglish": "Time constant ko two significant figures mein report karo kyunki dono inputs approximate hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Analog and Digital Electronics: a bounded systems visual",
+        "hinglish": "Analog aur Digital Electronics: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Analog and Digital Electronics with labelled stages, variables and boundaries.",
+        "hinglish": "Analog aur Digital Electronics ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L2-M04-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Analog and Digital Electronics visual model",
+        "hinglish": "Analog aur Digital Electronics visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D18-M04-SENSOR-CALIBRATION",
+      "kind": "sensor-calibration",
+      "title": {
+        "en": "Two-point sensor calibration",
+        "hinglish": "Two-point sensor calibration"
+      },
+      "purpose": {
+        "en": "Map two raw sensor readings to reference outputs and inspect the gain/offset model.",
+        "hinglish": "Do raw sensor readings ko reference outputs se map karke gain/offset model inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Change the two reference points and the raw reading.",
+          "hinglish": "Do reference points aur raw reading change karo."
+        },
+        {
+          "en": "Ask whether the linear calibration remains valid outside the reference range or after environmental change.",
+          "hinglish": "Poochho ki reference range ke bahar ya environmental change ke baad linear calibration valid rehti hai ya nahi."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "rawLow",
+          "label": {
+            "en": "Raw low point",
+            "hinglish": "Raw low point"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "defaultValue": 0,
+          "unit": "counts"
+        },
+        {
+          "id": "rawHigh",
+          "label": {
+            "en": "Raw high point",
+            "hinglish": "Raw high point"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 2000,
+          "step": 1,
+          "defaultValue": 1023,
+          "unit": "counts"
+        },
+        {
+          "id": "outputLow",
+          "label": {
+            "en": "Reference low",
+            "hinglish": "Reference low"
+          },
+          "type": "number",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 0,
+          "unit": "unit"
+        },
+        {
+          "id": "outputHigh",
+          "label": {
+            "en": "Reference high",
+            "hinglish": "Reference high"
+          },
+          "type": "number",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 10,
+          "unit": "unit"
+        },
+        {
+          "id": "rawReading",
+          "label": {
+            "en": "Raw reading",
+            "hinglish": "Raw reading"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2000,
+          "step": 1,
+          "defaultValue": 512,
+          "unit": "counts"
+        }
+      ],
+      "staticFallback": {
+        "en": "A calibration line with two reference points and a marked raw reading is the static fallback.",
+        "hinglish": "Do reference points aur marked raw reading wali calibration line static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The sensor response is linear and references are stable.",
+          "hinglish": "Sensor response linear hai aur references stable hain."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Hysteresis, drift, temperature, salinity, pressure, saturation, out-of-range readings and reference uncertainty are excluded.",
+          "hinglish": "Hysteresis, drift, temperature, salinity, pressure, saturation, out-of-range readings aur reference uncertainty exclude hain."
+        }
+      ],
+      "sourceRequirement": "NIST traceability guidance and NOAA CTD context; calibration coefficients require instrument-specific evidence."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Hydrophone and sonar electronics condition weak acoustic signals before digitization.",
+      "hinglish": "Hydrophone aur sonar electronics weak acoustic signals ko digitization se pehle condition karte hain."
+    },
+    {
+      "en": "A CTD package uses sensor interfaces, isolation and calibration coefficients to turn probe outputs into oceanographic variables.",
+      "hinglish": "CTD package probe outputs ko oceanographic variables mein turn karne ke liye sensor interfaces, isolation aur calibration coefficients use karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Passive RC filter, protected sensor input and isolated signal interface diagrams.",
+      "hinglish": "Protected sensor input, passive RC filter aur isolated signal interface diagrams."
+    },
+    {
+      "en": "Conductivity, temperature and pressure sensor front ends.",
+      "hinglish": "Conductivity, temperature aur pressure sensor front ends."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The RC and calibration equations are simplified first-order or linear models.",
+      "hinglish": "RC aur calibration equations simplified first-order ya linear models hain."
+    },
+    {
+      "en": "Component and reference values are treated as known for the worked example.",
+      "hinglish": "Worked example mein component aur reference values known treat kiye gaye hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Real filters have frequency-dependent loading, phase, parasitics and tolerances.",
+      "hinglish": "Real filters mein frequency-dependent loading, phase, parasitics aur tolerances hote hain."
+    },
+    {
+      "en": "Marine corrosion protection, isolation and connector qualification need standards, materials evidence and testing.",
+      "hinglish": "Marine corrosion protection, isolation aur connector qualification ko standards, materials evidence aur testing chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Analog and Digital Electronics relationship to compute the requested quantity.",
+        "hinglish": "Worked Analog aur Digital Electronics relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.1,
+      "unit": "s",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "The worked example gives 0.1 s; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 0.1 s deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Analog and Digital Electronics to a real marine system?",
+        "hinglish": "Real marine system par Analog aur Digital Electronics apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Analog and Digital Electronics is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Analog aur Digital Electronics scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L2-M04-F01",
+      "front": {
+        "en": "What boundary should be stated in Analog and Digital Electronics?",
+        "hinglish": "Analog aur Digital Electronics mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M04-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M04-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-ELECTRICAL",
+        "D18-C-CIRCUITS",
+        "D18-C-COMPONENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook supports introductory electricity, circuits, capacitors, current, resistance, diodes and magnetic topics; it is not a marine design standard.",
+        "hinglish": "Open textbook electricity, circuits, capacitors, current, resistance, diodes aur magnetic topics support karta hai; yeh marine design standard nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-TRACEABILITY-2026",
+      "authority": "NIST",
+      "title": "Metrological Traceability: Frequently Asked Questions and NIST Policy",
+      "urlOrDoi": "https://www.nist.gov/metrology/metrological-traceability",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CALIBRATION",
+        "D18-C-RELIABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST explains documented calibration chains and uncertainty; traceability alone does not guarantee fitness for every purpose.",
+        "hinglish": "NIST documented calibration chains aur uncertainty explain karta hai; traceability akeli har purpose ke liye fitness guarantee nahi karti."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CTD-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "CTD",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/ctd/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CTD",
+        "D18-C-INSTRUMENTATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CTD packages as electronic instruments measuring conductivity, temperature and depth; instrument-specific calibration and deployment procedures are outside this lesson.",
+        "hinglish": "NOAA CTD packages ko conductivity, temperature aur depth measure karne wale electronic instruments ke roop mein describe karta hai; instrument-specific calibration aur deployment procedures is lesson ke bahar hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L1-M03-C01-L01",
+    "D17-L2-M04-C01-L01"
+  ]
+}

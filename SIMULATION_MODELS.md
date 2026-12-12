@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 05 model register; D17 bounded educational experiments implemented, shared scientific-model extraction remains planned
-**Version:** 0.6.0
+**Status:** Phase 05 model register; D18 bounded electronics/control laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.7.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -65,4 +65,16 @@ These experiments are implemented inline in validated lesson records and rendere
 | `LAB-D17-M06-WAVES` | Wave and oscillation | c=λf, T=1/f, single harmonic | m, Hz, s, m/s | Linear single harmonic; no dispersion, breaking, current or boundaries |
 | `LAB-D17-M07-DRAG` | Drag and Reynolds number | D=½C_DρV²A and Re=ρVL/μ | N, kg/m³, m/s, m², Pa·s | Coefficient held fixed; shape, separation and regime transfer require evidence |
 | `LAB-D17-M10-REFRACTION` | Refraction at a boundary | n₁sinθ₁=n₂sinθ₂ | dimensionless, degree | Flat isotropic interface; no scattering, absorption, roughness or calibration |
+
+## Phase 05 D18 laboratory records
+
+These laboratories are implemented inline in validated lesson records and rendered by the local scientific laboratory adapter. They remain educational models until pure model functions, limit fixtures, scientific review and accessibility review are complete.
+
+| ID | Laboratory | Model basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `LAB-D18-M01-CIRCUIT` | Ohm’s law circuit | I=V/R and P=VI | V, Ω, A, W | Ideal one-resistor DC model; no wiring, mains or load-safety claim |
+| `LAB-D18-M04-SENSOR-CALIBRATION` | Two-point sensor calibration | y=mx+b | counts, output unit | Linear two-point map; no drift, hysteresis, environmental or certificate claim |
+| `LAB-D18-M05-SAMPLING` | Sampling and aliasing | f_N=f_s/2 and illustrative alias frequency | Hz | Single sinusoid, uniform sampling; no jitter, noise or DAQ qualification |
+| `LAB-D18-M06-PID` | Single-step PID control | u≈Kₚe+KᵢeΔt+K_de/Δt | output unit, s | One discrete update; no plant, saturation, delay or stability result |
+| `LAB-D18-M08-FILTERING` | One-step low-pass filter | yₙ=yₙ₋₁+α(xₙ−yₙ₋₁) | signal unit, Hz | First-order causal smoothing; no production filter or data-recovery claim |
 

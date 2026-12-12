@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 05 verification framework active; 27 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.6.0
+**Status:** Phase 05 verification framework active; 38 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.7.0
 **Date:** 2026-12-12
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -114,6 +114,23 @@ These sources were opened and checked on **2026-12-12** while authoring Applied 
 | `REF-NIST-SI-811-2026` | NIST | [Guide for the Use of the International System of Units (SI)](https://doi.org/10.6028/NIST.SP.811e2008) | Units, dimensions and physical reporting | Checked; human review queued |
 
 The D17 records use these source IDs with scope-and-limitations text. Human review must verify the equations, numerical examples, simplified-model boundaries and Hinglish parity before any record can advance beyond `needs-verification`.
+
+## Phase 05 D18 checked source records
+
+These sources were opened and checked on **2026-12-12** while authoring Electronics, Control & Instrumentation. They support bounded teaching claims and source-family selection; they do not approve the lesson packages, translations, electrical safety wording or laboratory models.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NIST-SI-811-2026` | NIST | [Guide for the Use of the International System of Units (SI)](https://doi.org/10.6028/NIST.SP.811e2008) | SI units, electrical quantities and reporting conventions | Checked; human review queued |
+| `REF-OPENSTAX-UP2-2026` | OpenStax | [University Physics Volume 2](https://openstax.org/details/books/university-physics-volume-2) | Electricity, circuits, capacitors, current, resistance, diodes and magnetic foundations | Checked; human review queued |
+| `REF-ARDUINO-API-2026` | Arduino | [Arduino Language Reference](https://docs.arduino.cc/language-reference/) | Analog I/O, digital I/O, Serial, SPI, Wire and embedded interface vocabulary | Checked; human review queued |
+| `REF-RPI-HARDWARE-2026` | Raspberry Pi | [Raspberry Pi computer hardware documentation](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) | GPIO, UART, SPI, I2C and 3.3 V hardware boundaries | Checked; human review queued |
+| `REF-NOAA-CTD-2026` | NOAA Ocean Exploration | [CTD](https://oceanexplorer.noaa.gov/technology/ctd/) | CTD sensor-package context and ocean instrumentation examples | Checked; human review queued |
+| `REF-NIST-TRACEABILITY-2026` | NIST | [Metrological Traceability: Frequently Asked Questions and NIST Policy](https://www.nist.gov/metrology/metrological-traceability) | Calibration chains, uncertainty and fitness-for-purpose boundaries | Checked; human review queued |
+| `REF-UMICH-PID-2026` | University of Michigan | [Control Tutorials: PID Controller Design](https://ctms.engin.umich.edu/CTMS/index.php?example=Introduction&section=ControlDigital&section=ControlPID) | Feedback, PID terms, response behavior and control limitations | Checked; human review queued |
+| `REF-NI-SAMPLING-2026` | National Instruments | [Acquiring an Analog Signal: Bandwidth, Nyquist Sampling Theorem, and Aliasing](https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html) | Sampling, aliasing, resolution and anti-alias filtering | Checked; human review queued |
+
+The D18 records use these source IDs with scope-and-limitations text. Human review must verify circuit and control equations, numerical answers, exact source passages, marine connector/corrosion wording, electrical safety boundaries, Hinglish parity and laboratory accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

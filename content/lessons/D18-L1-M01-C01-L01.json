@@ -1,0 +1,706 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L1-M01-C01-L01",
+  "title": {
+    "en": "Signals, Circuits and Measurements",
+    "hinglish": "Signals, Circuits aur Measurements"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L1",
+  "moduleId": "D18-L1-M01",
+  "chapterId": "D18-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 25,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Signals, Circuits and Measurements using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Signals, Circuits aur Measurements ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Signals, Circuits and Measurements example and interpret the result with assumptions visible.",
+      "hinglish": "Signals, Circuits aur Measurements ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Signals, Circuits and Measurements model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Signals, Circuits aur Measurements model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Electronics begins with a disciplined distinction between a physical quantity, a circuit variable and a measurement. Voltage is a potential difference, current is charge flow rate, resistance describes an opposition model, and power describes a rate of energy transfer. These ideas are small enough to calculate by hand and powerful enough to appear inside a sonar receiver, a CTD package, an AUV computer and a research vessel telemetry rack.",
+      "sections": [
+        {
+          "id": "D18-M01-S01",
+          "heading": "Voltage, current, resistance and power",
+          "paragraphs": [
+            "A circuit model names a reference node, a potential difference and a path for charge flow. Current has a direction convention; it is not a material substance that is “used up” by a resistor. Ohm’s law, V=IR, is a model for an ohmic element over a declared range, not a universal law for every component.",
+            "Power P=VI tells us how quickly electrical energy is transferred under the chosen sign convention. A sensor front end may use milliwatts while a motor driver handles much more; a number without a unit, reference direction and device boundary is not yet an engineering observation."
+          ]
+        },
+        {
+          "id": "D18-M01-S02",
+          "heading": "Series, parallel, AC and DC",
+          "paragraphs": [
+            "Series elements share a current in the ideal model and their resistances add. Parallel branches share a voltage and their conductances add. These rules are useful abstractions for a schematic, but real wires have resistance, sources have impedance and connectors add contact resistance and failure modes.",
+            "Direct current has a fixed polarity in the simplest model; alternating current changes with time and may reverse polarity. Marine instruments often combine DC power, switching converters, low-level analog signals and digital buses. Never infer safe handling from a classroom schematic: mains, batteries, stored charge and pressure-system interfaces require qualified procedures."
+          ]
+        },
+        {
+          "id": "D18-M01-S03",
+          "heading": "Measurement as an evidence chain",
+          "paragraphs": [
+            "A multimeter, ADC or oscilloscope does not reveal “the truth” without a defined measurand, range, reference, calibration state and uncertainty. For a marine sensor, record the channel, timestamp, unit, environmental context and conversion formula. A wiring fault, corrosion film or ground offset can create a plausible but wrong number.",
+            "A safe conceptual study can use labelled low-voltage diagrams, simulated values and isolated educational kits. Optional practical work must stay within supervised, low-voltage, current-limited equipment and manufacturer documentation; it must never become a recipe for mains wiring, pressure-hull penetrators or propulsion power systems."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Electronics ki shuruaat physical quantity, circuit variable aur measurement ke disciplined distinction se hoti hai. Voltage potential difference hai, current charge flow rate hai, resistance opposition model describe karta hai, aur power energy transfer rate describe karti hai. Yeh ideas haath se calculate karne jitne simple hain aur sonar receiver, CTD package, AUV computer aur research-vessel telemetry rack mein bhi milte hain.",
+      "sections": [
+        {
+          "id": "D18-M01-S01",
+          "heading": "Voltage, current, resistance aur power",
+          "paragraphs": [
+            "Circuit model reference node, potential difference aur charge-flow path name karta hai. Current direction convention rakhta hai; current resistor mein “use up” hone wali substance nahi hai. Ohm’s law V=IR declared range mein ohmic element ka model hai, har component ka universal law nahi.",
+            "Power P=VI chosen sign convention ke under electrical energy transfer ki rate batata hai. Sensor front end milliwatts use kar sakta hai aur motor driver much more; unit, reference direction aur device boundary ke bina number engineering observation nahi hai."
+          ]
+        },
+        {
+          "id": "D18-M01-S02",
+          "heading": "Series, parallel, AC aur DC",
+          "paragraphs": [
+            "Ideal model mein series elements current share karte hain aur resistances add hoti hain. Parallel branches voltage share karte hain aur conductances add hoti hain. Real wires resistance rakhte hain, sources impedance rakhte hain aur connectors contact resistance aur failure modes add karte hain.",
+            "Direct current simplest model mein fixed polarity rakhta hai; alternating current time ke saath polarity change karta hai. Marine instruments DC power, switching converters, low-level analog signals aur digital buses combine kar sakte hain. Classroom schematic se safe handling infer mat karo: mains, batteries, stored charge aur pressure-system interfaces qualified procedures maangte hain."
+          ]
+        },
+        {
+          "id": "D18-M01-S03",
+          "heading": "Measurement ko evidence chain ki tarah dekhna",
+          "paragraphs": [
+            "Multimeter, ADC ya oscilloscope defined measurand, range, reference, calibration state aur uncertainty ke bina “truth” reveal nahi karta. Marine sensor ke liye channel, timestamp, unit, environmental context aur conversion formula record karo. Wiring fault, corrosion film ya ground offset plausible but wrong number de sakta hai.",
+            "Safe conceptual study labelled low-voltage diagrams, simulated values aur isolated educational kits use kar sakti hai. Optional practical work supervised, low-voltage, current-limited equipment aur manufacturer documentation tak rahe; mains wiring, pressure-hull penetrators ya propulsion power systems ki recipe na bane."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Voltage",
+      "definition": {
+        "en": "Potential difference between two reference points, measured in volts.",
+        "hinglish": "Do reference points ke beech potential difference, volts mein measured."
+      }
+    },
+    {
+      "term": "Current",
+      "definition": {
+        "en": "Rate of charge flow, measured in amperes.",
+        "hinglish": "Charge flow ki rate, amperes mein measured."
+      }
+    },
+    {
+      "term": "Resistance",
+      "definition": {
+        "en": "A model parameter relating voltage and current for an ohmic element.",
+        "hinglish": "Ohmic element ke liye voltage aur current ko relate karne wala model parameter."
+      }
+    },
+    {
+      "term": "Measurand",
+      "definition": {
+        "en": "The quantity intended to be measured.",
+        "hinglish": "Woh quantity jise measure karna intended hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M01-EQ01",
+      "latex": "V=IR",
+      "caption": {
+        "en": "Ohm’s law for a stated ohmic model.",
+        "hinglish": "Stated ohmic model ke liye Ohm’s law."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": {
+            "en": "voltage",
+            "hinglish": "voltage"
+          },
+          "unit": "V",
+          "meaning": {
+            "en": "potential difference",
+            "hinglish": "potential difference"
+          }
+        },
+        {
+          "symbol": "I",
+          "name": {
+            "en": "current",
+            "hinglish": "current"
+          },
+          "unit": "A",
+          "meaning": {
+            "en": "charge flow rate",
+            "hinglish": "charge flow rate"
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "resistance",
+            "hinglish": "resistance"
+          },
+          "unit": "Ω",
+          "meaning": {
+            "en": "opposition parameter",
+            "hinglish": "opposition parameter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M01-EQ02",
+      "latex": "P=VI=I^2R=V^2/R",
+      "caption": {
+        "en": "Power identities for the same ohmic model.",
+        "hinglish": "Same ohmic model ke power identities."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": {
+            "en": "power",
+            "hinglish": "power"
+          },
+          "unit": "W",
+          "meaning": {
+            "en": "rate of energy transfer",
+            "hinglish": "energy transfer ki rate"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "voltage",
+            "hinglish": "voltage"
+          },
+          "unit": "V",
+          "meaning": {
+            "en": "potential difference",
+            "hinglish": "potential difference"
+          }
+        },
+        {
+          "symbol": "I",
+          "name": {
+            "en": "current",
+            "hinglish": "current"
+          },
+          "unit": "A",
+          "meaning": {
+            "en": "charge flow rate",
+            "hinglish": "charge flow rate"
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "resistance",
+            "hinglish": "resistance"
+          },
+          "unit": "Ω",
+          "meaning": {
+            "en": "opposition parameter",
+            "hinglish": "opposition parameter"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M01-X01",
+      "title": {
+        "en": "A low-voltage resistor model",
+        "hinglish": "Low-voltage resistor model"
+      },
+      "knownValues": [
+        {
+          "en": "V=12 V; R=6 Ω.",
+          "hinglish": "V=12 V; R=6 Ω."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use I=V/R.",
+          "hinglish": "I=V/R use karo."
+        },
+        {
+          "en": "I=12/6=2 A.",
+          "hinglish": "I=12/6=2 A."
+        },
+        {
+          "en": "Use P=VI=12×2=24 W.",
+          "hinglish": "P=VI=12×2=24 W use karo."
+        }
+      ],
+      "result": {
+        "en": "I=2 A and P=24 W in the stated ideal model.",
+        "hinglish": "Stated ideal model mein I=2 A aur P=24 W."
+      },
+      "interpretation": {
+        "en": "The result describes the model; it does not select a real resistor, wire gauge, connector or power supply.",
+        "hinglish": "Result model describe karta hai; yeh real resistor, wire gauge, connector ya power supply select nahi karta."
+      },
+      "significantFigures": {
+        "en": "Inputs have two significant figures, so report the teaching result as approximately 2.0 A and 24 W.",
+        "hinglish": "Inputs mein two significant figures hain, isliye teaching result approximately 2.0 A aur 24 W report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Signals, Circuits and Measurements: a bounded systems visual",
+        "hinglish": "Signals, Circuits aur Measurements: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Signals, Circuits and Measurements with labelled stages, variables and boundaries.",
+        "hinglish": "Signals, Circuits aur Measurements ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L1-M01-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Signals, Circuits and Measurements visual model",
+        "hinglish": "Signals, Circuits aur Measurements visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D18-M01-CIRCUIT",
+      "kind": "circuit",
+      "title": {
+        "en": "Ohm’s law circuit",
+        "hinglish": "Ohm’s law circuit"
+      },
+      "purpose": {
+        "en": "Change a low-voltage source and a single resistance to inspect current and electrical power.",
+        "hinglish": "Low-voltage source aur single resistance change karke current aur electrical power inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Change voltage and resistance, then keep V, I and P units visible.",
+          "hinglish": "Voltage aur resistance change karo, V, I aur P units visible rakho."
+        },
+        {
+          "en": "Treat the diagram as a calculation model, not as permission to wire an unknown source or load.",
+          "hinglish": "Diagram ko calculation model samjho; unknown source ya load wire karne ki permission mat samjho."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "voltage",
+          "label": {
+            "en": "Source voltage",
+            "hinglish": "Source voltage"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 24,
+          "step": 0.1,
+          "defaultValue": 12,
+          "unit": "V"
+        },
+        {
+          "id": "resistance",
+          "label": {
+            "en": "Resistance",
+            "hinglish": "Resistance"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 6,
+          "unit": "Ω"
+        }
+      ],
+      "staticFallback": {
+        "en": "A labelled source-resistor loop with current arrow and power readout is the static fallback.",
+        "hinglish": "Current arrow aur power readout wali labelled source-resistor loop static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The source is ideal DC and the resistor remains ohmic.",
+          "hinglish": "Source ideal DC hai aur resistor ohmic rehta hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Temperature dependence, source impedance, transients, insulation, mains voltage and load safety are excluded.",
+          "hinglish": "Temperature dependence, source impedance, transients, insulation, mains voltage aur load safety exclude hain."
+        }
+      ],
+      "sourceRequirement": "OpenStax circuit equations and NIST SI conventions; low-voltage educational model only."
+    }
+  ],
+  "applications": [
+    {
+      "en": "A sonar receiver converts a weak voltage signal into a digitized measurement after amplification and filtering.",
+      "hinglish": "Sonar receiver weak voltage signal ko amplification aur filtering ke baad digitized measurement mein convert karta hai."
+    },
+    {
+      "en": "A research-vessel instrument rack separates power, signal reference and data paths so a plausible reading can be traced.",
+      "hinglish": "Research-vessel instrument rack power, signal reference aur data paths separate karta hai taaki plausible reading trace ki ja sake."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Low-voltage sensor interface, multimeter or ADC input in a supervised educational setup.",
+      "hinglish": "Supervised educational setup mein low-voltage sensor interface, multimeter ya ADC input."
+    },
+    {
+      "en": "Sonar receiver, CTD electronics and instrument power-distribution documentation.",
+      "hinglish": "Sonar receiver, CTD electronics aur instrument power-distribution documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The circuit is represented by lumped ideal elements and a declared reference direction.",
+      "hinglish": "Circuit lumped ideal elements aur declared reference direction se represented hai."
+    },
+    {
+      "en": "The example is conceptual and low-voltage; it is not a construction or safety procedure.",
+      "hinglish": "Example conceptual aur low-voltage hai; yeh construction ya safety procedure nahi hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Real components vary with temperature, frequency, load and aging.",
+      "hinglish": "Real components temperature, frequency, load aur aging ke saath vary karte hain."
+    },
+    {
+      "en": "No lesson here authorizes mains work, battery-pack modification or subsea pressure penetrator construction.",
+      "hinglish": "Koi lesson mains work, battery-pack modification ya subsea pressure penetrator construction authorize nahi karta."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L1-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Signals, Circuits and Measurements relationship to compute the requested quantity.",
+        "hinglish": "Worked Signals, Circuits aur Measurements relationship use karke requested quantity compute karo."
+      },
+      "answer": 2,
+      "unit": "A",
+      "tolerance": 0.02,
+      "explanation": {
+        "en": "The worked example gives 2 A; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 2 A deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M01-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Signals, Circuits and Measurements to a real marine system?",
+        "hinglish": "Real marine system par Signals, Circuits aur Measurements apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Signals, Circuits and Measurements is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Signals, Circuits aur Measurements scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L1-M01-F01",
+      "front": {
+        "en": "What boundary should be stated in Signals, Circuits and Measurements?",
+        "hinglish": "Signals, Circuits aur Measurements mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M01-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M01-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-SI-811-2026",
+      "authority": "NIST",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "urlOrDoi": "https://doi.org/10.6028/NIST.SP.811e2008",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-UNITS",
+        "D18-C-ELECTRICAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST SP 811 supports SI notation and unit conventions; it does not certify a circuit, instrument or installation.",
+        "hinglish": "NIST SP 811 SI notation aur unit conventions support karta hai; yeh kisi circuit, instrument ya installation ko certify nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-UP2-2026",
+      "authority": "OpenStax",
+      "title": "University Physics Volume 2",
+      "urlOrDoi": "https://openstax.org/details/books/university-physics-volume-2",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-ELECTRICAL",
+        "D18-C-CIRCUITS",
+        "D18-C-COMPONENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The open textbook supports introductory electricity, circuits, capacitors, current, resistance, diodes and magnetic topics; it is not a marine design standard.",
+        "hinglish": "Open textbook electricity, circuits, capacitors, current, resistance, diodes aur magnetic topics support karta hai; yeh marine design standard nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L1-M01-C01-L01",
+    "D17-L1-M04-C01-L01"
+  ]
+}

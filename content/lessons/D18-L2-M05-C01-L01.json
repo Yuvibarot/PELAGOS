@@ -1,0 +1,701 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L2-M05-C01-L01",
+  "title": {
+    "en": "Microcontrollers and Interfaces",
+    "hinglish": "Microcontrollers aur Interfaces"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L2",
+  "moduleId": "D18-L2-M05",
+  "chapterId": "D18-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 45,
+  "prerequisites": [
+    {
+      "id": "D18-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Microcontrollers and Interfaces using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Microcontrollers aur Interfaces ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Microcontrollers and Interfaces example and interpret the result with assumptions visible.",
+      "hinglish": "Microcontrollers aur Interfaces ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Microcontrollers and Interfaces model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Microcontrollers aur Interfaces model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A marine embedded node is a small network participant: it samples sensors, controls actuators, counts encoder transitions and exchanges packets with a vehicle or ship. Understanding interfaces means understanding timing, voltage levels, framing, addressing, buffering and failure behavior. The goal is not to memorize brand names but to reason from an instrument requirement to a defensible interface choice.",
+      "sections": [
+        {
+          "id": "D18-M05-S01",
+          "heading": "Sensors, actuators, motors and encoders",
+          "paragraphs": [
+            "A sensor maps a physical quantity to an electrical indication; an actuator maps a command to a physical effect. Motors require drivers because a processor pin is a signal source, not a general-purpose power stage. An encoder supplies discrete position or speed information, but its counts must be tied to a resolution, direction convention and timestamp.",
+            "A data sheet is part of the model. Check supply range, output type, current, bandwidth, temperature range, connector pinout and failure indicators before integration. For an AUV or ROV, the chain also includes thruster dynamics, vehicle power, feedback latency and fault containment."
+          ]
+        },
+        {
+          "id": "D18-M05-S02",
+          "heading": "UART, I2C, SPI and networking",
+          "paragraphs": [
+            "UART frames bytes with a configured baud rate and framing convention. I2C uses addressed shared lines; SPI uses a clock and selected device lines. Higher-level Ethernet, serial, CAN or vehicle protocols add packet structure, checksums, timeouts and message semantics. A link can be electrically healthy yet scientifically wrong if units, byte order or timestamps are misunderstood.",
+            "Telemetry is a measurement product with provenance. Include packet version, sensor status, calibration version, sequence number and time base. A dropped packet, a stale value and a zero value are different events and should not be silently merged."
+          ]
+        },
+        {
+          "id": "D18-M05-S03",
+          "heading": "Sampling meets interface timing",
+          "paragraphs": [
+            "A sensor may produce analog values, pulses, packets or events. Decide whether the important quantity is amplitude, edge timing, frequency, latency or count. Sampling too slowly can alias a signal; sampling too irregularly can complicate spectral analysis; a high nominal rate does not fix a noisy or badly calibrated sensor.",
+            "An optional low-voltage project can stream a simulated waveform over serial and compare timestamps to the declared sample rate. Keep the project on a bench with current-limited equipment and isolated signals. Do not connect a microcontroller directly to a thruster, winch, mains source, pressure system or unknown subsea electronics."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Marine embedded node small network participant hai: sensors sample karta hai, actuators control karta hai, encoder transitions count karta hai aur vehicle ya ship ke saath packets exchange karta hai. Interfaces samajhne ka matlab timing, voltage levels, framing, addressing, buffering aur failure behavior samajhna hai. Goal brand names memorize karna nahi, instrument requirement se defensible interface choice tak reason karna hai.",
+      "sections": [
+        {
+          "id": "D18-M05-S01",
+          "heading": "Sensors, actuators, motors aur encoders",
+          "paragraphs": [
+            "Sensor physical quantity ko electrical indication mein map karta hai; actuator command ko physical effect mein map karta hai. Motors ko drivers chahiye kyunki processor pin signal source hai, general-purpose power stage nahi. Encoder discrete position ya speed information deta hai, lekin counts ko resolution, direction convention aur timestamp se tie karna hota hai.",
+            "Data sheet model ka part hai. Integration se pehle supply range, output type, current, bandwidth, temperature range, connector pinout aur failure indicators check karo. AUV ya ROV mein thruster dynamics, vehicle power, feedback latency aur fault containment bhi chain ka part hain."
+          ]
+        },
+        {
+          "id": "D18-M05-S02",
+          "heading": "UART, I2C, SPI aur networking",
+          "paragraphs": [
+            "UART configured baud rate aur framing convention ke saath bytes frame karta hai. I2C addressed shared lines use karta hai; SPI clock aur selected device lines use karta hai. Ethernet, serial, CAN ya vehicle protocols packet structure, checksums, timeouts aur message semantics add karte hain. Link electrically healthy ho sakta hai par units, byte order ya timestamps wrong ho sakte hain.",
+            "Telemetry provenance ke saath measurement product hai. Packet version, sensor status, calibration version, sequence number aur time base include karo. Dropped packet, stale value aur zero value different events hain; silently merge mat karo."
+          ]
+        },
+        {
+          "id": "D18-M05-S03",
+          "heading": "Sampling interface timing se milti hai",
+          "paragraphs": [
+            "Sensor analog values, pulses, packets ya events produce kar sakta hai. Decide karo important quantity amplitude, edge timing, frequency, latency ya count hai. Too-slow sampling alias kar sakti hai; irregular sampling spectral analysis complicate kar sakti hai; high nominal rate noisy ya badly calibrated sensor fix nahi karta.",
+            "Optional low-voltage project simulated waveform ko serial par stream karke timestamps ko declared sample rate se compare kar sakta hai. Project bench par current-limited equipment aur isolated signals ke saath rakho. Microcontroller ko thruster, winch, mains source, pressure system ya unknown subsea electronics se direct connect mat karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "UART",
+      "definition": {
+        "en": "Asynchronous serial interface using configured framing and symbol rate.",
+        "hinglish": "Configured framing aur symbol rate use karne wala asynchronous serial interface."
+      }
+    },
+    {
+      "term": "Telemetry",
+      "definition": {
+        "en": "Measurement and status data sent from an instrument or vehicle to another system.",
+        "hinglish": "Instrument ya vehicle se doosre system ko bheja gaya measurement aur status data."
+      }
+    },
+    {
+      "term": "Encoder",
+      "definition": {
+        "en": "A device that reports motion through discrete counts, pulses or coded positions.",
+        "hinglish": "Discrete counts, pulses ya coded positions se motion report karne wala device."
+      }
+    },
+    {
+      "term": "Protocol",
+      "definition": {
+        "en": "Agreed rules for representation, timing, exchange and interpretation of messages.",
+        "hinglish": "Messages ki representation, timing, exchange aur interpretation ke agreed rules."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M05-EQ01",
+      "latex": "\\theta=2\\pi\\frac{N}{N_{ppr}}",
+      "caption": {
+        "en": "Angular position from encoder counts under a declared count convention.",
+        "hinglish": "Declared count convention ke under encoder counts se angular position."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "θ",
+          "name": {
+            "en": "angle",
+            "hinglish": "angle"
+          },
+          "unit": "rad",
+          "meaning": {
+            "en": "inferred angular position",
+            "hinglish": "inferred angular position"
+          }
+        },
+        {
+          "symbol": "N",
+          "name": {
+            "en": "counts",
+            "hinglish": "counts"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "accumulated counts",
+            "hinglish": "accumulated counts"
+          }
+        },
+        {
+          "symbol": "N_{ppr}",
+          "name": {
+            "en": "counts per revolution",
+            "hinglish": "counts per revolution"
+          },
+          "unit": "count/rev",
+          "meaning": {
+            "en": "encoder resolution",
+            "hinglish": "encoder resolution"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M05-EQ02",
+      "latex": "f_N=\\frac{f_s}{2}",
+      "caption": {
+        "en": "Nyquist frequency for an ideal uniformly sampled signal.",
+        "hinglish": "Ideal uniformly sampled signal ki Nyquist frequency."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "f_N",
+          "name": {
+            "en": "Nyquist frequency",
+            "hinglish": "Nyquist frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "half the sample rate",
+            "hinglish": "sample rate ka half"
+          }
+        },
+        {
+          "symbol": "f_s",
+          "name": {
+            "en": "sample rate",
+            "hinglish": "sample rate"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "samples per second",
+            "hinglish": "per second samples"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M05-X01",
+      "title": {
+        "en": "Encoder angle",
+        "hinglish": "Encoder angle"
+      },
+      "knownValues": [
+        {
+          "en": "N=256 counts; N_ppr=1024 counts/revolution.",
+          "hinglish": "N=256 counts; N_ppr=1024 counts/revolution."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute the fraction of a revolution: N/N_ppr=256/1024=0.25.",
+          "hinglish": "Revolution fraction compute karo: N/N_ppr=256/1024=0.25."
+        },
+        {
+          "en": "θ=2π×0.25=π/2 rad=90°.",
+          "hinglish": "θ=2π×0.25=π/2 rad=90°."
+        },
+        {
+          "en": "State whether the encoder counts quadrature edges or only one channel’s pulses before using the conversion.",
+          "hinglish": "Conversion use karne se pehle state karo encoder quadrature edges count karta hai ya sirf one channel pulses."
+        }
+      ],
+      "result": {
+        "en": "θ=π/2 rad=90° under the stated convention.",
+        "hinglish": "Stated convention ke under θ=π/2 rad=90°."
+      },
+      "interpretation": {
+        "en": "A count conversion is only meaningful with a direction, reset point and sampling/timestamp policy.",
+        "hinglish": "Count conversion direction, reset point aur sampling/timestamp policy ke saath hi meaningful hai."
+      },
+      "significantFigures": {
+        "en": "Use exact π/2 for the ideal result and 90° for the human-readable interpretation.",
+        "hinglish": "Ideal result ke liye exact π/2 aur human-readable interpretation ke liye 90° use karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Microcontrollers and Interfaces: a bounded systems visual",
+        "hinglish": "Microcontrollers aur Interfaces: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Microcontrollers and Interfaces with labelled stages, variables and boundaries.",
+        "hinglish": "Microcontrollers aur Interfaces ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L2-M05-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Microcontrollers and Interfaces visual model",
+        "hinglish": "Microcontrollers aur Interfaces visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D18-M05-SAMPLING",
+      "kind": "sampling",
+      "title": {
+        "en": "Sampling and aliasing",
+        "hinglish": "Sampling aur aliasing"
+      },
+      "purpose": {
+        "en": "Compare a signal frequency with the sample rate and visualize idealized samples.",
+        "hinglish": "Signal frequency ko sample rate se compare karke idealized samples visualize karo."
+      },
+      "instructions": [
+        {
+          "en": "Change signal frequency and sample rate, then compare the Nyquist frequency.",
+          "hinglish": "Signal frequency aur sample rate change karo, phir Nyquist frequency compare karo."
+        },
+        {
+          "en": "Explain why anti-alias filtering and a real clock matter before trusting sampled ocean data.",
+          "hinglish": "Explain karo ki sampled ocean data trust karne se pehle anti-alias filtering aur real clock kyun matter karte hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "signalFrequency",
+          "label": {
+            "en": "Signal frequency",
+            "hinglish": "Signal frequency"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 50,
+          "step": 0.1,
+          "defaultValue": 3,
+          "unit": "Hz"
+        },
+        {
+          "id": "sampleRate",
+          "label": {
+            "en": "Sample rate",
+            "hinglish": "Sample rate"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 10,
+          "unit": "Hz"
+        }
+      ],
+      "staticFallback": {
+        "en": "A continuous sinusoid overlaid with discrete sample points is the static fallback.",
+        "hinglish": "Discrete sample points ke saath continuous sinusoid static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The signal is a single sinusoid and sampling is uniform.",
+          "hinglish": "Signal single sinusoid hai aur sampling uniform hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Noise, jitter, anti-alias filter roll-off, quantization, multi-frequency signals and sensor dynamics are excluded.",
+          "hinglish": "Noise, jitter, anti-alias filter roll-off, quantization, multi-frequency signals aur sensor dynamics exclude hain."
+        }
+      ],
+      "sourceRequirement": "NI sampling and aliasing guidance; the visual is an ideal teaching model, not a DAQ specification."
+    }
+  ],
+  "applications": [
+    {
+      "en": "An ROV may use encoder feedback and serial telemetry to report a supervised manipulator or camera state.",
+      "hinglish": "ROV encoder feedback aur serial telemetry se supervised manipulator ya camera state report kar sakta hai."
+    },
+    {
+      "en": "AUV navigation, sonar and environmental instruments need versioned packets and time alignment before data fusion.",
+      "hinglish": "AUV navigation, sonar aur environmental instruments ko data fusion se pehle versioned packets aur time alignment chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Encoder, isolated serial adapter and protocol log with timestamps.",
+      "hinglish": "Encoder, isolated serial adapter aur timestamps wala protocol log."
+    },
+    {
+      "en": "Arduino and Raspberry Pi documentation for analog I/O, GPIO and serial interfaces.",
+      "hinglish": "Analog I/O, GPIO aur serial interfaces ke liye Arduino aur Raspberry Pi documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The encoder count convention and packet semantics are explicitly declared.",
+      "hinglish": "Encoder count convention aur packet semantics explicitly declared hain."
+    },
+    {
+      "en": "Interface examples are conceptual and do not specify a field wiring harness.",
+      "hinglish": "Interface examples conceptual hain aur field wiring harness specify nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Actual electrical levels, termination, EMC and connector ratings are device- and system-specific.",
+      "hinglish": "Actual electrical levels, termination, EMC aur connector ratings device- aur system-specific hain."
+    },
+    {
+      "en": "Sampling alone cannot establish data quality without calibration, timing and noise checks.",
+      "hinglish": "Calibration, timing aur noise checks ke bina sampling akeli data quality establish nahi karti."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L2-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Microcontrollers and Interfaces relationship to compute the requested quantity.",
+        "hinglish": "Worked Microcontrollers aur Interfaces relationship use karke requested quantity compute karo."
+      },
+      "answer": 90,
+      "unit": "deg",
+      "tolerance": 0.9,
+      "explanation": {
+        "en": "The worked example gives 90 deg; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 90 deg deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M05-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Microcontrollers and Interfaces to a real marine system?",
+        "hinglish": "Real marine system par Microcontrollers aur Interfaces apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Microcontrollers and Interfaces is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Microcontrollers aur Interfaces scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L2-M05-F01",
+      "front": {
+        "en": "What boundary should be stated in Microcontrollers and Interfaces?",
+        "hinglish": "Microcontrollers aur Interfaces mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M05-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L2-M05-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-ARDUINO-API-2026",
+      "authority": "Arduino",
+      "title": "Arduino Language Reference",
+      "urlOrDoi": "https://docs.arduino.cc/language-reference/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-ADC",
+        "D18-C-MICROCONTROLLERS",
+        "D18-C-SERIAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "Arduino documents API behavior such as analog I/O and Serial; board-specific voltage, resolution and electrical limits must be checked in the current board documentation.",
+        "hinglish": "Arduino analog I/O aur Serial jaise API behavior document karta hai; board-specific voltage, resolution aur electrical limits current board documentation se check karne chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-RPI-HARDWARE-2026",
+      "authority": "Raspberry Pi",
+      "title": "Raspberry Pi computer hardware documentation",
+      "urlOrDoi": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-RPI",
+        "D18-C-PROTOCOLS",
+        "D18-C-GPIO-SAFETY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The documentation describes GPIO, UART, SPI, I2C and 3.3 V boundaries for Raspberry Pi hardware; it is not permission to connect unknown loads.",
+        "hinglish": "Documentation Raspberry Pi hardware ke GPIO, UART, SPI, I2C aur 3.3 V boundaries batata hai; unknown loads connect karne ki permission nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NI-SAMPLING-2026",
+      "authority": "National Instruments",
+      "title": "Acquiring an Analog Signal: Bandwidth, Nyquist Sampling Theorem, and Aliasing",
+      "urlOrDoi": "https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-SAMPLING",
+        "D18-C-FILTERING",
+        "D18-C-DATA-ACQUISITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The article explains sampling, aliasing, resolution and anti-alias filtering; actual acquisition needs device-specific specifications and validation.",
+        "hinglish": "Article sampling, aliasing, resolution aur anti-alias filtering explain karta hai; actual acquisition ko device-specific specifications aur validation chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L2-M04-C01-L01",
+    "D16-L3-M07-C01-L01"
+  ]
+}

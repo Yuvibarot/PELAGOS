@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D17 bounded Phase 05 authoring batch implemented; D16/D17 review gates open before the next department
+**Status:** D18 bounded Phase 05 authoring batch implemented; D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -65,7 +65,12 @@
 - [x] Add seven interactive experiments: hydrostatic pressure, buoyancy, fluid flow, drag, waves, refraction and rotational motion.
 - [x] Validate D17 record structure, stable IDs, prerequisite references, equation records, numerical examples, source candidates and experiment parameters.
 - [ ] Human-review D17 equations, units, worked answers, source passages, bilingual naturalness, accessibility and model boundaries before publication.
-- [ ] Author D01–D13 and D18–D20 in reviewed batches, maintaining the blueprint IDs.
+- [x] Author the D18 bounded batch: one substantive bilingual package for each of its 11 modules, from circuits and embedded systems through robust control and research instrumentation boundaries.
+- [x] Connect D18 concepts to sonar, AUVs, ROVs, navigation systems, CTD/ocean monitoring and research-vessel telemetry.
+- [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
+- [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
+- [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
+- [ ] Author D01–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 

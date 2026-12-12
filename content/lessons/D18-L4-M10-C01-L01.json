@@ -1,0 +1,621 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L4-M10-C01-L01",
+  "title": {
+    "en": "Robust and Adaptive Control",
+    "hinglish": "Robust aur Adaptive Control"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L4",
+  "moduleId": "D18-L4-M10",
+  "chapterId": "D18-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 75,
+  "prerequisites": [
+    {
+      "id": "D18-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D18-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Robust and Adaptive Control using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Robust aur Adaptive Control ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Robust and Adaptive Control example and interpret the result with assumptions visible.",
+      "hinglish": "Robust aur Adaptive Control ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Robust and Adaptive Control model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Robust aur Adaptive Control model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Robust and adaptive control start from an uncomfortable fact: the model is incomplete and the environment changes. Currents, payload, biofouling, tether interaction, battery voltage, sensor drift and communication delay can move a marine system away from its nominal model. The research challenge is to improve performance while making uncertainty, stability and failure boundaries explicit.",
+      "sections": [
+        {
+          "id": "D18-M10-S01",
+          "heading": "Uncertainty and robustness",
+          "paragraphs": [
+            "Robust design asks whether acceptable behavior remains inside a declared range of model and disturbance uncertainty. It is different from hoping that the nominal simulation is representative. Sensitivity, gain and phase margins, bounded disturbances and worst-case reasoning are tools for articulating what can change.",
+            "A robust controller still needs a performance specification. “Stable” is not the same as “accurate,” “fast,” “energy efficient” or “safe.” A marine mission may prioritize keeping a sensor line, limiting thruster effort, preserving navigation integrity or failing to a known state."
+          ]
+        },
+        {
+          "id": "D18-M10-S02",
+          "heading": "Adaptive estimation and control",
+          "paragraphs": [
+            "Adaptive methods update parameters or decisions from observed data. This can help when dynamics vary, but adaptation can also chase noise, learn a biased model or interact with a changing sensor. Separate parameter identification, control action, excitation, safety limits and rollback criteria.",
+            "A research paper should show the data window, update law, initialization, constraints, stability argument and comparison baseline. A controller that performs well on one simulated current profile has not established field robustness or safe autonomy."
+          ]
+        },
+        {
+          "id": "D18-M10-S03",
+          "heading": "Stability evidence and marine boundaries",
+          "paragraphs": [
+            "Stability claims require a declared model, operating region, sampling policy, delay, actuator limits and disturbance set. For real systems, hardware-in-the-loop, fault injection, independent sensing and staged qualification may be appropriate, but their design belongs to qualified teams and applicable rules.",
+            "PELAGOS can teach the reasoning language: define the state, expose uncertainty, compare baselines, record failures and stop before an unsafe physical test. It cannot approve an AUV, ROV, vessel, aircraft, spacecraft or pressure system."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Robust aur adaptive control ek uncomfortable fact se start hote hain: model incomplete hai aur environment change karta hai. Currents, payload, biofouling, tether interaction, battery voltage, sensor drift aur communication delay marine system ko nominal model se door le ja sakte hain. Research challenge performance improve karna hai, uncertainty, stability aur failure boundaries explicit rakhte hue.",
+      "sections": [
+        {
+          "id": "D18-M10-S01",
+          "heading": "Uncertainty aur robustness",
+          "paragraphs": [
+            "Robust design poochta hai acceptable behavior declared model aur disturbance uncertainty range ke andar remain karta hai ya nahi. Nominal simulation representative hai assume karna different hai. Sensitivity, gain/phase margins, bounded disturbances aur worst-case reasoning change articulate karne ke tools hain.",
+            "Robust controller ko performance specification chahiye. “Stable” ka matlab “accurate,” “fast,” “energy efficient” ya “safe” same nahi. Marine mission sensor line maintain, thruster effort limit, navigation integrity preserve ya known state mein fail prioritize kar sakta hai."
+          ]
+        },
+        {
+          "id": "D18-M10-S02",
+          "heading": "Adaptive estimation aur control",
+          "paragraphs": [
+            "Adaptive methods observed data se parameters ya decisions update karte hain. Dynamics vary ho to help kar sakte hain, lekin noise chase, biased model learn ya changing sensor ke saath interact bhi kar sakte hain. Parameter identification, control action, excitation, safety limits aur rollback criteria separate rakho.",
+            "Research paper data window, update law, initialization, constraints, stability argument aur comparison baseline show kare. One simulated current profile par good performance field robustness ya safe autonomy establish nahi karta."
+          ]
+        },
+        {
+          "id": "D18-M10-S03",
+          "heading": "Stability evidence aur marine boundaries",
+          "paragraphs": [
+            "Stability claims ko declared model, operating region, sampling policy, delay, actuator limits aur disturbance set chahiye. Real systems mein hardware-in-the-loop, fault injection, independent sensing aur staged qualification appropriate ho sakte hain, lekin design qualified teams aur applicable rules ka matter hai.",
+            "PELAGOS reasoning language teach kar sakta hai: state define karo, uncertainty expose karo, baselines compare karo, failures record karo aur unsafe physical test se pehle stop karo. Yeh AUV, ROV, vessel, aircraft, spacecraft ya pressure system approve nahi kar sakta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Robustness",
+      "definition": {
+        "en": "Ability of a system to retain specified behavior under bounded uncertainty and disturbance.",
+        "hinglish": "Bounded uncertainty aur disturbance ke under specified behavior retain karne ki ability."
+      }
+    },
+    {
+      "term": "Adaptation",
+      "definition": {
+        "en": "Updating model parameters or control decisions from observed data.",
+        "hinglish": "Observed data se model parameters ya control decisions update karna."
+      }
+    },
+    {
+      "term": "Sensitivity",
+      "definition": {
+        "en": "Change in an output or performance measure relative to a change in an input or model factor.",
+        "hinglish": "Input ya model factor change ke relative output ya performance measure ka change."
+      }
+    },
+    {
+      "term": "Operating envelope",
+      "definition": {
+        "en": "Declared range of conditions in which a model or system claim is intended to apply.",
+        "hinglish": "Conditions ki declared range jisme model ya system claim apply karne ke liye intended hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M10-EQ01",
+      "latex": "S(s)=\\frac{1}{1+L(s)}",
+      "caption": {
+        "en": "Sensitivity function for a unity-feedback linear model.",
+        "hinglish": "Unity-feedback linear model ki sensitivity function."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": {
+            "en": "sensitivity",
+            "hinglish": "sensitivity"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "closed-loop disturbance sensitivity",
+            "hinglish": "closed-loop disturbance sensitivity"
+          }
+        },
+        {
+          "symbol": "L",
+          "name": {
+            "en": "loop transfer",
+            "hinglish": "loop transfer"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "open-loop product under the model",
+            "hinglish": "model ke under open-loop product"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M10-EQ02",
+      "latex": "J=\\sum_{k=0}^{N}w_k\\|e_k\\|^2",
+      "caption": {
+        "en": "Illustrative weighted error objective; weights and constraints require justification.",
+        "hinglish": "Illustrative weighted error objective; weights aur constraints ko justification chahiye."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "J",
+          "name": {
+            "en": "objective",
+            "hinglish": "objective"
+          },
+          "unit": "weighted squared units",
+          "meaning": {
+            "en": "chosen performance score",
+            "hinglish": "chosen performance score"
+          }
+        },
+        {
+          "symbol": "w_k",
+          "name": {
+            "en": "weight",
+            "hinglish": "weight"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "relative emphasis",
+            "hinglish": "relative emphasis"
+          }
+        },
+        {
+          "symbol": "e_k",
+          "name": {
+            "en": "error",
+            "hinglish": "error"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "tracking error",
+            "hinglish": "tracking error"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M10-X01",
+      "title": {
+        "en": "Sensitivity magnitude",
+        "hinglish": "Sensitivity magnitude"
+      },
+      "knownValues": [
+        {
+          "en": "Loop magnitude |L|=4 at a frequency; unity-feedback scalar illustration.",
+          "hinglish": "Frequency par loop magnitude |L|=4; unity-feedback scalar illustration."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use the illustrative real-positive scalar approximation S=1/(1+L).",
+          "hinglish": "Illustrative real-positive scalar approximation S=1/(1+L) use karo."
+        },
+        {
+          "en": "S=1/(1+4)=0.20.",
+          "hinglish": "S=1/(1+4)=0.20."
+        },
+        {
+          "en": "Interpret this only as a local linear sensitivity calculation; phase, dynamics, uncertainty and frequency response are not represented by the scalar alone.",
+          "hinglish": "Ise sirf local linear sensitivity calculation samjho; scalar alone phase, dynamics, uncertainty aur frequency response represent nahi karta."
+        }
+      ],
+      "result": {
+        "en": "S=0.20 in the declared scalar model.",
+        "hinglish": "Declared scalar model mein S=0.20."
+      },
+      "interpretation": {
+        "en": "The example shows a relationship, not a robust-design result.",
+        "hinglish": "Example relationship show karta hai, robust-design result nahi."
+      },
+      "significantFigures": {
+        "en": "Keep the dimensionless value to two significant figures and state the scalar assumption.",
+        "hinglish": "Dimensionless value ko two significant figures mein rakho aur scalar assumption state karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Robust and Adaptive Control: a bounded systems visual",
+        "hinglish": "Robust aur Adaptive Control: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Robust and Adaptive Control with labelled stages, variables and boundaries.",
+        "hinglish": "Robust aur Adaptive Control ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L4-M10-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L4-M10-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Robust and Adaptive Control visual model",
+        "hinglish": "Robust aur Adaptive Control visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Adaptive vehicle models can account for changing hydrodynamic behavior, but must expose parameter bounds and fallback behavior.",
+      "hinglish": "Adaptive vehicle models changing hydrodynamic behavior account kar sakte hain, lekin parameter bounds aur fallback behavior expose karna hota hai."
+    },
+    {
+      "en": "Ocean-monitoring control may optimize energy, sampling or station keeping under bounded disturbances and uncertain sensors.",
+      "hinglish": "Ocean-monitoring control bounded disturbances aur uncertain sensors ke under energy, sampling ya station keeping optimize kar sakta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Simulation log with operating envelope, disturbance set, controller version and failure cases.",
+      "hinglish": "Operating envelope, disturbance set, controller version aur failure cases wala simulation log."
+    },
+    {
+      "en": "Independent sensor and actuator records for validation, not a live operating controller.",
+      "hinglish": "Validation ke liye independent sensor aur actuator records, live operating controller nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The sensitivity example is scalar, linear and unity-feedback.",
+      "hinglish": "Sensitivity example scalar, linear aur unity-feedback hai."
+    },
+    {
+      "en": "Robust/adaptive methods are presented as research concepts, not deployment recipes.",
+      "hinglish": "Robust/adaptive methods research concepts hain, deployment recipes nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Nonlinear, delayed, saturated and faulted systems need domain-specific analysis.",
+      "hinglish": "Nonlinear, delayed, saturated aur faulted systems ko domain-specific analysis chahiye."
+    },
+    {
+      "en": "No gain, adaptation law or test plan here is approved for an autonomous vehicle.",
+      "hinglish": "Yahan koi gain, adaptation law ya test plan autonomous vehicle ke liye approved nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L4-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Robust and Adaptive Control relationship to compute the requested quantity.",
+        "hinglish": "Worked Robust aur Adaptive Control relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.2,
+      "unit": "dimensionless",
+      "tolerance": 0.002,
+      "explanation": {
+        "en": "The worked example gives 0.2 dimensionless; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 0.2 dimensionless deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L4-M10-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Robust and Adaptive Control to a real marine system?",
+        "hinglish": "Real marine system par Robust aur Adaptive Control apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Robust and Adaptive Control is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Robust aur Adaptive Control scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L4-M10-F01",
+      "front": {
+        "en": "What boundary should be stated in Robust and Adaptive Control?",
+        "hinglish": "Robust aur Adaptive Control mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L4-M10-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L4-M10-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-UMICH-PID-2026",
+      "authority": "University of Michigan",
+      "title": "Control Tutorials: PID Controller Design",
+      "urlOrDoi": "https://ctms.engin.umich.edu/CTMS/index.php?example=Introduction&section=ControlDigital&section=ControlPID",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-FEEDBACK",
+        "D18-C-PID",
+        "D18-C-STABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The tutorial introduces feedback and PID behavior in a modeled system; its examples are not tuned marine-vehicle controllers.",
+        "hinglish": "Tutorial modeled system mein feedback aur PID behavior introduce karta hai; examples tuned marine-vehicle controllers nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-TRACEABILITY-2026",
+      "authority": "NIST",
+      "title": "Metrological Traceability: Frequently Asked Questions and NIST Policy",
+      "urlOrDoi": "https://www.nist.gov/metrology/metrological-traceability",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CALIBRATION",
+        "D18-C-RELIABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST explains documented calibration chains and uncertainty; traceability alone does not guarantee fitness for every purpose.",
+        "hinglish": "NIST documented calibration chains aur uncertainty explain karta hai; traceability akeli har purpose ke liye fitness guarantee nahi karti."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L3-M07-C01-L01",
+    "D16-L4-M10-C01-L01"
+  ]
+}

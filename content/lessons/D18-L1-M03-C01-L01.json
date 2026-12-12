@@ -1,0 +1,608 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L1-M03-C01-L01",
+  "title": {
+    "en": "Embedded Systems at Sea",
+    "hinglish": "Embedded Systems at Sea"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L1",
+  "moduleId": "D18-L1-M03",
+  "chapterId": "D18-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 25,
+  "prerequisites": [
+    {
+      "id": "D18-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Embedded Systems at Sea using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Embedded Systems at Sea ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Embedded Systems at Sea example and interpret the result with assumptions visible.",
+      "hinglish": "Embedded Systems at Sea ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Embedded Systems at Sea model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Embedded Systems at Sea model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "An embedded system combines a processor, memory, timing, inputs, outputs and software around a physical purpose. In an ocean instrument, that purpose may be to sample a pressure sensor, timestamp a record, reject an out-of-range value, send telemetry and keep a local log. The computer is part of a measurement chain, not a magical replacement for calibration or engineering review.",
+      "sections": [
+        {
+          "id": "D18-M03-S01",
+          "heading": "Digital logic and the ADC boundary",
+          "paragraphs": [
+            "Digital systems represent states with finite levels; an analog-to-digital converter maps an input range to integer codes. Resolution is not the same as accuracy: more codes can make smaller differences representable while reference error, noise, calibration and sensor physics still limit the measurement.",
+            "A microcontroller usually runs a deterministic loop with inputs, computation and outputs. Choose units and scaling before coding. A raw count of 2048 is not a temperature, depth or voltage until the reference, code range and calibration relationship are documented."
+          ]
+        },
+        {
+          "id": "D18-M03-S02",
+          "heading": "Arduino, Raspberry Pi and embedded roles",
+          "paragraphs": [
+            "An Arduino-style microcontroller is useful for direct timing, simple ADC reads and deterministic I/O. A Raspberry Pi is a small computer with an operating system and interfaces such as GPIO, UART, SPI and I2C. The choice depends on timing, power, software, storage, networking and reliability requirements, not on brand preference.",
+            "A Pi GPIO pin has a defined electrical boundary; a motor, transducer or unknown marine device needs a suitable driver, protection and often isolation. An optional beginner project may log a simulated or low-voltage sensor on a bench. It must not connect to mains, a pressure hull, propulsion battery, winch, thruster or unverified subsea connector."
+          ]
+        },
+        {
+          "id": "D18-M03-S03",
+          "heading": "Scheduling, watchdogs and evidence",
+          "paragraphs": [
+            "Embedded timing is part of the scientific record. Record sampling interval, clock source, dropped samples, firmware version and conversion constants. A watchdog can help recover from some software failures, but it does not prove that a system is safe or that the last data point is correct.",
+            "A field-ready device also needs power integrity, environmental protection, connector design, corrosion control, isolation, EMC considerations and maintenance evidence. PELAGOS introduces these as design questions; it does not replace a marine electronics standard, qualification test or supervised laboratory."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Embedded system processor, memory, timing, inputs, outputs aur software ko physical purpose ke around combine karta hai. Ocean instrument mein purpose pressure sensor sample karna, record timestamp karna, out-of-range value reject karna, telemetry bhejna aur local log rakhna ho sakta hai. Computer measurement chain ka part hai, calibration ya engineering review ka magical replacement nahi.",
+      "sections": [
+        {
+          "id": "D18-M03-S01",
+          "heading": "Digital logic aur ADC boundary",
+          "paragraphs": [
+            "Digital systems finite levels ke saath states represent karte hain; ADC input range ko integer codes mein map karta hai. Resolution accuracy ke same nahi: more codes smaller differences represent kar sakte hain, lekin reference error, noise, calibration aur sensor physics measurement limit karte hain.",
+            "Microcontroller usually inputs, computation aur outputs ke deterministic loop mein run karta hai. Coding se pehle units aur scaling choose karo. Raw count 2048 temperature, depth ya voltage tab tak nahi hai jab tak reference, code range aur calibration relationship documented na ho."
+          ]
+        },
+        {
+          "id": "D18-M03-S02",
+          "heading": "Arduino, Raspberry Pi aur embedded roles",
+          "paragraphs": [
+            "Arduino-style microcontroller direct timing, simple ADC reads aur deterministic I/O ke liye useful hai. Raspberry Pi operating system wala small computer hai jisme GPIO, UART, SPI aur I2C jaise interfaces hote hain. Choice timing, power, software, storage, networking aur reliability requirements par depend karti hai, brand preference par nahi.",
+            "Pi GPIO pin ki defined electrical boundary hoti hai; motor, transducer ya unknown marine device ko suitable driver, protection aur often isolation chahiye. Optional beginner project bench par simulated ya low-voltage sensor log kar sakta hai. Mains, pressure hull, propulsion battery, winch, thruster ya unverified subsea connector se connect nahi karna."
+          ]
+        },
+        {
+          "id": "D18-M03-S03",
+          "heading": "Scheduling, watchdogs aur evidence",
+          "paragraphs": [
+            "Embedded timing scientific record ka part hai. Sampling interval, clock source, dropped samples, firmware version aur conversion constants record karo. Watchdog kuch software failures se recover help kar sakta hai, lekin safety ya last data point correctness prove nahi karta.",
+            "Field-ready device ko power integrity, environmental protection, connector design, corrosion control, isolation, EMC considerations aur maintenance evidence bhi chahiye. PELAGOS inhe design questions ki tarah introduce karta hai; marine electronics standard, qualification test ya supervised laboratory replace nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "ADC",
+      "definition": {
+        "en": "Analog-to-digital converter that maps an analog range to discrete codes.",
+        "hinglish": "Analog range ko discrete codes mein map karne wala converter."
+      }
+    },
+    {
+      "term": "GPIO",
+      "definition": {
+        "en": "General-purpose input/output pin with device-specific electrical limits.",
+        "hinglish": "Device-specific electrical limits wala general-purpose input/output pin."
+      }
+    },
+    {
+      "term": "Watchdog",
+      "definition": {
+        "en": "A timing mechanism that can detect a stalled program and request recovery.",
+        "hinglish": "Aisa timing mechanism jo stalled program detect karke recovery request kar sakta hai."
+      }
+    },
+    {
+      "term": "Embedded system",
+      "definition": {
+        "en": "A computing system built into a larger physical product or instrument.",
+        "hinglish": "Larger physical product ya instrument ke andar built computing system."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M03-EQ01",
+      "latex": "c=\\left\\lfloor\\frac{V_{in}}{V_{ref}}(2^N-1)\\right\\rfloor",
+      "caption": {
+        "en": "Ideal unipolar ADC code model over a stated input range.",
+        "hinglish": "Stated input range ke liye ideal unipolar ADC code model."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "c",
+          "name": {
+            "en": "ADC code",
+            "hinglish": "ADC code"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "integer output code",
+            "hinglish": "integer output code"
+          }
+        },
+        {
+          "symbol": "V_in",
+          "name": {
+            "en": "input voltage",
+            "hinglish": "input voltage"
+          },
+          "unit": "V",
+          "meaning": {
+            "en": "analog input",
+            "hinglish": "analog input"
+          }
+        },
+        {
+          "symbol": "V_ref",
+          "name": {
+            "en": "reference voltage",
+            "hinglish": "reference voltage"
+          },
+          "unit": "V",
+          "meaning": {
+            "en": "full-scale reference",
+            "hinglish": "full-scale reference"
+          }
+        },
+        {
+          "symbol": "N",
+          "name": {
+            "en": "resolution",
+            "hinglish": "resolution"
+          },
+          "unit": "bit",
+          "meaning": {
+            "en": "number of code bits",
+            "hinglish": "code bits ki sankhya"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M03-X01",
+      "title": {
+        "en": "A 12-bit voltage code",
+        "hinglish": "12-bit voltage code"
+      },
+      "knownValues": [
+        {
+          "en": "V_in=2.0 V; V_ref=3.3 V; N=12.",
+          "hinglish": "V_in=2.0 V; V_ref=3.3 V; N=12."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute the full-scale code: 2¹²−1=4095.",
+          "hinglish": "Full-scale code compute karo: 2¹²−1=4095."
+        },
+        {
+          "en": "c=floor((2.0/3.3)×4095)=floor(2481.8)=2481 counts.",
+          "hinglish": "c=floor((2.0/3.3)×4095)=floor(2481.8)=2481 counts."
+        },
+        {
+          "en": "The code must still be calibrated and interpreted with the board’s actual ADC behavior.",
+          "hinglish": "Code ko board ke actual ADC behavior ke saath calibrate aur interpret karna hoga."
+        }
+      ],
+      "result": {
+        "en": "Ideal code ≈2481 counts.",
+        "hinglish": "Ideal code ≈2481 counts."
+      },
+      "interpretation": {
+        "en": "Rounding and reference uncertainty matter; do not call this a 2.0 V measurement without stating the model.",
+        "hinglish": "Rounding aur reference uncertainty matter karte hain; model state kiye bina ise 2.0 V measurement mat bolo."
+      },
+      "significantFigures": {
+        "en": "The example uses three significant figures in voltage but integer output codes.",
+        "hinglish": "Example voltage mein three significant figures use karta hai lekin output code integer hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Embedded Systems at Sea: a bounded systems visual",
+        "hinglish": "Embedded Systems at Sea: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Embedded Systems at Sea with labelled stages, variables and boundaries.",
+        "hinglish": "Embedded Systems at Sea ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L1-M03-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Embedded Systems at Sea visual model",
+        "hinglish": "Embedded Systems at Sea visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A CTD controller can sample conductivity, temperature and pressure, apply calibration coefficients and record quality flags.",
+      "hinglish": "CTD controller conductivity, temperature aur pressure sample karke calibration coefficients apply aur quality flags record kar sakta hai."
+    },
+    {
+      "en": "An AUV computer can timestamp navigation and sonar packets while separating control timing from high-level mission logic.",
+      "hinglish": "AUV computer navigation aur sonar packets timestamp kar sakta hai aur control timing ko high-level mission logic se separate kar sakta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Arduino-class microcontroller documentation and a Raspberry Pi GPIO/UART/SPI/I2C reference.",
+      "hinglish": "Arduino-class microcontroller documentation aur Raspberry Pi GPIO/UART/SPI/I2C reference."
+    },
+    {
+      "en": "Bench power monitor, simulated sensor source and local data logger.",
+      "hinglish": "Bench power monitor, simulated sensor source aur local data logger."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The ADC is ideal, unipolar and monotonic over the stated range.",
+      "hinglish": "ADC stated range mein ideal, unipolar aur monotonic hai."
+    },
+    {
+      "en": "Any practical project remains low-voltage, current-limited and supervised.",
+      "hinglish": "Practical project low-voltage, current-limited aur supervised rahega."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Board-specific ADC resolution, GPIO tolerance and timing must come from current documentation.",
+      "hinglish": "Board-specific ADC resolution, GPIO tolerance aur timing current documentation se lena hoga."
+    },
+    {
+      "en": "No code or wiring here is a recipe for marine deployment, mains work or pressure-system integration.",
+      "hinglish": "Yahan ka code ya wiring marine deployment, mains work ya pressure-system integration ki recipe nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L1-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Embedded Systems at Sea relationship to compute the requested quantity.",
+        "hinglish": "Worked Embedded Systems at Sea relationship use karke requested quantity compute karo."
+      },
+      "answer": 2481,
+      "unit": "counts",
+      "tolerance": 24.810000000000002,
+      "explanation": {
+        "en": "The worked example gives 2481 counts; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 2481 counts deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M03-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Embedded Systems at Sea to a real marine system?",
+        "hinglish": "Real marine system par Embedded Systems at Sea apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Embedded Systems at Sea is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Embedded Systems at Sea scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L1-M03-F01",
+      "front": {
+        "en": "What boundary should be stated in Embedded Systems at Sea?",
+        "hinglish": "Embedded Systems at Sea mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M03-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L1-M03-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-ARDUINO-API-2026",
+      "authority": "Arduino",
+      "title": "Arduino Language Reference",
+      "urlOrDoi": "https://docs.arduino.cc/language-reference/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-ADC",
+        "D18-C-MICROCONTROLLERS",
+        "D18-C-SERIAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "Arduino documents API behavior such as analog I/O and Serial; board-specific voltage, resolution and electrical limits must be checked in the current board documentation.",
+        "hinglish": "Arduino analog I/O aur Serial jaise API behavior document karta hai; board-specific voltage, resolution aur electrical limits current board documentation se check karne chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-RPI-HARDWARE-2026",
+      "authority": "Raspberry Pi",
+      "title": "Raspberry Pi computer hardware documentation",
+      "urlOrDoi": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-RPI",
+        "D18-C-PROTOCOLS",
+        "D18-C-GPIO-SAFETY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The documentation describes GPIO, UART, SPI, I2C and 3.3 V boundaries for Raspberry Pi hardware; it is not permission to connect unknown loads.",
+        "hinglish": "Documentation Raspberry Pi hardware ke GPIO, UART, SPI, I2C aur 3.3 V boundaries batata hai; unknown loads connect karne ki permission nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CTD-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "CTD",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/ctd/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CTD",
+        "D18-C-INSTRUMENTATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CTD packages as electronic instruments measuring conductivity, temperature and depth; instrument-specific calibration and deployment procedures are outside this lesson.",
+        "hinglish": "NOAA CTD packages ko conductivity, temperature aur depth measure karne wale electronic instruments ke roop mein describe karta hai; instrument-specific calibration aur deployment procedures is lesson ke bahar hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L1-M02-C01-L01",
+    "D17-L1-M04-C01-L01"
+  ]
+}

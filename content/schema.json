@@ -158,7 +158,7 @@
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string", "minLength": 1 },
-        "kind": { "enum": ["vector-addition", "coordinate-transform", "trigonometry", "differentiation", "integration", "probability-distribution", "regression", "measurement-uncertainty", "hydrostatic-pressure", "buoyancy", "fluid-flow", "drag", "waves", "refraction", "rotational-motion"] },
+        "kind": { "enum": ["vector-addition", "coordinate-transform", "trigonometry", "differentiation", "integration", "probability-distribution", "regression", "measurement-uncertainty", "hydrostatic-pressure", "buoyancy", "fluid-flow", "drag", "waves", "refraction", "rotational-motion", "circuit", "sensor-calibration", "sampling", "filtering", "pid-control"] },
         "title": { "$ref": "#/$defs/localizedText" },
         "purpose": { "$ref": "#/$defs/localizedText" },
         "instructions": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/localizedText" } },

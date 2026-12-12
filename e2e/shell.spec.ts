@@ -78,6 +78,30 @@ test('D17 fluid, wave, drag, refraction and rotation experiments render', async 
   }
 });
 
+test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
+  await page.goto('/lessons/D18-L1-M01-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Ohm’s law circuit/i })).toBeVisible();
+  await expect(page.getByText(/Current I = 2\.00 A/).first()).toBeVisible();
+
+  await page.goto('/lessons/D18-L2-M04-C01-L01');
+  await expect(page.getByRole('heading', { name: /Two-point sensor calibration/i })).toBeVisible();
+  await expect(page.getByText(/Calibrated output/).first()).toBeVisible();
+
+  await page.goto('/lessons/D18-L2-M05-C01-L01');
+  await expect(page.getByRole('heading', { name: /Sampling and aliasing/i })).toBeVisible();
+  await expect(page.getByText(/Nyquist frequency/).first()).toBeVisible();
+});
+
+test('D18 filtering and PID laboratories expose bounded model results', async ({ page }) => {
+  await page.goto('/lessons/D18-L3-M08-C01-L01');
+  await expect(page.getByRole('heading', { name: /One-step low-pass filter/i })).toBeVisible();
+  await expect(page.getByText(/Filtered output/).first()).toBeVisible();
+  await page.goto('/lessons/D18-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Single-step PID control/i })).toBeVisible();
+  await expect(page.getByText(/One-step controller output/).first()).toBeVisible();
+});
+
 test('dashboard starts with truthful local empty state', async ({ page }) => {
   await page.goto('/dashboard');
   await expect(page.getByRole('heading', { name: /Your learning signal/i })).toBeVisible();

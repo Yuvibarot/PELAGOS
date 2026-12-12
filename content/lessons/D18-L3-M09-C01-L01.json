@@ -1,0 +1,662 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L3-M09-C01-L01",
+  "title": {
+    "en": "Fault Detection and Instrument Integration",
+    "hinglish": "Fault Detection aur Instrument Integration"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L3",
+  "moduleId": "D18-L3-M09",
+  "chapterId": "D18-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D18-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D18-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Fault Detection and Instrument Integration using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Fault Detection aur Instrument Integration ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Fault Detection and Instrument Integration example and interpret the result with assumptions visible.",
+      "hinglish": "Fault Detection aur Instrument Integration ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Fault Detection and Instrument Integration model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Fault Detection aur Instrument Integration model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Instrumentation reliability is an evidence problem: how do we know a number, packet or actuator status remains meaningful while hardware ages, the environment changes and communication fails? Fault detection compares observations with physical limits, redundant channels, model predictions and calibration history. Integration succeeds when these checks, units and failure states remain visible across the system boundary.",
+      "sections": [
+        {
+          "id": "D18-M09-S01",
+          "heading": "Faults, residuals and quality flags",
+          "paragraphs": [
+            "A residual is a difference between an observation and a prediction under a declared convention. It can reveal a sensor bias, a broken cable, a model mismatch or a genuine physical event. A threshold is a decision rule, not an explanation; pair it with context, persistence, redundancy and maintenance history.",
+            "Quality flags should distinguish at least valid, suspect, missing, stale and out-of-range states. Do not replace a missing sample with zero unless zero is the measured value and that policy is explicit. For a sonar or navigation system, a rejected measurement should remain traceable to the reason for rejection."
+          ]
+        },
+        {
+          "id": "D18-M09-S02",
+          "heading": "Corrosion, connectors and isolation",
+          "paragraphs": [
+            "Marine environments combine water, salts, temperature changes, vibration and dissimilar materials. Corrosion can increase contact resistance, create leakage paths, change shielding behavior or produce intermittent faults. A connector choice is therefore a system decision involving sealing, materials, mating cycles, strain relief, pressure rating where relevant, inspection and documented qualification.",
+            "Electrical isolation can reduce ground loops and fault propagation, but it is not the same as waterproofing or safety approval. Environmental protection may include enclosure design, compatible materials, coatings, desiccation, cable routing and maintenance. PELAGOS names these considerations without giving construction or pressure-system instructions."
+          ]
+        },
+        {
+          "id": "D18-M09-S03",
+          "heading": "Instrument integration and traceability",
+          "paragraphs": [
+            "A CTD, sonar, inertial unit and navigation computer may each have its own clock, calibration record, units and uncertainty. Integration needs a shared data dictionary, packet version, timestamp policy, coordinate frame, sensor status and acceptance checks. If these are absent, data fusion can create a precise-looking result from incompatible observations.",
+            "NIST describes metrological traceability as a documented chain with uncertainty, not as a label that automatically makes a result fit for purpose. In an ocean-monitoring project, link the calibration certificate, coefficients, conditions and post-deployment checks to the data record without claiming more than the evidence supports."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Instrumentation reliability evidence problem hai: hardware age, environment change aur communication failure ke beech number, packet ya actuator status meaningful hai kaise pata chale? Fault detection observations ko physical limits, redundant channels, model predictions aur calibration history se compare karta hai. Integration tab succeed hota hai jab checks, units aur failure states system boundary ke across visible rahein.",
+      "sections": [
+        {
+          "id": "D18-M09-S01",
+          "heading": "Faults, residuals aur quality flags",
+          "paragraphs": [
+            "Residual declared convention ke under observation aur prediction ka difference hai. Yeh sensor bias, broken cable, model mismatch ya genuine physical event reveal kar sakta hai. Threshold decision rule hai, explanation nahi; context, persistence, redundancy aur maintenance history ke saath use karo.",
+            "Quality flags ko at least valid, suspect, missing, stale aur out-of-range states distinguish karna chahiye. Missing sample ko zero se replace mat karo jab tak zero measured value aur policy explicit na ho. Sonar ya navigation system mein rejected measurement ka rejection reason traceable rakho."
+          ]
+        },
+        {
+          "id": "D18-M09-S02",
+          "heading": "Corrosion, connectors aur isolation",
+          "paragraphs": [
+            "Marine environments water, salts, temperature changes, vibration aur dissimilar materials combine karte hain. Corrosion contact resistance increase, leakage paths create, shielding behavior change ya intermittent faults produce kar sakta hai. Connector choice sealing, materials, mating cycles, strain relief, relevant pressure rating, inspection aur documented qualification ka system decision hai.",
+            "Electrical isolation ground loops aur fault propagation reduce kar sakti hai, lekin waterproofing ya safety approval ke same nahi. Environmental protection enclosure design, compatible materials, coatings, desiccation, cable routing aur maintenance include kar sakti hai. PELAGOS considerations name karta hai, construction ya pressure-system instructions nahi deta."
+          ]
+        },
+        {
+          "id": "D18-M09-S03",
+          "heading": "Instrument integration aur traceability",
+          "paragraphs": [
+            "CTD, sonar, inertial unit aur navigation computer ke apne clocks, calibration records, units aur uncertainty ho sakte hain. Integration ko shared data dictionary, packet version, timestamp policy, coordinate frame, sensor status aur acceptance checks chahiye. Inke bina data fusion incompatible observations se precise-looking result bana sakta hai.",
+            "NIST metrological traceability ko uncertainty wali documented chain describe karta hai, aisa label nahi jo result ko automatically fit-for-purpose bana de. Ocean-monitoring project mein calibration certificate, coefficients, conditions aur post-deployment checks ko data record se link karo, evidence se zyada claim mat karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Residual",
+      "definition": {
+        "en": "Observation minus prediction under a stated convention.",
+        "hinglish": "Stated convention ke under observation minus prediction."
+      }
+    },
+    {
+      "term": "Quality flag",
+      "definition": {
+        "en": "Metadata describing whether a value is valid, suspect, missing or otherwise qualified.",
+        "hinglish": "Value valid, suspect, missing ya otherwise qualified hai batane wala metadata."
+      }
+    },
+    {
+      "term": "Galvanic corrosion",
+      "definition": {
+        "en": "Electrochemical corrosion involving dissimilar conductive materials in an electrolyte.",
+        "hinglish": "Electrolyte mein dissimilar conductive materials se related electrochemical corrosion."
+      }
+    },
+    {
+      "term": "Traceability",
+      "definition": {
+        "en": "A documented unbroken calibration relationship to a reference, with uncertainty contributions.",
+        "hinglish": "Uncertainty contributions ke saath reference tak documented unbroken calibration relationship."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M09-EQ01",
+      "latex": "r_i=y_i-\\hat{y}_i",
+      "caption": {
+        "en": "Residual for an observation and prediction.",
+        "hinglish": "Observation aur prediction ka residual."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "r_i",
+          "name": {
+            "en": "residual",
+            "hinglish": "residual"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "observation minus prediction",
+            "hinglish": "observation minus prediction"
+          }
+        },
+        {
+          "symbol": "y_i",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "recorded value",
+            "hinglish": "recorded value"
+          }
+        },
+        {
+          "symbol": "ŷ_i",
+          "name": {
+            "en": "prediction",
+            "hinglish": "prediction"
+          },
+          "unit": "output unit",
+          "meaning": {
+            "en": "model or reference value",
+            "hinglish": "model ya reference value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M09-EQ02",
+      "latex": "z=\\frac{x-\\mu}{\\sigma}",
+      "caption": {
+        "en": "Standardized distance used only when the reference distribution and assumptions are justified.",
+        "hinglish": "Standardized distance, sirf justified reference distribution aur assumptions ke saath."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "z",
+          "name": {
+            "en": "standard score",
+            "hinglish": "standard score"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "distance in standard deviations",
+            "hinglish": "standard deviations mein distance"
+          }
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "unit",
+          "meaning": {
+            "en": "measured value",
+            "hinglish": "measured value"
+          }
+        },
+        {
+          "symbol": "μ",
+          "name": {
+            "en": "reference mean",
+            "hinglish": "reference mean"
+          },
+          "unit": "unit",
+          "meaning": {
+            "en": "reference center",
+            "hinglish": "reference center"
+          }
+        },
+        {
+          "symbol": "σ",
+          "name": {
+            "en": "reference spread",
+            "hinglish": "reference spread"
+          },
+          "unit": "unit",
+          "meaning": {
+            "en": "reference standard deviation",
+            "hinglish": "reference standard deviation"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M09-X01",
+      "title": {
+        "en": "Residual with a quality flag",
+        "hinglish": "Quality flag ke saath residual"
+      },
+      "knownValues": [
+        {
+          "en": "Observed pressure=103.2 kPa; model/reference=100.0 kPa.",
+          "hinglish": "Observed pressure=103.2 kPa; model/reference=100.0 kPa."
+        }
+      ],
+      "steps": [
+        {
+          "en": "r=103.2−100.0=3.2 kPa.",
+          "hinglish": "r=103.2−100.0=3.2 kPa."
+        },
+        {
+          "en": "Record sensor ID, timestamp, calibration version and environmental conditions.",
+          "hinglish": "Sensor ID, timestamp, calibration version aur environmental conditions record karo."
+        },
+        {
+          "en": "Do not label the reading faulty from residual alone; check persistence, alternate sensors and model scope.",
+          "hinglish": "Residual alone se reading faulty label mat karo; persistence, alternate sensors aur model scope check karo."
+        }
+      ],
+      "result": {
+        "en": "r=3.2 kPa plus a documented quality state.",
+        "hinglish": "r=3.2 kPa plus documented quality state."
+      },
+      "interpretation": {
+        "en": "The residual is diagnostic evidence, not a verdict about the instrument or ocean.",
+        "hinglish": "Residual diagnostic evidence hai, instrument ya ocean ke baare mein verdict nahi."
+      },
+      "significantFigures": {
+        "en": "Keep the pressure unit and one decimal place from the input records.",
+        "hinglish": "Pressure unit aur input records ka one decimal place rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Fault Detection and Instrument Integration: a bounded systems visual",
+        "hinglish": "Fault Detection aur Instrument Integration: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Fault Detection and Instrument Integration with labelled stages, variables and boundaries.",
+        "hinglish": "Fault Detection aur Instrument Integration ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L3-M09-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Fault Detection and Instrument Integration visual model",
+        "hinglish": "Fault Detection aur Instrument Integration visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Sonar, navigation and CTD pipelines use validity flags, residual checks and calibration metadata before data fusion.",
+      "hinglish": "Sonar, navigation aur CTD pipelines data fusion se pehle validity flags, residual checks aur calibration metadata use karte hain."
+    },
+    {
+      "en": "ROV and AUV systems use fault states to separate a degraded sensor from a commanded zero or a true environmental reading.",
+      "hinglish": "ROV aur AUV systems fault states use karke degraded sensor ko commanded zero ya true environmental reading se separate karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "CTD package with calibration record, sensor status and timestamped data stream.",
+      "hinglish": "Calibration record, sensor status aur timestamped data stream wala CTD package."
+    },
+    {
+      "en": "Marine connector cross-section or inspection checklist used only as an annotated educational visual.",
+      "hinglish": "Annotated educational visual ke roop mein marine connector cross-section ya inspection checklist."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The residual convention and quality-state vocabulary are explicit.",
+      "hinglish": "Residual convention aur quality-state vocabulary explicit hain."
+    },
+    {
+      "en": "Environmental reliability topics are awareness-level and not a qualification procedure.",
+      "hinglish": "Environmental reliability topics awareness-level hain, qualification procedure nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Corrosion mechanisms and connector qualification are material-, design- and environment-specific.",
+      "hinglish": "Corrosion mechanisms aur connector qualification material-, design- aur environment-specific hain."
+    },
+    {
+      "en": "No pressure-rated connector, isolation barrier or subsea system may be constructed from this lesson.",
+      "hinglish": "Is lesson se koi pressure-rated connector, isolation barrier ya subsea system construct nahi kiya ja sakta."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Fault Detection and Instrument Integration relationship to compute the requested quantity.",
+        "hinglish": "Worked Fault Detection aur Instrument Integration relationship use karke requested quantity compute karo."
+      },
+      "answer": 3.2,
+      "unit": "kPa",
+      "tolerance": 0.032,
+      "explanation": {
+        "en": "The worked example gives 3.2 kPa; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 3.2 kPa deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Fault Detection and Instrument Integration to a real marine system?",
+        "hinglish": "Real marine system par Fault Detection aur Instrument Integration apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Fault Detection and Instrument Integration is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Fault Detection aur Instrument Integration scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L3-M09-F01",
+      "front": {
+        "en": "What boundary should be stated in Fault Detection and Instrument Integration?",
+        "hinglish": "Fault Detection aur Instrument Integration mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M09-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M09-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-TRACEABILITY-2026",
+      "authority": "NIST",
+      "title": "Metrological Traceability: Frequently Asked Questions and NIST Policy",
+      "urlOrDoi": "https://www.nist.gov/metrology/metrological-traceability",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CALIBRATION",
+        "D18-C-RELIABILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST explains documented calibration chains and uncertainty; traceability alone does not guarantee fitness for every purpose.",
+        "hinglish": "NIST documented calibration chains aur uncertainty explain karta hai; traceability akeli har purpose ke liye fitness guarantee nahi karti."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CTD-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "CTD",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/ctd/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CTD",
+        "D18-C-INSTRUMENTATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CTD packages as electronic instruments measuring conductivity, temperature and depth; instrument-specific calibration and deployment procedures are outside this lesson.",
+        "hinglish": "NOAA CTD packages ko conductivity, temperature aur depth measure karne wale electronic instruments ke roop mein describe karta hai; instrument-specific calibration aur deployment procedures is lesson ke bahar hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-RPI-HARDWARE-2026",
+      "authority": "Raspberry Pi",
+      "title": "Raspberry Pi computer hardware documentation",
+      "urlOrDoi": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-RPI",
+        "D18-C-PROTOCOLS",
+        "D18-C-GPIO-SAFETY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The documentation describes GPIO, UART, SPI, I2C and 3.3 V boundaries for Raspberry Pi hardware; it is not permission to connect unknown loads.",
+        "hinglish": "Documentation Raspberry Pi hardware ke GPIO, UART, SPI, I2C aur 3.3 V boundaries batata hai; unknown loads connect karne ki permission nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L3-M08-C01-L01",
+    "D10-L2-M05-C01-L01"
+  ]
+}

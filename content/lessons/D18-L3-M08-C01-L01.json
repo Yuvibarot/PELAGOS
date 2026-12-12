@@ -1,0 +1,734 @@
+{
+  "contentType": "lesson",
+  "id": "D18-L3-M08-C01-L01",
+  "title": {
+    "en": "Real-Time Sensing",
+    "hinglish": "Real-Time Sensing"
+  },
+  "departmentId": "D18",
+  "levelId": "D18-L3",
+  "moduleId": "D18-L3-M08",
+  "chapterId": "D18-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D18-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D18-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
+        "hinglish": "Yeh prerequisite yahan required quantities, signal vocabulary ya evidence discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Real-Time Sensing using explicit units, system boundaries and measurement vocabulary.",
+      "hinglish": "Real-Time Sensing ko explicit units, system boundaries aur measurement vocabulary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Real-Time Sensing example and interpret the result with assumptions visible.",
+      "hinglish": "Real-Time Sensing ka numerical example step-by-step solve karke assumptions visible rakhte hue interpret karo."
+    },
+    {
+      "en": "Identify where the Real-Time Sensing model ceases to be accurate or safe for a marine instrument, AUV, ROV, sonar or ocean-monitoring application.",
+      "hinglish": "Marine instrument, AUV, ROV, sonar ya ocean-monitoring application ke liye Real-Time Sensing model kahan inaccurate ya unsafe ho sakta hai identify karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Real-time sensing is the disciplined movement from a physical process to a time-indexed data record. The chain includes sensor bandwidth, analog conditioning, sampling, quantization, timestamps, filtering, storage and display. A value can be numerically precise while being stale, aliased, biased or disconnected from the measurand.",
+      "sections": [
+        {
+          "id": "D18-M08-S01",
+          "heading": "Bandwidth, sampling and aliasing",
+          "paragraphs": [
+            "The sample rate must be related to the highest frequency of interest, not chosen only because a board offers a setting. If a signal contains energy above half the sample rate, sampled data can represent it as a different lower-frequency pattern. An analog anti-alias filter acts before the ADC; a digital filter cannot undo ambiguity already introduced by sampling.",
+            "Ocean signals are often multi-scale. A pressure tide, vehicle vibration, propeller tone and electrical interference can occupy different bands. State the measurement bandwidth, sample rate, filter response and time base together so a later analyst can distinguish a physical change from an acquisition artifact."
+          ]
+        },
+        {
+          "id": "D18-M08-S02",
+          "heading": "Noise and filtering",
+          "paragraphs": [
+            "Noise is a model for unwanted variation relative to a measurement purpose; it is not always removable and it is not always independent. A low-pass filter can reduce high-frequency variation but adds delay and may blur a real event. A notch, median or model-based filter has a different assumption and failure behavior.",
+            "Filtering should preserve provenance. Store raw data when feasible, document the filter type, coefficients, initialization and missing-data handling, and keep a clear distinction between measured, filtered and inferred fields. A smooth CTD or navigation trace is not automatically a more accurate trace."
+          ]
+        },
+        {
+          "id": "D18-M08-S03",
+          "heading": "Real-time constraints",
+          "paragraphs": [
+            "A real-time task has a deadline: sample, timestamp, compute, publish and possibly act before the next relevant event. A system can be fast on average yet fail a deadline occasionally. Jitter, buffer overflow, clock drift, packet loss and CPU contention are measurement concerns because they change the data timeline.",
+            "For sonar, navigation and AUV control, synchronize clocks and expose latency. For ocean monitoring, log sensor status and missing data rather than filling gaps silently. A low-voltage desktop experiment can show one filter update, but operational real-time qualification needs hardware-specific timing tests."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Real-time sensing physical process se time-indexed data record tak disciplined movement hai. Chain mein sensor bandwidth, analog conditioning, sampling, quantization, timestamps, filtering, storage aur display include hote hain. Value numerically precise ho sakti hai par stale, aliased, biased ya measurand se disconnected bhi ho sakti hai.",
+      "sections": [
+        {
+          "id": "D18-M08-S01",
+          "heading": "Bandwidth, sampling aur aliasing",
+          "paragraphs": [
+            "Sample rate highest frequency of interest se related hona chahiye, board setting se only choose nahi. Agar signal half sample rate se upar energy contain karta hai, sampled data usse different lower-frequency pattern represent kar sakta hai. Analog anti-alias filter ADC se pehle act karta hai; digital filter sampling ambiguity undo nahi kar sakta.",
+            "Ocean signals multi-scale hote hain. Pressure tide, vehicle vibration, propeller tone aur electrical interference different bands occupy kar sakte hain. Measurement bandwidth, sample rate, filter response aur time base saath state karo taaki analyst physical change aur acquisition artifact distinguish kar sake."
+          ]
+        },
+        {
+          "id": "D18-M08-S02",
+          "heading": "Noise aur filtering",
+          "paragraphs": [
+            "Noise measurement purpose ke relative unwanted variation ka model hai; hamesha removable nahi aur hamesha independent bhi nahi. Low-pass filter high-frequency variation reduce kar sakta hai lekin delay add karta hai aur real event blur kar sakta hai. Notch, median ya model-based filter different assumptions aur failure behavior rakhta hai.",
+            "Filtering provenance preserve karni chahiye. Possible ho to raw data store karo, filter type, coefficients, initialization aur missing-data handling document karo, aur measured, filtered aur inferred fields clear rakho. Smooth CTD ya navigation trace automatically more accurate nahi."
+          ]
+        },
+        {
+          "id": "D18-M08-S03",
+          "heading": "Real-time constraints",
+          "paragraphs": [
+            "Real-time task ka deadline hota hai: sample, timestamp, compute, publish aur relevant next event se pehle act. System average mein fast ho sakta hai par kabhi deadline miss kar sakta hai. Jitter, buffer overflow, clock drift, packet loss aur CPU contention measurement concerns hain kyunki data timeline change karte hain.",
+            "Sonar, navigation aur AUV control ke liye clocks synchronize aur latency expose karo. Ocean monitoring mein sensor status aur missing data log karo, gaps silently fill mat karo. Low-voltage desktop experiment one filter update show kar sakta hai, operational real-time qualification ko hardware-specific timing tests chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Aliasing",
+      "definition": {
+        "en": "Misrepresentation of a higher-frequency signal as a lower-frequency sampled pattern.",
+        "hinglish": "Higher-frequency signal ka lower-frequency sampled pattern ki tarah misrepresent hona."
+      }
+    },
+    {
+      "term": "Bandwidth",
+      "definition": {
+        "en": "Frequency range over which a sensor or system responds meaningfully under a stated criterion.",
+        "hinglish": "Stated criterion ke under sensor ya system ka meaningful response frequency range."
+      }
+    },
+    {
+      "term": "Latency",
+      "definition": {
+        "en": "Time between an event, its measurement, processing and the resulting output.",
+        "hinglish": "Event, uski measurement, processing aur resulting output ke beech ka time."
+      }
+    },
+    {
+      "term": "Jitter",
+      "definition": {
+        "en": "Variation in the timing of repeated events or samples.",
+        "hinglish": "Repeated events ya samples ki timing mein variation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D18-M08-EQ01",
+      "latex": "f_s>2f_{max}",
+      "caption": {
+        "en": "Ideal sampling criterion for a band-limited signal.",
+        "hinglish": "Band-limited signal ke liye ideal sampling criterion."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "f_s",
+          "name": {
+            "en": "sample rate",
+            "hinglish": "sample rate"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "samples per second",
+            "hinglish": "per second samples"
+          }
+        },
+        {
+          "symbol": "f_{max}",
+          "name": {
+            "en": "maximum signal frequency",
+            "hinglish": "maximum signal frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "highest frequency of interest",
+            "hinglish": "interest ki highest frequency"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D18-M08-EQ02",
+      "latex": "y_n=y_{n-1}+\\alpha(x_n-y_{n-1})",
+      "caption": {
+        "en": "First-order causal smoothing update.",
+        "hinglish": "First-order causal smoothing update."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "y_n",
+          "name": {
+            "en": "filtered output",
+            "hinglish": "filtered output"
+          },
+          "unit": "signal unit",
+          "meaning": {
+            "en": "current filtered value",
+            "hinglish": "current filtered value"
+          }
+        },
+        {
+          "symbol": "x_n",
+          "name": {
+            "en": "input",
+            "hinglish": "input"
+          },
+          "unit": "signal unit",
+          "meaning": {
+            "en": "current sample",
+            "hinglish": "current sample"
+          }
+        },
+        {
+          "symbol": "α",
+          "name": {
+            "en": "filter weight",
+            "hinglish": "filter weight"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "step response weight",
+            "hinglish": "step response weight"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D18-M08-X01",
+      "title": {
+        "en": "Nyquist check",
+        "hinglish": "Nyquist check"
+      },
+      "knownValues": [
+        {
+          "en": "Signal of interest f_max=8 Hz; sample rate f_s=20 Hz.",
+          "hinglish": "Signal of interest f_max=8 Hz; sample rate f_s=20 Hz."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute f_N=f_s/2=10 Hz.",
+          "hinglish": "f_N=f_s/2=10 Hz compute karo."
+        },
+        {
+          "en": "Because 8 Hz is below 10 Hz in the ideal model, the frequency is inside the Nyquist limit.",
+          "hinglish": "Ideal model mein 8 Hz, 10 Hz se neeche hai, isliye frequency Nyquist limit ke andar hai."
+        },
+        {
+          "en": "Still document analog filtering, noise, clock quality and sensor bandwidth before treating data as valid.",
+          "hinglish": "Data valid treat karne se pehle analog filtering, noise, clock quality aur sensor bandwidth document karo."
+        }
+      ],
+      "result": {
+        "en": "Ideal criterion passes: 20 Hz > 2×8 Hz.",
+        "hinglish": "Ideal criterion pass: 20 Hz > 2×8 Hz."
+      },
+      "interpretation": {
+        "en": "Passing Nyquist is necessary in this simplified framing, not sufficient for a trustworthy instrument record.",
+        "hinglish": "Nyquist pass hona simplified framing mein necessary hai, trustworthy instrument record ke liye sufficient nahi."
+      },
+      "significantFigures": {
+        "en": "Keep the strict inequality as an ideal design margin statement, then document real filter roll-off.",
+        "hinglish": "Strict inequality ko ideal design margin statement ki tarah rakho, real filter roll-off document karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D18-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected electronics, sensing or control relationship inspectable before the learner applies it to a field system.",
+        "hinglish": "Learner field system par apply karne se pehle selected electronics, sensing ya control relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Real-Time Sensing: a bounded systems visual",
+        "hinglish": "Real-Time Sensing: bounded systems visual"
+      },
+      "altText": {
+        "en": "A procedural visual for Real-Time Sensing with labelled stages, variables and boundaries.",
+        "hinglish": "Real-Time Sensing ke liye labelled stages, variables aur boundaries wala procedural visual."
+      },
+      "staticFallback": {
+        "en": "The labelled equation and staged explanation are the non-animated alternative.",
+        "hinglish": "Labelled equation aur staged explanation non-animated alternative hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D18-L3-M08-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D18-L3-M08-AN01",
+      "type": "physics-process",
+      "title": {
+        "en": "Real-Time Sensing visual model",
+        "hinglish": "Real-Time Sensing visual model"
+      },
+      "mechanism": {
+        "en": "This staged visual isolates one relationship so the learner can inspect variables, units and boundaries before adding system complexity.",
+        "hinglish": "Yeh staged visual ek relationship isolate karta hai taaki learner system complexity add karne se pehle variables, units aur boundaries inspect kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the measurand, system boundary, variables and units.",
+            "hinglish": "Measurand, system boundary, variables aur units name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Model",
+            "hinglish": "Model karo"
+          },
+          "detail": {
+            "en": "Apply the selected circuit, signal or control relationship.",
+            "hinglish": "Selected circuit, signal ya control relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review karo"
+          },
+          "detail": {
+            "en": "Check limits, timing, calibration and evidence before interpreting the result.",
+            "hinglish": "Result interpret karne se pehle limits, timing, calibration aur evidence check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship ko automatic movement ke bina use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled equation, worked example and laboratory remain available without animation.",
+        "hinglish": "Labelled equation, worked example aur laboratory animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This procedural visual is not a calibrated instrument, control display or operational marine system.",
+          "hinglish": "Yeh procedural visual calibrated instrument, control display ya operational marine system nahi hai."
+        },
+        {
+          "en": "Field-specific electrical, environmental and vehicle effects are omitted unless explicitly stated.",
+          "hinglish": "Field-specific electrical, environmental aur vehicle effects omit hain jab tak explicitly stated na hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D18-M08-FILTERING",
+      "kind": "filtering",
+      "title": {
+        "en": "One-step low-pass filter",
+        "hinglish": "One-step low-pass filter"
+      },
+      "purpose": {
+        "en": "Inspect how a first-order low-pass update moves a previous value toward a new noisy input.",
+        "hinglish": "First-order low-pass update kaise previous value ko new noisy input ki taraf move karta hai inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Change the input, previous output, cutoff and sample rate.",
+          "hinglish": "Input, previous output, cutoff aur sample rate change karo."
+        },
+        {
+          "en": "Describe the trade-off between smoothing and response delay before selecting a filter for a sensor.",
+          "hinglish": "Sensor ke liye filter select karne se pehle smoothing aur response delay ka trade-off describe karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "input",
+          "label": {
+            "en": "Current input",
+            "hinglish": "Current input"
+          },
+          "type": "number",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 5,
+          "unit": "unit"
+        },
+        {
+          "id": "previous",
+          "label": {
+            "en": "Previous output",
+            "hinglish": "Previous output"
+          },
+          "type": "number",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 2,
+          "unit": "unit"
+        },
+        {
+          "id": "cutoff",
+          "label": {
+            "en": "Cutoff frequency",
+            "hinglish": "Cutoff frequency"
+          },
+          "type": "number",
+          "min": 0.01,
+          "max": 20,
+          "step": 0.01,
+          "defaultValue": 1,
+          "unit": "Hz"
+        },
+        {
+          "id": "sampleRate",
+          "label": {
+            "en": "Sample rate",
+            "hinglish": "Sample rate"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 10,
+          "unit": "Hz"
+        }
+      ],
+      "staticFallback": {
+        "en": "A noisy trace and a smoother trace are shown with the update equation available as text.",
+        "hinglish": "Noisy trace aur smoother trace update equation ke saath static fallback mein dikhaye jaate hain."
+      },
+      "assumptions": [
+        {
+          "en": "The filter is first-order, causal and updated at a fixed sample rate.",
+          "hinglish": "Filter first-order, causal hai aur fixed sample rate par update hota hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Phase delay, missing data, nonlinear sensors, multi-rate systems, filter transients and optimal filter design are excluded.",
+          "hinglish": "Phase delay, missing data, nonlinear sensors, multi-rate systems, filter transients aur optimal filter design exclude hain."
+        }
+      ],
+      "sourceRequirement": "NI anti-aliasing guidance and OpenStax circuit/filter context; not a production signal-processing prescription."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Sonar receivers choose bandwidth, sample rate and anti-alias filtering before estimating a travel-time or echo feature.",
+      "hinglish": "Sonar receivers travel-time ya echo feature estimate karne se pehle bandwidth, sample rate aur anti-alias filtering choose karte hain."
+    },
+    {
+      "en": "CTD and navigation systems must distinguish a real environmental change from sensor noise, latency or a dropped packet.",
+      "hinglish": "CTD aur navigation systems ko real environmental change ko sensor noise, latency ya dropped packet se distinguish karna hota hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "ADC, anti-alias filter description, timestamped buffer and raw/filtered plots.",
+      "hinglish": "ADC, anti-alias filter description, timestamped buffer aur raw/filtered plots."
+    },
+    {
+      "en": "CTD data stream with sensor status and sample-time metadata.",
+      "hinglish": "Sensor status aur sample-time metadata wala CTD data stream."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Voltage is the same thing as current.",
+        "hinglish": "Voltage aur current ek hi cheez hain."
+      },
+      "correction": {
+        "en": "Voltage is potential difference; current is charge flow rate. Ohm’s law links them only for a stated component model.",
+        "hinglish": "Voltage potential difference hai; current charge flow rate hai. Ohm’s law unhe stated component model ke andar link karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A clean plot means the instrument is correct.",
+        "hinglish": "Clean plot ka matlab instrument correct hai."
+      },
+      "correction": {
+        "en": "Calibration, uncertainty, timestamps, environmental effects and independent checks are needed before a measurement becomes evidence.",
+        "hinglish": "Measurement evidence banne se pehle calibration, uncertainty, timestamps, environmental effects aur independent checks chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More controller gain always makes an AUV or ROV more responsive and safer.",
+        "hinglish": "More controller gain hamesha AUV ya ROV ko zyada responsive aur safe banata hai."
+      },
+      "correction": {
+        "en": "Gain interacts with dynamics, delays, saturation and noise; poorly bounded feedback can oscillate or become unstable.",
+        "hinglish": "Gain dynamics, delays, saturation aur noise ke saath interact karta hai; poorly bounded feedback oscillate ya unstable ho sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Raspberry Pi or Arduino pin can drive any marine component directly.",
+        "hinglish": "Raspberry Pi ya Arduino pin kisi bhi marine component ko directly drive kar sakta hai."
+      },
+      "correction": {
+        "en": "Pins have voltage/current limits and need suitable interfaces, isolation and driver stages; this course does not authorize connecting unknown or hazardous loads.",
+        "hinglish": "Pins ki voltage/current limits hoti hain aur suitable interfaces, isolation aur driver stages chahiye; yeh course unknown ya hazardous loads connect karne ki authorization nahi deta."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lab uses one input step and a first-order causal filter.",
+      "hinglish": "Lab one input step aur first-order causal filter use karta hai."
+    },
+    {
+      "en": "The signal is analyzed under a declared sample rate and frequency range.",
+      "hinglish": "Signal declared sample rate aur frequency range ke under analyzed hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A real filter has phase response, startup behavior, quantization and implementation delay.",
+      "hinglish": "Real filter mein phase response, startup behavior, quantization aur implementation delay hote hain."
+    },
+    {
+      "en": "Sampling rules do not replace calibration, sensor characterization or field validation.",
+      "hinglish": "Sampling rules calibration, sensor characterization ya field validation replace nahi karte."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Instrumentation Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects sensors, signal conditioning, calibration records and environmental constraints into defensible measurements.",
+        "hinglish": "Sensors, signal conditioning, calibration records aur environmental constraints ko defensible measurements se connect karta hai."
+      }
+    },
+    {
+      "role": "AUV/ROV Controls Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses feedback, sampling, actuators and stability reasoning while respecting operational and safety boundaries.",
+        "hinglish": "Feedback, sampling, actuators aur stability reasoning use karta hai, operational aur safety boundaries respect karte hue."
+      }
+    },
+    {
+      "role": "Oceanographic Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Interprets digitized signals, noise, metadata, residuals and uncertainty instead of treating every number as truth.",
+        "hinglish": "Digitized signals, noise, metadata, residuals aur uncertainty interpret karta hai; har number ko truth nahi maanta."
+      }
+    },
+    {
+      "role": "Embedded Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds local sensing, communication and timing systems for research equipment.",
+        "hinglish": "Research equipment ke liye local sensing, communication aur timing systems banata hai."
+      }
+    },
+    {
+      "role": "Research Hardware Prototyper",
+      "classification": "Optional",
+      "reason": {
+        "en": "Frames low-voltage experiments and validation evidence without claiming production or pressure-system approval.",
+        "hinglish": "Low-voltage experiments aur validation evidence frame karta hai, production ya pressure-system approval claim kiye bina."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D18-L3-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Real-Time Sensing relationship to compute the requested quantity.",
+        "hinglish": "Worked Real-Time Sensing relationship use karke requested quantity compute karo."
+      },
+      "answer": 10,
+      "unit": "Hz",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "The worked example gives 10 Hz; show the equation, substitution and unit before interpreting it.",
+        "hinglish": "Worked example 10 Hz deta hai; interpret karne se pehle equation, substitution aur unit dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M08-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before applying Real-Time Sensing to a real marine system?",
+        "hinglish": "Real marine system par Real-Time Sensing apply karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the measurand, units, calibration, timing, assumptions, limits, safety boundary and an independent validation check.",
+        "hinglish": "Measurand, units, calibration, timing, assumptions, limits, safety boundary aur independent validation check state karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated model, units, assumptions and the listed D18 source candidates."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Real-Time Sensing is a scoped model, not the whole instrument or vehicle.",
+      "Units, timing, calibration, environmental conditions and failure states belong beside the number.",
+      "Optional low-voltage experiments are educational and never authorize hazardous electrical or pressure-system work."
+    ],
+    "hinglish": [
+      "Real-Time Sensing scoped model hai, poora instrument ya vehicle nahi.",
+      "Units, timing, calibration, environmental conditions aur failure states number ke paas belong karte hain.",
+      "Optional low-voltage experiments educational hain aur hazardous electrical ya pressure-system work authorize nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D18-L3-M08-F01",
+      "front": {
+        "en": "What boundary should be stated in Real-Time Sensing?",
+        "hinglish": "Real-Time Sensing mein kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "The measurand, system, units, operating range and what the model does not claim.",
+        "hinglish": "Measurand, system, units, operating range aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M08-F02",
+      "front": {
+        "en": "Why are calibration and timing part of evidence?",
+        "hinglish": "Calibration aur timing evidence ka part kyun hain?"
+      },
+      "back": {
+        "en": "They connect a value to a reference and to when the physical event occurred.",
+        "hinglish": "Yeh value ko reference aur physical event ke time se connect karte hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    },
+    {
+      "id": "D18-L3-M08-F03",
+      "front": {
+        "en": "What is the safe practical boundary?",
+        "hinglish": "Safe practical boundary kya hai?"
+      },
+      "back": {
+        "en": "Conceptual learning and supervised low-voltage bench work only; no mains, pressure-system or propulsion construction.",
+        "hinglish": "Conceptual learning aur supervised low-voltage bench work only; mains, pressure-system ya propulsion construction nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D18 source candidates."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NI-SAMPLING-2026",
+      "authority": "National Instruments",
+      "title": "Acquiring an Analog Signal: Bandwidth, Nyquist Sampling Theorem, and Aliasing",
+      "urlOrDoi": "https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-SAMPLING",
+        "D18-C-FILTERING",
+        "D18-C-DATA-ACQUISITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The article explains sampling, aliasing, resolution and anti-alias filtering; actual acquisition needs device-specific specifications and validation.",
+        "hinglish": "Article sampling, aliasing, resolution aur anti-alias filtering explain karta hai; actual acquisition ko device-specific specifications aur validation chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ARDUINO-API-2026",
+      "authority": "Arduino",
+      "title": "Arduino Language Reference",
+      "urlOrDoi": "https://docs.arduino.cc/language-reference/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-ADC",
+        "D18-C-MICROCONTROLLERS",
+        "D18-C-SERIAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "Arduino documents API behavior such as analog I/O and Serial; board-specific voltage, resolution and electrical limits must be checked in the current board documentation.",
+        "hinglish": "Arduino analog I/O aur Serial jaise API behavior document karta hai; board-specific voltage, resolution aur electrical limits current board documentation se check karne chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CTD-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "CTD",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/ctd/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D18-C-CTD",
+        "D18-C-INSTRUMENTATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CTD packages as electronic instruments measuring conductivity, temperature and depth; instrument-specific calibration and deployment procedures are outside this lesson.",
+        "hinglish": "NOAA CTD packages ko conductivity, temperature aur depth measure karne wale electronic instruments ke roop mein describe karta hai; instrument-specific calibration aur deployment procedures is lesson ke bahar hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D18 authored batch: 3 explanatory sections, bilingual calculations and source candidates are recorded; scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D18-L2-M05-C01-L01",
+    "D16-L3-M07-C01-L01"
+  ]
+}

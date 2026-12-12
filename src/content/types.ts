@@ -103,7 +103,12 @@ export type LaboratoryKind =
   | 'drag'
   | 'waves'
   | 'refraction'
-  | 'rotational-motion';
+  | 'rotational-motion'
+  | 'circuit'
+  | 'sensor-calibration'
+  | 'sampling'
+  | 'filtering'
+  | 'pid-control';
 
 export interface LaboratoryParameterOption {
   value: string;
