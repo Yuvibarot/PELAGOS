@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract; no lesson is yet published  
-**Version:** 0.1.0
+**Status:** Authoring contract backed by `content/schema.json`; no lesson is yet published
+**Version:** 0.2.0
 
 ## Lesson completeness contract
 
@@ -114,4 +114,8 @@ Each item must include a rationale for every answer path, difficulty, prerequisi
 - No empty “complete” section, fake statistic or invented citation.
 - All units use SI where applicable and state conversions when other conventions appear.
 - Career, salary, scholarship and admissions information carries source date and eligibility caveats.
+
+## Schema authority
+
+The machine-readable contract is [`content/schema.json`](content/schema.json). It covers lesson, formula, visual, simulation, assessment, flashcard-set, reference and practical-project records. This JSON Schema validates structure; it does not by itself establish scientific truth or translation quality. Those remain human review gates.
 

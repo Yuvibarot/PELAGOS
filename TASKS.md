@@ -1,71 +1,57 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** Planning backlog  
-**Priority rule:** safety/scientific correctness and data preservation precede breadth.
+**Status:** Phase 01 foundation complete; Phase 02 queued
+**Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
-## P0 — Foundation (complete for this session)
+## Phase 01 — academic and technical foundation
 
-- [x] Establish `AGENTS.md` and permanent working rules.
-- [x] Establish project bible, state, curriculum manifest and content contract.
-- [x] Establish architecture, design system and simulation model register.
-- [x] Establish source verification strategy and review queue.
-- [x] Establish phased backlog, validation record, changelog and README.
+- [x] Establish permanent project rules and documentation.
+- [x] Define all 24 departments, four levels and stable hierarchy IDs.
+- [x] Generate and validate module/chapter/lesson blueprint inventory.
+- [x] Record prerequisites, estimated study time, career relevance and source requirements.
+- [x] Create and validate the interdisciplinary dependency graph.
+- [x] Define the JSON Schema for lessons, equations, visuals, simulations, assessments, flashcards, references and projects.
+- [x] Define IndexedDB stores, migration versions and data-safety rules.
+- [x] Define route structure, component architecture, offline strategy, asset layout and testing approach.
+- [x] Initialize or preserve Git history and create a foundation checkpoint.
 
-## P1 — Executable foundation and vertical slice
+## Phase 02 — executable foundation and first authored batch
 
-- [ ] Create React/TypeScript/Vite scaffold and commit lockfile.
-- [ ] Configure strict TypeScript, lint/format policy, test commands and static-host fallback.
-- [ ] Implement token-based design primitives, app shell, skip link and route error states.
-- [ ] Implement route inventory skeleton with truthful `Planned`/`Draft` states.
-- [ ] Define and validate the first content package.
-- [ ] Implement IndexedDB repositories, schema versioning, migrations and export/import fixture.
-- [ ] Implement language preference and English/Hinglish/bilingual renderer.
-- [ ] Author one complete L1 ocean lesson, one knowledge check and one flashcard set.
-- [ ] Add unit, content-schema, accessibility and basic Playwright route tests.
+- [ ] Select compatible React/TypeScript/Vite/Router/test/PWA versions and commit a lockfile.
+- [ ] Implement the schema, curriculum and dependency validators in the executable toolchain.
+- [ ] Implement static-host route shell, error/not-found states and token primitives.
+- [ ] Implement versioned IndexedDB repositories, migration fixtures and export/import.
+- [ ] Author one complete D01 L1 lesson from a reviewed inventory record.
+- [ ] Add English, Hinglish and bilingual reading modes with local preference persistence.
+- [ ] Implement the lesson’s meaningful visual/simulation with equations, units, assumptions, controls and static fallback.
+- [ ] Add one objective assessment and one flashcard set with answer explanations.
+- [ ] Run typecheck, lint, unit, accessibility and deep-link tests before expanding content.
 
-**Exit criteria:** one real lesson is usable at desktop/mobile widths, language modes preserve parity, progress survives reload/migration, no fake metrics appear, and automated checks pass.
+**Exit criteria:** one substantive lesson is complete according to `CONTENT_STANDARDS.md`; no other blueprint is claimed as authored; data persistence and validation pass.
 
-## P2 — Core learning loop
+## Phase 03 — core learning loop
 
-- [ ] Dashboard based only on actual learner activity.
+- [ ] Dashboard based only on real activity.
 - [ ] Curriculum explorer and prerequisite graph.
-- [ ] Lesson progress, study sessions, notes, bookmarks and resume position.
-- [ ] Quiz engine for objective formats with explanations.
-- [ ] Flashcards and spaced-repetition scheduler.
-- [ ] Offline app shell and explicit first department package.
+- [ ] Progress, sessions, notes, bookmarks, resume state and goals.
+- [ ] Quiz engine, examination history and flashcard scheduling.
+- [ ] Explicit offline content-package management.
 
-## P3 — Ocean academic core
+## Phase 04 — ocean core authoring
 
-- [ ] Author reviewed L1/L2 foundations for D01–D13, D16–D20.
-- [ ] Build department, level, module, chapter and lesson routes.
-- [ ] Add glossary, formula library, equipment, vessel and vehicle reference records.
+- [ ] Author D01–D13 and D16–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 
-## P4 — Scientific laboratories
+## Phase 05 — laboratories and data/AI
 
-- [ ] Implement model test harness and unit/limit fixtures.
-- [ ] Ship the first three SVG/Canvas labs: pressure, sound refraction and bathymetry.
-- [ ] Add accessible controls, static alternatives, assumptions and source panels.
-- [ ] Measure memory, frame rate and package size on target hardware.
+- [ ] Implement pure scientific model tests and the first pressure, sound-refraction and bathymetry labs.
+- [ ] Add D14 and D15 with coding/non-programming separation and local examples.
+- [ ] Add local retrieval assistant with lesson citations.
 
-## P5 — AI, data and practical projects
+## Phase 06 — optional tracks, careers and release hardening
 
-- [ ] Author independent D14 and D15 tracks with coding/non-coding separation.
-- [ ] Add local Python examples/notebooks that do not require a cloud provider.
-- [ ] Add project library, scenario assessments and self-assessment rubrics.
-- [ ] Add local retrieval assistant with citations to lessons.
-
-## P6 — Careers, optional tracks and advanced depth
-
-- [ ] Add dated career, higher-study and scholarship records.
-- [ ] Add D21–D23 as optional tracks.
-- [ ] Add L3/L4 research literature and case studies after core review capacity exists.
-- [ ] Add examination centre and capstone workflow.
-
-## P7 — Release hardening
-
-- [ ] Complete accessibility, offline, performance and data migration audits.
-- [ ] Complete source/license inventory and review queue triage.
-- [ ] Run full automated and manual validation matrix.
-- [ ] Document static deployment, backups, exports, content authoring and maintenance.
+- [ ] Add D21–D23 optional tracks and D24 dated career/higher-study records.
+- [ ] Add capstones and examination centre.
+- [ ] Complete accessibility, offline, performance, licensing and migration audits.
 

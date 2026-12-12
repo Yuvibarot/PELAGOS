@@ -1,0 +1,19 @@
+# Dependencies and generated application output
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Tool caches
+.eslintcache
+.cache/
+playwright-report/
+test-results/
+
+# Operating-system noise
+.DS_Store

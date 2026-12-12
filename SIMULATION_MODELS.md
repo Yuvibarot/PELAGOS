@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Model register; simulations not implemented  
-**Version:** 0.1.0
+**Status:** Phase 01 model register; simulations not implemented
+**Version:** 0.2.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 

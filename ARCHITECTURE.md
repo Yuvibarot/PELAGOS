@@ -1,75 +1,159 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Planned architecture; scaffold not yet created  
-**Version:** 0.1.0
+**Status:** Phase 01 blueprint; application implementation intentionally deferred
+**Version:** 0.2.0-foundation
+**Date:** 2026-12-12
 
-## Proposed stack
+## Architecture principles
+
+- Content, scientific models, presentation and private learner data are separate boundaries.
+- Static hosting is the default deployment target; no backend is required for core study.
+- A route or control is not complete until it has real behavior, an accessible state and tests.
+- Heavy visualizations are lazy-loaded and must have a static/table fallback.
+- Scientific claims, model assumptions, sources and review status travel with the content record.
+
+## Planned stack and dependency policy
 
 - React + TypeScript + Vite.
-- React Router for static-hosting-compatible client routes.
-- Tailwind CSS or a small token-driven CSS layer; avoid duplicating two styling systems without a reason.
-- Validated structured content files, with MDX only where interactive lesson composition truly needs it.
-- IndexedDB for learner state, content packages, search index metadata and migrations.
-- MiniSearch or equivalent local search after bundle-size validation.
-- SVG/Canvas first; Three.js/React Three Fiber only for meaningful low-detail 3D; GSAP only for controlled sequences.
-- D3.js or Plotly only where a chart cannot be simpler native SVG/Canvas.
-- Leaflet or MapLibre only after map/offline tile strategy is resolved.
-- KaTeX for equations.
-- Service worker/PWA tooling with explicit package downloads.
-- Vitest for unit/content/model tests and Playwright for route, accessibility and offline workflows.
+- React Router with static-host fallback/rewrite documentation.
+- Token-driven CSS or Tailwind, but not two overlapping styling systems without a measured need.
+- JSON Schema-validated structured content; MDX is optional and must not own scientific truth.
+- Native IndexedDB adapter or a small audited wrapper; schema migrations remain application-owned.
+- Local search with MiniSearch or an equivalent small dependency after bundle measurement.
+- SVG/Canvas first; Three.js/React Three Fiber only for meaningful low-detail 3D.
+- KaTeX for equations; D3/Plotly only where native SVG/Canvas is insufficient.
+- Vitest for unit/content/model tests; Playwright for route, responsive, accessibility and offline flows.
+- PWA/service-worker tooling only when package update and learner-data preservation behavior is tested.
 
-Exact versions are deliberately unresolved until P1 creates and validates a lockfile.
+Exact versions are selected in the first executable phase and committed in a lockfile. Phase 01 has no runtime dependency installation.
 
-## Boundaries
+## Repository organization
 
 ```text
-src/
-  app/             router, providers, app shell, error boundaries
-  components/      reusable accessible UI components
-  features/        dashboard, lessons, assessments, labs, careers, etc.
-  content/         validated manifests and lesson packages
-  domain/          curriculum, prerequisites, assessment and recommendation rules
-  simulations/     pure scientific models and UI adapters
-  data/             IndexedDB repositories, migrations, export/import
-  search/           local index, retrieval and citations
-  styles/           tokens, global styles and mode variants
-  assets/           bundled fonts, diagrams and small datasets
-  tests/            fixtures, accessibility and integration helpers
+AGENTS.md
+PROJECT_BIBLE.md
+PROJECT_STATE.md
+CURRICULUM.md
+CURRICULUM_INVENTORY.md
+CONTENT_STANDARDS.md
+DESIGN_SYSTEM.md
+ARCHITECTURE.md
+SIMULATION_MODELS.md
+SOURCES.md
+REVIEW_QUEUE.md
+TASKS.md
+VALIDATION.md
+CHANGELOG.md
+README.md
+
+curriculum/
+  manifest.json                 generated, validated academic blueprint
+  dependency-graph.json         department dependency graph
+
+content/
+  schema.json                   JSON Schema for all content record types
+  README.md                     authoring boundary and status rules
+  lessons/                      bilingual lesson packages (future)
+  formulas/                     formula records (future)
+  visuals/                      diagram/animation metadata (future)
+  simulations/                  model metadata (future)
+  assessments/                  assessment records (future)
+  flashcards/                   flashcard sets (future)
+  references/                   source records (future)
+  projects/                     practical project records (future)
+
+data/
+  INDEXEDDB_SCHEMA.md           user-data stores and migration policy
+
+scripts/
+  generate-curriculum.mjs
+  validate-curriculum.mjs
+  validate-dependency-graph.mjs
+  validate-content-schema.mjs
+
+src/                            executable application (future phase)
+tests/                          unit, content, accessibility and E2E tests (future phase)
+public/
+  assets/                       bundled fonts, icons and static fallbacks (future)
 ```
 
-Content records must not import React. Pure simulation models must not read the DOM, IndexedDB or network. UI adapters subscribe to model state and render accessible controls. Repositories own persistence and migrations; feature components do not write directly to IndexedDB.
+Generated curriculum output is reproducible from the generator. It is checked in so reviewers and static hosts can inspect the full manifest without running a build step.
 
-## Data model
+## Route structure
 
-Core stores are planned as `schema_meta`, `learner_profile`, `preferences`, `progress`, `study_sessions`, `goals`, `plans`, `quiz_attempts`, `exam_attempts`, `projects`, `flashcards`, `notes`, `bookmarks`, `content_packages`, `search_documents`, `offline_downloads` and `exports`.
+All paths below are planned real routes. Phase 01 defines them; later phases implement them in vertical slices. `:id` values are validated stable IDs, not display names.
 
-Every record has a stable ID, schema version, created/updated timestamps and an origin marker where imported. Migrations are forward-only, tested on representative old fixtures and preserve unknown fields where safe. Export/import is required before the first public release.
+| Family | Routes | Required state |
+|---|---|---|
+| Entry | `/`, `/dashboard` | Cinematic landing; activity-based dashboard with explicit empty state |
+| Catalogue | `/departments`, `/departments/:departmentId`, `/levels/:levelId`, `/modules/:moduleId`, `/chapters/:chapterId`, `/lessons/:lessonId`, `/curriculum`, `/knowledge-map` | Inventory, prerequisites, status and not-found handling |
+| Labs | `/labs`, `/labs/:labId` | Model, units, controls, assumptions, limitations, static fallback |
+| Reference | `/atlas`, `/species`, `/equipment`, `/vessels`, `/vehicles`, `/timeline`, `/library`, `/formulas`, `/glossary` | Source, date, license and offline availability metadata |
+| Practice | `/projects`, `/quiz`, `/exams`, `/exams/:examId`, `/flashcards` | Automatic vs self-assessed boundaries and attempt history |
+| Planning | `/planner`, `/notes`, `/bookmarks`, `/careers`, `/higher-studies` | Local data only by default, dated evidence for time-sensitive claims |
+| Access | `/offline-assistant`, `/ai-tutor`, `/settings` | Retrieval citations, external-provider consent, language and motion preferences |
+| Trust | `/about`, `/sources`, `/review-queue` | Methodology, source status and unresolved claims |
 
-## Offline model
+Static hosting must serve the application shell for deep links. Unknown IDs render a truthful not-found state. Unpublished content renders its status and does not pretend to be complete.
 
-- Application shell is cacheable after first load.
-- Core content is downloadable by department/package, never silently fetched in bulk.
-- Download cards show package size, required space, version, last review date and what is unavailable offline.
-- External maps, live feeds, remote papers and optional AI degrade gracefully to a cited offline state.
-- Service-worker updates are explicit and must not delete learner data or content packages without confirmation.
+## Component architecture
 
-## Local assistant
+```text
+AppShell
+├── SkipLink
+├── Header / LanguageModeControl / Navigation
+├── RouteErrorBoundary
+└── PageFrame
+    ├── DepartmentDirectory / DepartmentPage
+    ├── CurriculumExplorer / PrerequisiteGraph
+    ├── LessonPage
+    │   ├── LessonHeader / ReviewBadge / ProgressControl
+    │   ├── BilingualBlock / EquationCard / WorkedExample
+    │   ├── ScientificFigure / SimulationPanel / PlaybackControls
+    │   ├── AssessmentItem / Flashcard / NotesAndBookmark
+    │   └── SourceList / Assumptions / Limitations
+    ├── LaboratoryDirectory / LaboratoryPage
+    ├── Dashboard / StudyPlanner / ProgressReport
+    └── ReferenceDirectory / CareerRecords / OfflinePackageManager
+```
 
-The offline assistant is retrieval, not generation: tokenize/index local lesson content, glossary terms and structured question records; return cited lesson IDs and related topics. It must say when no local result is found. Optional external/local providers are isolated behind a consented adapter and disabled by default.
+Content components receive validated records and do not fetch sources or write IndexedDB directly. Pure model functions have no React, DOM, network or persistence imports. Repositories expose typed operations to feature hooks. A component must not render an enabled-looking control without behavior.
 
-## Route architecture
+## Offline and PWA strategy
 
-Use route loaders or equivalent data boundaries for the route inventory in `PROJECT_BIBLE.md`. Deep links must render on static hosting through a fallback document or documented host rewrite. Errors, missing IDs and unpublished content require useful states.
+1. Cache the small application shell and bundled essential assets.
+2. Offer explicit department/content-package downloads with package version, byte estimate, last-review date and offline coverage.
+3. Store packages in Cache Storage or IndexedDB according to asset type; never silently download a large dataset.
+4. Keep private progress, notes, bookmarks and preferences in IndexedDB; service-worker updates never clear them.
+5. External maps, live data, paper links and optional AI degrade to a cited offline explanation.
+6. Provide export/import before public release and test updates against old local data.
+7. PWA installability is useful but not a prerequisite for reading core content after an explicit package download.
 
-## Performance budgets
+## Asset organization
 
-Initial route shell should remain small enough for an 8 GB M1 device. Lazy-load heavy 3D, maps and simulation assets. Avoid huge bundled datasets. Measure startup, route transitions, memory, frame rate and offline package sizes in CI or a documented local check before declaring a heavy lab complete.
+- `public/assets/fonts/` — bundled, licensed fonts with fallbacks.
+- `public/assets/icons/` — small SVG icons with accessible labels.
+- `content/visuals/` — metadata and source/credit records; media files are package-scoped.
+- `content/diagrams/` — authored SVG diagrams and static fallbacks.
+- `content/simulations/` — model metadata; code lives in `src/simulations/` later.
+- `content/data/` — small, licensed, provenance-labelled teaching datasets.
+- `public/assets/illustrations/` — original illustrations only, with alt text in content metadata.
 
-## Security and privacy
+No remote font, CDN script, map tile or paid SDK is a requirement for core learning. Asset licenses and package sizes are release-gate evidence.
 
-- No secrets in source or content.
-- Sanitize rendered rich text and imported packages.
-- Keep personal notes/progress local by default.
-- Show explicit consent and data scope before any external AI or telemetry.
-- Do not load third-party scripts or fonts from a CDN as a requirement for core learning.
+## Testing approach
+
+- **Manifest:** duplicate IDs, required fields, source requirements, prerequisite resolution and department count.
+- **Graph:** missing nodes, self-edges, cycles and topological ordering.
+- **Schema:** JSON Schema structure plus fixture validation for each content type.
+- **Scientific models:** pure equation tests, unit/limit fixtures and numerical examples.
+- **Bilingual parity:** objective count, equation IDs, numerical values, units and required sections match across languages.
+- **Repositories:** migration fixtures, export/import round trip, preservation of unknown fields and no deletion on update.
+- **UI unit/component:** keyboard states, language mode, review badges, assessment grading boundaries and empty/error states.
+- **Playwright:** deep links, responsive widths, reduced motion, offline package state and no-data dashboard state.
+- **Manual scientific review:** source passage, assumptions, uncertainty, safety boundary, translation quality and accessibility fallback.
+
+## Performance and safety budgets
+
+Measure initial shell size, route transition time, memory, simulation frame rate and offline package size on the target MacBook Air M1 with 8 GB RAM. Lazy-load maps and 3D. A simulator that cannot explain its model or has no static fallback cannot be published. Safety-adjacent content is educational awareness only and never operational certification.
 

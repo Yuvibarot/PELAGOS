@@ -1,6 +1,6 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in foundation phase  
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation
 **Last updated:** 2026-12-12
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
@@ -21,4 +21,8 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-012 | Simulators | Model validation for all 29 planned labs | Add equations, unit tests, assumptions, static alternatives and source records | Open |
 | RQ-013 | Accessibility | Scientific diagrams and animations need meaningful alternatives | Accessibility review for captions, alt text, tables and reduced motion | Open |
 | RQ-014 | Offline | Licenses and storage sizes for bundled fonts, libraries and datasets | Inventory licenses and measure package sizes before release | Open |
+| RQ-015 | Curriculum | Blueprint source requirements need exact source records during authoring | Attach source IDs, exact documents, access/version dates and claim mappings to each authored package | Open |
+| RQ-016 | Curriculum | Blueprint objectives are planning requirements, not learner-facing prose | Author substantive objectives and bilingual parity checks per lesson batch | Open |
+| RQ-017 | Prerequisites | Foundation concepts currently exist as graph nodes without lesson packages | Define and review concept records before any dependent lesson is published | Open |
+| RQ-018 | Graph | Department dependency edges are explanatory rather than a rigid timetable | Validate against actual lesson prerequisites as content expands; preserve acyclicity | Open |
 

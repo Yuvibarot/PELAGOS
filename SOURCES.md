@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Verification framework established; individual claims not yet reviewed  
-**Version:** 0.1.0  
+**Status:** Phase 01 verification framework and source requirements established; individual lesson claims not yet reviewed
+**Version:** 0.2.0
 **Date:** 2026-12-12
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -64,5 +64,11 @@ Careers, salaries, scholarships, admissions, professional requirements, equipmen
 
 ## Current registry status
 
-No individual scientific claim is marked approved in this initial foundation phase. The source families above are an authoring queue and must be populated and checked during content production.
+No individual scientific claim is marked approved in this foundation phase. The curriculum manifest assigns source-family requirements to every department, module and lesson blueprint. Those requirements are an authoring queue, not a citation or a scientific review.
+
+## Phase 01 source decisions
+
+- The manifest requires authoritative source families appropriate to each discipline rather than copying one generic source list to every department.
+- Exact URLs, document versions, access dates and claim mappings belong in content reference records when a lesson is authored.
+- Current, time-sensitive career and funding information remains explicitly date-bound and is not represented in the blueprint as a factual claim.
 

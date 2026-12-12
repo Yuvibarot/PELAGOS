@@ -1,7 +1,7 @@
 # PELAGOS — Design System
 
-**Status:** Design foundation; not yet implemented  
-**Version:** 0.1.0
+**Status:** Phase 01 design blueprint; not yet implemented
+**Version:** 0.2.0
 
 ## Experience modes
 

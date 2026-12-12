@@ -1,8 +1,8 @@
 # PELAGOS — Project Bible
 
-**Status:** Foundation established; application not implemented  
-**Version:** 0.1.0-foundation  
-**Date:** 2026-12-12  
+**Status:** Phase 01 blueprint established; application not implemented
+**Version:** 0.2.0-foundation
+**Date:** 2026-12-12
 **Tagline:** From the Abyss to the Cosmos.
 
 ## Mission
@@ -39,6 +39,8 @@ Levels:
 - **L4 Researcher:** optional advanced theory, literature reading and research exploration.
 
 Cross-department prerequisites are represented as a directed graph. The graph must be checked for cycles and broken references during content validation.
+
+The complete machine-readable inventory is `curriculum/manifest.json`; its lesson records are blueprint contracts, not learner-facing content. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
 
 ## Scope and route inventory
 
