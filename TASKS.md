@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** Phase 04 personal learning dashboard and offline infrastructure complete; Phase 05 queued
+**Status:** D16 bounded Phase 05 authoring batch implemented; review gate open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -55,13 +55,18 @@
 
 ## Phase 05 — ocean core authoring
 
-- [ ] Author D01–D13 and D16–D20 in reviewed batches, maintaining the blueprint IDs.
+- [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
+- [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
+- [x] Add eight interactive laboratories: vector addition, coordinate transformation, trigonometry, differentiation, integration, probability distributions, regression and measurement uncertainty.
+- [x] Validate D16 record structure, stable IDs, prerequisite references, equation records, numerical examples, source candidates and laboratory parameters.
+- [ ] Human-review D16 equations, units, worked answers, source passages, bilingual naturalness, accessibility and model boundaries before publication.
+- [ ] Author D01–D13 and D17–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 
 ## Phase 06 — laboratories and data/AI
 
-- [ ] Implement pure scientific model tests and the first pressure, sound-refraction and bathymetry labs.
+- [ ] Extract and unit-test shared pure scientific model functions, then add pressure, sound-refraction and bathymetry labs.
 - [ ] Add D14 and D15 with coding/non-programming separation and local examples.
 - [ ] Add local retrieval assistant with lesson citations.
 

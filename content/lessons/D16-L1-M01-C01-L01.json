@@ -1,0 +1,744 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L1-M01-C01-L01",
+  "title": {
+    "en": "Quantities, Units and Proportions",
+    "hinglish": "Quantities, Units aur Proportions"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L1",
+  "moduleId": "D16-L1-M01",
+  "chapterId": "D16-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 35,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "en": "Convert arithmetic quantities and scientific notation without losing units.",
+      "hinglish": "Arithmetic quantities aur scientific notation ko units ke saath safely convert karo."
+    },
+    {
+      "en": "Use dimensional analysis to reject an impossible marine calculation.",
+      "hinglish": "Dimensional analysis se impossible marine calculation reject karo."
+    },
+    {
+      "en": "Report a measured value with sensible precision and uncertainty.",
+      "hinglish": "Measured value ko sensible precision aur uncertainty ke saath report karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Mathematics starts before algebra: it starts by deciding what a number means. A depth, pressure, time interval or sound speed is a quantity with a unit, a scale and a measurement history.",
+      "sections": [
+        {
+          "id": "D16-L1-M01-C01-S1",
+          "heading": "1. Arithmetic as a measurement language",
+          "paragraphs": [
+            "Arithmetic is not only school revision. Addition is allowed for like quantities, multiplication creates derived units, and division often creates rates. If a sensor reports 2.4 m/s, the “per second” is part of the meaning, not decoration.",
+            "Scientific notation keeps scale visible. A bathymetric depth of 4,800 m can be written as 4.8 × 10³ m; a microsecond is 1 × 10⁻⁶ s. Keep the coefficient between 1 and 10 and carry the exponent separately."
+          ],
+          "bullets": [
+            "Keep units beside every intermediate value.",
+            "Har intermediate value ke saath units rakho."
+          ]
+        },
+        {
+          "id": "D16-L1-M01-C01-S2",
+          "heading": "2. Dimensional analysis",
+          "paragraphs": [
+            "Dimensions describe kinds of quantity: length [L], time [T], mass [M]. Units are concrete choices such as metre or second. In a sonar-style depth calculation, distance = speed × time, so [L] = [L T⁻¹][T]. A formula that fails this check is not rescued by a calculator.",
+            "Dimensional analysis is a fast error detector. It can expose a missing factor of two, a millisecond-versus-second mistake or an attempt to add metres to seconds. It cannot prove that a physically chosen model is correct; it only checks compatibility."
+          ]
+        },
+        {
+          "id": "D16-L1-M01-C01-S3",
+          "heading": "3. Uncertainty and honest precision",
+          "paragraphs": [
+            "A measurement is not a perfect real number. Record the value, the unit and an uncertainty statement when the method supports one. Independent components are often combined with a root-sum-square teaching model, but the full metrology treatment depends on the measurement model and correlations.",
+            "For marine observations, a clean record is more useful than false precision: “100.0 ± 1.8 m, illustrative standard uncertainty” tells a reader more than “100.0000 m”."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Mathematics starts before algebra: it starts by deciding what a number means. A depth, pressure, time interval or sound speed is a quantity with a unit, a scale and a measurement history.",
+      "sections": [
+        {
+          "heading": "1. Arithmetic as a measurement language",
+          "paragraphs": [
+            "Arithmetic sirf school revision nahi hai. Like quantities ko add kar sakte ho, multiplication derived units banata hai, aur division rates banata hai. Sensor ka 2.4 m/s report karna meaning ka hissa hai; “per second” decoration nahi hai.",
+            "Scientific notation scale ko visible rakhta hai. Bathymetric depth 4,800 m ko 4.8 × 10³ m likh sakte ho; microsecond 1 × 10⁻⁶ s hai. Coefficient 1 aur 10 ke beech rakho aur exponent alag carry karo."
+          ],
+          "bullets": [],
+          "id": "D16-L1-M01-C01-S1"
+        },
+        {
+          "heading": "2. Dimensional analysis",
+          "paragraphs": [
+            "Dimensions quantity ke type ko describe karte hain: length [L], time [T], mass [M]. Units concrete choices hain, jaise metre ya second. Sonar-style depth calculation mein distance = speed × time, isliye [L] = [L T⁻¹][T]. Jo formula yeh check fail kare, calculator usse correct nahi bana sakta.",
+            "Dimensional analysis fast error detector hai. Missing factor of two, millisecond-versus-second mistake ya metre ko second se add karna expose kar sakta hai. Lekin physical model correct hai, yeh prove nahi karta; sirf compatibility check karta hai."
+          ],
+          "id": "D16-L1-M01-C01-S2"
+        },
+        {
+          "heading": "3. Uncertainty and honest precision",
+          "paragraphs": [
+            "Measurement perfect real number nahi hota. Jab method support kare, value, unit aur uncertainty statement record karo. Independent components ko teaching model mein root-sum-square se combine karte hain, lekin full metrology treatment measurement model aur correlations par depend karta hai.",
+            "Marine observations mein false precision se clean record better hota hai: “100.0 ± 1.8 m, illustrative standard uncertainty” reader ko “100.0000 m” se zyada information deta hai."
+          ],
+          "id": "D16-L1-M01-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Model",
+      "definition": {
+        "en": "A deliberate mathematical representation of selected relationships, not the whole ocean.",
+        "hinglish": "Selected relationships ka deliberate mathematical representation, poora ocean nahi."
+      }
+    },
+    {
+      "term": "Variable",
+      "definition": {
+        "en": "A quantity whose value can change within a stated problem or model.",
+        "hinglish": "Stated problem ya model mein change ho sakne wali quantity."
+      }
+    },
+    {
+      "term": "Assumption",
+      "definition": {
+        "en": "A condition accepted temporarily so that a calculation has a defined scope.",
+        "hinglish": "Calculation ka scope define karne ke liye temporarily accepted condition."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M01-EQ01",
+      "latex": "d = vt",
+      "caption": {
+        "en": "Distance from speed and elapsed time; dimensions must reduce to length.",
+        "hinglish": "Speed aur elapsed time se distance; dimensions length tak reduce honi chahiye."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "path length or range",
+            "hinglish": "path length ya range"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "speed",
+            "hinglish": "speed"
+          },
+          "unit": "m s⁻¹",
+          "meaning": {
+            "en": "rate of change of distance",
+            "hinglish": "distance change ki rate"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "elapsed time",
+            "hinglish": "elapsed time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "measured travel interval",
+            "hinglish": "measured travel interval"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M01-EQ02",
+      "latex": "u_c = \\sqrt{u_A^2+u_B^2}",
+      "caption": {
+        "en": "Simplified root-sum-square combination for independent standard-uncertainty components.",
+        "hinglish": "Independent standard-uncertainty components ko combine karne ka simplified root-sum-square model."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "u_c",
+          "name": {
+            "en": "combined standard uncertainty",
+            "hinglish": "combined standard uncertainty"
+          },
+          "unit": "same as measurand",
+          "meaning": {
+            "en": "teaching combination of components",
+            "hinglish": "components ka teaching combination"
+          }
+        },
+        {
+          "symbol": "u_A",
+          "name": {
+            "en": "component A",
+            "hinglish": "component A"
+          },
+          "unit": "same as measurand",
+          "meaning": {
+            "en": "one uncertainty component",
+            "hinglish": "ek uncertainty component"
+          }
+        },
+        {
+          "symbol": "u_B",
+          "name": {
+            "en": "component B",
+            "hinglish": "component B"
+          },
+          "unit": "same as measurand",
+          "meaning": {
+            "en": "another uncertainty component",
+            "hinglish": "doosra uncertainty component"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M01-X01",
+      "title": {
+        "en": "Echo-time distance with unit conversion",
+        "hinglish": "Echo-time distance with unit conversion"
+      },
+      "knownValues": [
+        {
+          "en": "Sound speed v = 1500 m/s; one-way time t = 0.80 s.",
+          "hinglish": "Sound speed v = 1500 m/s; one-way time t = 0.80 s."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Write d = vt.",
+          "hinglish": "d = vt likho."
+        },
+        {
+          "en": "Substitute d = (1500 m/s)(0.80 s) = 1200 m.",
+          "hinglish": "d = (1500 m/s)(0.80 s) = 1200 m substitute karo."
+        },
+        {
+          "en": "Cancel seconds: (m/s)·s = m.",
+          "hinglish": "Seconds cancel karo: (m/s)·s = m."
+        }
+      ],
+      "result": {
+        "en": "d = 1.2 × 10³ m",
+        "hinglish": "d = 1.2 × 10³ m"
+      },
+      "interpretation": {
+        "en": "This is a one-way illustrative range. Echo depth would need the correct round-trip convention and geometry.",
+        "hinglish": "Yeh one-way illustrative range hai. Echo depth ke liye correct round-trip convention aur geometry chahiye."
+      },
+      "significantFigures": {
+        "en": "Three significant figures in inputs support about three in the result; do not imply field accuracy from arithmetic alone.",
+        "hinglish": "Inputs mein three significant figures hain, lekin arithmetic se field accuracy imply nahi karni chahiye."
+      }
+    },
+    {
+      "id": "D16-M01-X02",
+      "title": {
+        "en": "Combining uncertainty components",
+        "hinglish": "Combining uncertainty components"
+      },
+      "knownValues": [
+        {
+          "en": "uA = 1.0 m; uB = 1.5 m.",
+          "hinglish": "uA = 1.0 m; uB = 1.5 m."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Square each component: 1.0² + 1.5² = 3.25 m².",
+          "hinglish": "Har component ka square: 1.0² + 1.5² = 3.25 m²."
+        },
+        {
+          "en": "Take the square root: uc = √3.25 = 1.802... m.",
+          "hinglish": "Square root lo: uc = √3.25 = 1.802... m."
+        },
+        {
+          "en": "Report at suitable precision: approximately 1.8 m.",
+          "hinglish": "Suitable precision par report karo: approximately 1.8 m."
+        }
+      ],
+      "result": {
+        "en": "uc ≈ 1.8 m",
+        "hinglish": "uc ≈ 1.8 m"
+      },
+      "interpretation": {
+        "en": "This is a standard-uncertainty combination under stated independence assumptions, not automatically a 95% interval.",
+        "hinglish": "Yeh stated independence assumptions ke under standard-uncertainty combination hai, automatically 95% interval nahi."
+      },
+      "significantFigures": {
+        "en": "Keep the input precision and the model boundary visible.",
+        "hinglish": "Input precision aur model boundary visible rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Quantities, Units and Proportions: variables before conclusions",
+        "hinglish": "Quantities, Units aur Proportions: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L1-M01-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Quantities, Units and Proportions visual model",
+        "hinglish": "Quantities, Units aur Proportions visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D16-M01-UNCERTAINTY",
+      "kind": "measurement-uncertainty",
+      "title": {
+        "en": "Measurement uncertainty sandbox",
+        "hinglish": "Measurement uncertainty sandbox"
+      },
+      "purpose": {
+        "en": "Combine two illustrative uncertainty components and practice reporting a measured value honestly.",
+        "hinglish": "Do illustrative uncertainty components ko combine karke measured value ko honestly report karna practice karo."
+      },
+      "instructions": [
+        {
+          "en": "Set a reading and two independent standard-uncertainty components.",
+          "hinglish": "Reading aur do independent standard-uncertainty components set karo."
+        },
+        {
+          "en": "Compare the root-sum-square result with the original components.",
+          "hinglish": "Root-sum-square result ko original components se compare karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "reading",
+          "label": {
+            "en": "Measured reading",
+            "hinglish": "Measured reading"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 200,
+          "step": 0.1,
+          "defaultValue": 100,
+          "unit": "unit"
+        },
+        {
+          "id": "typeA",
+          "label": {
+            "en": "Type A component",
+            "hinglish": "Type A component"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 20,
+          "step": 0.1,
+          "defaultValue": 1,
+          "unit": "unit"
+        },
+        {
+          "id": "typeB",
+          "label": {
+            "en": "Type B component",
+            "hinglish": "Type B component"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 20,
+          "step": 0.1,
+          "defaultValue": 1.5,
+          "unit": "unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "A point with a symmetric uncertainty bar is the static fallback.",
+        "hinglish": "Symmetric uncertainty bar wala point static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "Components are independent and represented as standard uncertainties.",
+          "hinglish": "Components independent hain aur standard uncertainties ke roop mein represent kiye gaye hain."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Correlations, non-linear sensitivity coefficients and coverage factors are not modelled here.",
+          "hinglish": "Correlations, non-linear sensitivity coefficients aur coverage factors yahan model nahi kiye gaye hain."
+        }
+      ],
+      "sourceRequirement": "NIST TN 1297 and the lesson’s uncertainty equation."
+    }
+  ],
+  "applications": [
+    {
+      "en": "A sonar log needs distance, time and speed units to remain traceable from echo to bathymetric product.",
+      "hinglish": "Sonar log mein echo se bathymetric product tak distance, time aur speed units traceable rehni chahiye."
+    },
+    {
+      "en": "A CTD or pressure sensor record is more defensible when resolution, calibration and uncertainty are not hidden.",
+      "hinglish": "CTD ya pressure sensor record tab zyada defensible hota hai jab resolution, calibration aur uncertainty hidden na ho."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Calculator or spreadsheet with scientific-notation display.",
+      "hinglish": "Scientific-notation display wala calculator ya spreadsheet."
+    },
+    {
+      "en": "Sensor log with value, unit, timestamp and uncertainty field.",
+      "hinglish": "Value, unit, timestamp aur uncertainty field wala sensor log."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The numerical examples are simplified and use SI units.",
+      "hinglish": "Numerical examples simplified hain aur SI units use karte hain."
+    },
+    {
+      "en": "Uncertainty components are treated as independent only for the teaching calculation.",
+      "hinglish": "Teaching calculation mein uncertainty components ko independent treat kiya gaya hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No result here is a navigation, structural or safety limit.",
+      "hinglish": "Yahan koi result navigation, structural ya safety limit nahi hai."
+    },
+    {
+      "en": "Full uncertainty evaluation requires a measurement model, sensitivity coefficients and correlation information.",
+      "hinglish": "Full uncertainty evaluation ke liye measurement model, sensitivity coefficients aur correlation information chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "A sound pulse travels at 1500 m/s for 0.004 s one way. What distance is represented?",
+        "hinglish": "Sound pulse 1500 m/s se 0.004 s one-way travel kare. Distance kya hai?"
+      },
+      "answer": 6,
+      "unit": "m",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "d = vt = 1500 × 0.004 = 6 m. State that this is one-way.",
+        "hinglish": "d = vt = 1500 × 0.004 = 6 m. Yeh one-way hai, clearly state karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M01-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Which expression is dimensionally compatible with a length?",
+        "hinglish": "Kaunsa expression dimensionally length ke saath compatible hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "speed / time",
+            "hinglish": "speed / time"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "speed × time",
+            "hinglish": "speed × time"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "speed + time",
+            "hinglish": "speed + time"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "en": "Speed multiplied by time gives (m/s)·s = m.",
+        "hinglish": "Speed ko time se multiply karne par (m/s)·s = m milta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M01-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A data file reports 12.000000 m from a low-resolution field sensor. What should you ask before using all digits?",
+        "hinglish": "Low-resolution field sensor 12.000000 m report karta hai. Sab digits use karne se pehle kya poochoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Check resolution, calibration, sampling, uncertainty and the intended measurand before accepting the digits.",
+        "hinglish": "Digits accept karne se pehle resolution, calibration, sampling, uncertainty aur intended measurand check karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Numbers need quantities, units and a declared scale.",
+      "Dimensional analysis checks compatibility but not full physical truth.",
+      "Uncertainty and significant figures prevent false confidence."
+    ],
+    "hinglish": [
+      "Numbers ko quantities, units aur declared scale chahiye.",
+      "Dimensional analysis compatibility check karta hai, full physical truth nahi.",
+      "Uncertainty aur significant figures false confidence ko rokte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M01-F01",
+      "front": {
+        "en": "What does [L T⁻¹] represent?",
+        "hinglish": "[L T⁻¹] kya represent karta hai?"
+      },
+      "back": {
+        "en": "A quantity with length per time dimensions, such as speed.",
+        "hinglish": "Length per time dimensions wali quantity, jaise speed."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M01-F02",
+      "front": {
+        "en": "Why can metres not be added to seconds?",
+        "hinglish": "Metres ko seconds se add kyun nahi kar sakte?"
+      },
+      "back": {
+        "en": "They have different dimensions and represent different kinds of quantity.",
+        "hinglish": "Unki dimensions different hain aur quantities ka type alag hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M01-F03",
+      "front": {
+        "en": "What does ± mean in a measurement report?",
+        "hinglish": "Measurement report mein ± ka kya meaning hai?"
+      },
+      "back": {
+        "en": "It states a declared uncertainty interval or component; the coverage/model must be named.",
+        "hinglish": "Declared uncertainty interval ya component batata hai; coverage/model ka naam dena zaroori hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-SI-811-2026",
+      "authority": "NIST",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "urlOrDoi": "https://doi.org/10.6028/NIST.SP.811e2008",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-SI",
+        "D16-C-DIMENSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST SP 811 is a practical SI guide; local conventions and instrument-specific units still require explicit checking.",
+        "hinglish": "NIST SP 811 SI ka practical guide hai; local conventions aur instrument-specific units ko phir bhi explicitly check karna hoga."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-UNCERTAINTY-1297-2026",
+      "authority": "NIST",
+      "title": "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+      "urlOrDoi": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-UNCERTAINTY",
+        "D16-C-PROPAGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST TN 1297 gives guidance for evaluating and reporting uncertainty; this lesson uses simplified teaching models.",
+        "hinglish": "NIST TN 1297 uncertainty evaluate aur report karne ki guidance deta hai; yahan simplified teaching models use kiye gaye hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L1-M02-C01-L01"
+  ]
+}

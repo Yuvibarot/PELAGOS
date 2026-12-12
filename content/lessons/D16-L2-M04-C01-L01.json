@@ -1,0 +1,839 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L2-M04-C01-L01",
+  "title": {
+    "en": "Calculus: Rates, Accumulation and Several Variables",
+    "hinglish": "Calculus: Rates, Accumulation aur Several Variables"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L2",
+  "moduleId": "D16-L2-M04",
+  "chapterId": "D16-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Interpret a derivative as a local rate with units and an integral as accumulated quantity.",
+      "hinglish": "Derivative ko units wali local rate aur integral ko accumulated quantity ki tarah interpret karo."
+    },
+    {
+      "en": "Solve first-order marine-style rate and accumulation examples step by step.",
+      "hinglish": "First-order marine-style rate aur accumulation examples step by step solve karo."
+    },
+    {
+      "en": "Recognise the role of partial derivatives and gradients in multivariable scientific fields.",
+      "hinglish": "Multivariable scientific fields mein partial derivatives aur gradients ka role recognise karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Calculus is a language for change and accumulation. It begins with school algebra and functions, then gives engineering a controlled way to ask “how fast?” and “how much in total?” for depth, temperature, flow, energy or sensor signals.",
+      "sections": [
+        {
+          "id": "D16-L2-M04-C01-S1",
+          "heading": "1. Derivative as a local rate",
+          "paragraphs": [
+            "The derivative is the limiting slope of a function. For f(x)=0.5x²+2x+1, f′(x)=x+2. If x is time in seconds and f is distance in metres, the derivative has m/s units; never report it as a unitless number by habit.",
+            "A derivative is local. A finite difference across a long interval is an average rate and may hide turning points, acceleration or noisy sampling. In field data, smoothing and sampling choices affect numerical derivatives."
+          ]
+        },
+        {
+          "id": "D16-L2-M04-C01-S2",
+          "heading": "2. Integral as accumulation",
+          "paragraphs": [
+            "An integral adds infinitely many small contributions. If a rate q(t) has units m³/s, integrating q over seconds gives m³. The bounds matter: an indefinite integral describes a family with a constant; a definite integral describes a bounded accumulation.",
+            "The fundamental theorem connects the two ideas: differentiating an accumulation recovers its rate, and integrating a rate recovers change. Numerical integration uses samples and a rule such as trapezoids; the approximation needs a resolution and error discussion."
+          ]
+        },
+        {
+          "id": "D16-L2-M04-C01-S3",
+          "heading": "3. Multivariable calculus and field gradients",
+          "paragraphs": [
+            "A marine field such as temperature T(x,y,z) depends on more than one coordinate. A partial derivative changes one coordinate while holding the others fixed; the gradient points toward the steepest local increase in the ideal differentiable model.",
+            "A gradient is not automatically a current vector or a path recommendation. It describes a mathematical field property. Boundary conditions, coordinate systems, sampling density and interpolation determine how a real field estimate should be interpreted."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Calculus is a language for change and accumulation. It begins with school algebra and functions, then gives engineering a controlled way to ask “how fast?” and “how much in total?” for depth, temperature, flow, energy or sensor signals.",
+      "sections": [
+        {
+          "heading": "1. Derivative as a local rate",
+          "paragraphs": [
+            "Derivative function ka limiting slope hai. f(x)=0.5x²+2x+1 ke liye f′(x)=x+2. Agar x time seconds aur f distance metres ho, derivative ki unit m/s hogi; habit se unitless report mat karo.",
+            "Derivative local hota hai. Long interval ka finite difference average rate hota hai aur turning points, acceleration ya noisy sampling hide kar sakta hai. Field data mein smoothing aur sampling choices numerical derivatives ko affect karte hain."
+          ],
+          "id": "D16-L2-M04-C01-S1"
+        },
+        {
+          "heading": "2. Integral as accumulation",
+          "paragraphs": [
+            "Integral infinitely many small contributions add karta hai. Agar rate q(t) ki unit m³/s hai, q ko seconds par integrate karne se m³ milta hai. Bounds matter karte hain: indefinite integral constant wali family describe karta hai; definite integral bounded accumulation.",
+            "Fundamental theorem dono ideas connect karta hai: accumulation ko differentiate karne par rate milta hai, aur rate ko integrate karne par change milta hai. Numerical integration samples aur trapezoid rule use kar sakta hai; approximation ko resolution aur error discussion chahiye."
+          ],
+          "id": "D16-L2-M04-C01-S2"
+        },
+        {
+          "heading": "3. Multivariable calculus and field gradients",
+          "paragraphs": [
+            "Marine field jaise temperature T(x,y,z) ek se zyada coordinates par depend karta hai. Partial derivative ek coordinate change karta hai aur others ko fixed rakhta hai; gradient ideal differentiable model mein steepest local increase ki direction point karta hai.",
+            "Gradient automatically current vector ya path recommendation nahi hai. Yeh mathematical field property describe karta hai. Boundary conditions, coordinate systems, sampling density aur interpolation real field estimate ki interpretation determine karte hain."
+          ],
+          "id": "D16-L2-M04-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Derivative",
+      "definition": {
+        "en": "The limiting local rate of change of a function.",
+        "hinglish": "Function ke change ki limiting local rate."
+      }
+    },
+    {
+      "term": "Integral",
+      "definition": {
+        "en": "An accumulation represented by a limit of sums or an antiderivative.",
+        "hinglish": "Limit of sums ya antiderivative se represented accumulation."
+      }
+    },
+    {
+      "term": "Gradient",
+      "definition": {
+        "en": "A vector of partial derivatives for a scalar field, under a stated coordinate convention.",
+        "hinglish": "Stated coordinate convention ke under scalar field ke partial derivatives ka vector."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M04-EQ01",
+      "latex": "f(x)=0.5x^2+2x+1,\\quad f\\prime(x)=x+2",
+      "caption": {
+        "en": "A worked quadratic shows function value and local slope are different quantities.",
+        "hinglish": "Worked quadratic dikhata hai ki function value aur local slope different quantities hain."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": {
+            "en": "independent variable",
+            "hinglish": "independent variable"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "input coordinate or time",
+            "hinglish": "input coordinate ya time"
+          }
+        },
+        {
+          "symbol": "f(x)",
+          "name": {
+            "en": "field or signal value",
+            "hinglish": "field ya signal value"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "value at x",
+            "hinglish": "x par value"
+          }
+        },
+        {
+          "symbol": "f′(x)",
+          "name": {
+            "en": "local derivative",
+            "hinglish": "local derivative"
+          },
+          "unit": "output/input",
+          "meaning": {
+            "en": "local rate of change",
+            "hinglish": "local change ki rate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M04-EQ02",
+      "latex": "\\int_a^b q(t)\\,dt",
+      "caption": {
+        "en": "Definite integral of a rate q over an interval gives accumulated quantity.",
+        "hinglish": "Interval par rate q ka definite integral accumulated quantity deta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "q(t)",
+          "name": {
+            "en": "rate",
+            "hinglish": "rate"
+          },
+          "unit": "quantity/time",
+          "meaning": {
+            "en": "instantaneous contribution rate",
+            "hinglish": "instantaneous contribution rate"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "integration variable",
+            "hinglish": "integration variable"
+          },
+          "unit": "s or context unit",
+          "meaning": {
+            "en": "independent variable",
+            "hinglish": "independent variable"
+          }
+        },
+        {
+          "symbol": "a,b",
+          "name": {
+            "en": "bounds",
+            "hinglish": "bounds"
+          },
+          "unit": "same as t",
+          "meaning": {
+            "en": "start and end of accumulation",
+            "hinglish": "accumulation ke start aur end"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M04-EQ03",
+      "latex": "\\nabla T = \\left(\\frac{\\partial T}{\\partial x},\\frac{\\partial T}{\\partial y},\\frac{\\partial T}{\\partial z}\\right)",
+      "caption": {
+        "en": "Gradient of a scalar field under Cartesian coordinates.",
+        "hinglish": "Cartesian coordinates mein scalar field ka gradient."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": {
+            "en": "scalar field",
+            "hinglish": "scalar field"
+          },
+          "unit": "field unit",
+          "meaning": {
+            "en": "temperature, pressure or another scalar",
+            "hinglish": "temperature, pressure ya doosra scalar"
+          }
+        },
+        {
+          "symbol": "x,y,z",
+          "name": {
+            "en": "coordinates",
+            "hinglish": "coordinates"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "spatial coordinates",
+            "hinglish": "spatial coordinates"
+          }
+        },
+        {
+          "symbol": "∇T",
+          "name": {
+            "en": "gradient",
+            "hinglish": "gradient"
+          },
+          "unit": "field unit/m",
+          "meaning": {
+            "en": "direction and rate of steepest local increase",
+            "hinglish": "steepest local increase ki direction aur rate"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M04-X01",
+      "title": {
+        "en": "Local slope of a depth-like signal",
+        "hinglish": "Depth-like signal ka local slope"
+      },
+      "knownValues": [
+        {
+          "en": "f(x)=0.5x²+2x+1; x=2.",
+          "hinglish": "f(x)=0.5x²+2x+1; x=2."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Differentiate: f′(x)=x+2.",
+          "hinglish": "Differentiate karo: f′(x)=x+2."
+        },
+        {
+          "en": "Evaluate the slope: f′(2)=2+2=4.",
+          "hinglish": "Slope evaluate karo: f′(2)=2+2=4."
+        },
+        {
+          "en": "Evaluate the value: f(2)=0.5(4)+4+1=7.",
+          "hinglish": "Value evaluate karo: f(2)=0.5(4)+4+1=7."
+        }
+      ],
+      "result": {
+        "en": "f(2)=7 and f′(2)=4",
+        "hinglish": "f(2)=7 aur f′(2)=4"
+      },
+      "interpretation": {
+        "en": "At x=2 the signal value is 7 while its local slope is 4 output-units per x-unit.",
+        "hinglish": "x=2 par signal value 7 hai aur local slope 4 output-units per x-unit hai."
+      },
+      "significantFigures": {
+        "en": "Use separate labels and units for value and rate.",
+        "hinglish": "Value aur rate ke liye separate labels aur units use karo."
+      }
+    },
+    {
+      "id": "D16-M04-X02",
+      "title": {
+        "en": "Accumulated volume from a rate",
+        "hinglish": "Rate se accumulated volume"
+      },
+      "knownValues": [
+        {
+          "en": "q(t)=2t m³/s from t=0 to 3 s.",
+          "hinglish": "q(t)=2t m³/s from t=0 to 3 s."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Integrate: V = ∫₀³ 2t dt = [t²]₀³.",
+          "hinglish": "Integrate karo: V = ∫₀³ 2t dt = [t²]₀³."
+        },
+        {
+          "en": "Evaluate bounds: V = 3² − 0² = 9 m³.",
+          "hinglish": "Bounds evaluate karo: V = 3² − 0² = 9 m³."
+        },
+        {
+          "en": "Check units: (m³/s)·s = m³.",
+          "hinglish": "Units check karo: (m³/s)·s = m³."
+        }
+      ],
+      "result": {
+        "en": "V = 9 m³",
+        "hinglish": "V = 9 m³"
+      },
+      "interpretation": {
+        "en": "The integral accumulated a changing rate; it is not the instantaneous rate at t=3.",
+        "hinglish": "Integral ne changing rate accumulate kiya; yeh t=3 ka instantaneous rate nahi hai."
+      },
+      "significantFigures": {
+        "en": "The polynomial is exact for the stated model; measured rates would introduce numerical and measurement error.",
+        "hinglish": "Stated model ke liye polynomial exact hai; measured rates numerical aur measurement error introduce karenge."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Calculus: Rates, Accumulation and Several Variables: variables before conclusions",
+        "hinglish": "Calculus: Rates, Accumulation aur Several Variables: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L2-M04-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Calculus: Rates, Accumulation and Several Variables visual model",
+        "hinglish": "Calculus: Rates, Accumulation aur Several Variables visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D16-M04-DERIVATIVE",
+      "kind": "differentiation",
+      "title": {
+        "en": "Local-slope differentiation lab",
+        "hinglish": "Local-slope differentiation lab"
+      },
+      "purpose": {
+        "en": "Move along a quadratic signal and see the tangent slope change.",
+        "hinglish": "Quadratic signal par move karke tangent slope ko change hote dekho."
+      },
+      "instructions": [
+        {
+          "en": "Move x and read both the function value and local slope.",
+          "hinglish": "x move karo aur function value aur local slope dono padho."
+        },
+        {
+          "en": "Explain why a zero derivative marks a horizontal tangent, not necessarily a maximum.",
+          "hinglish": "Explain karo ki zero derivative horizontal tangent hota hai, zaroori nahi ki maximum ho."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "x",
+          "label": {
+            "en": "Evaluation point",
+            "hinglish": "Evaluation point"
+          },
+          "type": "number",
+          "min": -4,
+          "max": 4,
+          "step": 0.1,
+          "defaultValue": 2,
+          "unit": "x-unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "A curve, tangent and marked point are the static fallback.",
+        "hinglish": "Curve, tangent aur marked point static fallback hain."
+      },
+      "assumptions": [
+        {
+          "en": "The signal is represented by a smooth quadratic function.",
+          "hinglish": "Signal ko smooth quadratic function se represent kiya gaya hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real sensor data are discrete and noisy; numerical derivatives need a sampling strategy.",
+          "hinglish": "Real sensor data discrete aur noisy hote hain; numerical derivatives ko sampling strategy chahiye."
+        }
+      ],
+      "sourceRequirement": "Use the stated mathematical model and the lesson references; this is an educational sandbox, not an operational calculator."
+    },
+    {
+      "id": "LAB-D16-M04-INTEGRAL",
+      "kind": "integration",
+      "title": {
+        "en": "Accumulation and integration lab",
+        "hinglish": "Accumulation aur integration lab"
+      },
+      "purpose": {
+        "en": "Change an upper bound and see how the area under a simple rate curve accumulates.",
+        "hinglish": "Upper bound badlo aur simple rate curve ke neeche area accumulation dekho."
+      },
+      "instructions": [
+        {
+          "en": "Change the upper limit b and compare the rectangle view with the antiderivative.",
+          "hinglish": "Upper limit b badlo aur rectangle view ko antiderivative se compare karo."
+        },
+        {
+          "en": "Track how the units gain one factor of the horizontal variable.",
+          "hinglish": "Track karo ki units horizontal variable ka ek factor gain karti hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "upper",
+          "label": {
+            "en": "Upper limit",
+            "hinglish": "Upper limit"
+          },
+          "type": "number",
+          "min": 0.5,
+          "max": 5,
+          "step": 0.5,
+          "defaultValue": 3,
+          "unit": "time-unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "A filled area under t² from zero to b is the static fallback.",
+        "hinglish": "Zero se b tak t² ke neeche filled area static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The integrand is f(t)=t² and is non-negative over the displayed interval.",
+          "hinglish": "Integrand f(t)=t² hai aur displayed interval mein non-negative hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "This is not a numerical quadrature comparison and does not represent a full physical model.",
+          "hinglish": "Yeh numerical quadrature comparison nahi hai aur full physical model represent nahi karta."
+        }
+      ],
+      "sourceRequirement": "Use the stated mathematical model and the lesson references; this is an educational sandbox, not an operational calculator."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Differentiate a bathymetric profile to discuss local slope, or integrate flow to estimate accumulated volume.",
+      "hinglish": "Bathymetric profile ko differentiate karke local slope discuss karo, ya flow integrate karke accumulated volume estimate karo."
+    },
+    {
+      "en": "A temperature field gradient helps describe spatial variation before any physical interpretation is attempted.",
+      "hinglish": "Temperature field gradient spatial variation describe karta hai, physical interpretation se pehle."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Sampled time series with explicit sampling interval.",
+      "hinglish": "Explicit sampling interval wali sampled time series."
+    },
+    {
+      "en": "Gridded field values with coordinate metadata.",
+      "hinglish": "Coordinate metadata wali gridded field values."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A derivative is always a larger value than the original function.",
+        "hinglish": "Derivative hamesha original function se larger value hota hai."
+      },
+      "correction": {
+        "en": "A derivative is a rate; its magnitude and units depend on the variable and local behaviour.",
+        "hinglish": "Derivative rate hai; magnitude aur units variable aur local behaviour par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The worked functions are smooth enough for the stated symbolic derivatives.",
+      "hinglish": "Worked functions stated symbolic derivatives ke liye smooth enough hain."
+    },
+    {
+      "en": "The gradient uses Cartesian coordinates and ignores coordinate singularities.",
+      "hinglish": "Gradient Cartesian coordinates use karta hai aur coordinate singularities ignore karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No field derivative should be used without checking sampling, noise and coordinate metadata.",
+      "hinglish": "Sampling, noise aur coordinate metadata check kiye bina field derivative use nahi karna chahiye."
+    },
+    {
+      "en": "This lesson does not provide operational flow, navigation or structural calculations.",
+      "hinglish": "Yeh lesson operational flow, navigation ya structural calculations provide nahi karta."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "For f(x)=0.5x²+2x+1, what is f′(3)?",
+        "hinglish": "f(x)=0.5x²+2x+1 ke liye f′(3) kya hai?"
+      },
+      "answer": 5,
+      "unit": "output/input",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "f′(x)=x+2, so f′(3)=5.",
+        "hinglish": "f′(x)=x+2, isliye f′(3)=5."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M04-Q02",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute ∫₀² 3t² dt.",
+        "hinglish": "∫₀² 3t² dt compute karo."
+      },
+      "answer": 8,
+      "unit": "unit",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "An antiderivative is t³; evaluate 2³−0³=8.",
+        "hinglish": "Antiderivative t³ hai; 2³−0³=8 evaluate karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M04-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A noisy bathymetry profile gives wildly oscillating numerical slopes. What checks come before interpreting them?",
+        "hinglish": "Noisy bathymetry profile se wildly oscillating numerical slopes milte hain. Interpret karne se pehle kya checks karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Check sampling interval, filtering assumptions, vertical datum, outliers, coordinate order and whether the derivative is the quantity needed.",
+        "hinglish": "Sampling interval, filtering assumptions, vertical datum, outliers, coordinate order aur derivative ki need check karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Derivatives measure local change; integrals accumulate rates.",
+      "Units change predictably through differentiation and integration.",
+      "Partial derivatives and gradients require coordinates and sampling context."
+    ],
+    "hinglish": [
+      "Derivatives local change measure karte hain; integrals rates accumulate karte hain.",
+      "Differentiation aur integration se units predictably change hoti hain.",
+      "Partial derivatives aur gradients ko coordinates aur sampling context chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M04-F01",
+      "front": {
+        "en": "What does a derivative measure?",
+        "hinglish": "Derivative kya measure karta hai?"
+      },
+      "back": {
+        "en": "A local rate of change with units determined by output/input.",
+        "hinglish": "Output/input se determined units wali local change rate."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M04-F02",
+      "front": {
+        "en": "What does a definite integral of a rate provide?",
+        "hinglish": "Rate ka definite integral kya provide karta hai?"
+      },
+      "back": {
+        "en": "Accumulated change over stated bounds.",
+        "hinglish": "Stated bounds par accumulated change."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M04-F03",
+      "front": {
+        "en": "What does ∇T represent?",
+        "hinglish": "∇T kya represent karta hai?"
+      },
+      "back": {
+        "en": "The vector of spatial partial derivatives of a scalar field T.",
+        "hinglish": "Scalar field T ke spatial partial derivatives ka vector."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-CALCULUS-2026",
+      "authority": "OpenStax",
+      "title": "Calculus, Volumes 1–3",
+      "urlOrDoi": "https://openstax.org/details/books/calculus-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-CALCULUS",
+        "D16-C-VECTOR-CALCULUS",
+        "D16-C-ODE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The three-volume sequence covers functions, derivatives, integration, differential equations, vectors, multivariable and vector calculus.",
+        "hinglish": "Teen-volume sequence functions, derivatives, integration, differential equations, vectors, multivariable aur vector calculus cover karti hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-BATHYMETRY-MATH-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Collecting and Visualizing Deep-Sea Data",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/static/explainers/data.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-SONAR"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains the measurement chain from echo travel time to bathymetric depth; it does not validate every simplified numerical example here.",
+        "hinglish": "NOAA echo travel time se bathymetric depth tak measurement chain explain karta hai; yeh har simplified example ko validate nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOMP-2026",
+      "authority": "NOAA Integrated Ocean and Coastal Mapping",
+      "title": "Standard Ocean Mapping Protocol: Bathymetry",
+      "urlOrDoi": "https://iocm.noaa.gov/standards/SOMPFinal2024.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-UNCERTAINTY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The protocol gives mapping and uncertainty context for bathymetry; learners must not treat this mathematics course as survey certification.",
+        "hinglish": "Protocol bathymetry mapping aur uncertainty context deta hai; is math course ko survey certification na samjhein."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L2-M05-C01-L01",
+    "D01-L1-M02-C01-L01"
+  ]
+}

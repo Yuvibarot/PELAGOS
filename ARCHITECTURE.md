@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 04 personal learning and offline infrastructure implemented and automatically validated; human review and device-specific release hardening remain
-**Version:** 0.4.0
+**Status:** Phase 05 D16 authoring batch implemented and automatically validated; human review and device-specific release hardening remain
+**Version:** 0.5.0
 **Date:** 2026-12-12
 
 ## Architecture principles
@@ -54,10 +54,10 @@ curriculum/
 content/
   schema.json                   JSON Schema for all content record types
   README.md                     authoring boundary and status rules
-  lessons/                      bilingual lesson packages (future)
+  lessons/                      validated bilingual lesson packages
   formulas/                     formula records (future)
   visuals/                      diagram/animation metadata (future)
-  simulations/                  model metadata (future)
+  simulations/                  model metadata and future shared models
   assessments/                  assessment records (future)
   flashcards/                   flashcard sets (future)
   references/                   source records (future)
@@ -122,7 +122,7 @@ AppShell
 
 Content components receive validated records and do not fetch sources or write IndexedDB directly. Pure model functions have no React, DOM, network or persistence imports. `src/data/learnerDb.ts` owns typed IndexedDB operations; feature components call repository functions rather than reaching into stores. A component must not render an enabled-looking control without behavior.
 
-Phase 03 content currently lives in `content/lessons/*.json`, is validated at runtime with Ajv 2020-12 and loaded through `src/content/registry.ts`. Invalid records are excluded from the registry and render a truthful integrity error route. KaTeX and the lesson registry are lazy-loaded so the shell does not pay the lesson bundle cost on initial entry.
+Authored content currently lives in `content/lessons/*.json`, is validated at runtime with Ajv 2020-12 and loaded through `src/content/registry.ts`. Invalid records are excluded from the registry and render a truthful integrity error route. KaTeX and the lesson registry are lazy-loaded so the shell does not pay the lesson bundle cost on initial entry. D16 laboratory records remain content data; `src/components/MathLaboratory.tsx` owns only the bounded presentation/calculation adapter and exposes the model boundary to learners.
 
 ## Offline and PWA strategy
 
@@ -152,6 +152,7 @@ No remote font, CDN script, map tile or paid SDK is a requirement for core learn
 - **Graph:** missing nodes, self-edges, cycles and topological ordering.
 - **Schema:** JSON Schema structure plus fixture validation for each content type.
 - **Scientific models:** pure equation tests, unit/limit fixtures and numerical examples.
+- **Laboratories:** parameter bounds, deterministic result calculations, accessible labels, static SVG fallback and explicit assumption/limitation records.
 - **Bilingual parity:** objective count, equation IDs, numerical values, units and required sections match across languages.
 - **Repositories:** migration fixtures, export/import round trip, preservation of unknown fields and no deletion on update.
 - **UI unit/component:** keyboard states, language mode, review badges, assessment grading boundaries and empty/error states.

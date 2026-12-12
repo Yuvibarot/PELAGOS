@@ -1,0 +1,754 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L1-M02-C01-L01",
+  "title": {
+    "en": "Graphs, Functions, Logs and Angles",
+    "hinglish": "Graphs, Functions, Logs aur Angles"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L1",
+  "moduleId": "D16-L1-M02",
+  "chapterId": "D16-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 40,
+  "prerequisites": [
+    {
+      "id": "D16-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Read a graph as a relationship between measured input and output.",
+      "hinglish": "Graph ko measured input aur output ke relationship ki tarah padho."
+    },
+    {
+      "en": "Use functions, algebra and logarithms to rearrange a scientific relationship.",
+      "hinglish": "Functions, algebra aur logarithms se scientific relationship rearrange karo."
+    },
+    {
+      "en": "Resolve a slanted range into components with trigonometry and state the angle convention.",
+      "hinglish": "Slanted range ko trigonometry se components mein resolve karo aur angle convention state karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A graph is a compact scientific argument: it says how one quantity changes when another quantity changes. This lesson rebuilds functions, coordinates, logarithms and trigonometry before using them on a vessel course or sonar-like relationship.",
+      "sections": [
+        {
+          "id": "D16-L1-M02-C01-S1",
+          "heading": "1. Functions and coordinate geometry",
+          "paragraphs": [
+            "A function maps each allowed input to one output. Domain restrictions matter: a logarithm needs a positive input, a square root needs a non-negative input in real arithmetic, and a coordinate transformation needs a stated frame. A plot of depth versus time is not the same as a plot of time versus depth.",
+            "Slope has a unit. If a depth profile changes 12 m over 3 minutes, its average slope is 4 m/min. The sign and axis order matter when interpreting whether a vehicle is descending or ascending."
+          ]
+        },
+        {
+          "id": "D16-L1-M02-C01-S2",
+          "heading": "2. Exponents and logarithms",
+          "paragraphs": [
+            "Scientific data often span orders of magnitude. Exponents make multiplication and scale visible; logarithms reverse exponentiation. In a simplified attenuation or dynamic-range example, a logarithm can turn a multiplicative ratio into an additive difference, but the base and physical definition must be named.",
+            "To solve 10^x = 500, take x = log10(500) ≈ 2.699. That number says 500 lies between 10² and 10³; it does not by itself describe a sonar level or a biological law."
+          ]
+        },
+        {
+          "id": "D16-L1-M02-C01-S3",
+          "heading": "3. Angles and right-triangle components",
+          "paragraphs": [
+            "For an angle measured from the positive horizontal axis, a vector of length R has horizontal component R cos θ and vertical component R sin θ. The same mathematics can describe an idealized vessel course, a beam direction or a sensor line-of-sight, but a field system also needs attitude, current, geodesy and calibration.",
+            "Degrees and radians are different representations of the same angle. Calculus uses radians naturally because an arc length on a unit circle equals the angle in radians. Convert before using a calculator or a derivative formula."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "A graph is a compact scientific argument: it says how one quantity changes when another quantity changes. This lesson rebuilds functions, coordinates, logarithms and trigonometry before using them on a vessel course or sonar-like relationship.",
+      "sections": [
+        {
+          "heading": "1. Functions and coordinate geometry",
+          "paragraphs": [
+            "Function har allowed input ko ek output map karta hai. Domain restrictions matter karte hain: logarithm ko positive input chahiye, real square root ko non-negative input chahiye, aur coordinate transformation ko stated frame chahiye. Depth-versus-time plot, time-versus-depth plot ke same nahi hai.",
+            "Slope ki unit hoti hai. Agar depth 3 minutes mein 12 m change kare, average slope 4 m/min hai. Sign aur axis order se vehicle descending ya ascending interpretation change ho sakti hai."
+          ],
+          "id": "D16-L1-M02-C01-S1"
+        },
+        {
+          "heading": "2. Exponents and logarithms",
+          "paragraphs": [
+            "Scientific data kai orders of magnitude cover kar sakta hai. Exponents multiplication aur scale visible banate hain; logarithms exponentiation ko reverse karte hain. Simplified attenuation ya dynamic-range example mein logarithm multiplicative ratio ko additive difference mein badal sakta hai, lekin base aur physical definition name karni hogi.",
+            "10^x = 500 solve karne ke liye x = log10(500) ≈ 2.699. Iska matlab 500, 10² aur 10³ ke beech hai; yeh apne aap sonar level ya biological law describe nahi karta."
+          ],
+          "id": "D16-L1-M02-C01-S2"
+        },
+        {
+          "heading": "3. Angles and right-triangle components",
+          "paragraphs": [
+            "Positive horizontal axis se measured angle ke liye length R vector ka horizontal component R cos θ aur vertical component R sin θ hota hai. Yeh idealized vessel course, beam direction ya sensor line-of-sight describe kar sakta hai, lekin field system ko attitude, current, geodesy aur calibration bhi chahiye.",
+            "Degrees aur radians same angle ki different representations hain. Calculus radians ko naturally use karta hai kyunki unit circle par arc length radians ke equal hota hai. Calculator ya derivative formula se pehle convert karo."
+          ],
+          "id": "D16-L1-M02-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Domain",
+      "definition": {
+        "en": "The allowed input values for a function.",
+        "hinglish": "Function ke allowed input values."
+      }
+    },
+    {
+      "term": "Logarithm",
+      "definition": {
+        "en": "The exponent required to produce a positive number from a chosen positive base not equal to one.",
+        "hinglish": "Chosen positive base, jo one nahi hai, se positive number produce karne wala exponent."
+      }
+    },
+    {
+      "term": "Bearing convention",
+      "definition": {
+        "en": "A declared rule for measuring direction, such as from east or north and clockwise or counter-clockwise.",
+        "hinglish": "Direction measure karne ka declared rule, jaise east ya north se aur clockwise ya counter-clockwise."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M02-EQ01",
+      "latex": "y=f(x),\\quad m=\\frac{\\Delta y}{\\Delta x}",
+      "caption": {
+        "en": "Function notation and average slope connect algebra to a plotted relationship.",
+        "hinglish": "Function notation aur average slope algebra ko plotted relationship se connect karte hain."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": {
+            "en": "input",
+            "hinglish": "input"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "independent or explanatory quantity",
+            "hinglish": "independent ya explanatory quantity"
+          }
+        },
+        {
+          "symbol": "y",
+          "name": {
+            "en": "output",
+            "hinglish": "output"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "dependent quantity",
+            "hinglish": "dependent quantity"
+          }
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "en": "average slope",
+            "hinglish": "average slope"
+          },
+          "unit": "output/input",
+          "meaning": {
+            "en": "change in output per change in input",
+            "hinglish": "input ke change par output ka change"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M02-EQ02",
+      "latex": "R_x=R\\cos\\theta,\\quad R_y=R\\sin\\theta",
+      "caption": {
+        "en": "Components of a planar vector when θ is measured from the positive horizontal axis.",
+        "hinglish": "Planar vector ke components jab θ positive horizontal axis se measured ho."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": {
+            "en": "magnitude",
+            "hinglish": "magnitude"
+          },
+          "unit": "unit of vector",
+          "meaning": {
+            "en": "length of the vector",
+            "hinglish": "vector ki length"
+          }
+        },
+        {
+          "symbol": "θ",
+          "name": {
+            "en": "angle",
+            "hinglish": "angle"
+          },
+          "unit": "rad or degree",
+          "meaning": {
+            "en": "declared direction angle",
+            "hinglish": "declared direction angle"
+          }
+        },
+        {
+          "symbol": "R_x,R_y",
+          "name": {
+            "en": "components",
+            "hinglish": "components"
+          },
+          "unit": "unit of vector",
+          "meaning": {
+            "en": "horizontal and vertical components",
+            "hinglish": "horizontal aur vertical components"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M02-X01",
+      "title": {
+        "en": "Solving an exponential scale",
+        "hinglish": "Exponential scale solve karna"
+      },
+      "knownValues": [
+        {
+          "en": "10^x = 500.",
+          "hinglish": "10^x = 500."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Take base-10 logarithms: x = log10(500).",
+          "hinglish": "Base-10 logarithm lo: x = log10(500)."
+        },
+        {
+          "en": "Use a calculator: x ≈ 2.699.",
+          "hinglish": "Calculator se x ≈ 2.699."
+        },
+        {
+          "en": "Check: 10^2.699 is approximately 500.",
+          "hinglish": "Check: 10^2.699 approximately 500 hai."
+        }
+      ],
+      "result": {
+        "en": "x ≈ 2.699",
+        "hinglish": "x ≈ 2.699"
+      },
+      "interpretation": {
+        "en": "The exponent tells the order of magnitude; it is not a physical measurement until the model defines it.",
+        "hinglish": "Exponent order of magnitude batata hai; model define kare tabhi physical measurement banta hai."
+      },
+      "significantFigures": {
+        "en": "Keep the base and input domain explicit.",
+        "hinglish": "Base aur input domain explicit rakho."
+      }
+    },
+    {
+      "id": "D16-M02-X02",
+      "title": {
+        "en": "Resolving a course vector",
+        "hinglish": "Course vector resolve karna"
+      },
+      "knownValues": [
+        {
+          "en": "R = 10 m/s; θ = 35° from east.",
+          "hinglish": "R = 10 m/s; θ = 35° from east."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Convert θ only if a radian-based tool requires it: 35° ≈ 0.611 rad.",
+          "hinglish": "Agar radian-based tool chahiye to θ convert karo: 35° ≈ 0.611 rad."
+        },
+        {
+          "en": "Compute Rx = 10 cos 35° ≈ 8.19 m/s.",
+          "hinglish": "Rx = 10 cos 35° ≈ 8.19 m/s compute karo."
+        },
+        {
+          "en": "Compute Ry = 10 sin 35° ≈ 5.74 m/s.",
+          "hinglish": "Ry = 10 sin 35° ≈ 5.74 m/s compute karo."
+        }
+      ],
+      "result": {
+        "en": "(Rx, Ry) ≈ (8.19, 5.74) m/s",
+        "hinglish": "(Rx, Ry) ≈ (8.19, 5.74) m/s"
+      },
+      "interpretation": {
+        "en": "The components reconstruct the magnitude only under the stated frame and angle convention.",
+        "hinglish": "Stated frame aur angle convention ke under hi components magnitude reconstruct karte hain."
+      },
+      "significantFigures": {
+        "en": "Round after the calculation, not before the trigonometric operation.",
+        "hinglish": "Trigonometric operation se pehle nahi, calculation ke baad round karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Graphs, Functions, Logs and Angles: variables before conclusions",
+        "hinglish": "Graphs, Functions, Logs aur Angles: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L1-M02-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Graphs, Functions, Logs and Angles visual model",
+        "hinglish": "Graphs, Functions, Logs aur Angles visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D16-M02-TRIG",
+      "kind": "trigonometry",
+      "title": {
+        "en": "Course-component trigonometry lab",
+        "hinglish": "Course-component trigonometry lab"
+      },
+      "purpose": {
+        "en": "Resolve a course or slanted range into horizontal and vertical components.",
+        "hinglish": "Course ya slanted range ko horizontal aur vertical components mein resolve karo."
+      },
+      "instructions": [
+        {
+          "en": "Change the angle and hypotenuse; observe both components.",
+          "hinglish": "Angle aur hypotenuse badlo; dono components observe karo."
+        },
+        {
+          "en": "Check that sin²θ + cos²θ remains close to 1.",
+          "hinglish": "Check karo ki sin²θ + cos²θ lagbhag 1 rahe."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "angle",
+          "label": {
+            "en": "Angle",
+            "hinglish": "Angle"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 90,
+          "step": 1,
+          "defaultValue": 35,
+          "unit": "degree"
+        },
+        {
+          "id": "hypotenuse",
+          "label": {
+            "en": "Range or speed",
+            "hinglish": "Range ya speed"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 30,
+          "step": 0.5,
+          "defaultValue": 10,
+          "unit": "unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "A right triangle with labelled components is the static fallback.",
+        "hinglish": "Labelled components wala right triangle static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The angle is measured from the positive horizontal axis.",
+          "hinglish": "Angle positive horizontal axis se measure kiya gaya hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Earth curvature, current, attitude and coordinate-frame conventions are excluded.",
+          "hinglish": "Earth curvature, current, attitude aur coordinate-frame conventions exclude kiye gaye hain."
+        }
+      ],
+      "sourceRequirement": "Use the stated mathematical model and the lesson references; this is an educational sandbox, not an operational calculator."
+    }
+  ],
+  "applications": [
+    {
+      "en": "A navigation plot uses functions and frames to relate time, position and course components.",
+      "hinglish": "Navigation plot functions aur frames se time, position aur course components ko relate karta hai."
+    },
+    {
+      "en": "Bathymetry profiles use coordinate axes, scale and slope to communicate seafloor change.",
+      "hinglish": "Bathymetry profiles coordinate axes, scale aur slope se seafloor change communicate karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Graph paper or a local plotting tool with labelled axes.",
+      "hinglish": "Labelled axes wala graph paper ya local plotting tool."
+    },
+    {
+      "en": "Angle convention, compass reference and coordinate-frame note.",
+      "hinglish": "Angle convention, compass reference aur coordinate-frame note."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The trigonometry example uses a flat Cartesian plane and a single angle convention.",
+      "hinglish": "Trigonometry example flat Cartesian plane aur single angle convention use karta hai."
+    },
+    {
+      "en": "Logarithms are treated as mathematical transforms, not as a universal ocean law.",
+      "hinglish": "Logarithms ko mathematical transforms treat kiya gaya hai, universal ocean law nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Real navigation requires geodesy, attitude, current and time synchronization.",
+      "hinglish": "Real navigation ko geodesy, attitude, current aur time synchronization chahiye."
+    },
+    {
+      "en": "Graphical slope and logarithmic examples are simplified and not instrument calibration procedures.",
+      "hinglish": "Graphical slope aur logarithmic examples simplified hain, instrument calibration procedures nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "For R = 20 m/s at 30° from east, what is the north component?",
+        "hinglish": "R = 20 m/s, east se 30° par north component kya hai?"
+      },
+      "answer": 10,
+      "unit": "m/s",
+      "tolerance": 0.05,
+      "explanation": {
+        "en": "Ry = R sin 30° = 20 × 0.5 = 10 m/s.",
+        "hinglish": "Ry = R sin 30° = 20 × 0.5 = 10 m/s."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M02-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What is the domain restriction for log10(x) in real arithmetic?",
+        "hinglish": "Real arithmetic mein log10(x) ka domain restriction kya hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "x > 0",
+            "hinglish": "x > 0"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "x < 0",
+            "hinglish": "x < 0"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "all real x including zero",
+            "hinglish": "zero samet sab real x"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "The input x must be positive.",
+        "hinglish": "Input x positive hona chahiye."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M02-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A plot has axes labelled time and depth but the analyst silently swaps them. What errors can follow?",
+        "hinglish": "Plot ke axes time aur depth labelled hain, lekin analyst silently swap kar deta hai. Kya errors ho sakte hain?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Slope units, direction of change, interpolation and any later model interpretation can all be wrong; redraw and document the axes.",
+        "hinglish": "Slope units, change direction, interpolation aur later model interpretation galat ho sakte hain; axes redraw karke document karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Functions map inputs to outputs within a domain.",
+      "Logarithms reverse exponentiation and require a valid base and input.",
+      "Trigonometric components depend on the declared angle and frame."
+    ],
+    "hinglish": [
+      "Functions domain ke andar inputs ko outputs se map karte hain.",
+      "Logarithms exponentiation ko reverse karte hain aur valid base/input chahiye.",
+      "Trigonometric components declared angle aur frame par depend karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M02-F01",
+      "front": {
+        "en": "What is slope?",
+        "hinglish": "Slope kya hai?"
+      },
+      "back": {
+        "en": "Change in output divided by change in input, with units.",
+        "hinglish": "Output ka change divided by input ka change, units ke saath."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M02-F02",
+      "front": {
+        "en": "When is log_b(x) defined in real arithmetic?",
+        "hinglish": "Real arithmetic mein log_b(x) kab defined hai?"
+      },
+      "back": {
+        "en": "For x > 0, b > 0 and b ≠ 1.",
+        "hinglish": "x > 0, b > 0 aur b ≠ 1 ke liye."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M02-F03",
+      "front": {
+        "en": "Which component uses sine when θ is from horizontal?",
+        "hinglish": "θ horizontal se ho to kaunsa component sine use karta hai?"
+      },
+      "back": {
+        "en": "The vertical/opposite component: R sin θ.",
+        "hinglish": "Vertical/opposite component: R sin θ."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-COLLEGE-ALGEBRA-2026",
+      "authority": "OpenStax",
+      "title": "College Algebra 2e",
+      "urlOrDoi": "https://openstax.org/details/books/college-algebra-2e",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-FUNCTIONS",
+        "D16-C-LOGS",
+        "D16-C-TRIG"
+      ],
+      "scopeAndLimitations": {
+        "en": "An open textbook for algebra, functions, logarithms, analytic geometry, probability and trigonometry; examples are adapted rather than copied.",
+        "hinglish": "Algebra, functions, logarithms, analytic geometry, probability aur trigonometry ka open text; examples adapted hain, copied nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-SI-811-2026",
+      "authority": "NIST",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "urlOrDoi": "https://doi.org/10.6028/NIST.SP.811e2008",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-SI",
+        "D16-C-DIMENSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST SP 811 is a practical SI guide; local conventions and instrument-specific units still require explicit checking.",
+        "hinglish": "NIST SP 811 SI ka practical guide hai; local conventions aur instrument-specific units ko phir bhi explicitly check karna hoga."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-BATHYMETRY-MATH-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Collecting and Visualizing Deep-Sea Data",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/static/explainers/data.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-SONAR"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains the measurement chain from echo travel time to bathymetric depth; it does not validate every simplified numerical example here.",
+        "hinglish": "NOAA echo travel time se bathymetric depth tak measurement chain explain karta hai; yeh har simplified example ko validate nahi karta."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L1-M03-C01-L01",
+    "D06-L1-M02-C01-L01"
+  ]
+}

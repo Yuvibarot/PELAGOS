@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-12
-**Phase:** Phase 04 — personal learning dashboard and offline infrastructure
-**Overall status:** `Phase 04 implementation and automated validation complete; scientific review, broad authoring and device-specific release audits remain queued`
+**Phase:** Phase 05 — D16 Engineering Mathematics authoring batch
+**Overall status:** `D16 bounded authoring batch and interactive laboratory engine implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -13,6 +13,7 @@
 - The full manifest is lazy-loaded; a generated lightweight summary powers the initial shell and directory/search surfaces.
 - Phase 03 adds validated schema-driven bilingual lesson packages, KaTeX equations, accessible animation playback, hierarchy routes and five complete reference lessons.
 - Phase 04 adds native IndexedDB repositories, migration/versioning, progress/check persistence, dashboard/planner/recommendations, explicit offline package controls, PWA metadata/service worker and backup/recovery actions.
+- The D16 batch adds 11 structured bilingual lesson packages spanning school-level revision through master's preparation, with eight local mathematics laboratories and marine applications.
 
 ## Phase 01 and Phase 02 completed
 
@@ -38,7 +39,9 @@
 
 - No lesson is published or marked `scientifically-reviewed`; the five reference lessons are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Only five lessons have authored packages; the remaining curriculum manifest records are still blueprints.
+- Sixteen lessons now have authored packages: five reference lessons and eleven D16 mathematics lessons. The remaining curriculum manifest records are still blueprints.
+- D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
+- D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -58,8 +61,10 @@
 | D-010 | Dashboard metrics are computed only from stored activity | Prevents fabricated progress, streaks or study-time claims | Accepted |
 | D-011 | Package writes check available browser storage and remove partial cache entries on failure | Prevents a failed offline write from claiming readiness or leaving orphaned payloads | Accepted |
 | D-012 | Browser tests use client-side route transitions for package controls | Keeps package UI coverage independent from service-worker navigation state while testing the same production components | Accepted |
+| D-013 | D16 is authored as one substantive lesson package per curriculum module before deeper chapter splitting | Preserves breadth without superficial lesson counts while establishing a reusable mathematical quality standard | Accepted |
+| D-014 | Mathematics laboratories keep calculation logic local to the validated lesson contract and expose assumptions/limitations beside the visual | Makes the educational model inspectable and keeps scientific computation separate from persistence and route code | Accepted |
 
 ## Recommended next phase
 
-**Phase 05 — reviewed ocean-core authoring and learning-loop hardening.** Human-review the five reference packages, add source passage mappings, measure package quotas/update behavior and author the next deliberate lesson batch without converting blueprints into filler.
+**Exact next action:** Human-review the 11 D16 packages and their eight laboratories: verify equations, units, numerical examples, source passages, Roman-script Hinglish parity, keyboard/screen-reader behavior and static fallbacks. Do not begin another department until that review gate is recorded.
 

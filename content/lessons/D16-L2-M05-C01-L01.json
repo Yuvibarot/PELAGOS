@@ -1,0 +1,704 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L2-M05-C01-L01",
+  "title": {
+    "en": "Linear Algebra: Matrices, Eigenvalues and Sensor Systems",
+    "hinglish": "Linear Algebra: Matrices, Eigenvalues aur Sensor Systems"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L2",
+  "moduleId": "D16-L2-M05",
+  "chapterId": "D16-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Solve and interpret small linear systems using matrix notation.",
+      "hinglish": "Small linear systems ko matrix notation se solve aur interpret karo."
+    },
+    {
+      "en": "Explain eigenvalues and eigenvectors as characteristic directions and scale factors.",
+      "hinglish": "Eigenvalues aur eigenvectors ko characteristic directions aur scale factors ke roop mein explain karo."
+    },
+    {
+      "en": "Connect linear algebra to coordinate transforms, calibration and coupled marine measurements.",
+      "hinglish": "Linear algebra ko coordinate transforms, calibration aur coupled marine measurements se connect karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Matrices are not just tables of numbers. They organise many equations at once, preserve a record of which quantities are coupled, and provide a bridge from geometry to numerical data analysis.",
+      "sections": [
+        {
+          "id": "D16-L2-M05-C01-S1",
+          "heading": "1. Linear systems and matrix structure",
+          "paragraphs": [
+            "A system such as 2x+y=5 and x−y=1 can be written A x = b. The dimensions tell us whether multiplication is defined; the columns of A describe how basis directions combine to produce observations.",
+            "Gaussian elimination is a sequence of reversible row operations when done carefully. In a sensor model, a solution is meaningful only when the matrix is well-conditioned enough for the measurement precision and the physical model is justified."
+          ]
+        },
+        {
+          "id": "D16-L2-M05-C01-S2",
+          "heading": "2. Eigenvalues as repeated-action clues",
+          "paragraphs": [
+            "For A v = λv, the vector v keeps its direction under A while its scale changes by λ. That is useful for understanding dominant modes, repeated transformations or stability in simplified linear systems.",
+            "An eigenvalue is not automatically a physical frequency, energy or risk score. Its meaning comes from the matrix, units, state definition and boundary conditions. Complex eigenvalues can represent oscillatory behaviour in some models, but interpretation requires the full system."
+          ]
+        },
+        {
+          "id": "D16-L2-M05-C01-S3",
+          "heading": "3. Coordinate transforms and calibration",
+          "paragraphs": [
+            "A coordinate transform is a structured linear algebra operation. A calibration matrix can compensate for cross-axis sensitivity in an idealised instrument, but coefficients must come from a documented calibration process.",
+            "The same matrix may look different when rows and columns represent different quantities. Always write the vector order, unit, frame and transformation direction beside the matrix."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Matrices are not just tables of numbers. They organise many equations at once, preserve a record of which quantities are coupled, and provide a bridge from geometry to numerical data analysis.",
+      "sections": [
+        {
+          "heading": "1. Linear systems and matrix structure",
+          "paragraphs": [
+            "System jaise 2x+y=5 aur x−y=1 ko A x = b likh sakte hain. Dimensions batate hain multiplication defined hai ya nahi; A ke columns show karte hain basis directions observations produce karne ke liye kaise combine hote hain.",
+            "Gaussian elimination carefully row operations ki sequence hai. Sensor model mein solution tabhi meaningful hai jab matrix measurement precision ke liye sufficiently well-conditioned ho aur physical model justified ho."
+          ],
+          "id": "D16-L2-M05-C01-S1"
+        },
+        {
+          "heading": "2. Eigenvalues as repeated-action clues",
+          "paragraphs": [
+            "A v = λv mein vector v A ke under direction keep karta hai aur scale λ se change hota hai. Yeh dominant modes, repeated transformations ya simplified linear systems ki stability samajhne mein useful hai.",
+            "Eigenvalue automatically physical frequency, energy ya risk score nahi hota. Meaning matrix, units, state definition aur boundary conditions se aata hai. Kuch models mein complex eigenvalues oscillation represent kar sakte hain, lekin full system interpretation chahiye."
+          ],
+          "id": "D16-L2-M05-C01-S2"
+        },
+        {
+          "heading": "3. Coordinate transforms and calibration",
+          "paragraphs": [
+            "Coordinate transform structured linear algebra operation hai. Calibration matrix idealised instrument mein cross-axis sensitivity compensate kar sakti hai, lekin coefficients documented calibration process se aane chahiye.",
+            "Rows aur columns different quantities represent karein to same matrix different meaning de sakti hai. Matrix ke saath vector order, unit, frame aur transformation direction likho."
+          ],
+          "id": "D16-L2-M05-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Conditioning",
+      "definition": {
+        "en": "How sensitive a numerical solution is to small input or round-off changes.",
+        "hinglish": "Small input ya round-off changes ke liye numerical solution kitna sensitive hai."
+      }
+    },
+    {
+      "term": "Eigenvector",
+      "definition": {
+        "en": "A non-zero vector whose direction is preserved by a linear transformation.",
+        "hinglish": "Non-zero vector jiska direction linear transformation preserve karta hai."
+      }
+    },
+    {
+      "term": "Rank",
+      "definition": {
+        "en": "The dimension of the space spanned by a matrix’s independent rows or columns.",
+        "hinglish": "Matrix ki independent rows ya columns se spanned space ki dimension."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M05-EQ01",
+      "latex": "A\\mathbf{x}=\\mathbf{b}",
+      "caption": {
+        "en": "Matrix form of a linear system.",
+        "hinglish": "Linear system ka matrix form."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": {
+            "en": "coefficient matrix",
+            "hinglish": "coefficient matrix"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "known coupling coefficients",
+            "hinglish": "known coupling coefficients"
+          }
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "en": "unknown vector",
+            "hinglish": "unknown vector"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "quantities to estimate",
+            "hinglish": "estimate karni wali quantities"
+          }
+        },
+        {
+          "symbol": "b",
+          "name": {
+            "en": "observation vector",
+            "hinglish": "observation vector"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "known right-hand side",
+            "hinglish": "known right-hand side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M05-EQ02",
+      "latex": "A\\mathbf{v}=\\lambda\\mathbf{v}",
+      "caption": {
+        "en": "Eigenvalue equation for a non-zero eigenvector.",
+        "hinglish": "Non-zero eigenvector ka eigenvalue equation."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": {
+            "en": "linear operator",
+            "hinglish": "linear operator"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "matrix transformation",
+            "hinglish": "matrix transformation"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "eigenvector",
+            "hinglish": "eigenvector"
+          },
+          "unit": "state unit",
+          "meaning": {
+            "en": "direction preserved by A",
+            "hinglish": "A ke under preserved direction"
+          }
+        },
+        {
+          "symbol": "λ",
+          "name": {
+            "en": "eigenvalue",
+            "hinglish": "eigenvalue"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "scale factor of the eigenvector",
+            "hinglish": "eigenvector ka scale factor"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M05-X01",
+      "title": {
+        "en": "Solving a two-equation system",
+        "hinglish": "Do-equation system solve karna"
+      },
+      "knownValues": [
+        {
+          "en": "2x + y = 5; x − y = 1.",
+          "hinglish": "2x + y = 5; x − y = 1."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Add the equations: 3x = 6.",
+          "hinglish": "Equations add karo: 3x = 6."
+        },
+        {
+          "en": "Solve x = 2.",
+          "hinglish": "x = 2 solve karo."
+        },
+        {
+          "en": "Substitute: 2 − y = 1, so y = 1.",
+          "hinglish": "Substitute: 2 − y = 1, isliye y = 1."
+        }
+      ],
+      "result": {
+        "en": "(x,y) = (2,1)",
+        "hinglish": "(x,y) = (2,1)"
+      },
+      "interpretation": {
+        "en": "The solution satisfies both equations; a real inverse problem needs uncertainty and model checks too.",
+        "hinglish": "Solution dono equations satisfy karta hai; real inverse problem ko uncertainty aur model checks bhi chahiye."
+      },
+      "significantFigures": {
+        "en": "Exact for the stated small system; do not infer field precision from exact arithmetic.",
+        "hinglish": "Stated small system ke liye exact hai; exact arithmetic se field precision infer mat karo."
+      }
+    },
+    {
+      "id": "D16-M05-X02",
+      "title": {
+        "en": "A simple eigenpair",
+        "hinglish": "Simple eigenpair"
+      },
+      "knownValues": [
+        {
+          "en": "A = [[2,0],[0,3]] and v=(1,0).",
+          "hinglish": "A = [[2,0],[0,3]] aur v=(1,0)."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Multiply: Av = (2,0).",
+          "hinglish": "Multiply karo: Av = (2,0)."
+        },
+        {
+          "en": "Compare with λv = λ(1,0).",
+          "hinglish": "λv = λ(1,0) se compare karo."
+        },
+        {
+          "en": "Therefore λ = 2 for this eigenvector.",
+          "hinglish": "Isliye is eigenvector ke liye λ = 2."
+        }
+      ],
+      "result": {
+        "en": "Av = 2v",
+        "hinglish": "Av = 2v"
+      },
+      "interpretation": {
+        "en": "This diagonal example makes the preserved direction obvious; coupled matrices require an eigenvalue calculation.",
+        "hinglish": "Diagonal example preserved direction ko obvious banata hai; coupled matrices ko eigenvalue calculation chahiye."
+      },
+      "significantFigures": {
+        "en": "The example is exact and unitless for teaching; physical units must be assigned by the model.",
+        "hinglish": "Teaching ke liye example exact aur unitless hai; physical units model assign karega."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Linear Algebra: Matrices, Eigenvalues and Sensor Systems: variables before conclusions",
+        "hinglish": "Linear Algebra: Matrices, Eigenvalues aur Sensor Systems: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L2-M05-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Linear Algebra: Matrices, Eigenvalues and Sensor Systems visual model",
+        "hinglish": "Linear Algebra: Matrices, Eigenvalues aur Sensor Systems visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Matrix transforms map sensor-frame coordinates into vessel or earth-referenced frames in simplified geometry.",
+      "hinglish": "Simplified geometry mein matrix transforms sensor-frame coordinates ko vessel ya earth-referenced frames mein map karte hain."
+    },
+    {
+      "en": "Eigenmodes can help organise coupled oscillations or dominant patterns in gridded ocean observations.",
+      "hinglish": "Eigenmodes gridded ocean observations ke coupled oscillations ya dominant patterns organise karne mein help kar sakte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "A labelled matrix worksheet with row and column units.",
+      "hinglish": "Row aur column units labelled matrix worksheet."
+    },
+    {
+      "en": "Small synthetic sensor-calibration table.",
+      "hinglish": "Small synthetic sensor-calibration table."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An eigenvalue alone tells you what a marine system will do.",
+        "hinglish": "Eigenvalue akela marine system ka behaviour bata deta hai."
+      },
+      "correction": {
+        "en": "Eigenvalue meaning depends on the operator, state variables, units and conditions.",
+        "hinglish": "Eigenvalue ka meaning operator, state variables, units aur conditions par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "All matrices in examples have compatible dimensions and exact stated entries.",
+      "hinglish": "Examples ki sab matrices compatible dimensions aur exact stated entries rakhti hain."
+    },
+    {
+      "en": "Physical calibration and conditioning are discussed conceptually, not certified.",
+      "hinglish": "Physical calibration aur conditioning conceptually discuss hain, certified nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No matrix here is a vessel-control, navigation-integrity or safety calculator.",
+      "hinglish": "Yahan koi matrix vessel-control, navigation-integrity ya safety calculator nahi hai."
+    },
+    {
+      "en": "Large systems need stable numerical algorithms and domain-specific validation.",
+      "hinglish": "Large systems ko stable numerical algorithms aur domain-specific validation chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "For 2x+y=5 and x−y=1, what is x?",
+        "hinglish": "2x+y=5 aur x−y=1 ke liye x kya hai?"
+      },
+      "answer": 2,
+      "unit": "unitless",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "Adding equations gives 3x=6, so x=2.",
+        "hinglish": "Equations add karne par 3x=6, isliye x=2."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M05-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "If Av=λv, what does the equation describe?",
+        "hinglish": "Av=λv equation kya describe karti hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Any random vector",
+            "hinglish": "Koi bhi random vector"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "An eigenvector/eigenvalue relationship",
+            "hinglish": "Eigenvector/eigenvalue relationship"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A unit conversion only",
+            "hinglish": "Sirf unit conversion"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "en": "v is a direction preserved by A and λ is its scale factor.",
+        "hinglish": "v A ke under preserved direction hai aur λ scale factor hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M05-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A calibration matrix is applied with rows and columns in the wrong order. What evidence would reveal the problem?",
+        "hinglish": "Calibration matrix rows aur columns wrong order mein apply ho. Kaunsa evidence problem reveal karega?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Dimensional/unit checks, known reference inputs, residual patterns and a documented convention comparison can reveal the mismatch.",
+        "hinglish": "Dimensional/unit checks, known reference inputs, residual patterns aur documented convention comparison mismatch reveal kar sakte hain."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Matrices organise coupled equations and transformations.",
+      "Eigenvalues describe characteristic action only within a defined operator.",
+      "Conditioning, units and row/column meaning matter for real data."
+    ],
+    "hinglish": [
+      "Matrices coupled equations aur transformations organise karti hain.",
+      "Eigenvalues defined operator ke andar characteristic action describe karte hain.",
+      "Real data ke liye conditioning, units aur row/column meaning matter karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M05-F01",
+      "front": {
+        "en": "What is Ax=b?",
+        "hinglish": "Ax=b kya hai?"
+      },
+      "back": {
+        "en": "Matrix notation for a system of linear equations.",
+        "hinglish": "Linear equations system ka matrix notation."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M05-F02",
+      "front": {
+        "en": "What is an eigenvector?",
+        "hinglish": "Eigenvector kya hai?"
+      },
+      "back": {
+        "en": "A non-zero direction preserved by a linear operator up to scale.",
+        "hinglish": "Linear operator se scale ke alawa preserved non-zero direction."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M05-F03",
+      "front": {
+        "en": "Why record row and column meaning?",
+        "hinglish": "Row aur column meaning record kyun karein?"
+      },
+      "back": {
+        "en": "The same numbers can represent different physical relationships under a different ordering.",
+        "hinglish": "Ordering change hone par same numbers different physical relationships."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-COLLEGE-ALGEBRA-2026",
+      "authority": "OpenStax",
+      "title": "College Algebra 2e",
+      "urlOrDoi": "https://openstax.org/details/books/college-algebra-2e",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-FUNCTIONS",
+        "D16-C-LOGS",
+        "D16-C-TRIG"
+      ],
+      "scopeAndLimitations": {
+        "en": "An open textbook for algebra, functions, logarithms, analytic geometry, probability and trigonometry; examples are adapted rather than copied.",
+        "hinglish": "Algebra, functions, logarithms, analytic geometry, probability aur trigonometry ka open text; examples adapted hain, copied nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-CALCULUS-2026",
+      "authority": "OpenStax",
+      "title": "Calculus, Volumes 1–3",
+      "urlOrDoi": "https://openstax.org/details/books/calculus-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-CALCULUS",
+        "D16-C-VECTOR-CALCULUS",
+        "D16-C-ODE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The three-volume sequence covers functions, derivatives, integration, differential equations, vectors, multivariable and vector calculus.",
+        "hinglish": "Teen-volume sequence functions, derivatives, integration, differential equations, vectors, multivariable aur vector calculus cover karti hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-STATS-2026",
+      "authority": "NIST/SEMATECH",
+      "title": "Engineering Statistics Handbook",
+      "urlOrDoi": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-STATS",
+        "D16-C-REGRESSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The handbook is a methods reference, not a substitute for a domain-specific statistical design or uncertainty review.",
+        "hinglish": "Yeh handbook methods reference hai; domain-specific statistical design ya uncertainty review ka substitute nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L3-M07-C01-L01",
+    "D07-L1-M02-C01-L01"
+  ]
+}

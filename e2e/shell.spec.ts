@@ -39,6 +39,23 @@ test('reference lesson renders bilingual content, equation and animation control
   await expect(page.locator('.katex').first()).toBeVisible();
 });
 
+test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
+  await page.goto('/lessons/D16-L2-M04-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();
+  await expect(page.getByText('Interactive laboratory').first()).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Local-slope differentiation lab/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Accumulation and integration lab/i })).toBeVisible();
+  await expect(page.locator('.math-laboratory').first().getByRole('spinbutton').first()).toBeVisible();
+  await expect(page.getByText(/At x = 2\.00, f\(x\) = 7\.00/)).toBeVisible();
+});
+
+test('D16 vectors lesson renders vector and coordinate laboratories', async ({ page }) => {
+  await page.goto('/lessons/D16-L1-M03-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: 'Vectors, Matrices and Coordinate Frames' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Vector addition and resultant lab/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Coordinate transformation lab/i })).toBeVisible();
+});
+
 test('dashboard starts with truthful local empty state', async ({ page }) => {
   await page.goto('/dashboard');
   await expect(page.getByRole('heading', { name: /Your learning signal/i })).toBeVisible();

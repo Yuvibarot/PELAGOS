@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { usePreferences } from '../app/PreferencesContext';
 import { AcademicSidebar } from '../components/AcademicSidebar';
 import { AnimationPlayer } from '../components/AnimationPlayer';
+import { MathLaboratory } from '../components/MathLaboratory';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { LocalizedCards, EquationCard, FlashcardGrid, CareerPanel, KnowledgeChecks, MisconceptionsPanel, ObjectivesPanel, PrerequisitePanel, ReferencesPanel, ReviewBoundary, TerminologyPanel, WorkedExampleCard } from '../components/LessonComponents';
 import { LocalizedPair, LocalizedTextBlock, RichText } from '../components/ContentText';
@@ -71,6 +72,7 @@ function LessonDocument({ lesson }: { lesson: LessonRecord }) {
           <section className="lesson-section" id="examples"><span className="eyebrow">Calculation trail</span><h2>Worked examples</h2><div className="worked-example-stack">{lesson.examples.map((example) => <WorkedExampleCard key={example.id} example={example} />)}</div></section>
           <TerminologyPanel items={lesson.terminology} />
           <section className="lesson-section" id="visuals"><span className="eyebrow">Mechanism visualized</span><h2>Scientific visual</h2>{lesson.media.map((media) => <article className="media-card" key={media.id}>{media.animationId ? <AnimationPlayer animation={lesson.animations.find((animation) => animation.id === media.animationId) ?? lesson.animations[0]} /> : null}<div className="media-caption"><strong><LocalizedPair text={media.caption} /></strong><LocalizedTextBlock text={media.purpose} /><small><LocalizedPair text={media.staticFallback} /> · {media.sourceCredit}</small></div></article>)}</section>
+          {lesson.laboratories?.length ? <section className="lesson-section" id="laboratories"><span className="eyebrow">Practice laboratory</span><h2>Change the inputs, inspect the reasoning</h2>{lesson.laboratories.map((laboratory) => <MathLaboratory key={laboratory.id} lab={laboratory} />)}</section> : null}
           <LocalizedCards eyebrow="Field connection" title="Real-world applications" items={lesson.applications} className="applications-section" />
           <LocalizedCards eyebrow="Instrument panel" title="Equipment examples" items={lesson.equipment} className="equipment-section" />
           <MisconceptionsPanel items={lesson.misconceptions} />

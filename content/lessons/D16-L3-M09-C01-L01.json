@@ -1,0 +1,722 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L3-M09-C01-L01",
+  "title": {
+    "en": "Estimation, Error Propagation and Optimization",
+    "hinglish": "Estimation, Error Propagation aur Optimization"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L3",
+  "moduleId": "D16-L3-M09",
+  "chapterId": "D16-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 80,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Propagate small independent input uncertainties through a differentiable measurement model.",
+      "hinglish": "Differentiable measurement model ke through small independent input uncertainties propagate karo."
+    },
+    {
+      "en": "Formulate an objective function, constraint and decision variable for a marine problem.",
+      "hinglish": "Marine problem ke liye objective function, constraint aur decision variable formulate karo."
+    },
+    {
+      "en": "Explain why an optimum is model- and constraint-dependent rather than universally best.",
+      "hinglish": "Explain karo ki optimum model aur constraints par dependent hota hai, universally best nahi."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Estimation asks what values are consistent with observations; optimization asks which allowed choice best satisfies a stated objective. Both become dangerous when a hidden objective, uncertainty or constraint is mistaken for mathematical truth.",
+      "sections": [
+        {
+          "id": "D16-L3-M09-C01-S1",
+          "heading": "1. Sensitivity and propagation",
+          "paragraphs": [
+            "For y=f(x1,…,xn), a first-order uncertainty approximation uses partial derivatives as sensitivity coefficients. Independent small standard uncertainties can be combined through squared contributions; correlated inputs require covariance terms.",
+            "The derivative tells how output changes locally, not how uncertainty behaves over a large nonlinear range. Check units, monotonicity, correlations, and whether the linear approximation is defensible."
+          ]
+        },
+        {
+          "id": "D16-L3-M09-C01-S2",
+          "heading": "2. Optimization vocabulary",
+          "paragraphs": [
+            "An optimization problem names decision variables, an objective to minimise or maximise, constraints, feasible set and stopping or comparison rule. For a survey line, time, energy, coverage and uncertainty could conflict; there is no optimum until priorities and constraints are explicit.",
+            "A stationary point has zero gradient in an unconstrained differentiable model, but it may be a minimum, maximum or saddle. Boundary solutions and discrete choices can be optimal even when no interior derivative is zero."
+          ]
+        },
+        {
+          "id": "D16-L3-M09-C01-S3",
+          "heading": "3. Marine decision examples",
+          "paragraphs": [
+            "A simplified route or sampling design can use an objective such as travel time plus a weighted penalty for uncertainty. The weights encode values; changing them changes the result. Report a sensitivity analysis rather than hiding the choice.",
+            "Optimization is not permission to provide operational navigation or safety advice. In this course it is a way to make trade-offs visible, test assumptions and document why a mathematical choice was made."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Estimation asks what values are consistent with observations; optimization asks which allowed choice best satisfies a stated objective. Both become dangerous when a hidden objective, uncertainty or constraint is mistaken for mathematical truth.",
+      "sections": [
+        {
+          "heading": "1. Sensitivity and propagation",
+          "paragraphs": [
+            "y=f(x1,…,xn) ke liye first-order uncertainty approximation partial derivatives ko sensitivity coefficients use karta hai. Independent small standard uncertainties squared contributions se combine ho sakti hain; correlated inputs ko covariance terms chahiye.",
+            "Derivative local output change batata hai, large nonlinear range mein uncertainty behaviour nahi. Units, monotonicity, correlations aur linear approximation ki validity check karo."
+          ],
+          "id": "D16-L3-M09-C01-S1"
+        },
+        {
+          "heading": "2. Optimization vocabulary",
+          "paragraphs": [
+            "Optimization problem decision variables, minimise/maximise objective, constraints, feasible set aur stopping/comparison rule name karta hai. Survey line mein time, energy, coverage aur uncertainty conflict kar sakte hain; priorities aur constraints explicit hone tak optimum nahi.",
+            "Unconstrained differentiable model mein stationary point ka gradient zero hota hai, lekin woh minimum, maximum ya saddle ho sakta hai. Boundary solutions aur discrete choices bhi optimal ho sakte hain, bina interior derivative zero ke."
+          ],
+          "id": "D16-L3-M09-C01-S2"
+        },
+        {
+          "heading": "3. Marine decision examples",
+          "paragraphs": [
+            "Simplified route ya sampling design objective use kar sakta hai, jaise travel time plus uncertainty ka weighted penalty. Weights values encode karte hain; weights change karne se result change hota hai. Choice hide karne ke bajay sensitivity analysis report karo.",
+            "Optimization operational navigation ya safety advice dene ki permission nahi hai. Is course mein yeh trade-offs visible, assumptions test aur mathematical choice document karne ka method hai."
+          ],
+          "id": "D16-L3-M09-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Sensitivity coefficient",
+      "definition": {
+        "en": "A local derivative showing output change per input change.",
+        "hinglish": "Input change par output change dikhane wala local derivative."
+      }
+    },
+    {
+      "term": "Objective function",
+      "definition": {
+        "en": "A scalar quantity that defines what an optimization seeks to improve.",
+        "hinglish": "Optimization kis cheez ko improve kare, define karne wali scalar quantity."
+      }
+    },
+    {
+      "term": "Feasible set",
+      "definition": {
+        "en": "All choices satisfying the stated constraints.",
+        "hinglish": "Stated constraints satisfy karne wale sab choices."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M09-EQ01",
+      "latex": "u_y^2\\approx\\sum_i\\left(\\frac{\\partial f}{\\partial x_i}u_i\\right)^2",
+      "caption": {
+        "en": "First-order propagation for independent small standard uncertainties.",
+        "hinglish": "Independent small standard uncertainties ke liye first-order propagation."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "uy",
+          "name": {
+            "en": "output standard uncertainty",
+            "hinglish": "output standard uncertainty"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "uncertainty in y",
+            "hinglish": "y ki uncertainty"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "measurement model",
+            "hinglish": "measurement model"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "function mapping inputs to output",
+            "hinglish": "inputs ko output map karne wala function"
+          }
+        },
+        {
+          "symbol": "xi",
+          "name": {
+            "en": "input quantities",
+            "hinglish": "input quantities"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "measured inputs",
+            "hinglish": "measured inputs"
+          }
+        },
+        {
+          "symbol": "ui",
+          "name": {
+            "en": "input uncertainties",
+            "hinglish": "input uncertainties"
+          },
+          "unit": "x-unit",
+          "meaning": {
+            "en": "standard uncertainties",
+            "hinglish": "standard uncertainties"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M09-EQ02",
+      "latex": "J(\\mathbf{x})=\\min_{\\mathbf{x}\\in\\mathcal{F}}\\;C(\\mathbf{x})",
+      "caption": {
+        "en": "Generic constrained optimization form.",
+        "hinglish": "Generic constrained optimization form."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": {
+            "en": "decision vector",
+            "hinglish": "decision vector"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "choices to evaluate",
+            "hinglish": "evaluate karne wale choices"
+          }
+        },
+        {
+          "symbol": "F",
+          "name": {
+            "en": "feasible set",
+            "hinglish": "feasible set"
+          },
+          "unit": "context-dependent",
+          "meaning": {
+            "en": "constraints",
+            "hinglish": "constraints"
+          }
+        },
+        {
+          "symbol": "C",
+          "name": {
+            "en": "cost/objective",
+            "hinglish": "cost/objective"
+          },
+          "unit": "objective unit",
+          "meaning": {
+            "en": "quantity to minimise here",
+            "hinglish": "yahan minimise karni quantity"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M09-X01",
+      "title": {
+        "en": "Propagating timing uncertainty into range",
+        "hinglish": "Timing uncertainty ko range mein propagate karna"
+      },
+      "knownValues": [
+        {
+          "en": "d=vt; v=1500 m/s, u_t=0.002 s, treat v as exact for this local example.",
+          "hinglish": "d=vt; v=1500 m/s, u_t=0.002 s, is local example mein v exact treat karo."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Sensitivity ∂d/∂t = v = 1500 m/s.",
+          "hinglish": "Sensitivity ∂d/∂t = v = 1500 m/s."
+        },
+        {
+          "en": "Output uncertainty ud ≈ |v|ut = 1500 × 0.002 = 3 m.",
+          "hinglish": "Output uncertainty ud ≈ |v|ut = 1500 × 0.002 = 3 m."
+        },
+        {
+          "en": "Report the model scope: only timing component included.",
+          "hinglish": "Model scope report karo: sirf timing component included hai."
+        }
+      ],
+      "result": {
+        "en": "u_d ≈ 3 m",
+        "hinglish": "u_d ≈ 3 m"
+      },
+      "interpretation": {
+        "en": "Speed uncertainty, sound-speed structure, geometry and round-trip convention could add other terms.",
+        "hinglish": "Speed uncertainty, sound-speed structure, geometry aur round-trip convention other terms add kar sakte hain."
+      },
+      "significantFigures": {
+        "en": "The 3 m is not a complete survey uncertainty budget.",
+        "hinglish": "3 m complete survey uncertainty budget nahi hai."
+      }
+    },
+    {
+      "id": "D16-M09-X02",
+      "title": {
+        "en": "A constrained objective",
+        "hinglish": "Constrained objective"
+      },
+      "knownValues": [
+        {
+          "en": "C(x)=x²−6x+12, with 0≤x≤5.",
+          "hinglish": "C(x)=x²−6x+12, with 0≤x≤5."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Differentiate: C′(x)=2x−6; stationary point x=3.",
+          "hinglish": "Differentiate karo: C′(x)=2x−6; stationary point x=3."
+        },
+        {
+          "en": "Evaluate C(3)=3 and boundaries C(0)=12, C(5)=7.",
+          "hinglish": "C(3)=3 aur boundaries C(0)=12, C(5)=7 evaluate karo."
+        },
+        {
+          "en": "The interior value is smallest for this stated function and constraint.",
+          "hinglish": "Stated function aur constraint ke liye interior value smallest hai."
+        }
+      ],
+      "result": {
+        "en": "x*=3 with C(x*)=3",
+        "hinglish": "x*=3 aur C(x*)=3"
+      },
+      "interpretation": {
+        "en": "The optimum changes if the objective, units, weights or feasible interval changes.",
+        "hinglish": "Objective, units, weights ya feasible interval change hone par optimum change hota hai."
+      },
+      "significantFigures": {
+        "en": "Keep all candidate points and constraints in the comparison.",
+        "hinglish": "Sab candidate points aur constraints comparison mein rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Estimation, Error Propagation and Optimization: variables before conclusions",
+        "hinglish": "Estimation, Error Propagation aur Optimization: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L3-M09-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Estimation, Error Propagation and Optimization visual model",
+        "hinglish": "Estimation, Error Propagation aur Optimization visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Uncertainty propagation helps explain how timing, sound speed or position errors affect a derived bathymetric quantity.",
+      "hinglish": "Uncertainty propagation timing, sound speed ya position errors ka derived bathymetric quantity par effect explain karta hai."
+    },
+    {
+      "en": "Optimization can compare sampling designs, energy budgets or model-fit objectives without hiding trade-offs.",
+      "hinglish": "Optimization sampling designs, energy budgets ya model-fit objectives compare kar sakta hai bina trade-offs hide kiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Measurement model with labelled inputs, sensitivities and units.",
+      "hinglish": "Labelled inputs, sensitivities aur units wala measurement model."
+    },
+    {
+      "en": "Objective/constraint table and a comparison of candidate solutions.",
+      "hinglish": "Objective/constraint table aur candidate solutions ka comparison."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "The mathematical optimum is automatically the operationally safest choice.",
+        "hinglish": "Mathematical optimum automatically operationally safest choice hai."
+      },
+      "correction": {
+        "en": "Safety and operational decisions require qualified procedures and evidence outside this educational model.",
+        "hinglish": "Safety aur operational decisions ko is educational model ke bahar qualified procedures aur evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "First-order propagation assumes small changes and locally adequate differentiability.",
+      "hinglish": "First-order propagation small changes aur locally adequate differentiability assume karta hai."
+    },
+    {
+      "en": "The optimization objective and constraints are illustrative and dimensionally arranged for teaching.",
+      "hinglish": "Optimization objective aur constraints illustrative hain aur teaching ke liye dimensionally arranged hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Correlations, non-linear uncertainty and coverage factors are not fully treated.",
+      "hinglish": "Correlations, non-linear uncertainty aur coverage factors fully treat nahi kiye gaye."
+    },
+    {
+      "en": "No output is a field route, survey tolerance or safety limit.",
+      "hinglish": "Koi output field route, survey tolerance ya safety limit nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "If d=vt, v=1500 m/s and ut=0.001 s with v treated as exact, what is ud?",
+        "hinglish": "d=vt, v=1500 m/s aur ut=0.001 s ho, v exact treat karne par ud kya hai?"
+      },
+      "answer": 1.5,
+      "unit": "m",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "ud≈|∂d/∂t|ut=1500×0.001=1.5 m.",
+        "hinglish": "ud≈|∂d/∂t|ut=1500×0.001=1.5 m."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M09-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What must an optimization problem state?",
+        "hinglish": "Optimization problem ko kya state karna chahiye?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Only a graph",
+            "hinglish": "Sirf graph"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Only the biggest number",
+            "hinglish": "Sirf biggest number"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Variables, objective and constraints",
+            "hinglish": "Variables, objective aur constraints"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "en": "Decision variables, objective, constraints and feasible set.",
+        "hinglish": "Decision variables, objective, constraints aur feasible set."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M09-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A route cost is minimised after doubling the penalty on uncertainty. Why should the result be compared with the old solution?",
+        "hinglish": "Uncertainty penalty double karne ke baad route cost minimise hota hai. Old solution se compare kyun karna chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Weights encode priorities; comparison exposes sensitivity and whether the decision is robust to a stated preference change.",
+        "hinglish": "Weights priorities encode karte hain; comparison sensitivity aur preference change ke against robustness expose karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Propagation uses sensitivities and stated uncertainty assumptions.",
+      "Optimization needs variables, objective, constraints and comparison.",
+      "An optimum is conditional on the model and values chosen."
+    ],
+    "hinglish": [
+      "Propagation sensitivities aur stated uncertainty assumptions use karta hai.",
+      "Optimization ko variables, objective, constraints aur comparison chahiye.",
+      "Optimum chosen model aur values par conditional hota hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M09-F01",
+      "front": {
+        "en": "What is a sensitivity coefficient?",
+        "hinglish": "Sensitivity coefficient kya hai?"
+      },
+      "back": {
+        "en": "A local derivative linking an input perturbation to output change.",
+        "hinglish": "Input perturbation ko output change se link karne wala local derivative."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M09-F02",
+      "front": {
+        "en": "What is a feasible set?",
+        "hinglish": "Feasible set kya hai?"
+      },
+      "back": {
+        "en": "All candidate choices satisfying constraints.",
+        "hinglish": "Constraints satisfy karne wale sab candidate choices."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M09-F03",
+      "front": {
+        "en": "Does an optimum remain fixed if weights change?",
+        "hinglish": "Weights change hone par optimum fixed rehta hai?"
+      },
+      "back": {
+        "en": "Not necessarily; changing the objective changes the optimisation problem.",
+        "hinglish": "Zaroori nahi; objective change karne se optimisation problem change hota hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-UNCERTAINTY-1297-2026",
+      "authority": "NIST",
+      "title": "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+      "urlOrDoi": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-UNCERTAINTY",
+        "D16-C-PROPAGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST TN 1297 gives guidance for evaluating and reporting uncertainty; this lesson uses simplified teaching models.",
+        "hinglish": "NIST TN 1297 uncertainty evaluate aur report karne ki guidance deta hai; yahan simplified teaching models use kiye gaye hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-STATS-2026",
+      "authority": "NIST/SEMATECH",
+      "title": "Engineering Statistics Handbook",
+      "urlOrDoi": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-STATS",
+        "D16-C-REGRESSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The handbook is a methods reference, not a substitute for a domain-specific statistical design or uncertainty review.",
+        "hinglish": "Yeh handbook methods reference hai; domain-specific statistical design ya uncertainty review ka substitute nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOMP-2026",
+      "authority": "NOAA Integrated Ocean and Coastal Mapping",
+      "title": "Standard Ocean Mapping Protocol: Bathymetry",
+      "urlOrDoi": "https://iocm.noaa.gov/standards/SOMPFinal2024.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-UNCERTAINTY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The protocol gives mapping and uncertainty context for bathymetry; learners must not treat this mathematics course as survey certification.",
+        "hinglish": "Protocol bathymetry mapping aur uncertainty context deta hai; is math course ko survey certification na samjhein."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L4-M10-C01-L01",
+    "D07-L3-M08-C01-L01"
+  ]
+}

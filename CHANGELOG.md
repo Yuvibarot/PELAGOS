@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0 — Phase 05 D16 Engineering Mathematics batch — 2026-12-12
+
+- Added 11 schema-validated bilingual D16 lessons spanning quantities and units, algebra/functions/logarithms/trigonometry, vectors and frames, calculus, linear algebra/eigenvalues, differential equations/probability, numerical methods/regression, vector calculus/Fourier analysis, uncertainty/optimization, mathematical modelling and derivation review.
+- Connected every D16 module to marine examples including sonar distance, vessel courses, bathymetry, pressure/sensor measurements, uncertainty and ocean data analysis.
+- Added the reusable `MathLaboratory` renderer and eight bounded interactive laboratories with local controls, SVG visuals, bilingual results, static fallbacks, assumptions and limitations.
+- Added D16 source candidates from NIST, OpenStax and NOAA with access dates and explicit `needs-verification` review boundaries.
+- Added registry and Playwright coverage for the D16 content batch and calculus laboratory route.
+
 ## 0.4.0 — Phase 03 content engine and Phase 04 local learning infrastructure — 2026-12-12
 
 - Added schema-driven bilingual lesson packages and Ajv 2020-12 runtime validation with malformed-content blocking.

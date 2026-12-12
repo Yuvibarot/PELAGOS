@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 04 verification framework active; five reference lessons carry checked candidates but none are scientifically approved
-**Version:** 0.4.0
+**Status:** Phase 05 verification framework active; 16 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.5.0
 **Date:** 2026-12-12
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -81,6 +81,23 @@ These records were opened and checked on **2026-12-12** while authoring the firs
 | `REF-WHOI-NAV-2026` | WHOI National Deep Submergence Facility | [AUV Sentry](https://ndsf.whoi.edu/sentry/) | Example of DVL, INS and acoustic navigation aid families on one research AUV | Checked; vehicle-specific scope only |
 
 The lesson JSON records in `content/lessons/` carry these source IDs, access dates, claim IDs and limitations. A checked web page is not a reviewer identity, a peer-review decision or permission to generalize a vehicle-specific specification.
+
+## Phase 05 D16 checked source records
+
+These sources were opened and checked on **2026-12-12** while authoring the Engineering Mathematics batch. They support source-family selection and bounded teaching claims; they do not approve the lesson packages or their translations.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NIST-SI-811-2026` | NIST | [Guide for the Use of the International System of Units (SI)](https://doi.org/10.6028/NIST.SP.811e2008) | SI units, prefixes and unit discipline | Checked; human review queued |
+| `REF-NIST-UNCERTAINTY-1297-2026` | NIST | [Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results](https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf) | Standard uncertainty, propagation context and reporting boundaries | Checked; human review queued |
+| `REF-NIST-STATS-2026` | NIST/SEMATECH | [Engineering Statistics Handbook](https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook) | Descriptive statistics, distributions and regression methods | Checked; human review queued |
+| `REF-NIST-LEAST-SQUARES-2026` | NIST | [Least Squares](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm) | Least-squares objective and residual framing | Checked; human review queued |
+| `REF-OPENSTAX-COLLEGE-ALGEBRA-2026` | OpenStax | [College Algebra 2e](https://openstax.org/details/books/college-algebra-2e) | Functions, logarithms, trigonometry and analytic geometry | Checked; human review queued |
+| `REF-OPENSTAX-CALCULUS-2026` | OpenStax | [Calculus, Volume 1](https://openstax.org/details/books/calculus-volume-1) | Derivatives, integration, differential equations, multivariable and vector-calculus foundations | Checked; human review queued |
+| `REF-NOAA-BATHYMETRY-MATH-2026` | NOAA Ocean Exploration | [Collecting and Visualizing Deep-Sea Data](https://oceanexplorer.noaa.gov/static/explainers/data.html) | Echo travel time, bathymetry and measurement-chain context | Checked; human review queued |
+| `REF-NOAA-SOMP-2026` | NOAA Integrated Ocean and Coastal Mapping | [Standard Ocean Mapping Protocol: Bathymetry](https://iocm.noaa.gov/standards/SOMPFinal2024.pdf) | Mapping, uncertainty and non-certification boundaries | Checked; human review queued |
+
+The D16 records use these source IDs with scope-and-limitations text. Exact claim-to-passage mapping and human sign-off remain open in `REVIEW_QUEUE.md`.
 
 ## Phase 01 source decisions
 

@@ -1,0 +1,873 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L2-M06-C01-L01",
+  "title": {
+    "en": "Differential Equations, Probability and Ocean Data",
+    "hinglish": "Differential Equations, Probability aur Ocean Data"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L2",
+  "moduleId": "D16-L2-M06",
+  "chapterId": "D16-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 65,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Distinguish a differential equation from an algebraic equation and identify initial conditions.",
+      "hinglish": "Differential equation ko algebraic equation se distinguish karo aur initial conditions identify karo."
+    },
+    {
+      "en": "Summarise a small dataset with mean, median, spread and a distribution choice.",
+      "hinglish": "Small dataset ko mean, median, spread aur distribution choice se summarise karo."
+    },
+    {
+      "en": "Use probability language without confusing a model probability with a measured certainty.",
+      "hinglish": "Probability language use karo bina model probability ko measured certainty samjhe."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Ocean observations change in time and vary across space. Differential equations express a rule for change; probability and statistics describe variation, incomplete knowledge and repeated measurements. Both require careful definitions before calculation.",
+      "sections": [
+        {
+          "id": "D16-L2-M06-C01-S1",
+          "heading": "1. Differential equations as change rules",
+          "paragraphs": [
+            "An ordinary differential equation relates an unknown function to its derivatives, such as dT/dt = −k(T−Ts). The equation is not a single answer; initial or boundary conditions select a solution. Units of k must make both sides compatible.",
+            "For a simple first-order decay, the time constant describes a scale of change, not a universal law. In ocean sensors, a response model can be useful while still being incomplete because drift, lag, noise and environmental forcing exist."
+          ]
+        },
+        {
+          "id": "D16-L2-M06-C01-S2",
+          "heading": "2. Descriptive statistics and distributions",
+          "paragraphs": [
+            "Mean is sensitive to extreme values; median is a resistant centre; variance and standard deviation describe spread under a chosen calculation convention. A histogram or empirical distribution shows what was observed, while a probability model is a proposed description of repeated behaviour.",
+            "Normal, uniform, binomial and Poisson distributions answer different structural questions. Choosing a normal curve because it looks familiar is not evidence. Inspect units, independence, sampling design, censoring and non-stationarity."
+          ]
+        },
+        {
+          "id": "D16-L2-M06-C01-S3",
+          "heading": "3. Probability statements and conditional reasoning",
+          "paragraphs": [
+            "A probability is a statement within a sample space and model. “Probability of an exact continuous value” is not the same as density at that value. Conditional probability changes the reference set, which matters when sensor records are selected by quality flags or weather conditions.",
+            "Bayes’ rule is a bookkeeping identity for updating a conditional model; it does not remove biased data or turn a weak prior into a measurement. The safe habit is to state the event, data, model and uncertainty."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ocean observations change in time and vary across space. Differential equations express a rule for change; probability and statistics describe variation, incomplete knowledge and repeated measurements. Both require careful definitions before calculation.",
+      "sections": [
+        {
+          "heading": "1. Differential equations as change rules",
+          "paragraphs": [
+            "Ordinary differential equation unknown function ko derivatives se relate karti hai, jaise dT/dt = −k(T−Ts). Equation single answer nahi hoti; initial ya boundary conditions solution select karti hain. k ki units dono sides compatible banani chahiye.",
+            "Simple first-order decay mein time constant change ka scale describe karta hai, universal law nahi. Ocean sensors mein response model useful ho sakta hai, phir bhi drift, lag, noise aur environmental forcing present hote hain."
+          ],
+          "id": "D16-L2-M06-C01-S1"
+        },
+        {
+          "heading": "2. Descriptive statistics and distributions",
+          "paragraphs": [
+            "Mean extreme values se sensitive hota hai; median resistant centre hai; variance aur standard deviation chosen calculation convention ke under spread describe karte hain. Histogram ya empirical distribution observed data show karta hai, probability model repeated behaviour ka proposed description hai.",
+            "Normal, uniform, binomial aur Poisson distributions different structural questions answer karti hain. Familiar lagne par normal curve choose karna evidence nahi hai. Units, independence, sampling design, censoring aur non-stationarity inspect karo."
+          ],
+          "id": "D16-L2-M06-C01-S2"
+        },
+        {
+          "heading": "3. Probability statements and conditional reasoning",
+          "paragraphs": [
+            "Probability sample space aur model ke andar statement hai. “Exact continuous value ki probability” us value ki density ke same nahi hoti. Conditional probability reference set change karti hai, jo quality flags ya weather conditions se selected sensor records mein matter karta hai.",
+            "Bayes’ rule conditional model update karne ki bookkeeping identity hai; biased data remove nahi karta aur weak prior ko measurement nahi banata. Safe habit: event, data, model aur uncertainty state karo."
+          ],
+          "id": "D16-L2-M06-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Initial condition",
+      "definition": {
+        "en": "A specified value of a solution at a starting point.",
+        "hinglish": "Starting point par solution ki specified value."
+      }
+    },
+    {
+      "term": "Standard deviation",
+      "definition": {
+        "en": "A spread measure tied to a stated variance convention.",
+        "hinglish": "Stated variance convention se tied spread measure."
+      }
+    },
+    {
+      "term": "Probability density",
+      "definition": {
+        "en": "A density whose integral over an interval gives probability for a continuous model.",
+        "hinglish": "Continuous model mein interval par integral probability deta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M06-EQ01",
+      "latex": "\\frac{dT}{dt}=-k(T-T_s)",
+      "caption": {
+        "en": "First-order relaxation model; k has inverse-time units.",
+        "hinglish": "First-order relaxation model; k ki inverse-time units hoti hain."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": {
+            "en": "state or sensor response",
+            "hinglish": "state ya sensor response"
+          },
+          "unit": "field unit",
+          "meaning": {
+            "en": "changing quantity",
+            "hinglish": "change hoti quantity"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "independent variable",
+            "hinglish": "independent variable"
+          }
+        },
+        {
+          "symbol": "k",
+          "name": {
+            "en": "relaxation rate",
+            "hinglish": "relaxation rate"
+          },
+          "unit": "s⁻¹",
+          "meaning": {
+            "en": "rate constant in this model",
+            "hinglish": "is model ka rate constant"
+          }
+        },
+        {
+          "symbol": "Ts",
+          "name": {
+            "en": "reference value",
+            "hinglish": "reference value"
+          },
+          "unit": "field unit",
+          "meaning": {
+            "en": "target or ambient value",
+            "hinglish": "target ya ambient value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M06-EQ02",
+      "latex": "z=\\frac{x-\\mu}{\\sigma}",
+      "caption": {
+        "en": "Standardised distance from a model mean.",
+        "hinglish": "Model mean se standardised distance."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "z",
+          "name": {
+            "en": "standard score",
+            "hinglish": "standard score"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "distance in standard-deviation units",
+            "hinglish": "standard-deviation units mein distance"
+          }
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "data unit",
+          "meaning": {
+            "en": "observed value",
+            "hinglish": "observed value"
+          }
+        },
+        {
+          "symbol": "μ",
+          "name": {
+            "en": "mean",
+            "hinglish": "mean"
+          },
+          "unit": "data unit",
+          "meaning": {
+            "en": "model centre",
+            "hinglish": "model centre"
+          }
+        },
+        {
+          "symbol": "σ",
+          "name": {
+            "en": "standard deviation",
+            "hinglish": "standard deviation"
+          },
+          "unit": "data unit",
+          "meaning": {
+            "en": "model spread",
+            "hinglish": "model spread"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M06-EQ03",
+      "latex": "P(A\\mid B)=\\frac{P(A\\cap B)}{P(B)}",
+      "caption": {
+        "en": "Conditional probability when P(B)>0.",
+        "hinglish": "Conditional probability jab P(B)>0 ho."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "P(A|B)",
+          "name": {
+            "en": "conditional probability",
+            "hinglish": "conditional probability"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "probability of A within B",
+            "hinglish": "B ke andar A ki probability"
+          }
+        },
+        {
+          "symbol": "A,B",
+          "name": {
+            "en": "events",
+            "hinglish": "events"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "defined events",
+            "hinglish": "defined events"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M06-X01",
+      "title": {
+        "en": "Checking units in a response equation",
+        "hinglish": "Response equation mein units check karna"
+      },
+      "knownValues": [
+        {
+          "en": "dT/dt has units °C/s; T−Ts has units °C.",
+          "hinglish": "dT/dt ki units °C/s; T−Ts ki units °C."
+        }
+      ],
+      "steps": [
+        {
+          "en": "For the right side −k(T−Ts) to be °C/s, k must have units 1/s.",
+          "hinglish": "Right side −k(T−Ts) ko °C/s banane ke liye k ki units 1/s honi chahiye."
+        },
+        {
+          "en": "This is a dimensional condition, not proof that the response model fits a sensor.",
+          "hinglish": "Yeh dimensional condition hai, proof nahi ki response model sensor fit karta hai."
+        },
+        {
+          "en": "Record the initial value and sampling interval before estimating k.",
+          "hinglish": "k estimate karne se pehle initial value aur sampling interval record karo."
+        }
+      ],
+      "result": {
+        "en": "k has units s⁻¹",
+        "hinglish": "k ki units s⁻¹ hain"
+      },
+      "interpretation": {
+        "en": "Units expose the required parameter dimension before fitting.",
+        "hinglish": "Fitting se pehle units required parameter dimension expose karti hain."
+      },
+      "significantFigures": {
+        "en": "No numerical fit is claimed from this dimensional check.",
+        "hinglish": "Is dimensional check se koi numerical fit claim nahi kiya gaya."
+      }
+    },
+    {
+      "id": "D16-M06-X02",
+      "title": {
+        "en": "Standardising an observation",
+        "hinglish": "Observation ko standardise karna"
+      },
+      "knownValues": [
+        {
+          "en": "x = 12.0, μ = 10.0, σ = 2.0 in the same data unit.",
+          "hinglish": "x = 12.0, μ = 10.0, σ = 2.0 same data unit mein."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Subtract the centre: x−μ = 2.0.",
+          "hinglish": "Centre subtract karo: x−μ = 2.0."
+        },
+        {
+          "en": "Divide by spread: z = 2.0/2.0 = 1.0.",
+          "hinglish": "Spread se divide karo: z = 2.0/2.0 = 1.0."
+        },
+        {
+          "en": "Interpret as one model standard deviation above the mean, not as a one-unit probability.",
+          "hinglish": "Isse mean se one model standard deviation above interpret karo, one-unit probability nahi."
+        }
+      ],
+      "result": {
+        "en": "z = 1.0",
+        "hinglish": "z = 1.0"
+      },
+      "interpretation": {
+        "en": "A z-score is dimensionless and depends on the chosen model mean and spread.",
+        "hinglish": "z-score dimensionless hai aur chosen model mean/spread par depend karta hai."
+      },
+      "significantFigures": {
+        "en": "Keep the model and sample definition with the score.",
+        "hinglish": "Score ke saath model aur sample definition rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Differential Equations, Probability and Ocean Data: variables before conclusions",
+        "hinglish": "Differential Equations, Probability aur Ocean Data: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L2-M06-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L2-M06-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Differential Equations, Probability and Ocean Data visual model",
+        "hinglish": "Differential Equations, Probability aur Ocean Data visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D16-M06-DISTRIBUTION",
+      "kind": "probability-distribution",
+      "title": {
+        "en": "Probability-distribution lab",
+        "hinglish": "Probability-distribution lab"
+      },
+      "purpose": {
+        "en": "Compare a normal-model density with a bounded uniform model and distinguish density from probability.",
+        "hinglish": "Normal-model density ko bounded uniform model se compare karo aur density aur probability ka difference samjho."
+      },
+      "instructions": [
+        {
+          "en": "Choose a model, mean, spread and observation.",
+          "hinglish": "Model, mean, spread aur observation choose karo."
+        },
+        {
+          "en": "Read the z-score or the uniform interval, then state what the model does not prove.",
+          "hinglish": "z-score ya uniform interval padho, phir state karo ki model kya prove nahi karta."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "distribution",
+          "label": {
+            "en": "Illustrative model",
+            "hinglish": "Illustrative model"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "defaultValue": "normal",
+          "unit": "",
+          "options": [
+            {
+              "value": "normal",
+              "label": {
+                "en": "Normal density",
+                "hinglish": "Normal density"
+              }
+            },
+            {
+              "value": "uniform",
+              "label": {
+                "en": "Uniform interval",
+                "hinglish": "Uniform interval"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mean",
+          "label": {
+            "en": "Mean or centre",
+            "hinglish": "Mean ya centre"
+          },
+          "type": "number",
+          "min": -5,
+          "max": 5,
+          "step": 0.1,
+          "defaultValue": 0,
+          "unit": "unit"
+        },
+        {
+          "id": "spread",
+          "label": {
+            "en": "Spread parameter",
+            "hinglish": "Spread parameter"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 5,
+          "step": 0.1,
+          "defaultValue": 1,
+          "unit": "unit"
+        },
+        {
+          "id": "observation",
+          "label": {
+            "en": "Observation",
+            "hinglish": "Observation"
+          },
+          "type": "number",
+          "min": -10,
+          "max": 10,
+          "step": 0.1,
+          "defaultValue": 1,
+          "unit": "unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "A density curve or bounded rectangle with an observation marker is the static fallback.",
+        "hinglish": "Density curve ya bounded rectangle with observation marker static fallback hai."
+      },
+      "assumptions": [
+        {
+          "en": "The chosen distribution is an illustrative model for independent scalar observations.",
+          "hinglish": "Chosen distribution independent scalar observations ka illustrative model hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real ocean processes may be non-normal, correlated, censored or non-stationary.",
+          "hinglish": "Real ocean processes non-normal, correlated, censored ya non-stationary ho sakte hain."
+        }
+      ],
+      "sourceRequirement": "Use the stated mathematical model and the lesson references; this is an educational sandbox, not an operational calculator."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Sensor response equations describe lag or relaxation before a calibration decision is made.",
+      "hinglish": "Sensor response equations calibration decision se pehle lag ya relaxation describe karti hain."
+    },
+    {
+      "en": "Distribution choices help summarise repeated depth, temperature or navigation residuals without pretending they are error-free.",
+      "hinglish": "Distribution choices repeated depth, temperature ya navigation residuals ko summarise karti hain bina unhe error-free pretend kiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Small table of observations with units and quality flags.",
+      "hinglish": "Units aur quality flags wali observations ki small table."
+    },
+    {
+      "en": "Histogram or local notebook for mean, median and spread.",
+      "hinglish": "Mean, median aur spread ke liye histogram ya local notebook."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A normal distribution is the default truth for every sensor.",
+        "hinglish": "Normal distribution har sensor ki default truth hai."
+      },
+      "correction": {
+        "en": "It is a model choice that must be checked against data, design and physical context.",
+        "hinglish": "Yeh model choice hai jo data, design aur physical context ke against check honi chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The response equation is a simplified first-order model with a constant reference value.",
+      "hinglish": "Response equation constant reference value wala simplified first-order model hai."
+    },
+    {
+      "en": "The distribution lab uses scalar independent observations as an educational abstraction.",
+      "hinglish": "Distribution lab scalar independent observations ka educational abstraction use karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A probability model does not repair biased sampling, drift or an invalid instrument.",
+      "hinglish": "Probability model biased sampling, drift ya invalid instrument ko repair nahi karta."
+    },
+    {
+      "en": "Differential-equation solutions require conditions and parameter evidence not supplied by the formula alone.",
+      "hinglish": "Differential-equation solutions ko conditions aur parameter evidence chahiye, formula alone se nahi milte."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "If x=12, μ=10 and σ=2, what is z?",
+        "hinglish": "x=12, μ=10 aur σ=2 ho to z kya hai?"
+      },
+      "answer": 1,
+      "unit": "dimensionless",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "z=(12−10)/2=1.",
+        "hinglish": "z=(12−10)/2=1."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M06-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What does a density value for a continuous distribution represent?",
+        "hinglish": "Continuous distribution ki density value kya represent karti hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A guaranteed event",
+            "hinglish": "Guaranteed event"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A unit conversion",
+            "hinglish": "Unit conversion"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A density used with an interval",
+            "hinglish": "Interval ke saath use hone wali density"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "en": "It contributes to probability through integration over an interval; it is not the probability of an exact point.",
+        "hinglish": "Interval par integration ke through probability mein contribute karti hai; exact point ki probability nahi."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M06-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A current time series has a changing mean after a storm. Why might a single stationary distribution be misleading?",
+        "hinglish": "Storm ke baad current time series ka mean change hota hai. Single stationary distribution misleading kyun ho sakti hai?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "The process may be non-stationary; separate regimes, covariates, sampling conditions and uncertainty should be examined.",
+        "hinglish": "Process non-stationary ho sakta hai; separate regimes, covariates, sampling conditions aur uncertainty examine karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Differential equations state change rules plus conditions.",
+      "Descriptive statistics summarise samples; distributions are models.",
+      "Probability statements need events, sample spaces and assumptions."
+    ],
+    "hinglish": [
+      "Differential equations conditions ke saath change rules state karti hain.",
+      "Descriptive statistics samples ko summarise karti hain; distributions models hain.",
+      "Probability statements ko events, sample spaces aur assumptions chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M06-F01",
+      "front": {
+        "en": "What does an initial condition do?",
+        "hinglish": "Initial condition kya karta hai?"
+      },
+      "back": {
+        "en": "It selects a solution value at a starting point for a differential equation.",
+        "hinglish": "Differential equation ke starting point par solution value select karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M06-F02",
+      "front": {
+        "en": "What is a z-score?",
+        "hinglish": "z-score kya hai?"
+      },
+      "back": {
+        "en": "The model-standard-deviation distance from a mean.",
+        "hinglish": "Mean se model-standard-deviation distance."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M06-F03",
+      "front": {
+        "en": "Does density equal point probability?",
+        "hinglish": "Kya density point probability ke equal hoti hai?"
+      },
+      "back": {
+        "en": "No; for continuous models, integrate density over an interval.",
+        "hinglish": "Nahi; continuous models mein density ko interval par integrate karo."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-CALCULUS-2026",
+      "authority": "OpenStax",
+      "title": "Calculus, Volumes 1–3",
+      "urlOrDoi": "https://openstax.org/details/books/calculus-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-CALCULUS",
+        "D16-C-VECTOR-CALCULUS",
+        "D16-C-ODE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The three-volume sequence covers functions, derivatives, integration, differential equations, vectors, multivariable and vector calculus.",
+        "hinglish": "Teen-volume sequence functions, derivatives, integration, differential equations, vectors, multivariable aur vector calculus cover karti hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-STATS-2026",
+      "authority": "NIST/SEMATECH",
+      "title": "Engineering Statistics Handbook",
+      "urlOrDoi": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-STATS",
+        "D16-C-REGRESSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The handbook is a methods reference, not a substitute for a domain-specific statistical design or uncertainty review.",
+        "hinglish": "Yeh handbook methods reference hai; domain-specific statistical design ya uncertainty review ka substitute nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-UNCERTAINTY-1297-2026",
+      "authority": "NIST",
+      "title": "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+      "urlOrDoi": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-UNCERTAINTY",
+        "D16-C-PROPAGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST TN 1297 gives guidance for evaluating and reporting uncertainty; this lesson uses simplified teaching models.",
+        "hinglish": "NIST TN 1297 uncertainty evaluate aur report karne ki guidance deta hai; yahan simplified teaching models use kiye gaye hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D15-L2-M06-C01-L01",
+    "D16-L3-M09-C01-L01"
+  ]
+}

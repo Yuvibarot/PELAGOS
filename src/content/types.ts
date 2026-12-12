@@ -88,6 +88,46 @@ export interface AnimationRecord {
   limitations: LocalizedText[];
 }
 
+export type LaboratoryKind =
+  | 'vector-addition'
+  | 'coordinate-transform'
+  | 'trigonometry'
+  | 'differentiation'
+  | 'integration'
+  | 'probability-distribution'
+  | 'regression'
+  | 'measurement-uncertainty';
+
+export interface LaboratoryParameterOption {
+  value: string;
+  label: LocalizedText;
+}
+
+export interface LaboratoryParameter {
+  id: string;
+  label: LocalizedText;
+  type: 'number' | 'select';
+  min: number;
+  max: number;
+  step: number;
+  defaultValue: number | string;
+  unit: string;
+  options?: LaboratoryParameterOption[];
+}
+
+export interface LaboratoryRecord {
+  id: string;
+  kind: LaboratoryKind;
+  title: LocalizedText;
+  purpose: LocalizedText;
+  instructions: LocalizedText[];
+  parameters: LaboratoryParameter[];
+  staticFallback: LocalizedText;
+  assumptions: LocalizedText[];
+  limitations: LocalizedText[];
+  sourceRequirement: string;
+}
+
 export interface CareerRelevance {
   role: string;
   classification: 'Essential' | 'Recommended' | 'Optional' | 'Specialist-only';
@@ -162,6 +202,7 @@ export interface LessonRecord {
   examples: WorkedExample[];
   media: MediaRecord[];
   animations: AnimationRecord[];
+  laboratories?: LaboratoryRecord[];
   applications: LocalizedText[];
   equipment: LocalizedText[];
   misconceptions: Array<{ misconception: LocalizedText; correction: LocalizedText }>;

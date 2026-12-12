@@ -1,0 +1,871 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L1-M03-C01-L01",
+  "title": {
+    "en": "Vectors, Matrices and Coordinate Frames",
+    "hinglish": "Vectors, Matrices aur Coordinate Frames"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L1",
+  "moduleId": "D16-L1-M03",
+  "chapterId": "D16-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 45,
+  "prerequisites": [
+    {
+      "id": "D16-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Add vectors by components and interpret magnitude and direction.",
+      "hinglish": "Components se vectors add karke magnitude aur direction interpret karo."
+    },
+    {
+      "en": "Represent a small transformation or sensor relation with a matrix.",
+      "hinglish": "Small transformation ya sensor relation ko matrix se represent karo."
+    },
+    {
+      "en": "Keep coordinate frames and units explicit in marine navigation examples.",
+      "hinglish": "Marine navigation examples mein coordinate frames aur units explicit rakho."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A vector carries magnitude and direction; a scalar carries magnitude only. Marine measurements make this distinction unavoidable: current, vessel velocity, wind, beam direction and position differences all depend on a frame.",
+      "sections": [
+        {
+          "id": "D16-L1-M03-C01-S1",
+          "heading": "1. Vector addition and subtraction",
+          "paragraphs": [
+            "Place vectors head-to-tail or add their components. If east is +x and north is +y, then A=(3,1) and B=(1,2) give R=(4,3). The result is not 3+1+1+2; components have directional meaning.",
+            "Magnitude comes from the Pythagorean relationship and direction comes from an inverse tangent with a quadrant-aware convention. Negative components are not errors: they describe west or south relative to the chosen frame."
+          ]
+        },
+        {
+          "id": "D16-L1-M03-C01-S2",
+          "heading": "2. Matrices as organised transformations",
+          "paragraphs": [
+            "A matrix is a rectangular array that represents a linear operation when its dimensions and basis are defined. A 2×2 rotation matrix can transform coordinates; a sensor calibration matrix can map coupled raw channels to estimated quantities.",
+            "Matrix multiplication is order-sensitive. Rotate then translate is not generally the same as translate then rotate. This is why every marine data product should record its frame, convention and transformation order."
+          ]
+        },
+        {
+          "id": "D16-L1-M03-C01-S3",
+          "heading": "3. Frame discipline in a vessel example",
+          "paragraphs": [
+            "Suppose a vehicle reports velocity relative to water while navigation needs velocity over ground. Vector addition can combine vehicle-through-water velocity with current, but only after both are expressed in the same frame and epoch.",
+            "This is a mathematical foundation, not an operational navigation instruction. Real systems add geodetic datums, attitude, sensor latency, calibration, quality flags and integrity monitoring."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "A vector carries magnitude and direction; a scalar carries magnitude only. Marine measurements make this distinction unavoidable: current, vessel velocity, wind, beam direction and position differences all depend on a frame.",
+      "sections": [
+        {
+          "heading": "1. Vector addition and subtraction",
+          "paragraphs": [
+            "Vectors ko head-to-tail place karo ya components add karo. Agar east +x aur north +y hain, A=(3,1) aur B=(1,2) se R=(4,3) milta hai. Result 3+1+1+2 nahi hai; components directional meaning rakhte hain.",
+            "Magnitude Pythagorean relationship se aur direction quadrant-aware inverse tangent convention se aati hai. Negative components errors nahi hain: chosen frame ke relative west ya south describe karte hain."
+          ],
+          "id": "D16-L1-M03-C01-S1"
+        },
+        {
+          "heading": "2. Matrices as organised transformations",
+          "paragraphs": [
+            "Matrix ek rectangular array hai jo dimensions aur basis defined hone par linear operation represent karta hai. 2×2 rotation matrix coordinates transform kar sakti hai; sensor calibration matrix coupled raw channels ko estimated quantities mein map kar sakti hai.",
+            "Matrix multiplication order-sensitive hai. Rotate then translate, generally translate then rotate ke same nahi hota. Isi liye marine data product mein frame, convention aur transformation order record karo."
+          ],
+          "id": "D16-L1-M03-C01-S2"
+        },
+        {
+          "heading": "3. Frame discipline in a vessel example",
+          "paragraphs": [
+            "Vehicle water ke relative velocity report kare, jab navigation ko ground-over velocity chahiye. Vector addition vehicle-through-water velocity aur current ko combine kar sakta hai, lekin pehle dono ko same frame aur epoch mein express karna hoga.",
+            "Yeh mathematical foundation hai, operational navigation instruction nahi. Real systems geodetic datums, attitude, sensor latency, calibration, quality flags aur integrity monitoring add karte hain."
+          ],
+          "id": "D16-L1-M03-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Vector",
+      "definition": {
+        "en": "A quantity represented by components that depend on a chosen basis and frame.",
+        "hinglish": "Chosen basis aur frame par dependent components se represented quantity."
+      }
+    },
+    {
+      "term": "Basis",
+      "definition": {
+        "en": "A set of independent directions used to express components.",
+        "hinglish": "Components express karne ke liye independent directions ka set."
+      }
+    },
+    {
+      "term": "Transformation matrix",
+      "definition": {
+        "en": "A matrix that maps coordinates or components from one stated representation to another.",
+        "hinglish": "Ek stated representation ke coordinates/components ko doosri representation mein map karne wali matrix."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M03-EQ01",
+      "latex": "\\mathbf{R}=\\mathbf{A}+\\mathbf{B}=(A_x+B_x, A_y+B_y)",
+      "caption": {
+        "en": "Component-wise vector addition in a shared Cartesian frame.",
+        "hinglish": "Shared Cartesian frame mein component-wise vector addition."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": {
+            "en": "resultant vector",
+            "hinglish": "resultant vector"
+          },
+          "unit": "vector unit",
+          "meaning": {
+            "en": "combined vector",
+            "hinglish": "combined vector"
+          }
+        },
+        {
+          "symbol": "A,B",
+          "name": {
+            "en": "input vectors",
+            "hinglish": "input vectors"
+          },
+          "unit": "vector unit",
+          "meaning": {
+            "en": "vectors being combined",
+            "hinglish": "combine kiye ja rahe vectors"
+          }
+        },
+        {
+          "symbol": "x,y",
+          "name": {
+            "en": "frame components",
+            "hinglish": "frame components"
+          },
+          "unit": "same vector unit",
+          "meaning": {
+            "en": "declared horizontal and vertical directions",
+            "hinglish": "declared horizontal aur vertical directions"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M03-EQ02",
+      "latex": "\\mathbf{R}(\\theta)=\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{bmatrix}\\mathbf{r}",
+      "caption": {
+        "en": "Two-dimensional counter-clockwise coordinate rotation.",
+        "hinglish": "Two-dimensional counter-clockwise coordinate rotation."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": {
+            "en": "original coordinate vector",
+            "hinglish": "original coordinate vector"
+          },
+          "unit": "coordinate unit",
+          "meaning": {
+            "en": "point before rotation",
+            "hinglish": "rotation se pehle point"
+          }
+        },
+        {
+          "symbol": "R(θ)",
+          "name": {
+            "en": "rotation matrix",
+            "hinglish": "rotation matrix"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "frame-preserving planar rotation",
+            "hinglish": "frame-preserving planar rotation"
+          }
+        },
+        {
+          "symbol": "θ",
+          "name": {
+            "en": "rotation angle",
+            "hinglish": "rotation angle"
+          },
+          "unit": "rad",
+          "meaning": {
+            "en": "declared counter-clockwise angle",
+            "hinglish": "declared counter-clockwise angle"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M03-X01",
+      "title": {
+        "en": "Adding vehicle and current components",
+        "hinglish": "Vehicle aur current components add karna"
+      },
+      "knownValues": [
+        {
+          "en": "A = (3, 1) m/s; B = (1, 2) m/s in the same frame.",
+          "hinglish": "A = (3, 1) m/s; B = (1, 2) m/s same frame mein."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Add east components: Rx = 3 + 1 = 4 m/s.",
+          "hinglish": "East components add karo: Rx = 3 + 1 = 4 m/s."
+        },
+        {
+          "en": "Add north components: Ry = 1 + 2 = 3 m/s.",
+          "hinglish": "North components add karo: Ry = 1 + 2 = 3 m/s."
+        },
+        {
+          "en": "Magnitude = √(4² + 3²) = 5 m/s.",
+          "hinglish": "Magnitude = √(4² + 3²) = 5 m/s."
+        }
+      ],
+      "result": {
+        "en": "R = (4, 3) m/s; |R| = 5 m/s",
+        "hinglish": "R = (4, 3) m/s; |R| = 5 m/s"
+      },
+      "interpretation": {
+        "en": "The result is meaningful only if both inputs use the same orientation and time.",
+        "hinglish": "Result tabhi meaningful hai jab dono inputs same orientation aur time use karein."
+      },
+      "significantFigures": {
+        "en": "The 3-4-5 result is exact for these stated values; real observations add uncertainty.",
+        "hinglish": "Stated values ke liye 3-4-5 result exact hai; real observations mein uncertainty add hoti hai."
+      }
+    },
+    {
+      "id": "D16-M03-X02",
+      "title": {
+        "en": "Rotating a coordinate",
+        "hinglish": "Coordinate rotate karna"
+      },
+      "knownValues": [
+        {
+          "en": "r = (4, 2); θ = 30° counter-clockwise.",
+          "hinglish": "r = (4, 2); θ = 30° counter-clockwise."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use cos30° ≈ 0.866 and sin30° = 0.5.",
+          "hinglish": "cos30° ≈ 0.866 aur sin30° = 0.5 use karo."
+        },
+        {
+          "en": "x′ = 4(0.866) − 2(0.5) = 2.464.",
+          "hinglish": "x′ = 4(0.866) − 2(0.5) = 2.464."
+        },
+        {
+          "en": "y′ = 4(0.5) + 2(0.866) = 3.732.",
+          "hinglish": "y′ = 4(0.5) + 2(0.866) = 3.732."
+        }
+      ],
+      "result": {
+        "en": "r′ ≈ (2.46, 3.73)",
+        "hinglish": "r′ ≈ (2.46, 3.73)"
+      },
+      "interpretation": {
+        "en": "A pure rotation preserves Euclidean length in the ideal mathematical model.",
+        "hinglish": "Ideal mathematical model mein pure rotation Euclidean length preserve karta hai."
+      },
+      "significantFigures": {
+        "en": "Keep enough guard digits during multiplication, then report to the input precision.",
+        "hinglish": "Multiplication ke dauran guard digits rakho, phir input precision par report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Vectors, Matrices and Coordinate Frames: variables before conclusions",
+        "hinglish": "Vectors, Matrices aur Coordinate Frames: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L1-M03-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Vectors, Matrices and Coordinate Frames visual model",
+        "hinglish": "Vectors, Matrices aur Coordinate Frames visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D16-M03-VECTORS",
+      "kind": "vector-addition",
+      "title": {
+        "en": "Vector addition and resultant lab",
+        "hinglish": "Vector addition aur resultant lab"
+      },
+      "purpose": {
+        "en": "Add two horizontal-plane vectors and inspect how components determine magnitude.",
+        "hinglish": "Do horizontal-plane vectors add karke dekho ki components magnitude kaise determine karte hain."
+      },
+      "instructions": [
+        {
+          "en": "Adjust A and B component values, including negative directions.",
+          "hinglish": "A aur B components adjust karo, negative directions bhi try karo."
+        },
+        {
+          "en": "Read the resultant components and magnitude before interpreting a course.",
+          "hinglish": "Course interpret karne se pehle resultant components aur magnitude padho."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "ax",
+          "label": {
+            "en": "A east component",
+            "hinglish": "A east component"
+          },
+          "type": "number",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "defaultValue": 3,
+          "unit": "unit"
+        },
+        {
+          "id": "ay",
+          "label": {
+            "en": "A north component",
+            "hinglish": "A north component"
+          },
+          "type": "number",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "defaultValue": 1,
+          "unit": "unit"
+        },
+        {
+          "id": "bx",
+          "label": {
+            "en": "B east component",
+            "hinglish": "B east component"
+          },
+          "type": "number",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "defaultValue": 1,
+          "unit": "unit"
+        },
+        {
+          "id": "by",
+          "label": {
+            "en": "B north component",
+            "hinglish": "B north component"
+          },
+          "type": "number",
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "defaultValue": 2,
+          "unit": "unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "Two arrows and their resultant from a common origin are the static fallback.",
+        "hinglish": "Ek common origin se do arrows aur resultant static fallback hain."
+      },
+      "assumptions": [
+        {
+          "en": "Vectors share one Cartesian frame and have compatible units.",
+          "hinglish": "Vectors ek hi Cartesian frame aur compatible units share karte hain."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No current, spherical geometry or sensor bias is included.",
+          "hinglish": "Current, spherical geometry ya sensor bias include nahi hai."
+        }
+      ],
+      "sourceRequirement": "Use the stated mathematical model and the lesson references; this is an educational sandbox, not an operational calculator."
+    },
+    {
+      "id": "LAB-D16-M03-COORDINATES",
+      "kind": "coordinate-transform",
+      "title": {
+        "en": "Coordinate transformation lab",
+        "hinglish": "Coordinate transformation lab"
+      },
+      "purpose": {
+        "en": "Rotate a point and keep the frame convention visible while inspecting its new components.",
+        "hinglish": "Point rotate karke frame convention visible rakho aur naye components inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Change x, y and the counter-clockwise angle.",
+          "hinglish": "x, y aur counter-clockwise angle change karo."
+        },
+        {
+          "en": "Compare the original and rotated coordinates; check that ideal rotation preserves length.",
+          "hinglish": "Original aur rotated coordinates compare karo; check karo ki ideal rotation length preserve karta hai."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "x",
+          "label": {
+            "en": "Original x",
+            "hinglish": "Original x"
+          },
+          "type": "number",
+          "min": -6,
+          "max": 6,
+          "step": 0.1,
+          "defaultValue": 4,
+          "unit": "coordinate unit"
+        },
+        {
+          "id": "y",
+          "label": {
+            "en": "Original y",
+            "hinglish": "Original y"
+          },
+          "type": "number",
+          "min": -6,
+          "max": 6,
+          "step": 0.1,
+          "defaultValue": 2,
+          "unit": "coordinate unit"
+        },
+        {
+          "id": "angle",
+          "label": {
+            "en": "Counter-clockwise angle",
+            "hinglish": "Counter-clockwise angle"
+          },
+          "type": "number",
+          "min": -180,
+          "max": 180,
+          "step": 1,
+          "defaultValue": 30,
+          "unit": "degree"
+        }
+      ],
+      "staticFallback": {
+        "en": "Two labelled axes with original and rotated points are the static fallback.",
+        "hinglish": "Original aur rotated points wale labelled axes static fallback hain."
+      },
+      "assumptions": [
+        {
+          "en": "The point is rotated in a fixed Cartesian frame about the origin.",
+          "hinglish": "Point fixed Cartesian frame mein origin ke around rotate hota hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Earth curvature, datum changes, attitude and sensor calibration are not included.",
+          "hinglish": "Earth curvature, datum changes, attitude aur sensor calibration include nahi hain."
+        }
+      ],
+      "sourceRequirement": "Use the stated mathematical model and the lesson references; this is an educational sandbox, not an operational calculator."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Navigation and robotics combine velocity, current and displacement vectors in declared frames.",
+      "hinglish": "Navigation aur robotics declared frames mein velocity, current aur displacement vectors combine karte hain."
+    },
+    {
+      "en": "A swath or beam geometry calculation uses matrices to move coordinates between sensor and vessel frames.",
+      "hinglish": "Swath ya beam geometry calculation matrices se sensor aur vessel frames ke beech coordinates move karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Compass or frame diagram with east/north axes.",
+      "hinglish": "East/north axes wala compass ya frame diagram."
+    },
+    {
+      "en": "Local worksheet for component tables and matrix multiplication.",
+      "hinglish": "Component tables aur matrix multiplication ke liye local worksheet."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A vector is just a longer number.",
+        "hinglish": "Vector bas ek lamba number hai."
+      },
+      "correction": {
+        "en": "A vector has components, units and a frame; changing the frame changes the component values.",
+        "hinglish": "Vector ke components, units aur frame hote hain; frame change karne se component values change hoti hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "All vectors in the worked examples are expressed in a common flat Cartesian frame.",
+      "hinglish": "Worked examples ke sab vectors common flat Cartesian frame mein expressed hain."
+    },
+    {
+      "en": "Matrix entries are exact for the educational example and not calibration coefficients.",
+      "hinglish": "Educational example mein matrix entries exact hain, calibration coefficients nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No geodetic curvature, attitude, time offset or current uncertainty is included.",
+      "hinglish": "Geodetic curvature, attitude, time offset ya current uncertainty include nahi hai."
+    },
+    {
+      "en": "A mathematical transformation does not validate a sensor’s calibration or physical alignment.",
+      "hinglish": "Mathematical transformation sensor calibration ya physical alignment validate nahi karta."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "If A=(2,−1) and B=(−1,3), what is the east component of A+B?",
+        "hinglish": "A=(2,−1) aur B=(−1,3) ho, to A+B ka east component kya hai?"
+      },
+      "answer": 1,
+      "unit": "unit",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "Rx = 2 + (−1) = 1.",
+        "hinglish": "Rx = 2 + (−1) = 1."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M03-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Why must two vectors use the same frame before addition?",
+        "hinglish": "Addition se pehle do vectors ka same frame mein hona kyun zaroori hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To make the numbers longer",
+            "hinglish": "Numbers ko lamba banane ke liye"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Because matrices cannot be used",
+            "hinglish": "Kyunki matrices use nahi ho sakti"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "So corresponding components refer to the same directions",
+            "hinglish": "Taaki corresponding components same directions refer karein"
+          }
+        }
+      ],
+      "answer": "c",
+      "explanation": {
+        "en": "Components have directional meaning only relative to a declared basis and orientation.",
+        "hinglish": "Components ka directional meaning declared basis aur orientation ke relative hota hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M03-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A current vector is recorded in a local sensor frame while a vessel velocity is in east/north. What must happen before addition?",
+        "hinglish": "Current local sensor frame mein hai aur vessel velocity east/north mein. Addition se pehle kya karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Use a documented transformation, verify attitude/time alignment and carry units and quality flags into the combined result.",
+        "hinglish": "Documented transformation use karo, attitude/time alignment verify karo aur units/quality flags combined result mein carry karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Vectors combine by corresponding components in a shared frame.",
+      "Matrices encode ordered transformations; multiplication order matters.",
+      "A result needs frame, units, time and calibration context."
+    ],
+    "hinglish": [
+      "Shared frame mein vectors corresponding components se combine hote hain.",
+      "Matrices ordered transformations encode karti hain; matrix multiplication order matter karta hai.",
+      "Result ko frame, units, time aur calibration context chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M03-F01",
+      "front": {
+        "en": "What does a negative vector component mean?",
+        "hinglish": "Negative vector component ka kya meaning hai?"
+      },
+      "back": {
+        "en": "The vector points opposite the positive direction of that frame axis.",
+        "hinglish": "Vector frame axis ki positive direction ke opposite point karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M03-F02",
+      "front": {
+        "en": "Why is matrix multiplication order important?",
+        "hinglish": "Matrix multiplication order important kyun hai?"
+      },
+      "back": {
+        "en": "Composed transformations are generally not commutative.",
+        "hinglish": "Composed transformations generally commutative nahi hoti."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M03-F03",
+      "front": {
+        "en": "What is a basis?",
+        "hinglish": "Basis kya hai?"
+      },
+      "back": {
+        "en": "Independent directions used to express components.",
+        "hinglish": "Components express karne ke liye independent directions."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-COLLEGE-ALGEBRA-2026",
+      "authority": "OpenStax",
+      "title": "College Algebra 2e",
+      "urlOrDoi": "https://openstax.org/details/books/college-algebra-2e",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-FUNCTIONS",
+        "D16-C-LOGS",
+        "D16-C-TRIG"
+      ],
+      "scopeAndLimitations": {
+        "en": "An open textbook for algebra, functions, logarithms, analytic geometry, probability and trigonometry; examples are adapted rather than copied.",
+        "hinglish": "Algebra, functions, logarithms, analytic geometry, probability aur trigonometry ka open text; examples adapted hain, copied nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OPENSTAX-CALCULUS-2026",
+      "authority": "OpenStax",
+      "title": "Calculus, Volumes 1–3",
+      "urlOrDoi": "https://openstax.org/details/books/calculus-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-CALCULUS",
+        "D16-C-VECTOR-CALCULUS",
+        "D16-C-ODE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The three-volume sequence covers functions, derivatives, integration, differential equations, vectors, multivariable and vector calculus.",
+        "hinglish": "Teen-volume sequence functions, derivatives, integration, differential equations, vectors, multivariable aur vector calculus cover karti hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-BATHYMETRY-MATH-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Collecting and Visualizing Deep-Sea Data",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/static/explainers/data.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-SONAR"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains the measurement chain from echo travel time to bathymetric depth; it does not validate every simplified numerical example here.",
+        "hinglish": "NOAA echo travel time se bathymetric depth tak measurement chain explain karta hai; yeh har simplified example ko validate nahi karta."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D07-L1-M02-C01-L01",
+    "D16-L2-M05-C01-L01"
+  ]
+}

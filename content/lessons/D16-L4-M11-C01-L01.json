@@ -1,0 +1,752 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L4-M11-C01-L01",
+  "title": {
+    "en": "Reading Technical Derivations and Preparing for Research",
+    "hinglish": "Technical Derivations Padhna aur Research ke liye Prepare hona"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L4",
+  "moduleId": "D16-L4-M11",
+  "chapterId": "D16-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 90,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Read a multi-step derivation by tracking definitions, units, substitutions and boundary conditions.",
+      "hinglish": "Definitions, units, substitutions aur boundary conditions track karke multi-step derivation padho."
+    },
+    {
+      "en": "Audit a mathematical argument for hidden assumptions, missing terms and invalid domain changes.",
+      "hinglish": "Mathematical argument ko hidden assumptions, missing terms aur invalid domain changes ke liye audit karo."
+    },
+    {
+      "en": "Create a master’s-preparation study plan that moves from prerequisite repair to literature-level questions.",
+      "hinglish": "Prerequisite repair se literature-level questions tak master’s-preparation study plan banao."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A derivation is a chain of claims. Advanced learners do not need to memorise every chain, but they must know what each line assumes, what its units are, where a boundary enters and how a result could fail.",
+      "sections": [
+        {
+          "id": "D16-L4-M11-C01-S1",
+          "heading": "1. Read symbols as definitions first",
+          "paragraphs": [
+            "Before manipulating an equation, make a symbol table: quantity, unit, frame, domain and source. Distinguish a constant, parameter, measured input, state variable and fitted coefficient.",
+            "Then check the opening and closing dimensions of each line. A derivation can be algebraically elegant and still apply to a different measurand than the reader assumes."
+          ]
+        },
+        {
+          "id": "D16-L4-M11-C01-S2",
+          "heading": "2. Follow substitutions and boundaries",
+          "paragraphs": [
+            "When a derivative, integral or matrix substitution appears, write the replaced expression and the condition that allows it. Integration constants, boundary terms, sign conventions and coordinate orientations are common places for silent errors.",
+            "A limiting case is a powerful audit: set a parameter to zero, make two inputs equal, or inspect a very large or small scale. The result should behave in a way consistent with the model’s stated scope."
+          ]
+        },
+        {
+          "id": "D16-L4-M11-C01-S3",
+          "heading": "3. From coursework to a master’s question",
+          "paragraphs": [
+            "A master’s preparation plan is not a claim of admission or credential. It is a sequence: repair arithmetic and algebra, practise calculus and linear algebra, read statistics and numerical methods, reproduce a small result, then read a paper with a source-and-assumption ledger.",
+            "Write questions that can be answered: Which terms dominate sensitivity? What data would distinguish two models? Does the residual pattern suggest a missing mechanism? Which uncertainty is Type A, Type B or not yet characterised?"
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "A derivation is a chain of claims. Advanced learners do not need to memorise every chain, but they must know what each line assumes, what its units are, where a boundary enters and how a result could fail.",
+      "sections": [
+        {
+          "heading": "1. Read symbols as definitions first",
+          "paragraphs": [
+            "Equation manipulate karne se pehle symbol table banao: quantity, unit, frame, domain aur source. Constant, parameter, measured input, state variable aur fitted coefficient distinguish karo.",
+            "Phir har line ki opening aur closing dimensions check karo. Derivation algebraically elegant ho sakti hai, phir bhi reader ke assumed measurand se different apply ho sakti hai."
+          ],
+          "id": "D16-L4-M11-C01-S1"
+        },
+        {
+          "heading": "2. Follow substitutions and boundaries",
+          "paragraphs": [
+            "Derivative, integral ya matrix substitution aaye to replaced expression aur usse allow karne wali condition likho. Integration constants, boundary terms, sign conventions aur coordinate orientations silent errors ke common places hain.",
+            "Limiting case powerful audit hai: parameter zero set karo, do inputs equal karo, ya very large/small scale inspect karo. Result model ke stated scope ke consistent behave karna chahiye."
+          ],
+          "id": "D16-L4-M11-C01-S2"
+        },
+        {
+          "heading": "3. From coursework to a master’s question",
+          "paragraphs": [
+            "Master’s preparation plan admission ya credential ka claim nahi hai. Sequence banao: arithmetic/algebra repair, calculus/linear algebra practise, statistics/numerical methods read, small result reproduce, phir source-and-assumption ledger ke saath paper read.",
+            "Answerable questions likho: Kaunse terms sensitivity dominate karte hain? Kaunsa data do models distinguish karega? Residual pattern missing mechanism suggest karta hai? Kaunsi uncertainty Type A, Type B ya abhi uncharacterised hai?"
+          ],
+          "id": "D16-L4-M11-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Derivation",
+      "definition": {
+        "en": "A sequence of justified mathematical transformations from assumptions to a result.",
+        "hinglish": "Assumptions se result tak justified mathematical transformations ki sequence."
+      }
+    },
+    {
+      "term": "Boundary condition",
+      "definition": {
+        "en": "A value or relation imposed at a spatial or temporal boundary.",
+        "hinglish": "Spatial ya temporal boundary par imposed value ya relation."
+      }
+    },
+    {
+      "term": "Limiting case",
+      "definition": {
+        "en": "A simplified parameter limit used to test qualitative consistency.",
+        "hinglish": "Qualitative consistency test karne ke liye simplified parameter limit."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M11-EQ01",
+      "latex": "\\text{result} = \\text{definitions} + \\text{assumptions} + \\text{transformations} + \\text{validation}",
+      "caption": {
+        "en": "A review checklist written as a structured argument, not a physical law.",
+        "hinglish": "Structured argument ke form mein review checklist, physical law nahi."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "definitions",
+          "name": {
+            "en": "symbol and scope definitions",
+            "hinglish": "symbol aur scope definitions"
+          },
+          "unit": "not a unit",
+          "meaning": {
+            "en": "what every symbol means",
+            "hinglish": "har symbol ka meaning"
+          }
+        },
+        {
+          "symbol": "assumptions",
+          "name": {
+            "en": "assumptions",
+            "hinglish": "assumptions"
+          },
+          "unit": "not a unit",
+          "meaning": {
+            "en": "conditions that limit use",
+            "hinglish": "use ko limit karne wali conditions"
+          }
+        },
+        {
+          "symbol": "transformations",
+          "name": {
+            "en": "mathematical steps",
+            "hinglish": "mathematical steps"
+          },
+          "unit": "not a unit",
+          "meaning": {
+            "en": "substitutions and operations",
+            "hinglish": "substitutions aur operations"
+          }
+        },
+        {
+          "symbol": "validation",
+          "name": {
+            "en": "evidence checks",
+            "hinglish": "evidence checks"
+          },
+          "unit": "not a unit",
+          "meaning": {
+            "en": "tests against data and limits",
+            "hinglish": "data aur limits ke against tests"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M11-EQ02",
+      "latex": "\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}=f\\prime(x)",
+      "caption": {
+        "en": "Limit definition of a derivative as a derivation checkpoint.",
+        "hinglish": "Derivative ki limit definition as derivation checkpoint."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "h",
+          "name": {
+            "en": "increment",
+            "hinglish": "increment"
+          },
+          "unit": "x-unit",
+          "meaning": {
+            "en": "small change in input",
+            "hinglish": "input ka small change"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "function",
+            "hinglish": "function"
+          },
+          "unit": "output-unit",
+          "meaning": {
+            "en": "defined relationship",
+            "hinglish": "defined relationship"
+          }
+        },
+        {
+          "symbol": "f′",
+          "name": {
+            "en": "derivative",
+            "hinglish": "derivative"
+          },
+          "unit": "output/input",
+          "meaning": {
+            "en": "local rate",
+            "hinglish": "local rate"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M11-X01",
+      "title": {
+        "en": "Audit a derivative from first principles",
+        "hinglish": "First principles se derivative audit"
+      },
+      "knownValues": [
+        {
+          "en": "f(x)=x².",
+          "hinglish": "f(x)=x²."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Form difference quotient: ((x+h)²−x²)/h.",
+          "hinglish": "Difference quotient banao: ((x+h)²−x²)/h."
+        },
+        {
+          "en": "Expand: (x²+2xh+h²−x²)/h = 2x+h.",
+          "hinglish": "Expand karo: (x²+2xh+h²−x²)/h = 2x+h."
+        },
+        {
+          "en": "Take h→0: f′(x)=2x.",
+          "hinglish": "h→0 lo: f′(x)=2x."
+        }
+      ],
+      "result": {
+        "en": "f′(x)=2x",
+        "hinglish": "f′(x)=2x"
+      },
+      "interpretation": {
+        "en": "Each cancellation and limit step has a condition: h is non-zero before division and tends to zero afterward.",
+        "hinglish": "Har cancellation aur limit step ki condition hai: division se pehle h non-zero aur baad mein zero ki taraf tend karta hai."
+      },
+      "significantFigures": {
+        "en": "The derivation is exact for real x under the stated function.",
+        "hinglish": "Stated function ke under real x ke liye derivation exact hai."
+      }
+    },
+    {
+      "id": "D16-M11-X02",
+      "title": {
+        "en": "A four-question derivation audit",
+        "hinglish": "Four-question derivation audit"
+      },
+      "knownValues": [
+        {
+          "en": "A paper states a bathymetric equation but omits frame and datum.",
+          "hinglish": "Paper bathymetric equation state karta hai lekin frame aur datum omit karta hai."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Ask what the symbols measure and in which units.",
+          "hinglish": "Poochho symbols kya measure karte hain aur units kya hain."
+        },
+        {
+          "en": "Ask which assumptions make the equation applicable.",
+          "hinglish": "Poochho kaunse assumptions equation ko applicable banate hain."
+        },
+        {
+          "en": "Ask what data or limiting case could falsify it.",
+          "hinglish": "Poochho kaunsa data ya limiting case ise falsify kar sakta hai."
+        },
+        {
+          "en": "Record the missing metadata rather than silently filling it.",
+          "hinglish": "Missing metadata silently fill na karke record karo."
+        }
+      ],
+      "result": {
+        "en": "A derivation is not review-complete until scope and evidence are visible.",
+        "hinglish": "Scope aur evidence visible hone tak derivation review-complete nahi hai."
+      },
+      "interpretation": {
+        "en": "This is a review method, not an automated proof of a paper’s correctness.",
+        "hinglish": "Yeh review method hai, paper correctness ka automated proof nahi."
+      },
+      "significantFigures": {
+        "en": "State precision and scope from the example inputs and model.",
+        "hinglish": "Example inputs aur model se precision aur scope state karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Reading Technical Derivations and Preparing for Research: variables before conclusions",
+        "hinglish": "Technical Derivations Padhna aur Research ke liye Prepare hona: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L4-M11-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Reading Technical Derivations and Preparing for Research visual model",
+        "hinglish": "Technical Derivations Padhna aur Research ke liye Prepare hona visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A derivation ledger prevents a sonar, bathymetry or navigation formula from being detached from frame, datum and source.",
+      "hinglish": "Derivation ledger sonar, bathymetry ya navigation formula ko frame, datum aur source se detached hone se rokta hai."
+    },
+    {
+      "en": "A research notebook can connect an equation, a numerical experiment, a residual plot and a source passage.",
+      "hinglish": "Research notebook equation, numerical experiment, residual plot aur source passage ko connect kar sakta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Paper or digital derivation ledger with equation IDs and source links.",
+      "hinglish": "Equation IDs aur source links wala paper ya digital derivation ledger."
+    },
+    {
+      "en": "Small reproducible numerical experiment with saved inputs and outputs.",
+      "hinglish": "Saved inputs aur outputs wala small reproducible numerical experiment."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Master’s preparation means skipping school-level repair.",
+        "hinglish": "Master’s preparation ka matlab school-level repair skip karna hai."
+      },
+      "correction": {
+        "en": "Prerequisite repair is part of advanced work because it protects later notation and reasoning.",
+        "hinglish": "Prerequisite repair advanced work ka part hai kyunki later notation aur reasoning protect karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The review checklist is a learning scaffold and not a formal peer-review decision.",
+      "hinglish": "Review checklist learning scaffold hai, formal peer-review decision nahi."
+    },
+    {
+      "en": "The derivative audit uses a real-valued function with the usual limit conditions.",
+      "hinglish": "Derivative audit real-valued function aur usual limit conditions use karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson can guarantee admission, research competence or a qualification.",
+      "hinglish": "Koi lesson admission, research competence ya qualification guarantee nahi kar sakta."
+    },
+    {
+      "en": "Paper-specific review needs the complete paper, data, code and domain expertise.",
+      "hinglish": "Paper-specific review ko complete paper, data, code aur domain expertise chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M11-Q01",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What should be written before manipulating a symbol-heavy derivation?",
+        "hinglish": "Symbol-heavy derivation manipulate karne se pehle kya likhna chahiye?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A symbol and scope table",
+            "hinglish": "Symbol aur scope table"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Only the final number",
+            "hinglish": "Sirf final number"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A decorative plot",
+            "hinglish": "Decorative plot"
+          }
+        }
+      ],
+      "answer": "a",
+      "explanation": {
+        "en": "A symbol table with quantities, units, frame, domain and source.",
+        "hinglish": "Quantities, units, frame, domain aur source wala symbol table."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M11-Q02",
+      "type": "numeric",
+      "prompt": {
+        "en": "For f(x)=x², what is the derivative at x=3?",
+        "hinglish": "f(x)=x² ke liye x=3 par derivative kya hai?"
+      },
+      "answer": 6,
+      "unit": "output/input",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "The derivative is 2x, so f′(3)=6.",
+        "hinglish": "Derivative 2x hai, isliye f′(3)=6."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M11-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A published formula fits one dataset but omits assumptions and frame metadata. What can you claim?",
+        "hinglish": "Published formula ek dataset fit karta hai lekin assumptions aur frame metadata omit karta hai. Kya claim kar sakte ho?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "You can report the observed fit cautiously, identify missing scope/evidence and avoid treating it as universally valid.",
+        "hinglish": "Observed fit ko cautiously report kar sakte ho, missing scope/evidence identify karo aur universal validity claim mat karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Read derivations as chains of definitions, assumptions and transformations.",
+      "Use units, limits and boundary conditions as audit tools.",
+      "Advanced preparation includes prerequisite repair, reproducibility and evidence discipline."
+    ],
+    "hinglish": [
+      "Derivations ko definitions, assumptions aur transformations ki chain ki tarah padho.",
+      "Units, limits aur boundary conditions ko audit tools ki tarah use karo.",
+      "Advanced preparation mein prerequisite repair, reproducibility aur evidence discipline include hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M11-F01",
+      "front": {
+        "en": "What is a derivation ledger?",
+        "hinglish": "Derivation ledger kya hai?"
+      },
+      "back": {
+        "en": "A record of symbols, units, assumptions, steps, sources and validation checks.",
+        "hinglish": "Symbols, units, assumptions, steps, sources aur validation checks ka record."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M11-F02",
+      "front": {
+        "en": "Why test a limiting case?",
+        "hinglish": "Limiting case test kyun karte hain?"
+      },
+      "back": {
+        "en": "To check whether qualitative behaviour remains consistent with the stated model.",
+        "hinglish": "Stated model ke saath qualitative behaviour consistent hai ya nahi check karne ke liye."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M11-F03",
+      "front": {
+        "en": "Does a fit prove a model?",
+        "hinglish": "Kya fit model prove karta hai?"
+      },
+      "back": {
+        "en": "No; fit is evidence within a dataset and must be combined with assumptions and validation.",
+        "hinglish": "Nahi; fit dataset ke andar evidence hai, assumptions aur validation bhi chahiye."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-CALCULUS-2026",
+      "authority": "OpenStax",
+      "title": "Calculus, Volumes 1–3",
+      "urlOrDoi": "https://openstax.org/details/books/calculus-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-CALCULUS",
+        "D16-C-VECTOR-CALCULUS",
+        "D16-C-ODE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The three-volume sequence covers functions, derivatives, integration, differential equations, vectors, multivariable and vector calculus.",
+        "hinglish": "Teen-volume sequence functions, derivatives, integration, differential equations, vectors, multivariable aur vector calculus cover karti hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-UNCERTAINTY-1297-2026",
+      "authority": "NIST",
+      "title": "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+      "urlOrDoi": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-UNCERTAINTY",
+        "D16-C-PROPAGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST TN 1297 gives guidance for evaluating and reporting uncertainty; this lesson uses simplified teaching models.",
+        "hinglish": "NIST TN 1297 uncertainty evaluate aur report karne ki guidance deta hai; yahan simplified teaching models use kiye gaye hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-STATS-2026",
+      "authority": "NIST/SEMATECH",
+      "title": "Engineering Statistics Handbook",
+      "urlOrDoi": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-STATS",
+        "D16-C-REGRESSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The handbook is a methods reference, not a substitute for a domain-specific statistical design or uncertainty review.",
+        "hinglish": "Yeh handbook methods reference hai; domain-specific statistical design ya uncertainty review ka substitute nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOMP-2026",
+      "authority": "NOAA Integrated Ocean and Coastal Mapping",
+      "title": "Standard Ocean Mapping Protocol: Bathymetry",
+      "urlOrDoi": "https://iocm.noaa.gov/standards/SOMPFinal2024.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-UNCERTAINTY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The protocol gives mapping and uncertainty context for bathymetry; learners must not treat this mathematics course as survey certification.",
+        "hinglish": "Protocol bathymetry mapping aur uncertainty context deta hai; is math course ko survey certification na samjhein."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D20-L4-M11-C01-L01",
+    "D16-L1-M01-C01-L01"
+  ]
+}

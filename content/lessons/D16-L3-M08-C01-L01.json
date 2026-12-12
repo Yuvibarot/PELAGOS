@@ -1,0 +1,759 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L3-M08-C01-L01",
+  "title": {
+    "en": "Vector Calculus, PDE Intuition and Fourier Analysis",
+    "hinglish": "Vector Calculus, PDE Intuition aur Fourier Analysis"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L3",
+  "moduleId": "D16-L3-M08",
+  "chapterId": "D16-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 80,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Interpret divergence, gradient and flux in a stated coordinate setting.",
+      "hinglish": "Stated coordinate setting mein divergence, gradient aur flux interpret karo."
+    },
+    {
+      "en": "Explain how a partial differential equation links spatial and temporal change.",
+      "hinglish": "Explain karo ki partial differential equation spatial aur temporal change ko kaise link karti hai."
+    },
+    {
+      "en": "Use Fourier-series intuition to separate scales or frequencies in an ocean signal.",
+      "hinglish": "Fourier-series intuition se ocean signal ke scales ya frequencies separate karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Master’s preparation requires reading equations that describe fields, not only individual trajectories. Vector calculus, partial differential equations and Fourier analysis provide a vocabulary for spatial structure, conservation and signals.",
+      "sections": [
+        {
+          "id": "D16-L3-M08-C01-S1",
+          "heading": "1. Divergence, flux and circulation",
+          "paragraphs": [
+            "The gradient of a scalar field points toward local increase. Divergence of a vector field measures net outward tendency in the local idealisation; curl measures local rotational tendency. Flux is a surface integral of a vector field through a chosen oriented surface.",
+            "These words are not interchangeable. The coordinate system, orientation, field units and surface boundary must be named. A plotted vector field is a model representation, not direct proof of a fluid mechanism."
+          ]
+        },
+        {
+          "id": "D16-L3-M08-C01-S2",
+          "heading": "2. PDE intuition for ocean fields",
+          "paragraphs": [
+            "A PDE relates derivatives in multiple independent variables. A diffusion-style equation balances time change with spatial curvature; a wave-style equation links second time and space derivatives. The same symbol can support different physics only after coefficients, units and boundary conditions are defined.",
+            "Boundary and initial conditions are part of the problem. A PDE without them is a family of possible behaviours. Numerical grids add resolution, stability and boundary errors that need convergence or sensitivity checks."
+          ]
+        },
+        {
+          "id": "D16-L3-M08-C01-S3",
+          "heading": "3. Fourier analysis as a change of basis",
+          "paragraphs": [
+            "A periodic signal can be represented as a sum of sine and cosine components. The transform changes the description from time/space samples to frequency content. Peaks can suggest periodic structure, but windowing, sampling interval, aliasing and noise shape what is visible.",
+            "Fourier analysis does not label a frequency as a cause. A tidal-looking peak, a vessel vibration or an instrument cycle must be compared with sampling design, independent evidence and a physical hypothesis."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Master’s preparation requires reading equations that describe fields, not only individual trajectories. Vector calculus, partial differential equations and Fourier analysis provide a vocabulary for spatial structure, conservation and signals.",
+      "sections": [
+        {
+          "heading": "1. Divergence, flux and circulation",
+          "paragraphs": [
+            "Scalar field ka gradient local increase ki direction point karta hai. Vector field ka divergence local idealisation mein net outward tendency measure karta hai; curl local rotational tendency measure karta hai. Flux chosen oriented surface ke through vector field ka surface integral hai.",
+            "Yeh words interchangeable nahi hain. Coordinate system, orientation, field units aur surface boundary name karni chahiye. Plotted vector field fluid mechanism ka direct proof nahi hota."
+          ],
+          "id": "D16-L3-M08-C01-S1"
+        },
+        {
+          "heading": "2. PDE intuition for ocean fields",
+          "paragraphs": [
+            "PDE multiple independent variables ke derivatives ko relate karti hai. Diffusion-style equation time change ko spatial curvature se balance karti hai; wave-style equation second time aur space derivatives link karti hai. Same symbol different physics support kar sakta hai, lekin coefficients, units aur boundary conditions define honi chahiye.",
+            "Boundary aur initial conditions problem ka part hain. Inke bina PDE possible behaviours ki family hai. Numerical grids resolution, stability aur boundary errors add karte hain; convergence ya sensitivity checks chahiye."
+          ],
+          "id": "D16-L3-M08-C01-S2"
+        },
+        {
+          "heading": "3. Fourier analysis as a change of basis",
+          "paragraphs": [
+            "Periodic signal ko sine aur cosine components ke sum ke roop mein represent kar sakte hain. Transform description ko time/space samples se frequency content mein change karta hai. Peaks periodic structure suggest kar sakte hain, lekin windowing, sampling interval, aliasing aur noise visibility shape karte hain.",
+            "Fourier analysis frequency ko cause label nahi karta. Tidal-looking peak, vessel vibration ya instrument cycle ko sampling design, independent evidence aur physical hypothesis ke saath compare karo."
+          ],
+          "id": "D16-L3-M08-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Divergence",
+      "definition": {
+        "en": "A scalar measure of local net outward tendency of a vector field.",
+        "hinglish": "Vector field ki local net outward tendency ka scalar measure."
+      }
+    },
+    {
+      "term": "PDE",
+      "definition": {
+        "en": "A differential equation involving partial derivatives of a function of multiple variables.",
+        "hinglish": "Multiple variables ki function ke partial derivatives wali differential equation."
+      }
+    },
+    {
+      "term": "Aliasing",
+      "definition": {
+        "en": "Misidentification of higher-frequency content caused by insufficient sampling.",
+        "hinglish": "Insufficient sampling se higher-frequency content ka misidentification."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M08-EQ01",
+      "latex": "\\nabla\\cdot\\mathbf{u}=\\frac{\\partial u_x}{\\partial x}+\\frac{\\partial u_y}{\\partial y}+\\frac{\\partial u_z}{\\partial z}",
+      "caption": {
+        "en": "Cartesian divergence of a vector field.",
+        "hinglish": "Vector field ka Cartesian divergence."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "u",
+          "name": {
+            "en": "vector field",
+            "hinglish": "vector field"
+          },
+          "unit": "field unit",
+          "meaning": {
+            "en": "spatially varying vector",
+            "hinglish": "spatially varying vector"
+          }
+        },
+        {
+          "symbol": "x,y,z",
+          "name": {
+            "en": "coordinates",
+            "hinglish": "coordinates"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "spatial coordinates",
+            "hinglish": "spatial coordinates"
+          }
+        },
+        {
+          "symbol": "∇·u",
+          "name": {
+            "en": "divergence",
+            "hinglish": "divergence"
+          },
+          "unit": "field unit/m",
+          "meaning": {
+            "en": "local net outward tendency",
+            "hinglish": "local net outward tendency"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M08-EQ02",
+      "latex": "\\frac{\\partial T}{\\partial t}=\\kappa\\nabla^2T",
+      "caption": {
+        "en": "Simplified diffusion-style PDE for a scalar field.",
+        "hinglish": "Scalar field ke liye simplified diffusion-style PDE."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": {
+            "en": "scalar field",
+            "hinglish": "scalar field"
+          },
+          "unit": "field unit",
+          "meaning": {
+            "en": "temperature-like field",
+            "hinglish": "temperature-like field"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time coordinate",
+            "hinglish": "time coordinate"
+          }
+        },
+        {
+          "symbol": "κ",
+          "name": {
+            "en": "diffusivity",
+            "hinglish": "diffusivity"
+          },
+          "unit": "m²/s",
+          "meaning": {
+            "en": "model coefficient",
+            "hinglish": "model coefficient"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M08-EQ03",
+      "latex": "f(t)\\approx a_0+\\sum_{n=1}^{N}(a_n\\cos n\\omega t+b_n\\sin n\\omega t)",
+      "caption": {
+        "en": "Finite Fourier-series representation of a periodic signal.",
+        "hinglish": "Periodic signal ka finite Fourier-series representation."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "f",
+          "name": {
+            "en": "signal",
+            "hinglish": "signal"
+          },
+          "unit": "signal unit",
+          "meaning": {
+            "en": "sampled time signal",
+            "hinglish": "sampled time signal"
+          }
+        },
+        {
+          "symbol": "ω",
+          "name": {
+            "en": "base angular frequency",
+            "hinglish": "base angular frequency"
+          },
+          "unit": "rad/s",
+          "meaning": {
+            "en": "fundamental frequency scale",
+            "hinglish": "fundamental frequency scale"
+          }
+        },
+        {
+          "symbol": "a_n,b_n",
+          "name": {
+            "en": "Fourier coefficients",
+            "hinglish": "Fourier coefficients"
+          },
+          "unit": "signal unit",
+          "meaning": {
+            "en": "component amplitudes",
+            "hinglish": "component amplitudes"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M08-X01",
+      "title": {
+        "en": "Divergence of a simple field",
+        "hinglish": "Simple field ka divergence"
+      },
+      "knownValues": [
+        {
+          "en": "u=(2x,3y,0).",
+          "hinglish": "u=(2x,3y,0)."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute ∂ux/∂x = ∂(2x)/∂x = 2.",
+          "hinglish": "∂ux/∂x = ∂(2x)/∂x = 2 compute karo."
+        },
+        {
+          "en": "Compute ∂uy/∂y = ∂(3y)/∂y = 3.",
+          "hinglish": "∂uy/∂y = ∂(3y)/∂y = 3 compute karo."
+        },
+        {
+          "en": "Add: ∇·u = 5.",
+          "hinglish": "Add karo: ∇·u = 5."
+        }
+      ],
+      "result": {
+        "en": "∇·u = 5",
+        "hinglish": "∇·u = 5"
+      },
+      "interpretation": {
+        "en": "The positive value describes net outward tendency in this ideal mathematical field; it is not a measured ocean divergence.",
+        "hinglish": "Positive value ideal mathematical field mein net outward tendency describe karta hai; measured ocean divergence nahi."
+      },
+      "significantFigures": {
+        "en": "The function and coordinate convention are exact for this example.",
+        "hinglish": "Is example ke liye function aur coordinate convention exact hain."
+      }
+    },
+    {
+      "id": "D16-M08-X02",
+      "title": {
+        "en": "Sampling and Nyquist intuition",
+        "hinglish": "Sampling aur Nyquist intuition"
+      },
+      "knownValues": [
+        {
+          "en": "A signal contains a 1 Hz component and a sample rate of 4 samples/s.",
+          "hinglish": "Signal mein 1 Hz component aur sample rate 4 samples/s."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Nyquist frequency is half the sample rate: fn=4/2=2 Hz.",
+          "hinglish": "Nyquist frequency sample rate ka half hai: fn=4/2=2 Hz."
+        },
+        {
+          "en": "The 1 Hz component lies below 2 Hz and is representable in this ideal check.",
+          "hinglish": "1 Hz component 2 Hz se below hai aur ideal check mein representable hai."
+        },
+        {
+          "en": "Still inspect windowing, noise and timing; the check is not full signal validation.",
+          "hinglish": "Phir bhi windowing, noise aur timing inspect karo; yeh full signal validation nahi."
+        }
+      ],
+      "result": {
+        "en": "Nyquist limit = 2 Hz; 1 Hz passes the ideal sampling check",
+        "hinglish": "Nyquist limit = 2 Hz; 1 Hz ideal sampling check pass karta hai"
+      },
+      "interpretation": {
+        "en": "Sampling adequacy is necessary but not sufficient for a trustworthy interpretation.",
+        "hinglish": "Sampling adequacy necessary hai, trustworthy interpretation ke liye sufficient nahi."
+      },
+      "significantFigures": {
+        "en": "Use the same time unit throughout frequency calculations.",
+        "hinglish": "Frequency calculations mein same time unit use karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Vector Calculus, PDE Intuition and Fourier Analysis: variables before conclusions",
+        "hinglish": "Vector Calculus, PDE Intuition aur Fourier Analysis: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L3-M08-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L3-M08-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Vector Calculus, PDE Intuition and Fourier Analysis visual model",
+        "hinglish": "Vector Calculus, PDE Intuition aur Fourier Analysis visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Fourier spectra can help inspect periodic sensor noise, vessel vibration or tidal-scale signals before a physical hypothesis is tested.",
+      "hinglish": "Physical hypothesis test karne se pehle Fourier spectra periodic sensor noise, vessel vibration ya tidal-scale signals inspect kar sakta hai."
+    },
+    {
+      "en": "PDE intuition supports later work in diffusion, waves, fluid dynamics and field reconstruction.",
+      "hinglish": "PDE intuition diffusion, waves, fluid dynamics aur field reconstruction ke later work ko support karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Gridded field or evenly sampled time-series data with timestamps.",
+      "hinglish": "Timestamps wala gridded field ya evenly sampled time-series data."
+    },
+    {
+      "en": "Coordinate orientation, boundary description and sampling-rate note.",
+      "hinglish": "Coordinate orientation, boundary description aur sampling-rate note."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A spectral peak proves the source of an ocean signal.",
+        "hinglish": "Spectral peak ocean signal ka source prove karta hai."
+      },
+      "correction": {
+        "en": "It is evidence to investigate alongside sampling, controls and physical mechanisms.",
+        "hinglish": "Yeh sampling, controls aur physical mechanisms ke saath investigate karne wali evidence hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The PDE examples use Cartesian coordinates and constant illustrative coefficients.",
+      "hinglish": "PDE examples Cartesian coordinates aur constant illustrative coefficients use karte hain."
+    },
+    {
+      "en": "The Fourier example assumes evenly sampled data over a finite window.",
+      "hinglish": "Fourier example finite window par evenly sampled data assume karta hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PDE solution, ocean forecast or spectral attribution is produced by this lesson.",
+      "hinglish": "Yeh lesson koi PDE solution, ocean forecast ya spectral attribution produce nahi karta."
+    },
+    {
+      "en": "Real field analysis requires boundary conditions, validation, uncertainty and careful sampling design.",
+      "hinglish": "Real field analysis ko boundary conditions, validation, uncertainty aur careful sampling design chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "For u=(2x,3y,0), what is ∇·u?",
+        "hinglish": "u=(2x,3y,0) ke liye ∇·u kya hai?"
+      },
+      "answer": 5,
+      "unit": "field-unit/m",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "The divergence is 2+3=5.",
+        "hinglish": "Divergence 2+3=5 hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M08-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "What is the ideal Nyquist frequency for a 10 samples/s signal?",
+        "hinglish": "10 samples/s signal ki ideal Nyquist frequency kya hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "10 Hz",
+            "hinglish": "10 Hz"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "5 Hz",
+            "hinglish": "5 Hz"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "0.1 Hz",
+            "hinglish": "0.1 Hz"
+          }
+        }
+      ],
+      "answer": "b",
+      "unit": "Hz",
+      "explanation": {
+        "en": "Half the sample rate: 5 Hz.",
+        "hinglish": "Sample rate ka half: 5 Hz."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M08-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A Fourier peak moves when the sampling window changes. What should be investigated?",
+        "hinglish": "Sampling window change karne par Fourier peak move hota hai. Kya investigate karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Check windowing, leakage, stationarity, timing, sample rate and whether the peak is robust across independent segments.",
+        "hinglish": "Windowing, leakage, stationarity, timing, sample rate aur independent segments mein peak robustness check karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Vector calculus names local field behaviour in a coordinate system.",
+      "PDEs need coefficients, boundary conditions and initial conditions.",
+      "Fourier components describe signal structure; they do not prove causes."
+    ],
+    "hinglish": [
+      "Vector calculus coordinate system mein local field behaviour name karta hai.",
+      "PDEs ko coefficients, boundary conditions aur initial conditions chahiye.",
+      "Fourier components signal structure describe karte hain; causes prove nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M08-F01",
+      "front": {
+        "en": "What does divergence measure?",
+        "hinglish": "Divergence kya measure karta hai?"
+      },
+      "back": {
+        "en": "Local net outward tendency of a vector field.",
+        "hinglish": "Vector field ki local net outward tendency."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M08-F02",
+      "front": {
+        "en": "Why do PDEs need conditions?",
+        "hinglish": "PDEs ko conditions kyun chahiye?"
+      },
+      "back": {
+        "en": "Initial and boundary conditions select a particular solution.",
+        "hinglish": "Initial aur boundary conditions particular solution select karti hain."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M08-F03",
+      "front": {
+        "en": "What does Fourier analysis change?",
+        "hinglish": "Fourier analysis kya change karta hai?"
+      },
+      "back": {
+        "en": "It changes representation toward frequency components.",
+        "hinglish": "Representation ko frequency components ki taraf change karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OPENSTAX-CALCULUS-2026",
+      "authority": "OpenStax",
+      "title": "Calculus, Volumes 1–3",
+      "urlOrDoi": "https://openstax.org/details/books/calculus-volume-1",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-CALCULUS",
+        "D16-C-VECTOR-CALCULUS",
+        "D16-C-ODE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The three-volume sequence covers functions, derivatives, integration, differential equations, vectors, multivariable and vector calculus.",
+        "hinglish": "Teen-volume sequence functions, derivatives, integration, differential equations, vectors, multivariable aur vector calculus cover karti hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-STATS-2026",
+      "authority": "NIST/SEMATECH",
+      "title": "Engineering Statistics Handbook",
+      "urlOrDoi": "https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-STATS",
+        "D16-C-REGRESSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The handbook is a methods reference, not a substitute for a domain-specific statistical design or uncertainty review.",
+        "hinglish": "Yeh handbook methods reference hai; domain-specific statistical design ya uncertainty review ka substitute nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOMP-2026",
+      "authority": "NOAA Integrated Ocean and Coastal Mapping",
+      "title": "Standard Ocean Mapping Protocol: Bathymetry",
+      "urlOrDoi": "https://iocm.noaa.gov/standards/SOMPFinal2024.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-UNCERTAINTY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The protocol gives mapping and uncertainty context for bathymetry; learners must not treat this mathematics course as survey certification.",
+        "hinglish": "Protocol bathymetry mapping aur uncertainty context deta hai; is math course ko survey certification na samjhein."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D17-L3-M08-C01-L01",
+    "D16-L4-M10-C01-L01"
+  ]
+}

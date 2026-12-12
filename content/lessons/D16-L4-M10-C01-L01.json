@@ -1,0 +1,759 @@
+{
+  "contentType": "lesson",
+  "id": "D16-L4-M10-C01-L01",
+  "title": {
+    "en": "Mathematical Modeling for Ocean Evidence",
+    "hinglish": "Ocean Evidence ke liye Mathematical Modeling"
+  },
+  "departmentId": "D16",
+  "levelId": "D16-L4",
+  "moduleId": "D16-L4-M10",
+  "chapterId": "D16-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 90,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    },
+    {
+      "id": "D16-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier concept supplies the notation and reasoning needed here.",
+        "hinglish": "Yeh earlier concept yahan required notation aur reasoning provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Turn a marine question into variables, equations, data needs and falsifiable assumptions.",
+      "hinglish": "Marine question ko variables, equations, data needs aur falsifiable assumptions mein turn karo."
+    },
+    {
+      "en": "Compare a model prediction with observations and separate model error from measurement error.",
+      "hinglish": "Model prediction ko observations se compare karke model error aur measurement error separate karo."
+    },
+    {
+      "en": "Design a reproducible modeling record suitable for advanced undergraduate or master’s preparation.",
+      "hinglish": "Advanced undergraduate ya master’s preparation ke liye reproducible modeling record design karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Mathematical modeling is the point where algebra, calculus, linear algebra, statistics and scientific judgement meet. The goal is not to make the most complicated model; it is to make a model whose scope, failure modes and evidence can be inspected.",
+      "sections": [
+        {
+          "id": "D16-L4-M10-C01-S1",
+          "heading": "1. From question to model",
+          "paragraphs": [
+            "Start with a measurable question: “How does a stated depth profile vary along a transect?” Define the measurand, coordinates, sampling design, expected scale, variables and decision boundary. A vague question invites an untestable equation.",
+            "Write assumptions before solving: steady or time-varying, two-dimensional or three-dimensional, homogeneous or stratified, deterministic or stochastic. Dimensional analysis and limiting cases are early tests."
+          ]
+        },
+        {
+          "id": "D16-L4-M10-C01-S2",
+          "heading": "2. Calibration, validation and failure",
+          "paragraphs": [
+            "Calibration estimates parameters using data; validation tests predictions on data not used to fit the model. A model can fit training data and still fail under a new depth, season, sensor, platform or current regime.",
+            "Residuals, uncertainty intervals, sensitivity and out-of-range warnings make failure visible. A model that cannot explain its variables, units and assumptions is not made trustworthy by a polished plot."
+          ]
+        },
+        {
+          "id": "D16-L4-M10-C01-S3",
+          "heading": "3. Reproducible modeling record",
+          "paragraphs": [
+            "A research-ready record includes question, versioned inputs, transformations, equations, parameter sources, code or calculator steps, diagnostics, uncertainty, limitations and a decision not to overclaim. Store raw data separately from derived values.",
+            "For marine work, document reference frame, vertical datum, timestamp, sensor configuration and quality flags. A mathematical result without provenance cannot be independently interpreted."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Mathematical modeling is the point where algebra, calculus, linear algebra, statistics and scientific judgement meet. The goal is not to make the most complicated model; it is to make a model whose scope, failure modes and evidence can be inspected.",
+      "sections": [
+        {
+          "heading": "1. From question to model",
+          "paragraphs": [
+            "Measurable question se start karo: “Stated depth profile transect ke along kaise vary karta hai?” Measurand, coordinates, sampling design, expected scale, variables aur decision boundary define karo. Vague question untestable equation invite karta hai.",
+            "Solve karne se pehle assumptions likho: steady ya time-varying, 2D ya 3D, homogeneous ya stratified, deterministic ya stochastic. Dimensional analysis aur limiting cases early tests hain."
+          ],
+          "id": "D16-L4-M10-C01-S1"
+        },
+        {
+          "heading": "2. Calibration, validation and failure",
+          "paragraphs": [
+            "Calibration data use karke parameters estimate karta hai; validation fit ke liye use na kiye data par predictions test karta hai. Model training data fit kar sakta hai aur new depth, season, sensor, platform ya current regime mein fail ho sakta hai.",
+            "Residuals, uncertainty intervals, sensitivity aur out-of-range warnings failure visible banate hain. Jo model variables, units aur assumptions explain nahi kar sakta, polished plot se trustworthy nahi banta."
+          ],
+          "id": "D16-L4-M10-C01-S2"
+        },
+        {
+          "heading": "3. Reproducible modeling record",
+          "paragraphs": [
+            "Research-ready record mein question, versioned inputs, transformations, equations, parameter sources, code ya calculator steps, diagnostics, uncertainty, limitations aur overclaim na karne ka decision include hota hai. Raw data ko derived values se separate store karo.",
+            "Marine work mein reference frame, vertical datum, timestamp, sensor configuration aur quality flags document karo. Provenance ke bina mathematical result independently interpret nahi ho sakta."
+          ],
+          "id": "D16-L4-M10-C01-S3"
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Calibration",
+      "definition": {
+        "en": "Estimating a relationship or parameter using reference observations.",
+        "hinglish": "Reference observations use karke relationship ya parameter estimate karna."
+      }
+    },
+    {
+      "term": "Validation",
+      "definition": {
+        "en": "Testing model behaviour against evidence not used to fit it.",
+        "hinglish": "Model ko fit karne mein use na ki evidence ke against test karna."
+      }
+    },
+    {
+      "term": "Model discrepancy",
+      "definition": {
+        "en": "The difference caused by an imperfect model structure, distinct from random measurement noise.",
+        "hinglish": "Imperfect model structure se caused difference, random measurement noise se distinct."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "D16-M10-EQ01",
+      "latex": "y_{obs}=f(\\mathbf{x};\\boldsymbol{\\beta})+\\varepsilon+\\delta",
+      "caption": {
+        "en": "Observation as model prediction plus measurement variation ε and possible model discrepancy δ.",
+        "hinglish": "Observation ko model prediction plus measurement variation ε aur possible model discrepancy δ ki tarah likhna."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "yobs",
+          "name": {
+            "en": "observed response",
+            "hinglish": "observed response"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "recorded measurement",
+            "hinglish": "recorded measurement"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "model prediction",
+            "hinglish": "model prediction"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "mathematical prediction",
+            "hinglish": "mathematical prediction"
+          }
+        },
+        {
+          "symbol": "β",
+          "name": {
+            "en": "parameters",
+            "hinglish": "parameters"
+          },
+          "unit": "model-dependent",
+          "meaning": {
+            "en": "values estimated or specified",
+            "hinglish": "estimated ya specified values"
+          }
+        },
+        {
+          "symbol": "ε,δ",
+          "name": {
+            "en": "noise and discrepancy",
+            "hinglish": "noise aur discrepancy"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "measurement variation and model shortfall",
+            "hinglish": "measurement variation aur model shortfall"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D16-M10-EQ02",
+      "latex": "E=\\sum_i w_i(y_i-\\hat y_i)^2",
+      "caption": {
+        "en": "Weighted squared-error objective; weights require justification.",
+        "hinglish": "Weighted squared-error objective; weights ko justification chahiye."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": {
+            "en": "objective",
+            "hinglish": "objective"
+          },
+          "unit": "squared y-unit",
+          "meaning": {
+            "en": "fit criterion",
+            "hinglish": "fit criterion"
+          }
+        },
+        {
+          "symbol": "wi",
+          "name": {
+            "en": "weight",
+            "hinglish": "weight"
+          },
+          "unit": "inverse variance-like",
+          "meaning": {
+            "en": "relative emphasis",
+            "hinglish": "relative emphasis"
+          }
+        },
+        {
+          "symbol": "yi",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "measured value",
+            "hinglish": "measured value"
+          }
+        },
+        {
+          "symbol": "ŷi",
+          "name": {
+            "en": "prediction",
+            "hinglish": "prediction"
+          },
+          "unit": "y-unit",
+          "meaning": {
+            "en": "model value",
+            "hinglish": "model value"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "D16-M10-X01",
+      "title": {
+        "en": "Model discrepancy in a depth profile",
+        "hinglish": "Depth profile mein model discrepancy"
+      },
+      "knownValues": [
+        {
+          "en": "Observed depth = 102 m; model prediction = 100 m; measurement uncertainty = ±1 m.",
+          "hinglish": "Observed depth = 102 m; model prediction = 100 m; measurement uncertainty = ±1 m."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute residual: r=102−100=2 m.",
+          "hinglish": "Residual compute karo: r=102−100=2 m."
+        },
+        {
+          "en": "Compare residual with the stated uncertainty scale: 2 m is larger than 1 m in this illustration.",
+          "hinglish": "Residual ko stated uncertainty scale se compare karo: is illustration mein 2 m, 1 m se larger hai."
+        },
+        {
+          "en": "Investigate datum, position, model structure and measurement process before declaring a cause.",
+          "hinglish": "Cause declare karne se pehle datum, position, model structure aur measurement process investigate karo."
+        }
+      ],
+      "result": {
+        "en": "Residual = 2 m; cause remains unresolved",
+        "hinglish": "Residual = 2 m; cause unresolved hai"
+      },
+      "interpretation": {
+        "en": "A residual is evidence for investigation, not a diagnosis by itself.",
+        "hinglish": "Residual investigation ki evidence hai, diagnosis nahi."
+      },
+      "significantFigures": {
+        "en": "The comparison is illustrative and does not define an acceptance threshold.",
+        "hinglish": "Comparison illustrative hai aur acceptance threshold define nahi karta."
+      }
+    },
+    {
+      "id": "D16-M10-X02",
+      "title": {
+        "en": "Dimensional model check",
+        "hinglish": "Dimensional model check"
+      },
+      "knownValues": [
+        {
+          "en": "q = A v where A is area (m²) and v is velocity (m/s).",
+          "hinglish": "q = A v jahan A area (m²) aur v velocity (m/s) hai."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Multiply dimensions: m² × m/s = m³/s.",
+          "hinglish": "Dimensions multiply karo: m² × m/s = m³/s."
+        },
+        {
+          "en": "Interpret q as a volumetric flow rate.",
+          "hinglish": "q ko volumetric flow rate interpret karo."
+        },
+        {
+          "en": "If the intended quantity were mass flow, density would be an additional factor with kg/m³.",
+          "hinglish": "Agar intended quantity mass flow hoti, to density kg/m³ ka additional factor chahiye hota."
+        }
+      ],
+      "result": {
+        "en": "q has units m³/s",
+        "hinglish": "q ki units m³/s hain"
+      },
+      "interpretation": {
+        "en": "Dimensions constrain the model before a dataset is fitted.",
+        "hinglish": "Dataset fit karne se pehle dimensions model ko constrain karti hain."
+      },
+      "significantFigures": {
+        "en": "A dimensionally valid model can still be physically incomplete.",
+        "hinglish": "Dimensionally valid model phir bhi physically incomplete ho sakta hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D16-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the abstract relationship inspectable before the learner manipulates numbers.",
+        "hinglish": "Learner numbers manipulate karne se pehle abstract relationship ko inspectable banana."
+      },
+      "caption": {
+        "en": "Mathematical Modeling for Ocean Evidence: variables before conclusions",
+        "hinglish": "Ocean Evidence ke liye Mathematical Modeling: conclusions se pehle variables"
+      },
+      "altText": {
+        "en": "A procedural coordinate visual with a variable path and labelled stages.",
+        "hinglish": "Labelled stages aur variable path wala procedural coordinate visual."
+      },
+      "staticFallback": {
+        "en": "Use the labelled equation and the three-stage explanation as the non-animated alternative.",
+        "hinglish": "Labelled equation aur three-stage explanation ko non-animated alternative ke roop mein use karo."
+      },
+      "sourceCredit": "Original PELAGOS procedural visual; no external asset",
+      "animationId": "D16-L4-M10-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D16-L4-M10-AN01",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Mathematical Modeling for Ocean Evidence visual model",
+        "hinglish": "Ocean Evidence ke liye Mathematical Modeling visual model"
+      },
+      "mechanism": {
+        "en": "The visual is a bounded mathematical model: changing a parameter changes a displayed relationship, not a real vessel or sensor.",
+        "hinglish": "Yeh bounded mathematical model hai: parameter change karne se displayed relationship change hota hai, real vessel ya sensor nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define karo"
+          },
+          "detail": {
+            "en": "Name the variables, units and frame before calculating.",
+            "hinglish": "Calculate karne se pehle variables, units aur frame name karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform karo"
+          },
+          "detail": {
+            "en": "Apply the stated relationship while keeping assumptions visible.",
+            "hinglish": "Assumptions visible rakhte hue stated relationship apply karo."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret karo"
+          },
+          "detail": {
+            "en": "Read the result in its scientific context and check limits.",
+            "hinglish": "Result ko scientific context mein padho aur limits check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and static relationship without automatic movement.",
+        "hinglish": "Frame controls aur static relationship use karo; automatic movement nahi."
+      },
+      "staticFallback": {
+        "en": "The variables, equation and worked example remain available if motion is disabled.",
+        "hinglish": "Motion disabled ho to variables, equation aur worked example available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The graphic is not a calibrated instrument, navigation display or predictive ocean model.",
+          "hinglish": "Graphic calibrated instrument, navigation display ya predictive ocean model nahi hai."
+        },
+        {
+          "en": "The displayed relationships are selected for learning and omit many field effects.",
+          "hinglish": "Displayed relationships learning ke liye selected hain aur field effects ko simplify karte hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A bathymetry model should keep data provenance, coordinate reference, vertical datum and uncertainty next to the prediction.",
+      "hinglish": "Bathymetry model ko data provenance, coordinate reference, vertical datum aur uncertainty prediction ke saath rakhna chahiye."
+    },
+    {
+      "en": "A sensor-response or navigation model should separate calibration evidence from validation evidence.",
+      "hinglish": "Sensor-response ya navigation model calibration evidence ko validation evidence se separate kare."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Research notebook with versioned assumptions and equation references.",
+      "hinglish": "Versioned assumptions aur equation references wala research notebook."
+    },
+    {
+      "en": "Independent validation subset or holdout transect.",
+      "hinglish": "Independent validation subset ya holdout transect."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A calculator output is automatically a scientifically meaningful result.",
+        "hinglish": "Calculator ka output automatically scientifically meaningful result hota hai."
+      },
+      "correction": {
+        "en": "Meaning comes from a defined quantity, units, model, input quality and stated uncertainty.",
+        "hinglish": "Meaning defined quantity, units, model, input quality aur stated uncertainty se aata hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More decimal places mean more accuracy.",
+        "hinglish": "Zyada decimal places ka matlab zyada accuracy hai."
+      },
+      "correction": {
+        "en": "Report only precision supported by the measurement and model; extra digits can be false confidence.",
+        "hinglish": "Measurement aur model jitni precision support karein utni hi digits report karo; extra digits false confidence de sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A more complex model is automatically a better model.",
+        "hinglish": "More complex model automatically better hota hai."
+      },
+      "correction": {
+        "en": "Complexity must earn its place through evidence, interpretability and validation improvement.",
+        "hinglish": "Complexity ko evidence, interpretability aur validation improvement se apni jagah earn karni chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The model record distinguishes observation, prediction, noise and discrepancy.",
+      "hinglish": "Model record observation, prediction, noise aur discrepancy distinguish karta hai."
+    },
+    {
+      "en": "All reference-frame and datum decisions are documented before numerical comparison.",
+      "hinglish": "Numerical comparison se pehle sab reference-frame aur datum decisions documented hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "This lesson does not certify a survey, instrument, route or safety decision.",
+      "hinglish": "Yeh lesson survey, instrument, route ya safety decision certify nahi karta."
+    },
+    {
+      "en": "Real models need domain review, independent data, uncertainty analysis and often numerical code.",
+      "hinglish": "Real models ko domain review, independent data, uncertainty analysis aur often numerical code chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Turns measurements into reproducible models, uncertainty statements and plots.",
+        "hinglish": "Measurements ko reproducible models, uncertainty statements aur plots mein badalta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Makes assumptions, dimensions and evidence visible before a physical conclusion.",
+        "hinglish": "Physical conclusion se pehle assumptions, dimensions aur evidence visible banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports coordinates, soundings, error budgets and defensible bathymetric products.",
+        "hinglish": "Coordinates, soundings, error budgets aur defensible bathymetric products ko support karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects frames, dynamics, estimation and optimization to vehicle behavior.",
+        "hinglish": "Frames, dynamics, estimation aur optimization ko vehicle behavior se connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D16-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "If q=Av, A=12 m² and v=0.5 m/s, what is q?",
+        "hinglish": "q=Av, A=12 m² aur v=0.5 m/s ho to q kya hai?"
+      },
+      "answer": 6,
+      "unit": "m³/s",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "q=12×0.5=6 m³/s.",
+        "hinglish": "q=12×0.5=6 m³/s."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M10-Q02",
+      "type": "single-choice",
+      "prompt": {
+        "en": "Which dataset is best for a basic validation check?",
+        "hinglish": "Basic validation check ke liye kaunsa dataset best hai?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The same data used to fit",
+            "hinglish": "Fit ke liye use kiya same data"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Independent or held-out comparable data",
+            "hinglish": "Independent ya held-out comparable data"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A screenshot without metadata",
+            "hinglish": "Metadata ke bina screenshot"
+          }
+        }
+      ],
+      "answer": "b",
+      "explanation": {
+        "en": "Evidence not used to fit the model, with documented comparability.",
+        "hinglish": "Model fit karne mein use na ki evidence, documented comparability ke saath."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    },
+    {
+      "id": "D16-M10-Q03",
+      "type": "scenario",
+      "prompt": {
+        "en": "A model fits a nearshore transect but fails offshore. What should the researcher document?",
+        "hinglish": "Model nearshore transect fit karta hai lekin offshore fail hota hai. Researcher ko kya document karna chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "State the domain-of-validity boundary, investigate regime or datum differences, report diagnostics and avoid claiming universal performance.",
+        "hinglish": "Domain-of-validity boundary state karo, regime ya datum differences investigate karo, diagnostics report karo aur universal performance claim mat karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed lesson references and show units or assumptions."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "A model begins with a measurable question and explicit assumptions.",
+      "Calibration, validation and model discrepancy are different ideas.",
+      "Reproducibility requires provenance, units, frames, diagnostics and limitations."
+    ],
+    "hinglish": [
+      "Model measurable question aur explicit assumptions se start hota hai.",
+      "Calibration, validation aur model discrepancy different ideas hain.",
+      "Reproducibility ko provenance, units, frames, diagnostics aur limitations chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D16-M10-F01",
+      "front": {
+        "en": "What is validation?",
+        "hinglish": "Validation kya hai?"
+      },
+      "back": {
+        "en": "Testing predictions against evidence not used to fit the model.",
+        "hinglish": "Model fit mein use na ki evidence ke against predictions test karna."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M10-F02",
+      "front": {
+        "en": "What is model discrepancy?",
+        "hinglish": "Model discrepancy kya hai?"
+      },
+      "back": {
+        "en": "Systematic difference from an incomplete or imperfect model structure.",
+        "hinglish": "Incomplete ya imperfect model structure se systematic difference."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    },
+    {
+      "id": "D16-M10-F03",
+      "front": {
+        "en": "What belongs beside a prediction?",
+        "hinglish": "Prediction ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Inputs, units, assumptions, reference frame, uncertainty and provenance.",
+        "hinglish": "Inputs, units, assumptions, reference frame, uncertainty aur provenance."
+      },
+      "sourceRequirement": "Review the lesson explanation and listed references."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NIST-SI-811-2026",
+      "authority": "NIST",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "urlOrDoi": "https://doi.org/10.6028/NIST.SP.811e2008",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-SI",
+        "D16-C-DIMENSION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST SP 811 is a practical SI guide; local conventions and instrument-specific units still require explicit checking.",
+        "hinglish": "NIST SP 811 SI ka practical guide hai; local conventions aur instrument-specific units ko phir bhi explicitly check karna hoga."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIST-UNCERTAINTY-1297-2026",
+      "authority": "NIST",
+      "title": "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+      "urlOrDoi": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-UNCERTAINTY",
+        "D16-C-PROPAGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIST TN 1297 gives guidance for evaluating and reporting uncertainty; this lesson uses simplified teaching models.",
+        "hinglish": "NIST TN 1297 uncertainty evaluate aur report karne ki guidance deta hai; yahan simplified teaching models use kiye gaye hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-BATHYMETRY-MATH-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Collecting and Visualizing Deep-Sea Data",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/static/explainers/data.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-SONAR"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains the measurement chain from echo travel time to bathymetric depth; it does not validate every simplified numerical example here.",
+        "hinglish": "NOAA echo travel time se bathymetric depth tak measurement chain explain karta hai; yeh har simplified example ko validate nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOMP-2026",
+      "authority": "NOAA Integrated Ocean and Coastal Mapping",
+      "title": "Standard Ocean Mapping Protocol: Bathymetry",
+      "urlOrDoi": "https://iocm.noaa.gov/standards/SOMPFinal2024.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-12",
+      "supportsClaimIds": [
+        "D16-C-BATHYMETRY",
+        "D16-C-UNCERTAINTY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The protocol gives mapping and uncertainty context for bathymetry; learners must not treat this mathematics course as survey certification.",
+        "hinglish": "Protocol bathymetry mapping aur uncertainty context deta hai; is math course ko survey certification na samjhein."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-12",
+    "reviewer": "Unassigned",
+    "notes": "D16 authored batch: calculations and source candidates are recorded, but scientific, bilingual and accessibility review is still required."
+  },
+  "relatedLessonIds": [
+    "D16-L4-M11-C01-L01",
+    "D15-L4-M10-C01-L01"
+  ]
+}
