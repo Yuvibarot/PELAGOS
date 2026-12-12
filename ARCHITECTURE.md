@@ -1,6 +1,6 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 04 personal learning and offline infrastructure implemented; review and scale hardening remain
+**Status:** Phase 04 personal learning and offline infrastructure implemented and automatically validated; human review and device-specific release hardening remain
 **Version:** 0.4.0
 **Date:** 2026-12-12
 

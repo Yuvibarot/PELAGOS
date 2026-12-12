@@ -56,3 +56,78 @@ test('cached reference lesson remains available with the network disabled', asyn
   await expect(page.getByRole('heading', { name: /Ocean Pressure/i })).toBeVisible();
   await context.setOffline(false);
 });
+
+test.describe('local recovery and offline package controls', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test('downloads and removes an authored department package', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => { window.history.pushState({}, '', '/offline'); window.dispatchEvent(new PopStateEvent('popstate')); });
+    await expect(page.getByRole('heading', { name: /Carry the field notebook/i })).toBeVisible();
+    const department = page.locator('.offline-package-card').filter({ hasText: 'D01' });
+    await expect(department.getByRole('button', { name: 'Download package' })).toBeVisible();
+    await department.getByRole('button', { name: 'Download package' }).click();
+    await expect(department.getByText('Downloaded')).toBeVisible();
+
+    await page.evaluate(async () => {
+      await new Promise<void>((resolve, reject) => {
+        const request = indexedDB.open('pelagos-learner-data', 2);
+        request.onerror = () => reject(request.error);
+        request.onsuccess = () => {
+          const database = request.result;
+          const transaction = database.transaction('offlinePackages', 'readwrite');
+          const store = transaction.objectStore('offlinePackages');
+          const read = store.get('D01');
+          read.onerror = () => reject(read.error);
+          read.onsuccess = () => store.put({ ...read.result, packageVersion: 'phase-03.v0' });
+          transaction.oncomplete = () => { database.close(); resolve(); };
+          transaction.onerror = () => reject(transaction.error);
+        };
+      });
+    });
+    await page.evaluate(() => { window.history.pushState({}, '', '/settings'); window.dispatchEvent(new PopStateEvent('popstate')); });
+    await expect(page.getByRole('heading', { name: /Set the conditions for learning/i })).toBeVisible();
+    await page.evaluate(() => { window.history.pushState({}, '', '/offline'); window.dispatchEvent(new PopStateEvent('popstate')); });
+    await expect(page.getByRole('heading', { name: /Carry the field notebook/i })).toBeVisible();
+    await expect(department.getByRole('button', { name: 'Update package' })).toBeVisible();
+    await department.getByRole('button', { name: 'Update package' }).click();
+    await expect(department.getByText('Downloaded')).toBeVisible();
+    await department.getByRole('button', { name: 'Remove' }).click();
+    await expect(department.getByRole('button', { name: 'Download package' })).toBeVisible();
+  });
+
+  test('round-trips a learner backup through the browser file control', async ({ page }) => {
+    const seed = {
+      id: 'browser-seed',
+      createdAt: new Date().toISOString(),
+      schemaVersion: 2,
+      stores: {
+        progress: [{ lessonId: 'D01-L1-M02-C01-L01', progressPercent: 100, completed: true, lastOpenedAt: new Date().toISOString(), updatedAt: new Date().toISOString() }],
+        studySessions: [],
+        quizResults: [],
+        bookmarks: [],
+        notes: [],
+        flashcards: [],
+        goals: [],
+        offlinePackages: [],
+      },
+    };
+    await page.goto('/settings');
+    const fileInput = page.locator('input[type="file"]');
+    await fileInput.setInputFiles({ name: 'pelagos-seed.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(seed)) });
+    await expect(page.getByText(/Backup imported after creating a local safety copy/i)).toBeVisible();
+
+    const downloadPromise = page.waitForEvent('download');
+    await page.getByRole('button', { name: 'Export backup' }).click();
+    const download = await downloadPromise;
+    expect(download.suggestedFilename()).toMatch(/^pelagos-backup-\d{4}-\d{2}-\d{2}\.json$/);
+    const exportedPath = await download.path();
+    expect(exportedPath).toBeTruthy();
+    await fileInput.setInputFiles(exportedPath!);
+    await expect(page.getByText(/Backup imported after creating a local safety copy/i)).toBeVisible();
+
+    await page.goto('/dashboard');
+    const completedMetric = page.locator('.dashboard-metric').filter({ hasText: 'Completed lessons' });
+    await expect(completedMetric.locator('strong')).toHaveText('1');
+  });
+});

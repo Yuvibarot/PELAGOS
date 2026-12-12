@@ -8,7 +8,8 @@
 - Added native IndexedDB v2 stores for progress, sessions, quiz results, bookmarks, notes, flashcards, goals, offline packages, backups and metadata.
 - Added personal dashboard, prerequisite-aware recommendations, local study planner, lesson notes/bookmarks and data-safety export/import/recovery UI.
 - Added installable web app metadata, versioned service-worker caches, offline fallback and explicit department package controls.
-- Added unit/content/data tests and production Playwright coverage for cached lesson reload with network disabled.
+- Added storage-quota guards, package-version update state, partial-cache cleanup and transaction-completion guarantees.
+- Added migration/backup validation fixtures and production Playwright coverage for offline package removal plus browser JSON export/import.
 
 ## 2026-12-12 — 0.3.0 / Phase 02 visual identity and application shell
 

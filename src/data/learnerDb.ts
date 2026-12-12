@@ -145,18 +145,46 @@ export function openLearnerDatabase(): Promise<IDBDatabase> {
   return databasePromise;
 }
 
-function requestResult<T>(request: IDBRequest<T>): Promise<T> {
-  return new Promise((resolve, reject) => {
-    request.onsuccess = () => resolve(request.result);
-    request.onerror = () => reject(request.error ?? new Error('IndexedDB request failed.'));
-  });
+export async function closeLearnerDatabase(): Promise<void> {
+  const pendingDatabase = databasePromise;
+  databasePromise = undefined;
+  if (!pendingDatabase) return;
+  try {
+    (await pendingDatabase).close();
+  } catch {
+    // A failed open is already surfaced to its caller; there is nothing to close.
+  }
 }
 
 async function storeRequest<T>(storeName: LearnerStoreName, mode: IDBTransactionMode, action: (store: IDBObjectStore) => IDBRequest<T>): Promise<T> {
   const database = await openLearnerDatabase();
   const transaction = database.transaction(storeName, mode);
-  const result = await requestResult(action(transaction.objectStore(storeName)));
-  return result;
+  const request = action(transaction.objectStore(storeName));
+  return new Promise<T>((resolve, reject) => {
+    let result!: T;
+    let requestFinished = false;
+    let settled = false;
+    const fail = (reason: unknown) => {
+      if (settled) return;
+      settled = true;
+      reject(reason instanceof Error ? reason : new Error('IndexedDB transaction failed.'));
+    };
+    request.onsuccess = () => {
+      result = request.result;
+      requestFinished = true;
+    };
+    request.onerror = () => fail(request.error ?? new Error('IndexedDB request failed.'));
+    transaction.oncomplete = () => {
+      if (!requestFinished) {
+        fail(new Error('IndexedDB transaction completed without a request result.'));
+        return;
+      }
+      settled = true;
+      resolve(result);
+    };
+    transaction.onerror = () => fail(transaction.error ?? new Error('IndexedDB transaction failed.'));
+    transaction.onabort = () => fail(transaction.error ?? new Error('IndexedDB transaction aborted.'));
+  });
 }
 
 export async function putLearnerRecord<T>(storeName: LearnerStoreName, record: T): Promise<void> {
@@ -258,7 +286,26 @@ export async function restoreLearnerBackup(backupId: string): Promise<void> {
 export function validateLearnerBackup(input: unknown): input is LearnerBackup {
   if (!input || typeof input !== 'object') return false;
   const candidate = input as Partial<LearnerBackup>;
-  return typeof candidate.id === 'string' && typeof candidate.createdAt === 'string' && typeof candidate.schemaVersion === 'number' && Boolean(candidate.stores) && typeof candidate.stores === 'object';
+  if (typeof candidate.id !== 'string' || typeof candidate.createdAt !== 'string' || typeof candidate.schemaVersion !== 'number' || candidate.schemaVersion < 1 || candidate.schemaVersion > PELAGOS_DB_VERSION || !candidate.stores || typeof candidate.stores !== 'object') return false;
+  const stores = candidate.stores as Record<string, unknown>;
+  const validStoreNames = new Set<LearnerStoreName>(learnerStoreNames.filter((name) => name !== 'backups' && name !== 'meta'));
+  return Object.entries(stores).every(([storeName, records]) => validStoreNames.has(storeName as LearnerStoreName) && Array.isArray(records) && records.every((record) => isValidBackupRecord(storeName as Exclude<LearnerStoreName, 'backups' | 'meta'>, record)));
+}
+
+function isValidBackupRecord(storeName: Exclude<LearnerStoreName, 'backups' | 'meta'>, record: unknown): boolean {
+  if (!record || typeof record !== 'object' || Array.isArray(record)) return false;
+  const candidate = record as Record<string, unknown>;
+  const strings = (...keys: string[]) => keys.every((key) => typeof candidate[key] === 'string');
+  switch (storeName) {
+    case 'progress': return strings('lessonId', 'lastOpenedAt', 'updatedAt') && typeof candidate.progressPercent === 'number' && typeof candidate.completed === 'boolean';
+    case 'studySessions': return strings('id', 'startedAt', 'endedAt') && typeof candidate.durationSeconds === 'number';
+    case 'quizResults': return strings('id', 'lessonId', 'assessmentId', 'submittedAt') && typeof candidate.correct === 'boolean' && (typeof candidate.answer === 'string' || typeof candidate.answer === 'number');
+    case 'bookmarks': return strings('id', 'lessonId', 'createdAt');
+    case 'notes': return strings('id', 'lessonId', 'body', 'updatedAt');
+    case 'flashcards': return strings('id', 'lessonId', 'cardId', 'lastReviewedAt') && typeof candidate.reviewCount === 'number';
+    case 'goals': return strings('id', 'title', 'createdAt') && Array.isArray(candidate.targetLessonIds) && candidate.targetLessonIds.every((id) => typeof id === 'string') && typeof candidate.completed === 'boolean';
+    case 'offlinePackages': return strings('departmentId', 'packageVersion') && ['ready', 'downloading', 'error'].includes(String(candidate.status)) && typeof candidate.byteEstimate === 'number' && Array.isArray(candidate.lessonIds) && candidate.lessonIds.every((id) => typeof id === 'string');
+  }
 }
 
 export async function exportLearnerData(): Promise<LearnerBackup> {

@@ -3,6 +3,7 @@ import { getLessonsForDepartment } from '../content/registry';
 import { deleteLearnerRecord, getLearnerRecord, putLearnerRecord, type OfflinePackageRecord } from './learnerDb';
 
 const CACHE_NAME = 'pelagos-content-v1';
+export const OFFLINE_PACKAGE_VERSION = 'phase-04.v1';
 
 export interface OfflinePackageCatalogItem {
   departmentId: string;
@@ -34,10 +35,14 @@ export async function readOfflineCatalog(): Promise<OfflinePackageCatalogItem[]>
 export async function downloadDepartmentPackage(departmentId: string): Promise<OfflinePackageRecord> {
   const item = getOfflineCatalog().find((candidate) => candidate.departmentId === departmentId);
   if (!item) throw new Error('Department package not found.');
-  const downloading: OfflinePackageRecord = { departmentId, packageVersion: 'phase-04.v1', status: 'downloading', byteEstimate: item.byteEstimate, lessonIds: item.lessonIds };
+  const downloading: OfflinePackageRecord = { departmentId, packageVersion: OFFLINE_PACKAGE_VERSION, status: 'downloading', byteEstimate: item.byteEstimate, lessonIds: item.lessonIds };
   await putLearnerRecord('offlinePackages', downloading);
   try {
     const payload = JSON.stringify({ departmentId, packageVersion: downloading.packageVersion, lessons: getLessonsForDepartment(departmentId) });
+    if ('storage' in navigator && typeof navigator.storage.estimate === 'function') {
+      const estimate = await navigator.storage.estimate();
+      if (estimate.quota && (estimate.usage ?? 0) + byteLength(payload) > estimate.quota) throw new Error('Not enough browser storage is available for this package.');
+    }
     if ('caches' in globalThis) {
       const cache = await caches.open(CACHE_NAME);
       await cache.put(`/offline-packages/${departmentId}.json`, new Response(payload, { headers: { 'Content-Type': 'application/json' } }));
@@ -46,6 +51,10 @@ export async function downloadDepartmentPackage(departmentId: string): Promise<O
     await putLearnerRecord('offlinePackages', ready);
     return ready;
   } catch (error) {
+    if ('caches' in globalThis) {
+      const cache = await caches.open(CACHE_NAME);
+      await cache.delete(`/offline-packages/${departmentId}.json`);
+    }
     const failed: OfflinePackageRecord = { ...downloading, status: 'error', errorMessage: error instanceof Error ? error.message : 'Package download failed.' };
     await putLearnerRecord('offlinePackages', failed);
     throw error;

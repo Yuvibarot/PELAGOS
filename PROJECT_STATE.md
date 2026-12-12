@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-12-12
 **Phase:** Phase 04 — personal learning dashboard and offline infrastructure
-**Overall status:** `Phase 03 content engine and Phase 04 local learning infrastructure implemented; scientific review and broad authoring remain queued`
+**Overall status:** `Phase 04 implementation and automated validation complete; scientific review, broad authoring and device-specific release audits remain queued`
 
 ## Repository baseline
 
@@ -39,7 +39,7 @@
 - No lesson is published or marked `scientifically-reviewed`; the five reference lessons are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
 - Only five lessons have authored packages; the remaining curriculum manifest records are still blueprints.
-- PWA shell caching and explicit authored-lesson package storage are implemented; package update UX, quota measurement and multi-version migration fixtures remain future hardening.
+- PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
 ## Decisions
@@ -56,6 +56,8 @@
 | D-008 | Phase 03 stores complete lesson packages as validated JSON and lazy-loads the content registry | Keeps scientific truth in structured records and protects the initial shell bundle | Accepted |
 | D-009 | Phase 04 uses native IndexedDB plus Cache Storage instead of a wrapper or backend | Keeps learner data local, auditable and dependency-light | Accepted |
 | D-010 | Dashboard metrics are computed only from stored activity | Prevents fabricated progress, streaks or study-time claims | Accepted |
+| D-011 | Package writes check available browser storage and remove partial cache entries on failure | Prevents a failed offline write from claiming readiness or leaving orphaned payloads | Accepted |
+| D-012 | Browser tests use client-side route transitions for package controls | Keeps package UI coverage independent from service-worker navigation state while testing the same production components | Accepted |
 
 ## Recommended next phase
 

@@ -49,6 +49,9 @@
 - [x] Add explicit department package estimates, download status and removal controls for authored content.
 - [x] Bundle KaTeX assets and original visual assets locally; no CDN or external API is required.
 - [x] Test a cached reference lesson with the network disabled.
+- [x] Exercise the v1→v2 IndexedDB migration path and reject malformed or future-version backups.
+- [x] Exercise browser JSON backup export/import and verify restored dashboard data.
+- [x] Exercise authored package download/removal controls, package-version updates and storage-quota failure handling.
 
 ## Phase 05 — ocean core authoring
 
