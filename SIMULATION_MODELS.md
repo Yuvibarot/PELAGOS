@@ -1,0 +1,54 @@
+# PELAGOS — Simulation Models
+
+**Status:** Model register; simulations not implemented  
+**Version:** 0.1.0
+
+Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
+
+## Planned laboratory register
+
+| ID | Laboratory | Model basis | Primary units | Key assumptions / limitations |
+|---|---|---|---|---|
+| LAB-01 | Ocean Depth and Pressure Explorer | Hydrostatic pressure `p=p0+rho*g*h` | Pa, kg/m³, m, m/s² | Constant density/gravity option; not a structural safety calculator |
+| LAB-02 | Temperature and Salinity | State-variable profile with density lookup | °C, PSU, kg/m³ | Educational equation of state; range and interpolation limits visible |
+| LAB-03 | Current and Circulation | 2D vector field and advection | m/s, s | Simplified field; no forecast or operational nowcast |
+| LAB-04 | Waves and Tides | Sinusoidal wave/superposition and harmonic tide | m, s, rad | Idealized linear waves; shallow/deep-water limits stated |
+| LAB-05 | Plate Tectonics | Relative plate motion and seafloor age | km, Myr, cm/yr | Schematic kinematics; not a geohazard forecast |
+| LAB-06 | Multibeam Sonar | Beam geometry, travel time and sound speed | m, s, °, m/s | Simplified flat/parametric seafloor; no certified survey output |
+| LAB-07 | Side-Scan Sonar | Swath geometry and backscatter intensity | m, dB-like relative scale | Relative illustrative returns, not calibrated imagery |
+| LAB-08 | Underwater Sound Refraction | Ray tracing through layered sound speed | m/s, m, ° | Geometric acoustics and selected layers; ignores many scattering effects |
+| LAB-09 | Hydrographic Survey Planner | Trackline coverage and overlap geometry | m, km, % | Planning exercise; no charting standard compliance claim |
+| LAB-10 | Bathymetry and 3D Seafloor | Gridded elevation interpolation | m, m², cells | Small local grid; interpolation does not create measured truth |
+| LAB-11 | GIS Mapping | Coordinate transforms and layer operations | degrees, m, CRS units | Limited projections and sample layers; datum caveats visible |
+| LAB-12 | Satellite Remote Sensing | Reflectance bands and simple index | unitless reflectance, nm | Simplified atmospheric/water effects; no production product claim |
+| LAB-13 | GNSS Positioning | Range equations and noise | m, s | Toy constellation/noise model; not integrity monitoring |
+| LAB-14 | USBL/LBL Positioning | Acoustic range multilateration | m, s, m/s | Idealized transponder geometry and noise |
+| LAB-15 | INS Drift | Strapdown-style error accumulation | m, °, s | Simplified bias/noise; not a navigation-grade estimator |
+| LAB-16 | DVL | Doppler velocity from beam geometry | m/s, Hz, ° | Simplified bottom-lock/water-track modes |
+| LAB-17 | Sensor Fusion/Kalman | Linear discrete Kalman filter | state units, covariance | Linear/Gaussian assumptions; filter tuning is illustrative |
+| LAB-18 | ROV Pilot | Vehicle pose, thruster allocation and camera view | m, °, N, s | Low-order kinematics; not a training or control certification system |
+| LAB-19 | AUV Mission Planner | Waypoint graph, energy and constraint checks | m, s, Wh | Toy vehicle budget; no real vehicle safety guarantee |
+| LAB-20 | Submersible Buoyancy | Archimedes force and static balance | N, kg, m³ | Quasi-static idealization; no pressure-hull or life-support analysis |
+| LAB-21 | CTD Profile | Sampled vertical temperature/conductivity profile | °C, PSU, dbar/m | Simulated sensor noise; no calibration certificate |
+| LAB-22 | ADCP Current Visualization | Velocity bins and vector display | m/s, m, Hz | Synthetic or small supplied data; no current prediction |
+| LAB-23 | Research Vessel Explorer | Deck/lab role and mission workflow graph | categorical, time | Workflow visualization; not maritime operations training |
+| LAB-24 | Dynamic Positioning Concepts | Simplified force balance and controller response | m, N, s | Conceptual feedback only; not an operational DP system |
+| LAB-25 | Marine AI Object Detection | Dataset split, inference and confusion matrix | pixels, %, count | Local sample data; no safety-critical detection claim |
+| LAB-26 | Marine Data Science | Reproducible transform, plot and uncertainty workflow | dataset-specific | Small bundled datasets; provenance always shown |
+| LAB-27 | Astronomy and Orbital Mechanics | Two-body orbit and Kepler relationships | km, s, m/s | Two-body idealization; perturbations omitted |
+| LAB-28 | Aircraft Flight Principles | Lift/drag and simple longitudinal response | N, m/s, kg/m³ | Steady/incompressible approximation where used; no flight instruction |
+| LAB-29 | Satellite Orbit and Mission | Orbit propagation and ground-track schematic | km, s, ° | Simplified two-body propagation; no mission assurance |
+
+## Model acceptance checklist
+
+- Equations and variable definitions are visible in the UI or linked from it.
+- Units are consistent and tested with boundary cases.
+- Parameter ranges prevent misleading or numerically unstable input.
+- The model announces when it is simplified.
+- Controls are keyboard accessible and have labels.
+- Play/pause/restart/step/speed controls exist where temporal animation is used.
+- Reduced motion provides a static or stepwise state.
+- A static figure or tabular output is available without Canvas/WebGL.
+- Test fixtures cover at least one known value and one limit case.
+- Sources and review status are recorded before publication.
+

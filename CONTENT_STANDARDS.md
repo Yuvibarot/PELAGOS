@@ -1,0 +1,117 @@
+# PELAGOS — Content and Assessment Standards
+
+**Status:** Authoring contract; no lesson is yet published  
+**Version:** 0.1.0
+
+## Lesson completeness contract
+
+Every substantive lesson must have:
+
+- stable lesson ID, department, level, module and chapter;
+- title, status, difficulty, estimated duration and last-reviewed date;
+- prerequisite concept IDs and cross-department prerequisite lesson IDs;
+- learning objectives;
+- intuitive introduction;
+- complete English explanation;
+- complete natural Roman-script Hinglish explanation;
+- terminology and definitions;
+- detailed theory, formulas and variable/unit explanations where relevant;
+- worked numerical example where applicable;
+- diagrams/illustrations and animation specification or a justified static alternative;
+- real-world applications and scientific equipment examples;
+- misconceptions, assumptions and limitations;
+- career relevance with role classifications;
+- knowledge checks, practice exercises and revision summary;
+- flashcards;
+- authoritative references and source-review record.
+
+Advanced lessons additionally require deeper mathematics, technical limitations, realistic case studies and relevant research literature.
+
+## Canonical content record
+
+The implementation may serialize this as JSON, YAML or MDX frontmatter, but it must validate to the following presentation-independent shape:
+
+```ts
+type ReviewStatus =
+  | 'planned' | 'draft' | 'needs-verification'
+  | 'scientifically-reviewed' | 'published' | 'retired';
+
+interface LessonRecord {
+  id: string;
+  title: string;
+  departmentId: string;
+  levelId: string;
+  moduleId: string;
+  chapterId: string;
+  status: ReviewStatus;
+  difficulty: 'introductory' | 'intermediate' | 'advanced' | 'research';
+  estimatedMinutes: number;
+  prerequisites: Array<{ id: string; kind: 'concept' | 'lesson'; reason: string }>;
+  objectives: Array<{ id: string; en: string; hinglish: string }>;
+  language: {
+    en: LessonBody;
+    hinglish: LessonBody;
+  };
+  terminology: Array<{ term: string; definitionEn: string; definitionHinglish: string }>;
+  equations: Array<EquationRecord>;
+  examples: Array<WorkedExample>;
+  media: Array<MediaRecord>;
+  applications: string[];
+  equipment: string[];
+  misconceptions: Array<{ misconception: string; correction: string }>;
+  assumptions: string[];
+  limitations: string[];
+  careerRelevance: Array<CareerRelevance>;
+  exercises: Array<ExerciseRecord>;
+  revisionSummary: { en: string[]; hinglish: string[] };
+  flashcards: Array<FlashcardRecord>;
+  references: Array<ReferenceRecord>;
+  review: ReviewRecord;
+}
+```
+
+Every text field shown to learners must have an English and Hinglish value unless the field is a proper name, equation, unit or source title. Hinglish is Roman-script Hindi naturally mixed with English scientific vocabulary; it is not word-for-word translation.
+
+## Equations and numerical examples
+
+Equations use a safe math renderer such as KaTeX after content validation. Each variable must have a name, symbol, unit and context. Examples must show known values, unit conversion, substitution, result, significant-figure choice and interpretation. If a formula is a simplified model, label it in the equation caption and limitations.
+
+## Media and animation contract
+
+Each visual record states its educational purpose, caption, alt text, source/credit and static fallback. Animation records state the mechanism being explained, controls (play, pause, restart, step forward/back and speed where meaningful), reduced-motion behavior and model limitations. A decorative animation without a learning purpose is rejected.
+
+## Assessment contract
+
+Supported formats:
+
+- single-choice and multiple-answer;
+- true/false;
+- numeric with unit and tolerance;
+- matching;
+- diagram identification;
+- scenario-based;
+- descriptive with model answer and rubric;
+- practical assignment;
+- department examination and capstone.
+
+Each item must include a rationale for every answer path, difficulty, prerequisite links, source/author note and grading mode. Auto-graded and self-assessed work must be visibly distinguished. Subjective work is never described as human-level automatically graded.
+
+## Review workflow
+
+1. Author drafts the English scientific explanation and source candidates.
+2. A bilingual pass creates Hinglish with parity checks for objectives, numbers, units and equations.
+3. Scientific review checks claims, scope, calculations, sources and uncertainty.
+4. Accessibility review checks headings, alt text, captions, keyboard flow and reduced motion.
+5. QA checks schema, links, IDs, prerequisites, rendering and offline packaging.
+6. Only then may status advance to `Published`.
+
+## Quality gates
+
+- No orphaned lesson, concept, asset, source or prerequisite reference.
+- No duplicate stable IDs.
+- English/Hinglish objective and numerical parity.
+- No unreviewed claim labeled as established or operational guidance.
+- No empty “complete” section, fake statistic or invented citation.
+- All units use SI where applicable and state conversions when other conventions appear.
+- Career, salary, scholarship and admissions information carries source date and eligibility caveats.
+
