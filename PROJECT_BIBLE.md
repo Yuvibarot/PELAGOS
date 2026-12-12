@@ -1,7 +1,7 @@
 # PELAGOS — Project Bible
 
-**Status:** Phase 01 blueprint established; application not implemented
-**Version:** 0.2.0-foundation
+**Status:** Phase 02 shell implemented; academic content remains blueprint-only
+**Version:** 0.3.0-shell
 **Date:** 2026-12-12
 **Tagline:** From the Abyss to the Cosmos.
 

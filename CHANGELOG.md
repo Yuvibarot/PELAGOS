@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-12 — 0.3.0 / Phase 02 visual identity and application shell
+
+- Added a production React/TypeScript/Vite shell with a lean locked dependency set.
+- Created the original PELAGOS SVG wordmark, favicon and ocean-to-cosmos visual identity.
+- Added procedural landing graphics: vessel silhouette, depth layers, bathymetric contours, signal path and orbital field.
+- Added responsive navigation, mobile drawer, academic sidebar, breadcrumbs, global local search and route states.
+- Added abyss and academic reading themes, local settings persistence and reduced-motion behavior.
+- Added manifest-backed department directory/detail views and a design-system demonstration route.
+- Added reusable scientific cards, lesson navigation, equation cards, diagrams, charts, technical tables, instrument panels, timelines and assessment components.
+- Added Vitest and Playwright shell coverage; all final checks pass.
+
 ## 2026-12-12 — 0.2.0-foundation / Phase 01
 
 - Reframed the repository as a blueprint-only Phase 01 foundation.

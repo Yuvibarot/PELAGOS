@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 01 blueprint; application implementation intentionally deferred
-**Version:** 0.2.0-foundation
+**Status:** Phase 02 shell implemented; academic content and offline data layers deferred
+**Version:** 0.3.0-shell
 **Date:** 2026-12-12
 
 ## Architecture principles
@@ -48,6 +48,7 @@ README.md
 
 curriculum/
   manifest.json                 generated, validated academic blueprint
+  summary.json                  lightweight runtime catalogue/search summary
   dependency-graph.json         department dependency graph
 
 content/
@@ -71,17 +72,19 @@ scripts/
   validate-dependency-graph.mjs
   validate-content-schema.mjs
 
-src/                            executable application (future phase)
-tests/                          unit, content, accessibility and E2E tests (future phase)
+src/                            React shell, routes, components, styles and preference/search utilities
+e2e/                            Playwright shell checks
+tests/                          future content/model/accessibility fixtures
 public/
-  assets/                       bundled fonts, icons and static fallbacks (future)
+  favicon.svg                   original PELAGOS mark
+  assets/                       future bundled fonts and static fallbacks
 ```
 
 Generated curriculum output is reproducible from the generator. It is checked in so reviewers and static hosts can inspect the full manifest without running a build step.
 
 ## Route structure
 
-All paths below are planned real routes. Phase 01 defines them; later phases implement them in vertical slices. `:id` values are validated stable IDs, not display names.
+Paths below are the target route structure. Phase 02 implements the shell, directory, department blueprint, settings, design-system and trust/academic overview routes; later phases add substantive content. `:id` values are validated stable IDs, not display names.
 
 | Family | Routes | Required state |
 |---|---|---|

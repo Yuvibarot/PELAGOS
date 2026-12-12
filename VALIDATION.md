@@ -1,33 +1,38 @@
 # PELAGOS — Validation Record
 
 **Snapshot:** 2026-12-12
-**Phase:** Phase 01 foundation
+**Phase:** Phase 02 visual identity and application shell
 
 ## Checks run
 
 | Check | Result | Notes |
 |---|---|---|
-| Workspace and Git inspection | Pass | Existing documentation and Git history preserved; no prior app implementation existed |
-| Curriculum generation | Pass | `node scripts/generate-curriculum.mjs` generated the checked-in manifest |
-| Curriculum validation | Pass | 24 departments, 96 levels, 264 modules, 264 chapters, 264 lesson blueprints; zero errors |
-| Curriculum duplicate-ID check | Pass | Generator/validator found no duplicate department, level, module, chapter or lesson IDs |
-| Curriculum prerequisite check | Pass | All blueprint prerequisites resolve to declared foundation concepts; zero missing references |
-| Curriculum cycle check | Pass | Curriculum prerequisite graph contains no cycles |
-| Dependency graph validation | Pass | 24 nodes, 41 directed edges, zero missing nodes or cycles |
-| Content schema structure | Pass | `content/schema.json` contains all required content definitions and 2020-12 declaration |
-| Application build | Not applicable | Phase 01 intentionally contains no runtime application |
-| Type checking/linting/unit tests | Not applicable | Runtime toolchain is deferred to Phase 02 |
-| Scientific claim review | Not complete | Blueprint source requirements are recorded; no lesson is scientifically reviewed |
+| Curriculum/graph/schema validators | Pass | Phase 01 validators remain clean after runtime integration |
+| Type checking | Pass | `npm run typecheck` |
+| Linting | Pass | `npm run lint` |
+| Unit tests | Pass | 2 files, 4 tests: local preferences and local curriculum search |
+| Production build | Pass with expected lazy-chunk warning | Initial JS output ~356.7 kB / 105.3 kB gzip; full manifest is isolated in a lazy ~535 kB catalogue chunk |
+| Playwright shell tests | Pass | 3 tests: landing/search, settings persistence and responsive department directory |
+| Responsive behavior | Pass | Playwright mobile viewport check at 390×844; CSS breakpoints cover narrow, tablet and desktop layouts |
+| Reduced motion | Implemented | CSS responds to `prefers-reduced-motion` and locally selected `data-motion="reduced"`; manual browser audit remains queued |
+| Scientific claim review | Not applicable to shell | No substantive scientific lesson content was added |
+
+## Performance decisions
+
+- The initial shell imports only `curriculum/summary.json`.
+- The full 21,000-line manifest is loaded dynamically for department detail routes.
+- No external fonts, CDN scripts, map tiles or heavy 3D dependencies are included.
+- The landing environment is procedural SVG/CSS, not a continuously running Canvas/WebGL simulation.
 
 ## Known limitations
 
-- The 264 lesson records are inventory blueprints, not authored lesson content.
-- The generic blueprint objectives are authoring requirements; they are not learner-facing prose.
-- Source families are requirements, not completed citations. Exact source records must be attached during authoring.
-- No runtime JSON Schema validator dependency is installed; Phase 02 must add fixture validation with a locked toolchain.
-- No runtime route, simulator, offline package, IndexedDB adapter or assessment UI exists yet.
+- PWA/service worker, IndexedDB learner data, offline packages and substantive lesson routes remain Phase 03 work.
+- Academic routes outside the shell are truthful queued states rather than completed content.
+- The full manifest chunk remains large when a department detail page is opened; future content packaging should split by department/package.
+- Browser tests required a locally installed Playwright Chromium binary and an elevated localhost bind in this environment.
+- No visual regression snapshot suite or automated axe audit is included yet.
 
-## Required validation for Phase 02
+## Required next validation
 
-Add reproducible install, typecheck, lint, unit, schema-fixture, accessibility and Playwright commands. Test IndexedDB migrations, export/import, deep links, reduced motion, bilingual parity and one authored scientific model before expanding the content batch.
+Phase 03 must add content fixture validation, IndexedDB migration/export tests, one reviewed bilingual lesson, one scientific visual model and an accessibility audit before expanding the shell’s academic depth.
 

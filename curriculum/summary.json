@@ -1,0 +1,2440 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-12",
+  "policy": {
+    "authoredLessonCount": 0,
+    "inventoryLessonPolicy": "One integrated lesson blueprint per module at foundation stage. Expansion requires substantive objectives and must not split trivial definitions into pages.",
+    "contentStatusMeaning": "Blueprint records are inventory, not published educational content."
+  },
+  "counts": {
+    "departments": 24,
+    "levels": 96,
+    "modules": 264
+  },
+  "departments": [
+    {
+      "id": "D01",
+      "name": "Oceanography & Ocean Science",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D01-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D01-L1-M01",
+              "name": "Ocean Planet and Basins",
+              "chapterId": "D01-L1-M01-C01",
+              "lessonId": "D01-L1-M01-C01-L01"
+            },
+            {
+              "id": "D01-L1-M02",
+              "name": "Seawater, Properties and Layers",
+              "chapterId": "D01-L1-M02-C01",
+              "lessonId": "D01-L1-M02-C01-L01"
+            },
+            {
+              "id": "D01-L1-M03",
+              "name": "Waves, Tides and Currents",
+              "chapterId": "D01-L1-M03-C01",
+              "lessonId": "D01-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D01-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D01-L2-M04",
+              "name": "Physical Oceanography",
+              "chapterId": "D01-L2-M04-C01",
+              "lessonId": "D01-L2-M04-C01-L01"
+            },
+            {
+              "id": "D01-L2-M05",
+              "name": "Chemical and Biological Oceanography",
+              "chapterId": "D01-L2-M05-C01",
+              "lessonId": "D01-L2-M05-C01-L01"
+            },
+            {
+              "id": "D01-L2-M06",
+              "name": "Observations, Sampling and Data",
+              "chapterId": "D01-L2-M06-C01",
+              "lessonId": "D01-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D01-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D01-L3-M07",
+              "name": "Air–Sea Interaction and Climate",
+              "chapterId": "D01-L3-M07-C01",
+              "lessonId": "D01-L3-M07-C01-L01"
+            },
+            {
+              "id": "D01-L3-M08",
+              "name": "Ocean Circulation Dynamics",
+              "chapterId": "D01-L3-M08-C01",
+              "lessonId": "D01-L3-M08-C01-L01"
+            },
+            {
+              "id": "D01-L3-M09",
+              "name": "Ocean Models and Uncertainty",
+              "chapterId": "D01-L3-M09-C01",
+              "lessonId": "D01-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D01-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D01-L4-M10",
+              "name": "Current Research Questions",
+              "chapterId": "D01-L4-M10-C01",
+              "lessonId": "D01-L4-M10-C01-L01"
+            },
+            {
+              "id": "D01-L4-M11",
+              "name": "Literature Reading and Reproducible Ocean Analysis",
+              "chapterId": "D01-L4-M11-C01",
+              "lessonId": "D01-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "Marine Geology & Geophysics",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D02-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D02-L1-M01",
+              "name": "Earth Structure and Seafloor",
+              "chapterId": "D02-L1-M01-C01",
+              "lessonId": "D02-L1-M01-C01-L01"
+            },
+            {
+              "id": "D02-L1-M02",
+              "name": "Rocks, Sediments and Landforms",
+              "chapterId": "D02-L1-M02-C01",
+              "lessonId": "D02-L1-M02-C01-L01"
+            },
+            {
+              "id": "D02-L1-M03",
+              "name": "Earthquakes and Volcanoes",
+              "chapterId": "D02-L1-M03-C01",
+              "lessonId": "D02-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D02-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D02-L2-M04",
+              "name": "Plate Tectonics",
+              "chapterId": "D02-L2-M04-C01",
+              "lessonId": "D02-L2-M04-C01-L01"
+            },
+            {
+              "id": "D02-L2-M05",
+              "name": "Marine Sedimentology",
+              "chapterId": "D02-L2-M05-C01",
+              "lessonId": "D02-L2-M05-C01-L01"
+            },
+            {
+              "id": "D02-L2-M06",
+              "name": "Geophysical Observation Methods",
+              "chapterId": "D02-L2-M06-C01",
+              "lessonId": "D02-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D02-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D02-L3-M07",
+              "name": "Seismic Methods",
+              "chapterId": "D02-L3-M07-C01",
+              "lessonId": "D02-L3-M07-C01-L01"
+            },
+            {
+              "id": "D02-L3-M08",
+              "name": "Gravity, Magnetics and Heat Flow",
+              "chapterId": "D02-L3-M08-C01",
+              "lessonId": "D02-L3-M08-C01-L01"
+            },
+            {
+              "id": "D02-L3-M09",
+              "name": "Basin and Hazard Interpretation",
+              "chapterId": "D02-L3-M09-C01",
+              "lessonId": "D02-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D02-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D02-L4-M10",
+              "name": "Inverse Problems and Geohazards",
+              "chapterId": "D02-L4-M10-C01",
+              "lessonId": "D02-L4-M10-C01-L01"
+            },
+            {
+              "id": "D02-L4-M11",
+              "name": "Open Marine Geophysics Literature",
+              "chapterId": "D02-L4-M11-C01",
+              "lessonId": "D02-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "Hydrography & Ocean Mapping",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D03-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D03-L1-M01",
+              "name": "What Hydrographers Measure",
+              "chapterId": "D03-L1-M01-C01",
+              "lessonId": "D03-L1-M01-C01-L01"
+            },
+            {
+              "id": "D03-L1-M02",
+              "name": "Soundings, Datums and Charts",
+              "chapterId": "D03-L1-M02-C01",
+              "lessonId": "D03-L1-M02-C01-L01"
+            },
+            {
+              "id": "D03-L1-M03",
+              "name": "Survey Day Narrative",
+              "chapterId": "D03-L1-M03-C01",
+              "lessonId": "D03-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D03-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D03-L2-M04",
+              "name": "Survey Planning",
+              "chapterId": "D03-L2-M04-C01",
+              "lessonId": "D03-L2-M04-C01-L01"
+            },
+            {
+              "id": "D03-L2-M05",
+              "name": "Singlebeam and Multibeam Echo Sounding",
+              "chapterId": "D03-L2-M05-C01",
+              "lessonId": "D03-L2-M05-C01-L01"
+            },
+            {
+              "id": "D03-L2-M06",
+              "name": "Quality Control and Deliverables",
+              "chapterId": "D03-L2-M06-C01",
+              "lessonId": "D03-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D03-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D03-L3-M07",
+              "name": "Uncertainty Budgets and Standards",
+              "chapterId": "D03-L3-M07-C01",
+              "lessonId": "D03-L3-M07-C01-L01"
+            },
+            {
+              "id": "D03-L3-M08",
+              "name": "Patch Tests and Calibration Concepts",
+              "chapterId": "D03-L3-M08-C01",
+              "lessonId": "D03-L3-M08-C01-L01"
+            },
+            {
+              "id": "D03-L3-M09",
+              "name": "Modern Seafloor Mapping Workflows",
+              "chapterId": "D03-L3-M09-C01",
+              "lessonId": "D03-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D03-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D03-L4-M10",
+              "name": "Research Survey Design",
+              "chapterId": "D03-L4-M10-C01",
+              "lessonId": "D03-L4-M10-C01-L01"
+            },
+            {
+              "id": "D03-L4-M11",
+              "name": "Bathymetric Data Quality and Reproducibility",
+              "chapterId": "D03-L4-M11-C01",
+              "lessonId": "D03-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "GIS & Geospatial Engineering",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D04-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D04-L1-M01",
+              "name": "Maps, Coordinates and Scale",
+              "chapterId": "D04-L1-M01-C01",
+              "lessonId": "D04-L1-M01-C01-L01"
+            },
+            {
+              "id": "D04-L1-M02",
+              "name": "Layers and Spatial Questions",
+              "chapterId": "D04-L1-M02-C01",
+              "lessonId": "D04-L1-M02-C01-L01"
+            },
+            {
+              "id": "D04-L1-M03",
+              "name": "Reading a Nautical Map",
+              "chapterId": "D04-L1-M03-C01",
+              "lessonId": "D04-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D04-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D04-L2-M04",
+              "name": "Coordinate Reference Systems",
+              "chapterId": "D04-L2-M04-C01",
+              "lessonId": "D04-L2-M04-C01-L01"
+            },
+            {
+              "id": "D04-L2-M05",
+              "name": "Vector, Raster and Terrain",
+              "chapterId": "D04-L2-M05-C01",
+              "lessonId": "D04-L2-M05-C01-L01"
+            },
+            {
+              "id": "D04-L2-M06",
+              "name": "Spatial Analysis Workflows",
+              "chapterId": "D04-L2-M06-C01",
+              "lessonId": "D04-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D04-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D04-L3-M07",
+              "name": "Geodesy and Transformations",
+              "chapterId": "D04-L3-M07-C01",
+              "lessonId": "D04-L3-M07-C01-L01"
+            },
+            {
+              "id": "D04-L3-M08",
+              "name": "Uncertainty, Topology and Metadata",
+              "chapterId": "D04-L3-M08-C01",
+              "lessonId": "D04-L3-M08-C01-L01"
+            },
+            {
+              "id": "D04-L3-M09",
+              "name": "3D Geospatial Products",
+              "chapterId": "D04-L3-M09-C01",
+              "lessonId": "D04-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D04-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D04-L4-M10",
+              "name": "Spatial Statistics",
+              "chapterId": "D04-L4-M10-C01",
+              "lessonId": "D04-L4-M10-C01-L01"
+            },
+            {
+              "id": "D04-L4-M11",
+              "name": "Reproducible Geospatial Research",
+              "chapterId": "D04-L4-M11-C01",
+              "lessonId": "D04-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "Satellite Remote Sensing",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D05-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D05-L1-M01",
+              "name": "Seeing Earth from Space",
+              "chapterId": "D05-L1-M01-C01",
+              "lessonId": "D05-L1-M01-C01-L01"
+            },
+            {
+              "id": "D05-L1-M02",
+              "name": "Light, Wavelengths and Pixels",
+              "chapterId": "D05-L1-M02-C01",
+              "lessonId": "D05-L1-M02-C01-L01"
+            },
+            {
+              "id": "D05-L1-M03",
+              "name": "Ocean Images",
+              "chapterId": "D05-L1-M03-C01",
+              "lessonId": "D05-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D05-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D05-L2-M04",
+              "name": "Sensors and Orbits",
+              "chapterId": "D05-L2-M04-C01",
+              "lessonId": "D05-L2-M04-C01-L01"
+            },
+            {
+              "id": "D05-L2-M05",
+              "name": "Preprocessing and Classification",
+              "chapterId": "D05-L2-M05-C01",
+              "lessonId": "D05-L2-M05-C01-L01"
+            },
+            {
+              "id": "D05-L2-M06",
+              "name": "Ocean and Coastal Applications",
+              "chapterId": "D05-L2-M06-C01",
+              "lessonId": "D05-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D05-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D05-L3-M07",
+              "name": "Radiative Transfer Concepts",
+              "chapterId": "D05-L3-M07-C01",
+              "lessonId": "D05-L3-M07-C01-L01"
+            },
+            {
+              "id": "D05-L3-M08",
+              "name": "Atmospheric and Water-Column Effects",
+              "chapterId": "D05-L3-M08-C01",
+              "lessonId": "D05-L3-M08-C01-L01"
+            },
+            {
+              "id": "D05-L3-M09",
+              "name": "Validation and Error Analysis",
+              "chapterId": "D05-L3-M09-C01",
+              "lessonId": "D05-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D05-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D05-L4-M10",
+              "name": "Advanced Retrievals",
+              "chapterId": "D05-L4-M10-C01",
+              "lessonId": "D05-L4-M10-C01-L01"
+            },
+            {
+              "id": "D05-L4-M11",
+              "name": "Open Earth Observation Research",
+              "chapterId": "D05-L4-M11-C01",
+              "lessonId": "D05-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "Underwater Acoustics & Sonar",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D06-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D06-L1-M01",
+              "name": "Sound Underwater",
+              "chapterId": "D06-L1-M01-C01",
+              "lessonId": "D06-L1-M01-C01-L01"
+            },
+            {
+              "id": "D06-L1-M02",
+              "name": "Echoes and Sonograms",
+              "chapterId": "D06-L1-M02-C01",
+              "lessonId": "D06-L1-M02-C01-L01"
+            },
+            {
+              "id": "D06-L1-M03",
+              "name": "Sonar in Exploration",
+              "chapterId": "D06-L1-M03-C01",
+              "lessonId": "D06-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D06-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D06-L2-M04",
+              "name": "Wave Physics and Decibels",
+              "chapterId": "D06-L2-M04-C01",
+              "lessonId": "D06-L2-M04-C01-L01"
+            },
+            {
+              "id": "D06-L2-M05",
+              "name": "Singlebeam, Multibeam and Side-Scan",
+              "chapterId": "D06-L2-M05-C01",
+              "lessonId": "D06-L2-M05-C01-L01"
+            },
+            {
+              "id": "D06-L2-M06",
+              "name": "Acoustic Data Interpretation",
+              "chapterId": "D06-L2-M06-C01",
+              "lessonId": "D06-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D06-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D06-L3-M07",
+              "name": "Propagation, Refraction and Scattering",
+              "chapterId": "D06-L3-M07-C01",
+              "lessonId": "D06-L3-M07-C01-L01"
+            },
+            {
+              "id": "D06-L3-M08",
+              "name": "Beamforming and Signal Processing",
+              "chapterId": "D06-L3-M08-C01",
+              "lessonId": "D06-L3-M08-C01-L01"
+            },
+            {
+              "id": "D06-L3-M09",
+              "name": "Detection and Classification Limits",
+              "chapterId": "D06-L3-M09-C01",
+              "lessonId": "D06-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D06-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D06-L4-M10",
+              "name": "Inverse Acoustic Problems",
+              "chapterId": "D06-L4-M10-C01",
+              "lessonId": "D06-L4-M10-C01-L01"
+            },
+            {
+              "id": "D06-L4-M11",
+              "name": "Sonar Literature and Experiment Design",
+              "chapterId": "D06-L4-M11-C01",
+              "lessonId": "D06-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "name": "Navigation & Positioning Systems",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D07-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D07-L1-M01",
+              "name": "How Machines Know Where They Are",
+              "chapterId": "D07-L1-M01-C01",
+              "lessonId": "D07-L1-M01-C01-L01"
+            },
+            {
+              "id": "D07-L1-M02",
+              "name": "Frames, Coordinates and Time",
+              "chapterId": "D07-L1-M02-C01",
+              "lessonId": "D07-L1-M02-C01-L01"
+            },
+            {
+              "id": "D07-L1-M03",
+              "name": "Positioning Stories",
+              "chapterId": "D07-L1-M03-C01",
+              "lessonId": "D07-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D07-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D07-L2-M04",
+              "name": "GNSS",
+              "chapterId": "D07-L2-M04-C01",
+              "lessonId": "D07-L2-M04-C01-L01"
+            },
+            {
+              "id": "D07-L2-M05",
+              "name": "INS and Dead Reckoning",
+              "chapterId": "D07-L2-M05-C01",
+              "lessonId": "D07-L2-M05-C01-L01"
+            },
+            {
+              "id": "D07-L2-M06",
+              "name": "Acoustic Positioning",
+              "chapterId": "D07-L2-M06-C01",
+              "lessonId": "D07-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D07-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D07-L3-M07",
+              "name": "Error Propagation and Geodesy",
+              "chapterId": "D07-L3-M07-C01",
+              "lessonId": "D07-L3-M07-C01-L01"
+            },
+            {
+              "id": "D07-L3-M08",
+              "name": "Kalman Filtering Concepts",
+              "chapterId": "D07-L3-M08-C01",
+              "lessonId": "D07-L3-M08-C01-L01"
+            },
+            {
+              "id": "D07-L3-M09",
+              "name": "Integrated Navigation and Integrity",
+              "chapterId": "D07-L3-M09-C01",
+              "lessonId": "D07-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D07-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D07-L4-M10",
+              "name": "Estimation Theory",
+              "chapterId": "D07-L4-M10-C01",
+              "lessonId": "D07-L4-M10-C01-L01"
+            },
+            {
+              "id": "D07-L4-M11",
+              "name": "Navigation Research and Experiment Design",
+              "chapterId": "D07-L4-M11-C01",
+              "lessonId": "D07-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "name": "Marine Robotics & Autonomous Systems",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D08-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D08-L1-M01",
+              "name": "Robots at Sea",
+              "chapterId": "D08-L1-M01-C01",
+              "lessonId": "D08-L1-M01-C01-L01"
+            },
+            {
+              "id": "D08-L1-M02",
+              "name": "Vehicle Types and Missions",
+              "chapterId": "D08-L1-M02-C01",
+              "lessonId": "D08-L1-M02-C01-L01"
+            },
+            {
+              "id": "D08-L1-M03",
+              "name": "Autonomy Vocabulary",
+              "chapterId": "D08-L1-M03-C01",
+              "lessonId": "D08-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D08-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D08-L2-M04",
+              "name": "AUV and ROV Systems",
+              "chapterId": "D08-L2-M04-C01",
+              "lessonId": "D08-L2-M04-C01-L01"
+            },
+            {
+              "id": "D08-L2-M05",
+              "name": "Mission Planning",
+              "chapterId": "D08-L2-M05-C01",
+              "lessonId": "D08-L2-M05-C01-L01"
+            },
+            {
+              "id": "D08-L2-M06",
+              "name": "Sensors, Actuators and Telemetry",
+              "chapterId": "D08-L2-M06-C01",
+              "lessonId": "D08-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D08-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D08-L3-M07",
+              "name": "Guidance, Navigation and Control",
+              "chapterId": "D08-L3-M07-C01",
+              "lessonId": "D08-L3-M07-C01-L01"
+            },
+            {
+              "id": "D08-L3-M08",
+              "name": "Autonomy and Fault Handling",
+              "chapterId": "D08-L3-M08-C01",
+              "lessonId": "D08-L3-M08-C01-L01"
+            },
+            {
+              "id": "D08-L3-M09",
+              "name": "Multi-Sensor Perception",
+              "chapterId": "D08-L3-M09-C01",
+              "lessonId": "D08-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D08-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D08-L4-M10",
+              "name": "Marine Autonomy Research",
+              "chapterId": "D08-L4-M10-C01",
+              "lessonId": "D08-L4-M10-C01-L01"
+            },
+            {
+              "id": "D08-L4-M11",
+              "name": "Field Experiment Reproducibility",
+              "chapterId": "D08-L4-M11-C01",
+              "lessonId": "D08-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "name": "Submarines & Manned Submersibles",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D09-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D09-L1-M01",
+              "name": "Human Exploration Below the Surface",
+              "chapterId": "D09-L1-M01-C01",
+              "lessonId": "D09-L1-M01-C01-L01"
+            },
+            {
+              "id": "D09-L1-M02",
+              "name": "Buoyancy and Pressure Intuition",
+              "chapterId": "D09-L1-M02-C01",
+              "lessonId": "D09-L1-M02-C01-L01"
+            },
+            {
+              "id": "D09-L1-M03",
+              "name": "Vehicle Mission Profiles",
+              "chapterId": "D09-L1-M03-C01",
+              "lessonId": "D09-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D09-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D09-L2-M04",
+              "name": "Vehicle Systems",
+              "chapterId": "D09-L2-M04-C01",
+              "lessonId": "D09-L2-M04-C01-L01"
+            },
+            {
+              "id": "D09-L2-M05",
+              "name": "Buoyancy, Trim and Stability",
+              "chapterId": "D09-L2-M05-C01",
+              "lessonId": "D09-L2-M05-C01-L01"
+            },
+            {
+              "id": "D09-L2-M06",
+              "name": "Human Factors and Mission Constraints",
+              "chapterId": "D09-L2-M06-C01",
+              "lessonId": "D09-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D09-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D09-L3-M07",
+              "name": "Pressure, Materials and Risk Concepts",
+              "chapterId": "D09-L3-M07-C01",
+              "lessonId": "D09-L3-M07-C01-L01"
+            },
+            {
+              "id": "D09-L3-M08",
+              "name": "Life-Support Awareness",
+              "chapterId": "D09-L3-M08-C01",
+              "lessonId": "D09-L3-M08-C01-L01"
+            },
+            {
+              "id": "D09-L3-M09",
+              "name": "Operations and Certification Boundaries",
+              "chapterId": "D09-L3-M09-C01",
+              "lessonId": "D09-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D09-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D09-L4-M10",
+              "name": "Historical and Current Design Research",
+              "chapterId": "D09-L4-M10-C01",
+              "lessonId": "D09-L4-M10-C01-L01"
+            },
+            {
+              "id": "D09-L4-M11",
+              "name": "Ethics, Risk and Human Exploration",
+              "chapterId": "D09-L4-M11-C01",
+              "lessonId": "D09-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "name": "Oceanographic Instruments & Sensors",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D10-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D10-L1-M01",
+              "name": "Measuring the Ocean",
+              "chapterId": "D10-L1-M01-C01",
+              "lessonId": "D10-L1-M01-C01-L01"
+            },
+            {
+              "id": "D10-L1-M02",
+              "name": "Sensors and Signals",
+              "chapterId": "D10-L1-M02-C01",
+              "lessonId": "D10-L1-M02-C01-L01"
+            },
+            {
+              "id": "D10-L1-M03",
+              "name": "Calibration as Trust",
+              "chapterId": "D10-L1-M03-C01",
+              "lessonId": "D10-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D10-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D10-L2-M04",
+              "name": "CTD and Water Sampling",
+              "chapterId": "D10-L2-M04-C01",
+              "lessonId": "D10-L2-M04-C01-L01"
+            },
+            {
+              "id": "D10-L2-M05",
+              "name": "Optical, Acoustic and Chemical Sensors",
+              "chapterId": "D10-L2-M05-C01",
+              "lessonId": "D10-L2-M05-C01-L01"
+            },
+            {
+              "id": "D10-L2-M06",
+              "name": "Data Quality and Maintenance Concepts",
+              "chapterId": "D10-L2-M06-C01",
+              "lessonId": "D10-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D10-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D10-L3-M07",
+              "name": "Sensor Physics and Response",
+              "chapterId": "D10-L3-M07-C01",
+              "lessonId": "D10-L3-M07-C01-L01"
+            },
+            {
+              "id": "D10-L3-M08",
+              "name": "Calibration, Drift and Uncertainty",
+              "chapterId": "D10-L3-M08-C01",
+              "lessonId": "D10-L3-M08-C01-L01"
+            },
+            {
+              "id": "D10-L3-M09",
+              "name": "Instrument Integration",
+              "chapterId": "D10-L3-M09-C01",
+              "lessonId": "D10-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D10-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D10-L4-M10",
+              "name": "Experimental Sensor Design",
+              "chapterId": "D10-L4-M10-C01",
+              "lessonId": "D10-L4-M10-C01-L01"
+            },
+            {
+              "id": "D10-L4-M11",
+              "name": "Instrumentation Literature and Reproducibility",
+              "chapterId": "D10-L4-M11-C01",
+              "lessonId": "D10-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "name": "Research Vessels & Maritime Operations",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D11-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D11-L1-M01",
+              "name": "A Research Vessel as a Floating Laboratory",
+              "chapterId": "D11-L1-M01-C01",
+              "lessonId": "D11-L1-M01-C01-L01"
+            },
+            {
+              "id": "D11-L1-M02",
+              "name": "Deck, Bridge and Lab Roles",
+              "chapterId": "D11-L1-M02-C01",
+              "lessonId": "D11-L1-M02-C01-L01"
+            },
+            {
+              "id": "D11-L1-M03",
+              "name": "Expedition Rhythm",
+              "chapterId": "D11-L1-M03-C01",
+              "lessonId": "D11-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D11-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D11-L2-M04",
+              "name": "Vessel Systems and Survey Operations",
+              "chapterId": "D11-L2-M04-C01",
+              "lessonId": "D11-L2-M04-C01-L01"
+            },
+            {
+              "id": "D11-L2-M05",
+              "name": "Watchkeeping and Data Handoffs",
+              "chapterId": "D11-L2-M05-C01",
+              "lessonId": "D11-L2-M05-C01-L01"
+            },
+            {
+              "id": "D11-L2-M06",
+              "name": "Logistics and Environmental Constraints",
+              "chapterId": "D11-L2-M06-C01",
+              "lessonId": "D11-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D11-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D11-L3-M07",
+              "name": "Survey Readiness and Risk",
+              "chapterId": "D11-L3-M07-C01",
+              "lessonId": "D11-L3-M07-C01-L01"
+            },
+            {
+              "id": "D11-L3-M08",
+              "name": "Dynamic Positioning Concepts",
+              "chapterId": "D11-L3-M08-C01",
+              "lessonId": "D11-L3-M08-C01-L01"
+            },
+            {
+              "id": "D11-L3-M09",
+              "name": "Operational Data Management",
+              "chapterId": "D11-L3-M09-C01",
+              "lessonId": "D11-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D11-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D11-L4-M10",
+              "name": "Expedition Science Operations",
+              "chapterId": "D11-L4-M10-C01",
+              "lessonId": "D11-L4-M10-C01-L01"
+            },
+            {
+              "id": "D11-L4-M11",
+              "name": "Vessel-Based Research Planning",
+              "chapterId": "D11-L4-M11-C01",
+              "lessonId": "D11-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "name": "Offshore & Subsea Engineering",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D12-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D12-L1-M01",
+              "name": "Infrastructure Beneath the Sea",
+              "chapterId": "D12-L1-M01-C01",
+              "lessonId": "D12-L1-M01-C01-L01"
+            },
+            {
+              "id": "D12-L1-M02",
+              "name": "Loads, Materials and Environment",
+              "chapterId": "D12-L1-M02-C01",
+              "lessonId": "D12-L1-M02-C01-L01"
+            },
+            {
+              "id": "D12-L1-M03",
+              "name": "Subsea Vocabulary",
+              "chapterId": "D12-L1-M03-C01",
+              "lessonId": "D12-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D12-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D12-L2-M04",
+              "name": "Offshore Structures",
+              "chapterId": "D12-L2-M04-C01",
+              "lessonId": "D12-L2-M04-C01-L01"
+            },
+            {
+              "id": "D12-L2-M05",
+              "name": "Umbilicals, Pipelines and Cables",
+              "chapterId": "D12-L2-M05-C01",
+              "lessonId": "D12-L2-M05-C01-L01"
+            },
+            {
+              "id": "D12-L2-M06",
+              "name": "Inspection and Monitoring Concepts",
+              "chapterId": "D12-L2-M06-C01",
+              "lessonId": "D12-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D12-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D12-L3-M07",
+              "name": "Hydrodynamic and Environmental Loads",
+              "chapterId": "D12-L3-M07-C01",
+              "lessonId": "D12-L3-M07-C01-L01"
+            },
+            {
+              "id": "D12-L3-M08",
+              "name": "Reliability and Integrity",
+              "chapterId": "D12-L3-M08-C01",
+              "lessonId": "D12-L3-M08-C01-L01"
+            },
+            {
+              "id": "D12-L3-M09",
+              "name": "Subsea Systems Integration",
+              "chapterId": "D12-L3-M09-C01",
+              "lessonId": "D12-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D12-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D12-L4-M10",
+              "name": "Risk, Reliability and Sustainability",
+              "chapterId": "D12-L4-M10-C01",
+              "lessonId": "D12-L4-M10-C01-L01"
+            },
+            {
+              "id": "D12-L4-M11",
+              "name": "Engineering Case-Study Reading",
+              "chapterId": "D12-L4-M11-C01",
+              "lessonId": "D12-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "name": "Marine Biology, Ecology & Conservation",
+      "focus": "ocean-core",
+      "levels": [
+        {
+          "id": "D13-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D13-L1-M01",
+              "name": "Ocean Life and Habitats",
+              "chapterId": "D13-L1-M01-C01",
+              "lessonId": "D13-L1-M01-C01-L01"
+            },
+            {
+              "id": "D13-L1-M02",
+              "name": "Food Webs and Adaptation",
+              "chapterId": "D13-L1-M02-C01",
+              "lessonId": "D13-L1-M02-C01-L01"
+            },
+            {
+              "id": "D13-L1-M03",
+              "name": "Human Impacts",
+              "chapterId": "D13-L1-M03-C01",
+              "lessonId": "D13-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D13-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D13-L2-M04",
+              "name": "Population and Community Ecology",
+              "chapterId": "D13-L2-M04-C01",
+              "lessonId": "D13-L2-M04-C01-L01"
+            },
+            {
+              "id": "D13-L2-M05",
+              "name": "Sampling and Biodiversity",
+              "chapterId": "D13-L2-M05-C01",
+              "lessonId": "D13-L2-M05-C01-L01"
+            },
+            {
+              "id": "D13-L2-M06",
+              "name": "Conservation Tools",
+              "chapterId": "D13-L2-M06-C01",
+              "lessonId": "D13-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D13-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D13-L3-M07",
+              "name": "Ecosystem Function and Change",
+              "chapterId": "D13-L3-M07-C01",
+              "lessonId": "D13-L3-M07-C01-L01"
+            },
+            {
+              "id": "D13-L3-M08",
+              "name": "Marine Protected Areas",
+              "chapterId": "D13-L3-M08-C01",
+              "lessonId": "D13-L3-M08-C01-L01"
+            },
+            {
+              "id": "D13-L3-M09",
+              "name": "Quantitative Ecology",
+              "chapterId": "D13-L3-M09-C01",
+              "lessonId": "D13-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D13-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D13-L4-M10",
+              "name": "Conservation Evidence",
+              "chapterId": "D13-L4-M10-C01",
+              "lessonId": "D13-L4-M10-C01-L01"
+            },
+            {
+              "id": "D13-L4-M11",
+              "name": "Reproducible Ecological Research",
+              "chapterId": "D13-L4-M11-C01",
+              "lessonId": "D13-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "name": "Artificial Intelligence for Ocean Exploration",
+      "focus": "technology-core",
+      "levels": [
+        {
+          "id": "D14-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D14-L1-M01",
+              "name": "What AI Can and Cannot Do at Sea",
+              "chapterId": "D14-L1-M01-C01",
+              "lessonId": "D14-L1-M01-C01-L01"
+            },
+            {
+              "id": "D14-L1-M02",
+              "name": "Data, Labels and Sensors",
+              "chapterId": "D14-L1-M02-C01",
+              "lessonId": "D14-L1-M02-C01-L01"
+            },
+            {
+              "id": "D14-L1-M03",
+              "name": "Responsible Automation",
+              "chapterId": "D14-L1-M03-C01",
+              "lessonId": "D14-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D14-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D14-L2-M04",
+              "name": "Supervised Learning",
+              "chapterId": "D14-L2-M04-C01",
+              "lessonId": "D14-L2-M04-C01-L01"
+            },
+            {
+              "id": "D14-L2-M05",
+              "name": "Computer Vision for Marine Data",
+              "chapterId": "D14-L2-M05-C01",
+              "lessonId": "D14-L2-M05-C01-L01"
+            },
+            {
+              "id": "D14-L2-M06",
+              "name": "Time Series and Anomaly Detection",
+              "chapterId": "D14-L2-M06-C01",
+              "lessonId": "D14-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D14-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D14-L3-M07",
+              "name": "Deep Learning and Representation",
+              "chapterId": "D14-L3-M07-C01",
+              "lessonId": "D14-L3-M07-C01-L01"
+            },
+            {
+              "id": "D14-L3-M08",
+              "name": "Domain Shift and Uncertainty",
+              "chapterId": "D14-L3-M08-C01",
+              "lessonId": "D14-L3-M08-C01-L01"
+            },
+            {
+              "id": "D14-L3-M09",
+              "name": "Edge and Onboard AI",
+              "chapterId": "D14-L3-M09-C01",
+              "lessonId": "D14-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D14-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D14-L4-M10",
+              "name": "Scientific ML",
+              "chapterId": "D14-L4-M10-C01",
+              "lessonId": "D14-L4-M10-C01-L01"
+            },
+            {
+              "id": "D14-L4-M11",
+              "name": "Reproducible Marine AI Research",
+              "chapterId": "D14-L4-M11-C01",
+              "lessonId": "D14-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "name": "Marine Data Science & Scientific Computing",
+      "focus": "technology-core",
+      "levels": [
+        {
+          "id": "D15-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D15-L1-M01",
+              "name": "From Measurement to Evidence",
+              "chapterId": "D15-L1-M01-C01",
+              "lessonId": "D15-L1-M01-C01-L01"
+            },
+            {
+              "id": "D15-L1-M02",
+              "name": "Tables, Plots and Units",
+              "chapterId": "D15-L1-M02-C01",
+              "lessonId": "D15-L1-M02-C01-L01"
+            },
+            {
+              "id": "D15-L1-M03",
+              "name": "Reproducibility Intuition",
+              "chapterId": "D15-L1-M03-C01",
+              "lessonId": "D15-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D15-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D15-L2-M04",
+              "name": "Python for Scientific Data",
+              "chapterId": "D15-L2-M04-C01",
+              "lessonId": "D15-L2-M04-C01-L01"
+            },
+            {
+              "id": "D15-L2-M05",
+              "name": "Cleaning, Quality Control and Visualization",
+              "chapterId": "D15-L2-M05-C01",
+              "lessonId": "D15-L2-M05-C01-L01"
+            },
+            {
+              "id": "D15-L2-M06",
+              "name": "Statistics for Ocean Data",
+              "chapterId": "D15-L2-M06-C01",
+              "lessonId": "D15-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D15-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D15-L3-M07",
+              "name": "Numerical Methods",
+              "chapterId": "D15-L3-M07-C01",
+              "lessonId": "D15-L3-M07-C01-L01"
+            },
+            {
+              "id": "D15-L3-M08",
+              "name": "Spatiotemporal Analysis",
+              "chapterId": "D15-L3-M08-C01",
+              "lessonId": "D15-L3-M08-C01-L01"
+            },
+            {
+              "id": "D15-L3-M09",
+              "name": "Scientific Workflows and Performance",
+              "chapterId": "D15-L3-M09-C01",
+              "lessonId": "D15-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D15-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D15-L4-M10",
+              "name": "Uncertainty Quantification",
+              "chapterId": "D15-L4-M10-C01",
+              "lessonId": "D15-L4-M10-C01-L01"
+            },
+            {
+              "id": "D15-L4-M11",
+              "name": "Reproducible Research Projects",
+              "chapterId": "D15-L4-M11-C01",
+              "lessonId": "D15-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "name": "Engineering Mathematics",
+      "focus": "technology-core",
+      "levels": [
+        {
+          "id": "D16-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D16-L1-M01",
+              "name": "Quantities, Units and Proportions",
+              "chapterId": "D16-L1-M01-C01",
+              "lessonId": "D16-L1-M01-C01-L01"
+            },
+            {
+              "id": "D16-L1-M02",
+              "name": "Graphs and Change",
+              "chapterId": "D16-L1-M02-C01",
+              "lessonId": "D16-L1-M02-C01-L01"
+            },
+            {
+              "id": "D16-L1-M03",
+              "name": "Vectors in the Real World",
+              "chapterId": "D16-L1-M03-C01",
+              "lessonId": "D16-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D16-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D16-L2-M04",
+              "name": "Calculus",
+              "chapterId": "D16-L2-M04-C01",
+              "lessonId": "D16-L2-M04-C01-L01"
+            },
+            {
+              "id": "D16-L2-M05",
+              "name": "Linear Algebra",
+              "chapterId": "D16-L2-M05-C01",
+              "lessonId": "D16-L2-M05-C01-L01"
+            },
+            {
+              "id": "D16-L2-M06",
+              "name": "Differential Equations and Probability",
+              "chapterId": "D16-L2-M06-C01",
+              "lessonId": "D16-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D16-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D16-L3-M07",
+              "name": "Numerical Linear Algebra",
+              "chapterId": "D16-L3-M07-C01",
+              "lessonId": "D16-L3-M07-C01-L01"
+            },
+            {
+              "id": "D16-L3-M08",
+              "name": "Vector Calculus and PDE Intuition",
+              "chapterId": "D16-L3-M08-C01",
+              "lessonId": "D16-L3-M08-C01-L01"
+            },
+            {
+              "id": "D16-L3-M09",
+              "name": "Estimation and Optimization",
+              "chapterId": "D16-L3-M09-C01",
+              "lessonId": "D16-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D16-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D16-L4-M10",
+              "name": "Mathematical Modeling",
+              "chapterId": "D16-L4-M10-C01",
+              "lessonId": "D16-L4-M10-C01-L01"
+            },
+            {
+              "id": "D16-L4-M11",
+              "name": "Reading Technical Derivations",
+              "chapterId": "D16-L4-M11-C01",
+              "lessonId": "D16-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "name": "Applied Physics & Fluid Mechanics",
+      "focus": "technology-core",
+      "levels": [
+        {
+          "id": "D17-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D17-L1-M01",
+              "name": "Forces, Energy and Motion",
+              "chapterId": "D17-L1-M01-C01",
+              "lessonId": "D17-L1-M01-C01-L01"
+            },
+            {
+              "id": "D17-L1-M02",
+              "name": "Pressure, Density and Buoyancy",
+              "chapterId": "D17-L1-M02-C01",
+              "lessonId": "D17-L1-M02-C01-L01"
+            },
+            {
+              "id": "D17-L1-M03",
+              "name": "Fluids in Nature",
+              "chapterId": "D17-L1-M03-C01",
+              "lessonId": "D17-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D17-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D17-L2-M04",
+              "name": "Fluid Statics",
+              "chapterId": "D17-L2-M04-C01",
+              "lessonId": "D17-L2-M04-C01-L01"
+            },
+            {
+              "id": "D17-L2-M05",
+              "name": "Fluid Dynamics",
+              "chapterId": "D17-L2-M05-C01",
+              "lessonId": "D17-L2-M05-C01-L01"
+            },
+            {
+              "id": "D17-L2-M06",
+              "name": "Waves and Oscillations",
+              "chapterId": "D17-L2-M06-C01",
+              "lessonId": "D17-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D17-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D17-L3-M07",
+              "name": "Viscous and Turbulent Flow",
+              "chapterId": "D17-L3-M07-C01",
+              "lessonId": "D17-L3-M07-C01-L01"
+            },
+            {
+              "id": "D17-L3-M08",
+              "name": "Stratification and Rotation",
+              "chapterId": "D17-L3-M08-C01",
+              "lessonId": "D17-L3-M08-C01-L01"
+            },
+            {
+              "id": "D17-L3-M09",
+              "name": "Modeling and Dimensionless Numbers",
+              "chapterId": "D17-L3-M09-C01",
+              "lessonId": "D17-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D17-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D17-L4-M10",
+              "name": "Computational Fluid Concepts",
+              "chapterId": "D17-L4-M10-C01",
+              "lessonId": "D17-L4-M10-C01-L01"
+            },
+            {
+              "id": "D17-L4-M11",
+              "name": "Physical Modeling and Validation",
+              "chapterId": "D17-L4-M11-C01",
+              "lessonId": "D17-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "name": "Electronics, Control & Instrumentation",
+      "focus": "technology-core",
+      "levels": [
+        {
+          "id": "D18-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D18-L1-M01",
+              "name": "Signals, Circuits and Measurements",
+              "chapterId": "D18-L1-M01-C01",
+              "lessonId": "D18-L1-M01-C01-L01"
+            },
+            {
+              "id": "D18-L1-M02",
+              "name": "Feedback Intuition",
+              "chapterId": "D18-L1-M02-C01",
+              "lessonId": "D18-L1-M02-C01-L01"
+            },
+            {
+              "id": "D18-L1-M03",
+              "name": "Embedded Systems at Sea",
+              "chapterId": "D18-L1-M03-C01",
+              "lessonId": "D18-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D18-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D18-L2-M04",
+              "name": "Analog and Digital Electronics",
+              "chapterId": "D18-L2-M04-C01",
+              "lessonId": "D18-L2-M04-C01-L01"
+            },
+            {
+              "id": "D18-L2-M05",
+              "name": "Microcontrollers and Interfaces",
+              "chapterId": "D18-L2-M05-C01",
+              "lessonId": "D18-L2-M05-C01-L01"
+            },
+            {
+              "id": "D18-L2-M06",
+              "name": "Control Fundamentals",
+              "chapterId": "D18-L2-M06-C01",
+              "lessonId": "D18-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D18-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D18-L3-M07",
+              "name": "State-Space Control",
+              "chapterId": "D18-L3-M07-C01",
+              "lessonId": "D18-L3-M07-C01-L01"
+            },
+            {
+              "id": "D18-L3-M08",
+              "name": "Real-Time Sensing",
+              "chapterId": "D18-L3-M08-C01",
+              "lessonId": "D18-L3-M08-C01-L01"
+            },
+            {
+              "id": "D18-L3-M09",
+              "name": "Fault Detection and Instrument Integration",
+              "chapterId": "D18-L3-M09-C01",
+              "lessonId": "D18-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D18-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D18-L4-M10",
+              "name": "Robust and Adaptive Control",
+              "chapterId": "D18-L4-M10-C01",
+              "lessonId": "D18-L4-M10-C01-L01"
+            },
+            {
+              "id": "D18-L4-M11",
+              "name": "Research Instrument Prototyping Boundaries",
+              "chapterId": "D18-L4-M11-C01",
+              "lessonId": "D18-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "name": "Diving, Safety & Expedition Readiness",
+      "focus": "technology-core",
+      "levels": [
+        {
+          "id": "D19-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D19-L1-M01",
+              "name": "Risk Awareness and Team Culture",
+              "chapterId": "D19-L1-M01-C01",
+              "lessonId": "D19-L1-M01-C01-L01"
+            },
+            {
+              "id": "D19-L1-M02",
+              "name": "Pressure and Human Physiology Concepts",
+              "chapterId": "D19-L1-M02-C01",
+              "lessonId": "D19-L1-M02-C01-L01"
+            },
+            {
+              "id": "D19-L1-M03",
+              "name": "Expedition Preparation",
+              "chapterId": "D19-L1-M03-C01",
+              "lessonId": "D19-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D19-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D19-L2-M04",
+              "name": "Hazard Identification",
+              "chapterId": "D19-L2-M04-C01",
+              "lessonId": "D19-L2-M04-C01-L01"
+            },
+            {
+              "id": "D19-L2-M05",
+              "name": "Communications and Documentation",
+              "chapterId": "D19-L2-M05-C01",
+              "lessonId": "D19-L2-M05-C01-L01"
+            },
+            {
+              "id": "D19-L2-M06",
+              "name": "Environmental and Medical Awareness",
+              "chapterId": "D19-L2-M06-C01",
+              "lessonId": "D19-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D19-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D19-L3-M07",
+              "name": "Safety Management Systems",
+              "chapterId": "D19-L3-M07-C01",
+              "lessonId": "D19-L3-M07-C01-L01"
+            },
+            {
+              "id": "D19-L3-M08",
+              "name": "Human Factors and Incident Learning",
+              "chapterId": "D19-L3-M08-C01",
+              "lessonId": "D19-L3-M08-C01-L01"
+            },
+            {
+              "id": "D19-L3-M09",
+              "name": "Professional Training Pathways",
+              "chapterId": "D19-L3-M09-C01",
+              "lessonId": "D19-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D19-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D19-L4-M10",
+              "name": "Safety Evidence and Ethics",
+              "chapterId": "D19-L4-M10-C01",
+              "lessonId": "D19-L4-M10-C01-L01"
+            },
+            {
+              "id": "D19-L4-M11",
+              "name": "Expedition Risk Research",
+              "chapterId": "D19-L4-M11-C01",
+              "lessonId": "D19-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "name": "Scientific Research & Expedition Planning",
+      "focus": "technology-core",
+      "levels": [
+        {
+          "id": "D20-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D20-L1-M01",
+              "name": "Asking Scientific Questions",
+              "chapterId": "D20-L1-M01-C01",
+              "lessonId": "D20-L1-M01-C01-L01"
+            },
+            {
+              "id": "D20-L1-M02",
+              "name": "From Question to Observation",
+              "chapterId": "D20-L1-M02-C01",
+              "lessonId": "D20-L1-M02-C01-L01"
+            },
+            {
+              "id": "D20-L1-M03",
+              "name": "Field Notes and Evidence",
+              "chapterId": "D20-L1-M03-C01",
+              "lessonId": "D20-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D20-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D20-L2-M04",
+              "name": "Study Design",
+              "chapterId": "D20-L2-M04-C01",
+              "lessonId": "D20-L2-M04-C01-L01"
+            },
+            {
+              "id": "D20-L2-M05",
+              "name": "Sampling and Metadata",
+              "chapterId": "D20-L2-M05-C01",
+              "lessonId": "D20-L2-M05-C01-L01"
+            },
+            {
+              "id": "D20-L2-M06",
+              "name": "Project and Expedition Logistics",
+              "chapterId": "D20-L2-M06-C01",
+              "lessonId": "D20-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D20-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D20-L3-M07",
+              "name": "Power, Bias and Uncertainty",
+              "chapterId": "D20-L3-M07-C01",
+              "lessonId": "D20-L3-M07-C01-L01"
+            },
+            {
+              "id": "D20-L3-M08",
+              "name": "Reproducible Workflows",
+              "chapterId": "D20-L3-M08-C01",
+              "lessonId": "D20-L3-M08-C01-L01"
+            },
+            {
+              "id": "D20-L3-M09",
+              "name": "Research Communication",
+              "chapterId": "D20-L3-M09-C01",
+              "lessonId": "D20-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D20-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D20-L4-M10",
+              "name": "Proposal and Literature Synthesis",
+              "chapterId": "D20-L4-M10-C01",
+              "lessonId": "D20-L4-M10-C01-L01"
+            },
+            {
+              "id": "D20-L4-M11",
+              "name": "Open and Ethical Science",
+              "chapterId": "D20-L4-M11-C01",
+              "lessonId": "D20-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "name": "Astronomy & Astrophysics",
+      "focus": "optional-beyond-ocean",
+      "levels": [
+        {
+          "id": "D21-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D21-L1-M01",
+              "name": "Night Sky and Scale",
+              "chapterId": "D21-L1-M01-C01",
+              "lessonId": "D21-L1-M01-C01-L01"
+            },
+            {
+              "id": "D21-L1-M02",
+              "name": "Light as Information",
+              "chapterId": "D21-L1-M02-C01",
+              "lessonId": "D21-L1-M02-C01-L01"
+            },
+            {
+              "id": "D21-L1-M03",
+              "name": "Solar System",
+              "chapterId": "D21-L1-M03-C01",
+              "lessonId": "D21-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D21-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D21-L2-M04",
+              "name": "Orbital Motion",
+              "chapterId": "D21-L2-M04-C01",
+              "lessonId": "D21-L2-M04-C01-L01"
+            },
+            {
+              "id": "D21-L2-M05",
+              "name": "Stars and Galaxies",
+              "chapterId": "D21-L2-M05-C01",
+              "lessonId": "D21-L2-M05-C01-L01"
+            },
+            {
+              "id": "D21-L2-M06",
+              "name": "Observational Methods",
+              "chapterId": "D21-L2-M06-C01",
+              "lessonId": "D21-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D21-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D21-L3-M07",
+              "name": "Stellar Physics",
+              "chapterId": "D21-L3-M07-C01",
+              "lessonId": "D21-L3-M07-C01-L01"
+            },
+            {
+              "id": "D21-L3-M08",
+              "name": "Cosmology Concepts",
+              "chapterId": "D21-L3-M08-C01",
+              "lessonId": "D21-L3-M08-C01-L01"
+            },
+            {
+              "id": "D21-L3-M09",
+              "name": "Data-Driven Astronomy",
+              "chapterId": "D21-L3-M09-C01",
+              "lessonId": "D21-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D21-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D21-L4-M10",
+              "name": "Astrophysical Inference",
+              "chapterId": "D21-L4-M10-C01",
+              "lessonId": "D21-L4-M10-C01-L01"
+            },
+            {
+              "id": "D21-L4-M11",
+              "name": "Literature and Observation Projects",
+              "chapterId": "D21-L4-M11-C01",
+              "lessonId": "D21-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D22",
+      "name": "Aviation & Aeronautical Science",
+      "focus": "optional-beyond-ocean",
+      "levels": [
+        {
+          "id": "D22-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D22-L1-M01",
+              "name": "Aircraft and Flight",
+              "chapterId": "D22-L1-M01-C01",
+              "lessonId": "D22-L1-M01-C01-L01"
+            },
+            {
+              "id": "D22-L1-M02",
+              "name": "Four Forces",
+              "chapterId": "D22-L1-M02-C01",
+              "lessonId": "D22-L1-M02-C01-L01"
+            },
+            {
+              "id": "D22-L1-M03",
+              "name": "Aviation Systems",
+              "chapterId": "D22-L1-M03-C01",
+              "lessonId": "D22-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D22-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D22-L2-M04",
+              "name": "Aerodynamics",
+              "chapterId": "D22-L2-M04-C01",
+              "lessonId": "D22-L2-M04-C01-L01"
+            },
+            {
+              "id": "D22-L2-M05",
+              "name": "Propulsion and Performance",
+              "chapterId": "D22-L2-M05-C01",
+              "lessonId": "D22-L2-M05-C01-L01"
+            },
+            {
+              "id": "D22-L2-M06",
+              "name": "Navigation and Weather Awareness",
+              "chapterId": "D22-L2-M06-C01",
+              "lessonId": "D22-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D22-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D22-L3-M07",
+              "name": "Stability and Control",
+              "chapterId": "D22-L3-M07-C01",
+              "lessonId": "D22-L3-M07-C01-L01"
+            },
+            {
+              "id": "D22-L3-M08",
+              "name": "Flight Instrumentation",
+              "chapterId": "D22-L3-M08-C01",
+              "lessonId": "D22-L3-M08-C01-L01"
+            },
+            {
+              "id": "D22-L3-M09",
+              "name": "Human Factors and Safety",
+              "chapterId": "D22-L3-M09-C01",
+              "lessonId": "D22-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D22-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D22-L4-M10",
+              "name": "Flight Test and Modeling Concepts",
+              "chapterId": "D22-L4-M10-C01",
+              "lessonId": "D22-L4-M10-C01-L01"
+            },
+            {
+              "id": "D22-L4-M11",
+              "name": "Aeronautical Research Reading",
+              "chapterId": "D22-L4-M11-C01",
+              "lessonId": "D22-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D23",
+      "name": "Space Science & Exploration Technology",
+      "focus": "optional-beyond-ocean",
+      "levels": [
+        {
+          "id": "D23-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D23-L1-M01",
+              "name": "Space Missions",
+              "chapterId": "D23-L1-M01-C01",
+              "lessonId": "D23-L1-M01-C01-L01"
+            },
+            {
+              "id": "D23-L1-M02",
+              "name": "Rockets and Orbits",
+              "chapterId": "D23-L1-M02-C01",
+              "lessonId": "D23-L1-M02-C01-L01"
+            },
+            {
+              "id": "D23-L1-M03",
+              "name": "Robotic Exploration",
+              "chapterId": "D23-L1-M03-C01",
+              "lessonId": "D23-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D23-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D23-L2-M04",
+              "name": "Orbital Mechanics",
+              "chapterId": "D23-L2-M04-C01",
+              "lessonId": "D23-L2-M04-C01-L01"
+            },
+            {
+              "id": "D23-L2-M05",
+              "name": "Spacecraft Subsystems",
+              "chapterId": "D23-L2-M05-C01",
+              "lessonId": "D23-L2-M05-C01-L01"
+            },
+            {
+              "id": "D23-L2-M06",
+              "name": "Mission Operations Concepts",
+              "chapterId": "D23-L2-M06-C01",
+              "lessonId": "D23-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D23-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D23-L3-M07",
+              "name": "Attitude and Guidance",
+              "chapterId": "D23-L3-M07-C01",
+              "lessonId": "D23-L3-M07-C01-L01"
+            },
+            {
+              "id": "D23-L3-M08",
+              "name": "Remote Sensing from Space",
+              "chapterId": "D23-L3-M08-C01",
+              "lessonId": "D23-L3-M08-C01-L01"
+            },
+            {
+              "id": "D23-L3-M09",
+              "name": "Mission Design Tradeoffs",
+              "chapterId": "D23-L3-M09-C01",
+              "lessonId": "D23-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D23-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D23-L4-M10",
+              "name": "Space Systems Research",
+              "chapterId": "D23-L4-M10-C01",
+              "lessonId": "D23-L4-M10-C01-L01"
+            },
+            {
+              "id": "D23-L4-M11",
+              "name": "Planetary Data and Literature",
+              "chapterId": "D23-L4-M11-C01",
+              "lessonId": "D23-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D24",
+      "name": "Career, Higher Studies & Financial Growth",
+      "focus": "career",
+      "levels": [
+        {
+          "id": "D24-L1",
+          "name": "Explorer",
+          "difficulty": "introductory",
+          "modules": [
+            {
+              "id": "D24-L1-M01",
+              "name": "Career Map of Ocean Technology",
+              "chapterId": "D24-L1-M01-C01",
+              "lessonId": "D24-L1-M01-C01-L01"
+            },
+            {
+              "id": "D24-L1-M02",
+              "name": "Skills, Evidence and Portfolios",
+              "chapterId": "D24-L1-M02-C01",
+              "lessonId": "D24-L1-M02-C01-L01"
+            },
+            {
+              "id": "D24-L1-M03",
+              "name": "Money and Time Basics",
+              "chapterId": "D24-L1-M03-C01",
+              "lessonId": "D24-L1-M03-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D24-L2",
+          "name": "Practitioner",
+          "difficulty": "intermediate",
+          "modules": [
+            {
+              "id": "D24-L2-M04",
+              "name": "Role-Based Skill Matrices",
+              "chapterId": "D24-L2-M04-C01",
+              "lessonId": "D24-L2-M04-C01-L01"
+            },
+            {
+              "id": "D24-L2-M05",
+              "name": "Projects, Internships and Research Literacy",
+              "chapterId": "D24-L2-M05-C01",
+              "lessonId": "D24-L2-M05-C01-L01"
+            },
+            {
+              "id": "D24-L2-M06",
+              "name": "Applications and Communication",
+              "chapterId": "D24-L2-M06-C01",
+              "lessonId": "D24-L2-M06-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D24-L3",
+          "name": "Specialist",
+          "difficulty": "advanced",
+          "modules": [
+            {
+              "id": "D24-L3-M07",
+              "name": "Graduate Study and Scholarships",
+              "chapterId": "D24-L3-M07-C01",
+              "lessonId": "D24-L3-M07-C01-L01"
+            },
+            {
+              "id": "D24-L3-M08",
+              "name": "Employability and Professional Boundaries",
+              "chapterId": "D24-L3-M08-C01",
+              "lessonId": "D24-L3-M08-C01-L01"
+            },
+            {
+              "id": "D24-L3-M09",
+              "name": "Portfolio and Interview Practice",
+              "chapterId": "D24-L3-M09-C01",
+              "lessonId": "D24-L3-M09-C01-L01"
+            }
+          ]
+        },
+        {
+          "id": "D24-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
+            {
+              "id": "D24-L4-M10",
+              "name": "Research Career Strategy",
+              "chapterId": "D24-L4-M10-C01",
+              "lessonId": "D24-L4-M10-C01-L01"
+            },
+            {
+              "id": "D24-L4-M11",
+              "name": "Long-Term Financial and Learning Planning",
+              "chapterId": "D24-L4-M11-C01",
+              "lessonId": "D24-L4-M11-C01-L01"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

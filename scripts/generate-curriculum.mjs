@@ -191,4 +191,32 @@ function createManifest() {
 }
 
 await mkdir('curriculum', { recursive: true });
-await writeFile('curriculum/manifest.json', `${JSON.stringify(createManifest(), null, 2)}\n`);
+const manifest = createManifest();
+const summary = {
+  schemaVersion: manifest.schemaVersion,
+  generatedAt: manifest.generatedAt,
+  policy: manifest.policy,
+  counts: {
+    departments: manifest.departments.length,
+    levels: manifest.departments.reduce((total, department) => total + department.levels.length, 0),
+    modules: manifest.departments.reduce((total, department) => total + department.levels.reduce((levelTotal, level) => levelTotal + level.modules.length, 0), 0),
+  },
+  departments: manifest.departments.map((department) => ({
+    id: department.id,
+    name: department.name,
+    focus: department.focus,
+    levels: department.levels.map((level) => ({
+      id: level.id,
+      name: level.name,
+      difficulty: level.difficulty,
+      modules: level.modules.map((module) => ({
+        id: module.id,
+        name: module.name,
+        chapterId: module.chapters[0].id,
+        lessonId: module.chapters[0].lessons[0].id,
+      })),
+    })),
+  })),
+};
+await writeFile('curriculum/manifest.json', `${JSON.stringify(manifest, null, 2)}\n`);
+await writeFile('curriculum/summary.json', `${JSON.stringify(summary, null, 2)}\n`);

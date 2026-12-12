@@ -1,7 +1,7 @@
 # PELAGOS — Design System
 
-**Status:** Phase 01 design blueprint; not yet implemented
-**Version:** 0.2.0
+**Status:** Phase 02 shell implementation and component demonstration complete
+**Version:** 0.3.0
 
 ## Experience modes
 
@@ -46,7 +46,7 @@ The mode is a user choice. Reading pages must not force cinematic effects, and r
 }
 ```
 
-Exact fonts are a P1 dependency decision. The implementation must bundle a readable UI face and a strong display face rather than rely on a remote CDN; fallbacks must remain legible.
+The Phase 02 shell uses a bundled-system-font stack with readable fallbacks rather than a remote CDN. Future font bundling remains an asset-license task.
 
 ## Layout and responsive behavior
 

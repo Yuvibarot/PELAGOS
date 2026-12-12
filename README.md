@@ -2,11 +2,11 @@
 
 **From the Abyss to the Cosmos.**
 
-## Phase 01 status
+## Phase 02 status
 
-This repository contains the permanent academic and technical blueprint. It does not contain an executable application yet.
+The PELAGOS visual identity and responsive application shell are now implemented. Substantive academic content remains intentionally unimplemented and governed by the Phase 01 blueprint.
 
-Phase 01 includes:
+The repository includes:
 
 - all 24 departments and four learning levels;
 - a generated curriculum manifest with stable module, chapter and lesson blueprint IDs;
@@ -16,10 +16,14 @@ Phase 01 includes:
 - IndexedDB user-data and migration design;
 - route, component, offline, asset and testing architecture;
 - project governance, scientific review and safety boundaries.
+- a responsive React/TypeScript/Vite shell with dark abyss and academic reading modes;
+- original SVG wordmark, favicon and procedural ocean-to-cosmos landing scene;
+- department directory, department blueprint pages, academic navigation, local search, settings and design-system demonstration;
+- unit and Playwright shell tests.
 
-The blueprint contains no substantive published lessons. Inventory entries are not placeholders for learner-facing pages; they are authoring contracts that must be replaced by reviewed bilingual content in later batches.
+The blueprint still contains no substantive published lessons. Inventory entries are not placeholders for learner-facing pages; they are authoring contracts that must be replaced by reviewed bilingual content in later batches.
 
-## Start with the blueprint
+## Start with the project
 
 - [AGENTS.md](AGENTS.md) — permanent implementation and safety rules.
 - [PROJECT_BIBLE.md](PROJECT_BIBLE.md) — mission, boundaries and product decisions.
@@ -31,15 +35,28 @@ The blueprint contains no substantive published lessons. Inventory entries are n
 - [content/schema.json](content/schema.json) — validated content schema.
 - [data/INDEXEDDB_SCHEMA.md](data/INDEXEDDB_SCHEMA.md) — local learner-data design.
 - [ARCHITECTURE.md](ARCHITECTURE.md) — routes, components, offline, assets and tests.
+- [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) — visual tokens, modes and accessibility direction.
 - [CONTENT_STANDARDS.md](CONTENT_STANDARDS.md) — lesson and assessment standards.
 - [SOURCES.md](SOURCES.md) — evidence strategy and source families.
 - [REVIEW_QUEUE.md](REVIEW_QUEUE.md) — unresolved scientific and product claims.
 - [TASKS.md](TASKS.md) — Phase 02 and later backlog.
 - [VALIDATION.md](VALIDATION.md) — actual checks and limitations.
 
-## Validation commands
+## Development and validation commands
 
-The foundation has no runtime dependency installation. Use the system Node.js runtime:
+Install and run the shell with:
+
+```sh
+npm install
+npm run dev
+npm run typecheck
+npm run lint
+npm test
+npm run build
+npm run test:e2e
+```
+
+The curriculum validators remain available through the Node.js runtime:
 
 ```sh
 node scripts/generate-curriculum.mjs
@@ -47,8 +64,6 @@ node scripts/validate-curriculum.mjs
 node scripts/validate-dependency-graph.mjs
 node scripts/validate-content-schema.mjs
 ```
-
-The executable React/Vite/test toolchain will be selected and locked in Phase 02.
 
 ## Scientific and professional boundary
 
