@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-13
-**Phase:** Phase 08 — D08 Marine Robotics & Autonomous Systems authoring batch
-**Overall status:** `D08 marine-robotics batch, synthetic AUV mission dataset, robotics visuals, laboratories and portfolio capstone implemented; scientific, bilingual and accessibility review remains queued`
+**Phase:** Phase 09 — D09 Submarines & Manned Submersibles authoring batch
+**Overall status:** `D09 submersible batch, synthetic vehicle-status dataset, submersible visuals, laboratories and portfolio capstone implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -24,6 +24,7 @@
 - The D06 batch adds 11 structured bilingual lesson packages covering sound waves, underwater sound speed, refraction, SOFAR, reflection/absorption/scattering, Doppler, acoustic impedance, sonar modes, beam coverage, backscatter, resolution, sonar equations, SNR, acoustic communications, environmental impacts and experiment design. It adds five procedural acoustic SVG visual types, seven bounded laboratories, a clearly synthetic echo table and an acoustic-interpretation portfolio capstone.
 - The D07 batch preserves the existing M01 underwater-navigation foundation and adds 10 structured bilingual lesson packages covering frames and time, GNSS/GPS/DGNSS/RTK, INS/dead reckoning, acoustic positioning, uncertainty/geodesy, Kalman/EKF concepts, integrated navigation, SLAM/mission navigation and experiment design. It adds eight procedural navigation SVG visual types, seven bounded laboratories, a clearly synthetic multi-sensor table and a simulated underwater-navigation portfolio capstone.
 - The D08 batch adds 11 structured bilingual lesson packages covering ROVs, AUVs, USVs, gliders, hybrid vehicles, architecture, buoyancy, propulsion, power, batteries, tethers, payloads, communications, telemetry, mission planning, localization, mapping, autonomy, ROS 2, simulation, reliability, careers and optional programming projects. It adds seven procedural robotics SVG visual types, four bounded laboratories, a clearly synthetic AUV mission table and a mission-analysis portfolio capstone.
+- The D09 batch preserves the complete D09 M02 buoyancy reference lesson and adds 10 structured bilingual lesson packages covering exploration history, submarine/submersible/HOV classes, hydrostatic pressure, pressure-hull concepts, ballast/trim/stability, propulsion/navigation/communication, cockpit and life-support principles, observation systems, launch/recovery, safety culture, certification awareness, five dated vehicle case studies, pilot pathways and human-exploration ethics. It adds seven procedural submersible visual types, four bounded laboratories, a clearly illustrative vehicle-status table and an exploration portfolio capstone.
 
 ## Phase 01 and Phase 02 completed
 
@@ -47,9 +48,9 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 122 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 132 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- One hundred and twenty-two lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D05 satellite remote-sensing lessons, eleven D06 underwater-acoustics lessons, eleven D07 navigation and positioning lessons, eleven D08 marine-robotics lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 142 curriculum manifest records are still blueprints.
+- One hundred and thirty-two lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D05 satellite remote-sensing lessons, eleven D06 underwater-acoustics lessons, eleven D07 navigation and positioning lessons, eleven D08 marine-robotics lessons, eleven D09 submarines and manned-submersibles lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 132 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
@@ -100,8 +101,9 @@
 | D-022 | D06 uses five acoustic visual types, seven bounded laboratories, a synthetic echo table and a portfolio capstone | Covers acoustic mechanisms, sonar families, propagation limits, resolution and environmental measurement boundaries without presenting simplified models as operational sonar | Accepted |
 | D-023 | D07 preserves the existing M01 foundation and adds a 10-package navigation sequence, eight visual types, seven bounded laboratories, a synthetic multi-sensor table and a portfolio capstone | Covers reference frames, surface and underwater positioning, inertial/acoustic aiding, uncertainty and fusion without presenting educational estimators as operational navigation | Accepted |
 | D-024 | D08 adds an 11-package robotics sequence, seven visual types, four bounded laboratories, a synthetic AUV mission table and a portfolio capstone | Covers vehicle families, architecture, payloads, mission planning, autonomy, ROS 2 and reliability while keeping the simulator outside professional operator training and vehicle-control authority | Accepted |
+| D-025 | D09 preserves the existing buoyancy reference lesson and adds ten submersible packages, seven visuals, four bounded laboratories, a dated illustrative status table and a portfolio capstone | Covers human-occupied vehicle concepts and verified case studies while keeping pressure-hull, life-support, pilot, emergency and certification boundaries explicit | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D08 packages, seven robotics visuals, four laboratories, synthetic AUV mission table and portfolio capstone together with the still-open D01–D07, D16, D17 and D18 gates: verify vehicle taxonomy, buoyancy/propulsion and power claims, payload/link/ROS 2 wording, localization/autonomy/reliability boundaries, numerical answers, official source passages, synthetic-data labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D09 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D09 packages, seven submersible visuals, four laboratories, illustrative vehicle-status table and exploration portfolio together with the still-open D01–D08, D16, D17 and D18 gates: verify pressure and buoyancy equations, vehicle status dates, Alvin/OceanX/Limiting Factor/Trieste/MATSYA-6000 source passages, pilot-pathway wording, synthetic-data labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and no-design/no-emergency boundaries. Do not begin D10 or another phase until these review gates are recorded.
 

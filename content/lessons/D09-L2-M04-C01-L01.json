@@ -1,0 +1,689 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L2-M04-C01-L01",
+  "title": {
+    "en": "Hydrostatic pressure and pressure-hull concepts",
+    "hinglish": "Hydrostatic pressure aur pressure-hull concepts"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L2",
+  "moduleId": "D09-L2-M04",
+  "chapterId": "D09-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 48,
+  "prerequisites": [
+    {
+      "id": "D09-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    },
+    {
+      "id": "D17-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Hydrostatic pressure and pressure-hull concepts with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Hydrostatic pressure aur pressure-hull concepts ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Hydrostatic pressure and pressure-hull concepts and check units and assumptions.",
+      "hinglish": "Hydrostatic pressure aur pressure-hull concepts ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "In a stationary water column the pressure difference grows approximately with depth. The p = ρgh model is a useful first scale: at 1000 m, a rounded seawater density gives roughly 10 MPa gauge. Absolute pressure depends on the surface reference, while real water density varies with temperature, salinity and pressure.",
+      "sections": [
+        {
+          "id": "pressure-is-a-field-not-a-single-number",
+          "heading": "Pressure is a field, not a single number",
+          "paragraphs": [
+            "In a stationary water column the pressure difference grows approximately with depth. The p = ρgh model is a useful first scale: at 1000 m, a rounded seawater density gives roughly 10 MPa gauge. Absolute pressure depends on the surface reference, while real water density varies with temperature, salinity and pressure."
+          ]
+        },
+        {
+          "id": "what-a-pressure-hull-must-do",
+          "heading": "What a pressure hull must do",
+          "paragraphs": [
+            "A pressure hull separates a human environment from ambient pressure and carries differential loads. Shape, curvature, openings, joints, material properties, manufacturing quality, fatigue, corrosion, inspection and test evidence matter together. A thin-wall expression can be a classroom stress intuition, but it is not a safe design method for a crewed vehicle."
+          ]
+        },
+        {
+          "id": "sensing-versus-proving",
+          "heading": "Sensing versus proving",
+          "paragraphs": [
+            "A pressure transducer can estimate a state when calibration, reference, temperature compensation and uncertainty are understood. It cannot prove that a hull can withstand a pressure, because measurement and structural integrity are different claims. This distinction is central to instrumentation and safety literacy."
+          ]
+        },
+        {
+          "id": "the-limit-of-simplification",
+          "heading": "The limit of simplification",
+          "paragraphs": [
+            "The depth–pressure visual shows a monotonic column. Real submersible analysis adds dynamics, local density, waves, loading, pressure cycling, damage tolerance, material qualification and certification. Stop at the model boundary and name the evidence that is missing."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Pressure field hai, single number nahi. Stationary water column mein pressure difference depth ke saath approximately grow karta hai. p = ρgh model first scale ke liye useful hai: 1000 m par rounded seawater density roughly 10 MPa gauge deti hai. Absolute pressure surface reference par depend karta hai, aur real water density temperature, salinity aur pressure se vary karti hai.",
+      "sections": [
+        {
+          "id": "pressure-is-a-field-not-a-single-number",
+          "heading": "Pressure is a field, not a single number",
+          "paragraphs": [
+            "Pressure field hai, single number nahi. Stationary water column mein pressure difference depth ke saath approximately grow karta hai. p = ρgh model first scale ke liye useful hai: 1000 m par rounded seawater density roughly 10 MPa gauge deti hai. Absolute pressure surface reference par depend karta hai, aur real water density temperature, salinity aur pressure se vary karti hai."
+          ]
+        },
+        {
+          "id": "what-a-pressure-hull-must-do",
+          "heading": "What a pressure hull must do",
+          "paragraphs": [
+            "Pressure hull ko kya karna hota hai. Pressure hull human environment ko ambient pressure se separate karta hai aur differential loads carry karta hai. Shape, curvature, openings, joints, material properties, manufacturing quality, fatigue, corrosion, inspection aur test evidence saath matter karte hain. Thin-wall expression classroom stress intuition ho sakta hai, crewed vehicle ka safe design method nahi."
+          ]
+        },
+        {
+          "id": "sensing-versus-proving",
+          "heading": "Sensing versus proving",
+          "paragraphs": [
+            "Sensing versus proving. Pressure transducer calibration, reference, temperature compensation aur uncertainty samajhne par state estimate kar sakta hai. Yeh prove nahi kar sakta ki hull pressure withstand kar sakta hai, kyunki measurement aur structural integrity different claims hain. Yeh instrumentation aur safety literacy ka central distinction hai."
+          ]
+        },
+        {
+          "id": "the-limit-of-simplification",
+          "heading": "The limit of simplification",
+          "paragraphs": [
+            "Simplification ki limit. Depth–pressure visual monotonic column show karta hai. Real submersible analysis dynamics, local density, waves, loading, pressure cycling, damage tolerance, material qualification aur certification add karta hai. Model boundary par stop karo aur missing evidence name karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Hydrostatic pressure",
+      "definition": {
+        "en": "Pressure caused by the weight of fluid above a point in a near-static column.",
+        "hinglish": "Near-static column mein point ke upar fluid ke weight se caused pressure."
+      }
+    },
+    {
+      "term": "Pressure hull",
+      "definition": {
+        "en": "A pressure boundary designed and verified to carry differential pressure for a defined mission scope.",
+        "hinglish": "Defined mission scope ke differential pressure ko carry karne ke liye designed aur verified pressure boundary."
+      }
+    },
+    {
+      "term": "Penetrator",
+      "definition": {
+        "en": "A controlled passage through a pressure boundary for a cable, shaft or instrument interface.",
+        "hinglish": "Pressure boundary ke through cable, shaft ya instrument interface ka controlled passage."
+      }
+    },
+    {
+      "term": "External pressure",
+      "definition": {
+        "en": "Water pressure acting on the outside of a submerged pressure boundary.",
+        "hinglish": "Submerged pressure boundary ke outside act karta water pressure."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M04-HYDROSTATIC",
+      "latex": "p_g=\\rho g h",
+      "caption": {
+        "en": "Gauge pressure proxy in a stationary, constant-density water column.",
+        "hinglish": "Stationary, constant-density water column ka gauge pressure proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p_g",
+          "name": {
+            "en": "gauge pressure",
+            "hinglish": "gauge pressure"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "pressure relative to the selected surface reference",
+            "hinglish": "selected surface reference ke relative pressure"
+          }
+        },
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "fluid density",
+            "hinglish": "fluid density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "assumed surrounding water density",
+            "hinglish": "assumed surrounding water density"
+          }
+        },
+        {
+          "symbol": "g",
+          "name": {
+            "en": "gravity",
+            "hinglish": "gravity"
+          },
+          "unit": "m/s²",
+          "meaning": {
+            "en": "gravitational acceleration",
+            "hinglish": "gravitational acceleration"
+          }
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "en": "depth",
+            "hinglish": "depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "vertical distance below the reference",
+            "hinglish": "reference ke neeche vertical distance"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M04-HYDROSTATIC",
+      "title": {
+        "en": "Pressure proxy at 1000 m",
+        "hinglish": "1000 m par pressure proxy"
+      },
+      "knownValues": [
+        {
+          "en": "ρ = 1025 kg/m³",
+          "hinglish": "ρ = 1025 kg/m³"
+        },
+        {
+          "en": "g = 9.81 m/s² and h = 1000 m",
+          "hinglish": "g = 9.81 m/s² aur h = 1000 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "p_g = 1025 × 9.81 × 1000 = 10,055,250 Pa.",
+          "hinglish": "p_g = 1025 × 9.81 × 1000 = 10,055,250 Pa."
+        },
+        {
+          "en": "p_g ≈ 10.06 MPa gauge; absolute pressure would also include the surface reference pressure.",
+          "hinglish": "p_g ≈ 10.06 MPa gauge; absolute pressure mein surface reference pressure bhi include hota hai."
+        }
+      ],
+      "result": {
+        "en": "The simplified gauge-pressure proxy is about 10.06 MPa.",
+        "hinglish": "Simplified gauge-pressure proxy about 10.06 MPa hai."
+      },
+      "interpretation": {
+        "en": "The model supports scale intuition only. Hull shape, stress concentrations, fatigue, penetrators, joints, manufacturing quality and certification are separate evidence.",
+        "hinglish": "Model sirf scale intuition support karta hai. Hull shape, stress concentrations, fatigue, penetrators, joints, manufacturing quality aur certification separate evidence hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Hydrostatic pressure and pressure-hull concepts: simplified educational visual",
+        "hinglish": "Hydrostatic pressure aur pressure-hull concepts: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Hydrostatic pressure and pressure-hull concepts; geometry, safety and operational authority are simplified.",
+        "hinglish": "Hydrostatic pressure aur pressure-hull concepts ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M04"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M04",
+      "type": "submersible-pressure",
+      "title": {
+        "en": "Hydrostatic pressure and pressure-hull concepts",
+        "hinglish": "Hydrostatic pressure aur pressure-hull concepts"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "surface",
+          "label": {
+            "en": "Surface reference",
+            "hinglish": "Surface reference"
+          },
+          "detail": {
+            "en": "Gauge pressure is zero at the selected reference in this teaching frame.",
+            "hinglish": "Gauge pressure is zero at the selected reference in this teaching frame."
+          },
+          "value": 0
+        },
+        {
+          "id": "mid",
+          "label": {
+            "en": "Pressure grows with depth",
+            "hinglish": "Pressure grows with depth"
+          },
+          "detail": {
+            "en": "A constant-density water column makes the p = ρgh trend visible.",
+            "hinglish": "A constant-density water column makes the p = ρgh trend visible."
+          },
+          "value": 50
+        },
+        {
+          "id": "deep",
+          "label": {
+            "en": "Engineering boundary",
+            "hinglish": "Engineering boundary"
+          },
+          "detail": {
+            "en": "Real design requires materials, geometry, fatigue, penetrators, testing and certification evidence.",
+            "hinglish": "Real design requires materials, geometry, fatigue, penetrators, testing and certification evidence."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D09-DEPTH-PRESSURE",
+      "kind": "depth-pressure-visualizer",
+      "title": {
+        "en": "Depth–pressure visualizer",
+        "hinglish": "Depth–pressure visualizer"
+      },
+      "purpose": {
+        "en": "Change depth and inspect the hydrostatic pressure proxy p = ρgh for a stated seawater density.",
+        "hinglish": "Depth change karke stated seawater density ke liye hydrostatic pressure proxy p = ρgh inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Record gauge pressure and absolute-pressure convention separately.",
+          "hinglish": "Gauge pressure aur absolute-pressure convention ko separately record karo."
+        },
+        {
+          "en": "Explain why a proxy does not prove pressure-hull integrity or a safe dive limit.",
+          "hinglish": "Explain karo ki proxy pressure-hull integrity ya safe dive limit prove kyun nahi karta."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depth",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 11000,
+          "step": 100,
+          "defaultValue": 1000,
+          "unit": "m"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Seawater density",
+            "hinglish": "Seawater density"
+          },
+          "type": "number",
+          "min": 1000,
+          "max": 1035,
+          "step": 1,
+          "defaultValue": 1025,
+          "unit": "kg/m³"
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written assumptions, equation and labelled state as the complete static experiment.",
+        "hinglish": "Controls unavailable hon to written assumptions, equation aur labelled state ko complete static experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+          "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+        },
+        {
+          "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+          "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+        },
+        {
+          "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+          "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+          "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+        },
+        {
+          "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+          "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+        },
+        {
+          "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+          "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+        }
+      ],
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Depth sensing and pressure estimates are used to interpret vehicle state and observations, with calibration and uncertainty.",
+      "hinglish": "Depth sensing aur pressure estimates vehicle state aur observations interpret karne ke liye use hote hain, calibration aur uncertainty ke saath."
+    },
+    {
+      "en": "Pressure-hull evidence underpins crewed exploration but is not replaced by a classroom thin-wall calculation.",
+      "hinglish": "Crewed exploration ko pressure-hull evidence support karta hai, classroom thin-wall calculation usko replace nahi karti."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Depth sensor, pressure transducer, certified pressure sphere or hull, penetrators, seals and inspection records.",
+      "hinglish": "Depth sensor, pressure transducer, certified pressure sphere ya hull, penetrators, seals aur inspection records."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Hydrostatic pressure and pressure-hull concepts equation to calculate the requested quantity.",
+        "hinglish": "Worked Hydrostatic pressure aur pressure-hull concepts equation use karke requested quantity calculate karo."
+      },
+      "answer": 10055250,
+      "unit": "Pa",
+      "tolerance": 201105,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Hydrostatic pressure and pressure-hull concepts is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Hydrostatic pressure aur pressure-hull concepts bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L2-M04-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M04-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M04-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NDSF-ALVIN-SAFETY-2026",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin safety overview",
+      "urlOrDoi": "https://ndsf.whoi.edu/alvin-safety/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-SAFETY-CULTURE",
+        "D09-C-PRESSURE-AWARENESS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official safety-awareness context; it intentionally does not replace approved procedures or emergency training.",
+        "hinglish": "Official safety-awareness context; approved procedures ya emergency training ko replace nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-FACTSHEET-2023",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin factsheet",
+      "urlOrDoi": "https://ndsf.whoi.edu/wp-content/uploads/sites/67/2023/09/alvin-factsheet.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Technical factsheet for Alvin; specifications should not be generalized to another vehicle.",
+        "hinglish": "Alvin ka technical factsheet; specifications ko kisi aur vehicle par generalize nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ISRO-MATSYA-6000-2025",
+      "authority": "Indian Space Research Organisation",
+      "title": "Samudrayaan project and MATSYA-6000",
+      "urlOrDoi": "https://new1.isro.gov.in/Samudrayaan_Project.html",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-MATSYA-6000",
+        "D09-C-PRESSURE-SPHERE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official programme description of a development target and design features; it is not evidence of completed 6000 m operational service.",
+        "hinglish": "Development target aur design features ka official programme description; completed 6000 m operational service ka evidence nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual, bounded laboratory. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L2-M05-C01-L01"
+  ]
+}

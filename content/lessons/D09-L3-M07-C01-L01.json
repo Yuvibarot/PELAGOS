@@ -1,0 +1,592 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L3-M07-C01-L01",
+  "title": {
+    "en": "Cockpit instrumentation, life-support principles and human factors",
+    "hinglish": "Cockpit instrumentation, life-support principles aur human factors"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L3",
+  "moduleId": "D09-L3-M07",
+  "chapterId": "D09-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 52,
+  "prerequisites": [
+    {
+      "id": "D09-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    },
+    {
+      "id": "D18-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Cockpit instrumentation, life-support principles and human factors with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Cockpit instrumentation, life-support principles aur human factors ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Cockpit instrumentation, life-support principles and human factors and check units and assumptions.",
+      "hinglish": "Cockpit instrumentation, life-support principles aur human factors ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Life support sustains a breathable and habitable internal environment within approved limits. Educationally, the important ideas are monitoring, redundancy, verification, alarms, crew coordination and explicit responsibility. The lesson does not teach modifications, consumable changes or emergency response.",
+      "sections": [
+        {
+          "id": "human-environment-is-a-system-boundary",
+          "heading": "Human environment is a system boundary",
+          "paragraphs": [
+            "Life support sustains a breathable and habitable internal environment within approved limits. Educationally, the important ideas are monitoring, redundancy, verification, alarms, crew coordination and explicit responsibility. The lesson does not teach modifications, consumable changes or emergency response."
+          ]
+        },
+        {
+          "id": "instrumentation-supports-judgement",
+          "heading": "Instrumentation supports judgement",
+          "paragraphs": [
+            "A cockpit display should make pressure, depth, attitude, power, environmental state, communications and data quality legible. A warning is not an instruction by itself: its meaning depends on procedures, configuration, threshold provenance and trained interpretation. Human factors includes workload, language, lighting, noise and team coordination."
+          ]
+        },
+        {
+          "id": "energy-is-only-one-monitoring-thread",
+          "heading": "Energy is only one monitoring thread",
+          "paragraphs": [
+            "The toy E = Pt calculation illustrates why instrumentation and life-support loads need time context. It omits efficiency, reserve, battery state, environmental loads and approved duration. A number that looks precise can still be irrelevant when the system boundary is wrong."
+          ]
+        },
+        {
+          "id": "professional-responsibility",
+          "heading": "Professional responsibility",
+          "paragraphs": [
+            "People in a crewed vehicle share responsibility through roles, briefings, checklists, communication and stop authority. Pilot responsibility includes vehicle state and crew coordination, while scientists protect the question and data quality. Neither role can be reduced to pressing controls."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Human environment system boundary hai. Life support approved limits ke andar breathable aur habitable internal environment sustain karta hai. Educationally important ideas monitoring, redundancy, verification, alarms, crew coordination aur explicit responsibility hain. Lesson modifications, consumable changes ya emergency response teach nahi karta.",
+      "sections": [
+        {
+          "id": "human-environment-is-a-system-boundary",
+          "heading": "Human environment is a system boundary",
+          "paragraphs": [
+            "Human environment system boundary hai. Life support approved limits ke andar breathable aur habitable internal environment sustain karta hai. Educationally important ideas monitoring, redundancy, verification, alarms, crew coordination aur explicit responsibility hain. Lesson modifications, consumable changes ya emergency response teach nahi karta."
+          ]
+        },
+        {
+          "id": "instrumentation-supports-judgement",
+          "heading": "Instrumentation supports judgement",
+          "paragraphs": [
+            "Instrumentation judgement support karta hai. Cockpit display pressure, depth, attitude, power, environmental state, communications aur data quality legible banaye. Warning apne aap instruction nahi: meaning procedures, configuration, threshold provenance aur trained interpretation par depend karta hai. Human factors workload, language, lighting, noise aur team coordination include karta hai."
+          ]
+        },
+        {
+          "id": "energy-is-only-one-monitoring-thread",
+          "heading": "Energy is only one monitoring thread",
+          "paragraphs": [
+            "Energy sirf ek monitoring thread hai. Toy E = Pt calculation illustrate karti hai ki instrumentation aur life-support loads ko time context chahiye. Efficiency, reserve, battery state, environmental loads aur approved duration omit hote hain. System boundary wrong ho toh precise dikhta number irrelevant ho sakta hai."
+          ]
+        },
+        {
+          "id": "professional-responsibility",
+          "heading": "Professional responsibility",
+          "paragraphs": [
+            "Professional responsibility. Crewed vehicle mein people roles, briefings, checklists, communication aur stop authority se responsibility share karte hain. Pilot responsibility vehicle state aur crew coordination include karti hai, scientists question aur data quality protect karte hain. Koi role sirf controls press karna nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Life support",
+      "definition": {
+        "en": "Systems and procedures that sustain an occupant’s breathable and habitable environment within approved limits.",
+        "hinglish": "Approved limits ke andar occupant ka breathable aur habitable environment sustain karne wale systems aur procedures."
+      }
+    },
+    {
+      "term": "Human factors",
+      "definition": {
+        "en": "The study of how people, interfaces, workload, procedures and environment interact.",
+        "hinglish": "People, interfaces, workload, procedures aur environment ka interaction study."
+      }
+    },
+    {
+      "term": "Caution and warning",
+      "definition": {
+        "en": "Information designed to draw attention to a condition that requires qualified interpretation.",
+        "hinglish": "Qualified interpretation chahiye wali condition par attention draw karne wali information."
+      }
+    },
+    {
+      "term": "Occupant pressure",
+      "definition": {
+        "en": "The internal pressure environment experienced by people inside a pressure boundary.",
+        "hinglish": "Pressure boundary ke andar people ka internal pressure environment."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M07-POWER",
+      "latex": "E=Pt",
+      "caption": {
+        "en": "A bounded hotel-load energy estimate for discussing instrumentation and life-support monitoring.",
+        "hinglish": "Instrumentation aur life-support monitoring discuss karne ke liye bounded hotel-load energy estimate."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": {
+            "en": "energy",
+            "hinglish": "energy"
+          },
+          "unit": "Wh",
+          "meaning": {
+            "en": "energy consumed by a constant toy load",
+            "hinglish": "constant toy load se consumed energy"
+          }
+        },
+        {
+          "symbol": "P",
+          "name": {
+            "en": "power",
+            "hinglish": "power"
+          },
+          "unit": "W",
+          "meaning": {
+            "en": "constant illustrative electrical load",
+            "hinglish": "constant illustrative electrical load"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "h",
+          "meaning": {
+            "en": "elapsed time",
+            "hinglish": "elapsed time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M07-POWER",
+      "title": {
+        "en": "Estimate a 12 hour instrument load",
+        "hinglish": "12 hour instrument load estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "P = 60 W illustrative hotel load",
+          "hinglish": "P = 60 W illustrative hotel load"
+        },
+        {
+          "en": "t = 12 h",
+          "hinglish": "t = 12 h"
+        }
+      ],
+      "steps": [
+        {
+          "en": "E = P × t = 60 × 12.",
+          "hinglish": "E = P × t = 60 × 12."
+        },
+        {
+          "en": "E = 720 Wh.",
+          "hinglish": "E = 720 Wh."
+        }
+      ],
+      "result": {
+        "en": "The toy load consumes 720 Wh before any efficiency, reserve or vehicle-specific evidence.",
+        "hinglish": "Toy load 720 Wh consume karta hai, efficiency, reserve ya vehicle-specific evidence se pehle."
+      },
+      "interpretation": {
+        "en": "This is not a battery-sizing, life-support or emergency-duration calculation.",
+        "hinglish": "Yeh battery-sizing, life-support ya emergency-duration calculation nahi hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L3-M07-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Cockpit instrumentation, life-support principles and human factors: simplified educational visual",
+        "hinglish": "Cockpit instrumentation, life-support principles aur human factors: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Cockpit instrumentation, life-support principles and human factors; geometry, safety and operational authority are simplified.",
+        "hinglish": "Cockpit instrumentation, life-support principles aur human factors ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M07"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M07",
+      "type": "submersible-safety",
+      "title": {
+        "en": "Cockpit instrumentation, life-support principles and human factors",
+        "hinglish": "Cockpit instrumentation, life-support principles aur human factors"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "brief",
+          "label": {
+            "en": "Brief and verify",
+            "hinglish": "Brief and verify"
+          },
+          "detail": {
+            "en": "Crew, vehicle, weather, communications and authority are aligned before a qualified operation.",
+            "hinglish": "Crew, vehicle, weather, communications and authority are aligned before a qualified operation."
+          },
+          "value": 0
+        },
+        {
+          "id": "monitor",
+          "label": {
+            "en": "Monitor human and vehicle state",
+            "hinglish": "Monitor human and vehicle state"
+          },
+          "detail": {
+            "en": "Displays, alarms, checklists and communication support shared situational awareness.",
+            "hinglish": "Displays, alarms, checklists and communication support shared situational awareness."
+          },
+          "value": 50
+        },
+        {
+          "id": "learn",
+          "label": {
+            "en": "Record and learn",
+            "hinglish": "Record and learn"
+          },
+          "detail": {
+            "en": "Events, anomalies and evidence feed maintenance, training and future risk controls.",
+            "hinglish": "Events, anomalies and evidence feed maintenance, training and future risk controls."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Cockpit displays must communicate depth, attitude, power, environmental state, alarms and uncertainty without overwhelming the crew.",
+      "hinglish": "Cockpit displays ko crew overwhelm kiye bina depth, attitude, power, environmental state, alarms aur uncertainty communicate karna chahiye."
+    },
+    {
+      "en": "Life-support principles are taught as monitoring, redundancy, verification and human responsibility—not as modification or emergency instructions.",
+      "hinglish": "Life-support principles monitoring, redundancy, verification aur human responsibility ke roop mein teach hote hain—not modification ya emergency instructions."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Depth and attitude displays, environmental sensors, communications, alarms, mission clock, observation controls and approved checklists.",
+      "hinglish": "Depth aur attitude displays, environmental sensors, communications, alarms, mission clock, observation controls aur approved checklists."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L3-M07-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Cockpit instrumentation, life-support principles and human factors equation to calculate the requested quantity.",
+        "hinglish": "Worked Cockpit instrumentation, life-support principles aur human factors equation use karke requested quantity calculate karo."
+      },
+      "answer": 720,
+      "unit": "Wh",
+      "tolerance": 14.4,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M07-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Cockpit instrumentation, life-support principles and human factors is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Cockpit instrumentation, life-support principles aur human factors bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L3-M07-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M07-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M07-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NDSF-ALVIN-SAFETY-2026",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin safety overview",
+      "urlOrDoi": "https://ndsf.whoi.edu/alvin-safety/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-SAFETY-CULTURE",
+        "D09-C-PRESSURE-AWARENESS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official safety-awareness context; it intentionally does not replace approved procedures or emergency training.",
+        "hinglish": "Official safety-awareness context; approved procedures ya emergency training ko replace nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-FACTSHEET-2023",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin factsheet",
+      "urlOrDoi": "https://ndsf.whoi.edu/wp-content/uploads/sites/67/2023/09/alvin-factsheet.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Technical factsheet for Alvin; specifications should not be generalized to another vehicle.",
+        "hinglish": "Alvin ka technical factsheet; specifications ko kisi aur vehicle par generalize nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-OPERATIONS-2026",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin operations and pilot-in-training",
+      "urlOrDoi": "https://ndsf.whoi.edu/alvin_operations/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-PILOT-PATHWAY",
+        "D09-C-PILOT-ROLE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official description of a supervised pilot-in-training pathway; it does not guarantee employment or define every operator pathway.",
+        "hinglish": "Supervised pilot-in-training pathway ka official description; employment guarantee ya har operator pathway ki definition nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L3-M08-C01-L01"
+  ]
+}

@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 08 verification framework active; 122 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.15.0
+**Status:** Phase 09 verification framework active; 132 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.16.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -318,6 +318,27 @@ These official vehicle, research-institution and ROS 2 pages were opened and che
 | `REF-ROS2-NAV-MSGS-2026` | Open Robotics | [ROS 2 nav_msgs documentation](https://docs.ros.org/en/ros2_packages/humble/api/nav_msgs/index.html) | Path, Odometry and OccupancyGrid interface examples | Checked; human review queued |
 
 The D08 records use these source IDs with scope-and-limitations text. Human review must verify vehicle taxonomy, architecture and buoyancy/propulsion wording, battery/tether and payload claims, communication/telemetry/ROS 2 terminology, localization/mapping/autonomy/reliability boundaries, numerical examples, synthetic AUV labels, Hinglish parity, static visual alternatives, accessibility and the explicit non-professional-training boundary before any record can advance beyond `needs-verification`.
+
+## Phase 09 D09 checked source records
+
+These official research, government and operator pages were opened and checked on **2026-12-13** while authoring Submarines & Manned Submersibles. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, programme status, vehicle certification, numerical examples, translation or pilot guidance is scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NOAA-HOVS-2026` | NOAA Ocean Exploration | [Human-Occupied Vehicles](https://oceanexplorer.noaa.gov/technology/subs-hovs/) | HOV role, submersible context and vehicle-family distinctions | Checked; human review queued |
+| `REF-WHOI-ALVIN-2026` | Woods Hole Oceanographic Institution | [Alvin recertified to return to service](https://www.whoi.edu/press-room/news-release/alvin-recertified/) | Dated 2026 Alvin return-to-service and 6500 m authorization context | Checked; human review queued |
+| `REF-NDSF-ALVIN-FACTSHEET-2023` | National Deep Submergence Facility | [Alvin factsheet](https://ndsf.whoi.edu/wp-content/uploads/sites/67/2023/09/alvin-factsheet.pdf) | Platform-specific depth, crew, endurance, thrusters and science-system context | Checked; human review queued |
+| `REF-NDSF-ALVIN-OPERATIONS-2026` | National Deep Submergence Facility | [Alvin operations and pilot-in-training](https://ndsf.whoi.edu/alvin_operations/) | Supervised pilot-in-training pathway and operational role context | Checked; human review queued |
+| `REF-OCEANX-OCEANXPLORER-2026` | OceanX | [OceanXplorer](https://oceanx.org/oceanxplorer/) | Nadir/Neptune, 1000 m platform examples and integrated observation context | Checked; human review queued |
+| `REF-TRITON-LIMITING-FACTOR-2026` | Triton Submarines | [Hadal manned submersible: Limiting Factor](https://tritonsubs.com/hadal-manned-submersible/) | Manufacturer-described full-depth platform example | Checked; human review queued |
+| `REF-USN-TRIESTE-2026` | U.S. Naval History and Heritage Command | [Bathyscaphe Trieste](https://www.history.navy.mil/our-collections/artifacts/ship-and-shore/boats-and-small-craft/bathyscape-trieste.html) | Historical 1960 deep-dive record and displayed/decommissioned status | Checked; human review queued |
+| `REF-USN-TRIESTE-DETAIL-2026` | U.S. Naval History and Heritage Command | [Bathyscaphe Trieste: exploration and technology](https://www.history.navy.mil/content/history/nhhc/our-collections/art/exhibits/exploration-and-technology/bathyscaphe-trieste.html) | Float, ballast, crew sphere and historical architecture context | Checked; human review queued |
+| `REF-ISRO-MATSYA-6000-2025` | Indian Space Research Organisation | [Samudrayaan project and MATSYA-6000](https://new1.isro.gov.in/Samudrayaan_Project.html) | Indian 6000 m HOV design target, sphere and collaboration context | Checked; human review queued |
+| `REF-MOES-MATSYA-STATUS-2026` | Ministry of Earth Sciences, Government of India | [Deep Ocean Mission status update](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242364&lang=2&reg=3) | 2026 design/trials status and development classification | Checked; human review queued |
+| `REF-MOES-MATSYA-BOOKLET-2026` | Ministry of Earth Sciences, Government of India | [Deep Ocean Mission booklet](https://www.moes.gov.in/static/uploads/2026/06/3ef583815579d5a48f3b11d0d5119333.pdf) | Development, wet trials and pilot-training context | Checked; human review queued |
+| `REF-NDSF-ALVIN-SAFETY-2026` | National Deep Submergence Facility | [Alvin safety overview](https://ndsf.whoi.edu/alvin-safety/) | Pressure-awareness and safety-culture context without emergency procedure | Checked; human review queued |
+
+The D09 records use these source IDs with explicit scope-and-limitations text. Human review must verify pressure and buoyancy equations, historical/operational/development status labels, current programme wording, case-study source passages, pilot-pathway and career language, synthetic status-table labels, Hinglish parity, static visual alternatives, accessibility and the prohibition on pressure-hull design, life-support modification and emergency guidance before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

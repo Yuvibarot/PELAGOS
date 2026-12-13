@@ -1,0 +1,164 @@
+{
+  "contentType": "practical-project",
+  "id": "D09-MANNED-SUBMERSIBLE-EXPLORATION-PORTFOLIO",
+  "title": {
+    "en": "Human-occupied submersible exploration evidence portfolio",
+    "hinglish": "Human-occupied submersible exploration evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a bilingual, provenance-first portfolio comparing vehicle classes and the five required case studies. Explain pressure, buoyancy, trim, navigation, life-support principles, observation metadata, launch/recovery interfaces, safety culture, certification scope and career pathways. Use the synthetic status table only as a learning record and state exactly which claims remain for review. This is not pilot training, a mission plan, pressure-hull design, life-support procedure or emergency guide.",
+    "hinglish": "Vehicle classes aur five required case studies compare karta bilingual, provenance-first portfolio banao. Pressure, buoyancy, trim, navigation, life-support principles, observation metadata, launch/recovery interfaces, safety culture, certification scope aur career pathways explain karo. Synthetic status table ko sirf learning record ki tarah use karo aur state karo kaunse claims review ke liye remaining hain. Yeh pilot training, mission plan, pressure-hull design, life-support procedure ya emergency guide nahi."
+  },
+  "prerequisites": [
+    {
+      "id": "D09-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L4-M11-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D09 lesson supplies a required submersible, human-factors, pressure, observation or career concept.",
+        "hinglish": "Yeh D09 lesson required submersible, human-factors, pressure, observation ya career concept supply karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A timeline separating historical vehicles, operational research vehicles and programmes still under development.",
+      "hinglish": "Historical vehicles, operational research vehicles aur still-under-development programmes separate karta timeline."
+    },
+    {
+      "en": "An annotated architecture diagram showing pressure boundary, flotation, ballast/trim, propulsion, navigation, communications, life-support principles and science payload.",
+      "hinglish": "Pressure boundary, flotation, ballast/trim, propulsion, navigation, communications, life-support principles aur science payload show karta annotated architecture diagram."
+    },
+    {
+      "en": "A pressure/buoyancy calculation notebook with units, significant figures, assumptions and a clear non-design boundary.",
+      "hinglish": "Units, significant figures, assumptions aur clear non-design boundary ke saath pressure/buoyancy calculation notebook."
+    },
+    {
+      "en": "A synthetic mission-observation record with time, depth, pressure proxy, observation type, quality flags and provenance.",
+      "hinglish": "Time, depth, pressure proxy, observation type, quality flags aur provenance ke saath synthetic mission-observation record."
+    },
+    {
+      "en": "A case-study matrix covering Alvin, OceanX Nadir/Neptune, Limiting Factor, Trieste and MATSYA-6000 with dated status labels and source limitations.",
+      "hinglish": "Dated status labels aur source limitations ke saath Alvin, OceanX Nadir/Neptune, Limiting Factor, Trieste aur MATSYA-6000 case-study matrix."
+    },
+    {
+      "en": "A professional pathway and safety-culture reflection that distinguishes reasoning practice from pilot qualification and records all claims awaiting human review.",
+      "hinglish": "Reasoning practice ko pilot qualification se distinguish karta professional pathway aur safety-culture reflection, aur human review ke saare pending claims."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Vehicle classifications and status claims match the scope and date of the cited authorities.",
+      "hinglish": "Vehicle classifications aur status claims cited authorities ke scope aur date se match karte hain."
+    },
+    {
+      "en": "Numerical work uses compatible units and explicitly stops before design or operational guidance.",
+      "hinglish": "Numerical work compatible units use karta hai aur design ya operational guidance se pehle explicitly stop karta hai."
+    },
+    {
+      "en": "Human, environmental, scientific and safety boundaries are visible and not hidden behind a polished visual.",
+      "hinglish": "Human, environmental, scientific aur safety boundaries visible hain aur polished visual ke peeche hidden nahi."
+    },
+    {
+      "en": "The portfolio is bilingual, reproducible, accessible and honest about current-status uncertainty.",
+      "hinglish": "Portfolio bilingual, reproducible, accessible aur current-status uncertainty ke baare mein honest hai."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "Do not use this portfolio, its equations, visualizations, case-study table or simulator to design, modify, pilot, navigate, recover, certify or authorize a human-occupied vehicle. Do not attempt pressure-hull, ballast, life-support or emergency procedures from this content.",
+    "hinglish": "Is portfolio, equations, visualizations, case-study table ya simulator ko human-occupied vehicle design, modify, pilot, navigate, recover, certify ya authorize karne ke liye use mat karo. Is content se pressure-hull, ballast, life-support ya emergency procedures attempt mat karo."
+  },
+  "sourceRequirements": [
+    "REF-NOAA-HOVS-2026",
+    "REF-WHOI-ALVIN-2026",
+    "REF-NDSF-ALVIN-FACTSHEET-2023",
+    "REF-NDSF-ALVIN-OPERATIONS-2026",
+    "REF-OCEANX-OCEANXPLORER-2026",
+    "REF-TRITON-LIMITING-FACTOR-2026",
+    "REF-USN-TRIESTE-2026",
+    "REF-USN-TRIESTE-DETAIL-2026",
+    "REF-ISRO-MATSYA-6000-2025",
+    "REF-MOES-MATSYA-STATUS-2026",
+    "REF-MOES-MATSYA-BOOKLET-2026",
+    "REF-NDSF-ALVIN-SAFETY-2026"
+  ]
+}

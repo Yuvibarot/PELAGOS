@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.16.0 — Phase 09 D09 Submarines & Manned Submersibles batch — 2026-12-13
+
+- Preserved the complete D09 buoyancy reference lesson and added 10 schema-validated bilingual packages covering underwater-exploration history, submarines versus submersibles, HOVs, pressure and pressure-hull concepts, buoyancy/ballast/trim/stability, propulsion, depth sensing, navigation, communication, cockpit instrumentation, life-support principles, scientific observation, launch/recovery, safety culture, certification awareness, case studies, pilot pathways and human-exploration ethics.
+- Added seven procedural submersible SVG visuals and four bounded laboratories: 3D component explorer, depth-pressure visualizer, static buoyancy demonstration and synthetic mission-observation simulator. Each carries a visible no-design/no-emergency/non-operational boundary.
+- Added checked WHOI/NDSF, NOAA, OceanX, Triton, U.S. Naval History, ISRO and MoES source candidates; case-study status distinguishes Alvin, OceanX Nadir/Neptune, Limiting Factor, Trieste and MATSYA-6000 by dated source scope.
+- Added an explicitly illustrative vehicle-status CSV and a six-deliverable human-exploration evidence portfolio; all D09 packages remain `needs-verification` pending human scientific, status-date, language, accessibility and safety-boundary review.
+- Added schema, registry, numerical/source, bilingual-parity and Playwright coverage for D09; 22 unit tests and 24 browser tests pass.
+
 ## 0.15.0 — Phase 08 D08 Marine Robotics & Autonomous Systems batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D08 lesson packages covering ROVs, AUVs, USVs, underwater gliders, hybrid vehicles, architecture, buoyancy, propulsion, power, batteries, tethers, payloads, communications, telemetry, mission planning, localization, mapping, autonomy, ROS 2, simulation, reliability, careers and optional programming projects.

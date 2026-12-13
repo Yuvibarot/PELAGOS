@@ -1,0 +1,607 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L4-M11-C01-L01",
+  "title": {
+    "en": "Professional pathways, pilot responsibilities and human exploration ethics",
+    "hinglish": "Professional pathways, pilot responsibilities aur human exploration ethics"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L4",
+  "moduleId": "D09-L4-M11",
+  "chapterId": "D09-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 62,
+  "prerequisites": [
+    {
+      "id": "D09-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Professional pathways, pilot responsibilities and human exploration ethics with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Professional pathways, pilot responsibilities aur human exploration ethics ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Professional pathways, pilot responsibilities and human exploration ethics and check units and assumptions.",
+      "hinglish": "Professional pathways, pilot responsibilities aur human exploration ethics ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A pilot is responsible for more than vehicle motion: they participate in configuration checks, communications, state interpretation, crew coordination, uncertainty management, stop authority and post-dive learning within an approved system. The exact role varies by organization and vehicle, so the job description must come from the operator.",
+      "sections": [
+        {
+          "id": "the-pilot-role-is-a-system-role",
+          "heading": "The pilot role is a system role",
+          "paragraphs": [
+            "A pilot is responsible for more than vehicle motion: they participate in configuration checks, communications, state interpretation, crew coordination, uncertainty management, stop authority and post-dive learning within an approved system. The exact role varies by organization and vehicle, so the job description must come from the operator."
+          ]
+        },
+        {
+          "id": "a-rare-pathway-is-not-a-magic-number",
+          "heading": "A rare pathway is not a magic number",
+          "paragraphs": [
+            "Official Alvin sources describe supervised pilot-in-training progression, engineering experience and formal boards. Historical WHOI reporting gives one example of selectivity and sea-time intensity, but it is not a current universal acceptance ratio. The honest career message is that manned-submersible pilot positions are rare and vehicle-specific, while adjacent systems, science, deck, maintenance and software careers are broader."
+          ]
+        },
+        {
+          "id": "build-evidence-not-bravado",
+          "heading": "Build evidence, not bravado",
+          "paragraphs": [
+            "A learner can build relevant preparation through mathematics, physics, electronics, navigation, marine systems, scientific observation, software testing, documentation and team communication. A simulator or portfolio demonstrates reasoning practice, not cockpit competence. Employers and certifying authorities decide what evidence qualifies."
+          ]
+        },
+        {
+          "id": "ethics-follows-capability",
+          "heading": "Ethics follows capability",
+          "paragraphs": [
+            "Human exploration carries risk, environmental responsibility, consent, data rights and scientific value questions. A technically impressive vehicle should not be treated as permission to enter a habitat, collect a sample or expose a crew. Good professionals know when the evidence, authority or social licence is insufficient."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Pilot role system role hai. Pilot vehicle motion se zyada responsible hota hai: configuration checks, communications, state interpretation, crew coordination, uncertainty management, stop authority aur post-dive learning approved system ke andar participate karta hai. Exact role organization aur vehicle se vary karta hai, isliye job description operator se aani chahiye.",
+      "sections": [
+        {
+          "id": "the-pilot-role-is-a-system-role",
+          "heading": "The pilot role is a system role",
+          "paragraphs": [
+            "Pilot role system role hai. Pilot vehicle motion se zyada responsible hota hai: configuration checks, communications, state interpretation, crew coordination, uncertainty management, stop authority aur post-dive learning approved system ke andar participate karta hai. Exact role organization aur vehicle se vary karta hai, isliye job description operator se aani chahiye."
+          ]
+        },
+        {
+          "id": "a-rare-pathway-is-not-a-magic-number",
+          "heading": "A rare pathway is not a magic number",
+          "paragraphs": [
+            "Rare pathway magic number nahi. Official Alvin sources supervised pilot-in-training progression, engineering experience aur formal boards describe karte hain. Historical WHOI reporting selectivity aur sea-time intensity ka ek example deti hai, current universal acceptance ratio nahi. Honest career message hai ki manned-submersible pilot positions rare aur vehicle-specific hain, jabki adjacent systems, science, deck, maintenance aur software careers broader hain."
+          ]
+        },
+        {
+          "id": "build-evidence-not-bravado",
+          "heading": "Build evidence, not bravado",
+          "paragraphs": [
+            "Evidence build karo, bravado nahi. Learner mathematics, physics, electronics, navigation, marine systems, scientific observation, software testing, documentation aur team communication se preparation build kar sakta hai. Simulator ya portfolio reasoning practice demonstrate karta hai, cockpit competence nahi. Employers aur certifying authorities decide karte hain kaunsa evidence qualify karta hai."
+          ]
+        },
+        {
+          "id": "ethics-follows-capability",
+          "heading": "Ethics follows capability",
+          "paragraphs": [
+            "Ethics capability ke saath follow hoti hai. Human exploration risk, environmental responsibility, consent, data rights aur scientific value questions carry karti hai. Technically impressive vehicle ko habitat enter, sample collect ya crew expose karne ki permission nahi samajhna chahiye. Good professionals jaante hain jab evidence, authority ya social licence insufficient ho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Pilot-in-training",
+      "definition": {
+        "en": "A supervised learner progressing through a vehicle-specific training and assessment pathway.",
+        "hinglish": "Vehicle-specific training aur assessment pathway mein supervised learner."
+      }
+    },
+    {
+      "term": "Sea time",
+      "definition": {
+        "en": "Time spent in relevant operations that contributes to practical experience under an approved scheme.",
+        "hinglish": "Approved scheme ke under relevant operations mein spent practical experience time."
+      }
+    },
+    {
+      "term": "Mission authority",
+      "definition": {
+        "en": "The qualified authority responsible for accepting a plan, constraints and go/no-go decisions.",
+        "hinglish": "Plan, constraints aur go/no-go decisions accept karne wali qualified authority."
+      }
+    },
+    {
+      "term": "Ethics of access",
+      "definition": {
+        "en": "Considering risk, consent, environmental impact, data rights and research value when humans enter the deep ocean.",
+        "hinglish": "Humans deep ocean mein enter karein toh risk, consent, environmental impact, data rights aur research value consider karna."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M11-TRAINING",
+      "latex": "n=\\frac{T}{t}",
+      "caption": {
+        "en": "A planning arithmetic example for supervised training blocks, not a hiring or certification formula.",
+        "hinglish": "Supervised training blocks ka planning arithmetic example, hiring ya certification formula nahi."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": {
+            "en": "training blocks",
+            "hinglish": "training blocks"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "number of equal teaching blocks",
+            "hinglish": "equal teaching blocks ki sankhya"
+          }
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "en": "available training time",
+            "hinglish": "available training time"
+          },
+          "unit": "h",
+          "meaning": {
+            "en": "time reserved in the toy plan",
+            "hinglish": "toy plan mein reserved time"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "block duration",
+            "hinglish": "block duration"
+          },
+          "unit": "h",
+          "meaning": {
+            "en": "duration of one toy block",
+            "hinglish": "ek toy block ki duration"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M11-TRAINING",
+      "title": {
+        "en": "Count equal supervised blocks",
+        "hinglish": "Equal supervised blocks count karo"
+      },
+      "knownValues": [
+        {
+          "en": "T = 24 h of illustrative supervised study",
+          "hinglish": "T = 24 h illustrative supervised study"
+        },
+        {
+          "en": "t = 3 h per block",
+          "hinglish": "t = 3 h per block"
+        }
+      ],
+      "steps": [
+        {
+          "en": "n = T / t = 24 / 3.",
+          "hinglish": "n = T / t = 24 / 3."
+        },
+        {
+          "en": "n = 8 equal study blocks.",
+          "hinglish": "n = 8 equal study blocks."
+        }
+      ],
+      "result": {
+        "en": "The toy plan contains 8 study blocks.",
+        "hinglish": "Toy plan mein 8 study blocks hain."
+      },
+      "interpretation": {
+        "en": "Real pathways depend on employer, vehicle, medical, sea-time, engineering and formal board requirements; the arithmetic says none of that.",
+        "hinglish": "Real pathways employer, vehicle, medical, sea-time, engineering aur formal board requirements par depend karte hain; arithmetic inmein se kuch nahi batata."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Professional pathways, pilot responsibilities and human exploration ethics: simplified educational visual",
+        "hinglish": "Professional pathways, pilot responsibilities aur human exploration ethics: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Professional pathways, pilot responsibilities and human exploration ethics; geometry, safety and operational authority are simplified.",
+        "hinglish": "Professional pathways, pilot responsibilities aur human exploration ethics ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M11"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M11",
+      "type": "submersible-mission",
+      "title": {
+        "en": "Professional pathways, pilot responsibilities and human exploration ethics",
+        "hinglish": "Professional pathways, pilot responsibilities aur human exploration ethics"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "prepare",
+          "label": {
+            "en": "Prepare the evidence chain",
+            "hinglish": "Prepare the evidence chain"
+          },
+          "detail": {
+            "en": "Vehicle state, time, position, environmental data and payload context are declared.",
+            "hinglish": "Vehicle state, time, position, environmental data and payload context are declared."
+          },
+          "value": 0
+        },
+        {
+          "id": "observe",
+          "label": {
+            "en": "Observe and communicate",
+            "hinglish": "Observe and communicate"
+          },
+          "detail": {
+            "en": "Human observation and instrument records are synchronized with the mission state.",
+            "hinglish": "Human observation and instrument records are synchronized with the mission state."
+          },
+          "value": 50
+        },
+        {
+          "id": "recover",
+          "label": {
+            "en": "Close the loop",
+            "hinglish": "Close the loop"
+          },
+          "detail": {
+            "en": "Recovery, data quality and limitations are part of the mission, not an afterthought.",
+            "hinglish": "Recovery, data quality and limitations are part of the mission, not an afterthought."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Official Alvin material describes a supervised pilot-in-training path; historical WHOI reporting illustrates selectivity, but no single acceptance ratio should be treated as a current universal statistic.",
+      "hinglish": "Official Alvin material supervised pilot-in-training path describe karta hai; historical WHOI reporting selectivity illustrate karti hai, lekin koi single acceptance ratio current universal statistic nahi hai."
+    },
+    {
+      "en": "Pilot responsibility is larger than joystick skill: it includes checklists, communication, vehicle state, crew coordination, uncertainty, stop authority and respect for science and people.",
+      "hinglish": "Pilot responsibility joystick skill se larger hai: checklists, communication, vehicle state, crew coordination, uncertainty, stop authority aur science/people ka respect include hota hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Training records, engineering notes, mission plans, checklists, communication logs, simulator evidence and formal assessment records.",
+      "hinglish": "Training records, engineering notes, mission plans, checklists, communication logs, simulator evidence aur formal assessment records."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L4-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Professional pathways, pilot responsibilities and human exploration ethics equation to calculate the requested quantity.",
+        "hinglish": "Worked Professional pathways, pilot responsibilities aur human exploration ethics equation use karke requested quantity calculate karo."
+      },
+      "answer": 8,
+      "unit": "blocks",
+      "tolerance": 0.16,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L4-M11-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Professional pathways, pilot responsibilities and human exploration ethics is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Professional pathways, pilot responsibilities aur human exploration ethics bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L4-M11-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L4-M11-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L4-M11-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NDSF-ALVIN-OPERATIONS-2026",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin operations and pilot-in-training",
+      "urlOrDoi": "https://ndsf.whoi.edu/alvin_operations/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-PILOT-PATHWAY",
+        "D09-C-PILOT-ROLE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official description of a supervised pilot-in-training pathway; it does not guarantee employment or define every operator pathway.",
+        "hinglish": "Supervised pilot-in-training pathway ka official description; employment guarantee ya har operator pathway ki definition nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-MOES-MATSYA-BOOKLET-2026",
+      "authority": "Ministry of Earth Sciences, Government of India",
+      "title": "Deep Ocean Mission booklet",
+      "urlOrDoi": "https://www.moes.gov.in/static/uploads/2026/06/3ef583815579d5a48f3b11d0d5119333.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-MATSYA-PILOT-TRAINING"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Government programme booklet with development and training context; not an operational manual.",
+        "hinglish": "Government programme booklet mein development aur training context; operational manual nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OCEANX-OCEANXPLORER-2026",
+      "authority": "OceanX",
+      "title": "OceanXplorer",
+      "urlOrDoi": "https://oceanx.org/oceanxplorer/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-OCEANX-TRITON",
+        "D09-C-OBSERVATION-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Operator-published platform overview; vehicle and mission claims are OceanX-specific.",
+        "hinglish": "Operator-published platform overview; vehicle aur mission claims OceanX-specific hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HOVS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Human-Occupied Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-hovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-HOV",
+        "D09-C-VEHICLE-CLASSES"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official overview of HOVs and research submersibles; it is not a pilot-training or certification standard.",
+        "hinglish": "HOVs aur research submersibles ka official overview; pilot-training ya certification standard nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": []
+}

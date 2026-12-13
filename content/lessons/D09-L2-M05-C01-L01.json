@@ -1,0 +1,714 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L2-M05-C01-L01",
+  "title": {
+    "en": "Buoyancy, ballast, trim and stability",
+    "hinglish": "Buoyancy, ballast, trim aur stability"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L2",
+  "moduleId": "D09-L2-M05",
+  "chapterId": "D09-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 50,
+  "prerequisites": [
+    {
+      "id": "D09-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Buoyancy, ballast, trim and stability with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Buoyancy, ballast, trim aur stability ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Buoyancy, ballast, trim and stability and check units and assumptions.",
+      "hinglish": "Buoyancy, ballast, trim aur stability ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Archimedes’ principle links displaced water volume to upward force. A vehicle can be close to neutral in average force and still pitch, roll or respond poorly because the centres of mass and buoyancy, payload position and restoring moments are different questions. Trim describes the attitude and longitudinal balance under a stated loading condition.",
+      "sections": [
+        {
+          "id": "buoyancy-is-a-force-balance-trim-is-a-geometry-problem",
+          "heading": "Buoyancy is a force balance, trim is a geometry problem",
+          "paragraphs": [
+            "Archimedes’ principle links displaced water volume to upward force. A vehicle can be close to neutral in average force and still pitch, roll or respond poorly because the centres of mass and buoyancy, payload position and restoring moments are different questions. Trim describes the attitude and longitudinal balance under a stated loading condition."
+          ]
+        },
+        {
+          "id": "ballast-is-not-a-universal-switch",
+          "heading": "Ballast is not a universal switch",
+          "paragraphs": [
+            "Ballast can change mass or effective displaced volume in a platform-specific design. Tanks, weights, syntactic foam, pumps and release systems have different dynamics, failure modes and operating authority. The lesson uses a static net-force sign to build intuition, not to prescribe ballast action."
+          ]
+        },
+        {
+          "id": "stability-after-a-disturbance",
+          "heading": "Stability after a disturbance",
+          "paragraphs": [
+            "A stable body develops a restoring moment after a small displacement in the stated model. Vehicle stability depends on shape, centres, free surfaces, hydrodynamic forces, control authority and loading. A static floating result is not evidence of a safe manned vehicle."
+          ]
+        },
+        {
+          "id": "use-the-laboratory-as-a-question-generator",
+          "heading": "Use the laboratory as a question generator",
+          "paragraphs": [
+            "Change volume and mass, then ask which assumption made the net force change. Follow with better questions: where is the centre of mass, where is the centre of buoyancy, what is the time response, what is the failure response, and which qualification evidence is required?"
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Buoyancy force balance hai, trim geometry problem hai. Archimedes principle displaced water volume ko upward force se link karta hai. Vehicle average force mein neutral ke close ho sakta hai aur phir bhi pitch, roll ya poor response de sakta hai kyunki centre of mass/buoyancy, payload position aur restoring moments different questions hain. Trim stated loading condition ka attitude aur longitudinal balance describe karta hai.",
+      "sections": [
+        {
+          "id": "buoyancy-is-a-force-balance-trim-is-a-geometry-problem",
+          "heading": "Buoyancy is a force balance, trim is a geometry problem",
+          "paragraphs": [
+            "Buoyancy force balance hai, trim geometry problem hai. Archimedes principle displaced water volume ko upward force se link karta hai. Vehicle average force mein neutral ke close ho sakta hai aur phir bhi pitch, roll ya poor response de sakta hai kyunki centre of mass/buoyancy, payload position aur restoring moments different questions hain. Trim stated loading condition ka attitude aur longitudinal balance describe karta hai."
+          ]
+        },
+        {
+          "id": "ballast-is-not-a-universal-switch",
+          "heading": "Ballast is not a universal switch",
+          "paragraphs": [
+            "Ballast universal switch nahi hai. Ballast platform-specific design mein mass ya effective displaced volume change kar sakta hai. Tanks, weights, syntactic foam, pumps aur release systems ki dynamics, failure modes aur operating authority different hoti hai. Lesson static net-force sign se intuition build karta hai, ballast action prescribe nahi karta."
+          ]
+        },
+        {
+          "id": "stability-after-a-disturbance",
+          "heading": "Stability after a disturbance",
+          "paragraphs": [
+            "Disturbance ke baad stability. Stated model mein stable body small displacement ke baad restoring moment develop karti hai. Vehicle stability shape, centres, free surfaces, hydrodynamic forces, control authority aur loading par depend karti hai. Static floating result safe manned vehicle ka evidence nahi."
+          ]
+        },
+        {
+          "id": "use-the-laboratory-as-a-question-generator",
+          "heading": "Use the laboratory as a question generator",
+          "paragraphs": [
+            "Laboratory ko question generator ki tarah use karo. Volume aur mass change karo, phir poochho kaunsi assumption se net force change hua. Better questions follow karo: centre of mass/buoyancy kahan hai, time response kya hai, failure response kya hai aur qualification evidence kya chahiye?"
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Ballast",
+      "definition": {
+        "en": "Mass or a controlled volume used to change a vehicle’s buoyancy state within an approved design.",
+        "hinglish": "Approved design ke andar vehicle buoyancy state change karne wala mass ya controlled volume."
+      }
+    },
+    {
+      "term": "Trim",
+      "definition": {
+        "en": "The vehicle’s pitch or longitudinal balance state under specified loading and conditions.",
+        "hinglish": "Specified loading aur conditions mein vehicle ka pitch ya longitudinal balance state."
+      }
+    },
+    {
+      "term": "Stability",
+      "definition": {
+        "en": "The tendency to produce a restoring response after a small disturbance, under a defined model.",
+        "hinglish": "Defined model mein small disturbance ke baad restoring response produce karne ki tendency."
+      }
+    },
+    {
+      "term": "Centre of buoyancy",
+      "definition": {
+        "en": "The effective location of the buoyant force in a simplified body model.",
+        "hinglish": "Simplified body model mein buoyant force ka effective location."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M05-NET-FORCE",
+      "latex": "F_{net}=\\rho V g-mg",
+      "caption": {
+        "en": "Toy vertical-force balance for displaced volume and total mass.",
+        "hinglish": "Displaced volume aur total mass ka toy vertical-force balance."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "F_net",
+          "name": {
+            "en": "net vertical force",
+            "hinglish": "net vertical force"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "buoyant force minus weight in the toy model",
+            "hinglish": "toy model mein buoyant force minus weight"
+          }
+        },
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "water density",
+            "hinglish": "water density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "assumed surrounding fluid density",
+            "hinglish": "assumed surrounding fluid density"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "displaced volume",
+            "hinglish": "displaced volume"
+          },
+          "unit": "m³",
+          "meaning": {
+            "en": "external volume displacing water",
+            "hinglish": "water displace karne wala external volume"
+          }
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "en": "mass",
+            "hinglish": "mass"
+          },
+          "unit": "kg",
+          "meaning": {
+            "en": "vehicle plus payload mass",
+            "hinglish": "vehicle plus payload mass"
+          }
+        },
+        {
+          "symbol": "g",
+          "name": {
+            "en": "gravity",
+            "hinglish": "gravity"
+          },
+          "unit": "m/s²",
+          "meaning": {
+            "en": "gravitational acceleration",
+            "hinglish": "gravitational acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M05-NET-FORCE",
+      "title": {
+        "en": "Compare buoyancy and weight",
+        "hinglish": "Buoyancy aur weight compare karo"
+      },
+      "knownValues": [
+        {
+          "en": "ρ = 1025 kg/m³, V = 0.50 m³",
+          "hinglish": "ρ = 1025 kg/m³, V = 0.50 m³"
+        },
+        {
+          "en": "m = 500 kg, g = 9.81 m/s²",
+          "hinglish": "m = 500 kg, g = 9.81 m/s²"
+        }
+      ],
+      "steps": [
+        {
+          "en": "F_B = 1025 × 0.50 × 9.81 = 5027.6 N.",
+          "hinglish": "F_B = 1025 × 0.50 × 9.81 = 5027.6 N."
+        },
+        {
+          "en": "W = 500 × 9.81 = 4905 N, so F_net = 5027.6 − 4905 = 122.6 N upward.",
+          "hinglish": "W = 500 × 9.81 = 4905 N, isliye F_net = 5027.6 − 4905 = 122.6 N upward."
+        }
+      ],
+      "result": {
+        "en": "The toy model predicts a 123 N upward net force.",
+        "hinglish": "Toy model 123 N upward net force predict karta hai."
+      },
+      "interpretation": {
+        "en": "Trim and stability need moments, force locations, free-surface effects, control authority and dynamic response; net force alone is insufficient.",
+        "hinglish": "Trim aur stability ke liye moments, force locations, free-surface effects, control authority aur dynamic response chahiye; net force alone insufficient hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Buoyancy, ballast, trim and stability: simplified educational visual",
+        "hinglish": "Buoyancy, ballast, trim aur stability: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Buoyancy, ballast, trim and stability; geometry, safety and operational authority are simplified.",
+        "hinglish": "Buoyancy, ballast, trim aur stability ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M05"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M05",
+      "type": "submersible-buoyancy",
+      "title": {
+        "en": "Buoyancy, ballast, trim and stability",
+        "hinglish": "Buoyancy, ballast, trim aur stability"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "float",
+          "label": {
+            "en": "Positive net force",
+            "hinglish": "Positive net force"
+          },
+          "detail": {
+            "en": "Displaced-water force exceeds the toy vehicle weight.",
+            "hinglish": "Displaced-water force exceeds the toy vehicle weight."
+          },
+          "value": 0
+        },
+        {
+          "id": "neutral",
+          "label": {
+            "en": "Near-neutral state",
+            "hinglish": "Near-neutral state"
+          },
+          "detail": {
+            "en": "Buoyancy and weight are close, but trim and stability are separate questions.",
+            "hinglish": "Buoyancy and weight are close, but trim and stability are separate questions."
+          },
+          "value": 50
+        },
+        {
+          "id": "control",
+          "label": {
+            "en": "Control authority",
+            "hinglish": "Control authority"
+          },
+          "detail": {
+            "en": "Ballast, thrusters and control surfaces may change state in a vehicle-specific system.",
+            "hinglish": "Ballast, thrusters and control surfaces may change state in a vehicle-specific system."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D09-STATIC-BUOYANCY",
+      "kind": "submersible-buoyancy",
+      "title": {
+        "en": "Static buoyancy and trim demonstration",
+        "hinglish": "Static buoyancy aur trim demonstration"
+      },
+      "purpose": {
+        "en": "Compare displaced-water buoyancy with weight for a toy submersible volume and mass.",
+        "hinglish": "Toy submersible volume aur mass ke liye displaced-water buoyancy ko weight se compare karo."
+      },
+      "instructions": [
+        {
+          "en": "Change volume and mass and observe the net vertical force sign.",
+          "hinglish": "Volume aur mass change karke net vertical force sign observe karo."
+        },
+        {
+          "en": "State why trim, stability, ballast dynamics and fluid motion are absent from this static model.",
+          "hinglish": "State karo ki trim, stability, ballast dynamics aur fluid motion is static model mein absent kyun hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "volume",
+          "label": {
+            "en": "Displaced volume",
+            "hinglish": "Displaced volume"
+          },
+          "type": "number",
+          "min": 0.05,
+          "max": 3,
+          "step": 0.05,
+          "defaultValue": 0.5,
+          "unit": "m³"
+        },
+        {
+          "id": "mass",
+          "label": {
+            "en": "Vehicle mass",
+            "hinglish": "Vehicle mass"
+          },
+          "type": "number",
+          "min": 10,
+          "max": 3200,
+          "step": 10,
+          "defaultValue": 500,
+          "unit": "kg"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Water density",
+            "hinglish": "Water density"
+          },
+          "type": "number",
+          "min": 1000,
+          "max": 1035,
+          "step": 1,
+          "defaultValue": 1025,
+          "unit": "kg/m³"
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written assumptions, equation and labelled state as the complete static experiment.",
+        "hinglish": "Controls unavailable hon to written assumptions, equation aur labelled state ko complete static experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+          "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+        },
+        {
+          "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+          "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+        },
+        {
+          "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+          "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+          "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+        },
+        {
+          "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+          "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+        },
+        {
+          "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+          "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+        }
+      ],
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Submersibles use buoyancy and trim management to maintain an observing depth while currents and payloads change the force balance.",
+      "hinglish": "Submersibles buoyancy aur trim management se observing depth maintain karte hain jab currents aur payloads force balance change karte hain."
+    },
+    {
+      "en": "A research vehicle may trade neutral buoyancy, controllability, energy and payload access rather than optimizing one number.",
+      "hinglish": "Research vehicle neutral buoyancy, controllability, energy aur payload access ke beech trade-off kar sakta hai, sirf ek number optimize nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Flotation, ballast tanks or weights, trim masses, depth sensor, pumps or actuators and a qualified control system.",
+      "hinglish": "Flotation, ballast tanks ya weights, trim masses, depth sensor, pumps ya actuators aur qualified control system."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L2-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Buoyancy, ballast, trim and stability equation to calculate the requested quantity.",
+        "hinglish": "Worked Buoyancy, ballast, trim aur stability equation use karke requested quantity calculate karo."
+      },
+      "answer": 122.6,
+      "unit": "N",
+      "tolerance": 2.452,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M05-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Buoyancy, ballast, trim and stability is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Buoyancy, ballast, trim aur stability bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L2-M05-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M05-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M05-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-HOVS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Human-Occupied Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-hovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-HOV",
+        "D09-C-VEHICLE-CLASSES"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official overview of HOVs and research submersibles; it is not a pilot-training or certification standard.",
+        "hinglish": "HOVs aur research submersibles ka official overview; pilot-training ya certification standard nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USN-TRIESTE-DETAIL-2026",
+      "authority": "U.S. Naval History and Heritage Command",
+      "title": "Bathyscaphe Trieste: exploration and technology",
+      "urlOrDoi": "https://www.history.navy.mil/content/history/nhhc/our-collections/art/exhibits/exploration-and-technology/bathyscaphe-trieste.html",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-BALLAST-FLOAT",
+        "D09-C-CREW-SPHERE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Historical description of float, ballast and pressure sphere concepts; not a construction guide.",
+        "hinglish": "Float, ballast aur pressure sphere concepts ka historical description; construction guide nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-FACTSHEET-2023",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin factsheet",
+      "urlOrDoi": "https://ndsf.whoi.edu/wp-content/uploads/sites/67/2023/09/alvin-factsheet.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Technical factsheet for Alvin; specifications should not be generalized to another vehicle.",
+        "hinglish": "Alvin ka technical factsheet; specifications ko kisi aur vehicle par generalize nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual, bounded laboratory. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L2-M06-C01-L01"
+  ]
+}

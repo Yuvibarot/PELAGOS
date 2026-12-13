@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D08 Marine Robotics & Autonomous Systems Phase 08 authoring batch implemented; D01–D08/D16/D17/D18 review gates open before the next department
+**Status:** D09 Submarines & Manned Submersibles Phase 09 authoring batch implemented; D01–D09/D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -107,6 +107,13 @@
 - [x] Validate D08 record structure, stable IDs, prerequisites, equations, numerical answers, source candidates, laboratory parameters, synthetic-data labels and non-training boundaries.
 - [ ] Human-review D08 vehicle taxonomy, architecture/buoyancy/propulsion, batteries/tethers, payload/link/ROS 2 wording, localization/autonomy/reliability claims, numerical answers, source passages, bilingual naturalness, accessibility and non-operational boundaries before publication.
 
+- [x] Author the D09 bounded batch: preserve the existing buoyancy reference package and add ten substantive bilingual packages covering exploration history, vehicle classes, pressure-hull concepts, buoyancy/trim/stability, navigation/communication, cockpit and life-support principles, observation systems, launch/recovery and safety culture, verified case studies, and pilot pathways/ethics.
+- [x] Add seven D09 procedural submersible SVG visuals for history/status, architecture, pressure, buoyancy, mission evidence, safety culture and observation provenance.
+- [x] Add four bounded D09 laboratories: 3D component explorer, depth-pressure visualizer, static buoyancy demonstration and synthetic mission-observation simulator.
+- [x] Add official WHOI/NDSF, OceanX, Triton, U.S. Naval History, ISRO and MoES source candidates, a clearly illustrative status CSV and a six-deliverable human-exploration portfolio capstone.
+- [x] Validate D09 record structure, stable IDs, prerequisite references, equations, numerical answers, source candidates, laboratory parameters, status labels, synthetic-data provenance and non-operational boundaries.
+- [ ] Human-review D09 pressure and buoyancy reasoning, vehicle status dates, Alvin/OceanX/Limiting Factor/Trieste/MATSYA-6000 wording, source passages, numerical answers, pilot-pathway claims, bilingual naturalness, accessibility and the explicit no-design/no-emergency boundary before publication.
+
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
 - [x] Add eight interactive laboratories: vector addition, coordinate transformation, trigonometry, differentiation, integration, probability distributions, regression and measurement uncertainty.
@@ -122,7 +129,7 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D09–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Author D10–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 

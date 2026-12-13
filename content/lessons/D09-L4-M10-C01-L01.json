@@ -1,0 +1,792 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L4-M10-C01-L01",
+  "title": {
+    "en": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000",
+    "hinglish": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L4",
+  "moduleId": "D09-L4-M10",
+  "chapterId": "D09-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 66,
+  "prerequisites": [
+    {
+      "id": "D09-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000 with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000 ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000 and check units and assumptions.",
+      "hinglish": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000 ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A good case study separates a vehicle’s documented identity, date, operator or authority, depth claim, mission role, evidence source and current status. It also states what the source does not establish. This prevents a manufacturer page from becoming a universal rule and a historical record from becoming current operational advice.",
+      "sections": [
+        {
+          "id": "case-study-method",
+          "heading": "Case-study method",
+          "paragraphs": [
+            "A good case study separates a vehicle’s documented identity, date, operator or authority, depth claim, mission role, evidence source and current status. It also states what the source does not establish. This prevents a manufacturer page from becoming a universal rule and a historical record from becoming current operational advice."
+          ]
+        },
+        {
+          "id": "five-classifications",
+          "heading": "Five classifications",
+          "paragraphs": [
+            "Alvin is treated as an operational research vehicle in the 2026 WHOI announcement and factsheet context. OceanXplorer documents two Triton submersibles, Nadir and Neptune, as platform examples. Triton describes Limiting Factor as a full-depth manned platform. U.S. Navy records place Trieste in history and display. Indian official sources describe MATSYA-6000 as a development and trials programme with a 6000 m target, not a completed operational service."
+          ]
+        },
+        {
+          "id": "compare-without-flattening",
+          "heading": "Compare without flattening",
+          "paragraphs": [
+            "Depth alone is not a ranking. A vehicle’s science role, crew capacity, endurance, support ship, payload, communication, certification scope, date and mission evidence differ. A comparison table is useful only when each cell carries its provenance and status label."
+          ]
+        },
+        {
+          "id": "development-is-not-operation",
+          "heading": "Development is not operation",
+          "paragraphs": [
+            "MATSYA-6000 is an important engineering programme, but a target depth, a design description and trials milestone are distinct claims. The learner should preserve that distinction in reports, portfolios and future updates. If the official status changes, the manifest and lesson review must change with it."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Case-study method. Good case study vehicle ki documented identity, date, operator ya authority, depth claim, mission role, evidence source aur current status separate karti hai. Yeh bhi state karti hai source kya establish nahi karta. Isse manufacturer page universal rule aur historical record current operational advice banne se bachti hai.",
+      "sections": [
+        {
+          "id": "case-study-method",
+          "heading": "Case-study method",
+          "paragraphs": [
+            "Case-study method. Good case study vehicle ki documented identity, date, operator ya authority, depth claim, mission role, evidence source aur current status separate karti hai. Yeh bhi state karti hai source kya establish nahi karta. Isse manufacturer page universal rule aur historical record current operational advice banne se bachti hai."
+          ]
+        },
+        {
+          "id": "five-classifications",
+          "heading": "Five classifications",
+          "paragraphs": [
+            "Five classifications. 2026 WHOI announcement aur factsheet context mein Alvin operational research vehicle hai. OceanXplorer two Triton submersibles, Nadir aur Neptune, ko platform examples ke roop mein document karta hai. Triton Limiting Factor ko full-depth manned platform describe karta hai. U.S. Navy records Trieste ko history aur display mein place karte hain. Indian official sources MATSYA-6000 ko 6000 m target wala development/trials programme describe karte hain, completed operational service nahi."
+          ]
+        },
+        {
+          "id": "compare-without-flattening",
+          "heading": "Compare without flattening",
+          "paragraphs": [
+            "Flatten kiye bina compare karo. Depth alone ranking nahi. Vehicle science role, crew capacity, endurance, support ship, payload, communication, certification scope, date aur mission evidence mein differ karte hain. Comparison table tabhi useful hai jab har cell provenance aur status label carry kare."
+          ]
+        },
+        {
+          "id": "development-is-not-operation",
+          "heading": "Development is not operation",
+          "paragraphs": [
+            "Development operation nahi. MATSYA-6000 important engineering programme hai, par target depth, design description aur trials milestone distinct claims hain. Learner ko reports, portfolios aur future updates mein distinction preserve karni chahiye. Official status change ho toh manifest aur lesson review bhi change honi chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Operational",
+      "definition": {
+        "en": "A scoped label for a vehicle or platform documented as available for an approved current role.",
+        "hinglish": "Approved current role ke liye documented available vehicle ya platform ka scoped label."
+      }
+    },
+    {
+      "term": "Historical",
+      "definition": {
+        "en": "A vehicle or event whose significance is documented in the past and does not imply present operation.",
+        "hinglish": "Past mein documented significance wala vehicle ya event, present operation imply nahi karta."
+      }
+    },
+    {
+      "term": "In development",
+      "definition": {
+        "en": "A programme or vehicle whose design, integration or trials are continuing and whose target is not operational evidence.",
+        "hinglish": "Aisa programme ya vehicle jiska design, integration ya trials continue ho rahe hain aur target operational evidence nahi."
+      }
+    },
+    {
+      "term": "Case-study provenance",
+      "definition": {
+        "en": "A record of which source supports a claim and what that source does not establish.",
+        "hinglish": "Kaunsa source claim support karta hai aur kya establish nahi karta uska record."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M10-DEPTH",
+      "latex": "p_g\\approx\\rho g h",
+      "caption": {
+        "en": "Cross-case pressure-scale comparison using a common educational proxy.",
+        "hinglish": "Common educational proxy se cross-case pressure-scale comparison."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p_g",
+          "name": {
+            "en": "gauge pressure proxy",
+            "hinglish": "gauge pressure proxy"
+          },
+          "unit": "MPa",
+          "meaning": {
+            "en": "pressure scale estimated from depth",
+            "hinglish": "depth se estimated pressure scale"
+          }
+        },
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "water density",
+            "hinglish": "water density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "illustrative constant seawater density",
+            "hinglish": "illustrative constant seawater density"
+          }
+        },
+        {
+          "symbol": "g",
+          "name": {
+            "en": "gravity",
+            "hinglish": "gravity"
+          },
+          "unit": "m/s²",
+          "meaning": {
+            "en": "standard gravitational acceleration",
+            "hinglish": "standard gravitational acceleration"
+          }
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "en": "depth",
+            "hinglish": "depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "case-study depth or target",
+            "hinglish": "case-study depth ya target"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M10-DEPTH",
+      "title": {
+        "en": "Compare a 6000 m target scale",
+        "hinglish": "6000 m target scale compare karo"
+      },
+      "knownValues": [
+        {
+          "en": "ρ = 1025 kg/m³, g = 9.81 m/s²",
+          "hinglish": "ρ = 1025 kg/m³, g = 9.81 m/s²"
+        },
+        {
+          "en": "h = 6000 m",
+          "hinglish": "h = 6000 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "p_g ≈ 1025 × 9.81 × 6000 = 60,331,500 Pa.",
+          "hinglish": "p_g ≈ 1025 × 9.81 × 6000 = 60,331,500 Pa."
+        },
+        {
+          "en": "p_g ≈ 60.3 MPa gauge in this constant-density proxy.",
+          "hinglish": "Is constant-density proxy mein p_g ≈ 60.3 MPa gauge."
+        }
+      ],
+      "result": {
+        "en": "A 6000 m depth corresponds to about 60.3 MPa gauge in the toy model.",
+        "hinglish": "Toy model mein 6000 m depth about 60.3 MPa gauge ke equal hai."
+      },
+      "interpretation": {
+        "en": "The comparison does not certify MATSYA-6000 or any other vehicle; it only makes the pressure scale legible.",
+        "hinglish": "Comparison MATSYA-6000 ya kisi vehicle ko certify nahi karta; sirf pressure scale ko legible banata hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000: simplified educational visual",
+        "hinglish": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000; geometry, safety and operational authority are simplified.",
+        "hinglish": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000 ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M10"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M10",
+      "type": "submersible-history",
+      "title": {
+        "en": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000",
+        "hinglish": "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "early",
+          "label": {
+            "en": "Early exploration",
+            "hinglish": "Early exploration"
+          },
+          "detail": {
+            "en": "Pressure-resistant spheres and support systems opened short, deliberate windows into the deep ocean.",
+            "hinglish": "Pressure-resistant spheres and support systems opened short, deliberate windows into the deep ocean."
+          },
+          "value": 0
+        },
+        {
+          "id": "transition",
+          "label": {
+            "en": "Vehicle families diverge",
+            "hinglish": "Vehicle families diverge"
+          },
+          "detail": {
+            "en": "Submarines, bathyscaphes, HOVs, ROVs and AUVs answer different mission questions.",
+            "hinglish": "Submarines, bathyscaphes, HOVs, ROVs and AUVs answer different mission questions."
+          },
+          "value": 50
+        },
+        {
+          "id": "present",
+          "label": {
+            "en": "Current status matters",
+            "hinglish": "Current status matters"
+          },
+          "detail": {
+            "en": "An operational, historical or developing label must be tied to a dated source.",
+            "hinglish": "An operational, historical or developing label must be tied to a dated source."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D09-VEHICLE-STATUS",
+      "title": {
+        "en": "D09 vehicle status case-study table",
+        "hinglish": "D09 vehicle status case-study table"
+      },
+      "description": {
+        "en": "A small provenance-labelled comparison table for the five required case studies. Values and labels are source-scoped teaching metadata, not a live fleet database.",
+        "hinglish": "Required five case studies ke liye provenance-labelled comparison table. Values aur labels source-scoped teaching metadata hain, live fleet database nahi."
+      },
+      "provenance": {
+        "en": "Compiled from the official pages listed in this lesson; access date 2026-12-13. The MATSYA-6000 row describes a development/trials programme, not completed 6000 m operation.",
+        "hinglish": "Is lesson mein listed official pages se compiled; access date 2026-12-13. MATSYA-6000 row development/trials programme describe karti hai, completed 6000 m operation nahi."
+      },
+      "sourceUrl": "https://new1.isro.gov.in/Samudrayaan_Project.html",
+      "sourceCredit": "Official WHOI, OceanX, Triton, U.S. Navy NHHC, ISRO and MoES records; see lesson references.",
+      "assetPath": "content/data/D09-submersible-case-studies.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "vehicle",
+          "label": {
+            "en": "Vehicle / programme",
+            "hinglish": "Vehicle / programme"
+          },
+          "unit": "text"
+        },
+        {
+          "id": "status",
+          "label": {
+            "en": "Status classification",
+            "hinglish": "Status classification"
+          },
+          "unit": "text"
+        },
+        {
+          "id": "documentedDepth",
+          "label": {
+            "en": "Source-scoped depth or target",
+            "hinglish": "Source-scoped depth ya target"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "authority",
+          "label": {
+            "en": "Primary source authority",
+            "hinglish": "Primary source authority"
+          },
+          "unit": "text"
+        }
+      ],
+      "rows": [
+        {
+          "id": "alvin",
+          "values": [
+            "Alvin",
+            "Operational research vehicle (2026 source)",
+            "6500",
+            "WHOI / NDSF"
+          ]
+        },
+        {
+          "id": "oceanx",
+          "values": [
+            "OceanX Nadir / Neptune",
+            "Operational platform examples (OceanX source)",
+            "1000",
+            "OceanX"
+          ]
+        },
+        {
+          "id": "limiting-factor",
+          "values": [
+            "DSV Limiting Factor",
+            "Operational / certified full-depth platform example (manufacturer source)",
+            "11000",
+            "Triton Submarines"
+          ]
+        },
+        {
+          "id": "trieste",
+          "values": [
+            "Trieste",
+            "Historical / decommissioned / displayed",
+            "historical record",
+            "U.S. Naval History"
+          ]
+        },
+        {
+          "id": "matsya",
+          "values": [
+            "MATSYA-6000",
+            "In development / trials programme (2026 status source)",
+            "6000 target",
+            "MoES / NIOT / ISRO"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The table does not prove current availability, crew qualification, certification scope, mission readiness or equivalence between vehicles.",
+          "hinglish": "Table current availability, crew qualification, certification scope, mission readiness ya vehicles ki equivalence prove nahi karti."
+        },
+        {
+          "en": "Depth figures are source-scoped and should be rechecked when status or official pages change.",
+          "hinglish": "Depth figures source-scoped hain aur status ya official pages change hone par recheck karne chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Alvin is treated here as an operational research vehicle after the 2026 return-to-service announcement; OceanX Nadir/Neptune as OceanXplorer platform examples; Limiting Factor as a manufacturer-described full-depth platform example.",
+      "hinglish": "2026 return-to-service announcement ke baad Alvin ko operational research vehicle treat kiya gaya; OceanX Nadir/Neptune OceanXplorer platform examples hain; Limiting Factor manufacturer-described full-depth platform example hai."
+    },
+    {
+      "en": "Trieste is historical/decommissioned and displayed; MATSYA-6000 is an Indian development and trials programme, so its 6000 m target must not be written as completed operation.",
+      "hinglish": "Trieste historical/decommissioned aur displayed hai; MATSYA-6000 Indian development aur trials programme hai, isliye 6000 m target ko completed operation nahi likhna chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Vehicle factsheets, official programme pages, museum records, source date, status label, claim map and a review log.",
+      "hinglish": "Vehicle factsheets, official programme pages, museum records, source date, status label, claim map aur review log."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L4-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000 equation to calculate the requested quantity.",
+        "hinglish": "Worked Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000 equation use karke requested quantity calculate karo."
+      },
+      "answer": 60.3315,
+      "unit": "MPa",
+      "tolerance": 1.20663,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L4-M10-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000 is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Verified vehicle case studies: Alvin, OceanX, Limiting Factor, Trieste aur MATSYA-6000 bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L4-M10-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L4-M10-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L4-M10-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-WHOI-ALVIN-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Alvin recertified to return to service",
+      "urlOrDoi": "https://www.whoi.edu/press-room/news-release/alvin-recertified/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-6500",
+        "D09-C-RECERTIFICATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official 2026 return-to-service announcement; status is time-bounded and platform-specific.",
+        "hinglish": "Official 2026 return-to-service announcement; status time-bounded aur platform-specific hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-FACTSHEET-2023",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin factsheet",
+      "urlOrDoi": "https://ndsf.whoi.edu/wp-content/uploads/sites/67/2023/09/alvin-factsheet.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Technical factsheet for Alvin; specifications should not be generalized to another vehicle.",
+        "hinglish": "Alvin ka technical factsheet; specifications ko kisi aur vehicle par generalize nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OCEANX-OCEANXPLORER-2026",
+      "authority": "OceanX",
+      "title": "OceanXplorer",
+      "urlOrDoi": "https://oceanx.org/oceanxplorer/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-OCEANX-TRITON",
+        "D09-C-OBSERVATION-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Operator-published platform overview; vehicle and mission claims are OceanX-specific.",
+        "hinglish": "Operator-published platform overview; vehicle aur mission claims OceanX-specific hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-TRITON-LIMITING-FACTOR-2026",
+      "authority": "Triton Submarines",
+      "title": "Hadal manned submersible: Limiting Factor",
+      "urlOrDoi": "https://tritonsubs.com/hadal-manned-submersible/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-LIMITING-FACTOR",
+        "D09-C-FULL-DEPTH"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Manufacturer technical description; operational context and current availability require separate verification.",
+        "hinglish": "Manufacturer technical description; operational context aur current availability ke liye separate verification chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USN-TRIESTE-2026",
+      "authority": "U.S. Naval History and Heritage Command",
+      "title": "Bathyscaphe Trieste",
+      "urlOrDoi": "https://www.history.navy.mil/our-collections/artifacts/ship-and-shore/boats-and-small-craft/bathyscape-trieste.html",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-TRIESTE",
+        "D09-C-HISTORY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official historical artifact record; Trieste is historical and displayed, not a current operational vehicle.",
+        "hinglish": "Official historical artifact record; Trieste historical aur displayed hai, current operational vehicle nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ISRO-MATSYA-6000-2025",
+      "authority": "Indian Space Research Organisation",
+      "title": "Samudrayaan project and MATSYA-6000",
+      "urlOrDoi": "https://new1.isro.gov.in/Samudrayaan_Project.html",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-MATSYA-6000",
+        "D09-C-PRESSURE-SPHERE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official programme description of a development target and design features; it is not evidence of completed 6000 m operational service.",
+        "hinglish": "Development target aur design features ka official programme description; completed 6000 m operational service ka evidence nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-MOES-MATSYA-STATUS-2026",
+      "authority": "Ministry of Earth Sciences, Government of India",
+      "title": "Deep Ocean Mission status update",
+      "urlOrDoi": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242364&lang=2&reg=3",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-MATSYA-TRIALS",
+        "D09-C-DEVELOPMENT-STATUS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Government status update dated 2026-03-19; programme milestones can change and must be rechecked before publication.",
+        "hinglish": "2026-03-19 ka government status update; programme milestones change ho sakte hain aur publication se pehle recheck karne chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-MOES-MATSYA-BOOKLET-2026",
+      "authority": "Ministry of Earth Sciences, Government of India",
+      "title": "Deep Ocean Mission booklet",
+      "urlOrDoi": "https://www.moes.gov.in/static/uploads/2026/06/3ef583815579d5a48f3b11d0d5119333.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-MATSYA-PILOT-TRAINING"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Government programme booklet with development and training context; not an operational manual.",
+        "hinglish": "Government programme booklet mein development aur training context; operational manual nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual, provenance-labelled case-study dataset. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L4-M11-C01-L01"
+  ]
+}

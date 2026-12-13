@@ -1,0 +1,597 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L1-M01-C01-L01",
+  "title": {
+    "en": "From bathysphere to research submersible",
+    "hinglish": "Bathysphere se research submersible tak"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L1",
+  "moduleId": "D09-L1-M01",
+  "chapterId": "D09-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 38,
+  "prerequisites": [
+    {
+      "id": "D01-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain From bathysphere to research submersible with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Bathysphere se research submersible tak ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for From bathysphere to research submersible and check units and assumptions.",
+      "hinglish": "Bathysphere se research submersible tak ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Underwater exploration advanced when pressure boundaries, buoyancy, descent and recovery, observation and communication were solved together. A bathysphere depended on a support cable; a bathyscaphe used a float and ballast; modern HOVs integrate a pressure sphere, life support, propulsion, navigation and science payloads. The sequence is not a simple ladder of better vehicles: each architecture answers a different question.",
+      "sections": [
+        {
+          "id": "a-useful-history-is-a-history-of-constraints",
+          "heading": "A useful history is a history of constraints",
+          "paragraphs": [
+            "Underwater exploration advanced when pressure boundaries, buoyancy, descent and recovery, observation and communication were solved together. A bathysphere depended on a support cable; a bathyscaphe used a float and ballast; modern HOVs integrate a pressure sphere, life support, propulsion, navigation and science payloads. The sequence is not a simple ladder of better vehicles: each architecture answers a different question."
+          ]
+        },
+        {
+          "id": "classify-before-comparing",
+          "heading": "Classify before comparing",
+          "paragraphs": [
+            "A submarine is a broad vessel category, while a submersible is commonly a smaller vehicle supported by a surface ship. An HOV carries people; an ROV is remotely operated; an AUV is untethered and mission-programmed. These boundaries overlap in practice, so a case study must name the vehicle, operator, date and source rather than rely on a label alone."
+          ]
+        },
+        {
+          "id": "why-the-record-matters",
+          "heading": "Why the record matters",
+          "paragraphs": [
+            "Trieste belongs to the historical record; Alvin is an operational research vehicle in the dated WHOI record; MATSYA-6000 is a development and trials programme. Status words are evidence claims, not decorative captions. A dated source and explicit scope protect the learner from treating a museum artifact, a current platform and a target programme as equivalent."
+          ]
+        },
+        {
+          "id": "human-exploration-changes-the-evidence-chain",
+          "heading": "Human exploration changes the evidence chain",
+          "paragraphs": [
+            "A human-occupied mission adds life-support, cockpit workload, communication, crew coordination, ethical access and recovery responsibilities to the scientific question. The historical lesson therefore ends with a discipline: ask what a source establishes, what it does not establish and what evidence a current operation would still require."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Useful history constraints ki history hoti hai. Underwater exploration tab advance hua jab pressure boundaries, buoyancy, descent/recovery, observation aur communication ko saath solve kiya gaya. Bathysphere support cable par depend karti thi; bathyscaphe float aur ballast use karti thi; modern HOV pressure sphere, life support, propulsion, navigation aur science payload integrate karta hai. Sequence better vehicles ki simple ladder nahi hai: har architecture alag question answer karta hai.",
+      "sections": [
+        {
+          "id": "a-useful-history-is-a-history-of-constraints",
+          "heading": "A useful history is a history of constraints",
+          "paragraphs": [
+            "Useful history constraints ki history hoti hai. Underwater exploration tab advance hua jab pressure boundaries, buoyancy, descent/recovery, observation aur communication ko saath solve kiya gaya. Bathysphere support cable par depend karti thi; bathyscaphe float aur ballast use karti thi; modern HOV pressure sphere, life support, propulsion, navigation aur science payload integrate karta hai. Sequence better vehicles ki simple ladder nahi hai: har architecture alag question answer karta hai."
+          ]
+        },
+        {
+          "id": "classify-before-comparing",
+          "heading": "Classify before comparing",
+          "paragraphs": [
+            "Compare karne se pehle classify karo. Submarine broad vessel category hai, jabki submersible commonly smaller vehicle hota hai jo surface ship se supported hota hai. HOV people carry karta hai; ROV remotely operated hota hai; AUV untethered aur mission-programmed hota hai. Practice mein boundaries overlap kar sakti hain, isliye case study mein vehicle, operator, date aur source name karo."
+          ]
+        },
+        {
+          "id": "why-the-record-matters",
+          "heading": "Why the record matters",
+          "paragraphs": [
+            "Record kyun matter karta hai. Trieste historical record ka part hai; dated WHOI record mein Alvin operational research vehicle hai; MATSYA-6000 development aur trials programme hai. Status words evidence claims hain, decorative captions nahi. Dated source aur explicit scope learner ko museum artifact, current platform aur target programme ko equivalent samajhne se bachate hain."
+          ]
+        },
+        {
+          "id": "human-exploration-changes-the-evidence-chain",
+          "heading": "Human exploration changes the evidence chain",
+          "paragraphs": [
+            "Human exploration evidence chain change karti hai. Human-occupied mission scientific question ke saath life-support, cockpit workload, communication, crew coordination, ethical access aur recovery responsibilities add karti hai. Isliye historical lesson ek discipline ke saath end hota hai: source kya establish karta hai, kya nahi karta aur current operation ko aur kya evidence chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Bathysphere",
+      "definition": {
+        "en": "A pressure-resistant crewed vessel lowered by a cable rather than independently propelled.",
+        "hinglish": "Cable se lower kiya gaya pressure-resistant crewed vessel, independently propelled nahi."
+      }
+    },
+    {
+      "term": "Submarine",
+      "definition": {
+        "en": "A vessel designed to operate underwater, often with its own propulsion and mission systems.",
+        "hinglish": "Underwater operate karne ke liye designed vessel, usually apni propulsion aur mission systems ke saath."
+      }
+    },
+    {
+      "term": "Submersible",
+      "definition": {
+        "en": "A smaller underwater vehicle often supported by a surface ship or launch system.",
+        "hinglish": "Chhota underwater vehicle jo aksar surface ship ya launch system se supported hota hai."
+      }
+    },
+    {
+      "term": "Human-occupied vehicle",
+      "definition": {
+        "en": "A vehicle carrying people inside a pressure boundary for an underwater mission.",
+        "hinglish": "Underwater mission ke liye pressure boundary ke andar people carry karne wala vehicle."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M01-PRESSURE",
+      "latex": "p_g\\approx\\rho g h",
+      "caption": {
+        "en": "A first hydrostatic-pressure proxy for comparing historical depth contexts.",
+        "hinglish": "Historical depth contexts compare karne ke liye first hydrostatic-pressure proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p_g",
+          "name": {
+            "en": "gauge pressure proxy",
+            "hinglish": "gauge pressure proxy"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "pressure above the surface reference",
+            "hinglish": "surface reference se above pressure"
+          }
+        },
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "water density",
+            "hinglish": "water density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "assumed surrounding-fluid density",
+            "hinglish": "assumed surrounding-fluid density"
+          }
+        },
+        {
+          "symbol": "g",
+          "name": {
+            "en": "gravity",
+            "hinglish": "gravity"
+          },
+          "unit": "m/s²",
+          "meaning": {
+            "en": "gravitational acceleration",
+            "hinglish": "gravitational acceleration"
+          }
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "en": "depth",
+            "hinglish": "depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "vertical depth below reference",
+            "hinglish": "reference se vertical depth"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M01-PRESSURE",
+      "title": {
+        "en": "Compare a 100 m depth context",
+        "hinglish": "100 m depth context compare karo"
+      },
+      "knownValues": [
+        {
+          "en": "ρ = 1025 kg/m³",
+          "hinglish": "ρ = 1025 kg/m³"
+        },
+        {
+          "en": "g = 9.81 m/s² and h = 100 m",
+          "hinglish": "g = 9.81 m/s² aur h = 100 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "p_g ≈ 1025 × 9.81 × 100.",
+          "hinglish": "p_g ≈ 1025 × 9.81 × 100."
+        },
+        {
+          "en": "p_g ≈ 1,005,525 Pa = 1.006 MPa gauge.",
+          "hinglish": "p_g ≈ 1,005,525 Pa = 1.006 MPa gauge."
+        }
+      ],
+      "result": {
+        "en": "The hydrostatic gauge-pressure proxy is about 1.006 MPa.",
+        "hinglish": "Hydrostatic gauge-pressure proxy about 1.006 MPa hai."
+      },
+      "interpretation": {
+        "en": "The comparison shows why depth history must be paired with pressure, materials and verification context.",
+        "hinglish": "Comparison dikhata hai ki depth history ko pressure, materials aur verification context ke saath pair karna zaroori hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "From bathysphere to research submersible: simplified educational visual",
+        "hinglish": "Bathysphere se research submersible tak: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for From bathysphere to research submersible; geometry, safety and operational authority are simplified.",
+        "hinglish": "Bathysphere se research submersible tak ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M01",
+      "type": "submersible-history",
+      "title": {
+        "en": "From bathysphere to research submersible",
+        "hinglish": "Bathysphere se research submersible tak"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "early",
+          "label": {
+            "en": "Early exploration",
+            "hinglish": "Early exploration"
+          },
+          "detail": {
+            "en": "Pressure-resistant spheres and support systems opened short, deliberate windows into the deep ocean.",
+            "hinglish": "Pressure-resistant spheres and support systems opened short, deliberate windows into the deep ocean."
+          },
+          "value": 0
+        },
+        {
+          "id": "transition",
+          "label": {
+            "en": "Vehicle families diverge",
+            "hinglish": "Vehicle families diverge"
+          },
+          "detail": {
+            "en": "Submarines, bathyscaphes, HOVs, ROVs and AUVs answer different mission questions.",
+            "hinglish": "Submarines, bathyscaphes, HOVs, ROVs and AUVs answer different mission questions."
+          },
+          "value": 50
+        },
+        {
+          "id": "present",
+          "label": {
+            "en": "Current status matters",
+            "hinglish": "Current status matters"
+          },
+          "detail": {
+            "en": "An operational, historical or developing label must be tied to a dated source.",
+            "hinglish": "An operational, historical or developing label must be tied to a dated source."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "History helps engineers trace how pressure, buoyancy and human factors shaped vehicle families.",
+      "hinglish": "History engineers ko trace karne mein help karti hai ki pressure, buoyancy aur human factors ne vehicle families ko kaise shape kiya."
+    },
+    {
+      "en": "A clear vehicle class prevents a research submersible, naval submarine and remotely operated vehicle from being treated as interchangeable.",
+      "hinglish": "Clear vehicle class research submersible, naval submarine aur remotely operated vehicle ko interchangeable samajhne se rokta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Historical plans, museum records, mission logs and modern technical factsheets, each labelled by date and authority.",
+      "hinglish": "Historical plans, museum records, mission logs aur modern technical factsheets, har ek date aur authority ke saath labelled."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L1-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked From bathysphere to research submersible equation to calculate the requested quantity.",
+        "hinglish": "Worked Bathysphere se research submersible tak equation use karke requested quantity calculate karo."
+      },
+      "answer": 1005525,
+      "unit": "Pa",
+      "tolerance": 20110.5,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L1-M01-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "From bathysphere to research submersible is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Bathysphere se research submersible tak bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L1-M01-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L1-M01-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L1-M01-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-HOVS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Human-Occupied Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-hovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-HOV",
+        "D09-C-VEHICLE-CLASSES"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official overview of HOVs and research submersibles; it is not a pilot-training or certification standard.",
+        "hinglish": "HOVs aur research submersibles ka official overview; pilot-training ya certification standard nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USN-TRIESTE-2026",
+      "authority": "U.S. Naval History and Heritage Command",
+      "title": "Bathyscaphe Trieste",
+      "urlOrDoi": "https://www.history.navy.mil/our-collections/artifacts/ship-and-shore/boats-and-small-craft/bathyscape-trieste.html",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-TRIESTE",
+        "D09-C-HISTORY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official historical artifact record; Trieste is historical and displayed, not a current operational vehicle.",
+        "hinglish": "Official historical artifact record; Trieste historical aur displayed hai, current operational vehicle nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USN-TRIESTE-DETAIL-2026",
+      "authority": "U.S. Naval History and Heritage Command",
+      "title": "Bathyscaphe Trieste: exploration and technology",
+      "urlOrDoi": "https://www.history.navy.mil/content/history/nhhc/our-collections/art/exhibits/exploration-and-technology/bathyscaphe-trieste.html",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-BALLAST-FLOAT",
+        "D09-C-CREW-SPHERE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Historical description of float, ballast and pressure sphere concepts; not a construction guide.",
+        "hinglish": "Float, ballast aur pressure sphere concepts ka historical description; construction guide nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L1-M03-C01-L01"
+  ]
+}

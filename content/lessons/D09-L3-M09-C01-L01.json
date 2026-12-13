@@ -1,0 +1,593 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L3-M09-C01-L01",
+  "title": {
+    "en": "Launch, recovery, safety culture and certification awareness",
+    "hinglish": "Launch, recovery, safety culture aur certification awareness"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L3",
+  "moduleId": "D09-L3-M09",
+  "chapterId": "D09-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 54,
+  "prerequisites": [
+    {
+      "id": "D09-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    },
+    {
+      "id": "D09-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Launch, recovery, safety culture and certification awareness with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Launch, recovery, safety culture aur certification awareness ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Launch, recovery, safety culture and certification awareness and check units and assumptions.",
+      "hinglish": "Launch, recovery, safety culture aur certification awareness ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A submersible moves through a chain of interfaces: support vessel, handling equipment, release or capture points, communications, weather and crew. Loads, clearances, timing, deck state and recovery authority are part of the engineering context. A vehicle model in water cannot show the full launch or recovery problem.",
+      "sections": [
+        {
+          "id": "launch-and-recovery-are-system-operations",
+          "heading": "Launch and recovery are system operations",
+          "paragraphs": [
+            "A submersible moves through a chain of interfaces: support vessel, handling equipment, release or capture points, communications, weather and crew. Loads, clearances, timing, deck state and recovery authority are part of the engineering context. A vehicle model in water cannot show the full launch or recovery problem."
+          ]
+        },
+        {
+          "id": "safety-culture-is-an-evidence-practice",
+          "heading": "Safety culture is an evidence practice",
+          "paragraphs": [
+            "Safety culture means that people can identify hazards, question assumptions, pause work, record anomalies and learn without hiding uncertainty. It is not a poster or a checklist alone. Training, roles, communications, configuration control and independent review turn the value into practice."
+          ]
+        },
+        {
+          "id": "certification-has-scope",
+          "heading": "Certification has scope",
+          "paragraphs": [
+            "Certification awareness means asking which vehicle, configuration, pressure boundary, crew, environment and operation the evidence covers. A historical deep dive, a manufacturer rating or a government programme target may support context while still failing to establish current certification for a different vehicle."
+          ]
+        },
+        {
+          "id": "the-time-proxy-is-deliberately-incomplete",
+          "heading": "The time proxy is deliberately incomplete",
+          "paragraphs": [
+            "The 20-minute constant-speed calculation is a logistics thought experiment. It excludes sea state, wind, currents, human fatigue, deck equipment, communications, vehicle configuration and contingency authority. Knowing what a formula omits is part of operational literacy."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Launch aur recovery system operations hain. Submersible support vessel, handling equipment, release/capture points, communications, weather aur crew interfaces ki chain se move karta hai. Loads, clearances, timing, deck state aur recovery authority engineering context ka part hain. Water mein vehicle model full launch/recovery problem show nahi kar sakta.",
+      "sections": [
+        {
+          "id": "launch-and-recovery-are-system-operations",
+          "heading": "Launch and recovery are system operations",
+          "paragraphs": [
+            "Launch aur recovery system operations hain. Submersible support vessel, handling equipment, release/capture points, communications, weather aur crew interfaces ki chain se move karta hai. Loads, clearances, timing, deck state aur recovery authority engineering context ka part hain. Water mein vehicle model full launch/recovery problem show nahi kar sakta."
+          ]
+        },
+        {
+          "id": "safety-culture-is-an-evidence-practice",
+          "heading": "Safety culture is an evidence practice",
+          "paragraphs": [
+            "Safety culture evidence practice hai. Safety culture ka matlab people hazards identify karein, assumptions question karein, work pause karein, anomalies record karein aur uncertainty hide na karein. Yeh poster ya checklist alone nahi. Training, roles, communications, configuration control aur independent review value ko practice mein turn karte hain."
+          ]
+        },
+        {
+          "id": "certification-has-scope",
+          "heading": "Certification has scope",
+          "paragraphs": [
+            "Certification ki scope hoti hai. Certification awareness ka matlab poochhna kaunse vehicle, configuration, pressure boundary, crew, environment aur operation ko evidence cover karta hai. Historical deep dive, manufacturer rating ya government target context support kar sakta hai par different vehicle ki current certification establish nahi karta."
+          ]
+        },
+        {
+          "id": "the-time-proxy-is-deliberately-incomplete",
+          "heading": "The time proxy is deliberately incomplete",
+          "paragraphs": [
+            "Time proxy deliberately incomplete hai. 20-minute constant-speed calculation logistics thought experiment hai. Sea state, wind, currents, human fatigue, deck equipment, communications, vehicle configuration aur contingency authority omit hain. Formula kya omit karta hai jaanna operational literacy ka part hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Launch and recovery",
+      "definition": {
+        "en": "The controlled transfer of a vehicle between support platform and water, within an approved operation.",
+        "hinglish": "Approved operation ke andar support platform aur water ke beech vehicle ka controlled transfer."
+      }
+    },
+    {
+      "term": "Safety culture",
+      "definition": {
+        "en": "Shared practice of identifying hazards, speaking up, checking evidence and learning from events.",
+        "hinglish": "Hazards identify karna, speak up karna, evidence check karna aur events se learn karna shared practice."
+      }
+    },
+    {
+      "term": "Certification awareness",
+      "definition": {
+        "en": "Understanding that a vehicle, crew and operation require defined evidence and authority; not performing certification.",
+        "hinglish": "Samajhna ki vehicle, crew aur operation ko defined evidence aur authority chahiye; certification perform karna nahi."
+      }
+    },
+    {
+      "term": "Recovery authority",
+      "definition": {
+        "en": "The qualified person or organization responsible for decisions within a declared recovery plan.",
+        "hinglish": "Declared recovery plan ke andar decisions ke liye responsible qualified person ya organization."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M09-TIME",
+      "latex": "t=\\frac{d}{v}",
+      "caption": {
+        "en": "A logistics time proxy for a planned support-vessel movement, not a recovery procedure.",
+        "hinglish": "Planned support-vessel movement ka logistics time proxy, recovery procedure nahi."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": {
+            "en": "elapsed time",
+            "hinglish": "elapsed time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time under constant toy speed",
+            "hinglish": "constant toy speed par time"
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "illustrative distance",
+            "hinglish": "illustrative distance"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "speed",
+            "hinglish": "speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "illustrative constant speed",
+            "hinglish": "illustrative constant speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M09-TIME",
+      "title": {
+        "en": "Estimate a support-vessel transit",
+        "hinglish": "Support-vessel transit estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "d = 1800 m",
+          "hinglish": "d = 1800 m"
+        },
+        {
+          "en": "v = 1.5 m/s",
+          "hinglish": "v = 1.5 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "t = d / v = 1800 / 1.5.",
+          "hinglish": "t = d / v = 1800 / 1.5."
+        },
+        {
+          "en": "t = 1200 s = 20 min.",
+          "hinglish": "t = 1200 s = 20 min."
+        }
+      ],
+      "result": {
+        "en": "The constant-speed logistics proxy is 20 minutes.",
+        "hinglish": "Constant-speed logistics proxy 20 minutes hai."
+      },
+      "interpretation": {
+        "en": "Weather, sea state, crew, deck equipment, vehicle state, communications, permissions and recovery controls are not represented.",
+        "hinglish": "Weather, sea state, crew, deck equipment, vehicle state, communications, permissions aur recovery controls represent nahi hote."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Launch, recovery, safety culture and certification awareness: simplified educational visual",
+        "hinglish": "Launch, recovery, safety culture aur certification awareness: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Launch, recovery, safety culture and certification awareness; geometry, safety and operational authority are simplified.",
+        "hinglish": "Launch, recovery, safety culture aur certification awareness ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M09"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M09",
+      "type": "submersible-safety",
+      "title": {
+        "en": "Launch, recovery, safety culture and certification awareness",
+        "hinglish": "Launch, recovery, safety culture aur certification awareness"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "brief",
+          "label": {
+            "en": "Brief and verify",
+            "hinglish": "Brief and verify"
+          },
+          "detail": {
+            "en": "Crew, vehicle, weather, communications and authority are aligned before a qualified operation.",
+            "hinglish": "Crew, vehicle, weather, communications and authority are aligned before a qualified operation."
+          },
+          "value": 0
+        },
+        {
+          "id": "monitor",
+          "label": {
+            "en": "Monitor human and vehicle state",
+            "hinglish": "Monitor human and vehicle state"
+          },
+          "detail": {
+            "en": "Displays, alarms, checklists and communication support shared situational awareness.",
+            "hinglish": "Displays, alarms, checklists and communication support shared situational awareness."
+          },
+          "value": 50
+        },
+        {
+          "id": "learn",
+          "label": {
+            "en": "Record and learn",
+            "hinglish": "Record and learn"
+          },
+          "detail": {
+            "en": "Events, anomalies and evidence feed maintenance, training and future risk controls.",
+            "hinglish": "Events, anomalies and evidence feed maintenance, training and future risk controls."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Launch and recovery connect the vehicle to a shipboard system: deck equipment, weather, crew communications, load paths and contingency planning matter.",
+      "hinglish": "Launch aur recovery vehicle ko shipboard system se connect karte hain: deck equipment, weather, crew communications, load paths aur contingency planning matter karte hain."
+    },
+    {
+      "en": "Certification is evidence-based and scope-limited: a historic success or one vehicle’s rating does not transfer to a new configuration.",
+      "hinglish": "Certification evidence-based aur scope-limited hoti hai: historic success ya ek vehicle ki rating new configuration mein transfer nahi hoti."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Support vessel, handling frame, lifting and release interfaces, communications, checklists, inspection records and qualified crew.",
+      "hinglish": "Support vessel, handling frame, lifting aur release interfaces, communications, checklists, inspection records aur qualified crew."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Launch, recovery, safety culture and certification awareness equation to calculate the requested quantity.",
+        "hinglish": "Worked Launch, recovery, safety culture aur certification awareness equation use karke requested quantity calculate karo."
+      },
+      "answer": 1200,
+      "unit": "s",
+      "tolerance": 24,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Launch, recovery, safety culture and certification awareness is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Launch, recovery, safety culture aur certification awareness bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L3-M09-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M09-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M09-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NDSF-ALVIN-SAFETY-2026",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin safety overview",
+      "urlOrDoi": "https://ndsf.whoi.edu/alvin-safety/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-SAFETY-CULTURE",
+        "D09-C-PRESSURE-AWARENESS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official safety-awareness context; it intentionally does not replace approved procedures or emergency training.",
+        "hinglish": "Official safety-awareness context; approved procedures ya emergency training ko replace nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-OPERATIONS-2026",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin operations and pilot-in-training",
+      "urlOrDoi": "https://ndsf.whoi.edu/alvin_operations/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-PILOT-PATHWAY",
+        "D09-C-PILOT-ROLE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official description of a supervised pilot-in-training pathway; it does not guarantee employment or define every operator pathway.",
+        "hinglish": "Supervised pilot-in-training pathway ka official description; employment guarantee ya har operator pathway ki definition nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-ALVIN-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Alvin recertified to return to service",
+      "urlOrDoi": "https://www.whoi.edu/press-room/news-release/alvin-recertified/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-6500",
+        "D09-C-RECERTIFICATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official 2026 return-to-service announcement; status is time-bounded and platform-specific.",
+        "hinglish": "Official 2026 return-to-service announcement; status time-bounded aur platform-specific hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L4-M10-C01-L01"
+  ]
+}

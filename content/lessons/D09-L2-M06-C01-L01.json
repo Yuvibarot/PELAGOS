@@ -1,0 +1,575 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L2-M06-C01-L01",
+  "title": {
+    "en": "Propulsion, depth sensing, navigation and communication",
+    "hinglish": "Propulsion, depth sensing, navigation aur communication"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L2",
+  "moduleId": "D09-L2-M06",
+  "chapterId": "D09-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 48,
+  "prerequisites": [
+    {
+      "id": "D07-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    },
+    {
+      "id": "D06-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Propulsion, depth sensing, navigation and communication with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Propulsion, depth sensing, navigation aur communication ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Propulsion, depth sensing, navigation and communication and check units and assumptions.",
+      "hinglish": "Propulsion, depth sensing, navigation aur communication ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Depth, heading, attitude and position are estimates relative to declared frames and time conventions. A crewed submersible may combine pressure sensing, inertial measurements, compass information, acoustic references, surface support and visual cues. No single display is the mission truth; the crew needs quality and uncertainty context.",
+      "sections": [
+        {
+          "id": "motion-needs-a-reference-and-a-clock",
+          "heading": "Motion needs a reference and a clock",
+          "paragraphs": [
+            "Depth, heading, attitude and position are estimates relative to declared frames and time conventions. A crewed submersible may combine pressure sensing, inertial measurements, compass information, acoustic references, surface support and visual cues. No single display is the mission truth; the crew needs quality and uncertainty context."
+          ]
+        },
+        {
+          "id": "underwater-links-trade-information",
+          "heading": "Underwater links trade information",
+          "paragraphs": [
+            "Acoustic communication can work over useful ranges but has limited bandwidth, latency and environmental dependence. Optical links can carry more data over shorter and clearer paths. Tethers provide strong connectivity but add handling and mechanical constraints. A communication diagram should name direction, delay, outage behavior and what remains onboard."
+          ]
+        },
+        {
+          "id": "a-worked-acoustic-example-is-not-navigation-guidance",
+          "heading": "A worked acoustic example is not navigation guidance",
+          "paragraphs": [
+            "The two-way time proxy t = 2d/c makes a transponder return intuitive. Real positioning requires sound-speed profiles, transducer geometry, synchronization, calibration, multipath rejection, quality flags and a declared estimator. The visual and arithmetic stop before an operational decision."
+          ]
+        },
+        {
+          "id": "cockpit-as-a-shared-model",
+          "heading": "Cockpit as a shared model",
+          "paragraphs": [
+            "Instrumentation is not just a collection of gauges. It is a shared model among pilot, scientist, surface team and vehicle: what state is estimated, how fresh is it, what is uncertain and who has authority to act. Good interface design makes the evidence chain visible."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Motion ko reference aur clock chahiye. Depth, heading, attitude aur position declared frames aur time conventions ke relative estimates hain. Crewed submersible pressure sensing, inertial measurements, compass information, acoustic references, surface support aur visual cues combine kar sakta hai. Koi single display mission truth nahi; crew ko quality aur uncertainty context chahiye.",
+      "sections": [
+        {
+          "id": "motion-needs-a-reference-and-a-clock",
+          "heading": "Motion needs a reference and a clock",
+          "paragraphs": [
+            "Motion ko reference aur clock chahiye. Depth, heading, attitude aur position declared frames aur time conventions ke relative estimates hain. Crewed submersible pressure sensing, inertial measurements, compass information, acoustic references, surface support aur visual cues combine kar sakta hai. Koi single display mission truth nahi; crew ko quality aur uncertainty context chahiye."
+          ]
+        },
+        {
+          "id": "underwater-links-trade-information",
+          "heading": "Underwater links trade information",
+          "paragraphs": [
+            "Underwater links information trade karte hain. Acoustic communication useful ranges par work kar sakta hai par bandwidth, latency aur environment depend karta hai. Optical links shorter, clearer paths par more data carry kar sakte hain. Tethers strong connectivity dete hain par handling aur mechanical constraints add karte hain. Communication diagram direction, delay, outage behavior aur onboard remainder name kare."
+          ]
+        },
+        {
+          "id": "a-worked-acoustic-example-is-not-navigation-guidance",
+          "heading": "A worked acoustic example is not navigation guidance",
+          "paragraphs": [
+            "Worked acoustic example navigation guidance nahi. Two-way time proxy t = 2d/c transponder return ko intuitive banata hai. Real positioning ke liye sound-speed profiles, transducer geometry, synchronization, calibration, multipath rejection, quality flags aur declared estimator chahiye. Visual aur arithmetic operational decision se pehle stop karte hain."
+          ]
+        },
+        {
+          "id": "cockpit-as-a-shared-model",
+          "heading": "Cockpit as a shared model",
+          "paragraphs": [
+            "Cockpit shared model hai. Instrumentation sirf gauges ka collection nahi. Pilot, scientist, surface team aur vehicle ke beech shared model hai: kaunsa state estimate hai, kitna fresh hai, kya uncertain hai aur act karne ki authority kiske paas hai. Good interface evidence chain visible banata hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Dead reckoning",
+      "definition": {
+        "en": "Updating a position estimate from a prior state and measured motion.",
+        "hinglish": "Prior state aur measured motion se position estimate update karna."
+      }
+    },
+    {
+      "term": "Depth sensor",
+      "definition": {
+        "en": "An instrument that estimates pressure or depth under stated calibration and reference conventions.",
+        "hinglish": "Stated calibration aur reference conventions ke under pressure ya depth estimate karne wala instrument."
+      }
+    },
+    {
+      "term": "Acoustic transponder",
+      "definition": {
+        "en": "A subsea device that exchanges acoustic signals for ranging or positioning evidence.",
+        "hinglish": "Ranging ya positioning evidence ke liye acoustic signals exchange karne wala subsea device."
+      }
+    },
+    {
+      "term": "Telemetry",
+      "definition": {
+        "en": "Measurement or status data sent to a receiving system with time and quality context.",
+        "hinglish": "Time aur quality context ke saath receiving system ko bheja gaya measurement ya status data."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M06-ACOUSTIC-TIME",
+      "latex": "t=\\frac{2d}{c}",
+      "caption": {
+        "en": "Two-way acoustic travel-time proxy for a transponder range observation.",
+        "hinglish": "Transponder range observation ke liye two-way acoustic travel-time proxy."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": {
+            "en": "two-way travel time",
+            "hinglish": "two-way travel time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time from vehicle to target and back",
+            "hinglish": "vehicle se target aur back ka time"
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "range",
+            "hinglish": "range"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "one-way target distance",
+            "hinglish": "one-way target distance"
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "sound speed",
+            "hinglish": "sound speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "assumed acoustic propagation speed",
+            "hinglish": "assumed acoustic propagation speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M06-ACOUSTIC-TIME",
+      "title": {
+        "en": "Estimate a 150 m acoustic return",
+        "hinglish": "150 m acoustic return estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "d = 150 m",
+          "hinglish": "d = 150 m"
+        },
+        {
+          "en": "c = 1500 m/s",
+          "hinglish": "c = 1500 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "t = 2d / c = 2 × 150 / 1500.",
+          "hinglish": "t = 2d / c = 2 × 150 / 1500."
+        },
+        {
+          "en": "t = 0.20 s = 200 ms.",
+          "hinglish": "t = 0.20 s = 0.20 s = 200 ms."
+        }
+      ],
+      "result": {
+        "en": "The ideal two-way travel-time proxy is 0.20 s.",
+        "hinglish": "Ideal two-way travel-time proxy 0.20 s hai."
+      },
+      "interpretation": {
+        "en": "Real sound speed varies with temperature, salinity and pressure; transducer delay, geometry, multipath and synchronization also matter.",
+        "hinglish": "Real sound speed temperature, salinity aur pressure se vary karti hai; transducer delay, geometry, multipath aur synchronization bhi matter karte hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Propulsion, depth sensing, navigation and communication: simplified educational visual",
+        "hinglish": "Propulsion, depth sensing, navigation aur communication: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Propulsion, depth sensing, navigation and communication; geometry, safety and operational authority are simplified.",
+        "hinglish": "Propulsion, depth sensing, navigation aur communication ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M06"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M06",
+      "type": "submersible-mission",
+      "title": {
+        "en": "Propulsion, depth sensing, navigation and communication",
+        "hinglish": "Propulsion, depth sensing, navigation aur communication"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "prepare",
+          "label": {
+            "en": "Prepare the evidence chain",
+            "hinglish": "Prepare the evidence chain"
+          },
+          "detail": {
+            "en": "Vehicle state, time, position, environmental data and payload context are declared.",
+            "hinglish": "Vehicle state, time, position, environmental data and payload context are declared."
+          },
+          "value": 0
+        },
+        {
+          "id": "observe",
+          "label": {
+            "en": "Observe and communicate",
+            "hinglish": "Observe and communicate"
+          },
+          "detail": {
+            "en": "Human observation and instrument records are synchronized with the mission state.",
+            "hinglish": "Human observation and instrument records are synchronized with the mission state."
+          },
+          "value": 50
+        },
+        {
+          "id": "recover",
+          "label": {
+            "en": "Close the loop",
+            "hinglish": "Close the loop"
+          },
+          "detail": {
+            "en": "Recovery, data quality and limitations are part of the mission, not an afterthought.",
+            "hinglish": "Recovery, data quality and limitations are part of the mission, not an afterthought."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Crewed submersibles combine depth, heading, attitude, acoustic references and human observation rather than relying on one sensor.",
+      "hinglish": "Crewed submersibles depth, heading, attitude, acoustic references aur human observation combine karte hain, ek sensor par rely nahi karte."
+    },
+    {
+      "en": "Underwater communication is constrained by physics: acoustic links trade latency and bandwidth, while optical or tethered links are range and geometry dependent.",
+      "hinglish": "Underwater communication physics se constrained hai: acoustic links latency aur bandwidth trade karte hain, optical ya tethered links range aur geometry dependent hote hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Depth transducer, compass/IMU, acoustic modem or transponder, navigation display, thrusters and a mission clock.",
+      "hinglish": "Depth transducer, compass/IMU, acoustic modem ya transponder, navigation display, thrusters aur mission clock."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L2-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Propulsion, depth sensing, navigation and communication equation to calculate the requested quantity.",
+        "hinglish": "Worked Propulsion, depth sensing, navigation aur communication equation use karke requested quantity calculate karo."
+      },
+      "answer": 0.2,
+      "unit": "s",
+      "tolerance": 0.004,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M06-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Propulsion, depth sensing, navigation and communication is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Propulsion, depth sensing, navigation aur communication bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L2-M06-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M06-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L2-M06-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-HOVS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Human-Occupied Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-hovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-HOV",
+        "D09-C-VEHICLE-CLASSES"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official overview of HOVs and research submersibles; it is not a pilot-training or certification standard.",
+        "hinglish": "HOVs aur research submersibles ka official overview; pilot-training ya certification standard nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-FACTSHEET-2023",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin factsheet",
+      "urlOrDoi": "https://ndsf.whoi.edu/wp-content/uploads/sites/67/2023/09/alvin-factsheet.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Technical factsheet for Alvin; specifications should not be generalized to another vehicle.",
+        "hinglish": "Alvin ka technical factsheet; specifications ko kisi aur vehicle par generalize nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L3-M07-C01-L01"
+  ]
+}

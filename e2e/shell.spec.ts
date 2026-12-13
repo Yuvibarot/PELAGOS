@@ -231,6 +231,35 @@ test('D08 marine robotics exposes vehicle visuals, mission laboratories and simu
   await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
 });
 
+test('D09 manned submersibles exposes case studies, pressure visuals and bounded laboratories', async ({ page }) => {
+  const routesAndVisuals = [
+    ['/lessons/D09-L1-M01-C01-L01', /From bathysphere to research submersible/i, '.submersible-history-svg'],
+    ['/lessons/D09-L1-M03-C01-L01', /Submarines, submersibles and human-occupied vehicles/i, '.submersible-architecture-svg'],
+    ['/lessons/D09-L2-M04-C01-L01', /Hydrostatic pressure and pressure-hull concepts/i, '.submersible-pressure-svg'],
+    ['/lessons/D09-L2-M05-C01-L01', /Buoyancy, ballast, trim and stability/i, '.submersible-buoyancy-svg'],
+    ['/lessons/D09-L2-M06-C01-L01', /Propulsion, depth sensing, navigation and communication/i, '.submersible-mission-svg'],
+    ['/lessons/D09-L3-M07-C01-L01', /Cockpit instrumentation, life-support principles and human factors/i, '.submersible-safety-svg'],
+    ['/lessons/D09-L3-M08-C01-L01', /Scientific observation systems and mission data/i, '.submersible-observation-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndVisuals) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D09-L1-M03-C01-L01');
+  await expect(page.getByRole('heading', { name: /3D educational submersible component explorer/i })).toBeVisible();
+  await expect(page.locator('.submersible-3d-scene')).toBeVisible();
+  await page.goto('/lessons/D09-L2-M04-C01-L01');
+  await expect(page.getByRole('heading', { name: /Depth–pressure visualizer/i })).toBeVisible();
+  await expect(page.getByText(/gauge/i).first()).toBeVisible();
+  await page.goto('/lessons/D09-L3-M08-C01-L01');
+  await expect(page.getByRole('heading', { name: /Simplified mission observation simulator/i })).toBeVisible();
+  await expect(page.getByText(/Local synthetic mission-observation rows/i)).toBeVisible();
+  await page.goto('/lessons/D09-L4-M10-C01-L01');
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await expect(page.getByText(/MATSYA-6000/i).first()).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

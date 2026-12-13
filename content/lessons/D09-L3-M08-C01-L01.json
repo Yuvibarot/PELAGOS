@@ -1,0 +1,710 @@
+{
+  "contentType": "lesson",
+  "id": "D09-L3-M08-C01-L01",
+  "title": {
+    "en": "Scientific observation systems and mission data",
+    "hinglish": "Scientific observation systems aur mission data"
+  },
+  "departmentId": "D09",
+  "levelId": "D09-L3",
+  "moduleId": "D09-L3-M08",
+  "chapterId": "D09-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 50,
+  "prerequisites": [
+    {
+      "id": "D09-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    },
+    {
+      "id": "D06-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required exploration, physics, vehicle or systems concept.",
+        "hinglish": "Yeh lesson required exploration, physics, vehicle ya systems concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Scientific observation systems and mission data with declared vehicle, pressure, human and evidence boundaries.",
+      "hinglish": "Scientific observation systems aur mission data ko declared vehicle, pressure, human aur evidence boundaries ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Scientific observation systems and mission data and check units and assumptions.",
+      "hinglish": "Scientific observation systems aur mission data ka worked numerical example solve karke units aur assumptions check karo."
+    },
+    {
+      "en": "Distinguish educational reasoning from vehicle operation, pressure-hull design, life-support modification, certification or emergency instruction.",
+      "hinglish": "Educational reasoning ko vehicle operation, pressure-hull design, life-support modification, certification ya emergency instruction se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A payload is chosen because it can provide evidence for a question: a camera for morphology, a CTD for water properties, a manipulator for samples or an acoustic instrument for structure and range. The vehicle, lighting, field of view, sample container and navigation state shape what the observation means.",
+      "sections": [
+        {
+          "id": "observation-starts-with-a-question",
+          "heading": "Observation starts with a question",
+          "paragraphs": [
+            "A payload is chosen because it can provide evidence for a question: a camera for morphology, a CTD for water properties, a manipulator for samples or an acoustic instrument for structure and range. The vehicle, lighting, field of view, sample container and navigation state shape what the observation means."
+          ]
+        },
+        {
+          "id": "sampling-is-not-just-frequency",
+          "heading": "Sampling is not just frequency",
+          "paragraphs": [
+            "A sampling period follows from a nominal rate, but a useful record also needs timing accuracy, spatial context, calibration, exposure or acoustic conditions, quality flags and processing history. Ten-second samples can still be scientifically weak if the sensor is uncalibrated or the vehicle position is unknown."
+          ]
+        },
+        {
+          "id": "observation-and-intervention",
+          "heading": "Observation and intervention",
+          "paragraphs": [
+            "A human observer can notice a surprising scene, but reproducible science requires a record that another team can inspect. Manipulation adds intervention, sample provenance, contamination controls and equipment state. A compelling image is an entry point to evidence, not the complete evidence packet."
+          ]
+        },
+        {
+          "id": "mission-observation-simulator-boundary",
+          "heading": "Mission observation simulator boundary",
+          "paragraphs": [
+            "The local simulator generates a synthetic timeline with a pressure proxy, nominal sampling interval and labelled observation type. It is useful for practicing metadata and questions. It does not generate a real expedition record, predict animal behaviour or authorize a sampling plan."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Observation question se start hoti hai. Payload isliye choose hota hai kyunki woh question ke liye evidence de sakta hai: morphology ke liye camera, water properties ke liye CTD, samples ke liye manipulator ya structure/range ke liye acoustic instrument. Vehicle, lighting, field of view, sample container aur navigation state observation ka meaning shape karte hain.",
+      "sections": [
+        {
+          "id": "observation-starts-with-a-question",
+          "heading": "Observation starts with a question",
+          "paragraphs": [
+            "Observation question se start hoti hai. Payload isliye choose hota hai kyunki woh question ke liye evidence de sakta hai: morphology ke liye camera, water properties ke liye CTD, samples ke liye manipulator ya structure/range ke liye acoustic instrument. Vehicle, lighting, field of view, sample container aur navigation state observation ka meaning shape karte hain."
+          ]
+        },
+        {
+          "id": "sampling-is-not-just-frequency",
+          "heading": "Sampling is not just frequency",
+          "paragraphs": [
+            "Sampling sirf frequency nahi. Sampling period nominal rate se aata hai, par useful record ko timing accuracy, spatial context, calibration, exposure ya acoustic conditions, quality flags aur processing history bhi chahiye. Ten-second samples scientifically weak ho sakte hain agar sensor uncalibrated ho ya vehicle position unknown ho."
+          ]
+        },
+        {
+          "id": "observation-and-intervention",
+          "heading": "Observation and intervention",
+          "paragraphs": [
+            "Observation aur intervention. Human observer surprising scene notice kar sakta hai, par reproducible science ke liye inspectable record chahiye. Manipulation intervention, sample provenance, contamination controls aur equipment state add karta hai. Compelling image evidence packet ka entry point hai, complete evidence nahi."
+          ]
+        },
+        {
+          "id": "mission-observation-simulator-boundary",
+          "heading": "Mission observation simulator boundary",
+          "paragraphs": [
+            "Mission observation simulator boundary. Local simulator synthetic timeline generate karta hai jisme pressure proxy, nominal sampling interval aur labelled observation type hota hai. Metadata aur questions practice karne ke liye useful hai. Real expedition record generate nahi karta, animal behaviour predict nahi karta aur sampling plan authorize nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Payload",
+      "definition": {
+        "en": "An instrument or system carried to produce observations for a mission question.",
+        "hinglish": "Mission question ke liye observations produce karne wala carried instrument ya system."
+      }
+    },
+    {
+      "term": "Metadata",
+      "definition": {
+        "en": "Context describing when, where, how and under which configuration a measurement was made.",
+        "hinglish": "Measurement kab, kahan, kaise aur kis configuration mein hua uska context."
+      }
+    },
+    {
+      "term": "Calibration",
+      "definition": {
+        "en": "A traceable comparison or adjustment that relates instrument output to a reference.",
+        "hinglish": "Instrument output ko reference se relate karne wali traceable comparison ya adjustment."
+      }
+    },
+    {
+      "term": "Quality flag",
+      "definition": {
+        "en": "A label describing whether an observation is usable, suspect, missing or otherwise qualified.",
+        "hinglish": "Observation usable, suspect, missing ya qualified hai usko describe karne wala label."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D09-M08-SAMPLING",
+      "latex": "T_s=\\frac{1}{f_s}",
+      "caption": {
+        "en": "Sampling period from a nominal observation frequency.",
+        "hinglish": "Nominal observation frequency se sampling period."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "T_s",
+          "name": {
+            "en": "sampling period",
+            "hinglish": "sampling period"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time between nominal observations",
+            "hinglish": "nominal observations ke beech time"
+          }
+        },
+        {
+          "symbol": "f_s",
+          "name": {
+            "en": "sampling frequency",
+            "hinglish": "sampling frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "observations per second",
+            "hinglish": "per second observations"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D09-M08-SAMPLING",
+      "title": {
+        "en": "Calculate a 0.1 Hz sampling period",
+        "hinglish": "0.1 Hz sampling period calculate karo"
+      },
+      "knownValues": [
+        {
+          "en": "f_s = 0.1 Hz",
+          "hinglish": "f_s = 0.1 Hz"
+        }
+      ],
+      "steps": [
+        {
+          "en": "T_s = 1 / 0.1.",
+          "hinglish": "T_s = 1 / 0.1."
+        },
+        {
+          "en": "T_s = 10 s.",
+          "hinglish": "T_s = 10 s."
+        }
+      ],
+      "result": {
+        "en": "The nominal sampling interval is 10 s.",
+        "hinglish": "Nominal sampling interval 10 s hai."
+      },
+      "interpretation": {
+        "en": "A real observation record also needs timestamps, calibration, sensor geometry, lighting or acoustic conditions, quality flags and provenance.",
+        "hinglish": "Real observation record ko timestamps, calibration, sensor geometry, lighting ya acoustic conditions, quality flags aur provenance bhi chahiye."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model; this is an educational calculation, not a vehicle design result.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi report karo; yeh educational calculation hai, vehicle design result nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D09-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major submersible mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major submersible mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Scientific observation systems and mission data: simplified educational visual",
+        "hinglish": "Scientific observation systems aur mission data: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational submersible visual for Scientific observation systems and mission data; geometry, safety and operational authority are simplified.",
+        "hinglish": "Scientific observation systems aur mission data ke liye annotated educational submersible visual; geometry, safety aur operational authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "ANIM-D09-M08"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D09-M08",
+      "type": "submersible-observation",
+      "title": {
+        "en": "Scientific observation systems and mission data",
+        "hinglish": "Scientific observation systems aur mission data"
+      },
+      "mechanism": {
+        "en": "The animation is an original procedural model that exposes one submersible mechanism while keeping geometry and authority explicitly simplified.",
+        "hinglish": "Animation original procedural model hai jo ek submersible mechanism expose karta hai aur geometry aur authority ko explicitly simplified rakhta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "question",
+          "label": {
+            "en": "Question",
+            "hinglish": "Question"
+          },
+          "detail": {
+            "en": "A mission question drives the payload, sample context and evidence needed.",
+            "hinglish": "A mission question drives the payload, sample context and evidence needed."
+          },
+          "value": 0
+        },
+        {
+          "id": "measure",
+          "label": {
+            "en": "Measure",
+            "hinglish": "Measure"
+          },
+          "detail": {
+            "en": "Sensors and observers record time, position, calibration, quality and environmental context.",
+            "hinglish": "Sensors and observers record time, position, calibration, quality and environmental context."
+          },
+          "value": 50
+        },
+        {
+          "id": "interpret",
+          "label": {
+            "en": "Interpret cautiously",
+            "hinglish": "Interpret cautiously"
+          },
+          "detail": {
+            "en": "A striking image or sample is not a complete result without provenance and uncertainty.",
+            "hinglish": "A striking image or sample is not a complete result without provenance and uncertainty."
+          },
+          "value": 100
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and frame text to inspect the model without automatic motion.",
+        "hinglish": "Automatic motion ke bina model inspect karne ke liye step controls aur frame text use karo."
+      },
+      "staticFallback": {
+        "en": "The labelled frame, alt text and lesson explanation remain the complete static fallback.",
+        "hinglish": "Labelled frame, alt text aur lesson explanation complete static fallback rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Geometry, pressure, life support, control and human factors are not represented at certification fidelity.",
+          "hinglish": "Geometry, pressure, life support, control aur human factors certification fidelity par represent nahi hote."
+        },
+        {
+          "en": "The visual distinguishes a teaching abstraction from a real vehicle configuration or operating procedure.",
+          "hinglish": "Visual teaching abstraction ko real vehicle configuration ya operating procedure se distinguish karta hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D09-MISSION-OBSERVATION",
+      "kind": "mission-observation-simulator",
+      "title": {
+        "en": "Simplified mission observation simulator",
+        "hinglish": "Simplified mission observation simulator"
+      },
+      "purpose": {
+        "en": "Generate a small labelled observation timeline for a synthetic submersible mission without controlling a vehicle or approving a route.",
+        "hinglish": "Synthetic submersible mission ke liye small labelled observation timeline generate karo bina vehicle control ya route approval ke."
+      },
+      "instructions": [
+        {
+          "en": "Choose depth, elapsed time and observation type; inspect the derived pressure proxy and sampling interval.",
+          "hinglish": "Depth, elapsed time aur observation type choose karo; derived pressure proxy aur sampling interval inspect karo."
+        },
+        {
+          "en": "Explain which metadata and qualified checks would be needed before interpreting a real expedition record.",
+          "hinglish": "Explain karo ki real expedition record interpret karne se pehle kaunse metadata aur qualified checks needed honge."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depth",
+          "label": {
+            "en": "Nominal depth",
+            "hinglish": "Nominal depth"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 11000,
+          "step": 100,
+          "defaultValue": 1000,
+          "unit": "m"
+        },
+        {
+          "id": "duration",
+          "label": {
+            "en": "Toy mission duration",
+            "hinglish": "Toy mission duration"
+          },
+          "type": "number",
+          "min": 10,
+          "max": 240,
+          "step": 10,
+          "defaultValue": 60,
+          "unit": "min"
+        },
+        {
+          "id": "sampleRate",
+          "label": {
+            "en": "Observation rate",
+            "hinglish": "Observation rate"
+          },
+          "type": "number",
+          "min": 0.02,
+          "max": 1,
+          "step": 0.02,
+          "defaultValue": 0.1,
+          "unit": "Hz"
+        },
+        {
+          "id": "observation",
+          "label": {
+            "en": "Observation mode",
+            "hinglish": "Observation mode"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "defaultValue": "camera",
+          "unit": "",
+          "options": [
+            {
+              "value": "camera",
+              "label": {
+                "en": "Camera transect",
+                "hinglish": "Camera transect"
+              }
+            },
+            {
+              "value": "water",
+              "label": {
+                "en": "Water sample context",
+                "hinglish": "Water sample context"
+              }
+            },
+            {
+              "value": "seafloor",
+              "label": {
+                "en": "Seafloor observation",
+                "hinglish": "Seafloor observation"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written assumptions, equation and labelled state as the complete static experiment.",
+        "hinglish": "Controls unavailable hon to written assumptions, equation aur labelled state ko complete static experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+          "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+        },
+        {
+          "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+          "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+        },
+        {
+          "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+          "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+          "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+        },
+        {
+          "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+          "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+        },
+        {
+          "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+          "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+        }
+      ],
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Cameras, low-light systems, manipulators, sampling tools, CTD packages and acoustic sensors turn a vehicle into an observing platform.",
+      "hinglish": "Cameras, low-light systems, manipulators, sampling tools, CTD packages aur acoustic sensors vehicle ko observing platform banate hain."
+    },
+    {
+      "en": "An observation is evidence only when position, time, calibration, environmental context and processing steps are recorded.",
+      "hinglish": "Observation tabhi evidence banti hai jab position, time, calibration, environmental context aur processing steps recorded hon."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Camera and lights, CTD, water sampler, manipulator, imaging sonar, sample container and mission data logger.",
+      "hinglish": "Camera aur lights, CTD, water sampler, manipulator, imaging sonar, sample container aur mission data logger."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A deep-rated vehicle is just a scaled-up shallow vehicle.",
+        "hinglish": "Deep-rated vehicle bas shallow vehicle ka scaled-up version hai."
+      },
+      "correction": {
+        "en": "Depth changes pressure loads, materials, penetrators, buoyancy, life support, verification and operational evidence together.",
+        "hinglish": "Depth pressure loads, materials, penetrators, buoyancy, life support, verification aur operational evidence ko saath change karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a historical vehicle record is an operating qualification.",
+        "hinglish": "Simulator ya historical vehicle record operating qualification hai."
+      },
+      "correction": {
+        "en": "Models and records support learning; qualified operation needs vehicle-specific training, procedures, certification and current evidence.",
+        "hinglish": "Models aur records learning support karte hain; qualified operation ke liye vehicle-specific training, procedures, certification aur current evidence chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Pressure, buoyancy and mission models are small, deterministic teaching models with declared units; they omit certified structure, materials qualification, human factors evidence and vehicle-specific dynamics.",
+      "hinglish": "Pressure, buoyancy aur mission models declared units wale small deterministic teaching models hain; certified structure, materials qualification, human factors evidence aur vehicle-specific dynamics omit karte hain."
+    },
+    {
+      "en": "Vehicle examples are platform-specific. A specification in a source is not a universal requirement, design target or permission to operate another vehicle.",
+      "hinglish": "Vehicle examples platform-specific hain. Source ki specification universal requirement, design target ya kisi aur vehicle ko operate karne ki permission nahi."
+    },
+    {
+      "en": "Historical, operational and in-development classifications are time-bounded labels supported by the listed sources and may require rechecking.",
+      "hinglish": "Historical, operational aur in-development classifications listed sources se supported time-bounded labels hain aur rechecking ki zarurat ho sakti hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "PELAGOS does not provide pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification or real mission approval.",
+      "hinglish": "PELAGOS pressure-hull design, life-support modification, ballast operation, emergency response, pilot certification ya real mission approval provide nahi karta."
+    },
+    {
+      "en": "A simplified depth, force, observation or mission state cannot establish structural integrity, occupant safety, navigation quality, recovery readiness or certification.",
+      "hinglish": "Simplified depth, force, observation ya mission state structural integrity, occupant safety, navigation quality, recovery readiness ya certification establish nahi kar sakta."
+    },
+    {
+      "en": "Source passages, current programme status, numerical interpretation and bilingual language still require human review before a lesson is published.",
+      "hinglish": "Source passages, current programme status, numerical interpretation aur bilingual language ko lesson publish hone se pehle human review chahiye."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Submersible pilot / pilot-in-training",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "A rare, supervised pathway combines engineering competence, vehicle-specific training, sea time, judgement and formal certification; a lesson cannot confer it.",
+        "hinglish": "Rare supervised pathway engineering competence, vehicle-specific training, sea time, judgement aur formal certification combine karta hai; lesson ise confer nahi kar sakta."
+      }
+    },
+    {
+      "role": "Subsea vehicle systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects pressure, buoyancy, power, propulsion, instrumentation, payload and verification evidence across a vehicle system.",
+        "hinglish": "Pressure, buoyancy, power, propulsion, instrumentation, payload aur verification evidence ko vehicle system mein connect karta hai."
+      }
+    },
+    {
+      "role": "Deep-ocean scientist / observer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observations, sample context, metadata and interpretation while respecting vehicle and environmental limits.",
+        "hinglish": "Vehicle aur environmental limits respect karte hue observations, sample context, metadata aur interpretation define karta hai."
+      }
+    },
+    {
+      "role": "Submersible operations and deck specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Supports launch, recovery, checklists, communications and evidence under qualified operational authority.",
+        "hinglish": "Qualified operational authority ke under launch, recovery, checklists, communications aur evidence support karta hai."
+      }
+    },
+    {
+      "role": "Human-factors and safety engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Studies interfaces, workload, procedures, risk controls and communication in a high-consequence environment.",
+        "hinglish": "High-consequence environment mein interfaces, workload, procedures, risk controls aur communication study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D09-L3-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Scientific observation systems and mission data equation to calculate the requested quantity.",
+        "hinglish": "Worked Scientific observation systems aur mission data equation use karke requested quantity calculate karo."
+      },
+      "answer": 10,
+      "unit": "s",
+      "tolerance": 0.2,
+      "explanation": {
+        "en": "Preserve units, significant figures and the stated simplification boundary.",
+        "hinglish": "Units, significant figures aur stated simplification boundary preserve karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M08-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "Which evidence and authority would be required before applying this lesson to a real human-occupied vehicle?",
+        "hinglish": "Real human-occupied vehicle par lesson apply karne se pehle kaunsa evidence aur authority required hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope and mission authority.",
+        "hinglish": "Platform, configuration, source scope, calibration, environmental conditions, uncertainty, qualified procedure, certification scope aur mission authority name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Scientific observation systems and mission data is a bounded educational treatment, not an operational instruction.",
+      "Declare vehicle class, pressure or human boundary, units, assumptions, uncertainty and source status.",
+      "Separate historical records, current platform claims and development targets before drawing a conclusion."
+    ],
+    "hinglish": [
+      "Scientific observation systems aur mission data bounded educational treatment hai, operational instruction nahi.",
+      "Vehicle class, pressure ya human boundary, units, assumptions, uncertainty aur source status declare karo.",
+      "Conclusion se pehle historical records, current platform claims aur development targets separate karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D09-L3-M08-F01",
+      "front": {
+        "en": "What must a submersible claim identify?",
+        "hinglish": "Submersible claim ko kya identify karna chahiye?"
+      },
+      "back": {
+        "en": "Vehicle or programme, date, source authority, operating or development status, scope and limitations.",
+        "hinglish": "Vehicle ya programme, date, source authority, operating ya development status, scope aur limitations."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M08-F02",
+      "front": {
+        "en": "Why is a simplified model not an operating instruction?",
+        "hinglish": "Simplified model operating instruction kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits vehicle-specific verification, qualified procedures, human factors, environmental conditions and authority.",
+        "hinglish": "Isme vehicle-specific verification, qualified procedures, human factors, environmental conditions aur authority omit hote hain."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D09-L3-M08-F03",
+      "front": {
+        "en": "What separates a measurement from a conclusion?",
+        "hinglish": "Measurement ko conclusion se kya separate karta hai?"
+      },
+      "back": {
+        "en": "Reference frame, calibration, time, provenance, uncertainty, quality flags and a model whose limits are stated.",
+        "hinglish": "Reference frame, calibration, time, provenance, uncertainty, quality flags aur stated limits wala model."
+      },
+      "sourceRequirement": "Use the listed authoritative source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OCEANX-OCEANXPLORER-2026",
+      "authority": "OceanX",
+      "title": "OceanXplorer",
+      "urlOrDoi": "https://oceanx.org/oceanxplorer/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-OCEANX-TRITON",
+        "D09-C-OBSERVATION-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Operator-published platform overview; vehicle and mission claims are OceanX-specific.",
+        "hinglish": "Operator-published platform overview; vehicle aur mission claims OceanX-specific hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HOVS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Human-Occupied Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-hovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D09-C-HOV",
+        "D09-C-VEHICLE-CLASSES"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official overview of HOVs and research submersibles; it is not a pilot-training or certification standard.",
+        "hinglish": "HOVs aur research submersibles ka official overview; pilot-training ya certification standard nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NDSF-ALVIN-FACTSHEET-2023",
+      "authority": "National Deep Submergence Facility",
+      "title": "Alvin factsheet",
+      "urlOrDoi": "https://ndsf.whoi.edu/wp-content/uploads/sites/67/2023/09/alvin-factsheet.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D09-C-ALVIN-SYSTEMS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Technical factsheet for Alvin; specifications should not be generalized to another vehicle.",
+        "hinglish": "Alvin ka technical factsheet; specifications ko kisi aur vehicle par generalize nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D09 batch: bilingual submersible lesson with mechanism visual, bounded laboratory. Scientific, numerical, translation, accessibility, source-date and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D09-L3-M09-C01-L01"
+  ]
+}

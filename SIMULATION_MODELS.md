@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 08 model register; D01–D08 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.15.0
+**Status:** Phase 09 model register; D01–D09 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.16.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -218,4 +218,23 @@ These surfaces use local procedural SVG and small deterministic state models. Th
 | `LAB-D08-COMPONENT-EXPLORER` | Component explorer | Vehicle family → structure/propulsion/payload/link cards | categories | Teaching architecture; not a wiring, pressure or maintenance procedure |
 | `LAB-D08-AUV-MISSION-PLANNER` | AUV mission planner | Waypoint distance, time and toy `E=P(d/v)+E_r` estimate | m, m/s, min, Wh | No currents, bathymetry, reserve policy, collision avoidance or vehicle-specific battery model |
 | `LAB-D08-ROV-SIMULATOR` | ROV movement simulator | Discrete relative pose updates with heading, depth and disturbance proxy | m, m/s, degrees, fraction | Toy state only; explicitly not professional ROV operator training or piloting |
+
+## Phase 09 D09 submersible visual, dataset and laboratory records
+
+These surfaces use local procedural SVG, static force/pressure proxies and synthetic observation rows. They are educational human-exploration reasoning aids, not pressure-hull design tools, life-support systems, pilot training, emergency guidance, certification evidence, mission approval or navigation outputs.
+
+| ID | Surface/laboratory | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D09-M01-HISTORY` | Submersible history/status | Source- and date-labelled vehicle-family timeline | dates, status labels | History/status sketch; not a current fleet or qualification record |
+| `VIS-D09-M03-ARCHITECTURE` | Submersible architecture | Pressure boundary → support systems → science payload | conceptual interfaces | Architecture sketch; no dimensions, materials, penetrator or maintenance design |
+| `VIS-D09-M04-PRESSURE` | Depth-pressure visual | `p=ρgh` constant-density gauge-pressure proxy | Pa, MPa, kg/m³, m | Not hull integrity, allowable depth or absolute-pressure field verification |
+| `VIS-D09-M05-BUOYANCY` | Buoyancy/trim visual | Displaced-water force versus weight | N, kg, m³ | Static force sketch; no trim, stability, ballast or control authority |
+| `VIS-D09-M06-MISSION` | Mission evidence loop | Prepare → navigate → observe → recover | state labels, time | Not route planning, navigation, launch/recovery or operational guidance |
+| `VIS-D09-M07/M09-SAFETY` | Safety-culture visual | Brief → monitor → communicate → learn | state labels | Awareness model; no checklist, emergency response or certification decision |
+| `VIS-D09-M08-OBSERVATION` | Observation provenance | Question → payload → observation → provenance | metadata labels | Context sketch; no scientific observation or product quality guarantee |
+| `DATA-D09-VEHICLE-STATUS` | Illustrative vehicle status table | Source-scoped Alvin, OceanX, Limiting Factor, Trieste and MATSYA-6000 metadata | m, status labels | Not a live fleet database, certification register or completed-operation claim |
+| `LAB-D09-COMPONENT-EXPLORER` | 3D component explorer | CSS perspective architecture layers | conceptual components | No build, pressure-hull, life-support or maintenance instruction |
+| `LAB-D09-DEPTH-PRESSURE` | Depth-pressure visualizer | `p=ρgh` proxy with density/depth controls | Pa, MPa, kg/m³, m | No safe-depth, structural or dive decision |
+| `LAB-D09-STATIC-BUOYANCY` | Static buoyancy demonstration | `F_net=ρVg−mg` | N, kg, m³ | No dynamic stability, trim, ballast operation or vehicle control |
+| `LAB-D09-MISSION-OBSERVATION` | Mission observation simulator | Synthetic time/depth/pressure-proxy/observation rows | s, min, m, MPa, Hz | Not an expedition record, mission plan, sampling authorization or navigation output |
 
