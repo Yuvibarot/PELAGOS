@@ -358,6 +358,30 @@ test('D11 research vessels exposes source-scoped vessel cases and bounded mariti
   await expect(page.getByText(/not an operating instruction/i)).toBeVisible();
 });
 
+test('D12 offshore and subsea engineering exposes route and inspection laboratories', async ({ page }) => {
+  const routesAndHeadings = [
+    ['/lessons/D12-L1-M01-C01-L01', /Infrastructure Beneath the Sea/i],
+    ['/lessons/D12-L2-M04-C01-L01', /Offshore Structures/i],
+    ['/lessons/D12-L2-M05-C01-L01', /Umbilicals, Pipelines and Cables/i],
+    ['/lessons/D12-L2-M06-C01-L01', /Inspection and Monitoring Concepts/i],
+    ['/lessons/D12-L3-M07-C01-L01', /Hydrodynamic and Environmental Loads/i],
+    ['/lessons/D12-L4-M11-C01-L01', /Engineering Case-Study Reading/i],
+  ] as const;
+  for (const [route, heading] of routesAndHeadings) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator('.subsea-animation-svg')).toBeVisible();
+  }
+  await page.goto('/lessons/D12-L2-M05-C01-L01');
+  await expect(page.getByRole('heading', { name: /Route-survey scenario/i })).toBeVisible();
+  await expect(page.getByText(/synthetic route-survey exercise/i)).toBeVisible();
+  await page.goto('/lessons/D12-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Infrastructure-inspection scenario/i })).toBeVisible();
+  await expect(page.getByText(/not a failure probability, integrity verdict or repair instruction/i)).toBeVisible();
+  await page.goto('/lessons/D12-L4-M11-C01-L01');
+  await expect(page.getByText(/Synthetic route and inspection observations/i)).toBeVisible();
+});
+
 test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
   await page.goto('/lessons/D18-L1-M01-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();

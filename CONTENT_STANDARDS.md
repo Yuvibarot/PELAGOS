@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 154 lessons are `needs-verification`, none published
-**Version:** 0.18.0
+**Status:** Authoring contract backed by `content/schema.json`; 165 lessons are `needs-verification`, none published
+**Version:** 0.19.0
 
 ## Lesson completeness contract
 
@@ -32,6 +32,8 @@ Marine-robotics lessons must distinguish ROV/AUV/USV/glider/hybrid examples from
 Submersible lessons must distinguish submarines, submersibles, HOVs, ROVs, AUVs and support-vessel systems; label historical, operational and in-development vehicles with a dated source; keep pressure, buoyancy, trim, life-support and certification explanations conceptual; and state that browser visuals and laboratories are not pressure-hull design, pilot qualification, emergency guidance, life-support modification or operational authorization.
 
 Research-vessel lessons must distinguish shipboard roles, vessel capabilities and source-scoped case studies from universal specifications; define port/starboard, nautical miles and knots; explain bridge, deck, laboratory, control-room, propulsion, motion, DP, communications, weather and data handoff concepts; keep SOLAS/STCW/MARPOL at awareness level; and state that browser visuals, bridge arithmetic, deck sequences and vessel comparisons are not navigation guidance, watchkeeping qualification, lifting/launch authorization, DP capability evidence or regulatory compliance advice.
+
+Offshore and subsea lessons must distinguish pipelines, power and telecommunications cables, umbilicals, structures, foundations, moorings, route corridors, geotechnical investigations, environmental surveys, inspection/maintenance/repair and ROV intervention; state which observations are measured, derived, synthetic or source-scoped; and explain contractor interfaces, project records, risk, environmental/commercial trade-offs and career roles without inventing salaries, certifications, eligibility or universal rotations. Route-survey and infrastructure-inspection laboratories must remain educational, synthetic or bounded models: they are not installation approvals, navigation plans, construction drawings, integrity verdicts, repair instructions, ROV operator training or environmental permits.
 
 ## Canonical content record
 

@@ -1,6 +1,6 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11 batch
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11 and Phase 12 D12 batches
 **Last updated:** 2026-12-13
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
@@ -129,4 +129,14 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-120 | D11 SOLAS, STCW and MARPOL awareness | Convention summaries can be overread as compliance or certification advice | Verify official IMO scope, current editions and explicit awareness-only wording | Open |
 | RQ-121 | D11 vessel case studies | OceanXplorer, Falkor (too), Atlantis, Sagar Nidhi and Okeanos Explorer require current status and source scope | Recheck official pages, capabilities, ownership/operator wording and dated status | Open |
 | RQ-122 | D11 laboratories, dataset, visuals and bilingual parity | Encyclopedia, cross-section, bridge/deck labs, synthetic watch rows and Hinglish need human review | Test filtering, keyboard flow, reduced motion, units, CSV labels, source IDs, captions and boundaries | Open |
+| RQ-123 | D12 infrastructure taxonomy | Pipelines, power/telecom cables, umbilicals, foundations, moorings, manifolds and interfaces are context-dependent | Verify terminology, source passages and English/Hinglish parity | Open |
+| RQ-124 | D12 loads and materials | Hydrostatic pressure, drag, corrosion, fatigue, seabed contact and environmental loads are simplified | Recalculate examples and verify assumptions, units and omitted load cases | Open |
+| RQ-125 | D12 offshore-wind and geotechnical surveys | BOEM guidance is project/jurisdiction-scoped and not a design approval | Review site-characterisation wording, geohazards, foundations, corridors and survey boundaries | Open |
+| RQ-126 | D12 cable and pipeline routes | A teaching corridor and line count are not an approved route, burial plan or permit | Verify route-survey scope, stakeholder constraints, ICPC context and non-operational labels | Open |
+| RQ-127 | D12 inspection and integrity | An ROV, sonar or video observation cannot by itself establish integrity or repair need | Review method suitability, positioning, history, quality records, review and acceptance language | Open |
+| RQ-128 | D12 ROV intervention and safety culture | IMCA guidance is awareness context, not operator competence or a work procedure | Verify planning, communication, responsibilities, electrical/diving interfaces and stop-work wording | Open |
+| RQ-129 | D12 environmental and commercial trade-offs | Cable, wind, oil/gas, monitoring and decommissioning impacts are case- and evidence-dependent | Check ICPC/UNEP-WCMC and BOEM scope; remove unsupported universal impact claims | Open |
+| RQ-130 | D12 case studies and synthetic dataset | Fugro and Acteon examples are single operator cases; local CSV is author-created | Confirm case-study scope, dates/status, provenance labels and no invented specifications | Open |
+| RQ-131 | D12 careers, contractors and rotations | Roles, rotations, employer requirements and transitions vary by company, flag and jurisdiction | Verify role descriptions and ensure no salary, certification or eligibility claims are implied | Open |
+| RQ-132 | D12 laboratories, visuals, bilingual and accessibility | Route/inspection controls and Hinglish need human review and accessible fallbacks | Test calculations, labels, keyboard flow, reduced motion, captions, static SVGs and boundaries | Open |
 

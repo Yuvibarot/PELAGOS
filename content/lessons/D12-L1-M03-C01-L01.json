@@ -1,0 +1,594 @@
+{
+  "contentType": "lesson",
+  "id": "D12-L1-M03-C01-L01",
+  "title": {
+    "en": "Subsea Vocabulary",
+    "hinglish": "Subsea vocabulary"
+  },
+  "departmentId": "D12",
+  "levelId": "D12-L1",
+  "moduleId": "D12-L1-M03",
+  "chapterId": "D12-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 40,
+  "prerequisites": [
+    {
+      "id": "D12-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The earlier D12 lesson provides the infrastructure, survey or systems context needed here.",
+        "hinglish": "Earlier D12 lesson yahan needed infrastructure, survey ya systems context provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Subsea Vocabulary using precise offshore and subsea language.",
+      "hinglish": "Subsea vocabulary ko precise offshore aur subsea language ke saath explain karo."
+    },
+    {
+      "en": "Use the worked example with units and identify which project variables are absent.",
+      "hinglish": "Worked example ko units ke saath use karo aur identify karo kaunse project variables absent hain."
+    },
+    {
+      "en": "Separate source-scoped facts, simplified models, synthetic evidence and operational instructions.",
+      "hinglish": "Source-scoped facts, simplified models, synthetic evidence aur operational instructions ko separate karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Flowline, riser, umbilical, manifold, jumper, spool, touchdown, corridor, inspection, maintenance and repair describe different interfaces and work packages. This lesson builds a source-aware engineering picture without turning awareness into an operating authorization.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the project question",
+          "paragraphs": [
+            "Flowline, riser, umbilical, manifold, jumper, spool, touchdown, corridor, inspection, maintenance and repair describe different interfaces and work packages."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Map the system and interfaces",
+          "paragraphs": [
+            "Flowline, riser, umbilical, manifold, jumper, spool, touchdown, corridor, inspection, maintenance aur repair different interfaces aur work packages describe karte hain.",
+            "A useful engineering reading names the asset, its interfaces, the observation method, the contractor handoff and the decision the evidence is meant to support."
+          ]
+        },
+        {
+          "id": "evidence",
+          "heading": "Follow evidence and responsibility",
+          "paragraphs": [
+            "Survey, inspection, geotechnical and environmental records become useful when method, time, position, quality, uncertainty, owner and acceptance context travel with the observation."
+          ],
+          "bullets": [
+            "Label each statement as source-scoped, simplified, synthetic or awaiting review.",
+            "Ask which party owns the next decision and which record closes the handoff."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "State where the model stops",
+          "paragraphs": [
+            "This lesson separates academic awareness from engineering authorization. Current project documents, applicable law and standards, competent review, company procedures and client acceptance govern real work."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Flowline, riser, umbilical, manifold, jumper, spool, touchdown, corridor, inspection, maintenance aur repair different interfaces aur work packages describe karte hain. Yeh lesson awareness ko operating authorization banaye bina source-aware engineering picture build karta hai.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Project question se start karo",
+          "paragraphs": [
+            "Flowline, riser, umbilical, manifold, jumper, spool, touchdown, corridor, inspection, maintenance aur repair different interfaces aur work packages describe karte hain."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "System aur interfaces map karo",
+          "paragraphs": [
+            "Flowline, riser, umbilical, manifold, jumper, spool, touchdown, corridor, inspection, maintenance aur repair different interfaces aur work packages describe karte hain.",
+            "Useful engineering reading asset, uske interfaces, observation method, contractor handoff aur evidence ke intended decision ko name karta hai."
+          ]
+        },
+        {
+          "id": "evidence",
+          "heading": "Evidence aur responsibility follow karo",
+          "paragraphs": [
+            "Survey, inspection, geotechnical aur environmental records tab useful bante hain jab method, time, position, quality, uncertainty, owner aur acceptance context observation ke saath travel kare."
+          ],
+          "bullets": [
+            "Har statement ko source-scoped, simplified, synthetic ya awaiting review label karo.",
+            "Poochho next decision ka owner kaun hai aur handoff kaunsa record close karta hai."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Model ki boundary state karo",
+          "paragraphs": [
+            "Yeh lesson academic awareness ko engineering authorization se separate karta hai. Current project documents, applicable law aur standards, competent review, company procedures aur client acceptance real work govern karte hain."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "subsea",
+      "definition": {
+        "en": "Located, operated or observed below the sea surface.",
+        "hinglish": "Sea surface ke neeche located, operated ya observed."
+      }
+    },
+    {
+      "term": "survey evidence",
+      "definition": {
+        "en": "A measured or observed record with method, position, time, quality and provenance context.",
+        "hinglish": "Method, position, time, quality aur provenance context ke saath measured ya observed record."
+      }
+    },
+    {
+      "term": "contractor",
+      "definition": {
+        "en": "An organisation responsible for an agreed scope under a contract; responsibilities depend on the contract and governance.",
+        "hinglish": "Contract ke under agreed scope ke liye responsible organisation; responsibilities contract aur governance par depend karti hain."
+      }
+    },
+    {
+      "term": "inspection, maintenance and repair",
+      "definition": {
+        "en": "A life-cycle set of activities for understanding and responding to asset condition.",
+        "hinglish": "Asset condition samajhne aur respond karne ki life-cycle activities ka set."
+      }
+    },
+    {
+      "term": "umbilical",
+      "definition": {
+        "en": "A bundled connection carrying combinations of power, data, fluids or control services between systems.",
+        "hinglish": "Systems ke beech power, data, fluids ya control services carry karne wala bundled connection."
+      }
+    },
+    {
+      "term": "IRM",
+      "definition": {
+        "en": "Inspection, repair and maintenance work considered as an asset-life activity.",
+        "hinglish": "Asset-life activity ke roop mein inspection, repair aur maintenance work."
+      }
+    },
+    {
+      "term": "touchdown",
+      "definition": {
+        "en": "A location where a suspended line or cable meets the seabed; exact behaviour depends on system and conditions.",
+        "hinglish": "Jahan suspended line ya cable seabed se milti hai; exact behaviour system aur conditions par depend karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D12-M03-LENGTH",
+      "latex": "d_m = d_{nm} \\times 1852",
+      "caption": {
+        "en": "Nautical-mile conversion used only for a teaching distance.",
+        "hinglish": "Teaching distance ke liye nautical-mile conversion."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "d_m",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "distance in metres",
+            "hinglish": "metres mein distance"
+          }
+        },
+        {
+          "symbol": "d_nm",
+          "name": {
+            "en": "nautical distance",
+            "hinglish": "nautical distance"
+          },
+          "unit": "nm",
+          "meaning": {
+            "en": "distance in nautical miles",
+            "hinglish": "nautical miles mein distance"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D12-M03-LENGTH",
+      "title": {
+        "en": "A four-nautical-mile span",
+        "hinglish": "Four-nautical-mile span"
+      },
+      "knownValues": [
+        {
+          "en": "d_nm = 4 nm",
+          "hinglish": "d_nm = 4 nm"
+        }
+      ],
+      "steps": [
+        {
+          "en": "d_m = 4 × 1852 m.",
+          "hinglish": "d_m = 4 × 1852 m."
+        },
+        {
+          "en": "d_m = 7408 m.",
+          "hinglish": "d_m = 7408 m."
+        }
+      ],
+      "result": {
+        "en": "The teaching span is 7408 m.",
+        "hinglish": "Teaching span 7408 m hai."
+      },
+      "interpretation": {
+        "en": "Route geometry, cable slack, layback, tolerances and positioning uncertainty are absent from this conversion.",
+        "hinglish": "Route geometry, cable slack, layback, tolerances aur positioning uncertainty is conversion mein absent hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the inputs; this is an educational model, not an engineering design value.",
+        "hinglish": "Inputs jitni precision support karein utni hi report karo; yeh educational model hai, engineering design value nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D12-M03",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect asset, survey evidence, contractor interfaces and environmental responsibility.",
+        "hinglish": "Original visual se asset, survey evidence, contractor interfaces aur environmental responsibility connect karo."
+      },
+      "caption": {
+        "en": "Vocabulary as interfaces",
+        "hinglish": "Interfaces ke roop mein vocabulary"
+      },
+      "altText": {
+        "en": "Simplified offshore and subsea visual for Subsea Vocabulary.",
+        "hinglish": "Subsea vocabulary ke liye simplified offshore aur subsea visual."
+      },
+      "staticFallback": {
+        "en": "Original simplified PELAGOS SVG for education. It is not a construction drawing, ROV control display, survey specification or integrity decision.",
+        "hinglish": "Education ke liye original simplified PELAGOS SVG. Yeh construction drawing, ROV control display, survey specification ya integrity decision nahi."
+      },
+      "sourceCredit": "PELAGOS original SVG; authoritative context is listed in the lesson references.",
+      "animationId": "ANIM-D12-M03"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D12-M03",
+      "type": "subsea-infrastructure",
+      "title": {
+        "en": "Vocabulary as interfaces",
+        "hinglish": "Interfaces ke roop mein vocabulary"
+      },
+      "mechanism": {
+        "en": "Precise language prevents a cable, pipeline, umbilical or inspection task from being treated as interchangeable.",
+        "hinglish": "Precise language se cable, pipeline, umbilical ya inspection task ko interchangeable samajhne se bachte hain."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D12-M03-F1",
+          "label": {
+            "en": "Question",
+            "hinglish": "Question"
+          },
+          "detail": {
+            "en": "Question: connect the asset, evidence, people and decision.",
+            "hinglish": "Question: asset, evidence, people aur decision connect karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D12-M03-F2",
+          "label": {
+            "en": "Evidence",
+            "hinglish": "Evidence"
+          },
+          "detail": {
+            "en": "Evidence: connect the asset, evidence, people and decision.",
+            "hinglish": "Evidence: asset, evidence, people aur decision connect karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D12-M03-F3",
+          "label": {
+            "en": "Interface",
+            "hinglish": "Interface"
+          },
+          "detail": {
+            "en": "Interface: connect the asset, evidence, people and decision.",
+            "hinglish": "Interface: asset, evidence, people aur decision connect karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D12-M03-F4",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "Boundary: connect the asset, evidence, people and decision.",
+            "hinglish": "Boundary: asset, evidence, people aur decision connect karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame labels and static fallback; motion is optional for understanding the relationship.",
+        "hinglish": "Frame labels aur static fallback use karo; relationship samajhne ke liye motion optional hai."
+      },
+      "staticFallback": {
+        "en": "Original simplified PELAGOS SVG for education. It is not a construction drawing, ROV control display, survey specification or integrity decision.",
+        "hinglish": "Education ke liye original simplified PELAGOS SVG. Yeh construction drawing, ROV control display, survey specification ya integrity decision nahi."
+      },
+      "limitations": [
+        {
+          "en": "Real requirements vary by asset, water depth, jurisdiction, contract, class or standard, weather window, vessel, sensor, competent team and client acceptance criteria.",
+          "hinglish": "Real requirements asset, water depth, jurisdiction, contract, class ya standard, weather window, vessel, sensor, competent team aur client acceptance criteria ke hisaab se vary karte hain."
+        },
+        {
+          "en": "The laboratories, diagrams and synthetic rows are educational. They are unsuitable for construction, lifting, ROV piloting, integrity decisions, environmental permitting, navigation or emergency response.",
+          "hinglish": "Laboratories, diagrams aur synthetic rows educational hain. Yeh construction, lifting, ROV piloting, integrity decisions, environmental permitting, navigation ya emergency response ke liye unsuitable hain."
+        }
+      ]
+    }
+  ],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "Offshore and subsea workflows connect hydrography, geophysics, oceanography, acoustics, navigation, robotics, instrumentation, engineering, contracting and environmental stewardship.",
+      "hinglish": "Offshore aur subsea workflows hydrography, geophysics, oceanography, acoustics, navigation, robotics, instrumentation, engineering, contracting aur environmental stewardship connect karte hain."
+    },
+    {
+      "en": "Commercial survey skills can transition toward scientific exploration through careful measurement, data provenance, uncertainty communication and domain context; each employer and jurisdiction sets its own requirements.",
+      "hinglish": "Commercial survey skills careful measurement, data provenance, uncertainty communication aur domain context ke through scientific exploration ki taraf transition kar sakti hain; har employer aur jurisdiction apne requirements set karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Equipment may include survey vessels, multibeam or side-scan systems, sub-bottom profilers, magnetometers, positioning systems, ROVs, inspection sensors, geotechnical tools, environmental samplers and data-management systems; exact fit is project-specific.",
+      "hinglish": "Equipment mein survey vessels, multibeam ya side-scan systems, sub-bottom profilers, magnetometers, positioning systems, ROVs, inspection sensors, geotechnical tools, environmental samplers aur data-management systems ho sakte hain; exact fit project-specific hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A route survey is the same as an approved installation route.",
+        "hinglish": "Route survey approved installation route ke barabar hai."
+      },
+      "correction": {
+        "en": "A survey is evidence for decisions. Design, permits, stakeholder constraints, constructability, risk and acceptance remain separate work.",
+        "hinglish": "Survey decisions ke liye evidence hai. Design, permits, stakeholder constraints, constructability, risk aur acceptance alag work rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An ROV video proves an asset is safe.",
+        "hinglish": "ROV video prove karta hai asset safe hai."
+      },
+      "correction": {
+        "en": "Video is one observation stream. Integrity decisions need suitable methods, positioning, history, engineering interpretation, quality records and acceptance criteria.",
+        "hinglish": "Video ek observation stream hai. Integrity decisions ko suitable methods, positioning, history, engineering interpretation, quality records aur acceptance criteria chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "D12 uses bounded educational models for route coverage, hydrostatic pressure, drag, inspection flags and data handoffs. They explain relationships but do not authorize design, installation, repair or field operation.",
+      "hinglish": "D12 route coverage, hydrostatic pressure, drag, inspection flags aur data handoffs ke bounded educational models use karta hai. Yeh relationships explain karte hain par design, installation, repair ya field operation authorize nahi karte."
+    },
+    {
+      "en": "Subsea projects are socio-technical systems: client objectives, contractors, vessels, sensors, positioning, seabed conditions, weather, environmental evidence, records and interfaces constrain one another.",
+      "hinglish": "Subsea projects socio-technical systems hain: client objectives, contractors, vessels, sensors, positioning, seabed conditions, weather, environmental evidence, records aur interfaces ek-doosre ko constrain karte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Real requirements vary by asset, water depth, jurisdiction, contract, class or standard, weather window, vessel, sensor, competent team and client acceptance criteria.",
+      "hinglish": "Real requirements asset, water depth, jurisdiction, contract, class ya standard, weather window, vessel, sensor, competent team aur client acceptance criteria ke hisaab se vary karte hain."
+    },
+    {
+      "en": "The laboratories, diagrams and synthetic rows are educational. They are unsuitable for construction, lifting, ROV piloting, integrity decisions, environmental permitting, navigation or emergency response.",
+      "hinglish": "Laboratories, diagrams aur synthetic rows educational hain. Yeh construction, lifting, ROV piloting, integrity decisions, environmental permitting, navigation ya emergency response ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Offshore surveyor / survey data manager",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans observations, checks positioning and metadata, and reports evidence within the contract and project quality system.",
+        "hinglish": "Observations plan karta hai, positioning aur metadata check karta hai, aur contract/project quality system ke andar evidence report karta hai."
+      }
+    },
+    {
+      "role": "Subsea / offshore engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects loads, interfaces, installation constraints, integrity evidence and engineering decisions without treating one survey as the whole design.",
+        "hinglish": "Loads, interfaces, installation constraints, integrity evidence aur engineering decisions connect karta hai bina ek survey ko poora design samjhe."
+      }
+    },
+    {
+      "role": "ROV pilot technician / intervention specialist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Operates and maintains remote systems within an employer’s procedures, team controls, equipment limits and competent supervision.",
+        "hinglish": "Employer procedures, team controls, equipment limits aur competent supervision ke andar remote systems operate aur maintain karta hai."
+      }
+    },
+    {
+      "role": "Environmental scientist / marine geoscientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds baseline evidence, interprets seabed or ecological observations and explains uncertainty to project and scientific audiences.",
+        "hinglish": "Baseline evidence build karta hai, seabed ya ecological observations interpret karta hai aur uncertainty project/scientific audiences ko explain karta hai."
+      }
+    },
+    {
+      "role": "Project engineer / client representative",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Coordinates scope, interfaces, contractor deliverables, change control, acceptance evidence and communication across the project lifecycle.",
+        "hinglish": "Scope, interfaces, contractor deliverables, change control, acceptance evidence aur communication coordinate karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D12-M03-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Subsea Vocabulary.",
+        "hinglish": "Subsea vocabulary ka worked-example result calculate karo."
+      },
+      "answer": 7408,
+      "unit": "m",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "Route geometry, cable slack, layback, tolerances and positioning uncertainty are absent from this conversion.",
+        "hinglish": "Route geometry, cable slack, layback, tolerances and positioning uncertainty are absent from this conversion."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authority for context and require engineering, scientific, numerical, translation, accessibility, environmental-scope and safety-boundary review before publication. Do not infer salary, certification, employer eligibility or project approval."
+    },
+    {
+      "id": "ASSESS-D12-M03-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one source, competent role, project record, environmental condition or data-quality boundary that must be checked before treating this model as operational.",
+        "hinglish": "Is model ko operational samajhne se pehle ek source, competent role, project record, environmental condition ya data-quality boundary name karo."
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "A strong answer names a suitable authority, project procedure, competent reviewer, environmental evidence or data-quality boundary.",
+        "hinglish": "Strong answer suitable authority, project procedure, competent reviewer, environmental evidence ya data-quality boundary name karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authority for context and require engineering, scientific, numerical, translation, accessibility, environmental-scope and safety-boundary review before publication. Do not infer salary, certification, employer eligibility or project approval."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Offshore and subsea engineering connects physical assets, survey evidence, contractors, environment and records.",
+      "A simplified calculation is useful only when units, assumptions, uncertainty and boundaries stay visible.",
+      "Career and compliance claims vary by employer, jurisdiction, contract and current official requirements."
+    ],
+    "hinglish": [
+      "Offshore aur subsea engineering physical assets, survey evidence, contractors, environment aur records connect karti hai.",
+      "Simplified calculation tabhi useful hai jab units, assumptions, uncertainty aur boundaries visible rahein.",
+      "Career aur compliance claims employer, jurisdiction, contract aur current official requirements ke hisaab se vary karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D12-M03-1",
+      "front": {
+        "en": "What is a route survey?",
+        "hinglish": "Route survey kya hota hai?"
+      },
+      "back": {
+        "en": "A scoped evidence campaign that characterises a corridor or seabed question; it is not automatically an installation approval.",
+        "hinglish": "Scoped evidence campaign jo corridor ya seabed question characterise karta hai; automatically installation approval nahi."
+      },
+      "sourceRequirement": "Use the listed authority for context and require engineering, scientific, numerical, translation, accessibility, environmental-scope and safety-boundary review before publication. Do not infer salary, certification, employer eligibility or project approval."
+    },
+    {
+      "id": "FC-D12-M03-2",
+      "front": {
+        "en": "Why is ROV video not a complete integrity verdict?",
+        "hinglish": "ROV video complete integrity verdict kyun nahi?"
+      },
+      "back": {
+        "en": "It is one observation stream and must be interpreted with positioning, method suitability, asset history, engineering review and acceptance criteria.",
+        "hinglish": "Yeh ek observation stream hai aur positioning, method suitability, asset history, engineering review aur acceptance criteria ke saath interpret karna hota hai."
+      },
+      "sourceRequirement": "Use the listed authority for context and require engineering, scientific, numerical, translation, accessibility, environmental-scope and safety-boundary review before publication. Do not infer salary, certification, employer eligibility or project approval."
+    },
+    {
+      "id": "FC-D12-M03-3",
+      "front": {
+        "en": "How can commercial survey skills support scientific exploration?",
+        "hinglish": "Commercial survey skills scientific exploration ko kaise support kar sakti hain?"
+      },
+      "back": {
+        "en": "Through measurement discipline, data provenance, uncertainty communication, domain learning and responsible teamwork; hiring requirements remain employer-specific.",
+        "hinglish": "Measurement discipline, data provenance, uncertainty communication, domain learning aur responsible teamwork ke through; hiring requirements employer-specific rehte hain."
+      },
+      "sourceRequirement": "Use the listed authority for context and require engineering, scientific, numerical, translation, accessibility, environmental-scope and safety-boundary review before publication. Do not infer salary, certification, employer eligibility or project approval."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-ICPC-CABLE-PROTECTION-2026",
+      "authority": "International Cable Protection Committee",
+      "title": "Submarine cable protection and resilience resources",
+      "urlOrDoi": "https://iscpc.org/publications/recommendations/",
+      "sourceType": "standard",
+      "supportsClaimIds": [
+        "D12-C-CABLES",
+        "D12-C-CABLE-RESILIENCE",
+        "D12-C-CHARTING"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "ICPC recommendations and publications provide industry and government context for protecting submarine telecommunications and power cables; they do not replace national law, project engineering or repair procedures.",
+        "hinglish": "ICPC recommendations aur publications submarine telecom aur power cables protect karne ka industry/government context dete hain; national law, project engineering ya repair procedure replace nahi karte."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IMCA-ROV-INTERVENTION-2026",
+      "authority": "International Marine Contractors Association",
+      "title": "Remotely operated vehicle intervention during diving operations",
+      "urlOrDoi": "https://www.imca-int.com/resources/technical-library/document/035bc45a-c55b-ee11-8def-6045bdd2c3b2/",
+      "sourceType": "standard",
+      "supportsClaimIds": [
+        "D12-C-ROV-INTERVENTION",
+        "D12-C-SAFETY-COMMUNICATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "IMCA guidance highlights planning, risk assessment, communications, responsibilities and operational controls for combined ROV/diving work; PELAGOS teaches awareness only.",
+        "hinglish": "Combined ROV/diving work mein planning, risk assessment, communications, responsibilities aur operational controls ka IMCA context; PELAGOS sirf awareness teach karta hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D12 authored batch: source URLs and schema structure checked; engineering, scientific, numerical, environmental-scope, translation, accessibility and safety-boundary review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D07-L1-M01-C01-L01",
+    "D08-L1-M01-C01-L01",
+    "D10-L1-M01-C01-L01",
+    "D11-L1-M01-C01-L01"
+  ]
+}

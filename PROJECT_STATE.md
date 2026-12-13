@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-13
-**Phase:** Phase 11 — D11 Research Vessels & Maritime Operations authoring batch
-**Overall status:** `D11 vessel encyclopedia, cross-section tour, bridge/deck laboratories and source-scoped maritime lessons implemented; scientific, bilingual, regulatory-scope and accessibility review remains queued`
+**Phase:** Phase 12 — D12 Offshore & Subsea Engineering authoring batch
+**Overall status:** `D12 source-scoped offshore/subsea lessons, route-survey and infrastructure-inspection laboratories implemented; engineering, environmental, bilingual, accessibility and safety-boundary review remains queued`
 
 ## Repository baseline
 
@@ -27,6 +27,7 @@
 - The D09 batch preserves the complete D09 M02 buoyancy reference lesson and adds 10 structured bilingual lesson packages covering exploration history, submarine/submersible/HOV classes, hydrostatic pressure, pressure-hull concepts, ballast/trim/stability, propulsion/navigation/communication, cockpit and life-support principles, observation systems, launch/recovery, safety culture, certification awareness, five dated vehicle case studies, pilot pathways and human-exploration ethics. It adds seven procedural submersible visual types, four bounded laboratories, a clearly illustrative vehicle-status table and an exploration portfolio capstone.
 - The D10 batch adds 11 structured bilingual lesson packages covering instrument families, CTD and water sampling, ADCP, Argo and buoy platforms, pressure/temperature/conductivity, optical/acoustic/chemical sensors, samplers, data quality, calibration, uncertainty, biofouling, integration, experimental design and reproducibility. It adds seven procedural instrument visual types, a searchable local equipment encyclopedia with 23 instrument/quality entries, CTD/ADCP/calibration/buoy laboratories and two clearly synthetic, provenance-labelled sensor datasets.
 - The D11 batch adds 11 structured bilingual lesson packages covering research-vessel types and anatomy, maritime terminology, bridge and navigation awareness, radar/AIS, propulsion and motion, dynamic positioning concepts, laboratories, deck equipment, cranes/winches, launch/recovery concepts, communications, weather, expedition organisation, crew roles, rotations, safety, environmental responsibility, SOLAS, STCW, MARPOL, source-scoped vessel cases and research-vessel career reality. It adds 11 procedural maritime visual records, a searchable vessel/role encyclopedia, a lightweight cross-section tour, bounded bridge arithmetic and deck-operation evidence laboratories, and one clearly synthetic voyage-watch dataset.
+- The D12 batch adds 11 structured bilingual lesson packages covering offshore energy, oil and gas infrastructure, offshore wind, subsea pipelines, power and telecommunications cables, umbilicals, route surveys, seabed inspection, subsea positioning, installation surveys, IMR, ROV intervention, geotechnical and environmental investigations, logistics, commercial survey workflows, project documentation, safety culture, contractor interfaces, roles, rotations, career transitions and environmental/commercial trade-offs. It adds 11 procedural subsea visual records, a bounded route-survey scenario, a bounded infrastructure-inspection scenario and one clearly synthetic route/inspection dataset.
 
 ## Phase 01 and Phase 02 completed
 
@@ -50,9 +51,9 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 154 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 165 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- One hundred and fifty-four lessons now have authored packages: five reference lessons, eleven each for D01–D11, and eleven each for D16–D18. The remaining 110 curriculum manifest records are still blueprints.
+- One hundred and sixty-five lessons now have authored packages: five reference lessons, eleven each for D01–D12, and eleven each for D16–D18. The remaining 99 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
@@ -74,6 +75,7 @@
 - D07 navigation visuals and laboratory calculations are intentionally bounded SVG/state models; the local multi-sensor table is synthetic, frames/time/uncertainty must be declared, and no position, track, sensor-fusion estimate or capstone output is suitable for operational navigation, route approval, vehicle control or safety decisions.
 - D08 robotics visuals and laboratory calculations are intentionally bounded SVG/state models; the local AUV table is synthetic, vehicle examples are platform-specific, and no ROV control, AUV route, energy estimate, autonomy loop, component comparison or capstone output is professional operator training, maintenance authorization, vehicle certification or safety evidence.
 - D11 maritime visuals and laboratory calculations are intentionally bounded SVG/state models; vessel cases are source-scoped, the voyage-watch table is synthetic, and no bridge display, transit arithmetic, deck sequence, dynamic-positioning concept, regulation summary or case-study comparison is navigation guidance, watchkeeping qualification, lifting/launch authorization or safety evidence.
+- D12 subsea visuals and laboratories are intentionally bounded SVG/state models; the route/inspection table is synthetic, case studies are source-scoped, and no corridor calculation, inspection flag, ROV concept, load proxy, contractor role, environmental trade-off or career statement is an installation approval, integrity verdict, repair instruction, environmental permit, certification requirement or employer eligibility claim.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -108,8 +110,9 @@
 | D-025 | D09 preserves the existing buoyancy reference lesson and adds ten submersible packages, seven visuals, four bounded laboratories, a dated illustrative status table and a portfolio capstone | Covers human-occupied vehicle concepts and verified case studies while keeping pressure-hull, life-support, pilot, emergency and certification boundaries explicit | Accepted |
 | D-026 | D10 adds 11 instrument packages, seven visuals, a searchable equipment encyclopedia, four bounded laboratories and two labelled synthetic datasets | Covers instrument principles, outputs, platform context, calibration and uncertainty without inventing manufacturer specifications or presenting teaching models as field products | Accepted |
 | D-027 | D11 adds 11 research-vessel packages, 11 maritime visuals, a local vessel/role encyclopedia, a lightweight cross-section tour, bridge/deck laboratories and a labelled synthetic watch dataset | Covers vessel operations and maritime awareness without presenting a simplified display, regulation summary or deck arithmetic as operational training or authorization | Accepted |
+| D-028 | D12 adds 11 offshore/subsea packages, 11 subsea visuals, route-survey and infrastructure-inspection laboratories and a labelled synthetic route/inspection dataset | Covers subsea infrastructure, survey, inspection, contractors, environmental/commercial trade-offs and career context without presenting simplified models as engineering approval, integrity decisions, repair instructions or universal requirements | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D11 packages, 11 maritime visuals, vessel encyclopedia, cross-section tour, bridge/deck laboratories and synthetic watch dataset together with the still-open D01–D10 and D16–D18 gates: verify vessel and equipment claims, SOLAS/STCW/MARPOL scope, numerical units, case-study dates/status, source passages, synthetic-data labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and non-operational boundaries. Do not begin D12 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D12 packages, 11 subsea visuals, route-survey and infrastructure-inspection laboratories and synthetic route/inspection dataset together with the still-open earlier gates: verify engineering equations and units, BOEM/ICPC/IMCA and operator case-study passages, environmental/commercial trade-off wording, contractor and career boundaries, synthetic-data labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and non-operational limits. Do not begin D13 or another phase until these review gates are recorded.
 

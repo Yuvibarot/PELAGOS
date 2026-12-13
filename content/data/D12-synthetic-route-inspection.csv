@@ -1,0 +1,6 @@
+segment_id,route_km,asset,depth_m,observation,quality
+D12-S01,0.0,pipeline,80,synthetic-baseline,illustrative
+D12-S02,0.8,pipeline,82,small-exposure-flag,review
+D12-S03,1.6,cable,95,synthetic-seabed-change,review
+D12-S04,2.4,foundation,64,synthetic-video-pass,illustrative
+D12-S05,3.2,cable,101,synthetic-environmental-note,illustrative

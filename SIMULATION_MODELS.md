@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 11 model register; D01–D11 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.18.0
+**Status:** Phase 12 model register; D01–D12 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.19.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -276,4 +276,21 @@ These surfaces use local procedural SVG, static force/pressure proxies and synth
 | `LAB-D11-BRIDGE-NAVIGATION` | Bridge arithmetic | `t=d/v` with conceptual radar/AIS plot | nm, kn, h, ° | Not navigation guidance or collision avoidance |
 | `LAB-D11-DECK-EQUIPMENT` | Deck evidence chain | `L=v\\,t` toy payout and sequence states | m/s, s, m | Not lifting or operating instruction |
 | `DATA-D11-SYNTHETIC-VOYAGE-WATCH` | Synthetic watch CSV | Transit, weather, science mode and handoff labels | UTC, nm, kn | Not a vessel track, forecast, watch log or safety record |
+
+## Phase 12 D12 offshore/subsea visual, dataset and laboratory records
+
+| ID | Model / visual | Model basis | Primary units | Key assumptions / limitations |
+|---|---|---|---|---|
+| `VIS-D12-M01` | Subsea infrastructure map | Asset → interface → evidence → decision | labels | Conceptual system view; not a construction drawing |
+| `VIS-D12-M02` | Pipeline loads | Hydrostatic column and environment relationship | Pa, kg/m³, m | Constant-density proxy; not pressure or structural design |
+| `VIS-D12-M04` | Offshore wind survey | Site → seabed → foundation/corridor evidence | m, km² | Source-scoped survey context; not a siting approval |
+| `VIS-D12-M05` | Cable-route survey | Corridor lines, points and decision handoff | m, km | Simplified lines; not an installation route or permit |
+| `VIS-D12-M06` | Inspection workflow | Observe → geolocate → classify → report → review | count, fraction | An observation flag is not an integrity verdict |
+| `VIS-D12-M07` | Environmental monitoring | Physical conditions ↔ environmental evidence ↔ decision | m/s, N, labels | Simplified drag/trade-off context; not a permit or impact assessment |
+| `VIS-D12-M08` | Integrity review | Evidence, history, uncertainty and acceptance | fraction | Sample fraction is not reliability or safety probability |
+| `VIS-D12-M09` | Subsea positioning | Time, reference, sensor, asset and metadata | bit/s, labels | Data-flow concept; not positioning assurance |
+| `VIS-D12-M10/M11` | Case-study trade-offs | Commercial objective ↔ environment ↔ record | arbitrary teaching score | Invented teaching ratings; not a business case |
+| `LAB-D12-ROUTE-SURVEY` | Route-survey scenario | `N = ceil(W/s)+1`, `A=L×W` | m, km, km², count | Synthetic corridor; not survey specification, installation approval or navigation |
+| `LAB-D12-INFRASTRUCTURE-INSPECTION` | Infrastructure-inspection scenario | `f=n_flag/n_total` | m, count, fraction | Synthetic review flags; not a defect, failure probability or repair instruction |
+| `DATA-D12-SYNTHETIC-ROUTE-INSPECTION` | Synthetic route/inspection CSV | Labelled segment, asset, depth and observation rows | km, m, labels | Author-created illustrative data; not a real asset, client, contractor or track |
 

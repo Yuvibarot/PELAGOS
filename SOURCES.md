@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 11 verification framework active; 154 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.18.0
+**Status:** Phase 12 verification framework active; 165 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.19.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -392,6 +392,36 @@ These official pages were opened and checked on **2026-12-13** while authoring R
 | `LAB-D11-BRIDGE-NAVIGATION` | Bridge awareness and transit arithmetic | `t=d/v`, nautical-mile/knot units and conceptual radar/AIS plot | Not navigation guidance, collision avoidance or bridge training |
 | `LAB-D11-DECK-EQUIPMENT` | Deck evidence chain | `L=v\\,t` toy payout and plan–brief–control–log states | Not a load limit, sea-state limit, permission or operating procedure |
 | `DATA-D11-SYNTHETIC-VOYAGE-WATCH` | Synthetic voyage-watch CSV | Author-created rows with transit, weather, science mode and handoff labels | Not a vessel track, forecast, watch log or safety record |
+
+## Phase 12 D12 checked source records
+
+These official guidance, industry-association, operator-case and institutional pages were opened and checked on **2026-12-13** while authoring Offshore & Subsea Engineering. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, engineering design, environmental impact, contractor competence, integrity decision, project approval, career eligibility or translation is scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-BOEM-GEOPHYSICAL-GEOTECHNICAL-2026` | BOEM | [Updated geophysical, geotechnical and geohazard guidelines](https://www.boem.gov/newsroom/notes-stakeholders/updated-guidelines-providing-geophysical-geotechnical-and-geohazard) | Site characterisation, geohazards, foundations, moorings and cable/pipeline corridor context | Checked; guidance scope, not design approval |
+| `REF-BOEM-SURVEY-GUIDELINES-2026` | BOEM | [Survey guidelines for renewable energy development](https://www.boem.gov/renewable-energy/survey-guidelines-renewable-energy-development) | Physical, biological, socioeconomic, seafloor and geospatial survey context | Checked; regional/project requirements remain separate |
+| `REF-BOEM-PIPELINE-ROUTE-2026` | BOEM | [Guidance portal](https://www.boem.gov/about-boem/regulations-guidance/guidance-portal) | Shallow-hazard survey and offshore pipeline route/right-of-way context | Checked; jurisdiction- and date-scoped |
+| `REF-ICPC-CABLE-PROTECTION-2026` | ICPC | [Recommendations](https://iscpc.org/publications/recommendations/) | Submarine cable protection, resilience, charting and stakeholder context | Checked; does not replace law or project procedure |
+| `REF-ICPC-ENVIRONMENT-2026` | ICPC / UNEP-WCMC | [Submarine cable protection and the environment](https://iscpc.org/publications/submarine-cable-protection-and-the-environment/) | Cable installation, operation, removal and environmental trade-off context | Checked; impacts are context-dependent |
+| `REF-IMCA-ROV-INSPECTION-2026` | IMCA | [ROV system inspection](https://www.imca-int.com/resources/technical-library/document/aed42e5e-c55b-ee11-8def-6045bdf1ea43/) | ROV inspection planning, recording, close-out and competence context | Checked; recommended practice, not learner qualification |
+| `REF-IMCA-ROV-INTERVENTION-2026` | IMCA | [ROV intervention during diving operations](https://www.imca-int.com/resources/technical-library/document/035bc45a-c55b-ee11-8def-6045bdd2c3b2/) | ROV/diving interfaces, planning, risk assessment, communications and responsibilities | Checked; awareness only |
+| `REF-FUGRO-SUBSEA-INSPECTION-2026` | Fugro | [Remote subsea inspections for Petrobras in Brazil](https://www.fugro.com/expertise/case-studies/remote-subsea-inspections-eliminate-personnel-risk-for-brazil-s-largest-oil-producer) | Source-scoped remote-inspection case study and evidence workflow | Checked; one case, not a universal uncrewed claim |
+| `REF-ACTEON-CVOW-SURVEY-2026` | Acteon / UTEC | [Coastal Virginia Offshore Wind survey and inspection case](https://acteon.com/insights/case-studies/surveys-and-inspections-for-coastal-virginia-offshore-wind-pilot-project) | Offshore-wind cable survey and monopile inspection case | Checked; operator case scope |
+| `REF-NOAA-MARINE-DATA-2026` | NOAA Ocean Service | [Ocean observations context](https://oceanservice.noaa.gov/) | Environmental observation and data-stewardship context | Checked; not a permit or compliance finding |
+
+### D12 authored evidence records
+
+| ID | Surface | Model/data basis | Key boundary |
+|---|---|---|---|
+| `VIS-D12-M01/M02/M04/M05` | Subsea system, loads, offshore-wind and route-survey SVGs | Original simplified relationship diagrams and source-scoped survey context | Not construction drawings, installation routes, engineering approval or navigation |
+| `VIS-D12-M06/M08/M09` | Inspection, integrity and positioning evidence chains | Original evidence/metadata SVGs | Not ROV control, integrity verdict, repair instruction or positioning assurance |
+| `VIS-D12-M07/M10/M11` | Environmental monitoring and case-study trade-off visuals | Original decision/evidence diagrams | Not an environmental impact assessment, permit, business case or procurement decision |
+| `LAB-D12-ROUTE-SURVEY` | Route-survey scenario | `N=ceil(W/s)+1` and `A=L×W` teaching relations | Synthetic corridor; not an installation plan, permit, survey specification or navigation aid |
+| `LAB-D12-INFRASTRUCTURE-INSPECTION` | Infrastructure-inspection scenario | `f=n_flag/n_total` illustrative review fraction | Synthetic flags; not damage, failure probability, integrity acceptance or repair advice |
+| `DATA-D12-SYNTHETIC-ROUTE-INSPECTION` | Synthetic route/inspection CSV | Author-created segment, asset, depth, observation and quality labels | Not a real asset, client, contractor, geographic track or field record |
+
+The D12 records use these source IDs with explicit scope-and-limitations text. Human review must verify hydrostatic/drag/coverage arithmetic, source passages, asset and contractor terminology, ROV/intervention safety scope, environmental and commercial trade-off language, case-study boundaries, synthetic-data labels, career/rotation wording, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and non-operational boundaries before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

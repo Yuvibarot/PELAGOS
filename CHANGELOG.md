@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.19.0 — Phase 12 D12 Offshore & Subsea Engineering batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D12 lesson packages covering offshore energy, oil and gas infrastructure, offshore wind, pipelines, cables, umbilicals, route surveys, seabed inspection, subsea positioning, IMR, ROV intervention, geotechnical/environmental surveys, logistics, commercial workflows, project documentation, safety culture, contractor interfaces, roles, rotations, career transitions and environmental/commercial trade-offs.
+- Added 11 procedural subsea SVG visuals, a bounded route-survey scenario, a bounded infrastructure-inspection scenario and a clearly synthetic route/inspection CSV.
+- Added checked BOEM, ICPC/UNEP-WCMC, IMCA, Fugro, Acteon and NOAA source candidates; no manufacturer specifications, salary figures, certification requirements or employer eligibility criteria were invented.
+- Added D12 schema/type/registry, numerical/source, bilingual-parity, provenance and Playwright coverage; all D12 packages remain `needs-verification` pending human engineering, environmental, language, accessibility and safety-boundary review.
+
 ## 0.18.0 — Phase 11 D11 Research Vessels & Maritime Operations batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D11 lesson packages covering vessel types and anatomy, maritime terminology, bridge systems, navigation units, radar/AIS awareness, propulsion, vessel motion, dynamic positioning concepts, laboratories, deck equipment, cranes, winches, launch/recovery concepts, communications, weather, expedition organisation, crew roles, work rotations, safety culture and environmental responsibility.

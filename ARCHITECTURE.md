@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 11 D11 Research Vessels & Maritime Operations authoring batch implemented and automatically validated; human review and vessel-specific release hardening remain
-**Version:** 0.18.0
+**Status:** Phase 12 D12 Offshore & Subsea Engineering authoring batch implemented and automatically validated; human engineering, environmental and safety-boundary review remains
+**Version:** 0.19.0
 **Date:** 2026-12-13
 
 ## Architecture principles
@@ -84,7 +84,7 @@ Generated curriculum output is reproducible from the generator. It is checked in
 
 ## Route structure
 
-Paths below are the target route structure. Phase 02 implements the shell, directory, department blueprint, settings, design-system and trust/academic overview routes; later phases add substantive content. `:id` values are validated stable IDs, not display names.
+Paths below are the target route structure. Phase 02 implements the shell, directory, department blueprint, settings, design-system and trust/academic overview routes; later phases add substantive content. The D12 lesson route now renders route-survey and infrastructure-inspection laboratories. `:id` values are validated stable IDs, not display names.
 
 | Family | Routes | Required state |
 |---|---|---|
@@ -127,6 +127,8 @@ Authored content currently lives in `content/lessons/*.json`, while practical pr
 The D10 instrument batch adds official observing-source references, seven procedural instrument visuals, a searchable local equipment encyclopedia, CTD/ADCP/calibration/buoy laboratories and two clearly synthetic sensor datasets. `src/components/OceanographyLaboratory.tsx` owns the encyclopedia and bounded instrument adapters; no manufacturer specification, live data stream or field-operational result is inferred.
 
 The D11 maritime batch adds official IMO and vessel-source references, eleven procedural maritime visuals, a searchable local vessel/role encyclopedia, a lightweight selectable cross-section tour, bridge/transit arithmetic and deck-operation evidence laboratories, and one clearly synthetic voyage-watch dataset. `src/components/MaritimeLaboratory.tsx` owns these adapters; no bridge display, navigation-grade calculation, lifting/launch authorization, DP capability or regulatory compliance decision is inferred.
+
+The D12 offshore/subsea batch adds BOEM, ICPC/UNEP-WCMC, IMCA, operator-case and NOAA source references, eleven procedural subsea visuals, and two declared laboratory adapters in `src/components/SubseaEngineeringLaboratory.tsx`: a synthetic route-survey scenario and an infrastructure-inspection evidence scenario. Both use bounded local state and SVG/table fallbacks; no corridor, load, inspection flag, ROV concept, contractor role or environmental trade-off is an installation approval, integrity verdict, repair instruction, permit, navigation aid or professional training claim.
 
 ## Offline and PWA strategy
 

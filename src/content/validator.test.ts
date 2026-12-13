@@ -11,8 +11,8 @@ import d09Portfolio from '../../content/projects/D09-MANNED-SUBMERSIBLE-EXPLORAT
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(154);
-    expect(lessonRegistry.size).toBe(154);
+    expect(contentIntegrity.recordCount).toBe(165);
+    expect(lessonRegistry.size).toBe(165);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -118,6 +118,13 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D11-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('deck-equipment');
     expect(lessonRegistry.get('D11-L3-M08-C01-L01')?.animations[0].type).toBe('vessel-motion');
     expect(lessonRegistry.get('D11-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D12-L1-M01-C01-L01')?.animations[0].type).toBe('subsea-infrastructure');
+    expect(lessonRegistry.get('D12-L2-M05-C01-L01')?.laboratories?.[0].kind).toBe('route-survey-scenario');
+    expect(lessonRegistry.get('D12-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('infrastructure-inspection');
+    expect(lessonRegistry.get('D12-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D12')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+    }
   });
 
   it('rejects malformed content instead of allowing a silent render failure', () => {
@@ -140,6 +147,30 @@ describe('PELAGOS lesson registry', () => {
       ['D11-L3-M09-C01-L01', 320, 'bit/s'],
       ['D11-L4-M10-C01-L01', 12, 'count'],
       ['D11-L4-M11-C01-L01', 120, 'nm'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
+  });
+
+  it('checks D12 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D12-L1-M01-C01-L01', 0.2, 'km²'],
+      ['D12-L1-M02-C01-L01', 1.01, 'MPa'],
+      ['D12-L1-M03-C01-L01', 7408, 'm'],
+      ['D12-L2-M04-C01-L01', 48000, 'm²'],
+      ['D12-L2-M05-C01-L01', 5, 'lines'],
+      ['D12-L2-M06-C01-L01', 0.125, 'fraction'],
+      ['D12-L3-M07-C01-L01', 102.5, 'N'],
+      ['D12-L3-M08-C01-L01', 0.05, 'fraction'],
+      ['D12-L3-M09-C01-L01', 192, 'bit/s'],
+      ['D12-L4-M10-C01-L01', 3.2, 'arbitrary unit'],
+      ['D12-L4-M11-C01-L01', 0.3, 'km²'],
     ] as const;
     for (const [id, answer, unit] of expected) {
       const lesson = lessonRegistry.get(id);

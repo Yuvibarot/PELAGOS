@@ -1,6 +1,6 @@
 # PELAGOS Content Packages
 
-Content is separated from React components and scientific model code. `../content/schema.json` is the presentation-independent contract for lessons, formulas, diagrams, simulations, assessments, flashcards, references, datasets and practical projects. One hundred and fifty-four lesson packages currently live in `lessons/`: five reference lessons, eleven each for D01–D11 and D16–D18. They are learner-facing but remain `needs-verification` until human review.
+Content is separated from React components and scientific model code. `../content/schema.json` is the presentation-independent contract for lessons, formulas, diagrams, simulations, assessments, flashcards, references, datasets and practical projects. One hundred and sixty-five lesson packages currently live in `lessons/`: five reference lessons, eleven each for D01–D12 and D16–D18. They are learner-facing but remain `needs-verification` until human review.
 
 ## Authoring rules
 
@@ -21,6 +21,7 @@ Content is separated from React components and scientific model code. `../conten
 - D09 submersible records must distinguish operational, historical and in-development status; declare pressure, buoyancy, trim, navigation, communication, life-support, observation and certification assumptions; and label the component explorer, depth-pressure proxy, buoyancy demonstration and observation timeline as educational, non-operational models rather than pilot training or emergency guidance.
 - D10 instrument records must distinguish measured quantities from derived products, name physical principles, units, data output, platform context, limitations and career relevance, and label CTD, ADCP, calibration and buoy monitoring laboratories plus synthetic CSVs as educational, provenance-labelled models rather than field deployment or manufacturer specifications.
 - D11 research-vessel records must distinguish source-scoped vessel capabilities from universal specifications, define maritime terminology and units, explain bridge/deck/lab/data interfaces, label SOLAS/STCW/MARPOL as awareness-only, and keep vessel cases, cross-section tours, bridge arithmetic, deck sequences and synthetic watch rows unsuitable for navigation, watchkeeping, lifting, launch/recovery, DP or safety decisions.
+- D12 offshore/subsea records must distinguish infrastructure type, survey evidence, inspection method, contractor responsibility, environmental baseline and project decision; label route-survey and infrastructure-inspection laboratories as synthetic educational scenarios unsuitable for installation, repair, integrity, navigation or permitting decisions; and avoid invented salaries, certifications, eligibility or universal work rotations.
 - `scientifically-reviewed` requires an identified human reviewer and approved source records; a checked URL is not the same as scientific review.
 - Subjective assessments are self-assessed or reviewer-assessed. They must not be presented as automatically judged with human-level accuracy.
 - Invalid lesson JSON is excluded from the runtime registry and shown as a content-integrity error; it is never silently treated as an empty lesson.
