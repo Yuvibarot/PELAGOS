@@ -1,0 +1,7 @@
+time_s,truth_east_m,truth_north_m,noisy_gnss_east_m,ins_dead_reckoning_east_m,dvl_aided_east_m,acoustic_fix_east_m,quality_state
+0,0,0,1.2,0.0,0.0,0.4,surface-fix
+60,96.4,114.9,95.1,100.2,96.8,97.4,surface-fix
+120,192.8,229.8,,202.4,194.2,193.5,submerged-aided
+180,289.3,344.7,,306.8,291.1,287.6,acoustic-update
+240,385.7,459.6,,414.9,388.0,,acoustic-outage
+300,482.1,574.5,480.6,526.5,484.2,481.3,surface-fix

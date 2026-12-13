@@ -4,12 +4,13 @@ import capstone from '../../content/projects/D03-CAPSTONE-HYDROGRAPHIC-MAPPING.j
 import gisPortfolio from '../../content/projects/D04-GIS-GEOSPATIAL-PORTFOLIO.json';
 import d05Portfolio from '../../content/projects/D05-MARINE-REMOTE-SENSING-PORTFOLIO.json';
 import d06Portfolio from '../../content/projects/D06-UNDERWATER-ACOUSTICS-SONAR-PORTFOLIO.json';
+import d07Portfolio from '../../content/projects/D07-UNDERWATER-NAVIGATION-PORTFOLIO.json';
 
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(101);
-    expect(lessonRegistry.size).toBe(101);
+    expect(contentIntegrity.recordCount).toBe(111);
+    expect(lessonRegistry.size).toBe(111);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -60,6 +61,14 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D06-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('sonar-resolution');
     expect(lessonRegistry.get('D06-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('doppler-effect');
     expect(lessonRegistry.get('D06-L2-M05-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D07-L1-M01-C01-L01')?.animations[0].type).toBe('navigation-fusion');
+    expect(lessonRegistry.get('D07-L1-M02-C01-L01')?.animations[0].type).toBe('navigation-reference-frames');
+    expect(lessonRegistry.get('D07-L2-M04-C01-L01')?.animations[0].type).toBe('gnss-constellation');
+    expect(lessonRegistry.get('D07-L2-M05-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['dead-reckoning', 'ins-drift']);
+    expect(lessonRegistry.get('D07-L2-M06-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['acoustic-triangulation', 'usbl-lbl-geometry']);
+    expect(lessonRegistry.get('D07-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('sensor-fusion');
+    expect(lessonRegistry.get('D07-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('dvl-correction');
+    expect(lessonRegistry.get('D07-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
     expect(lessonRegistry.has('D16-L4-M11-C01-L01')).toBe(true);
     expect(lessonRegistry.get('D16-L1-M03-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['vector-addition', 'coordinate-transform']);
     expect(lessonRegistry.get('D16-L2-M04-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['differentiation', 'integration']);
@@ -106,6 +115,12 @@ describe('PELAGOS lesson registry', () => {
     expect(validateContentRecord(d06Portfolio, 'D06-UNDERWATER-ACOUSTICS-SONAR-PORTFOLIO.json')).toEqual([]);
     expect(d06Portfolio.contentType).toBe('practical-project');
     expect(d06Portfolio.deliverables).toHaveLength(6);
+  });
+
+  it('validates the D07 underwater navigation portfolio as a separate content record', () => {
+    expect(validateContentRecord(d07Portfolio, 'D07-UNDERWATER-NAVIGATION-PORTFOLIO.json')).toEqual([]);
+    expect(d07Portfolio.contentType).toBe('practical-project');
+    expect(d07Portfolio.deliverables).toHaveLength(6);
   });
 
   it('checks D04 worked-example answers, bilingual parity and source records', () => {
@@ -169,6 +184,29 @@ describe('PELAGOS lesson registry', () => {
       ['D06-L3-M09-C01-L01', 20080.16, 'Hz'],
       ['D06-L4-M10-C01-L01', 0.368, 'fraction'],
       ['D06-L4-M11-C01-L01', 3, 'm'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
+  });
+
+  it('checks D07 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D07-L1-M02-C01-L01', 150, 'm'],
+      ['D07-L1-M03-C01-L01', 4.5, 'm'],
+      ['D07-L2-M04-C01-L01', 3, 'm'],
+      ['D07-L2-M05-C01-L01', 120, 'm'],
+      ['D07-L2-M06-C01-L01', 57.5, 'm'],
+      ['D07-L3-M07-C01-L01', 2.69, 'm'],
+      ['D07-L3-M08-C01-L01', 102.59, 'unit'],
+      ['D07-L3-M09-C01-L01', 144, 'm'],
+      ['D07-L4-M10-C01-L01', 3, 'm'],
+      ['D07-L4-M11-C01-L01', 3.61, 'm'],
     ] as const;
     for (const [id, answer, unit] of expected) {
       const lesson = lessonRegistry.get(id);

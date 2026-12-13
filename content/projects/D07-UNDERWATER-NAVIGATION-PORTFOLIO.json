@@ -1,0 +1,163 @@
+{
+  "contentType": "practical-project",
+  "id": "D07-UNDERWATER-NAVIGATION-PORTFOLIO",
+  "title": {
+    "en": "Simulated Underwater Navigation Evidence Portfolio",
+    "hinglish": "Simulated underwater navigation evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a reproducible, bilingual evidence packet from the synthetic multi-sensor table. Compare surface GNSS, dead reckoning, INS drift, DVL aiding, acoustic triangulation and a scalar fusion baseline. Report frames, time tags, noisy measurements, outages, residuals, uncertainty and limitations. This is a scientific simulation exercise, not an operational navigation or safety system.",
+    "hinglish": "Synthetic multi-sensor table se reproducible bilingual evidence packet banao. Surface GNSS, dead reckoning, INS drift, DVL aiding, acoustic triangulation aur scalar fusion baseline compare karo. Frames, time tags, noisy measurements, outages, residuals, uncertainty aur limitations report karo. Yeh scientific simulation exercise hai, operational navigation ya safety system nahi."
+  },
+  "prerequisites": [
+    {
+      "id": "D07-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L4-M11-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required navigation concept for the capstone.",
+        "hinglish": "Yeh lesson capstone ka required navigation concept supply karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "Frame, datum and time-synchronization manifest for every simulated measurement.",
+      "hinglish": "Har simulated measurement ke liye frame, datum aur time-synchronization manifest."
+    },
+    {
+      "en": "GNSS/DGNSS/RTK error and underwater-availability explanation with source mapping.",
+      "hinglish": "Source mapping ke saath GNSS/DGNSS/RTK error aur underwater-availability explanation."
+    },
+    {
+      "en": "Dead-reckoning and INS-drift track with explicit bias and outage assumptions.",
+      "hinglish": "Explicit bias aur outage assumptions ke saath dead-reckoning aur INS-drift track."
+    },
+    {
+      "en": "USBL/LBL-style acoustic geometry and residual/quality discussion.",
+      "hinglish": "USBL/LBL-style acoustic geometry aur residual/quality discussion."
+    },
+    {
+      "en": "DVL-aided and scalar sensor-fusion comparison against the synthetic truth columns.",
+      "hinglish": "Synthetic truth columns ke against DVL-aided aur scalar sensor-fusion comparison."
+    },
+    {
+      "en": "Final limitations and non-operational boundary note; label every output as simulated or synthetic.",
+      "hinglish": "Final limitations aur non-operational boundary note; har output ko simulated ya synthetic label karo."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Frames, epochs, units and transformations are explicit and consistent.",
+      "hinglish": "Frames, epochs, units aur transformations explicit aur consistent hain."
+    },
+    {
+      "en": "Noise, bias, outages, residuals and uncertainty are shown rather than hidden.",
+      "hinglish": "Noise, bias, outages, residuals aur uncertainty hidden nahi, shown hain."
+    },
+    {
+      "en": "Aiding sources and vehicle examples are distinguished from universal specifications.",
+      "hinglish": "Aiding sources aur vehicle examples universal specifications se distinguished hain."
+    },
+    {
+      "en": "The portfolio is bilingual, accessible, reproducible and clearly unsuitable for operations.",
+      "hinglish": "Portfolio bilingual, accessible, reproducible aur operations ke liye clearly unsuitable hai."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "Do not use this portfolio, its tracks, fixes, covariances or recommendations for piloting, collision avoidance, survey acceptance, route approval, vehicle certification, emergency response or human safety.",
+    "hinglish": "Is portfolio, tracks, fixes, covariances ya recommendations ko piloting, collision avoidance, survey acceptance, route approval, vehicle certification, emergency response ya human safety mein use mat karo."
+  },
+  "sourceRequirements": [
+    "REF-GPS-GOV-ACCURACY-2026",
+    "REF-GPS-GOV-POSTER-2025",
+    "REF-GPS-GOV-TIME-2026",
+    "REF-NOAA-HYDRO-EQUIPMENT-2026",
+    "REF-NOAA-UNDERWATER-NAV-2026",
+    "REF-WHOI-SENTRY-SPECS-2026",
+    "REF-WHOI-SENTRY-NAV-2026",
+    "REF-WHOI-ALVIN-SENSORS-2026",
+    "REF-ESA-NAVIPEDIA-RTK-2026",
+    "REF-ESA-NAVIPEDIA-KALMAN-2026",
+    "REF-WHOI-NAV-2026"
+  ]
+}

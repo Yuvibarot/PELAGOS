@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 06 model register; D01/D02/D03/D04/D05/D06 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.13.0
+**Status:** Phase 07 model register; D01–D07 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.14.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -176,4 +176,27 @@ These records are implemented as local procedural SVG, bounded calculation and s
 | `LAB-D06-SIDESCAN-SHADOW` | Side-scan shadow laboratory | Shadow length `L≈h/tanφ` behind a simple object | m, degrees | Flat seabed and single geometric ray; no calibrated backscatter or object classification |
 | `LAB-D06-SONAR-RESOLUTION` | Sonar-resolution laboratory | Range `cτ/2` and angular proxy `λ/D` | m, μs, Hz, degrees | Rule-of-thumb comparison; pulse shape, bandwidth, array processing and environment omitted |
 | `LAB-D06-DOPPLER` | Doppler laboratory | Simplified monostatic frequency shift `fᵣ=fₜ(c+v)/(c−v)` | Hz, m/s, m/s | Small-speed, line-of-sight teaching model; not a navigation or current sensor |
+
+## Phase 07 D07 navigation visual, dataset and laboratory records
+
+These records are implemented as local procedural SVG, bounded calculation and synthetic-table surfaces. They are educational navigation-estimation demonstrations, not GNSS feeds, acoustic-navigation outputs, certified positioning solutions, vehicle-control inputs, route guidance or safety systems.
+
+| ID | Surface/laboratory | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D07-M01-NAVIGATION-FUSION` | Navigation fusion | Starting fix → dead reckoning → conceptual aiding track | relative position, frame labels | Preserved foundation visual; conceptual track, not an estimator or route display |
+| `VIS-D07-M02-REFERENCE-FRAMES` | Navigation reference frames | Body/local/geographic frame schematic and declared-axis cue | axes, angles, coordinates | Educational transform; not a chart or datum transformation engine |
+| `VIS-D07-M04-GNSS-CONSTELLATION` | GNSS constellation | Satellite ranges, pseudorange geometry and PVT cue | m, time, satellite count | No live ephemeris, atmospheric model, integrity monitor or receiver performance claim |
+| `VIS-D07-M05-DEAD-RECKONING` | Dead-reckoning track | Velocity × time track with bias/drift cue | m, s, m/s | Planar teaching path; no vehicle motion model or operational track |
+| `VIS-D07-M05-INS-DRIFT` | INS drift | Accelerometer/gyro bias to integrated-state-error cue | m, s, bias units | Qualitative growth cue; no inertial-grade performance prediction |
+| `VIS-D07-M06-ACOUSTIC-TRIANGULATION` | Acoustic triangulation | Range circles and transponder geometry | m, s, m/s | Simplified ranges; sound speed, timing, geometry and installation are not operationally solved |
+| `VIS-D07-M07-NAVIGATION-UNCERTAINTY` | Navigation uncertainty | Track plus expanding error ellipse | m, covariance proxy | Illustrative uncertainty; not a certified protection level or integrity bound |
+| `VIS-D07-M08-SENSOR-FUSION` | Sensor fusion | GNSS/INS/DVL observations → conceptual predict/update filter | state units, covariance proxy | Conceptual fusion flow; not a navigation-grade Kalman/EKF implementation |
+| `DATA-D07-SYNTHETIC-NAVIGATION` | Synthetic multi-sensor table | Author-created truth, noisy GNSS, INS/DR, DVL and acoustic columns | m, quality state | Not a vehicle log, survey record, validation truth or operational navigation dataset |
+| `LAB-D07-GNSS-POSITIONING` | GNSS positioning and geometry | `σₕ≈UERE×HDOP` and four-satellite teaching rule | m, satellite count | Geometry proxy; no live GNSS solution or integrity guarantee |
+| `LAB-D07-DEAD-RECKONING` | Dead-reckoning track | `Δx=(v+b)Δt` with local east/north decomposition | m, s, m/s, degrees | Constant-speed planar integration; bias and frame errors are simplified |
+| `LAB-D07-INS-DRIFT` | INS bias and drift | `δv=bₐt`, `δx≈½bₐt²`, gyro-bias attitude proxy | m, s, m/s², rad/s | First-order intuition; no mechanization, gravity model or calibration solution |
+| `LAB-D07-DVL-CORRECTION` | DVL correction | Integrated speed with a scale-factor correction | m, s, m/s, % | Bounded scalar correction; no bottom-lock, beam geometry or current model |
+| `LAB-D07-ACOUSTIC-TRIANGULATION` | Acoustic two-range triangulation | Two-circle intersection `x=(r₁²−r₂²+b²)/(2b)` | m | Two-dimensional ideal geometry; no sound-speed, timing or transponder calibration |
+| `LAB-D07-USBL-LBL-GEOMETRY` | USBL/LBL geometry | Cross-track proxy `r tan(δθ)` plus illustrative beacon spread | m, degrees, geometry score | Geometry teaching proxy; no array calibration, datum/lever-arm or acoustic solution |
+| `LAB-D07-SENSOR-FUSION` | Scalar sensor fusion | Inverse-variance weighted estimate | state unit, standard deviation | One-dimensional Gaussian teaching model; not a full EKF, integrity monitor or SLAM system |
 

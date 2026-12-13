@@ -1,0 +1,668 @@
+{
+  "contentType": "lesson",
+  "id": "D07-L3-M09-C01-L01",
+  "title": {
+    "en": "Integrated Navigation and Integrity",
+    "hinglish": "Integrated navigation aur integrity"
+  },
+  "departmentId": "D07",
+  "levelId": "D07-L3",
+  "moduleId": "D07-L3-M09",
+  "chapterId": "D07-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D07-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies the frame, motion, acoustic or estimation concept needed here.",
+        "hinglish": "Yeh lesson required frame, motion, acoustic ya estimation concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Integrated Navigation and Integrity with frames, time tags, units and a scientific boundary.",
+      "hinglish": "Integrated navigation aur integrity ko frames, time tags, units aur scientific boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Integrated Navigation and Integrity numerical example and show assumptions.",
+      "hinglish": "Worked Integrated navigation aur integrity numerical example solve karo aur assumptions show karo."
+    },
+    {
+      "en": "Connect Integrated Navigation and Integrity to vessels, ROVs, AUVs or submersibles without giving operational guidance.",
+      "hinglish": "Integrated navigation aur integrity ko vessels, ROVs, AUVs ya submersibles se connect karo bina operational guidance diye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A practical navigation stack may combine GNSS, INS, DVL, depth, compass, MRU, acoustic fixes and mission constraints. Each measurement has an update rate, latency, coverage, noise model and failure mode. The estimator and integrity layer must make these properties visible.",
+      "sections": [
+        {
+          "id": "integrated",
+          "heading": "Integrated navigation is a system, not one sensor",
+          "paragraphs": [
+            "A practical navigation stack may combine GNSS, INS, DVL, depth, compass, MRU, acoustic fixes and mission constraints. Each measurement has an update rate, latency, coverage, noise model and failure mode. The estimator and integrity layer must make these properties visible."
+          ]
+        },
+        {
+          "id": "dvl",
+          "heading": "DVL is velocity aiding with conditions",
+          "paragraphs": [
+            "A DVL estimates velocity from Doppler shifts along acoustic beams. Bottom lock, water track, altitude, beam validity, bottom type, sound speed and dropouts influence the result. Integrating a velocity estimate still needs attitude, timing and frame conventions."
+          ]
+        },
+        {
+          "id": "integrity",
+          "heading": "Integrity is a monitored claim boundary",
+          "paragraphs": [
+            "A system can reject an outlier, flag an outage, compare redundant sensors or report degraded status, but a teaching interface cannot certify a real navigation solution. The right learner habit is to show quality state, residual, covariance, age and last aiding event."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Practical navigation stack GNSS, INS, DVL, depth, compass, MRU, acoustic fixes aur mission constraints combine kar sakta hai. Har measurement ka update rate, latency, coverage, noise model aur failure mode hota hai. Estimator aur integrity layer ko yeh properties visible banani hoti hain.",
+      "sections": [
+        {
+          "id": "integrated",
+          "heading": "Integrated navigation ek system hai, one sensor nahi",
+          "paragraphs": [
+            "Practical navigation stack GNSS, INS, DVL, depth, compass, MRU, acoustic fixes aur mission constraints combine kar sakta hai. Har measurement ka update rate, latency, coverage, noise model aur failure mode hota hai. Estimator aur integrity layer ko yeh properties visible banani hoti hain."
+          ]
+        },
+        {
+          "id": "dvl",
+          "heading": "DVL conditions ke saath velocity aiding hai",
+          "paragraphs": [
+            "DVL acoustic beams ke along Doppler shifts se velocity estimate karta hai. Bottom lock, water track, altitude, beam validity, bottom type, sound speed aur dropouts result influence karte hain. Velocity estimate integrate karne ke liye attitude, timing aur frame conventions bhi chahiye."
+          ]
+        },
+        {
+          "id": "integrity",
+          "heading": "Integrity monitored claim boundary hai",
+          "paragraphs": [
+            "System outlier reject, outage flag, redundant sensors compare ya degraded status report kar sakta hai, par teaching interface real navigation solution certify nahi kar sakta. Right learner habit hai quality state, residual, covariance, age aur last aiding event show karna."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "DVL",
+      "definition": {
+        "en": "Doppler velocity log estimating velocity from acoustic Doppler shifts.",
+        "hinglish": "Acoustic Doppler shifts se velocity estimate karne wala Doppler velocity log."
+      }
+    },
+    {
+      "term": "MRU",
+      "definition": {
+        "en": "Motion reference unit measuring platform attitude and heave-related motion.",
+        "hinglish": "Platform attitude aur heave-related motion measure karne wali motion reference unit."
+      }
+    },
+    {
+      "term": "Integrity monitor",
+      "definition": {
+        "en": "A process that checks residuals, outages or faults against an intended boundary.",
+        "hinglish": "Intended boundary ke against residuals, outages ya faults check karne wala process."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D07-M09-DVL",
+      "latex": "\\Delta s=\\hat v\\Delta t",
+      "caption": {
+        "en": "A velocity-integration relation for a short DVL-aided displacement interval.",
+        "hinglish": "Short DVL-aided displacement interval ke liye velocity-integration relation."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "Δs",
+          "name": {
+            "en": "displacement",
+            "hinglish": "displacement"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "integrated displacement",
+            "hinglish": "integrated displacement"
+          }
+        },
+        {
+          "symbol": "v̂",
+          "name": {
+            "en": "estimated velocity",
+            "hinglish": "estimated velocity"
+          },
+          "unit": "m s^{-1}",
+          "meaning": {
+            "en": "DVL or other velocity estimate",
+            "hinglish": "DVL ya other velocity estimate"
+          }
+        },
+        {
+          "symbol": "Δt",
+          "name": {
+            "en": "time interval",
+            "hinglish": "time interval"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "integration interval",
+            "hinglish": "integration interval"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D07-M09-DVL",
+      "title": {
+        "en": "Integrate DVL velocity",
+        "hinglish": "DVL velocity integrate karo"
+      },
+      "knownValues": [
+        {
+          "en": "v̂ = 1.2 m/s",
+          "hinglish": "v̂ = 1.2 m/s"
+        },
+        {
+          "en": "Δt = 120 s",
+          "hinglish": "Δt = 120 s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Δs = v̂Δt = 1.2 × 120.",
+          "hinglish": "Δs = v̂Δt = 1.2 × 120."
+        },
+        {
+          "en": "Δs = 144 m.",
+          "hinglish": "Δs = 144 m."
+        }
+      ],
+      "result": {
+        "en": "The nominal DVL displacement is 144 m before correction or uncertainty.",
+        "hinglish": "Correction ya uncertainty se pehle nominal DVL displacement 144 m hai."
+      },
+      "interpretation": {
+        "en": "Bottom lock, beam validity, attitude, latency, sound speed and outages must be checked.",
+        "hinglish": "Bottom lock, beam validity, attitude, latency, sound speed aur outages check karne honge."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D07-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a navigation mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Navigation mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Integrated Navigation and Integrity: simplified navigation visual",
+        "hinglish": "Integrated navigation aur integrity: simplified navigation visual"
+      },
+      "altText": {
+        "en": "Annotated educational navigation visual for Integrated Navigation and Integrity; frames, geometry and uncertainty are simplified.",
+        "hinglish": "Integrated navigation aur integrity ke liye annotated educational navigation visual; frames, geometry aur uncertainty simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D07-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D07-L3-M09-AN01",
+      "type": "sensor-fusion",
+      "title": {
+        "en": "Integrated Navigation and Integrity visual model",
+        "hinglish": "Integrated navigation aur integrity visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG showing a simplified navigation relationship. It is separate from a real vehicle estimator or operational display.",
+        "hinglish": "Original procedural SVG simplified navigation relationship dikhata hai. Yeh real vehicle estimator ya operational display se alag hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Sensors, frames, time tags and assumptions enter the model.",
+            "hinglish": "Sensors, frames, time tags aur assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform"
+          },
+          "detail": {
+            "en": "The simplified model maps measurements into a common state description.",
+            "hinglish": "Simplified model measurements ko common state description mein map karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Evidence boundary",
+            "hinglish": "Evidence boundary"
+          },
+          "detail": {
+            "en": "The output carries uncertainty and cannot certify navigation or safety.",
+            "hinglish": "Output uncertainty carry karta hai aur navigation ya safety certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use frame controls and written text; automatic motion is optional.",
+        "hinglish": "Frame controls aur written text use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and model boundary remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG, frame text, equations aur model boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not an operational navigation display or certified estimator.",
+          "hinglish": "Educational model hai, operational navigation display ya certified estimator nahi."
+        },
+        {
+          "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+          "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+        },
+        {
+          "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+          "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D07-DVL-CORRECTION",
+      "kind": "dvl-correction",
+      "title": {
+        "en": "DVL correction and outage",
+        "hinglish": "DVL correction aur outage"
+      },
+      "purpose": {
+        "en": "Compare simple velocity integration with a scale-corrected DVL displacement.",
+        "hinglish": "Simple velocity integration ko scale-corrected DVL displacement se compare karo."
+      },
+      "parameters": [
+        {
+          "id": "waterSpeed",
+          "label": {
+            "en": "Measured speed",
+            "hinglish": "Measured speed"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 5,
+          "step": 0.01,
+          "defaultValue": 1.2,
+          "unit": "m/s"
+        },
+        {
+          "id": "scaleError",
+          "label": {
+            "en": "Scale correction",
+            "hinglish": "Scale correction"
+          },
+          "type": "number",
+          "min": -0.2,
+          "max": 0.2,
+          "step": 0.01,
+          "defaultValue": 0.03,
+          "unit": "fraction"
+        },
+        {
+          "id": "duration",
+          "label": {
+            "en": "Integration time",
+            "hinglish": "Integration time"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 900,
+          "step": 1,
+          "defaultValue": 120,
+          "unit": "s"
+        }
+      ],
+      "instructions": [
+        {
+          "en": "Change one input at a time, record units and identify the state/frame being estimated.",
+          "hinglish": "Ek baar mein ek input change karo, units record karo aur estimated state/frame identify karo."
+        },
+        {
+          "en": "Read the boundary note and name one real sensor or timing effect omitted by this model.",
+          "hinglish": "Boundary note padho aur ek real sensor ya timing effect name karo jo model ne omit kiya hai."
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and numerical result remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur numerical result reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Position, velocity, attitude and time are state variables whose frame, epoch and units must be declared.",
+          "hinglish": "Position, velocity, attitude aur time state variables hain; frame, epoch aur units declare karne honge."
+        },
+        {
+          "en": "The laboratories use small, deterministic equations and independent-error proxies; real navigation uses calibrated sensors, dynamics, datum transformations and quality controls.",
+          "hinglish": "Laboratories small deterministic equations aur independent-error proxies use karte hain; real navigation calibrated sensors, dynamics, datum transformations aur quality controls use karta hai."
+        },
+        {
+          "en": "A simulated fix, track or covariance is evidence about a model, not permission to operate a vessel, submersible or autonomous vehicle.",
+          "hinglish": "Simulated fix, track ya covariance model ke baare mein evidence hai, vessel, submersible ya autonomous vehicle operate karne ki permission nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+          "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+        },
+        {
+          "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+          "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+        }
+      ],
+      "sourceRequirement": "Use the D07 source records for terminology and method context; this laboratory is a bounded educational model, not operational navigation."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Survey vessel motion aiding",
+      "hinglish": "Survey vessel motion aiding"
+    },
+    {
+      "en": "AUV terrain-relative navigation literacy",
+      "hinglish": "AUV terrain-relative navigation literacy"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "DVL, INS, MRU, depth and acoustic aiding",
+      "hinglish": "DVL, INS, MRU, depth aur acoustic aiding"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "GPS accuracy on a specification page is the same as the accuracy of every receiver.",
+        "hinglish": "GPS specification page ki accuracy har receiver ki accuracy ke equal hoti hai."
+      },
+      "correction": {
+        "en": "Signal-in-space performance and user accuracy differ; geometry, atmosphere, multipath, blockage, receiver and integrity matter.",
+        "hinglish": "Signal-in-space performance aur user accuracy alag hain; geometry, atmosphere, multipath, blockage, receiver aur integrity matter karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Dead reckoning is a complete navigation system because it always produces a track.",
+        "hinglish": "Dead reckoning complete navigation system hai kyunki yeh hamesha track produce karta hai."
+      },
+      "correction": {
+        "en": "It produces an estimate, but bias and drift grow without aiding or external checks.",
+        "hinglish": "Yeh estimate produce karta hai, par aiding ya external checks ke bina bias aur drift grow karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Kalman filter automatically makes bad sensors truthful.",
+        "hinglish": "Kalman filter automatically bad sensors ko truthful bana deta hai."
+      },
+      "correction": {
+        "en": "A filter combines a model and measurements; wrong noise, frame, timing or fault assumptions can create confident error.",
+        "hinglish": "Filter model aur measurements combine karta hai; wrong noise, frame, timing ya fault assumptions confident error create kar sakti hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Position, velocity, attitude and time are state variables whose frame, epoch and units must be declared.",
+      "hinglish": "Position, velocity, attitude aur time state variables hain; frame, epoch aur units declare karne honge."
+    },
+    {
+      "en": "The laboratories use small, deterministic equations and independent-error proxies; real navigation uses calibrated sensors, dynamics, datum transformations and quality controls.",
+      "hinglish": "Laboratories small deterministic equations aur independent-error proxies use karte hain; real navigation calibrated sensors, dynamics, datum transformations aur quality controls use karta hai."
+    },
+    {
+      "en": "A simulated fix, track or covariance is evidence about a model, not permission to operate a vessel, submersible or autonomous vehicle.",
+      "hinglish": "Simulated fix, track ya covariance model ke baare mein evidence hai, vessel, submersible ya autonomous vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+      "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+    },
+    {
+      "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+      "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+    },
+    {
+      "en": "Underwater radio GNSS is unavailable at depth; a surface fix, acoustic aid or other aiding source has coverage, geometry and outage limits.",
+      "hinglish": "Depth par underwater radio GNSS available nahi hota; surface fix, acoustic aid ya other aiding source ki coverage, geometry aur outage limits hoti hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Navigation Systems Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reference frames, sensors, time bases, estimators and integrity monitors for vehicles and survey systems.",
+        "hinglish": "Vehicles aur survey systems ke liye reference frames, sensors, time bases, estimators aur integrity monitors design karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses GNSS, motion, acoustic aids and uncertainty metadata to assign measurements to positions.",
+        "hinglish": "Measurements ko positions assign karne ke liye GNSS, motion, acoustic aids aur uncertainty metadata use karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects DVL, INS, acoustic positioning and mission-state estimation to AUV and ROV autonomy.",
+        "hinglish": "DVL, INS, acoustic positioning aur mission-state estimation ko AUV/ROV autonomy se connect karta hai."
+      }
+    },
+    {
+      "role": "Estimation and Controls Researcher",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Studies stochastic models, Kalman filtering, SLAM, observability and integrity under real sensor constraints.",
+        "hinglish": "Real sensor constraints mein stochastic models, Kalman filtering, SLAM, observability aur integrity study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D07-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Integrated Navigation and Integrity relationship to calculate the requested quantity.",
+        "hinglish": "Worked Integrated navigation aur integrity relationship use karke requested quantity calculate karo."
+      },
+      "answer": 144,
+      "unit": "m",
+      "tolerance": 2.88,
+      "explanation": {
+        "en": "The bounded worked result is approximately 144 m; preserve frames, units and assumptions.",
+        "hinglish": "Bounded worked result approximately 144 m hai; frames, units aur assumptions preserve karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What would you verify before using Integrated Navigation and Integrity in a real navigation workflow?",
+        "hinglish": "Real navigation workflow mein Integrated navigation aur integrity use karne se pehle kya verify karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the frame, epoch, calibration, time synchronization, sensor health, uncertainty, source and operational authority needed.",
+        "hinglish": "Frame, epoch, calibration, time synchronization, sensor health, uncertainty, source aur operational authority name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Integrated Navigation and Integrity is a bounded navigation model, not operational guidance.",
+      "State frames, time, units, uncertainty, calibration and source age.",
+      "A simulated estimate is not a certified position, route or safety decision."
+    ],
+    "hinglish": [
+      "Integrated navigation aur integrity bounded navigation model hai, operational guidance nahi.",
+      "Frames, time, units, uncertainty, calibration aur source age state karo.",
+      "Simulated estimate certified position, route ya safety decision nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D07-L3-M09-F01",
+      "front": {
+        "en": "What must a navigation number declare?",
+        "hinglish": "Navigation number ko kya declare karna chahiye?"
+      },
+      "back": {
+        "en": "Frame, epoch, units, source, uncertainty and validity boundary.",
+        "hinglish": "Frame, epoch, units, source, uncertainty aur validity boundary."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L3-M09-F02",
+      "front": {
+        "en": "Why can an estimate be wrong while still looking smooth?",
+        "hinglish": "Estimate smooth hote hue wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "Bias, frame, timing, model, geometry or unrecognised faults can produce confident-looking error.",
+        "hinglish": "Bias, frame, timing, model, geometry ya unrecognised faults confident-looking error produce kar sakte hain."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L3-M09-F03",
+      "front": {
+        "en": "What is the D07 boundary?",
+        "hinglish": "D07 boundary kya hai?"
+      },
+      "back": {
+        "en": "Simulators are scientific study aids, not piloting, collision avoidance, survey authorization, vehicle certification or human-safety systems.",
+        "hinglish": "Simulators scientific study aids hain, piloting, collision avoidance, survey authorization, vehicle certification ya human-safety systems nahi."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-WHOI-SENTRY-SPECS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "Sentry specifications",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/specifications-sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D07-C-DVL",
+        "D07-C-INS",
+        "D07-C-LBL",
+        "D07-C-TIME"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One AUV example listing USBL/LBL, DVL, INS and clock synchronization; vehicle-specific and not generalizable to every platform.",
+        "hinglish": "Ek AUV example jisme USBL/LBL, DVL, INS aur clock synchronization listed hain; vehicle-specific hai, har platform par generalize nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-ALVIN-SENSORS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "Alvin systems, sensors and sampling",
+      "urlOrDoi": "https://ndsf.whoi.edu/alvin/systems/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D07-C-USBL",
+        "D07-C-DVL",
+        "D07-C-IMU"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Human-occupied submersible sensor-family example; specifications and operations remain vehicle- and mission-specific.",
+        "hinglish": "Human-occupied submersible sensor-family example; specifications aur operations vehicle- aur mission-specific hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDRO-EQUIPMENT-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Hydrographic survey equipment",
+      "urlOrDoi": "https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D07-C-SURVEY-VESSEL",
+        "D07-C-DGNSS",
+        "D07-C-MRU"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Survey-platform positioning and hydrographic equipment context; not a certification or operational procedure.",
+        "hinglish": "Survey-platform positioning aur hydrographic equipment context; certification ya operational procedure nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D07 authored batch: 3 bilingual explanatory sections, bounded navigation laboratories. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D07-L4-M10-C01-L01"
+  ]
+}

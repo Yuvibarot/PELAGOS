@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D06 Underwater Acoustics & Sonar Phase 06 authoring batch implemented; D01–D06/D16/D17/D18 review gates open before the next department
+**Status:** D07 Navigation & Positioning Systems Phase 07 authoring batch implemented; D01–D07/D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -93,6 +93,13 @@
 - [x] Validate D06 record structure, stable IDs, prerequisite references, equations, numerical examples, source candidates, laboratory parameters, synthetic-data labels and capstone schema.
 - [ ] Human-review D06 acoustic equations/reference levels, sound-speed and refraction assumptions, instrument-mode wording, numerical examples, source passages, environmental-impact boundaries, bilingual naturalness, accessibility and non-operational boundaries before publication.
 
+- [x] Preserve the existing D07 M01 underwater-navigation foundation and author D07 M02–M11 as substantive bilingual packages covering frames, GNSS/RTK, INS/dead reckoning, acoustic positioning, uncertainty, Kalman/EKF concepts, integrated navigation, SLAM and mission navigation.
+- [x] Add eight D07 procedural navigation SVG visuals, including the preserved navigation-fusion visual, with explicit educational/static boundaries.
+- [x] Add seven D07 laboratories for GNSS positioning, dead reckoning, INS drift, DVL correction, acoustic triangulation, USBL/LBL geometry and scalar sensor fusion.
+- [x] Add official positioning source candidates, a clearly synthetic multi-sensor underwater-navigation CSV and a simulated-navigation portfolio capstone with an operational-use boundary.
+- [x] Validate D07 record structure, stable IDs, prerequisite references, equations, numerical examples, source candidates, laboratory parameters, synthetic-data labels and capstone schema.
+- [ ] Human-review D07 frames/geodesy, GNSS/DGNSS/RTK wording, underwater limitations, INS/DVL/MRU/acoustic geometry, time synchronization, uncertainty, Kalman/EKF/SLAM boundaries, numerical answers, source passages, bilingual naturalness, accessibility and non-operational boundaries before publication.
+
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
 - [x] Add eight interactive laboratories: vector addition, coordinate transformation, trigonometry, differentiation, integration, probability distributions, regression and measurement uncertainty.
@@ -108,7 +115,7 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D07–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Author D08–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 

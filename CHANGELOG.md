@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.0 — Phase 07 D07 Navigation & Positioning Systems batch — 2026-12-13
+
+- Preserved the existing D07 M01 foundation and added 10 schema-validated bilingual lesson packages covering reference frames/time, GNSS/GPS/DGNSS/RTK, INS/dead reckoning, acoustic positioning, uncertainty/geodesy, Kalman/EKF concepts, integrated navigation, SLAM and autonomous mission-navigation research design.
+- Added eight procedural navigation SVG visual types and seven bounded laboratories for GNSS positioning, dead reckoning, INS drift, DVL correction, acoustic triangulation, USBL/LBL geometry and scalar sensor fusion.
+- Added checked GPS.gov, NOAA, WHOI and ESA Navipedia source candidates, a clearly synthetic multi-sensor underwater-navigation CSV and a six-deliverable simulated-navigation portfolio capstone with explicit non-operational boundaries.
+- Added schema, registry, numerical, provenance, bilingual-parity and Playwright coverage; all D07 packages remain `needs-verification` pending human scientific, language and accessibility review.
+
 ## 0.13.0 — Phase 06 D06 Underwater Acoustics & Sonar batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D06 lesson packages covering wave quantities, underwater sound speed, profiles, refraction, reflection, absorption, scattering, Doppler, impedance, SOFAR, active/passive sonar, echosounders, imaging methods, acoustic communication, beam/coverage trade-offs, resolution, sonar equations, SNR, environmental impacts and research design.

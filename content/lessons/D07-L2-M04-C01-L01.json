@@ -1,0 +1,689 @@
+{
+  "contentType": "lesson",
+  "id": "D07-L2-M04-C01-L01",
+  "title": {
+    "en": "GNSS, GPS, DGNSS and RTK",
+    "hinglish": "GNSS, GPS, DGNSS aur RTK"
+  },
+  "departmentId": "D07",
+  "levelId": "D07-L2",
+  "moduleId": "D07-L2-M04",
+  "chapterId": "D07-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 48,
+  "prerequisites": [
+    {
+      "id": "D07-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies the frame, motion, acoustic or estimation concept needed here.",
+        "hinglish": "Yeh lesson required frame, motion, acoustic ya estimation concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain GNSS, GPS, DGNSS and RTK with frames, time tags, units and a scientific boundary.",
+      "hinglish": "GNSS, GPS, DGNSS aur RTK ko frames, time tags, units aur scientific boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked GNSS, GPS, DGNSS and RTK numerical example and show assumptions.",
+      "hinglish": "Worked GNSS, GPS, DGNSS aur RTK numerical example solve karo aur assumptions show karo."
+    },
+    {
+      "en": "Connect GNSS, GPS, DGNSS and RTK to vessels, ROVs, AUVs or submersibles without giving operational guidance.",
+      "hinglish": "GNSS, GPS, DGNSS aur RTK ko vessels, ROVs, AUVs ya submersibles se connect karo bina operational guidance diye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "GPS is one member of the broader GNSS family. A receiver compares transmitted and received time, forms pseudorange observations and solves for position plus receiver-clock offset. At least four independent satellite observations are needed for a three-dimensional position and clock state in the basic teaching geometry.",
+      "sections": [
+        {
+          "id": "gnss",
+          "heading": "GNSS solves a time-and-range geometry problem",
+          "paragraphs": [
+            "GPS is one member of the broader GNSS family. A receiver compares transmitted and received time, forms pseudorange observations and solves for position plus receiver-clock offset. At least four independent satellite observations are needed for a three-dimensional position and clock state in the basic teaching geometry."
+          ]
+        },
+        {
+          "id": "augmentation",
+          "heading": "DGNSS and RTK reduce shared errors, conditionally",
+          "paragraphs": [
+            "Differential corrections use a reference receiver or network to reduce shared error. RTK adds carrier-phase processing and ambiguity resolution, giving high relative performance near a base when communication, continuity and fixing conditions hold. These are not magic accuracy labels detached from baseline, sky view, receiver and integrity."
+          ]
+        },
+        {
+          "id": "error",
+          "heading": "Error budgets need a vocabulary",
+          "paragraphs": [
+            "Satellite geometry, clock and orbit terms, ionosphere, troposphere, multipath, interference, antenna, receiver noise and mapping datum can all affect a result. A useful learner records the error source, whether it is common-mode or local, its time behavior and whether an integrity monitor can detect it."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "GPS broader GNSS family ka ek member hai. Receiver transmitted aur received time compare karta hai, pseudorange observations banata hai aur position plus receiver-clock offset solve karta hai. Basic teaching geometry mein three-dimensional position aur clock state ke liye at least four independent satellite observations chahiye.",
+      "sections": [
+        {
+          "id": "gnss",
+          "heading": "GNSS time-and-range geometry problem solve karta hai",
+          "paragraphs": [
+            "GPS broader GNSS family ka ek member hai. Receiver transmitted aur received time compare karta hai, pseudorange observations banata hai aur position plus receiver-clock offset solve karta hai. Basic teaching geometry mein three-dimensional position aur clock state ke liye at least four independent satellite observations chahiye."
+          ]
+        },
+        {
+          "id": "augmentation",
+          "heading": "DGNSS aur RTK shared errors reduce karte hain, conditionally",
+          "paragraphs": [
+            "Differential corrections reference receiver ya network use karke shared error reduce karte hain. RTK carrier-phase processing aur ambiguity resolution add karta hai, isliye base ke paas high relative performance mil sakti hai jab communication, continuity aur fixing conditions hold karein. Yeh baseline, sky view, receiver aur integrity se detached magic accuracy labels nahi hain."
+          ]
+        },
+        {
+          "id": "error",
+          "heading": "Error budgets ko vocabulary chahiye",
+          "paragraphs": [
+            "Satellite geometry, clock aur orbit terms, ionosphere, troposphere, multipath, interference, antenna, receiver noise aur mapping datum result affect kar sakte hain. Useful learner error source, common-mode ya local nature, time behavior aur integrity monitor detect kar sakta hai ya nahi record karta hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Pseudorange",
+      "definition": {
+        "en": "A range-like observation inferred from signal travel time and clock terms.",
+        "hinglish": "Signal travel time aur clock terms se inferred range-like observation."
+      }
+    },
+    {
+      "term": "RTK",
+      "definition": {
+        "en": "Differential GNSS using carrier measurements and corrections.",
+        "hinglish": "Carrier measurements aur corrections use karne wala differential GNSS."
+      }
+    },
+    {
+      "term": "Multipath",
+      "definition": {
+        "en": "Signal arrival after reflection or indirect propagation.",
+        "hinglish": "Reflection ya indirect propagation ke baad signal arrival."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D07-M04-PSEUDORANGE",
+      "latex": "\\rho_i=\\lVert\\mathbf r-\\mathbf r_i\\rVert+c\\delta t+\\epsilon_i",
+      "caption": {
+        "en": "Pseudorange observation model with receiver clock and residual error terms.",
+        "hinglish": "Receiver clock aur residual error terms ke saath pseudorange observation model."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "ρ_i",
+          "name": {
+            "en": "pseudorange",
+            "hinglish": "pseudorange"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "measured satellite range-like quantity",
+            "hinglish": "measured satellite range-like quantity"
+          }
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "en": "receiver position",
+            "hinglish": "receiver position"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "unknown receiver state",
+            "hinglish": "unknown receiver state"
+          }
+        },
+        {
+          "symbol": "r_i",
+          "name": {
+            "en": "satellite position",
+            "hinglish": "satellite position"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "satellite state at transmit epoch",
+            "hinglish": "transmit epoch par satellite state"
+          }
+        },
+        {
+          "symbol": "cδt",
+          "name": {
+            "en": "clock term",
+            "hinglish": "clock term"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "receiver-clock contribution",
+            "hinglish": "receiver-clock contribution"
+          }
+        },
+        {
+          "symbol": "ε_i",
+          "name": {
+            "en": "residual error",
+            "hinglish": "residual error"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "atmosphere, multipath and noise proxy",
+            "hinglish": "atmosphere, multipath aur noise proxy"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D07-M04-GNSS",
+      "title": {
+        "en": "Use UERE and HDOP",
+        "hinglish": "UERE aur HDOP use karo"
+      },
+      "knownValues": [
+        {
+          "en": "UERE = 2.0 m",
+          "hinglish": "UERE = 2.0 m"
+        },
+        {
+          "en": "HDOP = 1.5",
+          "hinglish": "HDOP = 1.5"
+        }
+      ],
+      "steps": [
+        {
+          "en": "σh ≈ UERE × HDOP.",
+          "hinglish": "σh ≈ UERE × HDOP."
+        },
+        {
+          "en": "σh ≈ 2.0 × 1.5 = 3.0 m.",
+          "hinglish": "σh ≈ 2.0 × 1.5 = 3.0 m."
+        }
+      ],
+      "result": {
+        "en": "The teaching proxy is 3.0 m, not a certified RTK result.",
+        "hinglish": "Teaching proxy 3.0 m hai, certified RTK result nahi."
+      },
+      "interpretation": {
+        "en": "RTK additionally depends on carrier ambiguity fixing, corrections, baseline, continuity and receiver conditions.",
+        "hinglish": "RTK carrier ambiguity fixing, corrections, baseline, continuity aur receiver conditions par bhi depend karta hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D07-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a navigation mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Navigation mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "GNSS, GPS, DGNSS and RTK: simplified navigation visual",
+        "hinglish": "GNSS, GPS, DGNSS aur RTK: simplified navigation visual"
+      },
+      "altText": {
+        "en": "Annotated educational navigation visual for GNSS, GPS, DGNSS and RTK; frames, geometry and uncertainty are simplified.",
+        "hinglish": "GNSS, GPS, DGNSS aur RTK ke liye annotated educational navigation visual; frames, geometry aur uncertainty simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D07-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D07-L2-M04-AN01",
+      "type": "gnss-constellation",
+      "title": {
+        "en": "GNSS, GPS, DGNSS and RTK visual model",
+        "hinglish": "GNSS, GPS, DGNSS aur RTK visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG showing a simplified navigation relationship. It is separate from a real vehicle estimator or operational display.",
+        "hinglish": "Original procedural SVG simplified navigation relationship dikhata hai. Yeh real vehicle estimator ya operational display se alag hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Sensors, frames, time tags and assumptions enter the model.",
+            "hinglish": "Sensors, frames, time tags aur assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform"
+          },
+          "detail": {
+            "en": "The simplified model maps measurements into a common state description.",
+            "hinglish": "Simplified model measurements ko common state description mein map karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Evidence boundary",
+            "hinglish": "Evidence boundary"
+          },
+          "detail": {
+            "en": "The output carries uncertainty and cannot certify navigation or safety.",
+            "hinglish": "Output uncertainty carry karta hai aur navigation ya safety certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use frame controls and written text; automatic motion is optional.",
+        "hinglish": "Frame controls aur written text use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and model boundary remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG, frame text, equations aur model boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not an operational navigation display or certified estimator.",
+          "hinglish": "Educational model hai, operational navigation display ya certified estimator nahi."
+        },
+        {
+          "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+          "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+        },
+        {
+          "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+          "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D07-GNSS",
+      "kind": "gnss-positioning",
+      "title": {
+        "en": "GNSS positioning and geometry",
+        "hinglish": "GNSS positioning aur geometry"
+      },
+      "purpose": {
+        "en": "Relate satellite count, UERE and HDOP to an illustrative horizontal-error proxy.",
+        "hinglish": "Satellite count, UERE aur HDOP ko illustrative horizontal-error proxy se relate karo."
+      },
+      "parameters": [
+        {
+          "id": "satellites",
+          "label": {
+            "en": "Satellites in view",
+            "hinglish": "View mein satellites"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "defaultValue": 6,
+          "unit": "count"
+        },
+        {
+          "id": "uere",
+          "label": {
+            "en": "UERE proxy",
+            "hinglish": "UERE proxy"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 20,
+          "step": 0.1,
+          "defaultValue": 2,
+          "unit": "m"
+        },
+        {
+          "id": "hdop",
+          "label": {
+            "en": "HDOP",
+            "hinglish": "HDOP"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 10,
+          "step": 0.1,
+          "defaultValue": 1.5,
+          "unit": "1"
+        }
+      ],
+      "instructions": [
+        {
+          "en": "Change one input at a time, record units and identify the state/frame being estimated.",
+          "hinglish": "Ek baar mein ek input change karo, units record karo aur estimated state/frame identify karo."
+        },
+        {
+          "en": "Read the boundary note and name one real sensor or timing effect omitted by this model.",
+          "hinglish": "Boundary note padho aur ek real sensor ya timing effect name karo jo model ne omit kiya hai."
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and numerical result remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur numerical result reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Position, velocity, attitude and time are state variables whose frame, epoch and units must be declared.",
+          "hinglish": "Position, velocity, attitude aur time state variables hain; frame, epoch aur units declare karne honge."
+        },
+        {
+          "en": "The laboratories use small, deterministic equations and independent-error proxies; real navigation uses calibrated sensors, dynamics, datum transformations and quality controls.",
+          "hinglish": "Laboratories small deterministic equations aur independent-error proxies use karte hain; real navigation calibrated sensors, dynamics, datum transformations aur quality controls use karta hai."
+        },
+        {
+          "en": "A simulated fix, track or covariance is evidence about a model, not permission to operate a vessel, submersible or autonomous vehicle.",
+          "hinglish": "Simulated fix, track ya covariance model ke baare mein evidence hai, vessel, submersible ya autonomous vehicle operate karne ki permission nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+          "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+        },
+        {
+          "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+          "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+        }
+      ],
+      "sourceRequirement": "Use the D07 source records for terminology and method context; this laboratory is a bounded educational model, not operational navigation."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Research-vessel survey positioning",
+      "hinglish": "Research-vessel survey positioning"
+    },
+    {
+      "en": "RTK survey control awareness",
+      "hinglish": "RTK survey control awareness"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Multi-frequency GNSS receiver and reference station",
+      "hinglish": "Multi-frequency GNSS receiver aur reference station"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "GPS accuracy on a specification page is the same as the accuracy of every receiver.",
+        "hinglish": "GPS specification page ki accuracy har receiver ki accuracy ke equal hoti hai."
+      },
+      "correction": {
+        "en": "Signal-in-space performance and user accuracy differ; geometry, atmosphere, multipath, blockage, receiver and integrity matter.",
+        "hinglish": "Signal-in-space performance aur user accuracy alag hain; geometry, atmosphere, multipath, blockage, receiver aur integrity matter karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Dead reckoning is a complete navigation system because it always produces a track.",
+        "hinglish": "Dead reckoning complete navigation system hai kyunki yeh hamesha track produce karta hai."
+      },
+      "correction": {
+        "en": "It produces an estimate, but bias and drift grow without aiding or external checks.",
+        "hinglish": "Yeh estimate produce karta hai, par aiding ya external checks ke bina bias aur drift grow karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Kalman filter automatically makes bad sensors truthful.",
+        "hinglish": "Kalman filter automatically bad sensors ko truthful bana deta hai."
+      },
+      "correction": {
+        "en": "A filter combines a model and measurements; wrong noise, frame, timing or fault assumptions can create confident error.",
+        "hinglish": "Filter model aur measurements combine karta hai; wrong noise, frame, timing ya fault assumptions confident error create kar sakti hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Position, velocity, attitude and time are state variables whose frame, epoch and units must be declared.",
+      "hinglish": "Position, velocity, attitude aur time state variables hain; frame, epoch aur units declare karne honge."
+    },
+    {
+      "en": "The laboratories use small, deterministic equations and independent-error proxies; real navigation uses calibrated sensors, dynamics, datum transformations and quality controls.",
+      "hinglish": "Laboratories small deterministic equations aur independent-error proxies use karte hain; real navigation calibrated sensors, dynamics, datum transformations aur quality controls use karta hai."
+    },
+    {
+      "en": "A simulated fix, track or covariance is evidence about a model, not permission to operate a vessel, submersible or autonomous vehicle.",
+      "hinglish": "Simulated fix, track ya covariance model ke baare mein evidence hai, vessel, submersible ya autonomous vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+      "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+    },
+    {
+      "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+      "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+    },
+    {
+      "en": "Underwater radio GNSS is unavailable at depth; a surface fix, acoustic aid or other aiding source has coverage, geometry and outage limits.",
+      "hinglish": "Depth par underwater radio GNSS available nahi hota; surface fix, acoustic aid ya other aiding source ki coverage, geometry aur outage limits hoti hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Navigation Systems Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reference frames, sensors, time bases, estimators and integrity monitors for vehicles and survey systems.",
+        "hinglish": "Vehicles aur survey systems ke liye reference frames, sensors, time bases, estimators aur integrity monitors design karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses GNSS, motion, acoustic aids and uncertainty metadata to assign measurements to positions.",
+        "hinglish": "Measurements ko positions assign karne ke liye GNSS, motion, acoustic aids aur uncertainty metadata use karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects DVL, INS, acoustic positioning and mission-state estimation to AUV and ROV autonomy.",
+        "hinglish": "DVL, INS, acoustic positioning aur mission-state estimation ko AUV/ROV autonomy se connect karta hai."
+      }
+    },
+    {
+      "role": "Estimation and Controls Researcher",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Studies stochastic models, Kalman filtering, SLAM, observability and integrity under real sensor constraints.",
+        "hinglish": "Real sensor constraints mein stochastic models, Kalman filtering, SLAM, observability aur integrity study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D07-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked GNSS, GPS, DGNSS and RTK relationship to calculate the requested quantity.",
+        "hinglish": "Worked GNSS, GPS, DGNSS aur RTK relationship use karke requested quantity calculate karo."
+      },
+      "answer": 3,
+      "unit": "m",
+      "tolerance": 0.06,
+      "explanation": {
+        "en": "The bounded worked result is approximately 3 m; preserve frames, units and assumptions.",
+        "hinglish": "Bounded worked result approximately 3 m hai; frames, units aur assumptions preserve karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What would you verify before using GNSS, GPS, DGNSS and RTK in a real navigation workflow?",
+        "hinglish": "Real navigation workflow mein GNSS, GPS, DGNSS aur RTK use karne se pehle kya verify karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the frame, epoch, calibration, time synchronization, sensor health, uncertainty, source and operational authority needed.",
+        "hinglish": "Frame, epoch, calibration, time synchronization, sensor health, uncertainty, source aur operational authority name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "GNSS, GPS, DGNSS and RTK is a bounded navigation model, not operational guidance.",
+      "State frames, time, units, uncertainty, calibration and source age.",
+      "A simulated estimate is not a certified position, route or safety decision."
+    ],
+    "hinglish": [
+      "GNSS, GPS, DGNSS aur RTK bounded navigation model hai, operational guidance nahi.",
+      "Frames, time, units, uncertainty, calibration aur source age state karo.",
+      "Simulated estimate certified position, route ya safety decision nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D07-L2-M04-F01",
+      "front": {
+        "en": "What must a navigation number declare?",
+        "hinglish": "Navigation number ko kya declare karna chahiye?"
+      },
+      "back": {
+        "en": "Frame, epoch, units, source, uncertainty and validity boundary.",
+        "hinglish": "Frame, epoch, units, source, uncertainty aur validity boundary."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L2-M04-F02",
+      "front": {
+        "en": "Why can an estimate be wrong while still looking smooth?",
+        "hinglish": "Estimate smooth hote hue wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "Bias, frame, timing, model, geometry or unrecognised faults can produce confident-looking error.",
+        "hinglish": "Bias, frame, timing, model, geometry ya unrecognised faults confident-looking error produce kar sakte hain."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L2-M04-F03",
+      "front": {
+        "en": "What is the D07 boundary?",
+        "hinglish": "D07 boundary kya hai?"
+      },
+      "back": {
+        "en": "Simulators are scientific study aids, not piloting, collision avoidance, survey authorization, vehicle certification or human-safety systems.",
+        "hinglish": "Simulators scientific study aids hain, piloting, collision avoidance, survey authorization, vehicle certification ya human-safety systems nahi."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-GPS-GOV-POSTER-2025",
+      "authority": "GPS.gov / U.S. Government",
+      "title": "How GPS Works educational poster",
+      "urlOrDoi": "https://www.gps.gov/sites/default/files/2025-08/Educational_Poster.pdf",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D07-C-PSEUDORANGE",
+        "D07-C-TIME"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Introductory satellite-ranging geometry, time and four-satellite position context; simplified educational material.",
+        "hinglish": "Introductory satellite-ranging geometry, time aur four-satellite position context; simplified educational material."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GPS-GOV-ACCURACY-2026",
+      "authority": "GPS.gov / U.S. Government",
+      "title": "GPS Accuracy",
+      "urlOrDoi": "https://www.gps.gov/gps-accuracy",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D07-C-GNSS-ERROR",
+        "D07-C-AUGMENTATION",
+        "D07-C-INTEGRITY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Explains signal-in-space versus user accuracy and sources such as geometry, atmosphere, blockage, multipath and receiver design; not a performance guarantee for a particular receiver.",
+        "hinglish": "Signal-in-space aur user accuracy ka difference aur geometry, atmosphere, blockage, multipath aur receiver design jaise sources explain karta hai; kisi particular receiver ki performance guarantee nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ESA-NAVIPEDIA-RTK-2026",
+      "authority": "European Space Agency Navipedia",
+      "title": "Real Time Kinematics",
+      "urlOrDoi": "https://gssc.esa.int/navipedia/index.php/Real_Time_Kinematics",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D07-C-RTK",
+        "D07-C-DGNSS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "RTK as differential GNSS with carrier measurements, corrections, local-base range and ambiguity limitations.",
+        "hinglish": "Carrier measurements, corrections, local-base range aur ambiguity limitations ke saath RTK differential GNSS context."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D07 authored batch: 3 bilingual explanatory sections, bounded navigation laboratories. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D07-L2-M05-C01-L01"
+  ]
+}

@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 06 verification framework active; 101 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.13.0
+**Status:** Phase 07 verification framework active; 111 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.14.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -279,6 +279,26 @@ These official education, methods and research-instrument pages were opened and 
 | `REF-DOSITS-REFRACTION-2026` | Discovery of Sound in the Sea | [Refraction](https://dosits.org/science/movement/how-does-sound-move/refraction/) | Refraction from temperature, salinity and pressure changes | Checked; human review queued |
 
 The D06 records use these source IDs with scope-and-limitations text. Human review must verify reference levels, sign conventions, sound-speed and refraction assumptions, simplified attenuation and Doppler models, sonar-mode boundaries, environmental-impact wording, exact source passages, synthetic echo labels, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 07 D07 checked source records
+
+These official positioning, hydrographic and research-vehicle pages were opened and checked on **2026-12-13** while authoring Navigation & Positioning Systems. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, numerical examples, vehicle-specific specifications, translation or operational guidance is scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-GPS-GOV-ACCURACY-2026` | GPS.gov / U.S. Government | [GPS Accuracy](https://www.gps.gov/gps-accuracy) | Signal-in-space versus user accuracy; geometry, blockage, atmosphere, multipath and receiver-design error sources | Checked; human review queued |
+| `REF-GPS-GOV-POSTER-2025` | GPS.gov / U.S. Government | [How GPS Works educational poster](https://www.gps.gov/sites/default/files/2025-08/Educational_Poster.pdf) | Introductory satellite-ranging geometry, timing and four-satellite 3D-fix context | Checked; human review queued |
+| `REF-GPS-GOV-TIME-2026` | GPS.gov / U.S. Government | [GPS and Telling Time](https://www.gps.gov/gps-and-telling-time) | GPS time-transfer and atomic-clock context | Checked; human review queued |
+| `REF-NOAA-HYDRO-EQUIPMENT-2026` | NOAA Office of Coast Survey | [Hydrographic survey equipment](https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html) | Survey-platform positioning, GNSS/DGPS and motion/survey equipment context | Checked; human review queued |
+| `REF-NOAA-UNDERWATER-NAV-2026` | NOAA Ocean Exploration | [Positioning for Science](https://oceanexplorer.noaa.gov/expedition-feature/19microbial-stowaways-logs-july1-2/) | Submerged positioning and acoustic-aid context | Checked; human review queued |
+| `REF-WHOI-SENTRY-SPECS-2026` | WHOI National Deep Submergence Facility | [Sentry specifications](https://ndsf.whoi.edu/sentry/specifications-sentry/) | One AUV example listing USBL/LBL, DVL, INS and clock synchronization | Checked; human review queued |
+| `REF-WHOI-SENTRY-NAV-2026` | WHOI National Deep Submergence Facility | [AUV Sentry](https://ndsf.whoi.edu/sentry/) | Research-AUV navigation-sensor context | Checked; human review queued |
+| `REF-WHOI-ALVIN-SENSORS-2026` | WHOI National Deep Submergence Facility | [Alvin systems, sensors and sampling](https://ndsf.whoi.edu/alvin/systems/) | Human-occupied submersible sensor-family example | Checked; human review queued |
+| `REF-ESA-NAVIPEDIA-RTK-2026` | European Space Agency Navipedia | [Real Time Kinematics](https://gssc.esa.int/navipedia/index.php/Real_Time_Kinematics) | Differential GNSS, carrier measurements, corrections, local-base range and ambiguity limits | Checked; human review queued |
+| `REF-ESA-NAVIPEDIA-KALMAN-2026` | European Space Agency Navipedia | [Kalman Filter](https://gssc.esa.int/navipedia/index.php/Kalman_Filter) | Prediction/update, covariance and weighted measurement-fusion concepts | Checked; human review queued |
+| `REF-WHOI-NAV-2026` | WHOI National Deep Submergence Facility | [AUV Sentry navigation context](https://ndsf.whoi.edu/sentry/) | Existing source candidate retained for the preserved D07 M01 lesson | Checked; human review queued |
+
+The D07 records use these source IDs with scope-and-limitations text. Human review must verify frame and coordinate conventions, GNSS/RTK terminology, underwater GNSS limitations, INS/DVL/MRU/acoustic positioning descriptions, time synchronization, lever-arm/latency/datum assumptions, Kalman/EKF/SLAM boundaries, numerical examples, synthetic multi-sensor labels, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

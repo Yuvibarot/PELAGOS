@@ -167,6 +167,35 @@ test('D06 underwater acoustics exposes propagation visuals, synthetic provenance
   await expect(page.getByText(/environmental impacts/i).first()).toBeVisible();
 });
 
+test('D07 navigation exposes frames, GNSS, drift, acoustic geometry, fusion and synthetic provenance', async ({ page }) => {
+  const routesAndVisuals = [
+    ['/lessons/D07-L1-M01-C01-L01', /Underwater Navigation: Frames, Sensors and Drift/i, '.navigation-fusion-svg'],
+    ['/lessons/D07-L1-M02-C01-L01', /Frames, Coordinates and Time/i, '.navigation-reference-frames-svg'],
+    ['/lessons/D07-L2-M04-C01-L01', /GNSS, GPS, DGNSS and RTK/i, '.gnss-constellation-svg'],
+    ['/lessons/D07-L2-M05-C01-L01', /INS and Dead Reckoning/i, '.dead-reckoning-track-svg'],
+    ['/lessons/D07-L2-M06-C01-L01', /Acoustic Positioning: USBL, SBL and LBL/i, '.acoustic-triangulation-svg'],
+    ['/lessons/D07-L3-M07-C01-L01', /Error Propagation and Geodesy/i, '.navigation-uncertainty-svg'],
+    ['/lessons/D07-L3-M08-C01-L01', /Kalman Filtering Concepts/i, '.sensor-fusion-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndVisuals) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D07-L2-M04-C01-L01');
+  await expect(page.getByRole('heading', { name: /GNSS positioning and geometry/i })).toBeVisible();
+  await expect(page.getByText(/Illustrative horizontal error: 3.00 m/).first()).toBeVisible();
+  await page.goto('/lessons/D07-L2-M05-C01-L01');
+  await expect(page.getByRole('heading', { name: /Dead-reckoning track/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /INS bias and drift/i })).toBeVisible();
+  await page.goto('/lessons/D07-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Acoustic two-range triangulation/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /USBL\/LBL geometry/i })).toBeVisible();
+  await page.goto('/lessons/D07-L4-M11-C01-L01');
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

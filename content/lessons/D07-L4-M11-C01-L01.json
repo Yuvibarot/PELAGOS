@@ -1,0 +1,749 @@
+{
+  "contentType": "lesson",
+  "id": "D07-L4-M11-C01-L01",
+  "title": {
+    "en": "Navigation Research and Experiment Design",
+    "hinglish": "Navigation research aur experiment design"
+  },
+  "departmentId": "D07",
+  "levelId": "D07-L4",
+  "moduleId": "D07-L4-M11",
+  "chapterId": "D07-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 78,
+  "prerequisites": [
+    {
+      "id": "D07-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies the frame, motion, acoustic or estimation concept needed here.",
+        "hinglish": "Yeh lesson required frame, motion, acoustic ya estimation concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Navigation Research and Experiment Design with frames, time tags, units and a scientific boundary.",
+      "hinglish": "Navigation research aur experiment design ko frames, time tags, units aur scientific boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Navigation Research and Experiment Design numerical example and show assumptions.",
+      "hinglish": "Worked Navigation research aur experiment design numerical example solve karo aur assumptions show karo."
+    },
+    {
+      "en": "Connect Navigation Research and Experiment Design to vessels, ROVs, AUVs or submersibles without giving operational guidance.",
+      "hinglish": "Navigation research aur experiment design ko vessels, ROVs, AUVs ya submersibles se connect karo bina operational guidance diye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Define the truth state, sensor models, noise distributions, sampling times, frames, units, outages, initial conditions and evaluation metrics. A simulated track should show truth, each measurement, fused estimate, residuals and uncertainty; otherwise a smooth line can conceal a bad model.",
+      "sections": [
+        {
+          "id": "experiment",
+          "heading": "Design a navigation experiment before coding",
+          "paragraphs": [
+            "Define the truth state, sensor models, noise distributions, sampling times, frames, units, outages, initial conditions and evaluation metrics. A simulated track should show truth, each measurement, fused estimate, residuals and uncertainty; otherwise a smooth line can conceal a bad model."
+          ]
+        },
+        {
+          "id": "capstone",
+          "heading": "Multi-sensor underwater navigation capstone",
+          "paragraphs": [
+            "Use the bundled synthetic table to compare noisy GNSS surface fixes, inertial dead reckoning, DVL velocity, acoustic fixes and a scalar fusion baseline. Produce a state timeline, error statistics, outage note, frame/time manifest and failure analysis. Every value is simulated and must remain labelled as such."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Scientific simulation is not operational guidance",
+          "paragraphs": [
+            "No capstone output should be used to steer, pilot, avoid obstacles, authorize a survey, certify a vehicle or assess human safety. Real navigation requires qualified personnel, system-specific integration, current procedures, validation, redundancy and an appropriate authority."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Truth state, sensor models, noise distributions, sampling times, frames, units, outages, initial conditions aur evaluation metrics define karo. Simulated track ko truth, each measurement, fused estimate, residuals aur uncertainty show karna chahiye; warna smooth line bad model hide kar sakti hai.",
+      "sections": [
+        {
+          "id": "experiment",
+          "heading": "Coding se pehle navigation experiment design karo",
+          "paragraphs": [
+            "Truth state, sensor models, noise distributions, sampling times, frames, units, outages, initial conditions aur evaluation metrics define karo. Simulated track ko truth, each measurement, fused estimate, residuals aur uncertainty show karna chahiye; warna smooth line bad model hide kar sakti hai."
+          ]
+        },
+        {
+          "id": "capstone",
+          "heading": "Multi-sensor underwater navigation capstone",
+          "paragraphs": [
+            "Bundled synthetic table use karke noisy GNSS surface fixes, inertial dead reckoning, DVL velocity, acoustic fixes aur scalar fusion baseline compare karo. State timeline, error statistics, outage note, frame/time manifest aur failure analysis produce karo. Har value simulated hai aur waise hi labelled rehna chahiye."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Scientific simulation operational guidance nahi hai",
+          "paragraphs": [
+            "Koi capstone output steer, pilot, obstacle avoid, survey authorize, vehicle certify ya human safety assess karne ke liye use nahi hona chahiye. Real navigation ko qualified personnel, system-specific integration, current procedures, validation, redundancy aur appropriate authority chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Truth trajectory",
+      "definition": {
+        "en": "A simulated reference path used only to evaluate an estimator.",
+        "hinglish": "Estimator evaluate karne ke liye simulated reference path."
+      }
+    },
+    {
+      "term": "Residual",
+      "definition": {
+        "en": "Measurement minus predicted or estimated quantity.",
+        "hinglish": "Measurement minus predicted ya estimated quantity."
+      }
+    },
+    {
+      "term": "Sensor outage",
+      "definition": {
+        "en": "A period in which a measurement is unavailable or invalid.",
+        "hinglish": "Woh period jahan measurement unavailable ya invalid ho."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D07-M11-CAPSTONE",
+      "latex": "e(t)=\\hat{\\mathbf p}(t)-\\mathbf p_{truth}(t)",
+      "caption": {
+        "en": "Position error between an estimated and simulated truth trajectory.",
+        "hinglish": "Estimated aur simulated truth trajectory ke beech position error."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "e(t)",
+          "name": {
+            "en": "position error",
+            "hinglish": "position error"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "estimated minus truth position",
+            "hinglish": "estimated minus truth position"
+          }
+        },
+        {
+          "symbol": "p̂(t)",
+          "name": {
+            "en": "estimated position",
+            "hinglish": "estimated position"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "navigation estimate",
+            "hinglish": "navigation estimate"
+          }
+        },
+        {
+          "symbol": "p_truth(t)",
+          "name": {
+            "en": "simulated truth",
+            "hinglish": "simulated truth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "reference trajectory in the simulation",
+            "hinglish": "simulation mein reference trajectory"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D07-M11-ERROR",
+      "title": {
+        "en": "Compute a simulated position error",
+        "hinglish": "Simulated position error compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "estimated = (103, 98) m",
+          "hinglish": "estimated = (103, 98) m"
+        },
+        {
+          "en": "truth = (100, 100) m",
+          "hinglish": "truth = (100, 100) m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "e = (103 − 100, 98 − 100) = (3, −2) m.",
+          "hinglish": "e = (103 − 100, 98 − 100) = (3, −2) m."
+        },
+        {
+          "en": "‖e‖ = √(3² + (−2)²) = 3.61 m.",
+          "hinglish": "‖e‖ = √(3² + (−2)²) = 3.61 m."
+        }
+      ],
+      "result": {
+        "en": "The simulated position-error magnitude is 3.61 m.",
+        "hinglish": "Simulated position-error magnitude 3.61 m hai."
+      },
+      "interpretation": {
+        "en": "The capstone must also show uncertainty, sensor outages, frames, time tags and why the model cannot certify operations.",
+        "hinglish": "Capstone ko uncertainty, sensor outages, frames, time tags aur model operations certify kyun nahi kar sakta, show karna hoga."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D07-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a navigation mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Navigation mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Navigation Research and Experiment Design: simplified navigation visual",
+        "hinglish": "Navigation research aur experiment design: simplified navigation visual"
+      },
+      "altText": {
+        "en": "Annotated educational navigation visual for Navigation Research and Experiment Design; frames, geometry and uncertainty are simplified.",
+        "hinglish": "Navigation research aur experiment design ke liye annotated educational navigation visual; frames, geometry aur uncertainty simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D07-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D07-L4-M11-AN01",
+      "type": "sensor-fusion",
+      "title": {
+        "en": "Navigation Research and Experiment Design visual model",
+        "hinglish": "Navigation research aur experiment design visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG showing a simplified navigation relationship. It is separate from a real vehicle estimator or operational display.",
+        "hinglish": "Original procedural SVG simplified navigation relationship dikhata hai. Yeh real vehicle estimator ya operational display se alag hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Sensors, frames, time tags and assumptions enter the model.",
+            "hinglish": "Sensors, frames, time tags aur assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform"
+          },
+          "detail": {
+            "en": "The simplified model maps measurements into a common state description.",
+            "hinglish": "Simplified model measurements ko common state description mein map karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Evidence boundary",
+            "hinglish": "Evidence boundary"
+          },
+          "detail": {
+            "en": "The output carries uncertainty and cannot certify navigation or safety.",
+            "hinglish": "Output uncertainty carry karta hai aur navigation ya safety certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use frame controls and written text; automatic motion is optional.",
+        "hinglish": "Frame controls aur written text use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and model boundary remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG, frame text, equations aur model boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not an operational navigation display or certified estimator.",
+          "hinglish": "Educational model hai, operational navigation display ya certified estimator nahi."
+        },
+        {
+          "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+          "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+        },
+        {
+          "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+          "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "D07-SYNTHETIC-NAV-MEASUREMENTS",
+      "title": {
+        "en": "Synthetic underwater navigation measurements",
+        "hinglish": "Synthetic underwater navigation measurements"
+      },
+      "description": {
+        "en": "Author-created multi-sensor rows for comparing truth, noisy surface GNSS, inertial dead reckoning, DVL and acoustic fixes.",
+        "hinglish": "Truth, noisy surface GNSS, inertial dead reckoning, DVL aur acoustic fixes compare karne ke liye author-created multi-sensor rows."
+      },
+      "provenance": {
+        "en": "Synthetic PELAGOS values generated for education; they are not a vehicle log, survey record or real navigation performance result.",
+        "hinglish": "Education ke liye generated synthetic PELAGOS values; vehicle log, survey record ya real navigation performance result nahi."
+      },
+      "sourceUrl": "https://ndsf.whoi.edu/sentry/specifications-sentry/",
+      "sourceCredit": "Synthetic PELAGOS data; WHOI source cited for sensor-family context, not for these values.",
+      "assetPath": "content/data/D07-simulated-underwater-navigation.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "time",
+          "label": {
+            "en": "Time",
+            "hinglish": "Time"
+          },
+          "unit": "s"
+        },
+        {
+          "id": "truth_x",
+          "label": {
+            "en": "Truth east",
+            "hinglish": "Truth east"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "truth_y",
+          "label": {
+            "en": "Truth north",
+            "hinglish": "Truth north"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "gnss_x",
+          "label": {
+            "en": "Noisy GNSS east",
+            "hinglish": "Noisy GNSS east"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "ins_x",
+          "label": {
+            "en": "INS/dead-reckoning east",
+            "hinglish": "INS/dead-reckoning east"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "dvl_x",
+          "label": {
+            "en": "DVL-aided east",
+            "hinglish": "DVL-aided east"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "acoustic_x",
+          "label": {
+            "en": "Acoustic fix east",
+            "hinglish": "Acoustic fix east"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "quality",
+          "label": {
+            "en": "Quality state",
+            "hinglish": "Quality state"
+          },
+          "unit": "1"
+        }
+      ],
+      "rows": [
+        {
+          "id": "NAV-001",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "1.2",
+            "0.0",
+            "0.0",
+            "0.4",
+            "surface-fix"
+          ]
+        },
+        {
+          "id": "NAV-002",
+          "values": [
+            "60",
+            "96.4",
+            "114.9",
+            "95.1",
+            "100.2",
+            "96.8",
+            "97.4",
+            "surface-fix"
+          ]
+        },
+        {
+          "id": "NAV-003",
+          "values": [
+            "120",
+            "192.8",
+            "229.8",
+            "",
+            "202.4",
+            "194.2",
+            "193.5",
+            "submerged-aided"
+          ]
+        },
+        {
+          "id": "NAV-004",
+          "values": [
+            "180",
+            "289.3",
+            "344.7",
+            "",
+            "306.8",
+            "291.1",
+            "287.6",
+            "acoustic-update"
+          ]
+        },
+        {
+          "id": "NAV-005",
+          "values": [
+            "240",
+            "385.7",
+            "459.6",
+            "",
+            "414.9",
+            "388.0",
+            "",
+            "acoustic-outage"
+          ]
+        },
+        {
+          "id": "NAV-006",
+          "values": [
+            "300",
+            "482.1",
+            "574.5",
+            "480.6",
+            "526.5",
+            "484.2",
+            "481.3",
+            "surface-fix"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Blank fields represent an unavailable measurement, not a zero or a successful imputation.",
+          "hinglish": "Blank fields unavailable measurement represent karte hain, zero ya successful imputation nahi."
+        },
+        {
+          "en": "Values have no vehicle-specific calibration, frame transformation, covariance, latency or integrity certification.",
+          "hinglish": "Values mein vehicle-specific calibration, frame transformation, covariance, latency ya integrity certification nahi."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Navigation experiment reproducibility",
+      "hinglish": "Navigation experiment reproducibility"
+    },
+    {
+      "en": "Scientific AUV/ROV methods portfolio",
+      "hinglish": "Scientific AUV/ROV methods portfolio"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Synthetic multi-sensor log and analysis notebook",
+      "hinglish": "Synthetic multi-sensor log aur analysis notebook"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "GPS accuracy on a specification page is the same as the accuracy of every receiver.",
+        "hinglish": "GPS specification page ki accuracy har receiver ki accuracy ke equal hoti hai."
+      },
+      "correction": {
+        "en": "Signal-in-space performance and user accuracy differ; geometry, atmosphere, multipath, blockage, receiver and integrity matter.",
+        "hinglish": "Signal-in-space performance aur user accuracy alag hain; geometry, atmosphere, multipath, blockage, receiver aur integrity matter karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Dead reckoning is a complete navigation system because it always produces a track.",
+        "hinglish": "Dead reckoning complete navigation system hai kyunki yeh hamesha track produce karta hai."
+      },
+      "correction": {
+        "en": "It produces an estimate, but bias and drift grow without aiding or external checks.",
+        "hinglish": "Yeh estimate produce karta hai, par aiding ya external checks ke bina bias aur drift grow karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Kalman filter automatically makes bad sensors truthful.",
+        "hinglish": "Kalman filter automatically bad sensors ko truthful bana deta hai."
+      },
+      "correction": {
+        "en": "A filter combines a model and measurements; wrong noise, frame, timing or fault assumptions can create confident error.",
+        "hinglish": "Filter model aur measurements combine karta hai; wrong noise, frame, timing ya fault assumptions confident error create kar sakti hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Position, velocity, attitude and time are state variables whose frame, epoch and units must be declared.",
+      "hinglish": "Position, velocity, attitude aur time state variables hain; frame, epoch aur units declare karne honge."
+    },
+    {
+      "en": "The laboratories use small, deterministic equations and independent-error proxies; real navigation uses calibrated sensors, dynamics, datum transformations and quality controls.",
+      "hinglish": "Laboratories small deterministic equations aur independent-error proxies use karte hain; real navigation calibrated sensors, dynamics, datum transformations aur quality controls use karta hai."
+    },
+    {
+      "en": "A simulated fix, track or covariance is evidence about a model, not permission to operate a vessel, submersible or autonomous vehicle.",
+      "hinglish": "Simulated fix, track ya covariance model ke baare mein evidence hai, vessel, submersible ya autonomous vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+      "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+    },
+    {
+      "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+      "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+    },
+    {
+      "en": "Underwater radio GNSS is unavailable at depth; a surface fix, acoustic aid or other aiding source has coverage, geometry and outage limits.",
+      "hinglish": "Depth par underwater radio GNSS available nahi hota; surface fix, acoustic aid ya other aiding source ki coverage, geometry aur outage limits hoti hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Navigation Systems Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reference frames, sensors, time bases, estimators and integrity monitors for vehicles and survey systems.",
+        "hinglish": "Vehicles aur survey systems ke liye reference frames, sensors, time bases, estimators aur integrity monitors design karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses GNSS, motion, acoustic aids and uncertainty metadata to assign measurements to positions.",
+        "hinglish": "Measurements ko positions assign karne ke liye GNSS, motion, acoustic aids aur uncertainty metadata use karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects DVL, INS, acoustic positioning and mission-state estimation to AUV and ROV autonomy.",
+        "hinglish": "DVL, INS, acoustic positioning aur mission-state estimation ko AUV/ROV autonomy se connect karta hai."
+      }
+    },
+    {
+      "role": "Estimation and Controls Researcher",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Studies stochastic models, Kalman filtering, SLAM, observability and integrity under real sensor constraints.",
+        "hinglish": "Real sensor constraints mein stochastic models, Kalman filtering, SLAM, observability aur integrity study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D07-L4-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Navigation Research and Experiment Design relationship to calculate the requested quantity.",
+        "hinglish": "Worked Navigation research aur experiment design relationship use karke requested quantity calculate karo."
+      },
+      "answer": 3.61,
+      "unit": "m",
+      "tolerance": 0.0722,
+      "explanation": {
+        "en": "The bounded worked result is approximately 3.61 m; preserve frames, units and assumptions.",
+        "hinglish": "Bounded worked result approximately 3.61 m hai; frames, units aur assumptions preserve karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L4-M11-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What would you verify before using Navigation Research and Experiment Design in a real navigation workflow?",
+        "hinglish": "Real navigation workflow mein Navigation research aur experiment design use karne se pehle kya verify karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the frame, epoch, calibration, time synchronization, sensor health, uncertainty, source and operational authority needed.",
+        "hinglish": "Frame, epoch, calibration, time synchronization, sensor health, uncertainty, source aur operational authority name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Navigation Research and Experiment Design is a bounded navigation model, not operational guidance.",
+      "State frames, time, units, uncertainty, calibration and source age.",
+      "A simulated estimate is not a certified position, route or safety decision."
+    ],
+    "hinglish": [
+      "Navigation research aur experiment design bounded navigation model hai, operational guidance nahi.",
+      "Frames, time, units, uncertainty, calibration aur source age state karo.",
+      "Simulated estimate certified position, route ya safety decision nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D07-L4-M11-F01",
+      "front": {
+        "en": "What must a navigation number declare?",
+        "hinglish": "Navigation number ko kya declare karna chahiye?"
+      },
+      "back": {
+        "en": "Frame, epoch, units, source, uncertainty and validity boundary.",
+        "hinglish": "Frame, epoch, units, source, uncertainty aur validity boundary."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L4-M11-F02",
+      "front": {
+        "en": "Why can an estimate be wrong while still looking smooth?",
+        "hinglish": "Estimate smooth hote hue wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "Bias, frame, timing, model, geometry or unrecognised faults can produce confident-looking error.",
+        "hinglish": "Bias, frame, timing, model, geometry ya unrecognised faults confident-looking error produce kar sakte hain."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L4-M11-F03",
+      "front": {
+        "en": "What is the D07 boundary?",
+        "hinglish": "D07 boundary kya hai?"
+      },
+      "back": {
+        "en": "Simulators are scientific study aids, not piloting, collision avoidance, survey authorization, vehicle certification or human-safety systems.",
+        "hinglish": "Simulators scientific study aids hain, piloting, collision avoidance, survey authorization, vehicle certification ya human-safety systems nahi."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-GPS-GOV-ACCURACY-2026",
+      "authority": "GPS.gov / U.S. Government",
+      "title": "GPS Accuracy",
+      "urlOrDoi": "https://www.gps.gov/gps-accuracy",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D07-C-GNSS-ERROR",
+        "D07-C-AUGMENTATION",
+        "D07-C-INTEGRITY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Explains signal-in-space versus user accuracy and sources such as geometry, atmosphere, blockage, multipath and receiver design; not a performance guarantee for a particular receiver.",
+        "hinglish": "Signal-in-space aur user accuracy ka difference aur geometry, atmosphere, blockage, multipath aur receiver design jaise sources explain karta hai; kisi particular receiver ki performance guarantee nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ESA-NAVIPEDIA-KALMAN-2026",
+      "authority": "European Space Agency Navipedia",
+      "title": "Kalman Filter",
+      "urlOrDoi": "https://gssc.esa.int/navipedia/index.php/Kalman_Filter",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D07-C-KALMAN",
+        "D07-C-COVARIANCE",
+        "D07-C-FUSION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Prediction/update and covariance concepts for navigation estimation; not a complete nonlinear vehicle estimator.",
+        "hinglish": "Navigation estimation ke prediction/update aur covariance concepts; complete nonlinear vehicle estimator nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SENTRY-SPECS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "Sentry specifications",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/specifications-sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D07-C-DVL",
+        "D07-C-INS",
+        "D07-C-LBL",
+        "D07-C-TIME"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One AUV example listing USBL/LBL, DVL, INS and clock synchronization; vehicle-specific and not generalizable to every platform.",
+        "hinglish": "Ek AUV example jisme USBL/LBL, DVL, INS aur clock synchronization listed hain; vehicle-specific hai, har platform par generalize nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D07 authored batch: 3 bilingual explanatory sections, synthetic multi-sensor dataset. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": []
+}

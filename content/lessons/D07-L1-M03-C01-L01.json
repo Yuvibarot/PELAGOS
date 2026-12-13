@@ -1,0 +1,571 @@
+{
+  "contentType": "lesson",
+  "id": "D07-L1-M03-C01-L01",
+  "title": {
+    "en": "Positioning Stories and Underwater Limits",
+    "hinglish": "Positioning stories aur underwater limits"
+  },
+  "departmentId": "D07",
+  "levelId": "D07-L1",
+  "moduleId": "D07-L1-M03",
+  "chapterId": "D07-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 38,
+  "prerequisites": [
+    {
+      "id": "D07-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies the frame, motion, acoustic or estimation concept needed here.",
+        "hinglish": "Yeh lesson required frame, motion, acoustic ya estimation concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Positioning Stories and Underwater Limits with frames, time tags, units and a scientific boundary.",
+      "hinglish": "Positioning stories aur underwater limits ko frames, time tags, units aur scientific boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Positioning Stories and Underwater Limits numerical example and show assumptions.",
+      "hinglish": "Worked Positioning stories aur underwater limits numerical example solve karo aur assumptions show karo."
+    },
+    {
+      "en": "Connect Positioning Stories and Underwater Limits to vessels, ROVs, AUVs or submersibles without giving operational guidance.",
+      "hinglish": "Positioning stories aur underwater limits ko vessels, ROVs, AUVs ya submersibles se connect karo bina operational guidance diye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Positioning may come from satellite ranges, a known shore or vessel reference, acoustic transponders, inertial integration, DVL velocity or a surface update. Each source answers a different question and fails in a different way. A navigation solution should therefore state source age, frame, uncertainty and availability rather than only printing latitude and longitude.",
+      "sections": [
+        {
+          "id": "story",
+          "heading": "One position can have many evidence paths",
+          "paragraphs": [
+            "Positioning may come from satellite ranges, a known shore or vessel reference, acoustic transponders, inertial integration, DVL velocity or a surface update. Each source answers a different question and fails in a different way. A navigation solution should therefore state source age, frame, uncertainty and availability rather than only printing latitude and longitude."
+          ]
+        },
+        {
+          "id": "surface",
+          "heading": "Surface and subsea are different radio environments",
+          "paragraphs": [
+            "GNSS radio signals support surface positioning when the antenna can see the sky. They do not provide a universal deep-submergence position signal. Underwater systems may surface periodically or use inertial, velocity, depth and acoustic aids, with mission-specific geometry and outages."
+          ]
+        },
+        {
+          "id": "integrity",
+          "heading": "Availability is not integrity",
+          "paragraphs": [
+            "A receiver can output a number even when an error is unrecognised. Integrity asks whether the system can detect and bound hazardous error for its intended use. This course uses that distinction to separate scientific simulation from operational navigation guidance."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Position satellite ranges, known shore ya vessel reference, acoustic transponders, inertial integration, DVL velocity ya surface update se aa sakti hai. Har source different question answer karta hai aur different way mein fail hota hai. Navigation solution ko sirf latitude-longitude print nahi karna chahiye; source age, frame, uncertainty aur availability bhi state karni chahiye.",
+      "sections": [
+        {
+          "id": "story",
+          "heading": "Ek position ke multiple evidence paths ho sakte hain",
+          "paragraphs": [
+            "Position satellite ranges, known shore ya vessel reference, acoustic transponders, inertial integration, DVL velocity ya surface update se aa sakti hai. Har source different question answer karta hai aur different way mein fail hota hai. Navigation solution ko sirf latitude-longitude print nahi karna chahiye; source age, frame, uncertainty aur availability bhi state karni chahiye."
+          ]
+        },
+        {
+          "id": "surface",
+          "heading": "Surface aur subsea radio environments different hain",
+          "paragraphs": [
+            "GNSS radio signals tab surface positioning support karte hain jab antenna sky dekh sake. Deep submergence ke liye yeh universal position signal nahi dete. Underwater systems periodically surface kar sakte hain ya inertial, velocity, depth aur acoustic aids use kar sakte hain, mission-specific geometry aur outages ke saath."
+          ]
+        },
+        {
+          "id": "integrity",
+          "heading": "Availability integrity nahi hai",
+          "paragraphs": [
+            "Receiver number output kar sakta hai chahe error unrecognised ho. Integrity poochti hai ki system intended use ke liye hazardous error detect aur bound kar sakta hai ya nahi. Yeh course isi distinction se scientific simulation ko operational navigation guidance se separate karta hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "GNSS",
+      "definition": {
+        "en": "A family of satellite-based positioning, navigation and timing systems.",
+        "hinglish": "Satellite-based positioning, navigation aur timing systems ka family."
+      }
+    },
+    {
+      "term": "DGNSS",
+      "definition": {
+        "en": "Differential GNSS using corrections from a reference.",
+        "hinglish": "Reference se corrections use karne wala differential GNSS."
+      }
+    },
+    {
+      "term": "Integrity",
+      "definition": {
+        "en": "Ability to detect and bound unacceptable error for an intended use.",
+        "hinglish": "Intended use ke liye unacceptable error detect aur bound karne ki ability."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D07-M03-DOP",
+      "latex": "\\sigma_h\\approx\\mathrm{UERE}\\times\\mathrm{HDOP}",
+      "caption": {
+        "en": "A simplified GPS horizontal-error proxy used to connect range error and satellite geometry.",
+        "hinglish": "Range error aur satellite geometry connect karne wala simplified GPS horizontal-error proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "σ_h",
+          "name": {
+            "en": "horizontal error proxy",
+            "hinglish": "horizontal error proxy"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "illustrative position uncertainty",
+            "hinglish": "illustrative position uncertainty"
+          }
+        },
+        {
+          "symbol": "UERE",
+          "name": {
+            "en": "user equivalent range error",
+            "hinglish": "user equivalent range error"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "combined range-error scale",
+            "hinglish": "combined range-error scale"
+          }
+        },
+        {
+          "symbol": "HDOP",
+          "name": {
+            "en": "horizontal dilution of precision",
+            "hinglish": "horizontal dilution of precision"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "geometry amplification",
+            "hinglish": "geometry amplification"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D07-M03-DOP",
+      "title": {
+        "en": "Apply a geometry error proxy",
+        "hinglish": "Geometry error proxy apply karo"
+      },
+      "knownValues": [
+        {
+          "en": "UERE = 2.5 m",
+          "hinglish": "UERE = 2.5 m"
+        },
+        {
+          "en": "HDOP = 1.8",
+          "hinglish": "HDOP = 1.8"
+        }
+      ],
+      "steps": [
+        {
+          "en": "σh ≈ UERE × HDOP.",
+          "hinglish": "σh ≈ UERE × HDOP."
+        },
+        {
+          "en": "σh ≈ 2.5 × 1.8 = 4.5 m.",
+          "hinglish": "σh ≈ 2.5 × 1.8 = 4.5 m."
+        }
+      ],
+      "result": {
+        "en": "The illustrative horizontal-error proxy is 4.5 m.",
+        "hinglish": "Illustrative horizontal-error proxy 4.5 m hai."
+      },
+      "interpretation": {
+        "en": "It is not a receiver accuracy guarantee and excludes integrity and local effects.",
+        "hinglish": "Yeh receiver accuracy guarantee nahi; integrity aur local effects excluded hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D07-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a navigation mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Navigation mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Positioning Stories and Underwater Limits: simplified navigation visual",
+        "hinglish": "Positioning stories aur underwater limits: simplified navigation visual"
+      },
+      "altText": {
+        "en": "Annotated educational navigation visual for Positioning Stories and Underwater Limits; frames, geometry and uncertainty are simplified.",
+        "hinglish": "Positioning stories aur underwater limits ke liye annotated educational navigation visual; frames, geometry aur uncertainty simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D07-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D07-L1-M03-AN01",
+      "type": "gnss-constellation",
+      "title": {
+        "en": "Positioning Stories and Underwater Limits visual model",
+        "hinglish": "Positioning stories aur underwater limits visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG showing a simplified navigation relationship. It is separate from a real vehicle estimator or operational display.",
+        "hinglish": "Original procedural SVG simplified navigation relationship dikhata hai. Yeh real vehicle estimator ya operational display se alag hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Sensors, frames, time tags and assumptions enter the model.",
+            "hinglish": "Sensors, frames, time tags aur assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform"
+          },
+          "detail": {
+            "en": "The simplified model maps measurements into a common state description.",
+            "hinglish": "Simplified model measurements ko common state description mein map karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Evidence boundary",
+            "hinglish": "Evidence boundary"
+          },
+          "detail": {
+            "en": "The output carries uncertainty and cannot certify navigation or safety.",
+            "hinglish": "Output uncertainty carry karta hai aur navigation ya safety certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use frame controls and written text; automatic motion is optional.",
+        "hinglish": "Frame controls aur written text use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and model boundary remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG, frame text, equations aur model boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not an operational navigation display or certified estimator.",
+          "hinglish": "Educational model hai, operational navigation display ya certified estimator nahi."
+        },
+        {
+          "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+          "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+        },
+        {
+          "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+          "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Surface GNSS handoff for AUVs",
+      "hinglish": "AUVs ke liye surface GNSS handoff"
+    },
+    {
+      "en": "USBL-aided ROV operations literacy",
+      "hinglish": "USBL-aided ROV operations literacy"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "GNSS antenna, receiver and acoustic reference system",
+      "hinglish": "GNSS antenna, receiver aur acoustic reference system"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "GPS accuracy on a specification page is the same as the accuracy of every receiver.",
+        "hinglish": "GPS specification page ki accuracy har receiver ki accuracy ke equal hoti hai."
+      },
+      "correction": {
+        "en": "Signal-in-space performance and user accuracy differ; geometry, atmosphere, multipath, blockage, receiver and integrity matter.",
+        "hinglish": "Signal-in-space performance aur user accuracy alag hain; geometry, atmosphere, multipath, blockage, receiver aur integrity matter karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Dead reckoning is a complete navigation system because it always produces a track.",
+        "hinglish": "Dead reckoning complete navigation system hai kyunki yeh hamesha track produce karta hai."
+      },
+      "correction": {
+        "en": "It produces an estimate, but bias and drift grow without aiding or external checks.",
+        "hinglish": "Yeh estimate produce karta hai, par aiding ya external checks ke bina bias aur drift grow karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A Kalman filter automatically makes bad sensors truthful.",
+        "hinglish": "Kalman filter automatically bad sensors ko truthful bana deta hai."
+      },
+      "correction": {
+        "en": "A filter combines a model and measurements; wrong noise, frame, timing or fault assumptions can create confident error.",
+        "hinglish": "Filter model aur measurements combine karta hai; wrong noise, frame, timing ya fault assumptions confident error create kar sakti hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Position, velocity, attitude and time are state variables whose frame, epoch and units must be declared.",
+      "hinglish": "Position, velocity, attitude aur time state variables hain; frame, epoch aur units declare karne honge."
+    },
+    {
+      "en": "The laboratories use small, deterministic equations and independent-error proxies; real navigation uses calibrated sensors, dynamics, datum transformations and quality controls.",
+      "hinglish": "Laboratories small deterministic equations aur independent-error proxies use karte hain; real navigation calibrated sensors, dynamics, datum transformations aur quality controls use karta hai."
+    },
+    {
+      "en": "A simulated fix, track or covariance is evidence about a model, not permission to operate a vessel, submersible or autonomous vehicle.",
+      "hinglish": "Simulated fix, track ya covariance model ke baare mein evidence hai, vessel, submersible ya autonomous vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No laboratory implements a certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function or navigation-grade integrity monitor.",
+      "hinglish": "Koi laboratory certified GNSS receiver, inertial mechanization, acoustic modem, SLAM system, collision-avoidance function ya navigation-grade integrity monitor implement nahi karti."
+    },
+    {
+      "en": "Real solutions require sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling and independent validation.",
+      "hinglish": "Real solutions ko sensor calibration, lever arms, latency, time synchronization, coordinate datums, environmental models, fault handling aur independent validation chahiye."
+    },
+    {
+      "en": "Underwater radio GNSS is unavailable at depth; a surface fix, acoustic aid or other aiding source has coverage, geometry and outage limits.",
+      "hinglish": "Depth par underwater radio GNSS available nahi hota; surface fix, acoustic aid ya other aiding source ki coverage, geometry aur outage limits hoti hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Navigation Systems Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reference frames, sensors, time bases, estimators and integrity monitors for vehicles and survey systems.",
+        "hinglish": "Vehicles aur survey systems ke liye reference frames, sensors, time bases, estimators aur integrity monitors design karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses GNSS, motion, acoustic aids and uncertainty metadata to assign measurements to positions.",
+        "hinglish": "Measurements ko positions assign karne ke liye GNSS, motion, acoustic aids aur uncertainty metadata use karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects DVL, INS, acoustic positioning and mission-state estimation to AUV and ROV autonomy.",
+        "hinglish": "DVL, INS, acoustic positioning aur mission-state estimation ko AUV/ROV autonomy se connect karta hai."
+      }
+    },
+    {
+      "role": "Estimation and Controls Researcher",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Studies stochastic models, Kalman filtering, SLAM, observability and integrity under real sensor constraints.",
+        "hinglish": "Real sensor constraints mein stochastic models, Kalman filtering, SLAM, observability aur integrity study karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D07-L1-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Positioning Stories and Underwater Limits relationship to calculate the requested quantity.",
+        "hinglish": "Worked Positioning stories aur underwater limits relationship use karke requested quantity calculate karo."
+      },
+      "answer": 4.5,
+      "unit": "m",
+      "tolerance": 0.09,
+      "explanation": {
+        "en": "The bounded worked result is approximately 4.5 m; preserve frames, units and assumptions.",
+        "hinglish": "Bounded worked result approximately 4.5 m hai; frames, units aur assumptions preserve karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L1-M03-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What would you verify before using Positioning Stories and Underwater Limits in a real navigation workflow?",
+        "hinglish": "Real navigation workflow mein Positioning stories aur underwater limits use karne se pehle kya verify karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the frame, epoch, calibration, time synchronization, sensor health, uncertainty, source and operational authority needed.",
+        "hinglish": "Frame, epoch, calibration, time synchronization, sensor health, uncertainty, source aur operational authority name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Positioning Stories and Underwater Limits is a bounded navigation model, not operational guidance.",
+      "State frames, time, units, uncertainty, calibration and source age.",
+      "A simulated estimate is not a certified position, route or safety decision."
+    ],
+    "hinglish": [
+      "Positioning stories aur underwater limits bounded navigation model hai, operational guidance nahi.",
+      "Frames, time, units, uncertainty, calibration aur source age state karo.",
+      "Simulated estimate certified position, route ya safety decision nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D07-L1-M03-F01",
+      "front": {
+        "en": "What must a navigation number declare?",
+        "hinglish": "Navigation number ko kya declare karna chahiye?"
+      },
+      "back": {
+        "en": "Frame, epoch, units, source, uncertainty and validity boundary.",
+        "hinglish": "Frame, epoch, units, source, uncertainty aur validity boundary."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L1-M03-F02",
+      "front": {
+        "en": "Why can an estimate be wrong while still looking smooth?",
+        "hinglish": "Estimate smooth hote hue wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "Bias, frame, timing, model, geometry or unrecognised faults can produce confident-looking error.",
+        "hinglish": "Bias, frame, timing, model, geometry ya unrecognised faults confident-looking error produce kar sakte hain."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    },
+    {
+      "id": "D07-L1-M03-F03",
+      "front": {
+        "en": "What is the D07 boundary?",
+        "hinglish": "D07 boundary kya hai?"
+      },
+      "back": {
+        "en": "Simulators are scientific study aids, not piloting, collision avoidance, survey authorization, vehicle certification or human-safety systems.",
+        "hinglish": "Simulators scientific study aids hain, piloting, collision avoidance, survey authorization, vehicle certification ya human-safety systems nahi."
+      },
+      "sourceRequirement": "D07 source records provide navigation terminology and method context; scientific, numerical, translation, accessibility and operational-boundary review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-GPS-GOV-ACCURACY-2026",
+      "authority": "GPS.gov / U.S. Government",
+      "title": "GPS Accuracy",
+      "urlOrDoi": "https://www.gps.gov/gps-accuracy",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D07-C-GNSS-ERROR",
+        "D07-C-AUGMENTATION",
+        "D07-C-INTEGRITY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Explains signal-in-space versus user accuracy and sources such as geometry, atmosphere, blockage, multipath and receiver design; not a performance guarantee for a particular receiver.",
+        "hinglish": "Signal-in-space aur user accuracy ka difference aur geometry, atmosphere, blockage, multipath aur receiver design jaise sources explain karta hai; kisi particular receiver ki performance guarantee nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-UNDERWATER-NAV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Positioning for Science",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/expedition-feature/19microbial-stowaways-logs-july1-2/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D07-C-UNDERWATER-GPS",
+        "D07-C-USBL"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Submerged positioning and acoustic-aid context; not a universal navigation performance specification.",
+        "hinglish": "Submerged positioning aur acoustic-aid context; universal navigation performance specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-NAV-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "AUV Sentry navigation context",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D07-C-UNDERWATER-GPS",
+        "D07-C-AIDING"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Existing PELAGOS source candidate retained for the preserved D07 M01 lesson; vehicle-specific context.",
+        "hinglish": "Preserved D07 M01 ke liye existing PELAGOS source candidate; vehicle-specific context."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D07 authored batch: 3 bilingual explanatory sections. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D07-L2-M04-C01-L01"
+  ]
+}
