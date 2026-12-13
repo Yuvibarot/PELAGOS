@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 10 verification framework active; 143 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.17.0
+**Status:** Phase 11 verification framework active; 154 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.18.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -359,6 +359,39 @@ These official observing, education, data-service and best-practice pages were o
 | `REF-IOC-INSTRUMENT-GUIDE-1975` | IOC / Ocean Best Practices System | [Guide to oceanographic and marine meteorological instruments and observing practices](https://legacy.repository.oceanbestpractices.org/bitstream/handle/11329/176/m004_english%5B1%5D.pdf?isAllowed=y&sequence=1) | Measurement accuracy, systematic/random error and observing-practice concepts | Checked; human review queued |
 
 The D10 records use these source IDs with explicit scope-and-limitations text. Human review must verify direct-versus-derived measurement wording, CTD/ADCP/Argo/buoy/tide-gauge claims, response and calibration equations, units, biofouling and maintenance language, source passages, synthetic CSV labels, Hinglish parity, static visual alternatives, accessibility and the explicit non-operational boundary before any record can advance beyond `needs-verification`.
+
+## Phase 11 D11 checked source records
+
+These official pages were opened and checked on **2026-12-13** while authoring Research Vessels & Maritime Operations. “Checked” means the source was reachable and relevant to the bounded claim; it does not mean PELAGOS content, vessel status, regulatory compliance, certification, operational readiness, numerical examples or translation is approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-IMO-SOLAS-2026` | IMO | [SOLAS official overview](https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-%28solas%29%2C-1974.aspx) | Convention objective, minimum standards and flag-State context | Checked; awareness only |
+| `REF-IMO-STCW-2026` | IMO | [STCW official overview](https://www.imo.org/en/ourwork/humanelement/pages/stcw-convention.aspx) | Training, certification and watchkeeping awareness | Checked; no national qualification claim |
+| `REF-IMO-MARPOL-2026` | IMO | [MARPOL official overview](https://www.imo.org/en/about/conventions/pages/international-convention-for-the-prevention-of-pollution-from-ships-%28marpol%29.aspx) | Pollution-prevention and Annex context | Checked; no compliance determination |
+| `REF-OCEANX-OCEANXPLORER-2026` | OceanX | [OceanXplorer official profile](https://oceanxplorer.oceanx.org/) | Research/media platform, labs, vehicles and mapping context | Checked; operator scope |
+| `REF-SCHMIDT-FALKOR-TOO-2026` | Schmidt Ocean Institute | [R/V Falkor (too) specifications](https://schmidtocean.org/falkortoo_specifications/) | Research labs, systems and mission-platform context | Checked; specification page, not operating guidance |
+| `REF-SCHMIDT-FALKOR-LAUNCH-2026` | Schmidt Ocean Institute | [Launch and recovery systems](https://schmidtocean.org/launch-recovery-systems/) | Working decks, winches, frames and hangar context | Checked; no authorization or procedure |
+| `REF-WHOI-ATLANTIS-2026` | WHOI | [R/V Atlantis](https://www.whoi.edu/what-we-do/explore/ships/ships-atlantis/) | Labs, navigation, cranes, winches, Alvin support and crew context | Checked; operator scope |
+| `REF-NIOT-SAGAR-NIDHI-2026` | NIOT / MoES | [Research-vessel management documentation](https://www.moes.gov.in/static/uploads/2025/10/578150f2270324858dc9abde497f780d.pdf) | Sagar Nidhi and Indian research-vessel fleet context | Checked; procurement scope |
+| `REF-NIOT-SAGAR-NIDHI-EQUIPMENT-2026` | NIOT | [ORV Sagar Nidhi equipment documentation](https://www.niot.res.in/media/Tender/20231116172846NIT7816.pdf) | Scientific equipment, DP and data-system examples | Checked; procurement scope |
+| `REF-NOAA-OKEANOS-2026` | NOAA Ocean Exploration | [NOAA Ship Okeanos Explorer](https://oceanexplorer.noaa.gov/okeanos/about/) | Mapping, ROV, telepresence and expedition organisation | Checked; status changes over time |
+| `REF-NOAA-MARINE-WEATHER-2026` | NOAA National Weather Service | [Marine weather services](https://www.weather.gov/marine) | Forecast, warning and observed-condition context for expedition planning | Checked; regional/current products, not a forecast guarantee |
+| `REF-MOES-RESEARCH-FLEET-2026` | MoES | [Indian ocean research vessels](https://www.moes.gov.in/static/uploads/2025/07/430edfde6f76a48c4ea3e30d901df9d4.pdf) | Indian fleet and mission context | Checked; report date and current status require recheck |
+
+### D11 authored evidence records
+
+| ID | Surface | Model/data basis | Key boundary |
+|---|---|---|---|
+| `VIS-D11-M01/M02/M03` | Vessel families, anatomy and expedition rhythm | Original SVG/state models built from shipboard concepts and source-scoped cases | Not a general arrangement, bridge display or watchkeeping lesson |
+| `VIS-D11-M04/M05/M08` | Systems, radar/AIS awareness and motion/DP concepts | Original SVG relationship diagrams | Not navigation-grade, collision-avoidance or DP capability evidence |
+| `VIS-D11-M06/M07/M10` | Deck operations, readiness and expedition organisation | Original SVG evidence-chain diagrams | Not lifting, launch/recovery, safety or regulatory procedure |
+| `VIS-D11-M11` | Case-study and career comparison | OceanXplorer, Falkor (too), Atlantis, Sagar Nidhi and Okeanos source contexts | Source-scoped comparison, not a live fleet database |
+| `LAB-D11-VESSEL-ENCYCLOPEDIA` | Vessel/role search | Local source-scoped catalogue | No universal specifications or job requirements |
+| `LAB-D11-VESSEL-CROSS-SECTION` | Lightweight vessel tour | Selectable bridge, labs, deck, control room and hangar SVG | Not a general arrangement drawing or onboard induction |
+| `LAB-D11-BRIDGE-NAVIGATION` | Bridge awareness and transit arithmetic | `t=d/v`, nautical-mile/knot units and conceptual radar/AIS plot | Not navigation guidance, collision avoidance or bridge training |
+| `LAB-D11-DECK-EQUIPMENT` | Deck evidence chain | `L=v\\,t` toy payout and plan–brief–control–log states | Not a load limit, sea-state limit, permission or operating procedure |
+| `DATA-D11-SYNTHETIC-VOYAGE-WATCH` | Synthetic voyage-watch CSV | Author-created rows with transit, weather, science mode and handoff labels | Not a vessel track, forecast, watch log or safety record |
 
 ## Phase 01 source decisions
 

@@ -1,0 +1,667 @@
+{
+  "contentType": "lesson",
+  "id": "D11-L4-M10-C01-L01",
+  "title": {
+    "en": "Expedition Science Operations",
+    "hinglish": "Expedition science operations"
+  },
+  "departmentId": "D11",
+  "levelId": "D11-L4",
+  "moduleId": "D11-L4-M10",
+  "chapterId": "D11-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 56,
+  "prerequisites": [
+    {
+      "id": "D11-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier lesson provides the maritime, ocean, physics, data or systems context needed here.",
+        "hinglish": "Yeh earlier lesson yahan needed maritime, ocean, physics, data ya systems context provide karta hai."
+      }
+    },
+    {
+      "id": "D11-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This earlier lesson provides the maritime, ocean, physics, data or systems context needed here.",
+        "hinglish": "Yeh earlier lesson yahan needed maritime, ocean, physics, data ya systems context provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Expedition Science Operations in the context of research-vessel operations, scientific work and maritime responsibility.",
+      "hinglish": "Expedition science operations ko research-vessel operations, scientific work aur maritime responsibility ke context mein explain karo."
+    },
+    {
+      "en": "Use the worked example with explicit units and identify which operational variables are absent.",
+      "hinglish": "Worked example ko explicit units ke saath use karo aur identify karo kaunse operational variables absent hain."
+    },
+    {
+      "en": "Distinguish a source-scoped fact, simplified educational model, awareness-level regulation topic and operational instruction.",
+      "hinglish": "Source-scoped fact, simplified educational model, awareness-level regulation topic aur operational instruction ko distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A chief scientist, bridge team, marine technicians, deck crew, engineers, data managers, cooks, stewards and shore partners form one operating system. Science plans must remain feasible when conditions change. This lesson builds a source-aware picture of the vessel as a working scientific platform.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the expedition question",
+          "paragraphs": [
+            "A chief scientist, bridge team, marine technicians, deck crew, engineers, data managers, cooks, stewards and shore partners form one operating system. Science plans must remain feasible when conditions change. A vessel is therefore a socio-technical system: the same science request can be feasible on one ship and infeasible on another because the platform, people, equipment, weather and permissions differ."
+          ]
+        },
+        {
+          "id": "terms",
+          "heading": "Name the shipboard interfaces",
+          "paragraphs": [
+            "Use maritime language precisely. Port and starboard are orientation terms; bridge, deck, laboratory, control room, hangar, machinery space and accommodation describe different work contexts. Nautical miles and knots keep marine distance and speed arithmetic internally consistent, but arithmetic is not a passage plan."
+          ]
+        },
+        {
+          "id": "evidence",
+          "heading": "Follow the evidence and handoffs",
+          "paragraphs": [
+            "A scientific operation succeeds when the bridge, deck, science, engineering and shore teams share the same time, location, equipment state, weather boundary, task priority and data handoff. Case studies are useful because they reveal a platform’s mission and organisation, not because one ship is a template for every vessel."
+          ],
+          "bullets": [
+            "Identify the owner of each decision: bridge, deck, science, engineering, data or shore support.",
+            "Record whether a statement is source-scoped, simplified, synthetic or awaiting review."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "State where the simplified model stops",
+          "paragraphs": [
+            "This lesson separates awareness from qualification. Official convention pages, flag-State requirements, company safety-management systems, vessel manuals, onboard inductions and competent supervision remain the governing sources for real work. The PELAGOS visual and calculation are a learning aid, not an operational control."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Chief scientist, bridge team, marine technicians, deck crew, engineers, data managers, cooks, stewards aur shore partners ek operating system form karte hain. Conditions change hone par science plans feasible rehne chahiye. Yeh lesson vessel ko working scientific platform ke roop mein source-aware picture ke saath build karta hai.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the expedition question",
+          "paragraphs": [
+            "Chief scientist, bridge team, marine technicians, deck crew, engineers, data managers, cooks, stewards aur shore partners ek operating system form karte hain. Conditions change hone par science plans feasible rehne chahiye. Isliye vessel socio-technical system hai: same science request ek ship par feasible aur doosre par infeasible ho sakta hai kyunki platform, people, equipment, weather aur permissions differ karte hain."
+          ]
+        },
+        {
+          "id": "terms",
+          "heading": "Name the shipboard interfaces",
+          "paragraphs": [
+            "Maritime language precisely use karo. Port aur starboard orientation terms hain; bridge, deck, laboratory, control room, hangar, machinery space aur accommodation different work contexts describe karte hain. Nautical miles aur knots marine distance aur speed arithmetic ko internally consistent rakhte hain, par arithmetic passage plan nahi hai."
+          ]
+        },
+        {
+          "id": "evidence",
+          "heading": "Follow the evidence and handoffs",
+          "paragraphs": [
+            "Scientific operation tab succeed hota hai jab bridge, deck, science, engineering aur shore teams same time, location, equipment state, weather boundary, task priority aur data handoff share karein. Case studies useful hain kyunki woh platform ka mission aur organisation reveal karte hain, na ki ek ship ko har vessel ka template banate hain."
+          ],
+          "bullets": [
+            "Har decision ka owner identify karo: bridge, deck, science, engineering, data ya shore support.",
+            "Record karo statement source-scoped, simplified, synthetic ya awaiting review hai."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "State where the simplified model stops",
+          "paragraphs": [
+            "Yeh lesson awareness ko qualification se separate karta hai. Official convention pages, flag-State requirements, company safety-management systems, vessel manuals, onboard inductions aur competent supervision real work ke governing sources rehte hain. PELAGOS visual aur calculation learning aid hai, operational control nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Port",
+      "definition": {
+        "en": "The left side of a vessel when facing forward.",
+        "hinglish": "Forward face karte waqt vessel ka left side."
+      }
+    },
+    {
+      "term": "Starboard",
+      "definition": {
+        "en": "The right side of a vessel when facing forward.",
+        "hinglish": "Forward face karte waqt vessel ka right side."
+      }
+    },
+    {
+      "term": "Nautical mile",
+      "definition": {
+        "en": "A marine distance unit equal to 1852 metres by international definition.",
+        "hinglish": "International definition ke hisaab se 1852 metres ke equal marine distance unit."
+      }
+    },
+    {
+      "term": "Knot",
+      "definition": {
+        "en": "A speed of one nautical mile per hour.",
+        "hinglish": "Ek nautical mile per hour ki speed."
+      }
+    },
+    {
+      "term": "Watchkeeping",
+      "definition": {
+        "en": "Maintaining a defined operational watch with qualified people, information and handover continuity.",
+        "hinglish": "Qualified people, information aur handover continuity ke saath defined operational watch maintain karna."
+      }
+    },
+    {
+      "term": "Dynamic positioning",
+      "definition": {
+        "en": "A control approach that uses references, sensors, controllers and thrusters to control vessel position or heading.",
+        "hinglish": "References, sensors, controllers aur thrusters se vessel position ya heading control karne ka approach."
+      }
+    },
+    {
+      "term": "Telepresence",
+      "definition": {
+        "en": "A communications model that lets shore participants see, receive or contribute to an expedition remotely.",
+        "hinglish": "Communications model jisme shore participants expedition ko remotely see, receive ya contribute kar sakte hain."
+      }
+    },
+    {
+      "term": "Weather window",
+      "definition": {
+        "en": "A planning interval in which observed and forecast conditions are assessed against a mission’s constraints.",
+        "hinglish": "Planning interval jisme observed aur forecast conditions ko mission constraints ke against assess kiya jata hai."
+      }
+    },
+    {
+      "term": "Chief scientist",
+      "definition": {
+        "en": "The science-side role that coordinates research objectives, priorities and evidence closure within the expedition structure.",
+        "hinglish": "Expedition structure ke andar research objectives, priorities aur evidence closure coordinate karne wala science-side role."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D11-M10-COVERAGE",
+      "latex": "N = n_stations × n_repeats",
+      "caption": {
+        "en": "A simple station-by-repeat count for a sampling plan.",
+        "hinglish": "Sampling plan mein station-by-repeat ka simple count."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "N",
+          "name": {
+            "en": "planned observations",
+            "hinglish": "planned observations"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "number of station-repeat observations",
+            "hinglish": "station-repeat observations ki number"
+          }
+        },
+        {
+          "symbol": "n_stations",
+          "name": {
+            "en": "stations",
+            "hinglish": "stations"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "planned locations",
+            "hinglish": "planned locations"
+          }
+        },
+        {
+          "symbol": "n_repeats",
+          "name": {
+            "en": "repeats",
+            "hinglish": "repeats"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "repeat observations per station",
+            "hinglish": "har station par repeat observations"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D11-M10-COVERAGE",
+      "title": {
+        "en": "Stations and repeats",
+        "hinglish": "Stations aur repeats"
+      },
+      "knownValues": [
+        {
+          "en": "n_stations = 4, n_repeats = 3",
+          "hinglish": "n_stations = 4, n_repeats = 3"
+        }
+      ],
+      "steps": [
+        {
+          "en": "N = 4 × 3.",
+          "hinglish": "N = 4 × 3."
+        },
+        {
+          "en": "N = 12 planned observations.",
+          "hinglish": "N = 12 planned observations."
+        }
+      ],
+      "result": {
+        "en": "The plan contains 12 observations before losses or changes.",
+        "hinglish": "Plan mein losses ya changes se pehle 12 observations hain."
+      },
+      "interpretation": {
+        "en": "A count is not a guarantee of coverage, independence, quality or scientific validity.",
+        "hinglish": "Count coverage, independence, quality ya scientific validity ki guarantee nahi hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the inputs; this is an educational model, not a bridge or lifting specification.",
+        "hinglish": "Inputs jitni precision support karein utni hi report karo; yeh educational model hai, bridge ya lifting specification nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D11-M10",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect vessel spaces, people, data and responsibility.",
+        "hinglish": "Original visual ko vessel spaces, people, data aur responsibility connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "People, platform and science question",
+        "hinglish": "People, platform aur science question"
+      },
+      "altText": {
+        "en": "Simplified visual for Expedition Science Operations.",
+        "hinglish": "Expedition science operations ka simplified visual."
+      },
+      "staticFallback": {
+        "en": "Original simplified SVG for education. It is not a general arrangement plan, radar display, bridge simulator or operating procedure.",
+        "hinglish": "Education ke liye original simplified SVG. Yeh general arrangement plan, radar display, bridge simulator ya operating procedure nahi."
+      },
+      "sourceCredit": "PELAGOS original SVG; authoritative context is listed in the lesson references.",
+      "animationId": "ANIM-D11-M10"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D11-M10",
+      "type": "expedition-organization",
+      "title": {
+        "en": "People, platform and science question",
+        "hinglish": "People, platform aur science question"
+      },
+      "mechanism": {
+        "en": "A good expedition plan makes roles, dependencies, decision rights, data closure, weather triggers and fallback objectives explicit.",
+        "hinglish": "Achha expedition plan roles, dependencies, decision rights, data closure, weather triggers aur fallback objectives explicit banata hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D11-M10-F1",
+          "label": {
+            "en": "Platform",
+            "hinglish": "Platform"
+          },
+          "detail": {
+            "en": "Platform: trace the people, platform, evidence and boundary.",
+            "hinglish": "Platform: people, platform, evidence aur boundary trace karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D11-M10-F2",
+          "label": {
+            "en": "People",
+            "hinglish": "People"
+          },
+          "detail": {
+            "en": "People: trace the people, platform, evidence and boundary.",
+            "hinglish": "People: people, platform, evidence aur boundary trace karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D11-M10-F3",
+          "label": {
+            "en": "Evidence",
+            "hinglish": "Evidence"
+          },
+          "detail": {
+            "en": "Evidence: trace the people, platform, evidence and boundary.",
+            "hinglish": "Evidence: people, platform, evidence aur boundary trace karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D11-M10-F4",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "Boundary: trace the people, platform, evidence and boundary.",
+            "hinglish": "Boundary: people, platform, evidence aur boundary trace karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame labels and static fallback; motion is optional for understanding the operational relationship.",
+        "hinglish": "Frame labels aur static fallback use karo; operational relationship samajhne ke liye motion optional hai."
+      },
+      "staticFallback": {
+        "en": "Original simplified SVG for education. It is not a general arrangement plan, radar display, bridge simulator or operating procedure.",
+        "hinglish": "Education ke liye original simplified SVG. Yeh general arrangement plan, radar display, bridge simulator ya operating procedure nahi."
+      },
+      "limitations": [
+        {
+          "en": "Real vessels differ by flag, class, refit, mission, weather window, company procedures and local law. An educational model cannot establish operational readiness.",
+          "hinglish": "Real vessels flag, class, refit, mission, weather window, company procedure aur local law ke hisaab se differ karte hain. Educational model operational readiness establish nahi kar sakta."
+        },
+        {
+          "en": "SOLAS, STCW and MARPOL are awareness topics here. Current official text, flag-State rules, port-State requirements, company SMS and competent instruction govern real work.",
+          "hinglish": "SOLAS, STCW aur MARPOL yahan awareness topics hain. Current official text, flag-State rules, port-State requirements, company SMS aur competent instruction real work govern karte hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Research-vessel operations connect ocean science, hydrography, acoustics, navigation, robotics, instrumentation, logistics and data stewardship.",
+      "hinglish": "Research-vessel operations ocean science, hydrography, acoustics, navigation, robotics, instrumentation, logistics aur data stewardship ko connect karte hain."
+    },
+    {
+      "en": "A realistic career picture includes shipboard work, shore-based planning, engineering, marine technology, data management and safety culture—not only travel.",
+      "hinglish": "Realistic career picture mein shipboard work, shore-based planning, engineering, marine technology, data management aur safety culture include hote hain—not only travel."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Typical systems can include a bridge, GNSS and radar, AIS, propulsion and power systems, dynamic positioning, winches, cranes, laboratories, scientific sensors, control rooms, satellite communications and data storage; exact fit is vessel-specific.",
+      "hinglish": "Typical systems mein bridge, GNSS aur radar, AIS, propulsion aur power systems, dynamic positioning, winches, cranes, laboratories, scientific sensors, control rooms, satellite communications aur data storage ho sakte hain; exact fit vessel-specific hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A research vessel is a cruise ship with more equipment.",
+        "hinglish": "Research vessel cruise ship jaisa hota hai bas equipment zyada hota hai."
+      },
+      "correction": {
+        "en": "A research vessel is a work platform: watchkeeping, weather windows, machinery, deck hazards, science schedules and data obligations dominate daily life.",
+        "hinglish": "Research vessel work platform hai: watchkeeping, weather windows, machinery, deck hazards, science schedules aur data obligations daily life dominate karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "AIS is a complete picture of every nearby vessel.",
+        "hinglish": "AIS har nearby vessel ka complete picture hota hai."
+      },
+      "correction": {
+        "en": "AIS is a cooperative broadcast system with coverage, configuration, latency and data-quality limits; it is read alongside radar, visual observations, navigation systems and watchkeeping.",
+        "hinglish": "AIS cooperative broadcast system hai jisme coverage, configuration, latency aur data-quality limits hote hain; ise radar, visual observations, navigation systems aur watchkeeping ke saath read karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "This department uses simplified vessel, transit, radar/AIS, motion, deck and data-flow models. They explain relationships but do not authorize navigation, watchkeeping, lifting, launch/recovery or shipboard work.",
+      "hinglish": "Yeh department simplified vessel, transit, radar/AIS, motion, deck aur data-flow models use karta hai. Yeh relationships explain karte hain par navigation, watchkeeping, lifting, launch/recovery ya shipboard work authorize nahi karte."
+    },
+    {
+      "en": "A research vessel is a coupled platform: ship operations, science objectives, people, weather, equipment, data and environmental responsibilities constrain one another.",
+      "hinglish": "Research vessel coupled platform hai: ship operations, science objectives, people, weather, equipment, data aur environmental responsibilities ek-doosre ko constrain karte hain."
+    },
+    {
+      "en": "Official vessel pages are used for source-scoped examples. No equipment capability, certification, crew requirement or performance claim is inferred beyond the cited page.",
+      "hinglish": "Official vessel pages source-scoped examples ke liye use hue hain. Cited page se beyond equipment capability, certification, crew requirement ya performance claim infer nahi kiya gaya."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Real vessels differ by flag, class, refit, mission, weather window, company procedures and local law. An educational model cannot establish operational readiness.",
+      "hinglish": "Real vessels flag, class, refit, mission, weather window, company procedure aur local law ke hisaab se differ karte hain. Educational model operational readiness establish nahi kar sakta."
+    },
+    {
+      "en": "SOLAS, STCW and MARPOL are awareness topics here. Current official text, flag-State rules, port-State requirements, company SMS and competent instruction govern real work.",
+      "hinglish": "SOLAS, STCW aur MARPOL yahan awareness topics hain. Current official text, flag-State rules, port-State requirements, company SMS aur competent instruction real work govern karte hain."
+    },
+    {
+      "en": "Charts and simulators are educational and unsuitable for real navigation, collision avoidance, lifting, launch/recovery or safety decisions.",
+      "hinglish": "Charts aur simulators educational hain aur real navigation, collision avoidance, lifting, launch/recovery ya safety decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Deck officer / bridge watchkeeper",
+      "classification": "Essential",
+      "reason": {
+        "en": "Maintains a qualified navigational watch, communicates decisions and works within the vessel’s safety-management system.",
+        "hinglish": "Qualified navigational watch maintain karta hai, decisions communicate karta hai aur vessel safety-management system ke andar kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Keeps instruments, data paths, launch systems and science equipment prepared, documented and coordinated with ship operations.",
+        "hinglish": "Instruments, data paths, launch systems aur science equipment ko ship operations ke saath prepared, documented aur coordinated rakhta hai."
+      }
+    },
+    {
+      "role": "Research scientist / chief scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Turns an observing question into a feasible plan that respects ship time, equipment, samples, data provenance and environmental limits.",
+        "hinglish": "Observing question ko feasible plan mein turn karta hai jo ship time, equipment, samples, data provenance aur environmental limits respect kare."
+      }
+    },
+    {
+      "role": "Expedition coordinator",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects permits, people, schedules, weather windows, logistics, communications and contingency planning.",
+        "hinglish": "Permits, people, schedules, weather windows, logistics, communications aur contingency planning connect karta hai."
+      }
+    },
+    {
+      "role": "Marine engineer / electro-technical officer",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Maintains propulsion, power, automation, electrical isolation and machinery systems under applicable competence and vessel procedures.",
+        "hinglish": "Applicable competence aur vessel procedures ke under propulsion, power, automation, electrical isolation aur machinery systems maintain karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D11-M10-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Expedition Science Operations.",
+        "hinglish": "Expedition science operations ka worked-example result calculate karo."
+      },
+      "answer": 12,
+      "unit": "count",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "A count is not a guarantee of coverage, independence, quality or scientific validity.",
+        "hinglish": "Count coverage, independence, quality ya scientific validity ki guarantee nahi hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, regulatory-scope and safety-boundary review before publication."
+    },
+    {
+      "id": "ASSESS-D11-M10-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one source, person, procedure, environmental condition or data boundary that must be checked before treating this lesson’s model as operational.",
+        "hinglish": "Is lesson ke model ko operational samajhne se pehle ek source, person, procedure, environmental condition ya data boundary name karo."
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "A strong answer names an appropriate authority, competent role, vessel procedure, weather or data-quality boundary.",
+        "hinglish": "Strong answer appropriate authority, competent role, vessel procedure, weather ya data-quality boundary name karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, regulatory-scope and safety-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "A research vessel is a working socio-technical platform, not a floating tourist experience.",
+      "Read ship spaces, roles, units, evidence, weather and data handoffs together.",
+      "Regulatory and safety awareness is not a qualification or permission to operate."
+    ],
+    "hinglish": [
+      "Research vessel working socio-technical platform hai, floating tourist experience nahi.",
+      "Ship spaces, roles, units, evidence, weather aur data handoffs ko saath read karo.",
+      "Regulatory aur safety awareness qualification ya operation permission nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D11-M10-1",
+      "front": {
+        "en": "Why are port and starboard useful?",
+        "hinglish": "Port aur starboard useful kyun hain?"
+      },
+      "back": {
+        "en": "They provide stable left/right orientation when facing forward and reduce ambiguity in shipboard communication.",
+        "hinglish": "Forward face karte waqt stable left/right orientation dete hain aur shipboard communication ambiguity reduce karte hain."
+      },
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, regulatory-scope and safety-boundary review before publication."
+    },
+    {
+      "id": "FC-D11-M10-2",
+      "front": {
+        "en": "What does a knot mean?",
+        "hinglish": "Knot ka meaning kya hai?"
+      },
+      "back": {
+        "en": "One nautical mile per hour; it makes a distance–time calculation dimensionally consistent.",
+        "hinglish": "One nautical mile per hour; distance–time calculation dimensionally consistent hota hai."
+      },
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, regulatory-scope and safety-boundary review before publication."
+    },
+    {
+      "id": "FC-D11-M10-3",
+      "front": {
+        "en": "Why is a research vessel not a cruise ship?",
+        "hinglish": "Research vessel cruise ship kyun nahi hai?"
+      },
+      "back": {
+        "en": "The mission is work: watchkeeping, machinery, deck operations, science schedules, weather decisions, data and safety responsibilities.",
+        "hinglish": "Mission work hai: watchkeeping, machinery, deck operations, science schedules, weather decisions, data aur safety responsibilities."
+      },
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, regulatory-scope and safety-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-OKEANOS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "NOAA Ship Okeanos Explorer official profile",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/okeanos/about/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D11-C-OKEANOS",
+        "D11-C-TELEPRESENCE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official NOAA description of mapping, ROV, telepresence and expedition organisation; mission status changes over time.",
+        "hinglish": "Mapping, ROV, telepresence aur expedition organisation ka official NOAA description; mission status time ke saath change hota hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-ATLANTIS-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "R/V Atlantis official vessel profile",
+      "urlOrDoi": "https://www.whoi.edu/what-we-do/explore/ships/ships-atlantis/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D11-C-ATLANTIS",
+        "D11-C-LABS",
+        "D11-C-SCIENCE-CREW"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official WHOI description of ownership, mission, labs, navigation, winches, cranes and Alvin support.",
+        "hinglish": "Ownership, mission, labs, navigation, winches, cranes aur Alvin support ka official WHOI description."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OCEANX-OCEANXPLORER-2026",
+      "authority": "OceanX",
+      "title": "OceanXplorer official vessel profile",
+      "urlOrDoi": "https://oceanxplorer.oceanx.org/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D11-C-OCEANXPLORER",
+        "D11-C-RESEARCH-VESSEL"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official operator description of OceanXplorer capabilities and spaces; displayed specifications are time- and source-scoped.",
+        "hinglish": "OceanXplorer capabilities aur spaces ka official operator description; specifications time- aur source-scoped hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NIOT-SAGAR-NIDHI-2026",
+      "authority": "National Institute of Ocean Technology / Ministry of Earth Sciences",
+      "title": "Research vessel management and Sagar Nidhi documentation",
+      "urlOrDoi": "https://www.moes.gov.in/static/uploads/2025/10/578150f2270324858dc9abde497f780d.pdf",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D11-C-SAGAR-NIDHI",
+        "D11-C-INDIAN-RESEARCH-VESSELS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official Indian government procurement documentation identifying the vessel fleet and science-operation context; tender text is not a current public vessel manual.",
+        "hinglish": "Official Indian government procurement documentation vessel fleet aur science-operation context identify karta hai; tender text current public vessel manual nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D11 authored batch: official source URLs and schema structure checked; scientific, numerical, translation, accessibility and regulatory-scope review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D03-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D07-L1-M01-C01-L01",
+    "D08-L1-M01-C01-L01",
+    "D10-L1-M01-C01-L01"
+  ]
+}

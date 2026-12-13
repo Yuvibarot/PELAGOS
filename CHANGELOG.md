@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.18.0 — Phase 11 D11 Research Vessels & Maritime Operations batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D11 lesson packages covering vessel types and anatomy, maritime terminology, bridge systems, navigation units, radar/AIS awareness, propulsion, vessel motion, dynamic positioning concepts, laboratories, deck equipment, cranes, winches, launch/recovery concepts, communications, weather, expedition organisation, crew roles, work rotations, safety culture and environmental responsibility.
+- Added awareness-level SOLAS, STCW and MARPOL coverage using checked official IMO pages, with explicit non-certification and non-operational boundaries.
+- Added source-scoped research-vessel cases for OceanXplorer, Falkor (too), R/V Atlantis, ORV Sagar Nidhi, NOAA Ship Okeanos Explorer and the Indian research-vessel fleet; no manufacturer or universal specifications are inferred.
+- Added 11 procedural maritime SVG visuals, a searchable vessel/role encyclopedia, a lightweight cross-section tour, a bounded bridge/transit arithmetic laboratory, a deck-operation evidence-chain laboratory and one clearly synthetic voyage-watch CSV.
+- Added D11 schema/registry, numerical/source, bilingual-parity, provenance and Playwright coverage; all D11 packages remain `needs-verification` pending human scientific, regulatory-scope, language, accessibility and safety-boundary review.
+
 ## 0.17.0 — Phase 10 D10 Oceanographic Instruments & Sensors batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D10 lesson packages covering instrument families, CTD and Niskin sampling, ADCP, Argo, drifting/moored buoys, tide and wave sensors, pressure/temperature/conductivity, oxygen, pH, fluorometry, turbidity, cameras, hydrophones, telemetry, data loggers, calibration, uncertainty, biofouling and observatories.

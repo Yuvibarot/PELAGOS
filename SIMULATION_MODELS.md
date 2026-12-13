@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 10 model register; D01–D10 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.17.0
+**Status:** Phase 11 model register; D01–D11 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.18.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -256,4 +256,24 @@ These surfaces use local procedural SVG, static force/pressure proxies and synth
 | `LAB-D10-BUOY-MONITORING` | Buoy monitoring | Synthetic fixed-point time series | h, °C, hPa, µmol/kg | No forecast, verified product or representative average |
 | `DATA-D10-SYNTHETIC-CTD-PROFILE` | Synthetic CTD CSV | Labelled depth/temperature/salinity/pressure rows | m, °C, PSU, dbar | Author-created teaching record; not observed data |
 | `DATA-D10-SYNTHETIC-BUOY-TIMESERIES` | Synthetic buoy CSV | Labelled time-series and gap flag | UTC, °C, µmol/kg, hPa | Author-created teaching record; not an official station product |
+
+## Phase 11 D11 research-vessel visual, dataset and laboratory records
+
+| ID | Surface/laboratory | Model basis | Primary units | Key assumptions / limitations |
+|---|---|---|---|---|
+| `VIS-D11-M01` | Vessel families | Platform, mission and evidence relationship | labels | Not a fleet register or capability guarantee |
+| `VIS-D11-M02` | Vessel anatomy | Hull → bridge → deck → labs → control → hangar | conceptual spaces | Not a general arrangement drawing or induction |
+| `VIS-D11-M03` | Expedition rhythm | Mobilise → transit → station work → handoff → demobilise | nm, kn, h, state labels | Not a passage plan or duty schedule |
+| `VIS-D11-M04` | Bridge and survey systems | Navigation, timing, motion and data interfaces | MB, MB/min, metadata | Not a navigation-grade system diagram |
+| `VIS-D11-M05` | Radar/AIS awareness | Conceptual bearing/range and shared picture | °, nm, state labels | Not collision avoidance or watchkeeping training |
+| `VIS-D11-M06` | Deck operations | Plan → brief → control → deploy/recover → log | m/s, s, m | Not load, sea-state or launch/recovery guidance |
+| `VIS-D11-M07` | Readiness and responsibility | Evidence → decision → record | state labels | Not a safety case or permit decision |
+| `VIS-D11-M08` | Vessel motion / DP | Disturbance → measurement → control response | N, kg, m/s² | Simplified force relation; not DP capability evidence |
+| `VIS-D11-M10` | Expedition organisation | People, platform and science question | state labels | Not a crew complement or staffing rule |
+| `VIS-D11-M11` | Vessel case studies | Source → capability → mission context | dates, status labels | Source-scoped, not a live fleet database |
+| `LAB-D11-VESSEL-ENCYCLOPEDIA` | Vessel/role search | Local source-scoped record catalogue | labels | No universal specifications or job requirements |
+| `LAB-D11-VESSEL-CROSS-SECTION` | Lightweight vessel tour | Selectable bridge, labs, deck, control room and hangar | conceptual spaces | Not a general arrangement drawing |
+| `LAB-D11-BRIDGE-NAVIGATION` | Bridge arithmetic | `t=d/v` with conceptual radar/AIS plot | nm, kn, h, ° | Not navigation guidance or collision avoidance |
+| `LAB-D11-DECK-EQUIPMENT` | Deck evidence chain | `L=v\\,t` toy payout and sequence states | m/s, s, m | Not lifting or operating instruction |
+| `DATA-D11-SYNTHETIC-VOYAGE-WATCH` | Synthetic watch CSV | Transit, weather, science mode and handoff labels | UTC, nm, kn | Not a vessel track, forecast, watch log or safety record |
 

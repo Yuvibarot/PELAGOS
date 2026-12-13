@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D10 Oceanographic Instruments & Sensors Phase 10 authoring batch implemented; D01–D10/D16/D17/D18 review gates open before the next department
+**Status:** D11 Research Vessels & Maritime Operations Phase 11 authoring batch implemented; D01–D11/D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -121,6 +121,12 @@
 - [x] Validate D10 record structure, stable IDs, prerequisites, equations, numerical answers, source candidates, bilingual parity, synthetic-data labels and non-operational boundaries.
 - [ ] Human-review D10 instrument principles, CTD/ADCP/Argo/buoy claims, calibration and uncertainty equations, source passages, biofouling wording, numerical answers, bilingual naturalness, accessibility and field-operation boundaries before publication.
 
+- [x] Author the D11 batch: one substantive bilingual package for each of its 11 modules, covering vessel types/anatomy, terminology, bridge systems, radar/AIS, propulsion, motion, dynamic positioning, laboratories, deck equipment, communications, weather, expedition organisation, crew roles, rotations, safety, environmental responsibility, regulations and case studies.
+- [x] Add 11 procedural D11 maritime SVG visuals, a searchable vessel/role encyclopedia, a lightweight cross-section tour, bridge/transit arithmetic and deck-operation evidence laboratories.
+- [x] Add checked IMO SOLAS/STCW/MARPOL, OceanX, Schmidt Ocean Institute, WHOI, NIOT/MoES and NOAA source candidates plus one clearly synthetic voyage-watch CSV.
+- [x] Validate D11 record structure, stable IDs, prerequisite references, equations, numerical answers, source candidates, bilingual parity, synthetic-data labels and operational-safety boundaries.
+- [ ] Human-review D11 vessel capabilities and statuses, radar/AIS and DP wording, deck/lifting boundaries, SOLAS/STCW/MARPOL scope, numerical answers, source passages, bilingual naturalness, accessibility and non-operational boundaries before publication.
+
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
 - [x] Add eight interactive laboratories: vector addition, coordinate transformation, trigonometry, differentiation, integration, probability distributions, regression and measurement uncertainty.
@@ -136,7 +142,7 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D10–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Author D12–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 

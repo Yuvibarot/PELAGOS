@@ -328,6 +328,36 @@ test('D17 fluid, wave, drag, refraction and rotation experiments render', async 
   }
 });
 
+test('D11 research vessels exposes source-scoped vessel cases and bounded maritime laboratories', async ({ page }) => {
+  const routesAndHeadings = [
+    ['/lessons/D11-L1-M01-C01-L01', /A Research Vessel as a Floating Laboratory/i],
+    ['/lessons/D11-L1-M02-C01-L01', /Deck, Bridge and Lab Roles/i],
+    ['/lessons/D11-L1-M03-C01-L01', /Expedition Rhythm/i],
+    ['/lessons/D11-L2-M06-C01-L01', /Logistics and Environmental Constraints/i],
+    ['/lessons/D11-L3-M08-C01-L01', /Dynamic Positioning Concepts/i],
+    ['/lessons/D11-L4-M10-C01-L01', /Expedition Science Operations/i],
+    ['/lessons/D11-L4-M11-C01-L01', /Vessel-Based Research Planning/i],
+  ] as const;
+  for (const [route, heading] of routesAndHeadings) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator('.maritime-animation-svg')).toBeVisible();
+  }
+  await page.goto('/lessons/D11-L1-M01-C01-L01');
+  await expect(page.getByRole('heading', { name: /Research vessel encyclopedia/i })).toBeVisible();
+  await expect(page.getByRole('textbox', { name: /Search research vessels and maritime roles/i })).toBeVisible();
+  await expect(page.getByText(/OceanXplorer/i).first()).toBeVisible();
+  await page.goto('/lessons/D11-L1-M02-C01-L01');
+  await expect(page.getByRole('heading', { name: /Research vessel lightweight tour/i })).toBeVisible();
+  await expect(page.locator('.maritime-tour-svg')).toBeVisible();
+  await page.goto('/lessons/D11-L1-M03-C01-L01');
+  await expect(page.getByRole('heading', { name: /Bridge awareness and transit arithmetic/i })).toBeVisible();
+  await expect(page.getByText(/nautical miles at/i)).toBeVisible();
+  await page.goto('/lessons/D11-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Deck operation evidence chain/i })).toBeVisible();
+  await expect(page.getByText(/not an operating instruction/i)).toBeVisible();
+});
+
 test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
   await page.goto('/lessons/D18-L1-M01-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();

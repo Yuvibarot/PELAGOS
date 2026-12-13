@@ -1,6 +1,6 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 10 D10 batch
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11 batch
 **Last updated:** 2026-12-13
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
@@ -119,4 +119,14 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-110 | D10 synthetic datasets and practical exercises | Synthetic CTD/buoy rows could be mistaken for NOAA or OOI observations | Check local CSV labels, source-context wording, dataset cards and quality-gap annotation | Open |
 | RQ-111 | D10 equipment encyclopedia and laboratories | Search cards and toy labs need accessibility, keyboard, reduced-motion and mobile review | Test filtering, labels, static fallbacks, units, focus order and non-operational boundary | Open |
 | RQ-112 | D10 bilingual parity and careers | Roman-script Hinglish and role distinctions need human naturalness and scope review | Compare objectives, terms, equations, examples, source IDs and career wording before publication | Open |
+| RQ-113 | D11 ship types and maritime terminology | Port/starboard, nautical mile, knot, bridge, deck, lab and work-platform language must remain precise | Review terminology, unit definition and English/Hinglish parity against official maritime education sources | Open |
+| RQ-114 | D11 vessel anatomy and spaces | Cross-section labels simplify real general arrangements and access boundaries | Confirm the lightweight tour is clearly conceptual and not an onboard induction or vessel plan | Open |
+| RQ-115 | D11 bridge, radar and AIS | Radar/AIS awareness can be mistaken for a complete navigational picture | Verify limitations, watchkeeping context and non-navigation boundary | Open |
+| RQ-116 | D11 propulsion, motion and dynamic positioning | Force and station-keeping examples omit vessel-specific control, power and environmental limits | Recalculate examples and review DP wording against source-scoped technical documentation | Open |
+| RQ-117 | D11 cranes, winches and launch/recovery | Toy payout and deck sequence could be read as lifting or deployment guidance | Review load, sea-state, exclusion-zone, competence and procedure boundaries | Open |
+| RQ-118 | D11 labs, communications and data handoffs | Shipboard science and telepresence examples need platform-specific provenance | Check WHOI, NOAA, OceanX, Schmidt and NIOT passages and data-management claims | Open |
+| RQ-119 | D11 expedition organisation and careers | Roles, rotations and shipboard-versus-cruise comparison are organisation- and employer-specific | Review career wording, avoid universal qualification/rotation claims and confirm realistic constraints | Open |
+| RQ-120 | D11 SOLAS, STCW and MARPOL awareness | Convention summaries can be overread as compliance or certification advice | Verify official IMO scope, current editions and explicit awareness-only wording | Open |
+| RQ-121 | D11 vessel case studies | OceanXplorer, Falkor (too), Atlantis, Sagar Nidhi and Okeanos Explorer require current status and source scope | Recheck official pages, capabilities, ownership/operator wording and dated status | Open |
+| RQ-122 | D11 laboratories, dataset, visuals and bilingual parity | Encyclopedia, cross-section, bridge/deck labs, synthetic watch rows and Hinglish need human review | Test filtering, keyboard flow, reduced motion, units, CSV labels, source IDs, captions and boundaries | Open |
 

@@ -11,8 +11,8 @@ import d09Portfolio from '../../content/projects/D09-MANNED-SUBMERSIBLE-EXPLORAT
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(143);
-    expect(lessonRegistry.size).toBe(143);
+    expect(contentIntegrity.recordCount).toBe(154);
+    expect(lessonRegistry.size).toBe(154);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -112,6 +112,12 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D10-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('instrument-sensor-calibration');
     expect(lessonRegistry.get('D10-L3-M09-C01-L01')?.animations[0].type).toBe('instrument-observatory');
     expect(lessonRegistry.get('D10-L4-M11-C01-L01')?.datasets).toHaveLength(2);
+    expect(lessonRegistry.get('D11-L1-M01-C01-L01')?.laboratories?.[0].kind).toBe('vessel-encyclopedia');
+    expect(lessonRegistry.get('D11-L1-M02-C01-L01')?.laboratories?.[0].kind).toBe('vessel-cross-section');
+    expect(lessonRegistry.get('D11-L1-M03-C01-L01')?.laboratories?.[0].kind).toBe('bridge-navigation');
+    expect(lessonRegistry.get('D11-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('deck-equipment');
+    expect(lessonRegistry.get('D11-L3-M08-C01-L01')?.animations[0].type).toBe('vessel-motion');
+    expect(lessonRegistry.get('D11-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
   });
 
   it('rejects malformed content instead of allowing a silent render failure', () => {
@@ -119,6 +125,30 @@ describe('PELAGOS lesson registry', () => {
     const errors = validateContentRecord(malformed, 'fixture.json');
     expect(errors.length).toBeGreaterThan(0);
     expect(errors[0].file).toBe('fixture.json');
+  });
+
+  it('checks D11 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D11-L1-M01-C01-L01', 6, 'nm'],
+      ['D11-L1-M02-C01-L01', 300, 'm²'],
+      ['D11-L1-M03-C01-L01', 10, 'h'],
+      ['D11-L2-M04-C01-L01', 120, 'MB'],
+      ['D11-L2-M05-C01-L01', 2, 'events/h'],
+      ['D11-L2-M06-C01-L01', 180, 'm'],
+      ['D11-L3-M07-C01-L01', 1, 'arbitrary risk unit'],
+      ['D11-L3-M08-C01-L01', 2000, 'N'],
+      ['D11-L3-M09-C01-L01', 320, 'bit/s'],
+      ['D11-L4-M10-C01-L01', 12, 'count'],
+      ['D11-L4-M11-C01-L01', 120, 'nm'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
   });
 
   it('validates the D03 educational capstone as a separate content record', () => {

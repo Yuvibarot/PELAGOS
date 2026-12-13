@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 143 lessons are `needs-verification`, none published
-**Version:** 0.17.0
+**Status:** Authoring contract backed by `content/schema.json`; 154 lessons are `needs-verification`, none published
+**Version:** 0.18.0
 
 ## Lesson completeness contract
 
@@ -30,6 +30,8 @@ Advanced lessons additionally require deeper mathematics, technical limitations,
 Marine-robotics lessons must distinguish ROV/AUV/USV/glider/hybrid examples from universal specifications, declare link, power, payload, localization and supervision assumptions, and state that browser simulators are educational models rather than professional operator training, maintenance authorization, vehicle certification or safety-critical control.
 
 Submersible lessons must distinguish submarines, submersibles, HOVs, ROVs, AUVs and support-vessel systems; label historical, operational and in-development vehicles with a dated source; keep pressure, buoyancy, trim, life-support and certification explanations conceptual; and state that browser visuals and laboratories are not pressure-hull design, pilot qualification, emergency guidance, life-support modification or operational authorization.
+
+Research-vessel lessons must distinguish shipboard roles, vessel capabilities and source-scoped case studies from universal specifications; define port/starboard, nautical miles and knots; explain bridge, deck, laboratory, control-room, propulsion, motion, DP, communications, weather and data handoff concepts; keep SOLAS/STCW/MARPOL at awareness level; and state that browser visuals, bridge arithmetic, deck sequences and vessel comparisons are not navigation guidance, watchkeeping qualification, lifting/launch authorization, DP capability evidence or regulatory compliance advice.
 
 ## Canonical content record
 

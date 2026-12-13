@@ -1,0 +1,6 @@
+time_utc,leg_nm,speed_knots,weather_state,science_mode,handoff
+2026-01-01T00:00Z,0,0,port,mobilise,bridge-to-science
+2026-01-01T06:00Z,72,12,transit,mapping-ready,watch-change
+2026-01-01T12:00Z,60,10,moderate,mapping,data-check
+2026-01-01T18:00Z,0,0,working-station,ROV-ready,deck-to-control
+2026-01-02T00:00Z,48,8,building,standby,science-to-bridge
