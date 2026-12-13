@@ -1,7 +1,7 @@
 # PELAGOS — Project Bible
 
-**Status:** Phase 05 D04 GIS & Geospatial Engineering batch implemented; human scientific review remains required
-**Version:** 0.11.0
+**Status:** Phase 05 D05 Satellite Remote Sensing batch implemented; human scientific review remains required
+**Version:** 0.12.0
 **Date:** 2026-12-13
 **Tagline:** From the Abyss to the Cosmos.
 
@@ -40,7 +40,7 @@ Levels:
 
 Cross-department prerequisites are represented as a directed graph. The graph must be checked for cycles and broken references during content validation.
 
-The complete machine-readable inventory is `curriculum/manifest.json`; most lesson records remain blueprint contracts. Eighty substantive bilingual lesson packages are now learner-facing with `needs-verification` status: five reference packages plus D01, D02, D03, D04, D16, D17 and D18 batches. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
+The complete machine-readable inventory is `curriculum/manifest.json`; most lesson records remain blueprint contracts. Ninety-one substantive bilingual lesson packages are now learner-facing with `needs-verification` status: five reference packages plus D01, D02, D03, D04, D05, D16, D17 and D18 batches. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
 
 ## Scope and route inventory
 

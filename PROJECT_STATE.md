@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-13
-**Phase:** Phase 05 — D04 GIS & Geospatial Engineering authoring batch
-**Overall status:** `D04 GIS batch, mixed-provenance local layer pack, geospatial visuals, map laboratory and portfolio capstone implemented; scientific, bilingual and accessibility review remains queued`
+**Phase:** Phase 05 — D05 Satellite Remote Sensing authoring batch
+**Overall status:** `D05 satellite remote-sensing batch, synthetic offline dataset, remote-sensing visuals, laboratories and portfolio capstone implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -20,6 +20,7 @@
 - The D02 batch adds 11 structured bilingual lesson packages covering Earth structure, geological time, plate tectonics, seafloor spreading, marine landforms, sediments, turbidity currents, seismic, gravity, magnetic and sub-bottom methods, geohazards, hydrothermal vents and deep-sea mineral-resource evidence. It adds content-driven geological SVG visuals and an explicitly illustrative terrain grid.
 - The D03 batch adds 11 structured bilingual lesson packages covering hydrography fundamentals, survey objectives, charts, bathymetry, geodesy, datums, tidal and sound-speed corrections, positioning, vessel motion, single-beam, multibeam, side-scan, line planning, coverage, calibration, uncertainty, QA/QC, point clouds, gridding, contours, classification, data management, GEBCO, Seabed 2030, professional case studies and a beginner-to-advanced capstone. It adds five hydrographic SVG visual types, seven bounded mapping laboratories and an explicitly synthetic sounding strip.
 - The D04 batch adds 11 structured bilingual lesson packages covering GIS fundamentals, spatial thinking, vector/raster data, attributes, topology, spatial databases, CRS/projections, datum transformations, georeferencing, digitization, joins, buffers, overlays, interpolation, terrain, DEMs, 3D GIS, uncertainty, web mapping and marine spatial planning. It adds five geospatial SVG visual types, a bounded local map explorer, a mixed-provenance GeoJSON layer pack and a six-deliverable GIS portfolio capstone.
+- The D05 batch adds 11 structured bilingual lesson packages covering electromagnetic radiation, spectral signatures, atmospheric and water-column effects, active/passive sensors, optical/thermal/microwave/SAR/LiDAR/altimetry, orbits, four resolution types, preprocessing, correction, classification, change detection, validation, marine products, Sentinel, Landsat, MODIS, SWOT, ISRO missions and open Earth-observation workflows. It adds five procedural satellite-observation SVG visual types, five bounded laboratories, a clearly synthetic marine-observation CSV and a six-deliverable remote-sensing portfolio capstone.
 
 ## Phase 01 and Phase 02 completed
 
@@ -43,9 +44,9 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 80 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 91 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Eighty lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 184 curriculum manifest records are still blueprints.
+- Ninety-one lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D05 satellite remote-sensing lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 173 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
@@ -53,6 +54,7 @@
 - D02 lessons, geological visuals and the illustrative terrain grid are `needs-verification`; source candidates are recorded, but no D02 claim, terrain interpretation or mining-environment statement is scientifically approved or published.
 - D03 lessons, hydrographic visuals, seven mapping laboratories, the synthetic sounding strip and the capstone are `needs-verification`; official IHO/NOAA/GEBCO candidates are recorded, but no D03 claim, correction, chart-like output or Category A/B education statement is scientifically approved or professionally qualifying.
 - D04 lessons, geospatial visuals, the GIS map laboratory, mixed-provenance GeoJSON layer pack and portfolio capstone are `needs-verification`; QGIS, OGC, IETF, Unidata, Natural Earth, NOAA NCEI and GEBCO source candidates are recorded, but no D04 claim or spatial-analysis output is scientifically approved.
+- D05 lessons, satellite visuals, five remote-sensing laboratories, synthetic CSV and portfolio capstone are `needs-verification`; ESA, USGS, NASA, ISRO, Google Earth Engine and Copernicus Marine source candidates are recorded, but no D05 claim, mission-status statement, retrieval, classification or product is scientifically approved.
 - D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - D17 experiments are bounded educational models with static SVG fallbacks; they are not vessel, aircraft, spacecraft, pressure-hull, propulsion or instrument-certification tools.
 - D18 laboratories are bounded educational models with static SVG fallbacks; they are not electrical design, marine connector qualification, pressure-system, propulsion, vehicle-tuning or instrument-certification tools.
@@ -87,8 +89,9 @@
 | D-018 | D02 uses six marine-geology visual types and an explicitly illustrative terrain-grid dataset | Makes plate motion, trench formation, sediment deposition, geological cross-sections, terrain interpretation and geophysical survey logic inspectable without introducing a heavy 3D dependency or fabricated measurements | Accepted |
 | D-019 | D03 uses five hydrographic visual types, seven bounded mapping laboratories and a synthetic sounding strip | Makes survey planning, beam coverage, datum correction, uncertainty, point-cloud cleaning, gridding, chart production and 3D terrain interpretation inspectable without presenting educational outputs as navigation or professional qualification | Accepted |
 | D-020 | D04 uses five geospatial visual types, one bounded local map explorer, a mixed-provenance GeoJSON layer pack and a portfolio capstone | Makes CRS, layers, styling, measurements and simplified spatial operations inspectable while keeping observed data separate from illustrative geometries and clearly outside navigation or regulatory use | Accepted |
+| D-021 | D05 uses five satellite-observation visual types, five bounded remote-sensing laboratories, a synthetic CSV and a portfolio capstone | Covers spectral/resolution interpretation, false colour, time series, product stages and validation without hidden live APIs or claims of operational Earth-observation capability | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D04 packages, five geospatial visuals, local map laboratory, mixed-provenance GeoJSON layer pack and portfolio capstone together with the still-open D01, D02, D03, D16, D17 and D18 gates: verify CRS/projection wording, format claims, spatial-analysis assumptions, numerical answers, source passages, observed-versus-illustrative provenance, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D05 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D05 packages, five satellite visuals, five remote-sensing laboratories, synthetic CSV and portfolio capstone together with the still-open D01, D02, D03, D04, D16, D17 and D18 gates: verify mission/product wording and current status, direct-versus-derived claims, radiative-transfer assumptions, numerical answers, official source passages, synthetic-data labels, Roman-script Hinglish naturalness, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D06 or another phase until these review gates are recorded.
 

@@ -1,0 +1,707 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L2-M05-C01-L01",
+  "title": {
+    "en": "Preprocessing, Masks and Classification",
+    "hinglish": "Preprocessing, masks aur classification"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L2",
+  "moduleId": "D05-L2-M05",
+  "chapterId": "D05-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 64,
+  "prerequisites": [
+    {
+      "id": "D05-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Preprocessing, Masks and Classification using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Preprocessing, masks aur classification ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Preprocessing, Masks and Classification example with explicit units and assumptions.",
+      "hinglish": "Preprocessing, masks aur classification ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Preprocessing, Masks and Classification to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Preprocessing, masks aur classification ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Preprocessing is part of the measurement argument. Digital numbers may require radiometric calibration; pixels may need geometric correction, cloud and quality masking, atmospheric correction or reprojection. Classification then assigns labels under a training and validation design. A polished class map without a processing log is not reproducible evidence.",
+      "sections": [
+        {
+          "id": "preprocess",
+          "heading": "Calibration, geometry and masks",
+          "paragraphs": [
+            "Radiometric calibration links a detector code to a physical radiance or reflectance convention. Geometric correction links pixels to a coordinate frame. Cloud, shadow, glint, saturation and land masks identify pixels that should be excluded or treated cautiously. These operations can change the sample used for a statistic."
+          ],
+          "bullets": [
+            "Keep original, calibrated, masked and derived assets traceable."
+          ]
+        },
+        {
+          "id": "atmosphere",
+          "heading": "Atmospheric correction is a model",
+          "paragraphs": [
+            "Surface reflectance attempts to estimate how the target would appear without atmospheric scattering and absorption under a stated model. It is not a magic “clear ocean” operation: aerosol type, water vapour, sun-sensor geometry, adjacency and water-leaving radiance assumptions can remain limiting."
+          ],
+          "bullets": [
+            "Read the product guide before treating reflectance as a measured surface property."
+          ]
+        },
+        {
+          "id": "classification",
+          "heading": "Labels need training and validation",
+          "paragraphs": [
+            "A classifier can be supervised, unsupervised or rule-based. It finds patterns in selected features, but label meaning comes from reference data and a class definition. Accuracy from the same training sample can be optimistic; independent samples, spatial separation and confusion-matrix reporting make the claim more credible."
+          ],
+          "bullets": [
+            "Define class boundaries before choosing an algorithm."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Preprocessing measurement argument ka part hai. Digital numbers ko radiometric calibration chahiye ho sakti hai; pixels ko geometric correction, cloud aur quality masking, atmospheric correction ya reprojection chahiye ho sakti hai. Classification training aur validation design ke under labels assign karti hai. Processing log ke bina polished class map reproducible evidence nahi hai.",
+      "sections": [
+        {
+          "id": "preprocess",
+          "heading": "Calibration, geometry aur masks",
+          "paragraphs": [
+            "Radiometric calibration detector code ko physical radiance ya reflectance convention se link karta hai. Geometric correction pixels ko coordinate frame se link karta hai. Cloud, shadow, glint, saturation aur land masks identify karte hain kaunse pixels exclude ya cautiously treat karne chahiye. Yeh operations statistic ke sample ko change kar sakte hain."
+          ],
+          "bullets": [
+            "Original, calibrated, masked aur derived assets ko traceable rakho."
+          ]
+        },
+        {
+          "id": "atmosphere",
+          "heading": "Atmospheric correction model hai",
+          "paragraphs": [
+            "Surface reflectance stated model ke under estimate karta hai target atmosphere scattering aur absorption ke bina kaisa appear karta. Yeh magic “clear ocean” operation nahi: aerosol type, water vapour, sun-sensor geometry, adjacency aur water-leaving radiance assumptions limiting reh sakti hain."
+          ],
+          "bullets": [
+            "Reflectance ko measured surface property samajhne se pehle product guide read karo."
+          ]
+        },
+        {
+          "id": "classification",
+          "heading": "Labels ko training aur validation chahiye",
+          "paragraphs": [
+            "Classifier supervised, unsupervised ya rule-based ho sakta hai. Yeh selected features mein patterns find karta hai, par label ka meaning reference data aur class definition se aata hai. Same training sample ki accuracy optimistic ho sakti hai; independent samples, spatial separation aur confusion-matrix reporting claim ko more credible banati hai."
+          ],
+          "bullets": [
+            "Algorithm choose karne se pehle class boundaries define karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Quality mask",
+      "definition": {
+        "en": "A flag or layer identifying pixels that should be excluded or interpreted with caution.",
+        "hinglish": "Pixels ko exclude ya caution ke saath interpret karne ke liye flag ya layer."
+      }
+    },
+    {
+      "term": "Confusion matrix",
+      "definition": {
+        "en": "A table comparing predicted classes with reference classes.",
+        "hinglish": "Predicted classes aur reference classes ko compare karne wali table."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M05-ACCURACY",
+      "latex": "A = N_c/N_t \\times 100",
+      "caption": {
+        "en": "Overall classification accuracy as correctly classified samples divided by reference samples.",
+        "hinglish": "Correctly classified samples ko reference samples se divide karke overall classification accuracy."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": {
+            "en": "accuracy",
+            "hinglish": "accuracy"
+          },
+          "unit": "%",
+          "meaning": {
+            "en": "overall proportion correct",
+            "hinglish": "overall correct proportion"
+          }
+        },
+        {
+          "symbol": "N_c",
+          "name": {
+            "en": "correct count",
+            "hinglish": "correct count"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "diagonal confusion-matrix count",
+            "hinglish": "confusion-matrix diagonal count"
+          }
+        },
+        {
+          "symbol": "N_t",
+          "name": {
+            "en": "total count",
+            "hinglish": "total count"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "all reference samples",
+            "hinglish": "saare reference samples"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M05-ACCURACY",
+      "title": {
+        "en": "Compute an overall classification accuracy",
+        "hinglish": "Overall classification accuracy compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "Correct labels Nc = 42",
+          "hinglish": "Correct labels Nc = 42"
+        },
+        {
+          "en": "Reference samples Nt = 50",
+          "hinglish": "Reference samples Nt = 50"
+        }
+      ],
+      "steps": [
+        {
+          "en": "A = 42/50 × 100.",
+          "hinglish": "A = 42/50 × 100."
+        },
+        {
+          "en": "A = 84%.",
+          "hinglish": "A = 84%."
+        }
+      ],
+      "result": {
+        "en": "Overall accuracy is 84% for this small teaching confusion matrix.",
+        "hinglish": "Is small teaching confusion matrix ki overall accuracy 84% hai."
+      },
+      "interpretation": {
+        "en": "It does not report class imbalance, omission, commission, spatial dependence or independent validation.",
+        "hinglish": "Yeh class imbalance, omission, commission, spatial dependence ya independent validation report nahi karta."
+      },
+      "significantFigures": {
+        "en": "Report the denominator and the matrix context with the percentage.",
+        "hinglish": "Percentage ke saath denominator aur matrix context report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Preprocessing, Masks and Classification: original educational remote-sensing visual",
+        "hinglish": "Preprocessing, masks aur classification: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Preprocessing, Masks and Classification with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Preprocessing, masks aur classification ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L2-M05-AN01",
+      "type": "preprocessing-pipeline",
+      "title": {
+        "en": "Preprocessing, Masks and Classification visual model",
+        "hinglish": "Preprocessing, masks aur classification visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Raw signal",
+            "hinglish": "Raw signal"
+          },
+          "detail": {
+            "en": "Digital numbers require calibration and metadata.",
+            "hinglish": "Digital numbers ko calibration aur metadata chahiye."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Masks and corrections",
+            "hinglish": "Masks and corrections"
+          },
+          "detail": {
+            "en": "Cloud, geometry and atmospheric effects are handled explicitly.",
+            "hinglish": "Cloud, geometry aur atmospheric effects explicitly handle hote hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Product and class",
+            "hinglish": "Product and class"
+          },
+          "detail": {
+            "en": "A derived layer needs units, quality flags and validation.",
+            "hinglish": "Derived layer ko units, quality flags aur validation chahiye."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D05-FALSECOLOUR-LAB",
+      "kind": "false-colour-composite",
+      "title": {
+        "en": "False-colour composite",
+        "hinglish": "False-colour composite"
+      },
+      "purpose": {
+        "en": "Change channel assignments and cloud fraction in a local display-only composite.",
+        "hinglish": "Channel assignments aur cloud fraction ko local display-only composite mein change karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter, read the updated visual and write down the unit and interpretation.",
+          "hinglish": "Ek parameter change karo, updated visual read karo aur unit aur interpretation likho."
+        },
+        {
+          "en": "Compare the result with the boundary note; identify which real-world effects are absent.",
+          "hinglish": "Result ko boundary note se compare karo; identify karo kaunse real-world effects absent hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "mapping",
+          "label": {
+            "en": "Channel mapping",
+            "hinglish": "Channel mapping"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "nir-red-green",
+          "unit": "",
+          "options": [
+            {
+              "value": "nir-red-green",
+              "label": {
+                "en": "NIR / red / green",
+                "hinglish": "NIR / red / green"
+              }
+            },
+            {
+              "value": "red-green-blue",
+              "label": {
+                "en": "Natural colour",
+                "hinglish": "Natural colour"
+              }
+            },
+            {
+              "value": "swir-nir-red",
+              "label": {
+                "en": "SWIR / NIR / red",
+                "hinglish": "SWIR / NIR / red"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cloud",
+          "label": {
+            "en": "Cloud fraction",
+            "hinglish": "Cloud fraction"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "defaultValue": 20,
+          "unit": "%"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG, result text and written lesson remain usable without motion or a network connection.",
+        "hinglish": "Labelled SVG, result text aur written lesson motion ya network connection ke bina bhi usable rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are bounded teaching values rather than calibrated satellite scenes.",
+          "hinglish": "Inputs calibrated satellite scenes ke bajay bounded teaching values hain."
+        },
+        {
+          "en": "The displayed relationship is a conceptual model, not a mission algorithm.",
+          "hinglish": "Displayed relationship conceptual model hai, mission algorithm nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No live imagery, cloud mask service, atmospheric correction service or external API is called.",
+          "hinglish": "Koi live imagery, cloud mask service, atmospheric correction service ya external API call nahi hoti."
+        },
+        {
+          "en": "Do not use the output for navigation, operational monitoring, regulatory classification or emergency response.",
+          "hinglish": "Output ko navigation, operational monitoring, regulatory classification ya emergency response ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use the bounded D05 educational model and inspect the stated assumptions and limitations."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Classification supports coastal land-water masks, sea-ice mapping, habitat screening and change-detection candidate selection.",
+      "hinglish": "Classification coastal land-water masks, sea-ice mapping, habitat screening aur change-detection candidate selection support karti hai."
+    },
+    {
+      "en": "A marine analyst documents cloud masks and labels before comparing two dates.",
+      "hinglish": "Marine analyst do dates compare karne se pehle cloud masks aur labels document karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Metadata, quality bands, processing log, small labelled sample table and independent validation checklist.",
+      "hinglish": "Metadata, quality bands, processing log, small labelled sample table aur independent validation checklist."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L2-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Preprocessing, Masks and Classification relationship to compute the requested quantity.",
+        "hinglish": "Worked Preprocessing, masks aur classification relationship use karke requested quantity compute karo."
+      },
+      "answer": 84,
+      "unit": "%",
+      "tolerance": 1.68,
+      "explanation": {
+        "en": "The worked example gives approximately 84 %; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 84 % deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L2-M05-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Preprocessing, Masks and Classification in a marine workflow?",
+        "hinglish": "Marine workflow mein Preprocessing, masks aur classification use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Preprocessing, Masks and Classification is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Preprocessing, masks aur classification bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L2-M05-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L2-M05-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L2-M05-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NASA-EARTHDATA-PROCESSING-2024",
+      "authority": "NASA Earth Science Data Systems",
+      "title": "EOSDIS data processing levels",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2024-02/ESDS-RFC-050-EOSDIS-Processing%20Levels-v1.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-PROCESSING-LEVELS",
+        "D05-C-DIRECT-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA processing-level definitions distinguish raw/calibrated, derived geophysical, gridded and model/analysis products; the local lesson uses them as a vocabulary scaffold.",
+        "hinglish": "NASA processing-level definitions raw/calibrated, derived geophysical, gridded aur model/analysis products distinguish karti hain; local lesson inhe vocabulary scaffold ki tarah use karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-MOD09-GUIDE-2025",
+      "authority": "NASA",
+      "title": "MODIS surface reflectance user guide",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2025-04/MOD09_User_Guide_V5.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-ATMOSPHERIC-CORRECTION",
+        "D05-C-REFLECTANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The guide explains surface-reflectance processing and atmospheric effects; algorithm coefficients and collection versions must be checked for an actual product.",
+        "hinglish": "Guide surface-reflectance processing aur atmospheric effects explain karta hai; actual product ke liye algorithm coefficients aur collection version check karna zaroori hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEE-QUICKSTART-2026",
+      "authority": "Google",
+      "title": "Earth Engine quickstart",
+      "urlOrDoi": "https://developers.google.com/earth-engine/reference/Quickstart",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-GEE",
+        "D05-C-OPEN-WORKFLOW"
+      ],
+      "scopeAndLimitations": {
+        "en": "Google documentation for the Earth Engine workflow; authentication, quotas, catalogue changes and internet access remain external requirements.",
+        "hinglish": "Google documentation Earth Engine workflow ke liye hai; authentication, quotas, catalogue changes aur internet access external requirements hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEE-IMAGE-OVERVIEW-2026",
+      "authority": "Google",
+      "title": "Earth Engine image overview",
+      "urlOrDoi": "https://developers.google.com/earth-engine/guides/image_overview",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-GEE-IMAGES",
+        "D05-C-BANDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Google documents image bands, properties and projections; the local PELAGOS laboratory is not an Earth Engine client.",
+        "hinglish": "Google image bands, properties aur projections document karta hai; local PELAGOS laboratory Earth Engine client nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual and bounded laboratory. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L2-M06-C01-L01",
+    "D05-L3-M09-C01-L01"
+  ]
+}

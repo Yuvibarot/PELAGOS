@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 05 model register; D01/D02/D03/D04 visual and dataset surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.11.0
+**Status:** Phase 05 model register; D01/D02/D03/D04/D05 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.12.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -138,4 +138,22 @@ These records are implemented as local SVG, table and bounded calculation surfac
 | `VIS-D04-M11-MAP-LAYOUT` | Reproducible map layout | Compose → document → publish → reproduce sequence | scale, CRS, date | Layout communicates evidence but does not create accuracy or authority |
 | `VIS-D04-DATASET-LAYERS` | Mixed-provenance local layer pack | Four observed WOD points plus illustrative coastline, protected-area, cable and bathymetry cells in GeoJSON | degrees, m, °C, PSU | Observed points are a tiny extract; other geometries are not authority datasets |
 | `LAB-D04-M06-GIS-MAP` | Local GIS map explorer | Layer selection, coordinate inspection, bounded spherical/local-metric distance, styles and simplified inspect/buffer/overlay/join outputs | degrees, m, km, m² | Limited local adapter; no full GIS engine, geodesic library, legal boundary or navigation output |
+
+## Phase 05 D05 satellite remote-sensing visual, dataset and laboratory records
+
+These records are implemented as local procedural SVG, bounded calculation and synthetic-table surfaces. They are educational remote-sensing demonstrations, not live satellite feeds, mission algorithms, operational monitoring, navigation aids, emergency tools or validated Earth-observation products.
+
+| ID | Surface/laboratory | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D05-M01-EM-SPECTRUM` | Electromagnetic spectrum and spectral signature | Wavelength window, target response and signal-to-pixel sequence | nm, µm, Hz, unitless | Procedural concept visual; no calibrated detector response |
+| `VIS-D05-M04-SENSOR-ORBIT` | Sensor orbit and payload | Orbit, swath, passive/active and water-observation schematic | km, revisit, wavelength | Mission context only; no live ephemeris or coverage guarantee |
+| `VIS-D05-M05-PREPROCESSING` | Preprocessing pipeline | Digital number → calibration → masks → correction → classification | DN, reflectance, class | Simplified workflow; no product-specific algorithm or cloud service |
+| `VIS-D05-M07-RADIATIVE-TRANSFER` | Radiative-transfer path | Source → atmosphere → target/water column → sensor | radiance, optical depth, reflectance | One-path teaching model; omits multiple scattering and mission coefficients |
+| `VIS-D05-M09-VALIDATION` | Validation matrix | Reference ↔ estimate, confusion/error metrics and scope | count, %, variable unit | Schematic validation design; no claim of product accuracy |
+| `DATA-D05-SYNTHETIC-OBSERVATIONS` | Synthetic marine observation CSV | Six author-created rows for SST, chlorophyll, SSH and wind practice | ISO date, product unit, % | Not copied from a satellite scene; no live endpoint |
+| `LAB-D05-SPECTRAL` | Spectral band explorer | Bounded target signature and selected wavelength | nm, reflectance | Display-only signature; no calibrated spectral library |
+| `LAB-D05-RESOLUTION` | Resolution comparison | `N=W/p`, square pixel footprint | m, m², count | Smaller pixels are not automatically more accurate |
+| `LAB-D05-FALSECOLOUR` | False-colour composite | Channel mapping plus cloud fraction label | bands, % | Display mapping does not create measurement or remove atmosphere |
+| `LAB-D05-TIMESERIES` | Marine time-series analysis | Bounded change and slope over synthetic observations | unit, unit/month | No climate attribution or validated retrieval |
+| `LAB-D05-DASHBOARD` | Marine observation dashboard | Product selector, direct/derived stage and quality flag | %, product label | Local teaching dashboard; no live monitoring or product download |
 

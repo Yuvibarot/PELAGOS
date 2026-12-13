@@ -1,0 +1,569 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L1-M01-C01-L01",
+  "title": {
+    "en": "Seeing Earth from Space: Foundations and Evidence",
+    "hinglish": "Space se Earth ko dekhna: foundations aur evidence"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L1",
+  "moduleId": "D05-L1-M01",
+  "chapterId": "D05-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 48,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "en": "Explain Seeing Earth from Space: Foundations and Evidence using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Space se Earth ko dekhna: foundations aur evidence ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Seeing Earth from Space: Foundations and Evidence example with explicit units and assumptions.",
+      "hinglish": "Space se Earth ko dekhna: foundations aur evidence ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Seeing Earth from Space: Foundations and Evidence to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Space se Earth ko dekhna: foundations aur evidence ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Satellite remote sensing is a chain of measurement, calibration, geometry, processing and interpretation. A map display may look immediate, but the evidence arrives through a sensor with a field of view, sampling interval, atmosphere, target interaction and uncertainty. This first lesson separates direct sensor-level measurements from derived geophysical products.",
+      "sections": [
+        {
+          "id": "chain",
+          "heading": "From radiation to a claim",
+          "paragraphs": [
+            "A passive optical sensor records radiation that reaches it; an active radar or laser instrument transmits energy and measures a return. Neither signal is “the ocean colour” or “the sea level” by itself. Calibration, geolocation, quality flags and an algorithm connect the signal to a physical interpretation.",
+            "Ask whether a statement refers to a detector measurement, calibrated radiance, surface reflectance, a geophysical retrieval, a gridded analysis or a model output."
+          ],
+          "bullets": [
+            "Name the processing level before interpreting a value."
+          ]
+        },
+        {
+          "id": "evidence",
+          "heading": "Direct and derived evidence",
+          "paragraphs": [
+            "NASA processing-level vocabulary is useful here: raw or calibrated data remain close to the sensor, while Level-2 products derive geophysical variables and later levels may grid or analyse them. A Level-2 sea-surface temperature estimate can be scientifically valuable, but it is still a retrieval with masks, assumptions and uncertainty.",
+            "Never erase the distinction between observed, calibrated, derived, modelled and illustrative."
+          ],
+          "bullets": [
+            "Observed, calibrated, derived, modelled aur illustrative labels preserve karo."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Why marine scientists use a view from above",
+          "paragraphs": [
+            "Satellites provide repeated spatial context for sea-surface temperature, ocean colour, winds, waves, sea ice, coastal change and water height. They do not remove the need for buoys, ships, tide gauges, Argo floats or field samples. A satellite scene helps decide where and when to look, while independent observations help test what the retrieval means.",
+            "A scene has a footprint, timestamp and observation conditions; it is never “everywhere at once.”"
+          ],
+          "bullets": [
+            "Observation plan banate waqt satellite aur field evidence ko pair karo."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Satellite remote sensing measurement, calibration, geometry, processing aur interpretation ki chain hai. Map display immediate lag sakta hai, par evidence sensor ke field of view, sampling interval, atmosphere, target interaction aur uncertainty ke through aata hai. Yeh first lesson direct sensor-level measurements ko derived geophysical products se separate karta hai.",
+      "sections": [
+        {
+          "id": "chain",
+          "heading": "Radiation se claim tak",
+          "paragraphs": [
+            "Passive optical sensor jo radiation us tak pahunchti hai use record karta hai; active radar ya laser energy transmit karke return measure karta hai. Koi bhi signal apne aap “ocean colour” ya “sea level” nahi hota. Calibration, geolocation, quality flags aur algorithm signal ko physical interpretation se connect karte hain.",
+            "Pucho statement detector measurement, calibrated radiance, surface reflectance, geophysical retrieval, gridded analysis ya model output mein se kis cheez ko refer karta hai."
+          ],
+          "bullets": [
+            "Value interpret karne se pehle processing level name karo."
+          ]
+        },
+        {
+          "id": "evidence",
+          "heading": "Direct aur derived evidence",
+          "paragraphs": [
+            "NASA processing-level vocabulary yahan useful hai: raw ya calibrated data sensor ke close rehte hain, jabki Level-2 products geophysical variables derive karte hain aur later levels unhe grid ya analyse kar sakte hain. Level-2 sea-surface temperature estimate scientifically valuable ho sakta hai, par woh masks, assumptions aur uncertainty wala retrieval hi hai.",
+            "Observed, calibrated, derived, modelled aur illustrative ko kabhi mix mat karo."
+          ],
+          "bullets": [
+            "Labels preserve karna provenance ka part hai."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine scientists upar se view kyun use karte hain",
+          "paragraphs": [
+            "Satellites sea-surface temperature, ocean colour, winds, waves, sea ice, coastal change aur water height ke liye repeated spatial context provide karte hain. Inse buoys, ships, tide gauges, Argo floats ya field samples ki need khatam nahi hoti. Satellite scene batata hai kahan aur kab dekhna hai, independent observations retrieval ka meaning test karte hain.",
+            "Scene ka footprint, timestamp aur observation conditions hote hain; yeh “har jagah ek saath” nahi hota."
+          ],
+          "bullets": [
+            "Satellite aur field evidence ko pair karke observation plan banao."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Remote sensing",
+      "definition": {
+        "en": "Measuring a target without touching it, through a sensor and a physical interaction pathway.",
+        "hinglish": "Sensor aur physical interaction pathway se target ko touch kiye bina measure karna."
+      }
+    },
+    {
+      "term": "Processing level",
+      "definition": {
+        "en": "A documented stage describing how far data have moved from detector measurements toward calibrated or derived products.",
+        "hinglish": "Documented stage jo detector measurement se calibrated ya derived product tak data ki progress batata hai."
+      }
+    },
+    {
+      "term": "Retrieval",
+      "definition": {
+        "en": "An estimated geophysical variable inferred from measurements using a physical or empirical model.",
+        "hinglish": "Physical ya empirical model se measurement se inferred geophysical variable."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M01-WAVELENGTH",
+      "latex": "c = \\lambda f",
+      "caption": {
+        "en": "Wave speed equals wavelength times frequency.",
+        "hinglish": "Wave speed wavelength ko frequency se multiply karne ke equal hoti hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "c",
+          "name": {
+            "en": "wave speed",
+            "hinglish": "wave speed"
+          },
+          "unit": "m s⁻¹",
+          "meaning": {
+            "en": "speed of electromagnetic radiation in vacuum for this example",
+            "hinglish": "is example mein vacuum mein electromagnetic radiation ki speed"
+          }
+        },
+        {
+          "symbol": "\\lambda",
+          "name": {
+            "en": "wavelength",
+            "hinglish": "wavelength"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "distance between repeating wave crests",
+            "hinglish": "repeating wave crests ke beech distance"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "frequency",
+            "hinglish": "frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "cycles per second",
+            "hinglish": "per second cycles"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M01-WAVELENGTH",
+      "title": {
+        "en": "Convert a visible wavelength to micrometres",
+        "hinglish": "Visible wavelength ko micrometres mein convert karo"
+      },
+      "knownValues": [
+        {
+          "en": "Wavelength = 600 nm",
+          "hinglish": "Wavelength = 600 nm"
+        },
+        {
+          "en": "1 µm = 1,000 nm",
+          "hinglish": "1 µm = 1,000 nm"
+        }
+      ],
+      "steps": [
+        {
+          "en": "λ = 600 nm ÷ 1,000 nm per µm.",
+          "hinglish": "λ = 600 nm ÷ 1,000 nm per µm."
+        },
+        {
+          "en": "λ = 0.6 µm.",
+          "hinglish": "λ = 0.6 µm."
+        }
+      ],
+      "result": {
+        "en": "The wavelength is 0.6 µm, a useful unit conversion before discussing a visible band.",
+        "hinglish": "Wavelength 0.6 µm hai, visible band discuss karne se pehle useful unit conversion."
+      },
+      "interpretation": {
+        "en": "The result is reported to two significant figures because the input is 600 nm.",
+        "hinglish": "Input 600 nm hai isliye result two significant figures mein report hai."
+      },
+      "significantFigures": {
+        "en": "The conversion does not identify a sensor or prove a marine retrieval.",
+        "hinglish": "Conversion sensor identify nahi karta aur marine retrieval prove nahi karta."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Seeing Earth from Space: Foundations and Evidence: original educational remote-sensing visual",
+        "hinglish": "Space se Earth ko dekhna: foundations aur evidence: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Seeing Earth from Space: Foundations and Evidence with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Space se Earth ko dekhna: foundations aur evidence ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L1-M01-AN01",
+      "type": "em-spectrum",
+      "title": {
+        "en": "Seeing Earth from Space: Foundations and Evidence visual model",
+        "hinglish": "Space se Earth ko dekhna: foundations aur evidence visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Energy reaches a sensor",
+            "hinglish": "Energy reaches a sensor"
+          },
+          "detail": {
+            "en": "Radiation is described by wavelength, frequency and energy.",
+            "hinglish": "Radiation ko wavelength, frequency aur energy se describe karte hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Target interacts",
+            "hinglish": "Target interacts"
+          },
+          "detail": {
+            "en": "Reflection, absorption and emission make a spectral pattern.",
+            "hinglish": "Reflection, absorption aur emission spectral pattern banate hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Pixel becomes a value",
+            "hinglish": "Pixel becomes a value"
+          },
+          "detail": {
+            "en": "Calibration and metadata are needed before interpretation.",
+            "hinglish": "Interpretation se pehle calibration aur metadata chahiye."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Oceanographers use repeated satellite context to compare fronts, blooms, ice edges and coastal plumes with in-situ observations.",
+      "hinglish": "Oceanographers repeated satellite context ko fronts, blooms, ice edges aur coastal plumes ko in-situ observations se compare karne ke liye use karte hain."
+    },
+    {
+      "en": "Hydrographic and expedition planners use imagery as reconnaissance while keeping direct survey evidence separate.",
+      "hinglish": "Hydrographic aur expedition planners imagery ko reconnaissance ke liye use karte hain aur direct survey evidence separate rakhte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "A local PELAGOS lesson, mission metadata, a data dictionary, notebook and an optional offline CSV; no account or live API is required.",
+      "hinglish": "Local PELAGOS lesson, mission metadata, data dictionary, notebook aur optional offline CSV; account ya live API required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L1-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Seeing Earth from Space: Foundations and Evidence relationship to compute the requested quantity.",
+        "hinglish": "Worked Space se Earth ko dekhna: foundations aur evidence relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.6,
+      "unit": "µm",
+      "tolerance": 0.012,
+      "explanation": {
+        "en": "The worked example gives approximately 0.6 µm; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 0.6 µm deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L1-M01-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Seeing Earth from Space: Foundations and Evidence in a marine workflow?",
+        "hinglish": "Marine workflow mein Space se Earth ko dekhna: foundations aur evidence use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Seeing Earth from Space: Foundations and Evidence is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Space se Earth ko dekhna: foundations aur evidence bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L1-M01-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L1-M01-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L1-M01-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NASA-EARTHDATA-PROCESSING-2024",
+      "authority": "NASA Earth Science Data Systems",
+      "title": "EOSDIS data processing levels",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2024-02/ESDS-RFC-050-EOSDIS-Processing%20Levels-v1.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-PROCESSING-LEVELS",
+        "D05-C-DIRECT-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA processing-level definitions distinguish raw/calibrated, derived geophysical, gridded and model/analysis products; the local lesson uses them as a vocabulary scaffold.",
+        "hinglish": "NASA processing-level definitions raw/calibrated, derived geophysical, gridded aur model/analysis products distinguish karti hain; local lesson inhe vocabulary scaffold ki tarah use karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ESA-SENTINEL-MISSIONS-2026",
+      "authority": "European Space Agency",
+      "title": "The Sentinel missions",
+      "urlOrDoi": "https://www.esa.int/cs/missions/about-us/directorates/earth-observation-programmes/copernicus/the-sentinel-missions",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-SENTINEL",
+        "D05-C-SENTINEL-APPLICATIONS"
+      ],
+      "scopeAndLimitations": {
+        "en": "ESA mission overview for the Copernicus Sentinel families; mission configuration and operational status can change, so check the current page.",
+        "hinglish": "Copernicus Sentinel families ke liye ESA mission overview; configuration aur operational status change ho sakte hain, isliye current page check karo."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L1-M02-C01-L01",
+    "D05-L2-M04-C01-L01"
+  ]
+}

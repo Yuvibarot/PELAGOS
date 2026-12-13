@@ -118,6 +118,29 @@ test('D04 GIS department exposes CRS, layer, terrain and local map laboratory wo
   await expect(page.getByLabel(/Layer/i).first()).toBeVisible();
 });
 
+test('D05 satellite remote sensing exposes mission visuals, offline data provenance and laboratories', async ({ page }) => {
+  const routesAndVisuals = [
+    ['/lessons/D05-L1-M01-C01-L01', /Seeing Earth from Space/i, '.em-spectrum-svg'],
+    ['/lessons/D05-L2-M04-C01-L01', /Sensors and Orbits/i, '.sensor-orbit-svg'],
+    ['/lessons/D05-L2-M05-C01-L01', /Preprocessing, Masks and Classification/i, '.preprocessing-pipeline-svg'],
+    ['/lessons/D05-L3-M07-C01-L01', /Radiative Transfer and Retrieval Concepts/i, '.radiative-transfer-svg'],
+    ['/lessons/D05-L4-M11-C01-L01', /Open Earth Observation Research Workflows/i, '.validation-matrix-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndVisuals) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D05-L1-M02-C01-L01');
+  await expect(page.getByRole('heading', { name: /Spectral band explorer/i })).toBeVisible();
+  await expect(page.locator('.spectral-band-lab-svg')).toBeVisible();
+  await expect(page.locator('.resolution-comparison-lab-svg')).toBeVisible();
+  await page.goto('/lessons/D05-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Marine time-series analysis/i })).toBeVisible();
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await expect(page.locator('.time-series-lab-svg')).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

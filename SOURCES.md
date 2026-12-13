@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 05 verification framework active; 80 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.11.0
+**Status:** Phase 05 verification framework active; 91 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.12.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -230,6 +230,31 @@ These sources were opened and checked on **2026-12-13** while authoring GIS & Ge
 | `REF-GEBCO-GRID-2026` | GEBCO | [Gridded Bathymetry Data](https://www.gebco.net/data-products/gridded-bathymetry-data) | Open bathymetry context; local teaching cells are not GEBCO values | Checked; human review queued |
 
 The D04 records use these source IDs with scope-and-limitations text. Human review must verify CRS/projection and format claims, spatial-analysis assumptions, numerical examples, exact source passages, Natural Earth licensing/scale wording, the WOD transcription, observed-versus-illustrative provenance, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 05 D05 checked source records
+
+These official mission, processing and data-service pages were opened and checked on **2026-12-13** while authoring Satellite Remote Sensing. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, translation, mission status or retrieval is scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-ESA-SENTINEL-MISSIONS-2026` | European Space Agency | [The Sentinel missions](https://www.esa.int/cs/missions/about-us/directorates/earth-observation-programmes/copernicus/the-sentinel-missions) | Sentinel-1/2/3 mission-family distinctions and marine observation context | Checked; human review queued |
+| `REF-ESA-SENTINEL1-2026` | European Space Agency | [Sentinel-1](https://new.esa.int/missions/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1-3) | All-weather, day/night C-band SAR context | Checked; human review queued |
+| `REF-USGS-LANDSAT-MISSIONS-2026` | U.S. Geological Survey | [Landsat satellite missions](https://www.usgs.gov/landsat-missions/landsat-satellite-missions) | Landsat history, orbit and coastal application boundary | Checked; human review queued |
+| `REF-NASA-MODIS-SPECS-2026` | NASA | [MODIS specifications](https://modis.gsfc.nasa.gov/about/specifications.php) | Spectral bands, thermal and ocean-colour instrument context | Checked; human review queued |
+| `REF-NASA-MODIS-DATA-2026` | NASA | [MODIS data products](https://modis.gsfc.nasa.gov/data/) | Ocean/atmosphere/land product and derived-variable context | Checked; human review queued |
+| `REF-NASA-EARTHDATA-PROCESSING-2024` | NASA Earth Science Data Systems | [EOSDIS data processing levels](https://www.earthdata.nasa.gov/s3fs-public/2024-02/ESDS-RFC-050-EOSDIS-Processing%20Levels-v1.pdf) | L0/L1/L2/L3/L4 and direct-versus-derived vocabulary | Checked; human review queued |
+| `REF-NASA-MOD09-GUIDE-2025` | NASA | [MODIS surface reflectance user guide](https://www.earthdata.nasa.gov/s3fs-public/2025-04/MOD09_User_Guide_V5.pdf) | Atmospheric correction and surface-reflectance limitations | Checked; human review queued |
+| `REF-NASA-SWOT-OVERVIEW-2022` | NASA/JPL and CNES | [SWOT mission overview](https://swot.jpl.nasa.gov/resources/171/swot-nasa-cnes-satellite-to-survey-the-worlds-water-mission-overview/) | Water-surface height, ocean and inland-water mission context | Checked; human review queued |
+| `REF-NASA-SWOT-PAYLOAD-2017` | NASA/JPL and CNES | [SWOT payload](https://swot.jpl.nasa.gov/resources/91/swot-payload/) | KaRIn interferometer and nadir-altimeter context | Checked; human review queued |
+| `REF-ISRO-EOS06-2022` | ISRO | [EOS-06 / Oceansat-3](https://www.isro.gov.in/EOS_06.html) | Indian ocean-colour, wind and payload context | Checked; human review queued |
+| `REF-ISRO-OCEAN-SCIENCE-2026` | ISRO | [Ocean science missions and services](https://www.isro.gov.in/OceanScience.html) | Oceansat, SARAL and SCATSAT context | Checked; human review queued |
+| `REF-ISRO-OCEANSAT3-MONTHLY-2024` | ISRO | [Oceansat-3 monthly dynamics](https://www.isro.gov.in/Monthly_Dynamics_of_the_Global_Biosphere.html) | OCM-3 and SCAT-3 example output context | Checked; human review queued |
+| `REF-GEE-QUICKSTART-2026` | Google | [Earth Engine quickstart](https://developers.google.com/earth-engine/reference/Quickstart) | Optional online image-collection workflow | Checked; human review queued |
+| `REF-GEE-IMAGE-OVERVIEW-2026` | Google | [Earth Engine image overview](https://developers.google.com/earth-engine/guides/image_overview) | Bands, properties and projections | Checked; human review queued |
+| `REF-COPERNICUS-MARINE-DATASTORE-2026` | Copernicus Marine Service | [Copernicus Marine Data Store](https://data.marine.copernicus.eu/products) | Satellite, model and in-situ marine products | Checked; human review queued |
+| `REF-COPERNICUS-MARINE-ACCESS-2026` | Copernicus Marine Service | [How to access and download data](https://help.marine.copernicus.eu/en/articles/16733110-how-to-access-and-download-copernicus-marine-data) | Catalogue, subset/file/map access and account boundary | Checked; human review queued |
+
+The D05 records use these source IDs with scope-and-limitations text. Human review must verify current mission status, instrument/product wording, processing-level interpretation, units, equations, retrieval domains, cloud/atmosphere/water-column boundaries, synthetic CSV labels, exact source passages, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

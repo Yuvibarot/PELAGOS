@@ -1,0 +1,682 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L1-M03-C01-L01",
+  "title": {
+    "en": "Ocean Images: Bands, Colour and Context",
+    "hinglish": "Ocean images: bands, colour aur context"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L1",
+  "moduleId": "D05-L1-M03",
+  "chapterId": "D05-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 54,
+  "prerequisites": [
+    {
+      "id": "D05-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Ocean Images: Bands, Colour and Context using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Ocean images: bands, colour aur context ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Ocean Images: Bands, Colour and Context example with explicit units and assumptions.",
+      "hinglish": "Ocean images: bands, colour aur context ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Ocean Images: Bands, Colour and Context to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Ocean images: bands, colour aur context ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "An ocean image is an encoded measurement. A natural-colour display, a false-colour composite, a band ratio and a chlorophyll product answer different questions. This lesson builds visual literacy before introducing algorithms: read the legend, bands, masks, units, acquisition time and provenance first.",
+      "sections": [
+        {
+          "id": "display",
+          "heading": "Display is not the measurement",
+          "paragraphs": [
+            "A false-colour composite assigns selected bands to display channels so contrasts become visible. Vegetation, suspended material, clouds and water can appear in colours that are not their human-eye appearance. The display is a communication layer over measurements, not a new observation."
+          ],
+          "bullets": [
+            "Write the channel mapping beside every composite."
+          ]
+        },
+        {
+          "id": "water",
+          "heading": "Optical water is a difficult target",
+          "paragraphs": [
+            "Water-leaving radiance is often small compared with atmospheric path radiance. Sun glint, aerosols, cloud edges, adjacency from land and bottom reflection can be comparable to the signal of interest. A clean-looking image can still carry a biased retrieval."
+          ],
+          "bullets": [
+            "Mask first, interpret second; keep the mask as part of the result."
+          ]
+        },
+        {
+          "id": "index",
+          "heading": "Ratios expose contrast, not truth",
+          "paragraphs": [
+            "A normalized difference such as (NIR − red)/(NIR + red) can highlight contrast, but its meaning depends on band choice, calibration, target, atmosphere and scene conditions. For water, a ratio is often an intermediate feature for a retrieval rather than the final concentration."
+          ],
+          "bullets": [
+            "Label every index with its formula, bands, units and validity range."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ocean image encoded measurement hoti hai. Natural-colour display, false-colour composite, band ratio aur chlorophyll product different questions answer karte hain. Yeh lesson algorithms se pehle visual literacy build karta hai: pehle legend, bands, masks, units, acquisition time aur provenance read karo.",
+      "sections": [
+        {
+          "id": "display",
+          "heading": "Display measurement nahi hai",
+          "paragraphs": [
+            "False-colour composite selected bands ko display channels assign karta hai taaki contrasts visible ho. Vegetation, suspended material, clouds aur water aise colours mein appear kar sakte hain jo human-eye appearance nahi hain. Display measurements ke upar communication layer hai, new observation nahi."
+          ],
+          "bullets": [
+            "Har composite ke saath channel mapping likho."
+          ]
+        },
+        {
+          "id": "water",
+          "heading": "Optical water difficult target hai",
+          "paragraphs": [
+            "Water-leaving radiance atmospheric path radiance ke compare mein small ho sakti hai. Sun glint, aerosols, cloud edges, land adjacency aur bottom reflection interest signal ke comparable ho sakte hain. Clean-looking image bhi biased retrieval carry kar sakti hai."
+          ],
+          "bullets": [
+            "Pehle mask, baad mein interpret; mask ko result ka part rakho."
+          ]
+        },
+        {
+          "id": "index",
+          "heading": "Ratios contrast expose karte hain, truth nahi",
+          "paragraphs": [
+            "(NIR − red)/(NIR + red) jaise normalized difference contrast highlight kar sakte hain, par meaning band choice, calibration, target, atmosphere aur scene conditions par depend karta hai. Water ke liye ratio aksar retrieval ka intermediate feature hota hai, final concentration nahi."
+          ],
+          "bullets": [
+            "Har index ko formula, bands, units aur validity range ke saath label karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "False-colour composite",
+      "definition": {
+        "en": "A display that assigns measured bands to visible display channels using a deliberate mapping.",
+        "hinglish": "Measured bands ko visible display channels mein deliberate mapping se assign karne wala display."
+      }
+    },
+    {
+      "term": "Water-leaving radiance",
+      "definition": {
+        "en": "Radiance leaving the water surface or water column toward the sensor after atmospheric contributions are considered.",
+        "hinglish": "Atmospheric contributions consider karne ke baad water surface ya water column se sensor ki taraf jaane wali radiance."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M03-ND",
+      "latex": "I = (R_1 - R_2)/(R_1 + R_2)",
+      "caption": {
+        "en": "A normalized difference index for bounded reflectance values.",
+        "hinglish": "Bounded reflectance values ke liye normalized difference index."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": {
+            "en": "index",
+            "hinglish": "index"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "dimensionless contrast value",
+            "hinglish": "dimensionless contrast value"
+          }
+        },
+        {
+          "symbol": "R_1",
+          "name": {
+            "en": "band one reflectance",
+            "hinglish": "band one reflectance"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "reflectance in the first band",
+            "hinglish": "first band ki reflectance"
+          }
+        },
+        {
+          "symbol": "R_2",
+          "name": {
+            "en": "band two reflectance",
+            "hinglish": "band two reflectance"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "reflectance in the second band",
+            "hinglish": "second band ki reflectance"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M03-ND",
+      "title": {
+        "en": "Compute a normalized difference",
+        "hinglish": "Normalized difference compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "R₁ = 0.18",
+          "hinglish": "R₁ = 0.18"
+        },
+        {
+          "en": "R₂ = 0.10",
+          "hinglish": "R₂ = 0.10"
+        }
+      ],
+      "steps": [
+        {
+          "en": "I = (0.18 − 0.10)/(0.18 + 0.10).",
+          "hinglish": "I = (0.18 − 0.10)/(0.18 + 0.10)."
+        },
+        {
+          "en": "I = 0.08/0.28 = 0.286.",
+          "hinglish": "I = 0.08/0.28 = 0.286."
+        }
+      ],
+      "result": {
+        "en": "The illustrative normalized difference is 0.286.",
+        "hinglish": "Illustrative normalized difference 0.286 hai."
+      },
+      "interpretation": {
+        "en": "It describes contrast in two stated bands, not chlorophyll, water quality or a validated class by itself.",
+        "hinglish": "Yeh do stated bands ka contrast describe karta hai, apne aap chlorophyll, water quality ya validated class nahi."
+      },
+      "significantFigures": {
+        "en": "Keep three significant digits because the inputs are given to two decimals and the quotient is illustrative.",
+        "hinglish": "Inputs two decimals mein hain aur quotient illustrative hai, isliye three significant digits rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Ocean Images: Bands, Colour and Context: original educational remote-sensing visual",
+        "hinglish": "Ocean images: bands, colour aur context: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Ocean Images: Bands, Colour and Context with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Ocean images: bands, colour aur context ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L1-M03-AN01",
+      "type": "preprocessing-pipeline",
+      "title": {
+        "en": "Ocean Images: Bands, Colour and Context visual model",
+        "hinglish": "Ocean images: bands, colour aur context visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Raw signal",
+            "hinglish": "Raw signal"
+          },
+          "detail": {
+            "en": "Digital numbers require calibration and metadata.",
+            "hinglish": "Digital numbers ko calibration aur metadata chahiye."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Masks and corrections",
+            "hinglish": "Masks and corrections"
+          },
+          "detail": {
+            "en": "Cloud, geometry and atmospheric effects are handled explicitly.",
+            "hinglish": "Cloud, geometry aur atmospheric effects explicitly handle hote hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Product and class",
+            "hinglish": "Product and class"
+          },
+          "detail": {
+            "en": "A derived layer needs units, quality flags and validation.",
+            "hinglish": "Derived layer ko units, quality flags aur validation chahiye."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D05-FALSECOLOUR-LAB",
+      "kind": "false-colour-composite",
+      "title": {
+        "en": "False-colour composite",
+        "hinglish": "False-colour composite"
+      },
+      "purpose": {
+        "en": "Change channel assignments and cloud fraction in a local display-only composite.",
+        "hinglish": "Channel assignments aur cloud fraction ko local display-only composite mein change karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter, read the updated visual and write down the unit and interpretation.",
+          "hinglish": "Ek parameter change karo, updated visual read karo aur unit aur interpretation likho."
+        },
+        {
+          "en": "Compare the result with the boundary note; identify which real-world effects are absent.",
+          "hinglish": "Result ko boundary note se compare karo; identify karo kaunse real-world effects absent hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "mapping",
+          "label": {
+            "en": "Channel mapping",
+            "hinglish": "Channel mapping"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "nir-red-green",
+          "unit": "",
+          "options": [
+            {
+              "value": "nir-red-green",
+              "label": {
+                "en": "NIR / red / green",
+                "hinglish": "NIR / red / green"
+              }
+            },
+            {
+              "value": "red-green-blue",
+              "label": {
+                "en": "Natural colour",
+                "hinglish": "Natural colour"
+              }
+            },
+            {
+              "value": "swir-nir-red",
+              "label": {
+                "en": "SWIR / NIR / red",
+                "hinglish": "SWIR / NIR / red"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cloud",
+          "label": {
+            "en": "Cloud fraction",
+            "hinglish": "Cloud fraction"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "defaultValue": 20,
+          "unit": "%"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG, result text and written lesson remain usable without motion or a network connection.",
+        "hinglish": "Labelled SVG, result text aur written lesson motion ya network connection ke bina bhi usable rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are bounded teaching values rather than calibrated satellite scenes.",
+          "hinglish": "Inputs calibrated satellite scenes ke bajay bounded teaching values hain."
+        },
+        {
+          "en": "The displayed relationship is a conceptual model, not a mission algorithm.",
+          "hinglish": "Displayed relationship conceptual model hai, mission algorithm nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No live imagery, cloud mask service, atmospheric correction service or external API is called.",
+          "hinglish": "Koi live imagery, cloud mask service, atmospheric correction service ya external API call nahi hoti."
+        },
+        {
+          "en": "Do not use the output for navigation, operational monitoring, regulatory classification or emergency response.",
+          "hinglish": "Output ko navigation, operational monitoring, regulatory classification ya emergency response ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use the bounded D05 educational model and inspect the stated assumptions and limitations."
+    }
+  ],
+  "applications": [
+    {
+      "en": "False-colour displays help inspect coastal plumes, turbidity boundaries, sea ice and land-water masks.",
+      "hinglish": "False-colour displays coastal plumes, turbidity boundaries, sea ice aur land-water masks inspect karne mein help karte hain."
+    },
+    {
+      "en": "A survey team uses imagery to choose field stations, then measures water properties directly.",
+      "hinglish": "Survey team imagery se field stations choose karti hai aur water properties directly measure karti hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Band metadata, local image display, cloud-mask legend and a notebook for mapping channels to colours.",
+      "hinglish": "Band metadata, local image display, cloud-mask legend aur channels ko colours se map karne ke liye notebook."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L1-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Ocean Images: Bands, Colour and Context relationship to compute the requested quantity.",
+        "hinglish": "Worked Ocean images: bands, colour aur context relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.286,
+      "unit": "index",
+      "tolerance": 0.005719999999999999,
+      "explanation": {
+        "en": "The worked example gives approximately 0.286 index; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 0.286 index deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L1-M03-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Ocean Images: Bands, Colour and Context in a marine workflow?",
+        "hinglish": "Marine workflow mein Ocean images: bands, colour aur context use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Ocean Images: Bands, Colour and Context is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Ocean images: bands, colour aur context bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L1-M03-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L1-M03-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L1-M03-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NASA-MODIS-DATA-2026",
+      "authority": "NASA",
+      "title": "MODIS data products",
+      "urlOrDoi": "https://modis.gsfc.nasa.gov/data/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-MODIS-PRODUCTS",
+        "D05-C-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA product catalogue context for land, atmosphere and ocean variables; a product is not identical to a raw detector signal.",
+        "hinglish": "NASA product catalogue land, atmosphere aur ocean variables ka context deta hai; product raw detector signal ke equal nahi hota."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEE-IMAGE-OVERVIEW-2026",
+      "authority": "Google",
+      "title": "Earth Engine image overview",
+      "urlOrDoi": "https://developers.google.com/earth-engine/guides/image_overview",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-GEE-IMAGES",
+        "D05-C-BANDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Google documents image bands, properties and projections; the local PELAGOS laboratory is not an Earth Engine client.",
+        "hinglish": "Google image bands, properties aur projections document karta hai; local PELAGOS laboratory Earth Engine client nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-MOD09-GUIDE-2025",
+      "authority": "NASA",
+      "title": "MODIS surface reflectance user guide",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2025-04/MOD09_User_Guide_V5.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-ATMOSPHERIC-CORRECTION",
+        "D05-C-REFLECTANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The guide explains surface-reflectance processing and atmospheric effects; algorithm coefficients and collection versions must be checked for an actual product.",
+        "hinglish": "Guide surface-reflectance processing aur atmospheric effects explain karta hai; actual product ke liye algorithm coefficients aur collection version check karna zaroori hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual and bounded laboratory. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L2-M05-C01-L01",
+    "D05-L2-M06-C01-L01"
+  ]
+}

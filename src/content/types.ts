@@ -78,7 +78,7 @@ export interface AnimationFrame {
 
 export interface AnimationRecord {
   id: string;
-  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'physics-process' | 'ocean-cross-section' | 'depth-profile' | 'wave-tide' | 'circulation-map' | 'ocean-process' | 'plate-tectonics' | 'trench-formation' | 'sediment-deposition' | 'geologic-cross-section' | 'seabed-terrain' | 'geophysical-survey' | 'survey-line-plan' | 'beam-coverage' | 'tidal-correction' | 'point-cloud-grid' | 'chart-production' | 'gis-layer-stack' | 'projection-distortion' | 'spatial-overlay' | 'terrain-analysis' | 'map-layout';
+  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'physics-process' | 'ocean-cross-section' | 'depth-profile' | 'wave-tide' | 'circulation-map' | 'ocean-process' | 'plate-tectonics' | 'trench-formation' | 'sediment-deposition' | 'geologic-cross-section' | 'seabed-terrain' | 'geophysical-survey' | 'survey-line-plan' | 'beam-coverage' | 'tidal-correction' | 'point-cloud-grid' | 'chart-production' | 'gis-layer-stack' | 'projection-distortion' | 'spatial-overlay' | 'terrain-analysis' | 'map-layout' | 'em-spectrum' | 'sensor-orbit' | 'preprocessing-pipeline' | 'radiative-transfer' | 'validation-matrix';
   title: LocalizedText;
   mechanism: LocalizedText;
   controls: Array<'play' | 'pause' | 'restart' | 'step-forward' | 'step-back' | 'speed'>;
@@ -116,7 +116,12 @@ export type LaboratoryKind =
   | 'point-cloud-cleaning'
   | 'bathymetric-gridding'
   | 'seabed-3d-visualization'
-  | 'gis-map-explorer';
+  | 'gis-map-explorer'
+  | 'spectral-band-explorer'
+  | 'resolution-comparison'
+  | 'false-colour-composite'
+  | 'time-series-analysis'
+  | 'marine-observation-dashboard';
 
 export interface LaboratoryParameterOption {
   value: string;

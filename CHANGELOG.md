@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.0 — Phase 05 D05 Satellite Remote Sensing batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D05 lesson packages covering electromagnetic radiation, spectral signatures, optical/thermal/microwave sensing, SAR, LiDAR, altimetry, orbits, four resolution types, preprocessing, atmospheric and water-column effects, classification, change detection, validation, marine applications and open Earth-observation workflows.
+- Added five procedural satellite-observation SVG visual types and five bounded laboratories: spectral-band explorer, resolution comparison, false-colour composite, marine time-series analysis and direct-versus-derived observation dashboard.
+- Added official checked source candidates for ESA Sentinel, USGS Landsat, NASA MODIS/Earthdata/SWOT, ISRO EOS-06/Oceansat-3, Google Earth Engine and Copernicus Marine, with current-status and account/access review queued.
+- Added a clearly synthetic offline marine-observation CSV and a six-deliverable remote-sensing evidence portfolio capstone; no live imagery or external API is required by the core app.
+- Added schema, registry, unit and Playwright coverage for D05 visuals, labs, synthetic provenance and capstone validation; all D05 packages remain `needs-verification` pending human review.
+
 ## 0.11.0 — Phase 05 D04 GIS & Geospatial Engineering batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D04 lesson packages covering GIS fundamentals, spatial thinking, vector/raster data, topology, spatial databases, CRS and projections, datum transformations, georeferencing, digitization, joins, buffers, overlays, interpolation, terrain, DEMs, 3D GIS, uncertainty, web mapping and marine spatial planning.

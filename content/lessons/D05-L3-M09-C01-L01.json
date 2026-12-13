@@ -1,0 +1,748 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L3-M09-C01-L01",
+  "title": {
+    "en": "Validation and Error Analysis",
+    "hinglish": "Validation aur error analysis"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L3",
+  "moduleId": "D05-L3-M09",
+  "chapterId": "D05-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 72,
+  "prerequisites": [
+    {
+      "id": "D05-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Validation and Error Analysis using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Validation aur error analysis ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Validation and Error Analysis example with explicit units and assumptions.",
+      "hinglish": "Validation aur error analysis ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Validation and Error Analysis to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Validation aur error analysis ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Validation asks whether a product or classification is fit for a stated purpose. It is not a single percentage. Matchups need collocation, time and scale choices; regression products need bias, RMSE, spread and residual inspection; classifications need independent reference labels and class-wise metrics. The validation design defines what a result can support.",
+      "sections": [
+        {
+          "id": "matchup",
+          "heading": "Match the right things",
+          "paragraphs": [
+            "A satellite estimate and in-situ measurement may represent different depths, footprints, times and physical definitions. A surface skin temperature is not automatically the same as a bulk water temperature. Matchup windows and averaging can reduce random mismatch but can also hide small-scale structure."
+          ],
+          "bullets": [
+            "Write the matchup rule before looking at the result."
+          ]
+        },
+        {
+          "id": "metrics",
+          "heading": "Error metrics answer different questions",
+          "paragraphs": [
+            "Bias shows systematic signed difference; absolute error shows magnitude; RMSE weights larger residuals; correlation describes co-variation, not agreement; confusion matrices describe categorical decisions. A low RMSE can coexist with a biased subset or poor performance at extremes."
+          ],
+          "bullets": [
+            "Report units and sample count with every metric."
+          ]
+        },
+        {
+          "id": "independence",
+          "heading": "Validation needs independence and scope",
+          "paragraphs": [
+            "Using training pixels as validation makes an accuracy estimate optimistic. Spatial, temporal or platform dependence can make a large sample less independent than it appears. A validation statement should say where, when, what class or variable, which product version, how many samples and what uncertainty were used."
+          ],
+          "bullets": [
+            "A validation result has an area of validity, not universal authority."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Validation poochta hai product ya classification stated purpose ke liye fit hai ya nahi. Yeh single percentage nahi. Matchups ko collocation, time aur scale choices chahiye; regression products ko bias, RMSE, spread aur residual inspection chahiye; classifications ko independent reference labels aur class-wise metrics chahiye. Validation design define karta hai result kya support kar sakta hai.",
+      "sections": [
+        {
+          "id": "matchup",
+          "heading": "Right things ko match karo",
+          "paragraphs": [
+            "Satellite estimate aur in-situ measurement different depths, footprints, times aur physical definitions represent kar sakte hain. Surface skin temperature automatically bulk water temperature ke same nahi. Matchup windows aur averaging random mismatch reduce kar sakte hain par small-scale structure hide bhi kar sakte hain."
+          ],
+          "bullets": [
+            "Result dekhne se pehle matchup rule likho."
+          ]
+        },
+        {
+          "id": "metrics",
+          "heading": "Error metrics different questions answer karte hain",
+          "paragraphs": [
+            "Bias systematic signed difference show karta hai; absolute error magnitude; RMSE larger residuals ko weight karta hai; correlation co-variation describe karta hai, agreement nahi; confusion matrices categorical decisions describe karti hain. Low RMSE biased subset ya extremes par poor performance ke saath coexist kar sakta hai."
+          ],
+          "bullets": [
+            "Har metric ke saath units aur sample count report karo."
+          ]
+        },
+        {
+          "id": "independence",
+          "heading": "Validation ko independence aur scope chahiye",
+          "paragraphs": [
+            "Training pixels ko validation ke roop mein use karna accuracy estimate ko optimistic banata hai. Spatial, temporal ya platform dependence large sample ko less independent bana sakti hai. Validation statement ko batana chahiye kahan, kab, kaunsa class ya variable, kaunsa product version, kitne samples aur kya uncertainty use hui."
+          ],
+          "bullets": [
+            "Validation result ki validity area hoti hai, universal authority nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Bias",
+      "definition": {
+        "en": "A systematic signed difference between estimates and reference values.",
+        "hinglish": "Estimates aur reference values ke beech systematic signed difference."
+      }
+    },
+    {
+      "term": "RMSE",
+      "definition": {
+        "en": "The square root of mean squared residuals, in the variable’s units.",
+        "hinglish": "Mean squared residuals ka square root, variable ki units mein."
+      }
+    },
+    {
+      "term": "Independent validation",
+      "definition": {
+        "en": "A check using reference information not used to fit or tune the evaluated result.",
+        "hinglish": "Aisi reference information se check jo evaluated result fit ya tune karne mein use nahi hui."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M09-RMSE",
+      "latex": "RMSE = \\sqrt{\\frac{1}{n}\\sum_i (p_i-o_i)^2}",
+      "caption": {
+        "en": "Root mean square error for predicted p and observed o values.",
+        "hinglish": "Predicted p aur observed o values ke liye root mean square error."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "RMSE",
+          "name": {
+            "en": "root mean square error",
+            "hinglish": "root mean square error"
+          },
+          "unit": "variable unit",
+          "meaning": {
+            "en": "typical residual magnitude with larger errors weighted",
+            "hinglish": "larger errors weighted typical residual magnitude"
+          }
+        },
+        {
+          "symbol": "p_i",
+          "name": {
+            "en": "prediction",
+            "hinglish": "prediction"
+          },
+          "unit": "variable unit",
+          "meaning": {
+            "en": "estimated value",
+            "hinglish": "estimated value"
+          }
+        },
+        {
+          "symbol": "o_i",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "variable unit",
+          "meaning": {
+            "en": "reference value",
+            "hinglish": "reference value"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "sample count",
+            "hinglish": "sample count"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "number of pairs",
+            "hinglish": "pairs ki sankhya"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M09-RMSE",
+      "title": {
+        "en": "Compute a three-pair RMSE",
+        "hinglish": "Three-pair RMSE compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "Residuals = 1, 2 and 2 units",
+          "hinglish": "Residuals = 1, 2 aur 2 units"
+        }
+      ],
+      "steps": [
+        {
+          "en": "RMSE = √((1² + 2² + 2²)/3).",
+          "hinglish": "RMSE = √((1² + 2² + 2²)/3)."
+        },
+        {
+          "en": "RMSE = √(9/3) = √3 = 1.73 units.",
+          "hinglish": "RMSE = √(9/3) = √3 = 1.73 units."
+        }
+      ],
+      "result": {
+        "en": "The illustrative RMSE is 1.73 units.",
+        "hinglish": "Illustrative RMSE 1.73 units hai."
+      },
+      "interpretation": {
+        "en": "It summarises these three residuals only; it does not prove product quality across an ocean.",
+        "hinglish": "Yeh sirf in three residuals ko summarise karta hai; poore ocean par product quality prove nahi karta."
+      },
+      "significantFigures": {
+        "en": "Report the residual definition, sample count and product units.",
+        "hinglish": "Residual definition, sample count aur product units report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Validation and Error Analysis: original educational remote-sensing visual",
+        "hinglish": "Validation aur error analysis: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Validation and Error Analysis with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Validation aur error analysis ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L3-M09-AN01",
+      "type": "validation-matrix",
+      "title": {
+        "en": "Validation and Error Analysis visual model",
+        "hinglish": "Validation aur error analysis visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Reference and estimate",
+            "hinglish": "Reference and estimate"
+          },
+          "detail": {
+            "en": "Independent observations or labels provide a comparison basis.",
+            "hinglish": "Independent observations ya labels comparison basis provide karte hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Error table",
+            "hinglish": "Error table"
+          },
+          "detail": {
+            "en": "Confusion, bias and residuals reveal different failure modes.",
+            "hinglish": "Confusion, bias aur residuals different failure modes dikhate hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Qualified claim",
+            "hinglish": "Qualified claim"
+          },
+          "detail": {
+            "en": "A result is bounded by sampling, uncertainty and validation design.",
+            "hinglish": "Result sampling, uncertainty aur validation design se bounded hota hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D05-DASHBOARD-LAB",
+      "kind": "marine-observation-dashboard",
+      "title": {
+        "en": "Marine observation dashboard",
+        "hinglish": "Marine observation dashboard"
+      },
+      "purpose": {
+        "en": "Distinguish a direct/calibrated signal from a derived geophysical product and show a local quality flag.",
+        "hinglish": "Direct/calibrated signal aur derived geophysical product distinguish karo aur local quality flag show karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter, read the updated visual and write down the unit and interpretation.",
+          "hinglish": "Ek parameter change karo, updated visual read karo aur unit aur interpretation likho."
+        },
+        {
+          "en": "Compare the result with the boundary note; identify which real-world effects are absent.",
+          "hinglish": "Result ko boundary note se compare karo; identify karo kaunse real-world effects absent hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "product",
+          "label": {
+            "en": "Product",
+            "hinglish": "Product"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "sst",
+          "unit": "",
+          "options": [
+            {
+              "value": "sst",
+              "label": {
+                "en": "SST",
+                "hinglish": "SST"
+              }
+            },
+            {
+              "value": "chlorophyll",
+              "label": {
+                "en": "Chlorophyll",
+                "hinglish": "Chlorophyll"
+              }
+            },
+            {
+              "value": "ssh",
+              "label": {
+                "en": "Sea-surface height",
+                "hinglish": "Sea-surface height"
+              }
+            },
+            {
+              "value": "wind",
+              "label": {
+                "en": "Ocean wind",
+                "hinglish": "Ocean wind"
+              }
+            },
+            {
+              "value": "ice",
+              "label": {
+                "en": "Sea ice",
+                "hinglish": "Sea ice"
+              }
+            }
+          ]
+        },
+        {
+          "id": "level",
+          "label": {
+            "en": "Observation stage",
+            "hinglish": "Observation stage"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "derived",
+          "unit": "",
+          "options": [
+            {
+              "value": "direct",
+              "label": {
+                "en": "Calibrated/direct signal",
+                "hinglish": "Calibrated/direct signal"
+              }
+            },
+            {
+              "value": "derived",
+              "label": {
+                "en": "Derived product",
+                "hinglish": "Derived product"
+              }
+            }
+          ]
+        },
+        {
+          "id": "quality",
+          "label": {
+            "en": "Illustrative quality flag",
+            "hinglish": "Illustrative quality flag"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "defaultValue": 80,
+          "unit": "%"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG, result text and written lesson remain usable without motion or a network connection.",
+        "hinglish": "Labelled SVG, result text aur written lesson motion ya network connection ke bina bhi usable rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are bounded teaching values rather than calibrated satellite scenes.",
+          "hinglish": "Inputs calibrated satellite scenes ke bajay bounded teaching values hain."
+        },
+        {
+          "en": "The displayed relationship is a conceptual model, not a mission algorithm.",
+          "hinglish": "Displayed relationship conceptual model hai, mission algorithm nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No live imagery, cloud mask service, atmospheric correction service or external API is called.",
+          "hinglish": "Koi live imagery, cloud mask service, atmospheric correction service ya external API call nahi hoti."
+        },
+        {
+          "en": "Do not use the output for navigation, operational monitoring, regulatory classification or emergency response.",
+          "hinglish": "Output ko navigation, operational monitoring, regulatory classification ya emergency response ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use the bounded D05 educational model and inspect the stated assumptions and limitations."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Validation supports SST, chlorophyll, SSH, wind, sea-ice and coastal-change products when reference design is appropriate.",
+      "hinglish": "Validation SST, chlorophyll, SSH, wind, sea-ice aur coastal-change products ko support karti hai jab reference design appropriate ho."
+    },
+    {
+      "en": "A hydrographic or expedition team uses independent observations to decide whether satellite context is sufficient for planning.",
+      "hinglish": "Hydrographic ya expedition team independent observations se decide karti hai satellite context planning ke liye sufficient hai ya nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Reference observations, matchup table, confusion matrix, residual plot, metric calculator and a scope statement.",
+      "hinglish": "Reference observations, matchup table, confusion matrix, residual plot, metric calculator aur scope statement."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Validation and Error Analysis relationship to compute the requested quantity.",
+        "hinglish": "Worked Validation aur error analysis relationship use karke requested quantity compute karo."
+      },
+      "answer": 1.73,
+      "unit": "RMSE unit",
+      "tolerance": 0.0346,
+      "explanation": {
+        "en": "The worked example gives approximately 1.73 RMSE unit; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 1.73 RMSE unit deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Validation and Error Analysis in a marine workflow?",
+        "hinglish": "Marine workflow mein Validation aur error analysis use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Validation and Error Analysis is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Validation aur error analysis bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L3-M09-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L3-M09-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L3-M09-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NASA-EARTHDATA-PROCESSING-2024",
+      "authority": "NASA Earth Science Data Systems",
+      "title": "EOSDIS data processing levels",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2024-02/ESDS-RFC-050-EOSDIS-Processing%20Levels-v1.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-PROCESSING-LEVELS",
+        "D05-C-DIRECT-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA processing-level definitions distinguish raw/calibrated, derived geophysical, gridded and model/analysis products; the local lesson uses them as a vocabulary scaffold.",
+        "hinglish": "NASA processing-level definitions raw/calibrated, derived geophysical, gridded aur model/analysis products distinguish karti hain; local lesson inhe vocabulary scaffold ki tarah use karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-COPERNICUS-MARINE-DATASTORE-2026",
+      "authority": "Copernicus Marine Service",
+      "title": "Copernicus Marine Data Store",
+      "urlOrDoi": "https://data.marine.copernicus.eu/products",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-COPERNICUS-MARINE",
+        "D05-C-NETCDF"
+      ],
+      "scopeAndLimitations": {
+        "en": "Official catalogue for satellite, model and in-situ ocean products; access, licences and product versions need current checking.",
+        "hinglish": "Satellite, model aur in-situ ocean products ka official catalogue; access, licences aur product versions current checking maangte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-MODIS-DATA-2026",
+      "authority": "NASA",
+      "title": "MODIS data products",
+      "urlOrDoi": "https://modis.gsfc.nasa.gov/data/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-MODIS-PRODUCTS",
+        "D05-C-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA product catalogue context for land, atmosphere and ocean variables; a product is not identical to a raw detector signal.",
+        "hinglish": "NASA product catalogue land, atmosphere aur ocean variables ka context deta hai; product raw detector signal ke equal nahi hota."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual and bounded laboratory. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L4-M10-C01-L01",
+    "D05-L4-M11-C01-L01"
+  ]
+}

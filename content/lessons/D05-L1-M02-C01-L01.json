@@ -1,0 +1,757 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L1-M02-C01-L01",
+  "title": {
+    "en": "Light, Wavelengths and Pixels",
+    "hinglish": "Light, wavelengths aur pixels"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L1",
+  "moduleId": "D05-L1-M02",
+  "chapterId": "D05-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 52,
+  "prerequisites": [
+    {
+      "id": "D05-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Light, Wavelengths and Pixels using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Light, wavelengths aur pixels ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Light, Wavelengths and Pixels example with explicit units and assumptions.",
+      "hinglish": "Light, wavelengths aur pixels ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Light, Wavelengths and Pixels to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Light, wavelengths aur pixels ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A pixel is a sample with a footprint, not a tiny photograph with unlimited detail. Spectral resolution describes how finely wavelengths are separated; spatial resolution describes footprint size; temporal resolution describes repeat timing; radiometric resolution describes signal quantisation. Marine interpretation depends on all four.",
+      "sections": [
+        {
+          "id": "spectrum",
+          "heading": "Bands are windows, not labels",
+          "paragraphs": [
+            "A band records a wavelength interval with a response function. Water, sediment, vegetation, foam and clouds can have different reflectance or emission patterns, but those patterns overlap and vary with angle, atmosphere, depth and concentration. A “blue pixel” is therefore a measurement in a defined band, not proof of clean water."
+          ],
+          "bullets": [
+            "Record band centre, bandwidth, units and processing level."
+          ]
+        },
+        {
+          "id": "resolution",
+          "heading": "Four resolution questions",
+          "paragraphs": [
+            "A 10 m pixel samples a smaller area than a 250 m pixel, but a small footprint can still have geolocation error, mixed target content or weak signal. A faster revisit can help cloud gaps; a narrow spectral band can improve discrimination; more radiometric levels do not remove atmospheric contamination."
+          ],
+          "bullets": [
+            "Never use “resolution” without naming which kind."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Pixels in coastal water",
+          "paragraphs": [
+            "Coastal water often mixes water, bottom, land, foam, boats and aerosol effects inside one footprint. The pixel value can be valid as a radiometric measurement yet difficult to invert into chlorophyll, turbidity or bathymetry. Resolution is therefore part of the question design, not a simple quality score."
+          ],
+          "bullets": [
+            "Inspect coastlines and shallow water at the scale of the claim."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Pixel footprint wala sample hai, unlimited detail wala tiny photograph nahi. Spectral resolution wavelength separation ki fineness batati hai; spatial resolution footprint size; temporal resolution repeat timing; radiometric resolution signal quantisation batati hai. Marine interpretation in chaaron par depend karti hai.",
+      "sections": [
+        {
+          "id": "spectrum",
+          "heading": "Bands windows hain, labels nahi",
+          "paragraphs": [
+            "Band response function ke saath wavelength interval record karta hai. Water, sediment, vegetation, foam aur clouds ke reflectance ya emission patterns different ho sakte hain, par angle, atmosphere, depth aur concentration ke saath overlap aur vary karte hain. “Blue pixel” defined band ka measurement hai, clean water ka proof nahi."
+          ],
+          "bullets": [
+            "Band centre, bandwidth, units aur processing level record karo."
+          ]
+        },
+        {
+          "id": "resolution",
+          "heading": "Chaar resolution questions",
+          "paragraphs": [
+            "10 m pixel 250 m pixel se smaller area sample karta hai, par small footprint mein bhi geolocation error, mixed target content ya weak signal ho sakta hai. Faster revisit cloud gaps mein help kar sakta hai; narrow spectral band discrimination improve kar sakta hai; more radiometric levels atmospheric contamination remove nahi karte."
+          ],
+          "bullets": [
+            "Resolution bolte waqt kind name karo."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Coastal water mein pixels",
+          "paragraphs": [
+            "Coastal water mein ek footprint ke andar water, bottom, land, foam, boats aur aerosol effects mix ho sakte hain. Pixel value radiometric measurement ke roop mein valid ho sakta hai par chlorophyll, turbidity ya bathymetry mein invert karna difficult ho sakta hai. Isliye resolution question design ka part hai, simple quality score nahi."
+          ],
+          "bullets": [
+            "Claim ki scale par coastline aur shallow water inspect karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Spectral signature",
+      "definition": {
+        "en": "A pattern of response across wavelengths for a target and observation condition.",
+        "hinglish": "Target aur observation condition ke liye wavelengths ke across response pattern."
+      }
+    },
+    {
+      "term": "Mixed pixel",
+      "definition": {
+        "en": "A footprint containing more than one target or process.",
+        "hinglish": "Aisa footprint jisme ek se zyada target ya process ho."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M02-PIXELS",
+      "latex": "N = W / p",
+      "caption": {
+        "en": "Approximate number of pixels across a target width.",
+        "hinglish": "Target width ke across approximate pixels ki sankhya."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "N",
+          "name": {
+            "en": "pixel count",
+            "hinglish": "pixel count"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "number of samples across a width",
+            "hinglish": "width ke across samples ki sankhya"
+          }
+        },
+        {
+          "symbol": "W",
+          "name": {
+            "en": "target width",
+            "hinglish": "target width"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "width of the target",
+            "hinglish": "target ki width"
+          }
+        },
+        {
+          "symbol": "p",
+          "name": {
+            "en": "pixel size",
+            "hinglish": "pixel size"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "nominal ground sampling distance",
+            "hinglish": "nominal ground sampling distance"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M02-PIXELS",
+      "title": {
+        "en": "Compare 10 m and 30 m pixel areas",
+        "hinglish": "10 m aur 30 m pixel areas compare karo"
+      },
+      "knownValues": [
+        {
+          "en": "Pixel A = 10 m × 10 m",
+          "hinglish": "Pixel A = 10 m × 10 m"
+        },
+        {
+          "en": "Pixel B = 30 m × 30 m",
+          "hinglish": "Pixel B = 30 m × 30 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "A₁ = 100 m² and A₂ = 900 m².",
+          "hinglish": "A₁ = 100 m² aur A₂ = 900 m²."
+        },
+        {
+          "en": "A₂/A₁ = 900/100 = 9.",
+          "hinglish": "A₂/A₁ = 900/100 = 9."
+        }
+      ],
+      "result": {
+        "en": "A 30 m square pixel covers nine times the area of a 10 m square pixel.",
+        "hinglish": "30 m square pixel, 10 m square pixel se nine times area cover karta hai."
+      },
+      "interpretation": {
+        "en": "This is a footprint comparison only; it does not compare accuracy or retrieval quality.",
+        "hinglish": "Yeh sirf footprint comparison hai; accuracy ya retrieval quality compare nahi karta."
+      },
+      "significantFigures": {
+        "en": "The ratio is exact for the stated square-pixel teaching model.",
+        "hinglish": "Stated square-pixel teaching model ke liye ratio exact hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Light, Wavelengths and Pixels: original educational remote-sensing visual",
+        "hinglish": "Light, wavelengths aur pixels: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Light, Wavelengths and Pixels with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Light, wavelengths aur pixels ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L1-M02-AN01",
+      "type": "em-spectrum",
+      "title": {
+        "en": "Light, Wavelengths and Pixels visual model",
+        "hinglish": "Light, wavelengths aur pixels visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Energy reaches a sensor",
+            "hinglish": "Energy reaches a sensor"
+          },
+          "detail": {
+            "en": "Radiation is described by wavelength, frequency and energy.",
+            "hinglish": "Radiation ko wavelength, frequency aur energy se describe karte hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Target interacts",
+            "hinglish": "Target interacts"
+          },
+          "detail": {
+            "en": "Reflection, absorption and emission make a spectral pattern.",
+            "hinglish": "Reflection, absorption aur emission spectral pattern banate hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Pixel becomes a value",
+            "hinglish": "Pixel becomes a value"
+          },
+          "detail": {
+            "en": "Calibration and metadata are needed before interpretation.",
+            "hinglish": "Interpretation se pehle calibration aur metadata chahiye."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D05-SPECTRAL-LAB",
+      "kind": "spectral-band-explorer",
+      "title": {
+        "en": "Spectral band explorer",
+        "hinglish": "Spectral band explorer"
+      },
+      "purpose": {
+        "en": "Explore how a selected wavelength and target alter an illustrative spectral signature.",
+        "hinglish": "Selected wavelength aur target illustrative spectral signature ko kaise alter karte hain, explore karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter, read the updated visual and write down the unit and interpretation.",
+          "hinglish": "Ek parameter change karo, updated visual read karo aur unit aur interpretation likho."
+        },
+        {
+          "en": "Compare the result with the boundary note; identify which real-world effects are absent.",
+          "hinglish": "Result ko boundary note se compare karo; identify karo kaunse real-world effects absent hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "wavelength",
+          "label": {
+            "en": "Band centre",
+            "hinglish": "Band centre"
+          },
+          "type": "number",
+          "min": 400,
+          "max": 1300,
+          "step": 5,
+          "defaultValue": 665,
+          "unit": "nm"
+        },
+        {
+          "id": "target",
+          "label": {
+            "en": "Target",
+            "hinglish": "Target"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "water",
+          "unit": "",
+          "options": [
+            {
+              "value": "water",
+              "label": {
+                "en": "Clear water",
+                "hinglish": "Clear water"
+              }
+            },
+            {
+              "value": "sediment",
+              "label": {
+                "en": "Suspended sediment",
+                "hinglish": "Suspended sediment"
+              }
+            },
+            {
+              "value": "vegetation",
+              "label": {
+                "en": "Vegetation edge",
+                "hinglish": "Vegetation edge"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG, result text and written lesson remain usable without motion or a network connection.",
+        "hinglish": "Labelled SVG, result text aur written lesson motion ya network connection ke bina bhi usable rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are bounded teaching values rather than calibrated satellite scenes.",
+          "hinglish": "Inputs calibrated satellite scenes ke bajay bounded teaching values hain."
+        },
+        {
+          "en": "The displayed relationship is a conceptual model, not a mission algorithm.",
+          "hinglish": "Displayed relationship conceptual model hai, mission algorithm nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No live imagery, cloud mask service, atmospheric correction service or external API is called.",
+          "hinglish": "Koi live imagery, cloud mask service, atmospheric correction service ya external API call nahi hoti."
+        },
+        {
+          "en": "Do not use the output for navigation, operational monitoring, regulatory classification or emergency response.",
+          "hinglish": "Output ko navigation, operational monitoring, regulatory classification ya emergency response ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use the bounded D05 educational model and inspect the stated assumptions and limitations."
+    },
+    {
+      "id": "D05-RESOLUTION-LAB",
+      "kind": "resolution-comparison",
+      "title": {
+        "en": "Resolution comparison",
+        "hinglish": "Resolution comparison"
+      },
+      "purpose": {
+        "en": "Compare pixel footprint and the number of pixels spanning a target width.",
+        "hinglish": "Pixel footprint aur target width span karne wale pixels compare karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter, read the updated visual and write down the unit and interpretation.",
+          "hinglish": "Ek parameter change karo, updated visual read karo aur unit aur interpretation likho."
+        },
+        {
+          "en": "Compare the result with the boundary note; identify which real-world effects are absent.",
+          "hinglish": "Result ko boundary note se compare karo; identify karo kaunse real-world effects absent hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "pixelSize",
+          "label": {
+            "en": "Pixel size",
+            "hinglish": "Pixel size"
+          },
+          "type": "number",
+          "min": 5,
+          "max": 250,
+          "step": 5,
+          "defaultValue": 10,
+          "unit": "m"
+        },
+        {
+          "id": "targetWidth",
+          "label": {
+            "en": "Target width",
+            "hinglish": "Target width"
+          },
+          "type": "number",
+          "min": 20,
+          "max": 500,
+          "step": 10,
+          "defaultValue": 100,
+          "unit": "m"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG, result text and written lesson remain usable without motion or a network connection.",
+        "hinglish": "Labelled SVG, result text aur written lesson motion ya network connection ke bina bhi usable rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are bounded teaching values rather than calibrated satellite scenes.",
+          "hinglish": "Inputs calibrated satellite scenes ke bajay bounded teaching values hain."
+        },
+        {
+          "en": "The displayed relationship is a conceptual model, not a mission algorithm.",
+          "hinglish": "Displayed relationship conceptual model hai, mission algorithm nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No live imagery, cloud mask service, atmospheric correction service or external API is called.",
+          "hinglish": "Koi live imagery, cloud mask service, atmospheric correction service ya external API call nahi hoti."
+        },
+        {
+          "en": "Do not use the output for navigation, operational monitoring, regulatory classification or emergency response.",
+          "hinglish": "Output ko navigation, operational monitoring, regulatory classification ya emergency response ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use the bounded D05 educational model and inspect the stated assumptions and limitations."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Band choice and resolution influence coastal plume, sea-ice edge and shallow-water interpretation.",
+      "hinglish": "Band choice aur resolution coastal plume, sea-ice edge aur shallow-water interpretation ko influence karte hain."
+    },
+    {
+      "en": "A remote-sensing analyst matches pixel scale to the spatial scale of a survey or monitoring question.",
+      "hinglish": "Remote-sensing analyst pixel scale ko survey ya monitoring question ki spatial scale se match karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Band metadata, pixel-size table, labelled spectral visual and a calculator.",
+      "hinglish": "Band metadata, pixel-size table, labelled spectral visual aur calculator."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L1-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Light, Wavelengths and Pixels relationship to compute the requested quantity.",
+        "hinglish": "Worked Light, wavelengths aur pixels relationship use karke requested quantity compute karo."
+      },
+      "answer": 9,
+      "unit": "ratio",
+      "tolerance": 0.18,
+      "explanation": {
+        "en": "The worked example gives approximately 9 ratio; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 9 ratio deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Light, Wavelengths and Pixels in a marine workflow?",
+        "hinglish": "Marine workflow mein Light, wavelengths aur pixels use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Light, Wavelengths and Pixels is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Light, wavelengths aur pixels bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L1-M02-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L1-M02-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L1-M02-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NASA-EARTHDATA-PROCESSING-2024",
+      "authority": "NASA Earth Science Data Systems",
+      "title": "EOSDIS data processing levels",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2024-02/ESDS-RFC-050-EOSDIS-Processing%20Levels-v1.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-PROCESSING-LEVELS",
+        "D05-C-DIRECT-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA processing-level definitions distinguish raw/calibrated, derived geophysical, gridded and model/analysis products; the local lesson uses them as a vocabulary scaffold.",
+        "hinglish": "NASA processing-level definitions raw/calibrated, derived geophysical, gridded aur model/analysis products distinguish karti hain; local lesson inhe vocabulary scaffold ki tarah use karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEE-IMAGE-OVERVIEW-2026",
+      "authority": "Google",
+      "title": "Earth Engine image overview",
+      "urlOrDoi": "https://developers.google.com/earth-engine/guides/image_overview",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-GEE-IMAGES",
+        "D05-C-BANDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Google documents image bands, properties and projections; the local PELAGOS laboratory is not an Earth Engine client.",
+        "hinglish": "Google image bands, properties aur projections document karta hai; local PELAGOS laboratory Earth Engine client nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-MODIS-SPECS-2026",
+      "authority": "NASA",
+      "title": "MODIS specifications",
+      "urlOrDoi": "https://modis.gsfc.nasa.gov/about/specifications.php",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-MODIS",
+        "D05-C-RESOLUTION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA instrument specifications list MODIS spectral bands, spatial sampling and thermal/ocean-colour capabilities; product details vary by collection.",
+        "hinglish": "NASA instrument specifications MODIS spectral bands, spatial sampling aur thermal/ocean-colour capabilities list karti hain; product details collection ke saath vary karte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual and bounded laboratory. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L1-M03-C01-L01",
+    "D05-L2-M04-C01-L01"
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L3-M08-C01-L01",
+  "title": {
+    "en": "Atmospheric and Water-Column Effects",
+    "hinglish": "Atmospheric aur water-column effects"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L3",
+  "moduleId": "D05-L3-M08",
+  "chapterId": "D05-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 70,
+  "prerequisites": [
+    {
+      "id": "D05-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Atmospheric and Water-Column Effects using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Atmospheric aur water-column effects ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Atmospheric and Water-Column Effects example with explicit units and assumptions.",
+      "hinglish": "Atmospheric aur water-column effects ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Atmospheric and Water-Column Effects to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Atmospheric aur water-column effects ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The atmosphere and water column are part of the measurement path. Clouds can block a target; aerosols can add or remove radiance; glint can dominate; land adjacency can contaminate a coastal pixel; water absorption limits optical depth. Correction and masking are therefore model choices with failure modes, not automatic polishing steps.",
+      "sections": [
+        {
+          "id": "atmosphere",
+          "heading": "Clouds are only one part of the atmosphere",
+          "paragraphs": [
+            "A cloud mask can identify opaque or probabilistic cloud contamination, but thin cloud, aerosol, haze, shadow and adjacency can remain. A valid-looking pixel may still be outside an algorithm’s atmospheric assumptions. Quality flags should be carried into statistics and maps."
+          ],
+          "bullets": [
+            "Keep a count of rejected and retained pixels."
+          ]
+        },
+        {
+          "id": "water",
+          "heading": "Optical depth changes with wavelength and water",
+          "paragraphs": [
+            "In clear deep water, photons from a bottom target may be strongly attenuated; in turbid water, scattering can increase but bottom visibility can decline. Shallow-water bathymetry is therefore an inversion problem that needs depth, bottom reflectance, water clarity and geometry assumptions. A colour gradient is not a depth map by itself."
+          ],
+          "bullets": [
+            "State the optical-depth and bottom assumptions beside a bathymetric estimate."
+          ]
+        },
+        {
+          "id": "glint",
+          "heading": "Sun glint and adjacency",
+          "paragraphs": [
+            "Sun glint is a geometry-dependent reflection from the water surface. Adjacency occurs when nearby bright land, cloud or foam contributes to a pixel’s measured signal. Screening and correction can reduce these effects, but the correction itself has uncertainty and may remove valid observations."
+          ],
+          "bullets": [
+            "Do not interpret a corrected value without its correction flag."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Atmosphere aur water column measurement path ka part hain. Clouds target block kar sakte hain; aerosols radiance add ya remove kar sakte hain; glint dominate kar sakta hai; land adjacency coastal pixel contaminate kar sakta hai; water absorption optical depth limit karta hai. Isliye correction aur masking model choices hain, automatic polishing steps nahi.",
+      "sections": [
+        {
+          "id": "atmosphere",
+          "heading": "Clouds atmosphere ka sirf ek part hain",
+          "paragraphs": [
+            "Cloud mask opaque ya probabilistic cloud contamination identify kar sakta hai, par thin cloud, aerosol, haze, shadow aur adjacency remain kar sakte hain. Valid-looking pixel algorithm ke atmospheric assumptions ke bahar ho sakta hai. Quality flags ko statistics aur maps mein carry karo."
+          ],
+          "bullets": [
+            "Rejected aur retained pixels ka count rakho."
+          ]
+        },
+        {
+          "id": "water",
+          "heading": "Optical depth wavelength aur water ke saath change hota hai",
+          "paragraphs": [
+            "Clear deep water mein bottom target se photons strongly attenuate ho sakte hain; turbid water mein scattering increase ho sakti hai par bottom visibility decline kar sakti hai. Shallow-water bathymetry inversion problem hai jise depth, bottom reflectance, water clarity aur geometry assumptions chahiye. Colour gradient apne aap depth map nahi."
+          ],
+          "bullets": [
+            "Bathymetric estimate ke saath optical-depth aur bottom assumptions state karo."
+          ]
+        },
+        {
+          "id": "glint",
+          "heading": "Sun glint aur adjacency",
+          "paragraphs": [
+            "Sun glint water surface se geometry-dependent reflection hai. Adjacency tab hota hai jab nearby bright land, cloud ya foam pixel ke measured signal mein contribute kare. Screening aur correction effects reduce kar sakte hain, par correction khud uncertainty rakhta hai aur valid observations remove kar sakta hai."
+          ],
+          "bullets": [
+            "Correction flag ke bina corrected value interpret mat karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Aerosol",
+      "definition": {
+        "en": "Suspended particles that scatter or absorb radiation in the atmosphere.",
+        "hinglish": "Atmosphere mein suspended particles jo radiation scatter ya absorb karte hain."
+      }
+    },
+    {
+      "term": "Adjacency effect",
+      "definition": {
+        "en": "Contamination of a pixel by radiation from nearby surfaces or targets.",
+        "hinglish": "Nearby surfaces ya targets ki radiation se pixel contamination."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M08-REFLECTANCE",
+      "latex": "\\rho = L/ E",
+      "caption": {
+        "en": "A simplified radiance-to-irradiance ratio used only as a conceptual reflectance scaffold.",
+        "hinglish": "Conceptual reflectance scaffold ke liye simplified radiance-to-irradiance ratio."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "\\rho",
+          "name": {
+            "en": "reflectance proxy",
+            "hinglish": "reflectance proxy"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "dimensionless ratio in this teaching model",
+            "hinglish": "is teaching model ka dimensionless ratio"
+          }
+        },
+        {
+          "symbol": "L",
+          "name": {
+            "en": "radiance proxy",
+            "hinglish": "radiance proxy"
+          },
+          "unit": "W m⁻² sr⁻¹",
+          "meaning": {
+            "en": "illustrative outgoing radiance",
+            "hinglish": "illustrative outgoing radiance"
+          }
+        },
+        {
+          "symbol": "E",
+          "name": {
+            "en": "irradiance proxy",
+            "hinglish": "irradiance proxy"
+          },
+          "unit": "W m⁻²",
+          "meaning": {
+            "en": "illustrative incident irradiance",
+            "hinglish": "illustrative incident irradiance"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M08-REFLECTANCE",
+      "title": {
+        "en": "Compute an illustrative reflectance proxy",
+        "hinglish": "Illustrative reflectance proxy compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "L = 18 W m⁻² sr⁻¹",
+          "hinglish": "L = 18 W m⁻² sr⁻¹"
+        },
+        {
+          "en": "E = 100 W m⁻²",
+          "hinglish": "E = 100 W m⁻²"
+        }
+      ],
+      "steps": [
+        {
+          "en": "ρ = L/E = 18/100.",
+          "hinglish": "ρ = L/E = 18/100."
+        },
+        {
+          "en": "ρ = 0.18 in this teaching convention.",
+          "hinglish": "Is teaching convention mein ρ = 0.18."
+        }
+      ],
+      "result": {
+        "en": "The illustrative reflectance proxy is 0.18.",
+        "hinglish": "Illustrative reflectance proxy 0.18 hai."
+      },
+      "interpretation": {
+        "en": "This is not a mission reflectance algorithm and omits angular, atmospheric and spectral factors.",
+        "hinglish": "Yeh mission reflectance algorithm nahi hai aur angular, atmospheric aur spectral factors omit karta hai."
+      },
+      "significantFigures": {
+        "en": "Keep the proxy label so it is not confused with a product definition.",
+        "hinglish": "Proxy label rakho taaki product definition se confuse na ho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Atmospheric and Water-Column Effects: original educational remote-sensing visual",
+        "hinglish": "Atmospheric aur water-column effects: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Atmospheric and Water-Column Effects with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Atmospheric aur water-column effects ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L3-M08-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L3-M08-AN01",
+      "type": "radiative-transfer",
+      "title": {
+        "en": "Atmospheric and Water-Column Effects visual model",
+        "hinglish": "Atmospheric aur water-column effects visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Incoming path",
+            "hinglish": "Incoming path"
+          },
+          "detail": {
+            "en": "Radiation crosses atmosphere and may scatter or be absorbed.",
+            "hinglish": "Radiation atmosphere cross karte hue scatter ya absorb ho sakti hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Surface or water column",
+            "hinglish": "Surface or water column"
+          },
+          "detail": {
+            "en": "The target changes the signal through reflection, emission and attenuation.",
+            "hinglish": "Target reflection, emission aur attenuation se signal change karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Sensor view",
+            "hinglish": "Sensor view"
+          },
+          "detail": {
+            "en": "The measured signal is an indirect window into a geophysical variable.",
+            "hinglish": "Measured signal geophysical variable ka indirect window hota hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Atmospheric and water-column reasoning is essential for ocean colour, coastal water quality and satellite-derived bathymetry.",
+      "hinglish": "Atmospheric aur water-column reasoning ocean colour, coastal water quality aur satellite-derived bathymetry ke liye essential hai."
+    },
+    {
+      "en": "Field teams measure aerosol, clarity, depth and bottom conditions to test a retrieval’s assumptions.",
+      "hinglish": "Field teams aerosol, clarity, depth aur bottom conditions measure karke retrieval assumptions test karti hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Quality flags, atmospheric-correction guide, sun-glint note, water-column assumptions and a field validation plan.",
+      "hinglish": "Quality flags, atmospheric-correction guide, sun-glint note, water-column assumptions aur field validation plan."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L3-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Atmospheric and Water-Column Effects relationship to compute the requested quantity.",
+        "hinglish": "Worked Atmospheric aur water-column effects relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.18,
+      "unit": "reflectance",
+      "tolerance": 0.0036,
+      "explanation": {
+        "en": "The worked example gives approximately 0.18 reflectance; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 0.18 reflectance deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L3-M08-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Atmospheric and Water-Column Effects in a marine workflow?",
+        "hinglish": "Marine workflow mein Atmospheric aur water-column effects use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Atmospheric and Water-Column Effects is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Atmospheric aur water-column effects bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L3-M08-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L3-M08-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L3-M08-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NASA-MOD09-GUIDE-2025",
+      "authority": "NASA",
+      "title": "MODIS surface reflectance user guide",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2025-04/MOD09_User_Guide_V5.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-ATMOSPHERIC-CORRECTION",
+        "D05-C-REFLECTANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The guide explains surface-reflectance processing and atmospheric effects; algorithm coefficients and collection versions must be checked for an actual product.",
+        "hinglish": "Guide surface-reflectance processing aur atmospheric effects explain karta hai; actual product ke liye algorithm coefficients aur collection version check karna zaroori hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-EARTHDATA-PROCESSING-2024",
+      "authority": "NASA Earth Science Data Systems",
+      "title": "EOSDIS data processing levels",
+      "urlOrDoi": "https://www.earthdata.nasa.gov/s3fs-public/2024-02/ESDS-RFC-050-EOSDIS-Processing%20Levels-v1.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-PROCESSING-LEVELS",
+        "D05-C-DIRECT-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA processing-level definitions distinguish raw/calibrated, derived geophysical, gridded and model/analysis products; the local lesson uses them as a vocabulary scaffold.",
+        "hinglish": "NASA processing-level definitions raw/calibrated, derived geophysical, gridded aur model/analysis products distinguish karti hain; local lesson inhe vocabulary scaffold ki tarah use karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-MODIS-SPECS-2026",
+      "authority": "NASA",
+      "title": "MODIS specifications",
+      "urlOrDoi": "https://modis.gsfc.nasa.gov/about/specifications.php",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-MODIS",
+        "D05-C-RESOLUTION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA instrument specifications list MODIS spectral bands, spatial sampling and thermal/ocean-colour capabilities; product details vary by collection.",
+        "hinglish": "NASA instrument specifications MODIS spectral bands, spatial sampling aur thermal/ocean-colour capabilities list karti hain; product details collection ke saath vary karte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L3-M09-C01-L01",
+    "D05-L4-M10-C01-L01"
+  ]
+}

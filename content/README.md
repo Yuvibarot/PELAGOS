@@ -1,6 +1,6 @@
 # PELAGOS Content Packages
 
-Content is separated from React components and scientific model code. `../content/schema.json` is the presentation-independent contract for lessons, formulas, diagrams, simulations, assessments, flashcards, references, datasets and practical projects. Eighty lesson packages currently live in `lessons/`: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. They are learner-facing but remain `needs-verification` until human review.
+Content is separated from React components and scientific model code. `../content/schema.json` is the presentation-independent contract for lessons, formulas, diagrams, simulations, assessments, flashcards, references, datasets and practical projects. Ninety-one lesson packages currently live in `lessons/`: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D05 satellite remote-sensing lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. They are learner-facing but remain `needs-verification` until human review.
 
 ## Authoring rules
 
@@ -14,6 +14,7 @@ Content is separated from React components and scientific model code. `../conten
 - D02 marine-geology terrain examples must label synthetic versus observed values, preserve source and datum limitations, and never present a perspective SVG as certified bathymetry, a hazard forecast or a mineral-resource estimate.
 - D03 hydrography records must state coordinate and vertical references, correction/sign conventions, data provenance, quality state and intended-use boundaries; synthetic soundings and chart-like visuals are educational and unsuitable for real-world navigation.
 - D04 GIS records must state geometry/attribute representation, CRS and transformation assumptions, scale, source status, dataset limitations and the educational/non-navigation boundary; mixed observed and illustrative geometries must remain visibly separated by provenance.
+- D05 satellite remote-sensing records must name platform/instrument, signal or product level, band/resolution context, cloud and quality masking, atmospheric/water-column limitations, direct-versus-derived status and validation scope. Local data must be labelled synthetic or observed; official portals are workflow references, not hidden live dependencies.
 - `scientifically-reviewed` requires an identified human reviewer and approved source records; a checked URL is not the same as scientific review.
 - Subjective assessments are self-assessed or reviewer-assessed. They must not be presented as automatically judged with human-level accuracy.
 - Invalid lesson JSON is excluded from the runtime registry and shown as a content-integrity error; it is never silently treated as an empty lesson.

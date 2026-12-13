@@ -1,0 +1,168 @@
+{
+  "contentType": "practical-project",
+  "id": "D05-MARINE-REMOTE-SENSING-PORTFOLIO",
+  "title": {
+    "en": "Marine Remote-Sensing Evidence Portfolio",
+    "hinglish": "Marine remote-sensing evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a beginner-to-research evidence packet using the local synthetic table and official mission/data-service documentation. Produce a band/false-colour explanation, preprocessing log, marine time series, direct-versus-derived dashboard, validation note and reproducible source manifest. The portfolio is an educational research exercise, not an operational monitoring or navigation product.",
+    "hinglish": "Local synthetic table aur official mission/data-service documentation use karke beginner-to-research evidence packet banao. Band/false-colour explanation, preprocessing log, marine time series, direct-versus-derived dashboard, validation note aur reproducible source manifest produce karo. Portfolio educational research exercise hai, operational monitoring ya navigation product nahi."
+  },
+  "prerequisites": [
+    {
+      "id": "D05-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L4-M11-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D05 lesson supplies a required remote-sensing portfolio concept.",
+        "hinglish": "Yeh D05 lesson remote-sensing portfolio ka required concept provide karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A sensor-and-band memo distinguishing passive/active measurement, spectral bands, four resolution types and a stated marine question.",
+      "hinglish": "Passive/active measurement, spectral bands, four resolution types aur stated marine question distinguish karta sensor-and-band memo."
+    },
+    {
+      "en": "A preprocessing ledger with calibration, geolocation, cloud/quality masks, atmospheric correction concept and version/provenance fields.",
+      "hinglish": "Calibration, geolocation, cloud/quality masks, atmospheric correction concept aur version/provenance fields wala preprocessing ledger."
+    },
+    {
+      "en": "A false-colour or band-ratio figure with channel mapping, units, cloud/glint/adjacency caveats and no unsupported class claim.",
+      "hinglish": "Channel mapping, units, cloud/glint/adjacency caveats aur unsupported class claim ke bina false-colour ya band-ratio figure."
+    },
+    {
+      "en": "A time-series chart from the labelled synthetic CSV plus a statement of why it is not a real satellite observation record.",
+      "hinglish": "Labelled synthetic CSV se time-series chart aur yeh statement ki yeh real satellite observation record nahi."
+    },
+    {
+      "en": "A validation note with reference source, matchup scale, error metric, sample count, uncertainty and scope of validity.",
+      "hinglish": "Reference source, matchup scale, error metric, sample count, uncertainty aur validity scope wala validation note."
+    },
+    {
+      "en": "A reproducible source manifest naming official ESA, USGS, NASA, ISRO, Google Earth Engine and Copernicus Marine records used for context.",
+      "hinglish": "Context ke liye used official ESA, USGS, NASA, ISRO, Google Earth Engine aur Copernicus Marine records name karta reproducible source manifest."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Physics: radiation, sensor interaction, atmosphere, water column and retrieval boundaries are explained with units.",
+      "hinglish": "Physics: radiation, sensor interaction, atmosphere, water column aur retrieval boundaries units ke saath explain hain."
+    },
+    {
+      "en": "Workflow: sources, versions, filters, masks, formulas and outputs can be followed by another learner.",
+      "hinglish": "Workflow: sources, versions, filters, masks, formulas aur outputs another learner follow kar sakta hai."
+    },
+    {
+      "en": "Validation: direct, derived, illustrative and synthetic evidence are separated; uncertainty is visible.",
+      "hinglish": "Validation: direct, derived, illustrative aur synthetic evidence separate hain; uncertainty visible hai."
+    },
+    {
+      "en": "Communication: figures are accessible, bilingual, source-labelled and explicit that they are unsuitable for navigation or emergency response.",
+      "hinglish": "Communication: figures accessible, bilingual, source-labelled hain aur navigation/emergency response ke liye unsuitable explicitly stated hai."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This portfolio is offline educational work. Do not use its imagery, classifications, dashboards, oil-like anomaly screens, coastal-change maps, sea-level interpretations or bathymetry estimates for navigation, emergency response, legal enforcement, operational monitoring, engineering or regulatory decisions.",
+    "hinglish": "Yeh portfolio offline educational work hai. Iski imagery, classifications, dashboards, oil-like anomaly screens, coastal-change maps, sea-level interpretations ya bathymetry estimates ko navigation, emergency response, legal enforcement, operational monitoring, engineering ya regulatory decisions mein use mat karo."
+  },
+  "sourceRequirements": [
+    "REF-ESA-SENTINEL-MISSIONS-2026",
+    "REF-ESA-SENTINEL1-2026",
+    "REF-USGS-LANDSAT-MISSIONS-2026",
+    "REF-NASA-MODIS-SPECS-2026",
+    "REF-NASA-MODIS-DATA-2026",
+    "REF-NASA-EARTHDATA-PROCESSING-2024",
+    "REF-NASA-MOD09-GUIDE-2025",
+    "REF-NASA-SWOT-OVERVIEW-2022",
+    "REF-NASA-SWOT-PAYLOAD-2017",
+    "REF-ISRO-EOS06-2022",
+    "REF-ISRO-OCEAN-SCIENCE-2026",
+    "REF-ISRO-OCEANSAT3-MONTHLY-2024",
+    "REF-GEE-QUICKSTART-2026",
+    "REF-GEE-IMAGE-OVERVIEW-2026",
+    "REF-COPERNICUS-MARINE-DATASTORE-2026",
+    "REF-COPERNICUS-MARINE-ACCESS-2026"
+  ]
+}

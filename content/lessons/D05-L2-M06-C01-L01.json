@@ -1,0 +1,883 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L2-M06-C01-L01",
+  "title": {
+    "en": "Marine and Coastal Applications",
+    "hinglish": "Marine aur coastal applications"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L2",
+  "moduleId": "D05-L2-M06",
+  "chapterId": "D05-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 68,
+  "prerequisites": [
+    {
+      "id": "D05-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Marine and Coastal Applications using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Marine aur coastal applications ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Marine and Coastal Applications example with explicit units and assumptions.",
+      "hinglish": "Marine aur coastal applications ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Marine and Coastal Applications to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Marine aur coastal applications ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Marine remote sensing supports a portfolio of products rather than one universal ocean image. Thermal infrared can support sea-surface temperature retrievals; ocean-colour bands support water-leaving radiance and chlorophyll algorithms; radar can respond to roughness and wind; altimetry and interferometry estimate water-surface height; optical and radar observations can reveal coastal change, oil-like anomalies and sea ice with different caveats.",
+      "sections": [
+        {
+          "id": "products",
+          "heading": "Direct observations and derived products",
+          "paragraphs": [
+            "Sea-surface temperature, chlorophyll concentration, sea-surface height, wind speed, wave indicators and sea-ice fraction are commonly delivered as derived products. The product may be physically constrained and well validated, but it still has an algorithm, a valid range, a mask and uncertainty. “Satellite measured chlorophyll” is shorthand, not a full provenance statement."
+          ],
+          "bullets": [
+            "Name the variable, algorithm family, product level, unit, mask and validation source."
+          ]
+        },
+        {
+          "id": "coast",
+          "heading": "Coastal examples need local context",
+          "paragraphs": [
+            "Coastal change can be mapped across dates, but tide, wave state, shoreline definition, cloud, resolution and geolocation can create apparent change. Oil-spill detection is an anomaly-screening problem with look-alikes such as low wind, biogenic films, sunglint and ship wakes. A candidate should trigger field verification, never an unsupported public claim."
+          ],
+          "bullets": [
+            "Label candidate anomaly, not confirmed spill."
+          ]
+        },
+        {
+          "id": "regions",
+          "heading": "A marine map is a sampling plan",
+          "paragraphs": [
+            "Arabian Sea monsoon forcing, Pacific ENSO variability, Atlantic fronts, Arctic ice, Southern Ocean clouds and Indian Ocean coastal water all create different observation conditions. A product comparison should state season, region, acquisition time, cloud and quality filtering, and whether the map is observed, retrieved or model-assisted."
+          ],
+          "bullets": [
+            "Pair a spatial map with a time window and a validation note."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Marine remote sensing ek universal ocean image ke bajay products ka portfolio support karta hai. Thermal infrared sea-surface temperature retrievals support kar sakta hai; ocean-colour bands water-leaving radiance aur chlorophyll algorithms support karte hain; radar roughness aur wind se respond kar sakta hai; altimetry aur interferometry water-surface height estimate karte hain; optical aur radar observations coastal change, oil-like anomalies aur sea ice ko different caveats ke saath reveal kar sakte hain.",
+      "sections": [
+        {
+          "id": "products",
+          "heading": "Direct observations aur derived products",
+          "paragraphs": [
+            "Sea-surface temperature, chlorophyll concentration, sea-surface height, wind speed, wave indicators aur sea-ice fraction commonly derived products ke roop mein deliver hote hain. Product physically constrained aur well validated ho sakta hai, par uske paas algorithm, valid range, mask aur uncertainty hoti hai. “Satellite measured chlorophyll” shorthand hai, full provenance statement nahi."
+          ],
+          "bullets": [
+            "Variable, algorithm family, product level, unit, mask aur validation source name karo."
+          ]
+        },
+        {
+          "id": "coast",
+          "heading": "Coastal examples ko local context chahiye",
+          "paragraphs": [
+            "Coastal change dates ke across map ho sakta hai, par tide, wave state, shoreline definition, cloud, resolution aur geolocation apparent change create kar sakte hain. Oil-spill detection anomaly-screening problem hai jisme low wind, biogenic films, sunglint aur ship wakes look-alikes ho sakte hain. Candidate field verification trigger kare, unsupported public claim nahi."
+          ],
+          "bullets": [
+            "Confirmed spill ke bajay candidate anomaly label karo."
+          ]
+        },
+        {
+          "id": "regions",
+          "heading": "Marine map sampling plan bhi hai",
+          "paragraphs": [
+            "Arabian Sea monsoon forcing, Pacific ENSO variability, Atlantic fronts, Arctic ice, Southern Ocean clouds aur Indian Ocean coastal water different observation conditions create karte hain. Product comparison season, region, acquisition time, cloud aur quality filtering, aur map observed, retrieved ya model-assisted hai, state kare."
+          ],
+          "bullets": [
+            "Spatial map ko time window aur validation note ke saath pair karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Sea-surface temperature",
+      "definition": {
+        "en": "A temperature variable associated with a defined surface and retrieval method; skin, subskin and bulk concepts are not interchangeable.",
+        "hinglish": "Defined surface aur retrieval method se associated temperature variable; skin, subskin aur bulk concepts interchangeable nahi."
+      }
+    },
+    {
+      "term": "Satellite-derived bathymetry",
+      "definition": {
+        "en": "An estimated shallow-water depth product inferred from optical or other measurements under stated water and bottom assumptions.",
+        "hinglish": "Stated water aur bottom assumptions ke under optical ya other measurements se inferred shallow-water depth product."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M06-TREND",
+      "latex": "m = (x_2 - x_1)/\\Delta t",
+      "caption": {
+        "en": "A simple change rate over a stated time interval.",
+        "hinglish": "Stated time interval par simple change rate."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": {
+            "en": "change rate",
+            "hinglish": "change rate"
+          },
+          "unit": "unit per month",
+          "meaning": {
+            "en": "difference divided by elapsed time",
+            "hinglish": "difference ko elapsed time se divide karna"
+          }
+        },
+        {
+          "symbol": "x_1",
+          "name": {
+            "en": "initial value",
+            "hinglish": "initial value"
+          },
+          "unit": "unit",
+          "meaning": {
+            "en": "first observation",
+            "hinglish": "first observation"
+          }
+        },
+        {
+          "symbol": "x_2",
+          "name": {
+            "en": "final value",
+            "hinglish": "final value"
+          },
+          "unit": "unit",
+          "meaning": {
+            "en": "last observation",
+            "hinglish": "last observation"
+          }
+        },
+        {
+          "symbol": "\\Delta t",
+          "name": {
+            "en": "elapsed time",
+            "hinglish": "elapsed time"
+          },
+          "unit": "month",
+          "meaning": {
+            "en": "time between observations",
+            "hinglish": "observations ke beech time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M06-TREND",
+      "title": {
+        "en": "Compute a six-month marine change rate",
+        "hinglish": "Six-month marine change rate compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "x₁ = 26.2 units",
+          "hinglish": "x₁ = 26.2 units"
+        },
+        {
+          "en": "x₂ = 27.4 units",
+          "hinglish": "x₂ = 27.4 units"
+        },
+        {
+          "en": "Δt = 6 months",
+          "hinglish": "Δt = 6 months"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Δx = 27.4 − 26.2 = 1.2 units.",
+          "hinglish": "Δx = 27.4 − 26.2 = 1.2 units."
+        },
+        {
+          "en": "m = 1.2/6 = 0.2 units per month.",
+          "hinglish": "m = 1.2/6 = 0.2 units per month."
+        }
+      ],
+      "result": {
+        "en": "The illustrative change is 1.2 units, or 0.2 unit per month.",
+        "hinglish": "Illustrative change 1.2 units ya 0.2 unit per month hai."
+      },
+      "interpretation": {
+        "en": "The short series does not establish a trend, cause, anomaly or climate signal.",
+        "hinglish": "Short series trend, cause, anomaly ya climate signal establish nahi karti."
+      },
+      "significantFigures": {
+        "en": "Keep the time interval and product unit beside the rate.",
+        "hinglish": "Rate ke saath time interval aur product unit rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Marine and Coastal Applications: original educational remote-sensing visual",
+        "hinglish": "Marine aur coastal applications: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Marine and Coastal Applications with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Marine aur coastal applications ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L2-M06-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L2-M06-AN01",
+      "type": "sensor-orbit",
+      "title": {
+        "en": "Marine and Coastal Applications visual model",
+        "hinglish": "Marine aur coastal applications visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Orbit and swath",
+            "hinglish": "Orbit and swath"
+          },
+          "detail": {
+            "en": "A platform samples a moving footprint over Earth.",
+            "hinglish": "Platform Earth par moving footprint sample karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Passive payload",
+            "hinglish": "Passive payload"
+          },
+          "detail": {
+            "en": "Available sunlight or thermal emission is measured.",
+            "hinglish": "Available sunlight ya thermal emission measure hoti hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Active payload",
+            "hinglish": "Active payload"
+          },
+          "detail": {
+            "en": "A transmitted pulse or signal is returned and interpreted.",
+            "hinglish": "Transmitted pulse ya signal return hota hai aur interpret hota hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D05-TIMESERIES-LAB",
+      "kind": "time-series-analysis",
+      "title": {
+        "en": "Marine time-series analysis",
+        "hinglish": "Marine time-series analysis"
+      },
+      "purpose": {
+        "en": "Compute a simple change and slope for a short illustrative marine observation series.",
+        "hinglish": "Short illustrative marine observation series ka simple change aur slope compute karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter, read the updated visual and write down the unit and interpretation.",
+          "hinglish": "Ek parameter change karo, updated visual read karo aur unit aur interpretation likho."
+        },
+        {
+          "en": "Compare the result with the boundary note; identify which real-world effects are absent.",
+          "hinglish": "Result ko boundary note se compare karo; identify karo kaunse real-world effects absent hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "startValue",
+          "label": {
+            "en": "Start value",
+            "hinglish": "Start value"
+          },
+          "type": "number",
+          "min": -10,
+          "max": 50,
+          "step": 0.1,
+          "defaultValue": 26.2,
+          "unit": "unit"
+        },
+        {
+          "id": "endValue",
+          "label": {
+            "en": "End value",
+            "hinglish": "End value"
+          },
+          "type": "number",
+          "min": -10,
+          "max": 50,
+          "step": 0.1,
+          "defaultValue": 27.4,
+          "unit": "unit"
+        },
+        {
+          "id": "months",
+          "label": {
+            "en": "Elapsed time",
+            "hinglish": "Elapsed time"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "defaultValue": 6,
+          "unit": "months"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG, result text and written lesson remain usable without motion or a network connection.",
+        "hinglish": "Labelled SVG, result text aur written lesson motion ya network connection ke bina bhi usable rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are bounded teaching values rather than calibrated satellite scenes.",
+          "hinglish": "Inputs calibrated satellite scenes ke bajay bounded teaching values hain."
+        },
+        {
+          "en": "The displayed relationship is a conceptual model, not a mission algorithm.",
+          "hinglish": "Displayed relationship conceptual model hai, mission algorithm nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No live imagery, cloud mask service, atmospheric correction service or external API is called.",
+          "hinglish": "Koi live imagery, cloud mask service, atmospheric correction service ya external API call nahi hoti."
+        },
+        {
+          "en": "Do not use the output for navigation, operational monitoring, regulatory classification or emergency response.",
+          "hinglish": "Output ko navigation, operational monitoring, regulatory classification ya emergency response ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use the bounded D05 educational model and inspect the stated assumptions and limitations."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D05-SYNTHETIC-MARINE-OBSERVATIONS-01",
+      "title": {
+        "en": "Synthetic marine remote-sensing observations for offline practice",
+        "hinglish": "Offline practice ke liye synthetic marine remote-sensing observations"
+      },
+      "description": {
+        "en": "A six-row author-created table for testing units, time-series plots, product-level labels and quality flags. Values are illustrative and are not copied from a satellite scene.",
+        "hinglish": "Units, time-series plots, product-level labels aur quality flags test karne ke liye six-row author-created table. Values illustrative hain aur satellite scene se copied nahi."
+      },
+      "provenance": {
+        "en": "PELAGOS-generated synthetic values designed for local offline exercises. Official mission and data portals are listed separately for a real-data workflow; no live endpoint is bundled.",
+        "hinglish": "PELAGOS-generated synthetic values local offline exercises ke liye design kiye gaye hain. Real-data workflow ke liye official mission aur data portals separately listed hain; koi live endpoint bundled nahi."
+      },
+      "sourceUrl": "https://www.earthdata.nasa.gov/",
+      "sourceCredit": "Author-created synthetic practice values; NASA Earthdata is the external workflow context, not the source of these numbers.",
+      "assetPath": "content/data/D05-satellite-sample-observations.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "scene_id",
+          "label": {
+            "en": "scene id",
+            "hinglish": "scene id"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "date_utc",
+          "label": {
+            "en": "date",
+            "hinglish": "date"
+          },
+          "unit": "ISO date"
+        },
+        {
+          "id": "product",
+          "label": {
+            "en": "product",
+            "hinglish": "product"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "region",
+          "label": {
+            "en": "region",
+            "hinglish": "region"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "value",
+          "label": {
+            "en": "value",
+            "hinglish": "value"
+          },
+          "unit": "product unit"
+        },
+        {
+          "id": "quality_flag",
+          "label": {
+            "en": "quality flag",
+            "hinglish": "quality flag"
+          },
+          "unit": "%"
+        }
+      ],
+      "rows": [
+        {
+          "id": "SYN-001",
+          "values": [
+            "SYN-001",
+            "2026-01-15",
+            "SST",
+            "Arabian Sea",
+            "26.2",
+            "82"
+          ]
+        },
+        {
+          "id": "SYN-002",
+          "values": [
+            "SYN-002",
+            "2026-02-15",
+            "SST",
+            "Arabian Sea",
+            "26.5",
+            "80"
+          ]
+        },
+        {
+          "id": "SYN-003",
+          "values": [
+            "SYN-003",
+            "2026-03-15",
+            "SST",
+            "Arabian Sea",
+            "27.0",
+            "78"
+          ]
+        },
+        {
+          "id": "SYN-004",
+          "values": [
+            "SYN-004",
+            "2026-04-15",
+            "chlorophyll",
+            "Bay of Bengal",
+            "0.42",
+            "70"
+          ]
+        },
+        {
+          "id": "SYN-005",
+          "values": [
+            "SYN-005",
+            "2026-05-15",
+            "SSH",
+            "North Atlantic",
+            "0.18",
+            "86"
+          ]
+        },
+        {
+          "id": "SYN-006",
+          "values": [
+            "SYN-006",
+            "2026-06-15",
+            "wind",
+            "Southern Ocean",
+            "8.6",
+            "74"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        },
+        {
+          "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+          "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "SST and ocean-colour products can guide marine heatwave, bloom, fisheries and water-quality research questions.",
+      "hinglish": "SST aur ocean-colour products marine heatwave, bloom, fisheries aur water-quality research questions guide kar sakte hain."
+    },
+    {
+      "en": "SSH, wind, wave and ice products provide regional context for expeditions and hydrographic planning.",
+      "hinglish": "SSH, wind, wave aur ice products expeditions aur hydrographic planning ke liye regional context provide karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Official product guide, local synthetic CSV, field-observation plan, quality mask and an uncertainty worksheet.",
+      "hinglish": "Official product guide, local synthetic CSV, field-observation plan, quality mask aur uncertainty worksheet."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L2-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Marine and Coastal Applications relationship to compute the requested quantity.",
+        "hinglish": "Worked Marine aur coastal applications relationship use karke requested quantity compute karo."
+      },
+      "answer": 1.2,
+      "unit": "unit change",
+      "tolerance": 0.024,
+      "explanation": {
+        "en": "The worked example gives approximately 1.2 unit change; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 1.2 unit change deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L2-M06-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Marine and Coastal Applications in a marine workflow?",
+        "hinglish": "Marine workflow mein Marine aur coastal applications use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine and Coastal Applications is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Marine aur coastal applications bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L2-M06-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L2-M06-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L2-M06-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NASA-MODIS-DATA-2026",
+      "authority": "NASA",
+      "title": "MODIS data products",
+      "urlOrDoi": "https://modis.gsfc.nasa.gov/data/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-MODIS-PRODUCTS",
+        "D05-C-DERIVED"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA product catalogue context for land, atmosphere and ocean variables; a product is not identical to a raw detector signal.",
+        "hinglish": "NASA product catalogue land, atmosphere aur ocean variables ka context deta hai; product raw detector signal ke equal nahi hota."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ESA-SENTINEL-MISSIONS-2026",
+      "authority": "European Space Agency",
+      "title": "The Sentinel missions",
+      "urlOrDoi": "https://www.esa.int/cs/missions/about-us/directorates/earth-observation-programmes/copernicus/the-sentinel-missions",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-SENTINEL",
+        "D05-C-SENTINEL-APPLICATIONS"
+      ],
+      "scopeAndLimitations": {
+        "en": "ESA mission overview for the Copernicus Sentinel families; mission configuration and operational status can change, so check the current page.",
+        "hinglish": "Copernicus Sentinel families ke liye ESA mission overview; configuration aur operational status change ho sakte hain, isliye current page check karo."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-SWOT-OVERVIEW-2022",
+      "authority": "NASA/JPL and CNES",
+      "title": "SWOT mission overview",
+      "urlOrDoi": "https://swot.jpl.nasa.gov/resources/171/swot-nasa-cnes-satellite-to-survey-the-worlds-water-mission-overview/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-SWOT",
+        "D05-C-ALTIMETRY"
+      ],
+      "scopeAndLimitations": {
+        "en": "Mission overview for SWOT surface-water and ocean observing; the lesson does not reproduce a SWOT data product.",
+        "hinglish": "SWOT surface-water aur ocean observing ka mission overview; lesson SWOT data product reproduce nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ISRO-EOS06-2022",
+      "authority": "ISRO",
+      "title": "EOS-06 / Oceansat-3",
+      "urlOrDoi": "https://www.isro.gov.in/EOS_06.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-ISRO",
+        "D05-C-OCEANCOLOUR"
+      ],
+      "scopeAndLimitations": {
+        "en": "ISRO mission page for EOS-06 payloads and ocean applications; current data access and status should be verified at use time.",
+        "hinglish": "ISRO mission page EOS-06 payloads aur ocean applications batata hai; current data access aur status use time par verify karo."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ISRO-OCEANSAT3-MONTHLY-2024",
+      "authority": "ISRO",
+      "title": "Oceansat-3 monthly dynamics",
+      "urlOrDoi": "https://www.isro.gov.in/Monthly_Dynamics_of_the_Global_Biosphere.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-OCM3",
+        "D05-C-WINDS"
+      ],
+      "scopeAndLimitations": {
+        "en": "ISRO page describes OCM-3 and SCAT-3 example outputs and their stated grids/bands; check current publication and access details.",
+        "hinglish": "ISRO page OCM-3 aur SCAT-3 ke example outputs aur stated grids/bands batata hai; current publication aur access details check karo."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual and bounded laboratory with clearly labelled synthetic data. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L3-M07-C01-L01",
+    "D05-L3-M09-C01-L01"
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "contentType": "lesson",
+  "id": "D05-L2-M04-C01-L01",
+  "title": {
+    "en": "Sensors and Orbits",
+    "hinglish": "Sensors aur orbits"
+  },
+  "departmentId": "D05",
+  "levelId": "D05-L2",
+  "moduleId": "D05-L2-M04",
+  "chapterId": "D05-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D05-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    },
+    {
+      "id": "D05-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies sensor, evidence, processing, physics or validation concepts needed here.",
+        "hinglish": "Yeh lesson yahan required sensor, evidence, processing, physics ya validation concepts provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Sensors and Orbits using a defined sensor, signal, processing level, unit and uncertainty boundary.",
+      "hinglish": "Sensors aur orbits ko defined sensor, signal, processing level, unit aur uncertainty boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Sensors and Orbits example with explicit units and assumptions.",
+      "hinglish": "Sensors aur orbits ka numerical example explicit units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Sensors and Orbits to marine observation, coastal interpretation or reproducible research without making an operational claim.",
+      "hinglish": "Sensors aur orbits ko marine observation, coastal interpretation ya reproducible research se connect karo bina operational claim banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Sensor choice is a physics and sampling decision. Sentinel, Landsat, MODIS, SWOT and ISRO ocean missions do not measure the same thing with the same geometry. A useful workflow names the platform, orbit, instrument, band or wavelength, swath, revisit, processing level and product limitations before reading a map.",
+      "sections": [
+        {
+          "id": "families",
+          "heading": "Mission families answer different questions",
+          "paragraphs": [
+            "Sentinel-1 uses C-band radar for all-weather, day-and-night imaging; Sentinel-2 is multispectral optical; Sentinel-3 supports sea-surface topography, sea/land temperature and ocean colour. Landsat maintains a long land-surface record with coastal applications, while MODIS provides broad-swath multispectral and thermal observations. SWOT combines KaRIn interferometry with nadir altimetry to observe water-surface height at fine scales. ISRO EOS-06/Oceansat-3 continues an Indian ocean-observation lineage with ocean-colour and wind payloads."
+          ],
+          "bullets": [
+            "Mission status and product details are time-sensitive; read the official current page."
+          ]
+        },
+        {
+          "id": "orbit",
+          "heading": "Orbit controls when and how a target is seen",
+          "paragraphs": [
+            "Near-polar, sun-synchronous and wide-swath designs trade off lighting, revisit, spatial detail and coverage. A pass can miss a cloud-free window, a tide phase or a fast-changing plume. Orbit knowledge is therefore part of interpreting a time series, not just an engineering detail."
+          ],
+          "bullets": [
+            "Record acquisition time, sun angle, look direction and coverage geometry."
+          ]
+        },
+        {
+          "id": "active",
+          "heading": "Active and passive are not accuracy labels",
+          "paragraphs": [
+            "Radar, lidar and altimetry emit energy; optical and thermal passive instruments measure available reflected or emitted radiation. Active systems can work without sunlight, but surface roughness, incidence angle, dielectric response, atmosphere and processing remain important. Passive systems can be excellent but are affected by clouds and illumination."
+          ],
+          "bullets": [
+            "Ask which physical interaction the sensor actually measures."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Sensor choice physics aur sampling decision hai. Sentinel, Landsat, MODIS, SWOT aur ISRO ocean missions same thing ko same geometry se measure nahi karte. Useful workflow platform, orbit, instrument, band ya wavelength, swath, revisit, processing level aur product limitations name karta hai, map read karne se pehle.",
+      "sections": [
+        {
+          "id": "families",
+          "heading": "Mission families different questions answer karti hain",
+          "paragraphs": [
+            "Sentinel-1 all-weather, day-and-night imaging ke liye C-band radar use karta hai; Sentinel-2 multispectral optical hai; Sentinel-3 sea-surface topography, sea/land temperature aur ocean colour support karta hai. Landsat long land-surface record maintain karta hai jiska coastal applications mein use ho sakta hai, MODIS broad-swath multispectral aur thermal observations deta hai. SWOT KaRIn interferometry aur nadir altimetry combine karke fine-scale water-surface height observe karta hai. ISRO EOS-06/Oceansat-3 Indian ocean-observation lineage ko ocean-colour aur wind payloads se continue karta hai."
+          ],
+          "bullets": [
+            "Mission status aur product details time-sensitive hain; official current page read karo."
+          ]
+        },
+        {
+          "id": "orbit",
+          "heading": "Orbit decide karta hai target kab aur kaise dikhega",
+          "paragraphs": [
+            "Near-polar, sun-synchronous aur wide-swath designs lighting, revisit, spatial detail aur coverage ka trade-off karte hain. Pass cloud-free window, tide phase ya fast-changing plume miss kar sakta hai. Orbit knowledge time series interpretation ka part hai, sirf engineering detail nahi."
+          ],
+          "bullets": [
+            "Acquisition time, sun angle, look direction aur coverage geometry record karo."
+          ]
+        },
+        {
+          "id": "active",
+          "heading": "Active aur passive accuracy labels nahi hain",
+          "paragraphs": [
+            "Radar, lidar aur altimetry energy emit karte hain; optical aur thermal passive instruments available reflected ya emitted radiation measure karte hain. Active systems sunlight ke bina work kar sakte hain, par surface roughness, incidence angle, dielectric response, atmosphere aur processing important rehte hain. Passive systems excellent ho sakte hain par clouds aur illumination se affected hote hain."
+          ],
+          "bullets": [
+            "Pucho sensor actually kaunsi physical interaction measure karta hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Swath",
+      "definition": {
+        "en": "The across-track width observed by a sensor during a pass.",
+        "hinglish": "Pass ke dauran sensor dwara observe ki gayi across-track width."
+      }
+    },
+    {
+      "term": "Revisit",
+      "definition": {
+        "en": "The time pattern at which a sensor can observe a location again under a stated geometry.",
+        "hinglish": "Stated geometry mein sensor location ko phir observe karne ka time pattern."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D05-M04-COVERAGE",
+      "latex": "W_c = n p",
+      "caption": {
+        "en": "A simplified across-track coverage estimate from samples and nominal pixel spacing.",
+        "hinglish": "Samples aur nominal pixel spacing se simplified across-track coverage estimate."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "W_c",
+          "name": {
+            "en": "coverage width",
+            "hinglish": "coverage width"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "idealized swath width",
+            "hinglish": "idealized swath width"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "sample count",
+            "hinglish": "sample count"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "number of pixels across track",
+            "hinglish": "across-track pixels ki sankhya"
+          }
+        },
+        {
+          "symbol": "p",
+          "name": {
+            "en": "pixel spacing",
+            "hinglish": "pixel spacing"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "nominal spacing",
+            "hinglish": "nominal spacing"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D05-M04-COVERAGE",
+      "title": {
+        "en": "Estimate a 556-pixel swath",
+        "hinglish": "556-pixel swath estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "n = 556 pixels",
+          "hinglish": "n = 556 pixels"
+        },
+        {
+          "en": "p = 0.1 km per pixel",
+          "hinglish": "p = 0.1 km per pixel"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Wc = n p = 556 × 0.1 km.",
+          "hinglish": "Wc = n p = 556 × 0.1 km."
+        },
+        {
+          "en": "Wc = 55.6 km.",
+          "hinglish": "Wc = 55.6 km."
+        }
+      ],
+      "result": {
+        "en": "The idealized across-track width is 55.6 km.",
+        "hinglish": "Idealized across-track width 55.6 km hai."
+      },
+      "interpretation": {
+        "en": "Real swath geometry, edge quality, resampling and valid-pixel masks can reduce usable coverage.",
+        "hinglish": "Real swath geometry, edge quality, resampling aur valid-pixel masks usable coverage reduce kar sakte hain."
+      },
+      "significantFigures": {
+        "en": "The value is reported to three significant figures from the stated inputs.",
+        "hinglish": "Stated inputs se value three significant figures mein report hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D05-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one satellite measurement, processing or validation mechanism inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek satellite measurement, processing ya validation mechanism ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Sensors and Orbits: original educational remote-sensing visual",
+        "hinglish": "Sensors aur orbits: original educational remote-sensing visual"
+      },
+      "altText": {
+        "en": "An annotated procedural remote-sensing visual for Sensors and Orbits with labelled signal, processing and uncertainty concepts.",
+        "hinglish": "Sensors aur orbits ke liye labelled signal, processing aur uncertainty concepts wala annotated remote-sensing visual."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D05-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D05-L2-M04-AN01",
+      "type": "sensor-orbit",
+      "title": {
+        "en": "Sensors and Orbits visual model",
+        "hinglish": "Sensors aur orbits visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a satellite measurement, processing or validation concept with a labelled static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG satellite measurement, processing ya validation concept ko labelled static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Orbit and swath",
+            "hinglish": "Orbit and swath"
+          },
+          "detail": {
+            "en": "A platform samples a moving footprint over Earth.",
+            "hinglish": "Platform Earth par moving footprint sample karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Passive payload",
+            "hinglish": "Passive payload"
+          },
+          "detail": {
+            "en": "Available sunlight or thermal emission is measured.",
+            "hinglish": "Available sunlight ya thermal emission measure hoti hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Active payload",
+            "hinglish": "Active payload"
+          },
+          "detail": {
+            "en": "A transmitted pulse or signal is returned and interpreted.",
+            "hinglish": "Transmitted pulse ya signal return hota hai aur interpret hota hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; automatic motion is not required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations, data boundary and source notes remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations, data boundary aur source notes available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a live satellite feed, mission algorithm, navigation product, emergency-monitoring tool or validated scientific result.",
+          "hinglish": "Yeh educational model hai, live satellite feed, mission algorithm, navigation product, emergency-monitoring tool ya validated scientific result nahi."
+        },
+        {
+          "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+          "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+        },
+        {
+          "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+          "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Sensor selection supports marine heatwave context, coastal change screening, wind/wave observation and sea-ice mapping.",
+      "hinglish": "Sensor selection marine heatwave context, coastal change screening, wind/wave observation aur sea-ice mapping support karta hai."
+    },
+    {
+      "en": "Hydrographers use orbit and swath knowledge to plan whether imagery can provide reconnaissance or only broad context.",
+      "hinglish": "Hydrographers orbit aur swath knowledge se plan karte hain imagery reconnaissance de sakti hai ya sirf broad context."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Official mission pages, orbit/acquisition metadata, a map of coverage and a written sensor-to-quantity table.",
+      "hinglish": "Official mission pages, orbit/acquisition metadata, coverage map aur sensor-to-quantity table."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A colourful satellite image is a photograph of the ocean.",
+        "hinglish": "Colourful satellite image ocean ki photograph hoti hai."
+      },
+      "correction": {
+        "en": "Displayed colour is a channel mapping or derived variable; inspect bands, units, masks, processing level and source.",
+        "hinglish": "Displayed colour channel mapping ya derived variable hota hai; bands, units, masks, processing level aur source inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smaller pixel is always more accurate.",
+        "hinglish": "Smaller pixel hamesha more accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, geolocation, calibration, retrieval uncertainty and validation are different properties.",
+        "hinglish": "Resolution, geolocation, calibration, retrieval uncertainty aur validation alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Cloud masking fixes all atmospheric and water-column problems.",
+        "hinglish": "Cloud masking saari atmospheric aur water-column problems fix kar deti hai."
+      },
+      "correction": {
+        "en": "A cloud mask only addresses part of the contamination problem; aerosols, glint, adjacency and optical depth still need explicit treatment.",
+        "hinglish": "Cloud mask contamination problem ka sirf ek part address karta hai; aerosols, glint, adjacency aur optical depth ko explicit treatment chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A satellite value is an observation or retrieval made through a sensor, processing chain and spatial-temporal sampling window; it is not the ocean itself.",
+      "hinglish": "Satellite value sensor, processing chain aur spatial-temporal sampling window se bani observation ya retrieval hoti hai; yeh actual ocean nahi hoti."
+    },
+    {
+      "en": "Mission names, product collections, access routes and processing algorithms can change; every professional use requires current mission documentation and product metadata.",
+      "hinglish": "Mission names, product collections, access routes aur processing algorithms change ho sakte hain; professional use ke liye current mission documentation aur product metadata chahiye."
+    },
+    {
+      "en": "The local PELAGOS spectral, resolution, time-series and dashboard laboratories use bounded teaching values and do not fetch live imagery or expose a remote API.",
+      "hinglish": "Local PELAGOS spectral, resolution, time-series aur dashboard laboratories bounded teaching values use karti hain; live imagery fetch ya remote API expose nahi karti."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels and sensor geometry can make an optical marine retrieval unusable or uncertain.",
+      "hinglish": "Clouds, aerosols, glint, adjacency, water-column attenuation, mixed pixels aur sensor geometry optical marine retrieval ko unusable ya uncertain bana sakte hain."
+    },
+    {
+      "en": "Active sensors emit energy and measure a return; passive sensors measure available radiation. Neither category automatically makes a product direct, accurate or cloud-free.",
+      "hinglish": "Active sensors energy emit karke return measure karte hain; passive sensors available radiation measure karte hain. Koi category automatically direct, accurate ya cloud-free product nahi banati."
+    },
+    {
+      "en": "All charts, composites, dashboards and classifications in this batch are educational and unsuitable for navigation, emergency response, legal enforcement, bathymetry certification, climate attribution or operational monitoring.",
+      "hinglish": "Is batch ke saare charts, composites, dashboards aur classifications educational hain aur navigation, emergency response, legal enforcement, bathymetry certification, climate attribution ya operational monitoring ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Earth Observation Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets calibrated imagery and derived products with masks, metadata, uncertainty and validation.",
+        "hinglish": "Calibrated imagery aur derived products ko masks, metadata, uncertainty aur validation ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Remote-Sensing Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds and evaluates retrievals for sea-surface temperature, ocean colour, winds, waves, sea ice and coastal change.",
+        "hinglish": "Sea-surface temperature, ocean colour, winds, waves, sea ice aur coastal change ke retrievals build aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Creates reproducible workflows, local caches, data dictionaries and quality-control records for large image collections.",
+        "hinglish": "Large image collections ke liye reproducible workflows, local caches, data dictionaries aur quality-control records banata hai."
+      }
+    },
+    {
+      "role": "Oceanographic Survey Planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses satellite context to plan field observations without treating remote products as a substitute for direct measurements.",
+        "hinglish": "Satellite context se field observations plan karta hai bina remote products ko direct measurements ka substitute samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D05-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Sensors and Orbits relationship to compute the requested quantity.",
+        "hinglish": "Worked Sensors aur orbits relationship use karke requested quantity compute karo."
+      },
+      "answer": 55.6,
+      "unit": "km",
+      "tolerance": 1.112,
+      "explanation": {
+        "en": "The worked example gives approximately 55.6 km; show the equation, units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 55.6 km deta hai; equation, units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    },
+    {
+      "id": "D05-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, mask, processing-level and validation evidence would you require before using Sensors and Orbits in a marine workflow?",
+        "hinglish": "Marine workflow mein Sensors aur orbits use karne se pehle kaunsa source, mask, processing-level aur validation evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the source record, acquisition context, product level, units, quality flags, uncertainty, independent check and boundary.",
+        "hinglish": "Source record, acquisition context, product level, units, quality flags, uncertainty, independent check aur boundary name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D05 satellite remote-sensing model, units, processing-level boundary, local data provenance and the listed official mission or data-service source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Sensors and Orbits is a bounded educational model, not a live or operational satellite product.",
+      "Carry platform, instrument, band, processing level, units, masks, uncertainty, source, version and validation with every result.",
+      "Use official mission and data-service documentation before making a scientific claim."
+    ],
+    "hinglish": [
+      "Sensors aur orbits bounded educational model hai, live ya operational satellite product nahi.",
+      "Har result ke saath platform, instrument, band, processing level, units, masks, uncertainty, source, version aur validation rakho.",
+      "Scientific claim se pehle official mission aur data-service documentation use karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D05-L2-M04-F01",
+      "front": {
+        "en": "What is the difference between a direct signal and a derived product?",
+        "hinglish": "Direct signal aur derived product mein kya difference hai?"
+      },
+      "back": {
+        "en": "A direct or calibrated signal remains close to sensor measurement; a derived product infers a variable through algorithms, masks and assumptions.",
+        "hinglish": "Direct ya calibrated signal sensor measurement ke close hota hai; derived product algorithms, masks aur assumptions se variable infer karta hai."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L2-M04-F02",
+      "front": {
+        "en": "Why are masks and quality flags part of interpretation?",
+        "hinglish": "Masks aur quality flags interpretation ka part kyun hain?"
+      },
+      "back": {
+        "en": "They identify pixels or observations affected by clouds, geometry, saturation, glint or other limitations.",
+        "hinglish": "Yeh clouds, geometry, saturation, glint ya other limitations se affected pixels/observations identify karte hain."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    },
+    {
+      "id": "D05-L2-M04-F03",
+      "front": {
+        "en": "What is the D05 boundary?",
+        "hinglish": "D05 boundary kya hai?"
+      },
+      "back": {
+        "en": "The local visuals and labs are educational and offline; they are not live imagery, mission algorithms, navigation products or emergency monitoring.",
+        "hinglish": "Local visuals aur labs educational aur offline hain; live imagery, mission algorithms, navigation products ya emergency monitoring nahi."
+      },
+      "sourceRequirement": "Review the D05 explanation, assumptions, processing level, uncertainty and listed official source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-ESA-SENTINEL-MISSIONS-2026",
+      "authority": "European Space Agency",
+      "title": "The Sentinel missions",
+      "urlOrDoi": "https://www.esa.int/cs/missions/about-us/directorates/earth-observation-programmes/copernicus/the-sentinel-missions",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-SENTINEL",
+        "D05-C-SENTINEL-APPLICATIONS"
+      ],
+      "scopeAndLimitations": {
+        "en": "ESA mission overview for the Copernicus Sentinel families; mission configuration and operational status can change, so check the current page.",
+        "hinglish": "Copernicus Sentinel families ke liye ESA mission overview; configuration aur operational status change ho sakte hain, isliye current page check karo."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ESA-SENTINEL1-2026",
+      "authority": "European Space Agency",
+      "title": "Sentinel-1",
+      "urlOrDoi": "https://new.esa.int/missions/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1-3",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-SAR"
+      ],
+      "scopeAndLimitations": {
+        "en": "ESA describes Sentinel-1 as an all-weather, day-and-night C-band radar mission; this is a mission-level description, not a scene-specific result.",
+        "hinglish": "ESA Sentinel-1 ko all-weather, day-and-night C-band radar mission describe karta hai; yeh mission-level description hai, scene-specific result nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USGS-LANDSAT-MISSIONS-2026",
+      "authority": "U.S. Geological Survey",
+      "title": "Landsat satellite missions",
+      "urlOrDoi": "https://www.usgs.gov/landsat-missions/landsat-satellite-missions",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-LANDSAT",
+        "D05-C-ORBIT"
+      ],
+      "scopeAndLimitations": {
+        "en": "USGS mission history and orbit context for Landsat; coastal use needs water, cloud, adjacency and resolution checks.",
+        "hinglish": "USGS Landsat mission history aur orbit context deta hai; coastal use ke liye water, cloud, adjacency aur resolution checks chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-MODIS-SPECS-2026",
+      "authority": "NASA",
+      "title": "MODIS specifications",
+      "urlOrDoi": "https://modis.gsfc.nasa.gov/about/specifications.php",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-MODIS",
+        "D05-C-RESOLUTION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA instrument specifications list MODIS spectral bands, spatial sampling and thermal/ocean-colour capabilities; product details vary by collection.",
+        "hinglish": "NASA instrument specifications MODIS spectral bands, spatial sampling aur thermal/ocean-colour capabilities list karti hain; product details collection ke saath vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NASA-SWOT-OVERVIEW-2022",
+      "authority": "NASA/JPL and CNES",
+      "title": "SWOT mission overview",
+      "urlOrDoi": "https://swot.jpl.nasa.gov/resources/171/swot-nasa-cnes-satellite-to-survey-the-worlds-water-mission-overview/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-SWOT",
+        "D05-C-ALTIMETRY"
+      ],
+      "scopeAndLimitations": {
+        "en": "Mission overview for SWOT surface-water and ocean observing; the lesson does not reproduce a SWOT data product.",
+        "hinglish": "SWOT surface-water aur ocean observing ka mission overview; lesson SWOT data product reproduce nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ISRO-EOS06-2022",
+      "authority": "ISRO",
+      "title": "EOS-06 / Oceansat-3",
+      "urlOrDoi": "https://www.isro.gov.in/EOS_06.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D05-C-ISRO",
+        "D05-C-OCEANCOLOUR"
+      ],
+      "scopeAndLimitations": {
+        "en": "ISRO mission page for EOS-06 payloads and ocean applications; current data access and status should be verified at use time.",
+        "hinglish": "ISRO mission page EOS-06 payloads aur ocean applications batata hai; current data access aur status use time par verify karo."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D05 authored batch: 3 bilingual explanatory sections, an original remote-sensing visual. Scientific claim mapping, mission-status freshness, translation and accessibility review remain required."
+  },
+  "relatedLessonIds": [
+    "D05-L2-M05-C01-L01",
+    "D05-L2-M06-C01-L01"
+  ]
+}
