@@ -1,0 +1,788 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L2-M06-C01-L01",
+  "title": {
+    "en": "Beam Coverage, Backscatter and Sonar Image Interpretation",
+    "hinglish": "Beam coverage, backscatter aur sonar image interpretation"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L2",
+  "moduleId": "D06-L2-M06",
+  "chapterId": "D06-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 64,
+  "prerequisites": [
+    {
+      "id": "D06-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Beam Coverage, Backscatter and Sonar Image Interpretation with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Beam coverage, backscatter aur sonar image interpretation ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Beam Coverage, Backscatter and Sonar Image Interpretation example with units and assumptions.",
+      "hinglish": "Worked Beam coverage, backscatter aur sonar image interpretation example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Beam Coverage, Backscatter and Sonar Image Interpretation to marine science or engineering without making an operational claim.",
+      "hinglish": "Beam coverage, backscatter aur sonar image interpretation ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A sonar image is a measurement transformed by geometry, signal processing and display choices. This lesson explains beamwidth, footprint, swath, overlap, backscatter and acoustic shadows, then uses a synthetic table to separate echo timing from relative return strength.",
+      "sections": [
+        {
+          "id": "beam",
+          "heading": "A beam samples a footprint",
+          "paragraphs": [
+            "A finite beam footprint grows with depth and beam angle in a flat-bottom model. Multibeam swath depends on array geometry, steering, roll, pitch, heave, refraction, slope and quality filters. Planned overlap is a design choice, not a guarantee of usable coverage."
+          ]
+        },
+        {
+          "id": "image",
+          "heading": "Backscatter and shadow are evidence layers",
+          "paragraphs": [
+            "Backscatter depends on roughness, impedance, orientation, sediment, grazing angle and processing. A shadow is a low-return region behind a feature under the insonification geometry, but coverage gaps, gain changes and geometry can look similar."
+          ]
+        },
+        {
+          "id": "data",
+          "heading": "Keep synthetic data visibly synthetic",
+          "paragraphs": [
+            "The bundled four-row table uses d = ct/2 with c = 1500 m/s. Its relative-return column is not calibrated target strength, source level or seabed class; professional interpretation needs raw data, calibration, navigation, profile, gains, uncertainty and independent observations."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Sonar image geometry, signal processing aur display choices se transformed measurement hota hai. Yeh lesson beamwidth, footprint, swath, overlap, backscatter aur acoustic shadows explain karta hai, phir synthetic table se echo timing ko relative return strength se separate karta hai.",
+      "sections": [
+        {
+          "id": "beam",
+          "heading": "Beam footprint sample karta hai",
+          "paragraphs": [
+            "Flat-bottom model mein finite beam footprint depth aur beam angle ke saath grow karta hai. Multibeam swath array geometry, steering, roll, pitch, heave, refraction, slope aur quality filters par depend karta hai. Planned overlap design choice hai, usable coverage guarantee nahi."
+          ]
+        },
+        {
+          "id": "image",
+          "heading": "Backscatter aur shadow evidence layers hain",
+          "paragraphs": [
+            "Backscatter roughness, impedance, orientation, sediment, grazing angle aur processing par depend karta hai. Shadow insonification geometry mein feature ke peeche low-return region hai, par coverage gaps, gain changes aur geometry similar dikh sakte hain."
+          ]
+        },
+        {
+          "id": "data",
+          "heading": "Synthetic data visibly synthetic rakho",
+          "paragraphs": [
+            "Bundled four-row table c = 1500 m/s ke saath d = ct/2 use karta hai. Relative-return column calibrated target strength, source level ya seabed class nahi; professional interpretation ko raw data, calibration, navigation, profile, gains, uncertainty aur independent observations chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Beamwidth",
+      "definition": {
+        "en": "Angular width under a stated response criterion.",
+        "hinglish": "Stated response criterion ke under angular width."
+      }
+    },
+    {
+      "term": "Swath",
+      "definition": {
+        "en": "Across-track region insonified or measured by a mapping system.",
+        "hinglish": "Mapping system ka across-track insonified ya measured region."
+      }
+    },
+    {
+      "term": "Acoustic shadow",
+      "definition": {
+        "en": "Low-return region behind a feature relative to geometry.",
+        "hinglish": "Geometry ke relative feature ke peeche low-return region."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M06-SWATH",
+      "latex": "w=2d\\tan\\left(\\frac{\\theta}{2}\\right)",
+      "caption": {
+        "en": "Idealized flat-bottom footprint width.",
+        "hinglish": "Idealized flat-bottom footprint width."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": {
+            "en": "footprint width",
+            "hinglish": "footprint width"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "ideal across-track width",
+            "hinglish": "ideal across-track width"
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "depth",
+            "hinglish": "depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "vertical depth",
+            "hinglish": "vertical depth"
+          }
+        },
+        {
+          "symbol": "\\theta",
+          "name": {
+            "en": "full beam angle",
+            "hinglish": "full beam angle"
+          },
+          "unit": "deg",
+          "meaning": {
+            "en": "angular opening",
+            "hinglish": "angular opening"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M06-SWATH",
+      "title": {
+        "en": "Estimate an idealized beam footprint",
+        "hinglish": "Idealized beam footprint estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "d = 50 m",
+          "hinglish": "d = 50 m"
+        },
+        {
+          "en": "θ = 60°",
+          "hinglish": "θ = 60°"
+        }
+      ],
+      "steps": [
+        {
+          "en": "w = 2 × 50 × tan(60°/2).",
+          "hinglish": "w = 2 × 50 × tan(60°/2)."
+        },
+        {
+          "en": "w = 100 × tan 30° = 57.7 m.",
+          "hinglish": "w = 100 × tan 30° = 57.7 m."
+        }
+      ],
+      "result": {
+        "en": "The idealized footprint is approximately 57.7 m.",
+        "hinglish": "Idealized footprint approximately 57.7 m hai."
+      },
+      "interpretation": {
+        "en": "Refraction, slope, steering, beam pattern and quality filtering are omitted.",
+        "hinglish": "Refraction, slope, steering, beam pattern aur quality filtering omitted hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Beam Coverage, Backscatter and Sonar Image Interpretation: simplified acoustic visual",
+        "hinglish": "Beam coverage, backscatter aur sonar image interpretation: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Beam Coverage, Backscatter and Sonar Image Interpretation; geometry is simplified and not a propagation solution.",
+        "hinglish": "Beam coverage, backscatter aur sonar image interpretation ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L2-M06-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L2-M06-AN01",
+      "type": "sonar-beam-fan",
+      "title": {
+        "en": "Beam Coverage, Backscatter and Sonar Image Interpretation visual model",
+        "hinglish": "Beam coverage, backscatter aur sonar image interpretation visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Array aperture",
+            "hinglish": "Array aperture"
+          },
+          "detail": {
+            "en": "An array launches a directional beam or fan of beams.",
+            "hinglish": "Array directional beam ya beam fan launch karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Footprint",
+            "hinglish": "Footprint"
+          },
+          "detail": {
+            "en": "Depth and angle control an idealized footprint.",
+            "hinglish": "Depth aur angle idealized footprint control karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Return layer",
+            "hinglish": "Return layer"
+          },
+          "detail": {
+            "en": "Returned strength becomes a layer with geometry and uncertainty.",
+            "hinglish": "Returned strength geometry aur uncertainty ke saath layer banta hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D06-BEAM-COVERAGE-LAB",
+      "kind": "beam-coverage",
+      "title": {
+        "en": "Beam footprint and overlap lab",
+        "hinglish": "Beam footprint aur overlap lab"
+      },
+      "purpose": {
+        "en": "Explore idealized swath width at depth and beam angle.",
+        "hinglish": "Depth aur beam angle par idealized swath width explore karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter at a time and record its unit and effect.",
+          "hinglish": "Ek baar mein ek parameter change karo aur unit aur effect record karo."
+        },
+        {
+          "en": "Compare the output with the boundary note and name an omitted real-world effect.",
+          "hinglish": "Output ko boundary note se compare karo aur omitted real-world effect name karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depth",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "type": "number",
+          "min": 5,
+          "max": 500,
+          "step": 1,
+          "defaultValue": 50,
+          "unit": "m"
+        },
+        {
+          "id": "beamAngle",
+          "label": {
+            "en": "Full beam angle",
+            "hinglish": "Full beam angle"
+          },
+          "type": "number",
+          "min": 5,
+          "max": 150,
+          "step": 1,
+          "defaultValue": 60,
+          "unit": "deg"
+        },
+        {
+          "id": "overlap",
+          "label": {
+            "en": "Planned overlap",
+            "hinglish": "Planned overlap"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 80,
+          "step": 1,
+          "defaultValue": 20,
+          "unit": "%"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and result text remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur result text reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+          "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+        },
+        {
+          "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+          "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+        },
+        {
+          "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+          "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ],
+      "sourceRequirement": "Use the D06 source records for the physical vocabulary, then state that this is a bounded educational model rather than operational sonar."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "D06-SONAR-SYNTHETIC-ECHOES",
+      "title": {
+        "en": "Synthetic acoustic echo table",
+        "hinglish": "Synthetic acoustic echo table"
+      },
+      "description": {
+        "en": "Four author-created rows for checking pulse-echo range and qualitative return interpretation.",
+        "hinglish": "Pulse-echo range aur qualitative return interpretation check karne ke liye four author-created rows."
+      },
+      "provenance": {
+        "en": "Synthetic PELAGOS teaching values; not measurements from a deployed sonar, target or chart.",
+        "hinglish": "Synthetic PELAGOS teaching values; deployed sonar, target ya chart ki measurements nahi."
+      },
+      "sourceUrl": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf",
+      "sourceCredit": "Synthetic PELAGOS data; NOAA source cited for instrument concept, not for these values.",
+      "assetPath": "content/data/D06-sonar-sample-echoes.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "record",
+          "label": {
+            "en": "Record",
+            "hinglish": "Record"
+          },
+          "unit": "1"
+        },
+        {
+          "id": "time",
+          "label": {
+            "en": "Two-way time",
+            "hinglish": "Two-way time"
+          },
+          "unit": "s"
+        },
+        {
+          "id": "range",
+          "label": {
+            "en": "Teaching range",
+            "hinglish": "Teaching range"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "return",
+          "label": {
+            "en": "Relative return",
+            "hinglish": "Relative return"
+          },
+          "unit": "dB"
+        },
+        {
+          "id": "note",
+          "label": {
+            "en": "Note",
+            "hinglish": "Note"
+          },
+          "unit": "1"
+        }
+      ],
+      "rows": [
+        {
+          "id": "SYN-ECHO-001",
+          "values": [
+            "SYN-ECHO-001",
+            "0.80",
+            "600",
+            "-12",
+            "flat-reference"
+          ]
+        },
+        {
+          "id": "SYN-ECHO-002",
+          "values": [
+            "SYN-ECHO-002",
+            "0.54",
+            "405",
+            "-8",
+            "stronger-return"
+          ]
+        },
+        {
+          "id": "SYN-ECHO-003",
+          "values": [
+            "SYN-ECHO-003",
+            "1.20",
+            "900",
+            "-19",
+            "weaker-return"
+          ]
+        },
+        {
+          "id": "SYN-ECHO-004",
+          "values": [
+            "SYN-ECHO-004",
+            "0.32",
+            "240",
+            "-15",
+            "shadow-edge"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Values use c = 1500 m/s and d = ct/2; real sound speed and target geometry vary.",
+          "hinglish": "Values c = 1500 m/s aur d = ct/2 use karte hain; real sound speed aur target geometry vary karte hain."
+        },
+        {
+          "en": "Relative return has no calibrated source level, target strength, receiver gain or noise-band definition.",
+          "hinglish": "Relative return mein calibrated source level, target strength, receiver gain ya noise-band definition nahi."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Wreck and habitat mapping",
+      "hinglish": "Wreck aur habitat mapping"
+    },
+    {
+      "en": "Seafloor classification support",
+      "hinglish": "Seafloor classification support"
+    },
+    {
+      "en": "Survey line and overlap planning",
+      "hinglish": "Survey line aur overlap planning"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Multibeam array and motion sensor",
+      "hinglish": "Multibeam array aur motion sensor"
+    },
+    {
+      "en": "Side-scan towfish/AUV sonar and positioning",
+      "hinglish": "Side-scan towfish/AUV sonar aur positioning"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L2-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Beam Coverage, Backscatter and Sonar Image Interpretation relationship to calculate the requested quantity.",
+        "hinglish": "Worked Beam coverage, backscatter aur sonar image interpretation relationship use karke requested quantity calculate karo."
+      },
+      "answer": 57.7,
+      "unit": "m",
+      "tolerance": 1.1540000000000001,
+      "explanation": {
+        "en": "The worked result is approximately 57.7 m; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 57.7 m hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L2-M06-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Beam Coverage, Backscatter and Sonar Image Interpretation in a real workflow?",
+        "hinglish": "Real workflow mein Beam coverage, backscatter aur sonar image interpretation use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Beam Coverage, Backscatter and Sonar Image Interpretation is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Beam coverage, backscatter aur sonar image interpretation bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L2-M06-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L2-M06-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L2-M06-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-MULTIBEAM-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Multibeam sonar",
+      "urlOrDoi": "https://origin.oceanexplorer.noaa.gov/technology/sonar-multibeam/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-MULTIBEAM",
+        "D06-C-BACKSCATTER",
+        "D06-C-RESOLUTION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Multibeam array, beams, bathymetry, backscatter and depth-resolution context.",
+        "hinglish": "Multibeam array, beams, bathymetry, backscatter aur depth-resolution context."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SIDESCAN-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Side-scan sonar",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/sonar-side-scan/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SIDESCAN",
+        "D06-C-SHADOW"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Side-scan imagery and the limitation that it is not itself bathymetry.",
+        "hinglish": "Side-scan imagery aur yeh limitation ki yeh khud bathymetry nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SONAR-FACTSHEET-2025",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Sonar fact sheet",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D06-C-ECHO",
+        "D06-C-INSTRUMENTS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Instrument and echo-timing overview; settings and uncertainty remain instrument-specific.",
+        "hinglish": "Instrument aur echo-timing overview; settings aur uncertainty instrument-specific hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual and bounded laboratory with synthetic data. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L3-M07-C01-L01"
+  ]
+}

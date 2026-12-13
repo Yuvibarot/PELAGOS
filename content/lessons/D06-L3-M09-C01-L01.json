@@ -1,0 +1,703 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L3-M09-C01-L01",
+  "title": {
+    "en": "Acoustic Communication, Arrays and Instrument Workflows",
+    "hinglish": "Acoustic communication, arrays aur instrument workflows"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L3",
+  "moduleId": "D06-L3-M09",
+  "chapterId": "D06-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 78,
+  "prerequisites": [
+    {
+      "id": "D06-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Acoustic Communication, Arrays and Instrument Workflows with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Acoustic communication, arrays aur instrument workflows ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Acoustic Communication, Arrays and Instrument Workflows example with units and assumptions.",
+      "hinglish": "Worked Acoustic communication, arrays aur instrument workflows example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Acoustic Communication, Arrays and Instrument Workflows to marine science or engineering without making an operational claim.",
+      "hinglish": "Acoustic communication, arrays aur instrument workflows ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Underwater instruments use acoustics to map, detect, communicate, position and observe currents or biology. This lesson compares acoustic links with radio links, introduces hydrophone arrays and beamforming intuition, and develops cases for multibeam, passive arrays, ADCP-like Doppler and AUV communication.",
+      "sections": [
+        {
+          "id": "communication",
+          "heading": "Acoustic communication trades bandwidth for range",
+          "paragraphs": [
+            "Radio-frequency communication attenuates strongly in seawater, so underwater links often use sound. Low bandwidth, long delay, multipath, Doppler spread and changing noise make modulation, coding, equalisation and channel estimation important; a clean classroom waveform is not a working link."
+          ]
+        },
+        {
+          "id": "arrays",
+          "heading": "Arrays turn measurements into direction evidence",
+          "paragraphs": [
+            "A hydrophone array samples pressure at multiple positions. Relative arrival time or phase can support bearing or spatial filtering under assumptions about calibration, spacing, sound speed and source field. Sidelobes, grating lobes, geometry errors and environmental mismatch remain limitations."
+          ]
+        },
+        {
+          "id": "cases",
+          "heading": "Instrument cases connect measurement to evidence",
+          "paragraphs": [
+            "A multibeam workflow needs sound-speed and motion observations; a passive array needs calibrated channels, timing and noise context; an ADCP-like measurement uses Doppler from moving scatterers; an acoustic modem needs a link budget and error log. “The sonar saw it” is incomplete until measurement, processing and uncertainty are named."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Underwater instruments acoustics ko map, detect, communicate, position aur currents/biology observe karne ke liye use karte hain. Yeh lesson acoustic links ko radio links se compare karta hai, hydrophone arrays aur beamforming intuition introduce karta hai, aur multibeam, passive arrays, ADCP-like Doppler aur AUV communication cases develop karta hai.",
+      "sections": [
+        {
+          "id": "communication",
+          "heading": "Acoustic communication bandwidth ko range se trade karta hai",
+          "paragraphs": [
+            "Radio-frequency communication seawater mein strongly attenuate hota hai, isliye underwater links often sound use karte hain. Low bandwidth, long delay, multipath, Doppler spread aur changing noise ke karan modulation, coding, equalisation aur channel estimation important hain; clean classroom waveform working link nahi."
+          ]
+        },
+        {
+          "id": "arrays",
+          "heading": "Arrays measurements ko direction evidence mein turn karte hain",
+          "paragraphs": [
+            "Hydrophone array multiple positions par pressure sample karta hai. Relative arrival time ya phase calibration, spacing, sound speed aur source field assumptions ke under bearing ya spatial filtering support kar sakta hai. Sidelobes, grating lobes, geometry errors aur environmental mismatch limitations hain."
+          ]
+        },
+        {
+          "id": "cases",
+          "heading": "Instrument cases measurement ko evidence se connect karte hain",
+          "paragraphs": [
+            "Multibeam workflow ko sound-speed aur motion observations chahiye; passive array ko calibrated channels, timing aur noise context; ADCP-like measurement moving scatterers se Doppler use karta hai; acoustic modem ko link budget aur error log chahiye. “Sonar ne dekha” incomplete hai jab tak measurement, processing aur uncertainty named na ho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Hydrophone array",
+      "definition": {
+        "en": "Multiple hydrophones for spatial or directional analysis.",
+        "hinglish": "Spatial ya directional analysis ke liye multiple hydrophones."
+      }
+    },
+    {
+      "term": "Beamforming",
+      "definition": {
+        "en": "Combining channels with delays or weights to emphasise directions.",
+        "hinglish": "Directions emphasise karne ke liye channels ko delays ya weights se combine karna."
+      }
+    },
+    {
+      "term": "Acoustic modem",
+      "definition": {
+        "en": "Device encoding and decoding information over an acoustic link.",
+        "hinglish": "Acoustic link par information encode/decode karne wala device."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M09-DOPPLER",
+      "latex": "f_r=f_t\\frac{c+v}{c-v}",
+      "caption": {
+        "en": "Simplified moving-target Doppler relationship.",
+        "hinglish": "Simplified moving-target Doppler relationship."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "f_r",
+          "name": {
+            "en": "received frequency",
+            "hinglish": "received frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "receiver frequency",
+            "hinglish": "receiver frequency"
+          }
+        },
+        {
+          "symbol": "f_t",
+          "name": {
+            "en": "transmitted frequency",
+            "hinglish": "transmitted frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "source frequency",
+            "hinglish": "source frequency"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "radial speed",
+            "hinglish": "radial speed"
+          },
+          "unit": "m s^{-1}",
+          "meaning": {
+            "en": "positive sign convention",
+            "hinglish": "positive sign convention"
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "sound speed",
+            "hinglish": "sound speed"
+          },
+          "unit": "m s^{-1}",
+          "meaning": {
+            "en": "local sound speed",
+            "hinglish": "local sound speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M09-DOPPLER",
+      "title": {
+        "en": "Estimate a Doppler-shifted frequency",
+        "hinglish": "Doppler-shifted frequency estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "ft = 20,000 Hz, c = 1500 m/s",
+          "hinglish": "ft = 20,000 Hz, c = 1500 m/s"
+        },
+        {
+          "en": "v = 3 m/s",
+          "hinglish": "v = 3 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "fr = 20,000 × (1500 + 3)/(1500 − 3).",
+          "hinglish": "fr = 20,000 × (1500 + 3)/(1500 − 3)."
+        },
+        {
+          "en": "fr ≈ 20,080.16 Hz.",
+          "hinglish": "fr ≈ 20,080.16 Hz."
+        }
+      ],
+      "result": {
+        "en": "The simplified received frequency is approximately 20,080.16 Hz.",
+        "hinglish": "Simplified received frequency approximately 20,080.16 Hz hai."
+      },
+      "interpretation": {
+        "en": "Two-way geometry, platform motion and sign convention can change actual interpretation.",
+        "hinglish": "Two-way geometry, platform motion aur sign convention actual interpretation change kar sakte hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Acoustic Communication, Arrays and Instrument Workflows: simplified acoustic visual",
+        "hinglish": "Acoustic communication, arrays aur instrument workflows: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Acoustic Communication, Arrays and Instrument Workflows; geometry is simplified and not a propagation solution.",
+        "hinglish": "Acoustic communication, arrays aur instrument workflows ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L3-M09-AN01",
+      "type": "sonar-beam-fan",
+      "title": {
+        "en": "Acoustic Communication, Arrays and Instrument Workflows visual model",
+        "hinglish": "Acoustic communication, arrays aur instrument workflows visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Array aperture",
+            "hinglish": "Array aperture"
+          },
+          "detail": {
+            "en": "An array launches a directional beam or fan of beams.",
+            "hinglish": "Array directional beam ya beam fan launch karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Footprint",
+            "hinglish": "Footprint"
+          },
+          "detail": {
+            "en": "Depth and angle control an idealized footprint.",
+            "hinglish": "Depth aur angle idealized footprint control karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Return layer",
+            "hinglish": "Return layer"
+          },
+          "detail": {
+            "en": "Returned strength becomes a layer with geometry and uncertainty.",
+            "hinglish": "Returned strength geometry aur uncertainty ke saath layer banta hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D06-DOPPLER-EFFECT-LAB",
+      "kind": "doppler-effect",
+      "title": {
+        "en": "Doppler shift lab",
+        "hinglish": "Doppler shift lab"
+      },
+      "purpose": {
+        "en": "Calculate a simplified moving-target frequency shift.",
+        "hinglish": "Simplified moving-target frequency shift calculate karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter at a time and record its unit and effect.",
+          "hinglish": "Ek baar mein ek parameter change karo aur unit aur effect record karo."
+        },
+        {
+          "en": "Compare the output with the boundary note and name an omitted real-world effect.",
+          "hinglish": "Output ko boundary note se compare karo aur omitted real-world effect name karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "sourceFrequency",
+          "label": {
+            "en": "Transmitted frequency",
+            "hinglish": "Transmitted frequency"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "defaultValue": 20,
+          "unit": "kHz"
+        },
+        {
+          "id": "relativeVelocity",
+          "label": {
+            "en": "Radial relative velocity",
+            "hinglish": "Radial relative velocity"
+          },
+          "type": "number",
+          "min": -20,
+          "max": 20,
+          "step": 0.1,
+          "defaultValue": 3,
+          "unit": "m/s"
+        },
+        {
+          "id": "soundSpeed",
+          "label": {
+            "en": "Sound speed",
+            "hinglish": "Sound speed"
+          },
+          "type": "number",
+          "min": 1400,
+          "max": 1600,
+          "step": 1,
+          "defaultValue": 1500,
+          "unit": "m/s"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and result text remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur result text reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+          "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+        },
+        {
+          "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+          "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+        },
+        {
+          "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+          "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ],
+      "sourceRequirement": "Use the D06 source records for the physical vocabulary, then state that this is a bounded educational model rather than operational sonar."
+    }
+  ],
+  "applications": [
+    {
+      "en": "AUV acoustic navigation and communication",
+      "hinglish": "AUV acoustic navigation aur communication"
+    },
+    {
+      "en": "ADCP-like current measurement",
+      "hinglish": "ADCP-like current measurement"
+    },
+    {
+      "en": "Passive array localisation",
+      "hinglish": "Passive array localisation"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Hydrophone array and acoustic modem",
+      "hinglish": "Hydrophone array aur acoustic modem"
+    },
+    {
+      "en": "Doppler-capable profiler and environmental sensors",
+      "hinglish": "Doppler-capable profiler aur environmental sensors"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Acoustic Communication, Arrays and Instrument Workflows relationship to calculate the requested quantity.",
+        "hinglish": "Worked Acoustic communication, arrays aur instrument workflows relationship use karke requested quantity calculate karo."
+      },
+      "answer": 20080.16,
+      "unit": "Hz",
+      "tolerance": 401.6032,
+      "explanation": {
+        "en": "The worked result is approximately 20080.16 Hz; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 20080.16 Hz hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Acoustic Communication, Arrays and Instrument Workflows in a real workflow?",
+        "hinglish": "Real workflow mein Acoustic communication, arrays aur instrument workflows use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Acoustic Communication, Arrays and Instrument Workflows is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Acoustic communication, arrays aur instrument workflows bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L3-M09-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M09-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M09-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-WHOI-HYDROPHONE-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Autonomous Hydrophone Array",
+      "urlOrDoi": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-tech/acoustics/autonomous-hydrophone-array-aha/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-PASSIVE",
+        "D06-C-ARRAYS",
+        "D06-C-SOFAR"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Hydrophone arrays and passive recordings; not a deployment or detection manual.",
+        "hinglish": "Hydrophone arrays aur passive recordings; deployment ya detection manual nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDRO-EQUIPMENT-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Hydrographic survey equipment",
+      "urlOrDoi": "https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D06-C-CTD",
+        "D06-C-HYDROPHONES"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "CTD, sound-speed and sonar equipment context; not survey certification.",
+        "hinglish": "CTD, sound-speed aur sonar equipment context; survey certification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SONAR-FACTSHEET-2025",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Sonar fact sheet",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D06-C-ECHO",
+        "D06-C-INSTRUMENTS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Instrument and echo-timing overview; settings and uncertainty remain instrument-specific.",
+        "hinglish": "Instrument aur echo-timing overview; settings aur uncertainty instrument-specific hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-OCEAN-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How far does sound travel in the ocean?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/sound.html?platform=hootsuite",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SPEED",
+        "D06-C-SOFAR",
+        "D06-C-ENVIRONMENT"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "NOAA overview of seawater sound speed, temperature, pressure, thermoclines and the SOFAR/deep sound channel; not a site-specific prediction.",
+        "hinglish": "NOAA seawater sound speed, temperature, pressure, thermocline aur SOFAR/deep sound channel ka overview; site-specific prediction nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual and bounded laboratory. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L4-M10-C01-L01"
+  ]
+}

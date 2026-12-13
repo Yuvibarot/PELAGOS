@@ -1,0 +1,674 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L2-M04-C01-L01",
+  "title": {
+    "en": "Reflection, Absorption, Scattering and Doppler",
+    "hinglish": "Reflection, absorption, scattering aur Doppler"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L2",
+  "moduleId": "D06-L2-M04",
+  "chapterId": "D06-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 54,
+  "prerequisites": [
+    {
+      "id": "D06-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Reflection, Absorption, Scattering and Doppler with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Reflection, absorption, scattering aur Doppler ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Reflection, Absorption, Scattering and Doppler example with units and assumptions.",
+      "hinglish": "Worked Reflection, absorption, scattering aur Doppler example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Reflection, Absorption, Scattering and Doppler to marine science or engineering without making an operational claim.",
+      "hinglish": "Reflection, absorption, scattering aur Doppler ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A pulse can reflect, scatter, absorb and change frequency rather than simply disappear or return unchanged. This lesson introduces acoustic impedance, a simplified transmission-loss budget and Doppler reasoning for moving targets or current profilers.",
+      "sections": [
+        {
+          "id": "boundary",
+          "heading": "Impedance controls reflection tendency",
+          "paragraphs": [
+            "Acoustic impedance is Z = ρc. A contrast between water, seabed, an object or layers creates a reflection tendency, but returned strength also depends on angle, frequency, roughness, target shape and receiver response. One universal reflection percentage is not valid."
+          ]
+        },
+        {
+          "id": "loss",
+          "heading": "Transmission loss has multiple causes",
+          "paragraphs": [
+            "A teaching budget can combine geometric spreading with absorption: TL ≈ 20 log10 R + αR. This is a one-way spherical-spreading proxy, not a full propagation model; cylindrical spreading, bottom loss, surface loss, multipath and frequency-dependent coefficients may change the answer."
+          ]
+        },
+        {
+          "id": "doppler",
+          "heading": "Motion changes observed frequency",
+          "paragraphs": [
+            "Doppler shift depends on relative motion along the acoustic path. Active sonar and ADCP-like systems have one-way or two-way geometry, platform motion and sign conventions; one scalar radial velocity is useful for first reasoning but not system calibration."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Pulse reflect, scatter, absorb ho sakta hai aur frequency change kar sakta hai; simply disappear ya unchanged return nahi karta. Yeh lesson acoustic impedance, simplified transmission-loss budget aur moving targets/current profilers ke liye Doppler reasoning introduce karta hai.",
+      "sections": [
+        {
+          "id": "boundary",
+          "heading": "Impedance reflection tendency control karta hai",
+          "paragraphs": [
+            "Acoustic impedance Z = ρc hai. Water, seabed, object ya layers ka contrast reflection tendency create karta hai, par returned strength angle, frequency, roughness, target shape aur receiver response par bhi depend karti hai. Ek universal reflection percentage valid nahi."
+          ]
+        },
+        {
+          "id": "loss",
+          "heading": "Transmission loss ke multiple causes hote hain",
+          "paragraphs": [
+            "Teaching budget geometric spreading aur absorption combine kar sakta hai: TL ≈ 20 log10 R + αR. Yeh one-way spherical-spreading proxy hai, full propagation model nahi; cylindrical spreading, bottom loss, surface loss, multipath aur frequency-dependent coefficients answer change kar sakte hain."
+          ]
+        },
+        {
+          "id": "doppler",
+          "heading": "Motion observed frequency change karta hai",
+          "paragraphs": [
+            "Doppler shift acoustic path ke along relative motion par depend karta hai. Active sonar aur ADCP-like systems mein one-way/two-way geometry, platform motion aur sign conventions hote hain; one scalar radial velocity first reasoning ke liye useful hai, calibration ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Acoustic impedance",
+      "definition": {
+        "en": "Product of density and sound speed.",
+        "hinglish": "Density aur sound speed ka product."
+      }
+    },
+    {
+      "term": "Transmission loss",
+      "definition": {
+        "en": "Reduction from spreading and attenuation along a path.",
+        "hinglish": "Path ke along spreading aur attenuation se reduction."
+      }
+    },
+    {
+      "term": "Doppler shift",
+      "definition": {
+        "en": "Frequency change caused by relative motion.",
+        "hinglish": "Relative motion se frequency change."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M04-TL",
+      "latex": "TL\\approx20\\log_{10}(R)+\\alpha R",
+      "caption": {
+        "en": "Simplified one-way transmission-loss budget.",
+        "hinglish": "Simplified one-way transmission-loss budget."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "TL",
+          "name": {
+            "en": "transmission loss",
+            "hinglish": "transmission loss"
+          },
+          "unit": "dB",
+          "meaning": {
+            "en": "teaching loss budget",
+            "hinglish": "teaching loss budget"
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "range",
+            "hinglish": "range"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "one-way path length",
+            "hinglish": "one-way path length"
+          }
+        },
+        {
+          "symbol": "\\alpha",
+          "name": {
+            "en": "absorption coefficient",
+            "hinglish": "absorption coefficient"
+          },
+          "unit": "dB m^{-1}",
+          "meaning": {
+            "en": "illustrative coefficient",
+            "hinglish": "illustrative coefficient"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M04-TL",
+      "title": {
+        "en": "Compute a simplified loss budget",
+        "hinglish": "Simplified loss budget compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "R = 1000 m",
+          "hinglish": "R = 1000 m"
+        },
+        {
+          "en": "α = 0.002 dB/m",
+          "hinglish": "α = 0.002 dB/m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "TL = 20 log10(1000) + 0.002 × 1000.",
+          "hinglish": "TL = 20 log10(1000) + 0.002 × 1000."
+        },
+        {
+          "en": "TL = 60 + 2 = 62 dB.",
+          "hinglish": "TL = 60 + 2 = 62 dB."
+        }
+      ],
+      "result": {
+        "en": "The simplified one-way budget is 62 dB.",
+        "hinglish": "Simplified one-way budget 62 dB hai."
+      },
+      "interpretation": {
+        "en": "Real absorption and spreading are frequency- and environment-dependent.",
+        "hinglish": "Real absorption aur spreading frequency- aur environment-dependent hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Reflection, Absorption, Scattering and Doppler: simplified acoustic visual",
+        "hinglish": "Reflection, absorption, scattering aur Doppler: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Reflection, Absorption, Scattering and Doppler; geometry is simplified and not a propagation solution.",
+        "hinglish": "Reflection, absorption, scattering aur Doppler ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L2-M04-AN01",
+      "type": "acoustic-propagation",
+      "title": {
+        "en": "Reflection, Absorption, Scattering and Doppler visual model",
+        "hinglish": "Reflection, absorption, scattering aur Doppler visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Source and field",
+            "hinglish": "Source and field"
+          },
+          "detail": {
+            "en": "Source level and waveform enter an environment with noise and boundaries.",
+            "hinglish": "Source level aur waveform noise aur boundaries wale environment mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Loss and multipath",
+            "hinglish": "Loss and multipath"
+          },
+          "detail": {
+            "en": "Spreading, absorption, reflection, refraction and scattering alter arrivals.",
+            "hinglish": "Spreading, absorption, reflection, refraction aur scattering arrivals alter karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Decision boundary",
+            "hinglish": "Decision boundary"
+          },
+          "detail": {
+            "en": "Detection and interpretation are conditional on SNR and validation.",
+            "hinglish": "Detection aur interpretation SNR aur validation par conditional hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D06-FREQUENCY-ATTENUATION-LAB",
+      "kind": "frequency-attenuation",
+      "title": {
+        "en": "Frequency and attenuation lab",
+        "hinglish": "Frequency aur attenuation lab"
+      },
+      "purpose": {
+        "en": "Compare a simplified absorption term across frequency and distance.",
+        "hinglish": "Frequency aur distance ke across simplified absorption term compare karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter at a time and record its unit and effect.",
+          "hinglish": "Ek baar mein ek parameter change karo aur unit aur effect record karo."
+        },
+        {
+          "en": "Compare the output with the boundary note and name an omitted real-world effect.",
+          "hinglish": "Output ko boundary note se compare karo aur omitted real-world effect name karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "frequency",
+          "label": {
+            "en": "Frequency",
+            "hinglish": "Frequency"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "defaultValue": 20,
+          "unit": "kHz"
+        },
+        {
+          "id": "distance",
+          "label": {
+            "en": "One-way distance",
+            "hinglish": "One-way distance"
+          },
+          "type": "number",
+          "min": 10,
+          "max": 5000,
+          "step": 10,
+          "defaultValue": 1000,
+          "unit": "m"
+        },
+        {
+          "id": "coefficient",
+          "label": {
+            "en": "Teaching coefficient",
+            "hinglish": "Teaching coefficient"
+          },
+          "type": "number",
+          "min": 0.0001,
+          "max": 0.01,
+          "step": 0.0001,
+          "defaultValue": 0.001,
+          "unit": "dB/(kHz·m)"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and result text remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur result text reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+          "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+        },
+        {
+          "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+          "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+        },
+        {
+          "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+          "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ],
+      "sourceRequirement": "Use the D06 source records for the physical vocabulary, then state that this is a bounded educational model rather than operational sonar."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Bottom/surface reflection analysis",
+      "hinglish": "Bottom/surface reflection analysis"
+    },
+    {
+      "en": "ADCP-like current estimation",
+      "hinglish": "ADCP-like current estimation"
+    },
+    {
+      "en": "Shadow and reverberation interpretation",
+      "hinglish": "Shadow aur reverberation interpretation"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Transducer, hydrophone and signal source",
+      "hinglish": "Transducer, hydrophone aur signal source"
+    },
+    {
+      "en": "Motion reference or current profiler",
+      "hinglish": "Motion reference ya current profiler"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Reflection, Absorption, Scattering and Doppler relationship to calculate the requested quantity.",
+        "hinglish": "Worked Reflection, absorption, scattering aur Doppler relationship use karke requested quantity calculate karo."
+      },
+      "answer": 62,
+      "unit": "dB",
+      "tolerance": 1.24,
+      "explanation": {
+        "en": "The worked result is approximately 62 dB; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 62 dB hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Reflection, Absorption, Scattering and Doppler in a real workflow?",
+        "hinglish": "Real workflow mein Reflection, absorption, scattering aur Doppler use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Reflection, Absorption, Scattering and Doppler is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Reflection, absorption, scattering aur Doppler bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L2-M04-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L2-M04-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L2-M04-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-DOSITS-SOFAR-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Sound travel in the SOFAR channel",
+      "urlOrDoi": "https://dosits.org/science/movement/sofar-channel/sound-travel-in-the-sofar-channel/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SOFAR",
+        "D06-C-ATTENUATION",
+        "D06-C-PROPAGATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Sound-speed minimum, refraction, boundary loss and frequency-dependent absorption.",
+        "hinglish": "Sound-speed minimum, refraction, boundary loss aur frequency-dependent absorption."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-DOSITS-REFRACTION-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Refraction",
+      "urlOrDoi": "https://dosits.org/science/movement/how-does-sound-move/refraction/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-REFRACTION",
+        "D06-C-PROPAGATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Refraction from temperature, salinity and pressure changes; local ray is simplified.",
+        "hinglish": "Temperature, salinity aur pressure changes se refraction; local ray simplified hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-ENVIRONMENT-2026",
+      "authority": "NOAA Fisheries",
+      "title": "Understanding Sound in the Ocean",
+      "urlOrDoi": "https://cd1-www.fisheries.noaa.gov/insight/understanding-sound-ocean",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-WAVES",
+        "D06-C-ENVIRONMENT",
+        "D06-C-PASSIVE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Context for pressure sound, human-made sources and marine organisms; not a universal impact threshold.",
+        "hinglish": "Pressure sound, human-made sources aur marine organisms ka context; universal impact threshold nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual and bounded laboratory. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L2-M05-C01-L01"
+  ]
+}

@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 05 verification framework active; 91 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.12.0
+**Status:** Phase 06 verification framework active; 101 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.13.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -255,6 +255,30 @@ These official mission, processing and data-service pages were opened and checke
 | `REF-COPERNICUS-MARINE-ACCESS-2026` | Copernicus Marine Service | [How to access and download data](https://help.marine.copernicus.eu/en/articles/16733110-how-to-access-and-download-copernicus-marine-data) | Catalogue, subset/file/map access and account boundary | Checked; human review queued |
 
 The D05 records use these source IDs with scope-and-limitations text. Human review must verify current mission status, instrument/product wording, processing-level interpretation, units, equations, retrieval domains, cloud/atmosphere/water-column boundaries, synthetic CSV labels, exact source passages, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 06 D06 checked source records
+
+These official education, methods and research-instrument pages were opened and checked on **2026-12-13** while authoring Underwater Acoustics & Sonar. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, translation, numerical examples, propagation model or environmental-impact wording is scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NOAA-ACOUSTICS-SURVEYING-2026` | NOAA Ocean Service | [Surveying and Mapping PEIS](https://oceanservice.noaa.gov/about/environmental-compliance/surveying-mapping.html) | Pressure variation, seawater sound speed, underwater dB reference and frequency/range context | Checked; human review queued |
+| `REF-NOAA-SOUND-OCEAN-2026` | NOAA Ocean Service | [Understanding Sound in the Ocean](https://cd1-www.fisheries.noaa.gov/insight/understanding-sound-ocean) | Ocean sound, environmental dependencies and marine-life context | Checked; human review queued |
+| `REF-NOAA-SONAR-FACTSHEET-2025` | NOAA Ocean Exploration | [Sonar fact sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf) | Transmit/receive transducer, echo travel time and sound-speed range teaching context | Checked; human review queued |
+| `REF-NOAA-SONAR-CHARTS-2026` | NOAA Ocean Service | [Sound-speed profiles and refraction](https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts06_tools_6b.html) | Sound-speed profiles, temperature/salinity/density effects and refraction | Checked; human review queued |
+| `REF-NOAA-SOUND-TRAVEL-2026` | NOAA Ocean Service | [How far does sound travel in the ocean?](https://oceanservice.noaa.gov/facts/sound.html?platform=hootsuite) | SOFAR/deep sound channel and hydrophone context | Checked; human review queued |
+| `REF-NOAA-SIDESCAN-2026` | NOAA Ocean Exploration | [Side-scan sonar](https://oceanexplorer.noaa.gov/technology/sonar-side-scan/) | Side-scan backscatter, shadows and bathymetry limitation | Checked; human review queued |
+| `REF-NOAA-MULTIBEAM-2026` | NOAA Ocean Exploration | [Multibeam sonar](https://origin.oceanexplorer.noaa.gov/technology/sonar-multibeam/) | Beam fan, two-way travel time, speed, backscatter and resolution trade-offs | Checked; human review queued |
+| `REF-NOAA-HYDRO-EQUIPMENT-2026` | NOAA Office of Coast Survey | [Hydrographic survey equipment](https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html) | CTD and sound-speed-profile measurement context | Checked; human review queued |
+| `REF-NOAA-XBT-2026` | NOAA Ocean Exploration | [Expendable bathythermograph](https://oceanexplorer.noaa.gov/ocean-fact/xbt/) | Temperature-depth and sound-speed-profile workflow | Checked; human review queued |
+| `REF-WHOI-HYDROPHONE-AHA-2026` | Woods Hole Oceanographic Institution | [Autonomous Hydrophone Array](https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-tech/acoustics/autonomous-hydrophone-array-aha/) | Passive hydrophones, arrays and long-range SOFAR observations | Checked; human review queued |
+| `REF-DOSITS-DECIBELS-2026` | Discovery of Sound in the Sea | [Introduction to decibels](https://dosits.org/science/advanced-topics/introduction-to-decibels/) | Intensity/pressure levels and the 1 μPa underwater reference | Checked; human review queued |
+| `REF-DOSITS-SONAR-EQUATION-2026` | Discovery of Sound in the Sea | [Sonar equation](https://dosits.org/science/advanced-topics/sonar-equation/) | Source level, transmission loss, target strength, noise, array gain and SNR | Checked; human review queued |
+| `REF-DOSITS-DETECTION-THRESHOLD-2026` | Discovery of Sound in the Sea | [Detection threshold for sonar](https://dosits.org/science/advanced-topics/detection-threshold-for-sonar/) | Active/passive detection equations and SNR teaching boundary | Checked; human review queued |
+| `REF-DOSITS-SOFAR-2026` | Discovery of Sound in the Sea | [Sound travel in the SOFAR channel](https://dosits.org/science/movement/sofar-channel/sound-travel-in-the-sofar-channel/) | Sound-speed minimum, refraction and low-frequency propagation context | Checked; human review queued |
+| `REF-DOSITS-REFRACTION-2026` | Discovery of Sound in the Sea | [Refraction](https://dosits.org/science/movement/how-does-sound-move/refraction/) | Refraction from temperature, salinity and pressure changes | Checked; human review queued |
+
+The D06 records use these source IDs with scope-and-limitations text. Human review must verify reference levels, sign conventions, sound-speed and refraction assumptions, simplified attenuation and Doppler models, sonar-mode boundaries, environmental-impact wording, exact source passages, synthetic echo labels, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

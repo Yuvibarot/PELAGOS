@@ -1,0 +1,5 @@
+record_id,two_way_time_s,teaching_range_m,relative_return_db,interpretive_note
+SYN-ECHO-001,0.80,600,-12,flat-reference
+SYN-ECHO-002,0.54,405,-8,stronger-return
+SYN-ECHO-003,1.20,900,-19,weaker-return
+SYN-ECHO-004,0.32,240,-15,shadow-edge

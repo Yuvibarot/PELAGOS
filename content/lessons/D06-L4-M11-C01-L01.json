@@ -1,0 +1,596 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L4-M11-C01-L01",
+  "title": {
+    "en": "Acoustic Evidence, Environmental Impacts and Experiment Design",
+    "hinglish": "Acoustic evidence, environmental impacts aur experiment design"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L4",
+  "moduleId": "D06-L4-M11",
+  "chapterId": "D06-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 90,
+  "prerequisites": [
+    {
+      "id": "D06-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Acoustic Evidence, Environmental Impacts and Experiment Design with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Acoustic evidence, environmental impacts aur experiment design ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Acoustic Evidence, Environmental Impacts and Experiment Design example with units and assumptions.",
+      "hinglish": "Worked Acoustic evidence, environmental impacts aur experiment design example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Acoustic Evidence, Environmental Impacts and Experiment Design to marine science or engineering without making an operational claim.",
+      "hinglish": "Acoustic evidence, environmental impacts aur experiment design ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The final D06 lesson turns physics and instruments into a defensible experiment. It covers acoustic environmental impacts, measurement limitations, uncertainty propagation and the difference between an observation, a processed feature and a claim about an organism, target or habitat.",
+      "sections": [
+        {
+          "id": "impact",
+          "heading": "Acoustic effects need context",
+          "paragraphs": [
+            "Underwater sound can be natural or human-made, and organisms use sound for communication, orientation and foraging. Potential effects depend on frequency, received level, duration, repetition, source motion, propagation and species or life stage. A responsible lesson uses current guidance rather than inventing a universal safe or harmful number."
+          ]
+        },
+        {
+          "id": "measurement",
+          "heading": "Measurement limitation is part of the result",
+          "paragraphs": [
+            "Hydrophone sensitivity, calibration, self-noise, bandwidth, placement, flow noise, cable vibration, clock accuracy and environmental noise can change a record. Sonar returns are shaped by geometry, gain, beam pattern, sound speed and processing. A useful result carries a data dictionary, calibration state, processing version, uncertainty and an explicit claim boundary."
+          ]
+        },
+        {
+          "id": "experiment",
+          "heading": "Design the evidence chain first",
+          "paragraphs": [
+            "A defensible experiment names the question, observable, instrument, sampling plan, units, reference, controls, quality flags, analysis rule and uncertainty. For a pulse-echo exercise, σd = cσt/2 propagates timing uncertainty to range; this is planning intuition, not a survey tolerance or safety margin."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Final D06 lesson physics aur instruments ko defensible experiment mein turn karta hai. Yeh acoustic environmental impacts, measurement limitations, uncertainty propagation aur observation, processed feature aur organism/target/habitat claim ka difference cover karta hai.",
+      "sections": [
+        {
+          "id": "impact",
+          "heading": "Acoustic effects ko context chahiye",
+          "paragraphs": [
+            "Underwater sound natural ya human-made ho sakta hai, aur organisms communication, orientation aur foraging ke liye sound use karte hain. Potential effects frequency, received level, duration, repetition, source motion, propagation aur species/life stage par depend karte hain. Responsible lesson current guidance use karta hai, universal safe ya harmful number invent nahi."
+          ]
+        },
+        {
+          "id": "measurement",
+          "heading": "Measurement limitation result ka part hai",
+          "paragraphs": [
+            "Hydrophone sensitivity, calibration, self-noise, bandwidth, placement, flow noise, cable vibration, clock accuracy aur environmental noise record change kar sakte hain. Sonar returns geometry, gain, beam pattern, sound speed aur processing se shaped hote hain. Useful result data dictionary, calibration state, processing version, uncertainty aur explicit claim boundary carry karta hai."
+          ]
+        },
+        {
+          "id": "experiment",
+          "heading": "Evidence chain pehle design karo",
+          "paragraphs": [
+            "Defensible experiment question, observable, instrument, sampling plan, units, reference, controls, quality flags, analysis rule aur uncertainty name karta hai. Pulse-echo exercise mein σd = cσt/2 timing uncertainty ko range mein propagate karta hai; yeh planning intuition hai, survey tolerance ya safety margin nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Acoustic exposure",
+      "definition": {
+        "en": "Sound quantity including received level and duration under a stated metric.",
+        "hinglish": "Stated metric ke under received level aur duration wali sound quantity."
+      }
+    },
+    {
+      "term": "Measurement uncertainty",
+      "definition": {
+        "en": "Description of doubt around a result.",
+        "hinglish": "Result ke around doubt ka description."
+      }
+    },
+    {
+      "term": "Reproducible experiment",
+      "definition": {
+        "en": "Documented inputs, processing, checks and evidence boundaries.",
+        "hinglish": "Documented inputs, processing, checks aur evidence boundaries."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M11-UNCERTAINTY",
+      "latex": "\\sigma_d=\\frac{c\\sigma_t}{2}",
+      "caption": {
+        "en": "First-order pulse-echo range uncertainty from timing uncertainty.",
+        "hinglish": "Timing uncertainty se first-order pulse-echo range uncertainty."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "\\sigma_d",
+          "name": {
+            "en": "range standard uncertainty",
+            "hinglish": "range standard uncertainty"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "timing contribution",
+            "hinglish": "timing contribution"
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "sound speed",
+            "hinglish": "sound speed"
+          },
+          "unit": "m s^{-1}",
+          "meaning": {
+            "en": "assumed local speed",
+            "hinglish": "assumed local speed"
+          }
+        },
+        {
+          "symbol": "\\sigma_t",
+          "name": {
+            "en": "time uncertainty",
+            "hinglish": "time uncertainty"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "timing uncertainty",
+            "hinglish": "timing uncertainty"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M11-UNCERTAINTY",
+      "title": {
+        "en": "Propagate timing uncertainty to range",
+        "hinglish": "Timing uncertainty ko range mein propagate karo"
+      },
+      "knownValues": [
+        {
+          "en": "c = 1500 m/s",
+          "hinglish": "c = 1500 m/s"
+        },
+        {
+          "en": "σt = 0.004 s",
+          "hinglish": "σt = 0.004 s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "σd = 1500 × 0.004 / 2.",
+          "hinglish": "σd = 1500 × 0.004 / 2."
+        },
+        {
+          "en": "σd = 3 m.",
+          "hinglish": "σd = 3 m."
+        }
+      ],
+      "result": {
+        "en": "The timing-only standard uncertainty contribution is 3 m.",
+        "hinglish": "Timing-only standard uncertainty contribution 3 m hai."
+      },
+      "interpretation": {
+        "en": "Sound-speed, geometry, motion, target and processing uncertainties must be added in a real budget.",
+        "hinglish": "Real budget mein sound-speed, geometry, motion, target aur processing uncertainties add karni hongi."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Acoustic Evidence, Environmental Impacts and Experiment Design: simplified acoustic visual",
+        "hinglish": "Acoustic evidence, environmental impacts aur experiment design: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Acoustic Evidence, Environmental Impacts and Experiment Design; geometry is simplified and not a propagation solution.",
+        "hinglish": "Acoustic evidence, environmental impacts aur experiment design ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L4-M11-AN01",
+      "type": "acoustic-propagation",
+      "title": {
+        "en": "Acoustic Evidence, Environmental Impacts and Experiment Design visual model",
+        "hinglish": "Acoustic evidence, environmental impacts aur experiment design visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Source and field",
+            "hinglish": "Source and field"
+          },
+          "detail": {
+            "en": "Source level and waveform enter an environment with noise and boundaries.",
+            "hinglish": "Source level aur waveform noise aur boundaries wale environment mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Loss and multipath",
+            "hinglish": "Loss and multipath"
+          },
+          "detail": {
+            "en": "Spreading, absorption, reflection, refraction and scattering alter arrivals.",
+            "hinglish": "Spreading, absorption, reflection, refraction aur scattering arrivals alter karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Decision boundary",
+            "hinglish": "Decision boundary"
+          },
+          "detail": {
+            "en": "Detection and interpretation are conditional on SNR and validation.",
+            "hinglish": "Detection aur interpretation SNR aur validation par conditional hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Environmental acoustic monitoring design",
+      "hinglish": "Environmental acoustic monitoring design"
+    },
+    {
+      "en": "Hydrographic and research survey QA",
+      "hinglish": "Hydrographic aur research survey QA"
+    },
+    {
+      "en": "Instrument case-study design",
+      "hinglish": "Instrument case-study design"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Calibrated hydrophone or sonar and environmental sensors",
+      "hinglish": "Calibrated hydrophone ya sonar aur environmental sensors"
+    },
+    {
+      "en": "Evidence log, quality checklist and current guidance",
+      "hinglish": "Evidence log, quality checklist aur current guidance"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L4-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Acoustic Evidence, Environmental Impacts and Experiment Design relationship to calculate the requested quantity.",
+        "hinglish": "Worked Acoustic evidence, environmental impacts aur experiment design relationship use karke requested quantity calculate karo."
+      },
+      "answer": 3,
+      "unit": "m",
+      "tolerance": 0.06,
+      "explanation": {
+        "en": "The worked result is approximately 3 m; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 3 m hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L4-M11-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Acoustic Evidence, Environmental Impacts and Experiment Design in a real workflow?",
+        "hinglish": "Real workflow mein Acoustic evidence, environmental impacts aur experiment design use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Acoustic Evidence, Environmental Impacts and Experiment Design is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Acoustic evidence, environmental impacts aur experiment design bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L4-M11-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L4-M11-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L4-M11-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-SOUND-ENVIRONMENT-2026",
+      "authority": "NOAA Fisheries",
+      "title": "Understanding Sound in the Ocean",
+      "urlOrDoi": "https://cd1-www.fisheries.noaa.gov/insight/understanding-sound-ocean",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-WAVES",
+        "D06-C-ENVIRONMENT",
+        "D06-C-PASSIVE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Context for pressure sound, human-made sources and marine organisms; not a universal impact threshold.",
+        "hinglish": "Pressure sound, human-made sources aur marine organisms ka context; universal impact threshold nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-DOSITS-SONAR-EQUATION-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Sonar equation",
+      "urlOrDoi": "https://dosits.org/science/advanced-topics/sonar-equation/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SONAR-EQUATION",
+        "D06-C-SNR",
+        "D06-C-PASSIVE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Source, loss, target, noise and array-gain terms; local work is not a detection guarantee.",
+        "hinglish": "Source, loss, target, noise aur array-gain terms; local work detection guarantee nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-HYDROPHONE-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Autonomous Hydrophone Array",
+      "urlOrDoi": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-tech/acoustics/autonomous-hydrophone-array-aha/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-PASSIVE",
+        "D06-C-ARRAYS",
+        "D06-C-SOFAR"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Hydrophone arrays and passive recordings; not a deployment or detection manual.",
+        "hinglish": "Hydrophone arrays aur passive recordings; deployment ya detection manual nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SONAR-FACTSHEET-2025",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Sonar fact sheet",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D06-C-ECHO",
+        "D06-C-INSTRUMENTS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Instrument and echo-timing overview; settings and uncertainty remain instrument-specific.",
+        "hinglish": "Instrument aur echo-timing overview; settings aur uncertainty instrument-specific hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": []
+}

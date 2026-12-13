@@ -141,6 +141,32 @@ test('D05 satellite remote sensing exposes mission visuals, offline data provena
   await expect(page.locator('.time-series-lab-svg')).toBeVisible();
 });
 
+test('D06 underwater acoustics exposes propagation visuals, synthetic provenance and laboratories', async ({ page }) => {
+  const routesAndVisuals = [
+    ['/lessons/D06-L1-M01-C01-L01', /Sound Waves, Frequency and Wavelength/i, '.acoustic-waveform-svg'],
+    ['/lessons/D06-L1-M03-C01-L01', /Sound Speed Profiles, Refraction and the SOFAR Channel/i, '.sound-speed-profile-svg'],
+    ['/lessons/D06-L2-M05-C01-L01', /Singlebeam, Multibeam, Side-Scan and Sub-Bottom Sonar/i, '.sonar-pulse-echo-svg'],
+    ['/lessons/D06-L2-M06-C01-L01', /Beam Coverage, Backscatter and Sonar Image Interpretation/i, '.sonar-beam-fan-svg'],
+    ['/lessons/D06-L3-M07-C01-L01', /Sonar Equation, Signal-to-Noise Ratio and Detection/i, '.acoustic-propagation-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndVisuals) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D06-L2-M05-C01-L01');
+  await expect(page.getByRole('heading', { name: /Pulse–echo ranging lab/i })).toBeVisible();
+  await expect(page.getByText(/Teaching range = 600.00 m/).first()).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await page.goto('/lessons/D06-L3-M08-C01-L01');
+  await expect(page.getByRole('heading', { name: /Sonar resolution lab/i })).toBeVisible();
+  await expect(page.locator('.sonar-resolution-lab-svg')).toBeVisible();
+  await page.goto('/lessons/D06-L4-M11-C01-L01');
+  await expect(page.locator('.acoustic-propagation-svg')).toBeVisible();
+  await expect(page.getByText(/environmental impacts/i).first()).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

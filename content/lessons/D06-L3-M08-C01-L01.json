@@ -1,0 +1,686 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L3-M08-C01-L01",
+  "title": {
+    "en": "Beamwidth, Pulse Design and Sonar Resolution",
+    "hinglish": "Beamwidth, pulse design aur sonar resolution"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L3",
+  "moduleId": "D06-L3-M08",
+  "chapterId": "D06-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 74,
+  "prerequisites": [
+    {
+      "id": "D06-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Beamwidth, Pulse Design and Sonar Resolution with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Beamwidth, pulse design aur sonar resolution ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Beamwidth, Pulse Design and Sonar Resolution example with units and assumptions.",
+      "hinglish": "Worked Beamwidth, pulse design aur sonar resolution example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Beamwidth, Pulse Design and Sonar Resolution to marine science or engineering without making an operational claim.",
+      "hinglish": "Beamwidth, pulse design aur sonar resolution ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Resolution is multidimensional: range, angle, along-track, across-track, time and spectral resolution are not interchangeable. This lesson links pulse duration to range resolution, wavelength/aperture to beamwidth and frequency to practical coverage trade-offs.",
+      "sections": [
+        {
+          "id": "range",
+          "heading": "Pulse duration sets a range scale",
+          "paragraphs": [
+            "For an uncompressed pulse in a constant-speed medium, ΔR ≈ cτ/2 shows why shorter pulses can improve range separation. Bandwidth, matched filtering, sampling, SNR and pulse energy decide the actual result."
+          ]
+        },
+        {
+          "id": "angle",
+          "heading": "Aperture and wavelength shape beamwidth",
+          "paragraphs": [
+            "A larger aperture relative to wavelength can produce a narrower main lobe in a simplified array picture. Beamwidth depends on a response criterion and sidelobes matter; steering changes geometry and a flat-bottom sketch cannot represent all uncertainty."
+          ]
+        },
+        {
+          "id": "tradeoff",
+          "heading": "Frequency is a system trade-off",
+          "paragraphs": [
+            "Higher frequency can support finer spatial structure but often has greater absorption; lower frequency may travel farther or penetrate sediment better in some environments. No single best frequency exists without a question, target, environment and uncertainty budget."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Resolution multidimensional hoti hai: range, angle, along-track, across-track, time aur spectral resolution interchangeable nahi. Yeh lesson pulse duration ko range resolution, wavelength/aperture ko beamwidth aur frequency ko coverage trade-offs se link karta hai.",
+      "sections": [
+        {
+          "id": "range",
+          "heading": "Pulse duration range scale set karta hai",
+          "paragraphs": [
+            "Constant-speed medium mein uncompressed pulse ke liye ΔR ≈ cτ/2 dikhata hai shorter pulses range separation improve kar sakte hain. Bandwidth, matched filtering, sampling, SNR aur pulse energy actual result decide karte hain."
+          ]
+        },
+        {
+          "id": "angle",
+          "heading": "Aperture aur wavelength beamwidth shape karte hain",
+          "paragraphs": [
+            "Simplified array picture mein wavelength ke relative larger aperture narrower main lobe produce kar sakta hai. Beamwidth response criterion par depend karta hai aur sidelobes matter karte hain; steering geometry change karta hai aur flat-bottom sketch saari uncertainty represent nahi karta."
+          ]
+        },
+        {
+          "id": "tradeoff",
+          "heading": "Frequency system trade-off hai",
+          "paragraphs": [
+            "Higher frequency finer spatial structure support kar sakti hai par absorption greater ho sakta hai; lower frequency kuch environments mein farther travel ya sediment mein better penetrate kar sakti hai. Question, target, environment aur uncertainty budget ke bina single best frequency nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Range resolution",
+      "definition": {
+        "en": "Ability to separate targets along propagation direction.",
+        "hinglish": "Propagation direction ke along targets separate karne ki ability."
+      }
+    },
+    {
+      "term": "Angular resolution",
+      "definition": {
+        "en": "Ability to separate targets in angle.",
+        "hinglish": "Angle mein targets separate karne ki ability."
+      }
+    },
+    {
+      "term": "Beamwidth",
+      "definition": {
+        "en": "Angular width under a response criterion.",
+        "hinglish": "Response criterion ke under angular width."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M08-RANGE",
+      "latex": "\\Delta R\\approx\\frac{c\\tau}{2}",
+      "caption": {
+        "en": "Simplified uncompressed-pulse range-resolution relationship.",
+        "hinglish": "Simplified uncompressed-pulse range-resolution relationship."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "\\Delta R",
+          "name": {
+            "en": "range resolution",
+            "hinglish": "range resolution"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "along-path separation proxy",
+            "hinglish": "along-path separation proxy"
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "sound speed",
+            "hinglish": "sound speed"
+          },
+          "unit": "m s^{-1}",
+          "meaning": {
+            "en": "local speed assumption",
+            "hinglish": "local speed assumption"
+          }
+        },
+        {
+          "symbol": "\\tau",
+          "name": {
+            "en": "pulse duration",
+            "hinglish": "pulse duration"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "transmit pulse length",
+            "hinglish": "transmit pulse length"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M08-RANGE",
+      "title": {
+        "en": "Estimate range resolution",
+        "hinglish": "Range resolution estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "c = 1500 m/s",
+          "hinglish": "c = 1500 m/s"
+        },
+        {
+          "en": "τ = 0.002 s",
+          "hinglish": "τ = 0.002 s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "ΔR ≈ 1500 × 0.002 / 2.",
+          "hinglish": "ΔR ≈ 1500 × 0.002 / 2."
+        },
+        {
+          "en": "ΔR ≈ 1.5 m.",
+          "hinglish": "ΔR ≈ 1.5 m."
+        }
+      ],
+      "result": {
+        "en": "The simple range-resolution proxy is 1.5 m.",
+        "hinglish": "Simple range-resolution proxy 1.5 m hai."
+      },
+      "interpretation": {
+        "en": "Matched filtering, bandwidth, SNR, target aspect and processing can change real resolution.",
+        "hinglish": "Matched filtering, bandwidth, SNR, target aspect aur processing real resolution change kar sakte hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Beamwidth, Pulse Design and Sonar Resolution: simplified acoustic visual",
+        "hinglish": "Beamwidth, pulse design aur sonar resolution: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Beamwidth, Pulse Design and Sonar Resolution; geometry is simplified and not a propagation solution.",
+        "hinglish": "Beamwidth, pulse design aur sonar resolution ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L3-M08-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L3-M08-AN01",
+      "type": "sonar-beam-fan",
+      "title": {
+        "en": "Beamwidth, Pulse Design and Sonar Resolution visual model",
+        "hinglish": "Beamwidth, pulse design aur sonar resolution visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Array aperture",
+            "hinglish": "Array aperture"
+          },
+          "detail": {
+            "en": "An array launches a directional beam or fan of beams.",
+            "hinglish": "Array directional beam ya beam fan launch karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Footprint",
+            "hinglish": "Footprint"
+          },
+          "detail": {
+            "en": "Depth and angle control an idealized footprint.",
+            "hinglish": "Depth aur angle idealized footprint control karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Return layer",
+            "hinglish": "Return layer"
+          },
+          "detail": {
+            "en": "Returned strength becomes a layer with geometry and uncertainty.",
+            "hinglish": "Returned strength geometry aur uncertainty ke saath layer banta hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D06-SONAR-RESOLUTION-LAB",
+      "kind": "sonar-resolution",
+      "title": {
+        "en": "Sonar resolution lab",
+        "hinglish": "Sonar resolution lab"
+      },
+      "purpose": {
+        "en": "Compare pulse duration and frequency with range and angular-resolution proxies.",
+        "hinglish": "Pulse duration aur frequency ko range aur angular-resolution proxies se compare karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter at a time and record its unit and effect.",
+          "hinglish": "Ek baar mein ek parameter change karo aur unit aur effect record karo."
+        },
+        {
+          "en": "Compare the output with the boundary note and name an omitted real-world effect.",
+          "hinglish": "Output ko boundary note se compare karo aur omitted real-world effect name karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "soundSpeed",
+          "label": {
+            "en": "Sound speed",
+            "hinglish": "Sound speed"
+          },
+          "type": "number",
+          "min": 1400,
+          "max": 1600,
+          "step": 1,
+          "defaultValue": 1500,
+          "unit": "m/s"
+        },
+        {
+          "id": "pulseDuration",
+          "label": {
+            "en": "Pulse duration",
+            "hinglish": "Pulse duration"
+          },
+          "type": "number",
+          "min": 0.0001,
+          "max": 0.02,
+          "step": 0.0001,
+          "defaultValue": 0.002,
+          "unit": "s"
+        },
+        {
+          "id": "frequency",
+          "label": {
+            "en": "Frequency",
+            "hinglish": "Frequency"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "defaultValue": 30,
+          "unit": "kHz"
+        },
+        {
+          "id": "aperture",
+          "label": {
+            "en": "Aperture",
+            "hinglish": "Aperture"
+          },
+          "type": "number",
+          "min": 0.05,
+          "max": 5,
+          "step": 0.05,
+          "defaultValue": 0.5,
+          "unit": "m"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and result text remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur result text reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+          "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+        },
+        {
+          "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+          "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+        },
+        {
+          "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+          "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ],
+      "sourceRequirement": "Use the D06 source records for the physical vocabulary, then state that this is a bounded educational model rather than operational sonar."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Survey coverage and line spacing",
+      "hinglish": "Survey coverage aur line spacing"
+    },
+    {
+      "en": "Wreck and habitat interpretation",
+      "hinglish": "Wreck aur habitat interpretation"
+    },
+    {
+      "en": "AUV obstacle-aware sensing",
+      "hinglish": "AUV obstacle-aware sensing"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Array transducer, timing reference and motion sensor",
+      "hinglish": "Array transducer, timing reference aur motion sensor"
+    },
+    {
+      "en": "Acoustic processor with pulse metadata",
+      "hinglish": "Pulse metadata wala acoustic processor"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L3-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Beamwidth, Pulse Design and Sonar Resolution relationship to calculate the requested quantity.",
+        "hinglish": "Worked Beamwidth, pulse design aur sonar resolution relationship use karke requested quantity calculate karo."
+      },
+      "answer": 1.5,
+      "unit": "m",
+      "tolerance": 0.03,
+      "explanation": {
+        "en": "The worked result is approximately 1.5 m; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 1.5 m hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M08-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Beamwidth, Pulse Design and Sonar Resolution in a real workflow?",
+        "hinglish": "Real workflow mein Beamwidth, pulse design aur sonar resolution use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Beamwidth, Pulse Design and Sonar Resolution is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Beamwidth, pulse design aur sonar resolution bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L3-M08-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M08-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M08-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-MULTIBEAM-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Multibeam sonar",
+      "urlOrDoi": "https://origin.oceanexplorer.noaa.gov/technology/sonar-multibeam/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-MULTIBEAM",
+        "D06-C-BACKSCATTER",
+        "D06-C-RESOLUTION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Multibeam array, beams, bathymetry, backscatter and depth-resolution context.",
+        "hinglish": "Multibeam array, beams, bathymetry, backscatter aur depth-resolution context."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SIDESCAN-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Side-scan sonar",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/sonar-side-scan/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SIDESCAN",
+        "D06-C-SHADOW"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Side-scan imagery and the limitation that it is not itself bathymetry.",
+        "hinglish": "Side-scan imagery aur yeh limitation ki yeh khud bathymetry nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SONAR-FACTSHEET-2025",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Sonar fact sheet",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D06-C-ECHO",
+        "D06-C-INSTRUMENTS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Instrument and echo-timing overview; settings and uncertainty remain instrument-specific.",
+        "hinglish": "Instrument aur echo-timing overview; settings aur uncertainty instrument-specific hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual and bounded laboratory. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L3-M09-C01-L01"
+  ]
+}

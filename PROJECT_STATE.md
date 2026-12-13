@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-13
-**Phase:** Phase 05 — D05 Satellite Remote Sensing authoring batch
-**Overall status:** `D05 satellite remote-sensing batch, synthetic offline dataset, remote-sensing visuals, laboratories and portfolio capstone implemented; scientific, bilingual and accessibility review remains queued`
+**Phase:** Phase 06 — D06 Underwater Acoustics & Sonar authoring batch
+**Overall status:** `D06 underwater-acoustics batch, synthetic echo dataset, acoustic visuals, laboratories and portfolio capstone implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -21,6 +21,7 @@
 - The D03 batch adds 11 structured bilingual lesson packages covering hydrography fundamentals, survey objectives, charts, bathymetry, geodesy, datums, tidal and sound-speed corrections, positioning, vessel motion, single-beam, multibeam, side-scan, line planning, coverage, calibration, uncertainty, QA/QC, point clouds, gridding, contours, classification, data management, GEBCO, Seabed 2030, professional case studies and a beginner-to-advanced capstone. It adds five hydrographic SVG visual types, seven bounded mapping laboratories and an explicitly synthetic sounding strip.
 - The D04 batch adds 11 structured bilingual lesson packages covering GIS fundamentals, spatial thinking, vector/raster data, attributes, topology, spatial databases, CRS/projections, datum transformations, georeferencing, digitization, joins, buffers, overlays, interpolation, terrain, DEMs, 3D GIS, uncertainty, web mapping and marine spatial planning. It adds five geospatial SVG visual types, a bounded local map explorer, a mixed-provenance GeoJSON layer pack and a six-deliverable GIS portfolio capstone.
 - The D05 batch adds 11 structured bilingual lesson packages covering electromagnetic radiation, spectral signatures, atmospheric and water-column effects, active/passive sensors, optical/thermal/microwave/SAR/LiDAR/altimetry, orbits, four resolution types, preprocessing, correction, classification, change detection, validation, marine products, Sentinel, Landsat, MODIS, SWOT, ISRO missions and open Earth-observation workflows. It adds five procedural satellite-observation SVG visual types, five bounded laboratories, a clearly synthetic marine-observation CSV and a six-deliverable remote-sensing portfolio capstone.
+- The D06 batch adds 11 structured bilingual lesson packages covering sound waves, underwater sound speed, refraction, SOFAR, reflection/absorption/scattering, Doppler, acoustic impedance, sonar modes, beam coverage, backscatter, resolution, sonar equations, SNR, acoustic communications, environmental impacts and experiment design. It adds five procedural acoustic SVG visual types, seven bounded laboratories, a clearly synthetic echo table and an acoustic-interpretation portfolio capstone.
 
 ## Phase 01 and Phase 02 completed
 
@@ -44,9 +45,9 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 91 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 101 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Ninety-one lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D05 satellite remote-sensing lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 173 curriculum manifest records are still blueprints.
+- One hundred and one lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D05 satellite remote-sensing lessons, eleven D06 underwater-acoustics lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 163 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
@@ -55,6 +56,7 @@
 - D03 lessons, hydrographic visuals, seven mapping laboratories, the synthetic sounding strip and the capstone are `needs-verification`; official IHO/NOAA/GEBCO candidates are recorded, but no D03 claim, correction, chart-like output or Category A/B education statement is scientifically approved or professionally qualifying.
 - D04 lessons, geospatial visuals, the GIS map laboratory, mixed-provenance GeoJSON layer pack and portfolio capstone are `needs-verification`; QGIS, OGC, IETF, Unidata, Natural Earth, NOAA NCEI and GEBCO source candidates are recorded, but no D04 claim or spatial-analysis output is scientifically approved.
 - D05 lessons, satellite visuals, five remote-sensing laboratories, synthetic CSV and portfolio capstone are `needs-verification`; ESA, USGS, NASA, ISRO, Google Earth Engine and Copernicus Marine source candidates are recorded, but no D05 claim, mission-status statement, retrieval, classification or product is scientifically approved.
+- D06 lessons, acoustic visuals, seven acoustic laboratories, synthetic echo CSV and portfolio capstone are `needs-verification`; NOAA, DOSITS, WHOI and instrument-method source candidates are recorded, but no D06 claim, propagation model, sonar interpretation or environmental-impact statement is scientifically approved.
 - D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - D17 experiments are bounded educational models with static SVG fallbacks; they are not vessel, aircraft, spacecraft, pressure-hull, propulsion or instrument-certification tools.
 - D18 laboratories are bounded educational models with static SVG fallbacks; they are not electrical design, marine connector qualification, pressure-system, propulsion, vehicle-tuning or instrument-certification tools.
@@ -62,6 +64,7 @@
 - D02 visuals are bounded educational SVG/state models; the seabed terrain is a synthetic perspective example, not a GEBCO extract, certified bathymetry, geohazard forecast or mineral-resource estimate.
 - D03 visuals and laboratories are bounded educational SVG/state models; the sounding strip is synthetic, chart-like outputs are not navigation products, and Category A/B content is explanatory rather than a qualification.
 - D04 visuals and laboratory calculations are bounded educational SVG/state models; the local GeoJSON combines four observed WOD points with author-created illustrative geometries, and all maps, measurements and portfolio outputs are unsuitable for navigation, regulatory boundaries, route approval or engineering decisions.
+- D06 acoustic visuals and laboratory calculations are intentionally bounded SVG/state models; the local echo table is synthetic, propagation diagrams distinguish simplified geometry from real ocean acoustics, and no sonar output is suitable for navigation, target classification, environmental compliance or engineering decisions.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -90,8 +93,9 @@
 | D-019 | D03 uses five hydrographic visual types, seven bounded mapping laboratories and a synthetic sounding strip | Makes survey planning, beam coverage, datum correction, uncertainty, point-cloud cleaning, gridding, chart production and 3D terrain interpretation inspectable without presenting educational outputs as navigation or professional qualification | Accepted |
 | D-020 | D04 uses five geospatial visual types, one bounded local map explorer, a mixed-provenance GeoJSON layer pack and a portfolio capstone | Makes CRS, layers, styling, measurements and simplified spatial operations inspectable while keeping observed data separate from illustrative geometries and clearly outside navigation or regulatory use | Accepted |
 | D-021 | D05 uses five satellite-observation visual types, five bounded remote-sensing laboratories, a synthetic CSV and a portfolio capstone | Covers spectral/resolution interpretation, false colour, time series, product stages and validation without hidden live APIs or claims of operational Earth-observation capability | Accepted |
+| D-022 | D06 uses five acoustic visual types, seven bounded laboratories, a synthetic echo table and a portfolio capstone | Covers acoustic mechanisms, sonar families, propagation limits, resolution and environmental measurement boundaries without presenting simplified models as operational sonar | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D05 packages, five satellite visuals, five remote-sensing laboratories, synthetic CSV and portfolio capstone together with the still-open D01, D02, D03, D04, D16, D17 and D18 gates: verify mission/product wording and current status, direct-versus-derived claims, radiative-transfer assumptions, numerical answers, official source passages, synthetic-data labels, Roman-script Hinglish naturalness, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D06 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D06 packages, five acoustic visuals, seven acoustic laboratories, synthetic echo table and portfolio capstone together with the still-open D01–D05, D16, D17 and D18 gates: verify acoustic equations and reference levels, sound-speed/refraction assumptions, instrument-mode wording, numerical answers, official source passages, synthetic-data labels, environmental-impact boundaries, Roman-script Hinglish naturalness, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D07 or another phase until these review gates are recorded.
 

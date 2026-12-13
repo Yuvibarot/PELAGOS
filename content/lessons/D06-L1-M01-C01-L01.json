@@ -1,0 +1,553 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L1-M01-C01-L01",
+  "title": {
+    "en": "Sound Waves, Frequency and Wavelength",
+    "hinglish": "Sound waves, frequency aur wavelength"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L1",
+  "moduleId": "D06-L1-M01",
+  "chapterId": "D06-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 32,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "en": "Explain Sound Waves, Frequency and Wavelength with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Sound waves, frequency aur wavelength ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Sound Waves, Frequency and Wavelength example with units and assumptions.",
+      "hinglish": "Worked Sound waves, frequency aur wavelength example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Sound Waves, Frequency and Wavelength to marine science or engineering without making an operational claim.",
+      "hinglish": "Sound waves, frequency aur wavelength ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Sound underwater is a mechanical pressure disturbance. This lesson establishes frequency, period, wavelength, amplitude and intensity, then connects c = fλ to echo sounders and acoustic communications.",
+      "sections": [
+        {
+          "id": "wave",
+          "heading": "Pressure variation is the signal",
+          "paragraphs": [
+            "A sound wave is a changing pressure and particle-velocity field, not a material object travelling through the sea. A hydrophone measures pressure at its location; the waveform may be sinusoidal, pulsed, broadband or a mixture. Amplitude describes pressure excursion, while intensity describes transported acoustic power per area and requires a medium model."
+          ]
+        },
+        {
+          "id": "scale",
+          "heading": "Frequency and wavelength",
+          "paragraphs": [
+            "Frequency is cycles per second and period is the time for one cycle. Wavelength is the spatial cycle length; if local sound speed is known, λ = c/f. A 30 kHz signal at 1500 m/s has a 0.05 m wavelength, but wavelength alone is not a complete resolution specification."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Frequency is a system trade-off",
+          "paragraphs": [
+            "Lower frequencies may propagate farther in some marine environments, while higher frequencies can support finer spatial structure but may be limited by absorption and range. Source level, bandwidth, aperture, pulse design, noise, target and processing determine the usable outcome."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Underwater sound mechanical pressure disturbance hai. Yeh lesson frequency, period, wavelength, amplitude aur intensity establish karta hai, phir c = fλ ko echo sounders aur acoustic communications se connect karta hai.",
+      "sections": [
+        {
+          "id": "wave",
+          "heading": "Pressure variation hi signal hai",
+          "paragraphs": [
+            "Sound wave sea ke through travel karta material object nahi, changing pressure aur particle-velocity field hai. Hydrophone apni location par pressure measure karta hai; waveform sinusoidal, pulsed, broadband ya mixture ho sakta hai. Amplitude pressure excursion batata hai, intensity per area transported acoustic power batati hai aur medium model chahiye."
+          ]
+        },
+        {
+          "id": "scale",
+          "heading": "Frequency aur wavelength",
+          "paragraphs": [
+            "Frequency per second cycles hoti hai aur period ek cycle ka time. Wavelength spatial cycle length hai; local sound speed known ho to λ = c/f. 1500 m/s par 30 kHz signal ki wavelength 0.05 m hoti hai, par wavelength alone complete resolution specification nahi hai."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Frequency system trade-off hai",
+          "paragraphs": [
+            "Kuch marine environments mein lower frequencies farther propagate kar sakti hain, higher frequencies finer spatial structure support kar sakti hain par absorption aur range se limit ho sakti hain. Source level, bandwidth, aperture, pulse design, noise, target aur processing usable outcome determine karte hain."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Frequency",
+      "definition": {
+        "en": "Cycles per second, measured in hertz.",
+        "hinglish": "Per second cycles, hertz mein measured."
+      }
+    },
+    {
+      "term": "Wavelength",
+      "definition": {
+        "en": "Spatial distance between matching points of a periodic wave.",
+        "hinglish": "Periodic wave ke matching points ke beech spatial distance."
+      }
+    },
+    {
+      "term": "Amplitude",
+      "definition": {
+        "en": "Magnitude of a waveform variation relative to a stated reference.",
+        "hinglish": "Stated reference ke relative waveform variation ki magnitude."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M01-WAVE",
+      "latex": "c=f\\lambda",
+      "caption": {
+        "en": "Wave speed equals frequency times wavelength in a local uniform-medium model.",
+        "hinglish": "Local uniform-medium model mein wave speed frequency times wavelength hoti hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "c",
+          "name": {
+            "en": "sound speed",
+            "hinglish": "sound speed"
+          },
+          "unit": "m s^{-1}",
+          "meaning": {
+            "en": "local propagation speed",
+            "hinglish": "local propagation speed"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "frequency",
+            "hinglish": "frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "cycles per second",
+            "hinglish": "per second cycles"
+          }
+        },
+        {
+          "symbol": "\\lambda",
+          "name": {
+            "en": "wavelength",
+            "hinglish": "wavelength"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "spatial cycle length",
+            "hinglish": "spatial cycle length"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M01-WAVE",
+      "title": {
+        "en": "Find the wavelength of a 30 kHz signal",
+        "hinglish": "30 kHz signal ki wavelength nikalo"
+      },
+      "knownValues": [
+        {
+          "en": "c = 1500 m/s",
+          "hinglish": "c = 1500 m/s"
+        },
+        {
+          "en": "f = 30,000 Hz",
+          "hinglish": "f = 30,000 Hz"
+        }
+      ],
+      "steps": [
+        {
+          "en": "λ = c/f.",
+          "hinglish": "λ = c/f."
+        },
+        {
+          "en": "λ = 1500/30,000 = 0.05 m.",
+          "hinglish": "λ = 1500/30,000 = 0.05 m."
+        }
+      ],
+      "result": {
+        "en": "The teaching wavelength is 0.05 m.",
+        "hinglish": "Teaching wavelength 0.05 m hai."
+      },
+      "interpretation": {
+        "en": "Real resolution also needs bandwidth, beam aperture, SNR and processing.",
+        "hinglish": "Real resolution ke liye bandwidth, beam aperture, SNR aur processing bhi chahiye."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Sound Waves, Frequency and Wavelength: simplified acoustic visual",
+        "hinglish": "Sound waves, frequency aur wavelength: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Sound Waves, Frequency and Wavelength; geometry is simplified and not a propagation solution.",
+        "hinglish": "Sound waves, frequency aur wavelength ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L1-M01-AN01",
+      "type": "acoustic-waveform",
+      "title": {
+        "en": "Sound Waves, Frequency and Wavelength visual model",
+        "hinglish": "Sound waves, frequency aur wavelength visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Pressure variation",
+            "hinglish": "Pressure variation"
+          },
+          "detail": {
+            "en": "Sound is a pressure variation travelling through a medium.",
+            "hinglish": "Sound medium ke through travel karta pressure variation hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Cycle and wavelength",
+            "hinglish": "Cycle and wavelength"
+          },
+          "detail": {
+            "en": "Frequency, period and wavelength describe the repeating pattern.",
+            "hinglish": "Frequency, period aur wavelength repeating pattern describe karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Measured pressure",
+            "hinglish": "Measured pressure"
+          },
+          "detail": {
+            "en": "A hydrophone measures pressure; intensity and dB require a model and reference.",
+            "hinglish": "Hydrophone pressure measure karta hai; intensity aur dB ke liye model aur reference chahiye."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Sonar frequency selection",
+      "hinglish": "Sonar frequency selection"
+    },
+    {
+      "en": "Hydrophone spectral analysis",
+      "hinglish": "Hydrophone spectral analysis"
+    },
+    {
+      "en": "Acoustic link design",
+      "hinglish": "Acoustic link design"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Hydrophone or transducer",
+      "hinglish": "Hydrophone ya transducer"
+    },
+    {
+      "en": "Pressure sensor, digitizer and time base",
+      "hinglish": "Pressure sensor, digitizer aur time base"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L1-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Sound Waves, Frequency and Wavelength relationship to calculate the requested quantity.",
+        "hinglish": "Worked Sound waves, frequency aur wavelength relationship use karke requested quantity calculate karo."
+      },
+      "answer": 0.05,
+      "unit": "m",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "The worked result is approximately 0.05 m; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 0.05 m hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L1-M01-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Sound Waves, Frequency and Wavelength in a real workflow?",
+        "hinglish": "Real workflow mein Sound waves, frequency aur wavelength use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Sound Waves, Frequency and Wavelength is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Sound waves, frequency aur wavelength bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L1-M01-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L1-M01-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L1-M01-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-SOUND-ENVIRONMENT-2026",
+      "authority": "NOAA Fisheries",
+      "title": "Understanding Sound in the Ocean",
+      "urlOrDoi": "https://cd1-www.fisheries.noaa.gov/insight/understanding-sound-ocean",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-WAVES",
+        "D06-C-ENVIRONMENT",
+        "D06-C-PASSIVE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Context for pressure sound, human-made sources and marine organisms; not a universal impact threshold.",
+        "hinglish": "Pressure sound, human-made sources aur marine organisms ka context; universal impact threshold nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-DOSITS-DECIBELS-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Introduction to decibels",
+      "urlOrDoi": "https://dosits.org/science/advanced-topics/introduction-to-decibels/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-DB",
+        "D06-C-INTENSITY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Pressure, intensity and underwater dB reference conventions.",
+        "hinglish": "Pressure, intensity aur underwater dB reference conventions."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L1-M02-C01-L01"
+  ]
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.0 — Phase 06 D06 Underwater Acoustics & Sonar batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D06 lesson packages covering wave quantities, underwater sound speed, profiles, refraction, reflection, absorption, scattering, Doppler, impedance, SOFAR, active/passive sonar, echosounders, imaging methods, acoustic communication, beam/coverage trade-offs, resolution, sonar equations, SNR, environmental impacts and research design.
+- Added five procedural acoustic SVG visual types, seven bounded laboratories, a synthetic echo CSV and an acoustic-interpretation portfolio capstone. Visual and lab labels distinguish simplified geometry from real acoustic propagation and prohibit navigation/operational use.
+- Added checked NOAA, DOSITS and WHOI source candidates plus registry, schema, numerical, bilingual-parity and Playwright coverage; all D06 packages remain `needs-verification` pending human scientific, language and accessibility review.
+
 ## 0.12.0 — Phase 05 D05 Satellite Remote Sensing batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D05 lesson packages covering electromagnetic radiation, spectral signatures, optical/thermal/microwave sensing, SAR, LiDAR, altimetry, orbits, four resolution types, preprocessing, atmospheric and water-column effects, classification, change detection, validation, marine applications and open Earth-observation workflows.

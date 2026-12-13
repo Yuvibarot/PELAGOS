@@ -1,0 +1,166 @@
+{
+  "contentType": "practical-project",
+  "id": "D06-UNDERWATER-ACOUSTICS-SONAR-PORTFOLIO",
+  "title": {
+    "en": "Underwater Acoustics and Sonar Evidence Portfolio",
+    "hinglish": "Underwater acoustics aur sonar evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a beginner-to-research evidence packet from the synthetic echo table and D06 source records. Produce a pulse-echo worksheet, sound-speed/refraction explanation, sonar-family decision memo, beam/resolution trade-off, bounded SNR budget, acoustic-impact boundary and reproducible experiment log. This is educational work, not a navigation chart, operational detector, military system, ecological impact assessment or instrument qualification.",
+    "hinglish": "Synthetic echo table aur D06 source records se beginner-to-research evidence packet banao. Pulse-echo worksheet, sound-speed/refraction explanation, sonar-family decision memo, beam/resolution trade-off, bounded SNR budget, acoustic-impact boundary aur reproducible experiment log produce karo. Yeh educational work hai, navigation chart, operational detector, military system, ecological impact assessment ya instrument qualification nahi."
+  },
+  "prerequisites": [
+    {
+      "id": "D06-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D06-L4-M11-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required D06 portfolio concept.",
+        "hinglish": "Yeh lesson D06 portfolio ka required concept provide karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "Pulse-echo range and uncertainty worksheet with sound-speed and geometry assumptions.",
+      "hinglish": "Sound-speed aur geometry assumptions ke saath pulse-echo range aur uncertainty worksheet."
+    },
+    {
+      "en": "Sound-speed profile and two-layer refraction note distinguishing simplified ray from real propagation.",
+      "hinglish": "Simplified ray ko real propagation se distinguish karta sound-speed profile aur refraction note."
+    },
+    {
+      "en": "Sonar-family comparison covering single-beam, multibeam, side-scan, imaging, sub-bottom, SAS and acoustic communication.",
+      "hinglish": "Single-beam, multibeam, side-scan, imaging, sub-bottom, SAS aur acoustic communication cover karta sonar-family comparison."
+    },
+    {
+      "en": "Beam, frequency, pulse-duration, coverage and range-resolution trade-off figure.",
+      "hinglish": "Beam, frequency, pulse-duration, coverage aur range-resolution trade-off figure."
+    },
+    {
+      "en": "Bounded sonar-equation/SNR calculation explaining why it is not detection probability or target identity.",
+      "hinglish": "Bounded sonar-equation/SNR calculation jo explain kare ki yeh detection probability ya target identity nahi."
+    },
+    {
+      "en": "Acoustic-impact and measurement-limitations note with source/data manifest and needs-verification claims.",
+      "hinglish": "Source/data manifest aur needs-verification claims ke saath acoustic-impact aur measurement-limitations note."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Physics and equations are dimensionally coherent and model boundaries are visible.",
+      "hinglish": "Physics aur equations dimensionally coherent hain aur model boundaries visible hain."
+    },
+    {
+      "en": "Measured timing, pressure, backscatter, image and inferred interpretation remain distinct.",
+      "hinglish": "Measured timing, pressure, backscatter, image aur inferred interpretation distinct hain."
+    },
+    {
+      "en": "Official sources, synthetic labels, calibration, uncertainty and processing are documented.",
+      "hinglish": "Official sources, synthetic labels, calibration, uncertainty aur processing documented hain."
+    },
+    {
+      "en": "Communication is bilingual, accessible, reduced-motion friendly and explicitly non-operational.",
+      "hinglish": "Communication bilingual, accessible, reduced-motion friendly aur explicitly non-operational hai."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "Do not use this portfolio, its equations, diagrams, images or thresholds for navigation, obstacle avoidance, military/security decisions, acoustic exposure compliance, marine-mammal impact assessment, real-time detection, survey acceptance or equipment certification.",
+    "hinglish": "Is portfolio, equations, diagrams, images ya thresholds ko navigation, obstacle avoidance, military/security decisions, acoustic exposure compliance, marine-mammal impact assessment, real-time detection, survey acceptance ya equipment certification mein use mat karo."
+  },
+  "sourceRequirements": [
+    "REF-NOAA-SOUND-OCEAN-2026",
+    "REF-NOAA-SOUND-ENVIRONMENT-2026",
+    "REF-NOAA-SONAR-FACTSHEET-2025",
+    "REF-NOAA-SONAR-SPEED-2026",
+    "REF-NOAA-MULTIBEAM-2026",
+    "REF-NOAA-SIDESCAN-2026",
+    "REF-NOAA-HYDRO-EQUIPMENT-2026",
+    "REF-NOAA-XBT-SOUND-SPEED-2026",
+    "REF-WHOI-HYDROPHONE-2026",
+    "REF-DOSITS-DECIBELS-2026",
+    "REF-DOSITS-SONAR-EQUATION-2026",
+    "REF-DOSITS-DETECTION-THRESHOLD-2026",
+    "REF-DOSITS-SOFAR-2026",
+    "REF-DOSITS-REFRACTION-2026"
+  ]
+}

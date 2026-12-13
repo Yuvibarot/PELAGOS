@@ -2,8 +2,8 @@
   "contentType": "lesson",
   "id": "D06-L1-M02-C01-L01",
   "title": {
-    "en": "Sonar: Turning Echo Travel Time into Range",
-    "hinglish": "Sonar: Echo Travel Time ko Range mein Badalna"
+    "en": "Amplitude, Intensity and Underwater Decibels",
+    "hinglish": "Amplitude, intensity aur underwater decibels"
   },
   "departmentId": "D06",
   "levelId": "D06-L1",
@@ -11,94 +11,80 @@
   "chapterId": "D06-L1-M02-C01",
   "status": "needs-verification",
   "difficulty": "introductory",
-  "estimatedMinutes": 34,
+  "estimatedMinutes": 38,
   "prerequisites": [
     {
-      "id": "FOUNDATION-QUANTITIES-UNITS",
-      "kind": "concept",
+      "id": "D06-L1-M01-C01-L01",
+      "kind": "lesson",
       "reason": {
-        "en": "The range estimate depends on distance, time and sound speed in compatible units.",
-        "hinglish": "Range estimate distance, time aur sound speed ko compatible units mein use karta hai."
-      }
-    },
-    {
-      "id": "FOUNDATION-ALGEBRA-RELATIONSHIPS",
-      "kind": "concept",
-      "reason": {
-        "en": "The echo model is a proportional relationship with a two-way path.",
-        "hinglish": "Echo model two-way path ke saath proportional relationship hai."
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
       }
     }
   ],
   "objectives": [
     {
-      "en": "Explain the difference between active and passive sonar.",
-      "hinglish": "Active aur passive sonar ka difference explain karna."
+      "en": "Explain Amplitude, Intensity and Underwater Decibels with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Amplitude, intensity aur underwater decibels ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
     },
     {
-      "en": "Use R = ct/2 for a simplified echo-ranging estimate and explain the factor of two.",
-      "hinglish": "Simplified echo-ranging estimate ke liye R = ct/2 use karna aur factor two explain karna."
+      "en": "Solve the worked Amplitude, Intensity and Underwater Decibels example with units and assumptions.",
+      "hinglish": "Worked Amplitude, intensity aur underwater decibels example units aur assumptions ke saath solve karo."
     },
     {
-      "en": "Identify how sound speed, target geometry and signal processing limit a first range estimate.",
-      "hinglish": "Identify karna ki sound speed, target geometry aur signal processing first range estimate ko kaise limit karte hain."
+      "en": "Connect Amplitude, Intensity and Underwater Decibels to marine science or engineering without making an operational claim.",
+      "hinglish": "Amplitude, intensity aur underwater decibels ko marine science ya engineering se connect karo bina operational claim ke."
     }
   ],
   "language": {
     "en": {
-      "introduction": "Sonar is an acoustic measurement system. An active system sends a pulse and listens for an echo; a passive system listens to sound already present. The first active-sonar model asks a simple question: how far did the pulse travel before returning?",
+      "introduction": "Sonar and passive-acoustic records use logarithmic levels because pressure and intensity span wide ranges. This lesson introduces intensity, sound-pressure level and the underwater reference pressure of 1 µPa, while separating pressure level, source level and received level.",
       "sections": [
         {
-          "id": "active-passive",
-          "heading": "Active and passive listening",
+          "id": "intensity",
+          "heading": "Pressure and intensity are related but not identical",
           "paragraphs": [
-            "A transducer can convert electrical energy to acoustic energy and, in a receiving mode, convert returning pressure variations into a signal. Active sonar measures a transmit-to-receive event. Passive sonar does not create the pulse; it analyses sound arriving from a source.",
-            "The two modes answer different questions. Active sonar can estimate range from a timed echo under a model, while passive listening can provide direction or character but does not determine range from one receiver alone."
+            "For a plane progressive wave, intensity is proportional to p²/(ρc). A hydrophone gives pressure; conversion to intensity requires density, sound speed and a wave-field assumption. Near-field effects, multipath and receiver response make the conversion more qualified in a real ocean."
           ]
         },
         {
-          "id": "range-model",
-          "heading": "The two-way travel-time model",
+          "id": "reference",
+          "heading": "A decibel needs a reference",
           "paragraphs": [
-            "If a pulse travels at speed c for a measured round-trip time t, the total path length is ct. For a single target on a simple straight path, the one-way range is $R = ct/2$. The division by two matters because the pulse travels from the transducer to the target and back.",
-            "For an illustrative sound speed of 1500 m/s and a 0.20 s echo time, the estimate is 150 m. This is a teaching calculation, not a calibrated depth or charting result."
+            "For underwater sound pressure level, Lp = 20 log10(p/pref), commonly with pref = 1 µPa rms. Distance, bandwidth, rms or peak convention and source-versus-receiver reference must be stated beside the number."
           ]
         },
         {
-          "id": "interpretation",
-          "heading": "Why the first estimate is not the final measurement",
+          "id": "interpret",
+          "heading": "Read levels as evidence",
           "paragraphs": [
-            "Sound speed changes with temperature, salinity and pressure, and the acoustic path may bend rather than remain straight. A target can have a broad or angled surface, multiple reflectors can produce overlapping echoes, and the transducer has beamwidth and detection thresholds.",
-            "Operational sonar systems therefore combine calibration, signal processing, geometry, sound-speed information and quality control. This lesson keeps the model deliberately small so the timing idea stays visible."
+            "A 6 dB pressure-level difference is about a factor of two in pressure for a fixed reference, while intensity follows a squared-pressure relationship. Underwater and airborne dB values are not directly comparable because their reference pressures differ."
           ]
         }
       ]
     },
     "hinglish": {
-      "introduction": "Sonar ek acoustic measurement system hai. Active system pulse send karke echo listen karta hai; passive system already present sound ko listen karta hai. First active-sonar model ek simple question poochta hai: pulse return hone se pehle kitna travel hua?",
+      "introduction": "Sonar aur passive-acoustic records logarithmic levels use karte hain kyunki pressure aur intensity wide ranges span karte hain. Yeh lesson intensity, sound-pressure level aur underwater reference pressure 1 µPa introduce karta hai, aur pressure level, source level aur received level ko separate rakhta hai.",
       "sections": [
         {
-          "id": "active-passive",
-          "heading": "Active aur passive listening",
+          "id": "intensity",
+          "heading": "Pressure aur intensity related hain par identical nahi",
           "paragraphs": [
-            "Transducer electrical energy ko acoustic energy mein convert kar sakta hai aur receiving mode mein returning pressure variations ko signal mein badal sakta hai. Active sonar transmit-to-receive event measure karta hai. Passive sonar pulse create nahi karta; woh source se aane wali sound analyse karta hai.",
-            "Dono modes different questions answer karte hain. Active sonar model ke under timed echo se range estimate kar sakta hai, jabki passive listening direction ya sound character de sakta hai, lekin ek receiver se alone range nahi de sakta."
+            "Plane progressive wave ke liye intensity p²/(ρc) ke proportional hoti hai. Hydrophone pressure deta hai; intensity conversion ko density, sound speed aur wave-field assumption chahiye. Real ocean mein near-field effects, multipath aur receiver response conversion ko qualified banate hain."
           ]
         },
         {
-          "id": "range-model",
-          "heading": "Two-way travel-time model",
+          "id": "reference",
+          "heading": "Decibel ko reference chahiye",
           "paragraphs": [
-            "Agar pulse speed c par measured round-trip time t ke liye travel kare, total path length ct hoga. Single target aur simple straight path ke liye one-way range $R = ct/2$ hota hai. Division by two important hai kyunki pulse transducer se target tak aur wapas travel karta hai.",
-            "Illustrative sound speed 1500 m/s aur 0.20 s echo time par estimate 150 m aata hai. Yeh teaching calculation hai, calibrated depth ya charting result nahi."
+            "Underwater sound pressure level ke liye Lp = 20 log10(p/pref), commonly pref = 1 µPa rms hota hai. Distance, bandwidth, rms ya peak convention aur source-versus-receiver reference number ke saath state karo."
           ]
         },
         {
-          "id": "interpretation",
-          "heading": "First estimate final measurement kyun nahi hai",
+          "id": "interpret",
+          "heading": "Levels ko evidence ki tarah padho",
           "paragraphs": [
-            "Sound speed temperature, salinity aur pressure ke saath change hota hai, aur acoustic path straight rehne ke bajay bend ho sakta hai. Target broad ya angled surface ho sakta hai, multiple reflectors overlapping echoes de sakte hain, aur transducer ki beamwidth aur detection thresholds hoti hain.",
-            "Operational sonar systems calibration, signal processing, geometry, sound-speed information aur quality control combine karte hain. Yeh lesson model ko deliberately small rakhta hai taaki timing idea clear rahe."
+            "Fixed reference par 6 dB pressure-level difference pressure mein about factor two hai, jabki intensity squared-pressure relationship follow karti hai. Underwater aur airborne dB values direct comparable nahi kyunki reference pressures different hain."
           ]
         }
       ]
@@ -106,337 +92,471 @@
   },
   "terminology": [
     {
-      "term": "Sonar",
+      "term": "Sound pressure level",
       "definition": {
-        "en": "Sound Navigation and Ranging: using sound propagation to detect, locate or measure underwater features.",
-        "hinglish": "Sound Navigation and Ranging: sound propagation se underwater features detect, locate ya measure karna."
+        "en": "Logarithmic pressure ratio relative to a stated reference pressure.",
+        "hinglish": "Stated reference pressure ke relative logarithmic pressure ratio."
       }
     },
     {
-      "term": "Transducer",
+      "term": "Underwater dB",
       "definition": {
-        "en": "A device that converts energy from one form to another, such as electrical and acoustic energy.",
-        "hinglish": "Aisa device jo electrical aur acoustic energy jaise energy forms ko convert karta hai."
+        "en": "Relative level commonly referenced to 1 µPa in water.",
+        "hinglish": "Water mein commonly 1 µPa reference wala relative level."
       }
     },
     {
-      "term": "Echo",
+      "term": "RMS pressure",
       "definition": {
-        "en": "A received acoustic signal produced when transmitted sound is reflected or scattered back.",
-        "hinglish": "Transmitted sound reflect ya scatter hokar wapas aane par received acoustic signal."
+        "en": "Root-mean-square pressure used for many level measurements.",
+        "hinglish": "Kai level measurements mein used root-mean-square pressure."
       }
     }
   ],
   "equations": [
     {
-      "id": "EQ-SONAR-RANGE",
-      "latex": "R = \\frac{ct}{2}",
+      "id": "EQ-D06-M02-DB",
+      "latex": "L_p=20\\log_{10}\\left(\\frac{p}{p_{\\mathrm{ref}}}\\right)",
       "caption": {
-        "en": "Simplified one-way range from a measured two-way echo time.",
-        "hinglish": "Measured two-way echo time se simplified one-way range."
+        "en": "Underwater sound-pressure level with a stated reference pressure.",
+        "hinglish": "Stated reference pressure ke saath underwater sound-pressure level."
       },
-      "modelType": "simplified",
+      "modelType": "standard",
       "variables": [
         {
-          "symbol": "R",
-          "name": { "en": "one-way range", "hinglish": "one-way range" },
-          "unit": "m",
-          "meaning": { "en": "distance from transducer to the reflecting feature", "hinglish": "transducer se reflecting feature tak distance" }
+          "symbol": "L_p",
+          "name": {
+            "en": "sound pressure level",
+            "hinglish": "sound pressure level"
+          },
+          "unit": "dB re 1 µPa",
+          "meaning": {
+            "en": "logarithmic pressure ratio",
+            "hinglish": "logarithmic pressure ratio"
+          }
         },
         {
-          "symbol": "c",
-          "name": { "en": "sound speed", "hinglish": "sound speed" },
-          "unit": "m/s",
-          "meaning": { "en": "assumed or measured acoustic propagation speed", "hinglish": "assumed ya measured acoustic propagation speed" }
+          "symbol": "p",
+          "name": {
+            "en": "rms pressure",
+            "hinglish": "rms pressure"
+          },
+          "unit": "µPa",
+          "meaning": {
+            "en": "measured pressure",
+            "hinglish": "measured pressure"
+          }
         },
         {
-          "symbol": "t",
-          "name": { "en": "round-trip time", "hinglish": "round-trip time" },
-          "unit": "s",
-          "meaning": { "en": "time from transmission to received echo", "hinglish": "transmission se received echo tak ka time" }
+          "symbol": "p_{ref}",
+          "name": {
+            "en": "reference pressure",
+            "hinglish": "reference pressure"
+          },
+          "unit": "µPa",
+          "meaning": {
+            "en": "commonly 1 µPa underwater",
+            "hinglish": "underwater commonly 1 µPa"
+          }
         }
       ]
     }
   ],
   "examples": [
     {
-      "id": "EX-SONAR-150M",
+      "id": "EX-D06-M02-DB",
       "title": {
-        "en": "Range from a 0.20 s echo",
-        "hinglish": "0.20 s echo se range"
+        "en": "Compute a pressure-level difference",
+        "hinglish": "Pressure-level difference compute karo"
       },
       "knownValues": [
-        { "en": "c = 1500 m/s (illustrative sound speed)", "hinglish": "c = 1500 m/s (illustrative sound speed)" },
-        { "en": "t = 0.20 s round-trip time", "hinglish": "t = 0.20 s round-trip time" }
+        {
+          "en": "p = 2 µPa rms",
+          "hinglish": "p = 2 µPa rms"
+        },
+        {
+          "en": "pref = 1 µPa rms",
+          "hinglish": "pref = 1 µPa rms"
+        }
       ],
       "steps": [
-        { "en": "Use R = ct/2 because the measured time includes the outbound and return paths.", "hinglish": "R = ct/2 use karo kyunki measured time outbound aur return dono paths include karta hai." },
-        { "en": "Substitute: R = (1500 m/s)(0.20 s)/2.", "hinglish": "Substitute karo: R = (1500 m/s)(0.20 s)/2." },
-        { "en": "Cancel seconds and compute: R = 150 m.", "hinglish": "Seconds cancel karke compute karo: R = 150 m." }
+        {
+          "en": "Lp = 20 log10(2/1).",
+          "hinglish": "Lp = 20 log10(2/1)."
+        },
+        {
+          "en": "Lp = 6.02 dB re 1 µPa.",
+          "hinglish": "Lp = 6.02 dB re 1 µPa."
+        }
       ],
       "result": {
-        "en": "The simplified range estimate is 150 m.",
-        "hinglish": "Simplified range estimate 150 m hai."
+        "en": "The level is 6.02 dB re 1 µPa.",
+        "hinglish": "Level 6.02 dB re 1 µPa hai."
       },
       "interpretation": {
-        "en": "The estimate is only as representative as the assumed sound speed and single-reflector straight-path model.",
-        "hinglish": "Estimate utna hi representative hai jitna assumed sound speed aur single-reflector straight-path model hai."
+        "en": "This is a relative level, not an absolute intensity or an air dB value.",
+        "hinglish": "Yeh relative level hai, absolute intensity ya air dB value nahi."
       },
       "significantFigures": {
-        "en": "Two to three significant figures are reasonable for this illustrative input, but this does not imply survey accuracy.",
-        "hinglish": "Illustrative input ke liye two to three significant figures reasonable hain, lekin survey accuracy imply nahi hoti."
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
       }
     }
   ],
   "media": [
     {
-      "id": "FIG-SONAR-ECHO",
+      "id": "D06-L1-M02-MEDIA01",
       "kind": "interactive-animation",
       "purpose": {
-        "en": "Make the outbound and return legs visible so the factor of two is not hidden in the formula.",
-        "hinglish": "Outbound aur return legs visible banana taaki formula ka factor two hidden na rahe."
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
       },
       "caption": {
-        "en": "A sonar pulse travels to a reflector and returns to the transducer while the timer advances.",
-        "hinglish": "Sonar pulse reflector tak travel karke transducer par return hota hai aur timer advance karta hai."
+        "en": "Amplitude, Intensity and Underwater Decibels: simplified acoustic visual",
+        "hinglish": "Amplitude, intensity aur underwater decibels: simplified acoustic visual"
       },
       "altText": {
-        "en": "A transducer at left sends a pulse to a seafloor target at right; a return path and two-way timer are labelled.",
-        "hinglish": "Left par transducer right ke seafloor target ko pulse bhejta hai; return path aur two-way timer labelled hain."
+        "en": "Annotated educational acoustic visual for Amplitude, Intensity and Underwater Decibels; geometry is simplified and not a propagation solution.",
+        "hinglish": "Amplitude, intensity aur underwater decibels ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
       },
       "staticFallback": {
-        "en": "A two-arrow diagram labels outbound distance R, return distance R and total path 2R = ct.",
-        "hinglish": "Two-arrow diagram outbound distance R, return distance R aur total path 2R = ct label karta hai."
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
       },
-      "sourceCredit": "Original PELAGOS SVG visualization; sonar concepts cross-checked with NOAA Ocean Service.",
-      "animationId": "ANIM-SONAR-ECHO"
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L1-M02-AN01"
     }
   ],
   "animations": [
     {
-      "id": "ANIM-SONAR-ECHO",
-      "type": "sonar-echo",
+      "id": "D06-L1-M02-AN01",
+      "type": "acoustic-waveform",
       "title": {
-        "en": "Watch the echo path",
-        "hinglish": "Echo path dekho"
+        "en": "Amplitude, Intensity and Underwater Decibels visual model",
+        "hinglish": "Amplitude, intensity aur underwater decibels visual model"
       },
       "mechanism": {
-        "en": "A pulse moves from transducer to target and back; the current frame reports the conceptual elapsed path.",
-        "hinglish": "Pulse transducer se target tak aur wapas move karta hai; current frame conceptual elapsed path report karta hai."
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
       },
-      "controls": ["play", "pause", "restart", "step-forward", "step-back", "speed"],
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
       "frames": [
-        { "id": "transmit", "label": { "en": "Transmit", "hinglish": "Transmit" }, "detail": { "en": "The transducer emits an active acoustic pulse.", "hinglish": "Transducer active acoustic pulse emit karta hai." }, "value": 0 },
-        { "id": "outbound", "label": { "en": "Outbound leg", "hinglish": "Outbound leg" }, "detail": { "en": "The pulse is travelling toward the reflecting feature.", "hinglish": "Pulse reflecting feature ki taraf travel kar raha hai." }, "value": 50 },
-        { "id": "return", "label": { "en": "Return echo", "hinglish": "Return echo" }, "detail": { "en": "The echo returns; total time represents two path lengths.", "hinglish": "Echo return karta hai; total time do path lengths represent karta hai." }, "value": 100 }
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Pressure variation",
+            "hinglish": "Pressure variation"
+          },
+          "detail": {
+            "en": "Sound is a pressure variation travelling through a medium.",
+            "hinglish": "Sound medium ke through travel karta pressure variation hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Cycle and wavelength",
+            "hinglish": "Cycle and wavelength"
+          },
+          "detail": {
+            "en": "Frequency, period and wavelength describe the repeating pattern.",
+            "hinglish": "Frequency, period aur wavelength repeating pattern describe karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Measured pressure",
+            "hinglish": "Measured pressure"
+          },
+          "detail": {
+            "en": "A hydrophone measures pressure; intensity and dB require a model and reference.",
+            "hinglish": "Hydrophone pressure measure karta hai; intensity aur dB ke liye model aur reference chahiye."
+          },
+          "value": 1
+        }
       ],
       "reducedMotion": {
-        "en": "Inspect the three step states without continuous movement.",
-        "hinglish": "Continuous movement ke bina three step states inspect karo."
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
       },
       "staticFallback": {
-        "en": "Read the labelled R, R and 2R paths in the diagram.",
-        "hinglish": "Diagram mein labelled R, R aur 2R paths read karo."
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
       },
       "limitations": [
-        { "en": "The model assumes a single straight path and a known representative sound speed.", "hinglish": "Model single straight path aur known representative sound speed assume karta hai." },
-        { "en": "It does not model refraction, beam pattern, scattering, noise, detection thresholds or bottom texture.", "hinglish": "Yeh refraction, beam pattern, scattering, noise, detection thresholds ya bottom texture model nahi karta." }
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
       ]
     }
   ],
   "applications": [
     {
-      "en": "Echo sounders use travel-time measurements to estimate water depth when sound-speed and geometry corrections are handled appropriately.",
-      "hinglish": "Echo sounders travel-time measurements se water depth estimate karte hain jab sound-speed aur geometry corrections appropriately handle hon."
+      "en": "Hydrophone noise-floor reporting",
+      "hinglish": "Hydrophone noise-floor reporting"
     },
     {
-      "en": "Research sonar supports seafloor mapping, hazard detection and object search, with different systems optimized for different products.",
-      "hinglish": "Research sonar seafloor mapping, hazard detection aur object search support karta hai, aur different systems different products ke liye optimized hote hain."
+      "en": "Sonar source/receiver budgets",
+      "hinglish": "Sonar source/receiver budgets"
+    },
+    {
+      "en": "Environmental acoustic measurements",
+      "hinglish": "Environmental acoustic measurements"
     }
   ],
   "equipment": [
     {
-      "en": "Acoustic transducer: transmits or receives sound energy in water.",
-      "hinglish": "Acoustic transducer: water mein sound energy transmit ya receive karta hai."
+      "en": "Calibrated hydrophone and preamplifier",
+      "hinglish": "Calibrated hydrophone aur preamplifier"
     },
     {
-      "en": "Hydrophone: an underwater receiver used for passive listening or acoustic measurements.",
-      "hinglish": "Hydrophone: underwater receiver jo passive listening ya acoustic measurements ke liye use hota hai."
+      "en": "Band-limited analyser with a stated reference",
+      "hinglish": "Stated reference wala band-limited analyser"
     }
   ],
   "misconceptions": [
     {
       "misconception": {
-        "en": "Sonar is just underwater radar with the same propagation behaviour.",
-        "hinglish": "Sonar bas underwater radar hai aur same propagation behaviour follow karta hai."
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
       },
       "correction": {
-        "en": "Sonar uses sound; underwater sound has its own speed, refraction, noise and biological context, while radio and light behave differently.",
-        "hinglish": "Sonar sound use karta hai; underwater sound ka speed, refraction, noise aur biological context alag hota hai, radio aur light differently behave karte hain."
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
       }
     },
     {
       "misconception": {
-        "en": "The echo formula alone produces an accurate map.",
-        "hinglish": "Sirf echo formula accurate map bana deta hai."
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
       },
       "correction": {
-        "en": "Mapping also needs calibration, platform position, beam geometry, sound-speed information, processing and quality control.",
-        "hinglish": "Mapping ke liye calibration, platform position, beam geometry, sound-speed information, processing aur quality control bhi chahiye."
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
       }
     }
   ],
   "assumptions": [
     {
-      "en": "A single target produces a clearly identifiable return.",
-      "hinglish": "Single target clearly identifiable return produce karta hai."
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
     },
     {
-      "en": "Sound travels along a straight path at a representative constant speed for the example.",
-      "hinglish": "Example mein sound representative constant speed par straight path se travel karta hai."
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
     }
   ],
   "limitations": [
     {
-      "en": "Temperature, salinity and pressure can change sound speed and bend acoustic paths.",
-      "hinglish": "Temperature, salinity aur pressure sound speed change karke acoustic paths bend kar sakte hain."
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
     },
     {
-      "en": "This lesson is not a charting, navigation, detection or operational sonar procedure.",
-      "hinglish": "Yeh lesson charting, navigation, detection ya operational sonar procedure nahi hai."
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
     }
   ],
   "careerRelevance": [
     {
-      "role": "Sonar data analyst",
+      "role": "Hydrographic Surveyor",
       "classification": "Essential",
       "reason": {
-        "en": "Travel-time, sound-speed and target-geometry reasoning underpins interpretation of acoustic records.",
-        "hinglish": "Acoustic records interpret karne ke liye travel-time, sound-speed aur target-geometry reasoning foundational hai."
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
       }
     },
     {
-      "role": "Hydrographic survey engineer",
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
       "classification": "Recommended",
       "reason": {
-        "en": "The timing idea is a prerequisite for later bathymetry and survey-quality topics.",
-        "hinglish": "Timing idea later bathymetry aur survey-quality topics ka prerequisite hai."
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
       }
     }
   ],
   "assessments": [
     {
-      "id": "ASSESS-SONAR-01",
-      "type": "single-choice",
-      "prompt": {
-        "en": "Why is the simplified range formula divided by two?",
-        "hinglish": "Simplified range formula ko two se divide kyun kiya jaata hai?"
-      },
-      "options": [
-        { "id": "a", "label": { "en": "The measured time includes the outward and return paths.", "hinglish": "Measured time outward aur return paths dono include karta hai." } },
-        { "id": "b", "label": { "en": "Sound speed is always half its value underwater.", "hinglish": "Sound speed underwater hamesha half hoti hai." } },
-        { "id": "c", "label": { "en": "The transducer emits two unrelated pulses.", "hinglish": "Transducer two unrelated pulses emit karta hai." } }
-      ],
-      "answer": "a",
-      "explanation": {
-        "en": "The total distance is ct = 2R for a single straight-path reflector.",
-        "hinglish": "Single straight-path reflector ke liye total distance ct = 2R hota hai."
-      },
-      "difficulty": "introductory",
-      "gradingMode": "automatic",
-      "sourceRequirement": "Active sonar timing: REF-NOAA-SONAR-2026."
-    },
-    {
-      "id": "ASSESS-SONAR-02",
+      "id": "D06-L1-M02-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "At c = 1500 m/s and t = 0.10 s, what is the simplified one-way range in metres?",
-        "hinglish": "c = 1500 m/s aur t = 0.10 s par simplified one-way range metres mein kitni hai?"
+        "en": "Use the worked Amplitude, Intensity and Underwater Decibels relationship to calculate the requested quantity.",
+        "hinglish": "Worked Amplitude, intensity aur underwater decibels relationship use karke requested quantity calculate karo."
       },
-      "answer": 75,
-      "unit": "m",
-      "tolerance": 0.5,
+      "answer": 6.02,
+      "unit": "dB re 1 µPa",
+      "tolerance": 0.1204,
       "explanation": {
-        "en": "R = ct/2 = 1500 × 0.10 / 2 = 75 m.",
-        "hinglish": "R = ct/2 = 1500 × 0.10 / 2 = 75 m."
+        "en": "The worked result is approximately 6.02 dB re 1 µPa; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 6.02 dB re 1 µPa hai; units, assumptions aur model boundary dikhao."
       },
       "difficulty": "introductory",
       "gradingMode": "automatic",
-      "sourceRequirement": "Equation structure: EQ-SONAR-RANGE."
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Amplitude, Intensity and Underwater Decibels in a real workflow?",
+        "hinglish": "Real workflow mein Amplitude, intensity aur underwater decibels use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
     }
   ],
   "revisionSummary": {
     "en": [
-      "Active sonar transmits and receives; passive sonar listens without transmitting its own pulse.",
-      "For a simple single reflector, R = ct/2 because the measured path is two-way.",
-      "Sound speed, refraction, geometry, noise and processing determine how much trust a range estimate deserves."
+      "Amplitude, Intensity and Underwater Decibels is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
     ],
     "hinglish": [
-      "Active sonar transmit aur receive karta hai; passive sonar apna pulse transmit kiye bina listen karta hai.",
-      "Simple single reflector ke liye R = ct/2 hota hai kyunki measured path two-way hai.",
-      "Sound speed, refraction, geometry, noise aur processing decide karte hain ki range estimate par kitna trust karna chahiye."
+      "Amplitude, intensity aur underwater decibels bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
     ]
   },
   "flashcards": [
     {
-      "id": "FLASH-SONAR-01",
-      "front": { "en": "What does sonar stand for?", "hinglish": "Sonar ka full form kya hai?" },
-      "back": { "en": "Sound Navigation and Ranging.", "hinglish": "Sound Navigation and Ranging." },
-      "sourceRequirement": "REF-NOAA-SONAR-2026"
+      "id": "D06-L1-M02-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
     },
     {
-      "id": "FLASH-SONAR-02",
-      "front": { "en": "What is the simple active-sonar range formula?", "hinglish": "Simple active-sonar range formula kya hai?" },
-      "back": { "en": "R = ct/2 for a single straight-path echo.", "hinglish": "Single straight-path echo ke liye R = ct/2." },
-      "sourceRequirement": "EQ-SONAR-RANGE"
+      "id": "D06-L1-M02-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
     },
     {
-      "id": "FLASH-SONAR-03",
-      "front": { "en": "Name one reason a real sonar path may not be straight.", "hinglish": "Ek reason batao jisse real sonar path straight nahi ho sakta." },
-      "back": { "en": "Sound-speed variation with temperature, salinity and pressure can cause refraction.", "hinglish": "Temperature, salinity aur pressure ke saath sound-speed variation refraction cause kar sakta hai." },
-      "sourceRequirement": "REF-NOAA-SOUND-2026"
+      "id": "D06-L1-M02-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
     }
   ],
   "references": [
     {
-      "id": "REF-NOAA-SONAR-2026",
-      "authority": "NOAA Ocean Service",
-      "title": "What is sonar?",
-      "urlOrDoi": "https://oceanservice.noaa.gov/facts/sonar.html",
+      "id": "REF-DOSITS-DECIBELS-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Introduction to decibels",
+      "urlOrDoi": "https://dosits.org/science/advanced-topics/introduction-to-decibels/",
       "sourceType": "educational",
-      "accessedDate": "2026-12-12",
-      "supportsClaimIds": ["SONAR-DEFINITION", "ACTIVE-PASSIVE-SONAR", "SONAR-USES"],
+      "supportsClaimIds": [
+        "D06-C-DB",
+        "D06-C-INTENSITY"
+      ],
+      "accessedDate": "2026-12-13",
       "scopeAndLimitations": {
-        "en": "Official explainer supporting sonar terminology and active/passive distinction; detailed sonar calibration and survey standards require additional sources.",
-        "hinglish": "Official explainer sonar terminology aur active/passive distinction support karta hai; detailed calibration aur survey standards ke liye additional sources chahiye."
+        "en": "Pressure, intensity and underwater dB reference conventions.",
+        "hinglish": "Pressure, intensity aur underwater dB reference conventions."
       },
       "reviewStatus": "checked"
     },
     {
-      "id": "REF-NOAA-SOUND-2026",
-      "authority": "NOAA Ocean Service",
-      "title": "How far does sound travel in the ocean?",
-      "urlOrDoi": "https://oceanservice.noaa.gov/facts/sound.html",
+      "id": "REF-NOAA-SOUND-ENVIRONMENT-2026",
+      "authority": "NOAA Fisheries",
+      "title": "Understanding Sound in the Ocean",
+      "urlOrDoi": "https://cd1-www.fisheries.noaa.gov/insight/understanding-sound-ocean",
       "sourceType": "educational",
-      "accessedDate": "2026-12-12",
-      "supportsClaimIds": ["SOUND-SPEED-ENVIRONMENT"],
+      "supportsClaimIds": [
+        "D06-C-WAVES",
+        "D06-C-ENVIRONMENT",
+        "D06-C-PASSIVE"
+      ],
+      "accessedDate": "2026-12-13",
       "scopeAndLimitations": {
-        "en": "Official explainer for environmental influences on ocean sound; it is not a full propagation model.",
-        "hinglish": "Official explainer ocean sound par environmental influences ke liye hai; yeh full propagation model nahi hai."
+        "en": "Context for pressure sound, human-made sources and marine organisms; not a universal impact threshold.",
+        "hinglish": "Pressure sound, human-made sources aur marine organisms ka context; universal impact threshold nahi."
       },
       "reviewStatus": "checked"
     }
   ],
   "review": {
     "status": "needs-verification",
-    "lastReviewedDate": "2026-12-12",
+    "lastReviewedDate": "2026-12-13",
     "reviewer": "Unassigned",
-    "notes": "NOAA terminology and environmental context checked; timing example is a simplified model. Human scientific and bilingual review remains required."
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
   },
   "relatedLessonIds": [
-    "D01-L1-M02-C01-L01",
-    "D09-L1-M02-C01-L01",
-    "D04-L1-M01-C01-L01",
-    "D07-L1-M01-C01-L01"
+    "D06-L1-M03-C01-L01"
   ]
 }

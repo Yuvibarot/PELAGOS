@@ -1,0 +1,679 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L1-M03-C01-L01",
+  "title": {
+    "en": "Sound Speed Profiles, Refraction and the SOFAR Channel",
+    "hinglish": "Sound-speed profiles, refraction aur SOFAR channel"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L1",
+  "moduleId": "D06-L1-M03",
+  "chapterId": "D06-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 44,
+  "prerequisites": [
+    {
+      "id": "D06-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Sound Speed Profiles, Refraction and the SOFAR Channel with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Sound-speed profiles, refraction aur SOFAR channel ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Sound Speed Profiles, Refraction and the SOFAR Channel example with units and assumptions.",
+      "hinglish": "Worked Sound-speed profiles, refraction aur SOFAR channel example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Sound Speed Profiles, Refraction and the SOFAR Channel to marine science or engineering without making an operational claim.",
+      "hinglish": "Sound-speed profiles, refraction aur SOFAR channel ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Underwater sound speed changes with temperature, salinity and pressure. This lesson treats a sound-speed profile as essential sonar metadata, then moves from a two-layer Snell sketch to curved rays, shadow zones and the deep sound channel.",
+      "sections": [
+        {
+          "id": "profile",
+          "heading": "The water column is an acoustic medium",
+          "paragraphs": [
+            "A CTD or related profiler observes temperature, conductivity/salinity and pressure, then a sound-speed calculation describes the vertical acoustic environment. A warm surface layer, thermocline and deeper pressure increase can create a non-monotonic profile. A classroom value such as 1500 m/s is only a local teaching assumption."
+          ]
+        },
+        {
+          "id": "refraction",
+          "heading": "Gradients bend acoustic rays",
+          "paragraphs": [
+            "In a geometric-ray picture, sound bends toward lower sound speed. A two-layer model is useful for intuition, but finite bandwidth, diffraction, surface/bottom reflection, roughness and three-dimensional structure are not captured by one SVG ray."
+          ]
+        },
+        {
+          "id": "sofar",
+          "heading": "The SOFAR channel is profile-dependent",
+          "paragraphs": [
+            "In mid-latitude deep water, a sound-speed minimum near roughly 800–1000 m can act as a deep sound channel. Rays may refract back toward the minimum, but absorption, boundaries, noise and changing profiles still limit detectability; a channel is not a guaranteed single path."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Underwater sound speed temperature, salinity aur pressure ke saath change hota hai. Yeh lesson sound-speed profile ko essential sonar metadata treat karta hai, phir two-layer Snell sketch se curved rays, shadow zones aur deep sound channel tak move karta hai.",
+      "sections": [
+        {
+          "id": "profile",
+          "heading": "Water column acoustic medium hai",
+          "paragraphs": [
+            "CTD ya related profiler temperature, conductivity/salinity aur pressure observe karta hai, phir sound-speed calculation vertical acoustic environment describe karti hai. Warm surface layer, thermocline aur deeper pressure increase non-monotonic profile create kar sakte hain. 1500 m/s classroom value sirf local teaching assumption hai."
+          ]
+        },
+        {
+          "id": "refraction",
+          "heading": "Gradients acoustic rays ko bend karte hain",
+          "paragraphs": [
+            "Geometric-ray picture mein sound lower sound speed ki taraf bend hota hai. Two-layer model intuition ke liye useful hai, par finite bandwidth, diffraction, surface/bottom reflection, roughness aur 3D structure ek SVG ray mein capture nahi hote."
+          ]
+        },
+        {
+          "id": "sofar",
+          "heading": "SOFAR channel profile-dependent hai",
+          "paragraphs": [
+            "Mid-latitude deep water mein roughly 800–1000 m ke paas sound-speed minimum deep sound channel act kar sakta hai. Rays minimum ki taraf refract ho sakti hain, par absorption, boundaries, noise aur changing profiles detectability limit karte hain; channel guaranteed single path nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Sound-speed profile",
+      "definition": {
+        "en": "Sound speed as a function of depth or position.",
+        "hinglish": "Depth ya position ke function mein sound speed."
+      }
+    },
+    {
+      "term": "Refraction",
+      "definition": {
+        "en": "Change in direction caused by varying sound speed.",
+        "hinglish": "Varying sound speed se direction ka change."
+      }
+    },
+    {
+      "term": "SOFAR channel",
+      "definition": {
+        "en": "Deep sound channel associated with a sound-speed minimum.",
+        "hinglish": "Sound-speed minimum se associated deep sound channel."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M03-SNELL",
+      "latex": "\\frac{\\sin\\theta_1}{c_1}=\\frac{\\sin\\theta_2}{c_2}",
+      "caption": {
+        "en": "Two-layer refraction relationship with angles measured from the normal.",
+        "hinglish": "Normal se measured angles ke saath two-layer refraction relationship."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "\\theta_1,\\theta_2",
+          "name": {
+            "en": "ray angles",
+            "hinglish": "ray angles"
+          },
+          "unit": "deg",
+          "meaning": {
+            "en": "angles from the normal",
+            "hinglish": "normal se angles"
+          }
+        },
+        {
+          "symbol": "c_1,c_2",
+          "name": {
+            "en": "layer sound speeds",
+            "hinglish": "layer sound speeds"
+          },
+          "unit": "m s^{-1}",
+          "meaning": {
+            "en": "speed in each layer",
+            "hinglish": "har layer ka speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M03-SNELL",
+      "title": {
+        "en": "Estimate a two-layer refracted angle",
+        "hinglish": "Two-layer refracted angle estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "c1 = 1500 m/s, c2 = 1480 m/s",
+          "hinglish": "c1 = 1500 m/s, c2 = 1480 m/s"
+        },
+        {
+          "en": "θ1 = 30° from the normal",
+          "hinglish": "θ1 = 30° normal se"
+        }
+      ],
+      "steps": [
+        {
+          "en": "sin θ2 = (c2/c1) sin θ1 = 0.4933.",
+          "hinglish": "sin θ2 = (c2/c1) sin θ1 = 0.4933."
+        },
+        {
+          "en": "θ2 = arcsin(0.4933) ≈ 29.56°.",
+          "hinglish": "θ2 = arcsin(0.4933) ≈ 29.56°."
+        }
+      ],
+      "result": {
+        "en": "The simple model gives θ2 ≈ 29.56°.",
+        "hinglish": "Simple model θ2 ≈ 29.56° deta hai."
+      },
+      "interpretation": {
+        "en": "Real survey work needs a continuous profile, geometry and uncertainty.",
+        "hinglish": "Real survey work ko continuous profile, geometry aur uncertainty chahiye."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Sound Speed Profiles, Refraction and the SOFAR Channel: simplified acoustic visual",
+        "hinglish": "Sound-speed profiles, refraction aur SOFAR channel: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Sound Speed Profiles, Refraction and the SOFAR Channel; geometry is simplified and not a propagation solution.",
+        "hinglish": "Sound-speed profiles, refraction aur SOFAR channel ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L1-M03-AN01",
+      "type": "sound-speed-profile",
+      "title": {
+        "en": "Sound Speed Profiles, Refraction and the SOFAR Channel visual model",
+        "hinglish": "Sound-speed profiles, refraction aur SOFAR channel visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Profile",
+            "hinglish": "Profile"
+          },
+          "detail": {
+            "en": "Temperature, salinity and pressure create a sound-speed profile.",
+            "hinglish": "Temperature, salinity aur pressure sound-speed profile banate hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Ray bending",
+            "hinglish": "Ray bending"
+          },
+          "detail": {
+            "en": "A speed gradient refracts rays toward lower sound speed.",
+            "hinglish": "Speed gradient rays ko lower sound speed ki taraf refract karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Channel or shadow",
+            "hinglish": "Channel or shadow"
+          },
+          "detail": {
+            "en": "The profile can focus energy or reduce direct arrivals.",
+            "hinglish": "Profile energy focus ya direct arrivals reduce kar sakta hai."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D06-SOUND-REFRACTION-LAB",
+      "kind": "sound-refraction",
+      "title": {
+        "en": "Sound-speed refraction lab",
+        "hinglish": "Sound-speed refraction lab"
+      },
+      "purpose": {
+        "en": "Use a two-layer Snell-law model to see an angle change.",
+        "hinglish": "Two-layer Snell-law model se angle change dekho."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter at a time and record its unit and effect.",
+          "hinglish": "Ek baar mein ek parameter change karo aur unit aur effect record karo."
+        },
+        {
+          "en": "Compare the output with the boundary note and name an omitted real-world effect.",
+          "hinglish": "Output ko boundary note se compare karo aur omitted real-world effect name karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Layer 1 sound speed",
+            "hinglish": "Layer 1 sound speed"
+          },
+          "type": "number",
+          "min": 1400,
+          "max": 1600,
+          "step": 1,
+          "defaultValue": 1500,
+          "unit": "m/s"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Layer 2 sound speed",
+            "hinglish": "Layer 2 sound speed"
+          },
+          "type": "number",
+          "min": 1400,
+          "max": 1600,
+          "step": 1,
+          "defaultValue": 1480,
+          "unit": "m/s"
+        },
+        {
+          "id": "angle1",
+          "label": {
+            "en": "Incident angle",
+            "hinglish": "Incident angle"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 80,
+          "step": 1,
+          "defaultValue": 30,
+          "unit": "deg"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and result text remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur result text reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+          "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+        },
+        {
+          "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+          "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+        },
+        {
+          "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+          "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ],
+      "sourceRequirement": "Use the D06 source records for the physical vocabulary, then state that this is a bounded educational model rather than operational sonar."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Multibeam sound-speed correction",
+      "hinglish": "Multibeam sound-speed correction"
+    },
+    {
+      "en": "Underwater acoustic navigation",
+      "hinglish": "Underwater acoustic navigation"
+    },
+    {
+      "en": "SOFAR and passive acoustics",
+      "hinglish": "SOFAR aur passive acoustics"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "CTD, XBT or sound-speed profiler",
+      "hinglish": "CTD, XBT ya sound-speed profiler"
+    },
+    {
+      "en": "Positioned transducer and motion reference",
+      "hinglish": "Positioned transducer aur motion reference"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L1-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Sound Speed Profiles, Refraction and the SOFAR Channel relationship to calculate the requested quantity.",
+        "hinglish": "Worked Sound-speed profiles, refraction aur SOFAR channel relationship use karke requested quantity calculate karo."
+      },
+      "answer": 29.56,
+      "unit": "deg",
+      "tolerance": 0.5912,
+      "explanation": {
+        "en": "The worked result is approximately 29.56 deg; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 29.56 deg hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L1-M03-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Sound Speed Profiles, Refraction and the SOFAR Channel in a real workflow?",
+        "hinglish": "Real workflow mein Sound-speed profiles, refraction aur SOFAR channel use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Sound Speed Profiles, Refraction and the SOFAR Channel is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Sound-speed profiles, refraction aur SOFAR channel bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L1-M03-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L1-M03-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L1-M03-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-SOUND-OCEAN-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How far does sound travel in the ocean?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/sound.html?platform=hootsuite",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SPEED",
+        "D06-C-SOFAR",
+        "D06-C-ENVIRONMENT"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "NOAA overview of seawater sound speed, temperature, pressure, thermoclines and the SOFAR/deep sound channel; not a site-specific prediction.",
+        "hinglish": "NOAA seawater sound speed, temperature, pressure, thermocline aur SOFAR/deep sound channel ka overview; site-specific prediction nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SONAR-SPEED-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "Sonar and sound-speed profiles",
+      "urlOrDoi": "https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts06_tools_6b.html",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-PROFILE",
+        "D06-C-REFRACTION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Explains profile-driven refraction and profile measurement; not a navigation product.",
+        "hinglish": "Profile-driven refraction aur profile measurement explain karta hai; navigation product nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-DOSITS-REFRACTION-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Refraction",
+      "urlOrDoi": "https://dosits.org/science/movement/how-does-sound-move/refraction/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-REFRACTION",
+        "D06-C-PROPAGATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Refraction from temperature, salinity and pressure changes; local ray is simplified.",
+        "hinglish": "Temperature, salinity aur pressure changes se refraction; local ray simplified hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-DOSITS-SOFAR-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Sound travel in the SOFAR channel",
+      "urlOrDoi": "https://dosits.org/science/movement/sofar-channel/sound-travel-in-the-sofar-channel/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SOFAR",
+        "D06-C-ATTENUATION",
+        "D06-C-PROPAGATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Sound-speed minimum, refraction, boundary loss and frequency-dependent absorption.",
+        "hinglish": "Sound-speed minimum, refraction, boundary loss aur frequency-dependent absorption."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual and bounded laboratory. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L2-M04-C01-L01"
+  ]
+}

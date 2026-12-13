@@ -1,0 +1,800 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L3-M07-C01-L01",
+  "title": {
+    "en": "Sonar Equation, Signal-to-Noise Ratio and Detection",
+    "hinglish": "Sonar equation, signal-to-noise ratio aur detection"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L3",
+  "moduleId": "D06-L3-M07",
+  "chapterId": "D06-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 72,
+  "prerequisites": [
+    {
+      "id": "D06-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Sonar Equation, Signal-to-Noise Ratio and Detection with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Sonar equation, signal-to-noise ratio aur detection ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Sonar Equation, Signal-to-Noise Ratio and Detection example with units and assumptions.",
+      "hinglish": "Worked Sonar equation, signal-to-noise ratio aur detection example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Sonar Equation, Signal-to-Noise Ratio and Detection to marine science or engineering without making an operational claim.",
+      "hinglish": "Sonar equation, signal-to-noise ratio aur detection ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The sonar equation is an accounting framework, not a magic classifier. This lesson links source level, transmission loss, target strength, noise and array gain to SNR, then connects SNR to reverberation, thresholds and independent validation.",
+      "sections": [
+        {
+          "id": "budget",
+          "heading": "The active equation is a budget",
+          "paragraphs": [
+            "A simplified monostatic equation is SNR = SL − 2TL + TS − (NL − DI). Two-way loss appears because the pulse travels to the target and the echo returns. Target strength depends on aspect, frequency, size, material, orientation and scattering model; it is not an identity label."
+          ]
+        },
+        {
+          "id": "noise",
+          "heading": "Noise and reverberation compete with echoes",
+          "paragraphs": [
+            "Ambient noise can come from shipping, weather, biology, instruments and other sources. Reverberation is unwanted return from surface, bottom, volume or many scatterers. Processing can improve an estimate but a displayed detection is a decision with false alarms and misses, not direct object identity."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Report the budget with its boundary",
+          "paragraphs": [
+            "A credible result records frequency, bandwidth, distance, calibration, profile, processing, noise estimate, detection rule, target assumptions and validation. A large toy SNR does not prove detectability in a changing sea."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Sonar equation accounting framework hai, magic classifier nahi. Yeh source level, transmission loss, target strength, noise aur array gain ko SNR se link karta hai, phir SNR ko reverberation, thresholds aur independent validation se connect karta hai.",
+      "sections": [
+        {
+          "id": "budget",
+          "heading": "Active equation ek budget hai",
+          "paragraphs": [
+            "Simplified monostatic equation SNR = SL − 2TL + TS − (NL − DI) hai. Two-way loss isliye hai kyunki pulse target tak jaata aur echo return karta hai. Target strength aspect, frequency, size, material, orientation aur scattering model par depend karta hai; identity label nahi."
+          ]
+        },
+        {
+          "id": "noise",
+          "heading": "Noise aur reverberation echoes se compete karte hain",
+          "paragraphs": [
+            "Ambient noise shipping, weather, biology, instruments aur other sources se aa sakta hai. Reverberation surface, bottom, volume ya many scatterers se unwanted return hai. Processing estimate improve kar sakti hai par displayed detection false alarms aur misses wali decision hai, direct object identity nahi."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Budget ko boundary ke saath report karo",
+          "paragraphs": [
+            "Credible result frequency, bandwidth, distance, calibration, profile, processing, noise estimate, detection rule, target assumptions aur validation record karta hai. Large toy SNR changing sea mein detectability prove nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Signal-to-noise ratio",
+      "definition": {
+        "en": "Level difference comparing signal and noise under a convention.",
+        "hinglish": "Convention ke under signal aur noise compare karne wala level difference."
+      }
+    },
+    {
+      "term": "Target strength",
+      "definition": {
+        "en": "Model-dependent measure of target scattering strength.",
+        "hinglish": "Target scattering strength ka model-dependent measure."
+      }
+    },
+    {
+      "term": "Detection threshold",
+      "definition": {
+        "en": "Decision boundary for declaring a signal detectable.",
+        "hinglish": "Signal detectable declare karne ki decision boundary."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M07-SONAR",
+      "latex": "SNR=SL-2TL+TS-(NL-DI)",
+      "caption": {
+        "en": "Simplified monostatic active sonar equation.",
+        "hinglish": "Simplified monostatic active sonar equation."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "SL",
+          "name": {
+            "en": "source level",
+            "hinglish": "source level"
+          },
+          "unit": "dB",
+          "meaning": {
+            "en": "transmitted term",
+            "hinglish": "transmitted term"
+          }
+        },
+        {
+          "symbol": "TL",
+          "name": {
+            "en": "one-way loss",
+            "hinglish": "one-way loss"
+          },
+          "unit": "dB",
+          "meaning": {
+            "en": "loss on one leg",
+            "hinglish": "ek leg ka loss"
+          }
+        },
+        {
+          "symbol": "TS",
+          "name": {
+            "en": "target strength",
+            "hinglish": "target strength"
+          },
+          "unit": "dB",
+          "meaning": {
+            "en": "model-dependent target term",
+            "hinglish": "model-dependent target term"
+          }
+        },
+        {
+          "symbol": "NL",
+          "name": {
+            "en": "noise level",
+            "hinglish": "noise level"
+          },
+          "unit": "dB",
+          "meaning": {
+            "en": "noise term",
+            "hinglish": "noise term"
+          }
+        },
+        {
+          "symbol": "DI",
+          "name": {
+            "en": "directivity index",
+            "hinglish": "directivity index"
+          },
+          "unit": "dB",
+          "meaning": {
+            "en": "idealized directional gain",
+            "hinglish": "idealized directional gain"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M07-SONAR",
+      "title": {
+        "en": "Compute a teaching SNR budget",
+        "hinglish": "Teaching SNR budget compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "SL = 210 dB, TL = 40 dB, TS = −10 dB",
+          "hinglish": "SL = 210 dB, TL = 40 dB, TS = −10 dB"
+        },
+        {
+          "en": "NL = 80 dB, DI = 10 dB",
+          "hinglish": "NL = 80 dB, DI = 10 dB"
+        }
+      ],
+      "steps": [
+        {
+          "en": "SNR = 210 − 2(40) − 10 − (80 − 10).",
+          "hinglish": "SNR = 210 − 2(40) − 10 − (80 − 10)."
+        },
+        {
+          "en": "SNR = 50 dB.",
+          "hinglish": "SNR = 50 dB."
+        }
+      ],
+      "result": {
+        "en": "The teaching budget gives SNR = 50 dB.",
+        "hinglish": "Teaching budget SNR = 50 dB deta hai."
+      },
+      "interpretation": {
+        "en": "This is not detection probability or target identity; threshold and processing are omitted.",
+        "hinglish": "Yeh detection probability ya target identity nahi; threshold aur processing omitted hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L3-M07-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Sonar Equation, Signal-to-Noise Ratio and Detection: simplified acoustic visual",
+        "hinglish": "Sonar equation, signal-to-noise ratio aur detection: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Sonar Equation, Signal-to-Noise Ratio and Detection; geometry is simplified and not a propagation solution.",
+        "hinglish": "Sonar equation, signal-to-noise ratio aur detection ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L3-M07-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L3-M07-AN01",
+      "type": "acoustic-propagation",
+      "title": {
+        "en": "Sonar Equation, Signal-to-Noise Ratio and Detection visual model",
+        "hinglish": "Sonar equation, signal-to-noise ratio aur detection visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Source and field",
+            "hinglish": "Source and field"
+          },
+          "detail": {
+            "en": "Source level and waveform enter an environment with noise and boundaries.",
+            "hinglish": "Source level aur waveform noise aur boundaries wale environment mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Loss and multipath",
+            "hinglish": "Loss and multipath"
+          },
+          "detail": {
+            "en": "Spreading, absorption, reflection, refraction and scattering alter arrivals.",
+            "hinglish": "Spreading, absorption, reflection, refraction aur scattering arrivals alter karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Decision boundary",
+            "hinglish": "Decision boundary"
+          },
+          "detail": {
+            "en": "Detection and interpretation are conditional on SNR and validation.",
+            "hinglish": "Detection aur interpretation SNR aur validation par conditional hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D06-SIDE-SCAN-SHADOW-LAB",
+      "kind": "side-scan-shadow",
+      "title": {
+        "en": "Side-scan shadow geometry lab",
+        "hinglish": "Side-scan shadow geometry lab"
+      },
+      "purpose": {
+        "en": "Relate target height and grazing angle to an idealized shadow length.",
+        "hinglish": "Target height aur grazing angle ko idealized shadow length se relate karo."
+      },
+      "instructions": [
+        {
+          "en": "Change one parameter at a time and record its unit and effect.",
+          "hinglish": "Ek baar mein ek parameter change karo aur unit aur effect record karo."
+        },
+        {
+          "en": "Compare the output with the boundary note and name an omitted real-world effect.",
+          "hinglish": "Output ko boundary note se compare karo aur omitted real-world effect name karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "targetHeight",
+          "label": {
+            "en": "Target height",
+            "hinglish": "Target height"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 30,
+          "step": 0.1,
+          "defaultValue": 4,
+          "unit": "m"
+        },
+        {
+          "id": "grazingAngle",
+          "label": {
+            "en": "Grazing angle",
+            "hinglish": "Grazing angle"
+          },
+          "type": "number",
+          "min": 5,
+          "max": 80,
+          "step": 1,
+          "defaultValue": 30,
+          "unit": "deg"
+        }
+      ],
+      "staticFallback": {
+        "en": "The labelled SVG and result text remain available with reduced motion or no network.",
+        "hinglish": "Labelled SVG aur result text reduced motion ya network ke bina available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+          "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+        },
+        {
+          "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+          "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+        },
+        {
+          "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+          "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ],
+      "sourceRequirement": "Use the D06 source records for the physical vocabulary, then state that this is a bounded educational model rather than operational sonar."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "D06-SONAR-SYNTHETIC-ECHOES",
+      "title": {
+        "en": "Synthetic acoustic echo table",
+        "hinglish": "Synthetic acoustic echo table"
+      },
+      "description": {
+        "en": "Four author-created rows for checking pulse-echo range and qualitative return interpretation.",
+        "hinglish": "Pulse-echo range aur qualitative return interpretation check karne ke liye four author-created rows."
+      },
+      "provenance": {
+        "en": "Synthetic PELAGOS teaching values; not measurements from a deployed sonar, target or chart.",
+        "hinglish": "Synthetic PELAGOS teaching values; deployed sonar, target ya chart ki measurements nahi."
+      },
+      "sourceUrl": "https://oceanexplorer.noaa.gov/wp-content/uploads/2025/04/sonar-fact-sheet.pdf",
+      "sourceCredit": "Synthetic PELAGOS data; NOAA source cited for instrument concept, not for these values.",
+      "assetPath": "content/data/D06-sonar-sample-echoes.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "record",
+          "label": {
+            "en": "Record",
+            "hinglish": "Record"
+          },
+          "unit": "1"
+        },
+        {
+          "id": "time",
+          "label": {
+            "en": "Two-way time",
+            "hinglish": "Two-way time"
+          },
+          "unit": "s"
+        },
+        {
+          "id": "range",
+          "label": {
+            "en": "Teaching range",
+            "hinglish": "Teaching range"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "return",
+          "label": {
+            "en": "Relative return",
+            "hinglish": "Relative return"
+          },
+          "unit": "dB"
+        },
+        {
+          "id": "note",
+          "label": {
+            "en": "Note",
+            "hinglish": "Note"
+          },
+          "unit": "1"
+        }
+      ],
+      "rows": [
+        {
+          "id": "SYN-ECHO-001",
+          "values": [
+            "SYN-ECHO-001",
+            "0.80",
+            "600",
+            "-12",
+            "flat-reference"
+          ]
+        },
+        {
+          "id": "SYN-ECHO-002",
+          "values": [
+            "SYN-ECHO-002",
+            "0.54",
+            "405",
+            "-8",
+            "stronger-return"
+          ]
+        },
+        {
+          "id": "SYN-ECHO-003",
+          "values": [
+            "SYN-ECHO-003",
+            "1.20",
+            "900",
+            "-19",
+            "weaker-return"
+          ]
+        },
+        {
+          "id": "SYN-ECHO-004",
+          "values": [
+            "SYN-ECHO-004",
+            "0.32",
+            "240",
+            "-15",
+            "shadow-edge"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Values use c = 1500 m/s and d = ct/2; real sound speed and target geometry vary.",
+          "hinglish": "Values c = 1500 m/s aur d = ct/2 use karte hain; real sound speed aur target geometry vary karte hain."
+        },
+        {
+          "en": "Relative return has no calibrated source level, target strength, receiver gain or noise-band definition.",
+          "hinglish": "Relative return mein calibrated source level, target strength, receiver gain ya noise-band definition nahi."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Active sonar detection studies",
+      "hinglish": "Active sonar detection studies"
+    },
+    {
+      "en": "Passive listening and noise surveys",
+      "hinglish": "Passive listening aur noise surveys"
+    },
+    {
+      "en": "Backscatter quality control",
+      "hinglish": "Backscatter quality control"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Calibrated source/receiver and recorder",
+      "hinglish": "Calibrated source/receiver aur recorder"
+    },
+    {
+      "en": "Environmental sensors and independent reference",
+      "hinglish": "Environmental sensors aur independent reference"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L3-M07-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Sonar Equation, Signal-to-Noise Ratio and Detection relationship to calculate the requested quantity.",
+        "hinglish": "Worked Sonar equation, signal-to-noise ratio aur detection relationship use karke requested quantity calculate karo."
+      },
+      "answer": 50,
+      "unit": "dB",
+      "tolerance": 1,
+      "explanation": {
+        "en": "The worked result is approximately 50 dB; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 50 dB hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M07-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Sonar Equation, Signal-to-Noise Ratio and Detection in a real workflow?",
+        "hinglish": "Real workflow mein Sonar equation, signal-to-noise ratio aur detection use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Sonar Equation, Signal-to-Noise Ratio and Detection is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Sonar equation, signal-to-noise ratio aur detection bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L3-M07-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M07-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L3-M07-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-DOSITS-SONAR-EQUATION-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Sonar equation",
+      "urlOrDoi": "https://dosits.org/science/advanced-topics/sonar-equation/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SONAR-EQUATION",
+        "D06-C-SNR",
+        "D06-C-PASSIVE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Source, loss, target, noise and array-gain terms; local work is not a detection guarantee.",
+        "hinglish": "Source, loss, target, noise aur array-gain terms; local work detection guarantee nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-DOSITS-DETECTION-THRESHOLD-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Detection threshold for sonar",
+      "urlOrDoi": "https://dosits.org/science/advanced-topics/detection-threshold-for-sonar/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SONAR-EQUATION",
+        "D06-C-DETECTION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Active/passive threshold equations; real systems require signal processing and decision criteria.",
+        "hinglish": "Active/passive threshold equations; real systems ko signal processing aur decision criteria chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-MULTIBEAM-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Multibeam sonar",
+      "urlOrDoi": "https://origin.oceanexplorer.noaa.gov/technology/sonar-multibeam/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-MULTIBEAM",
+        "D06-C-BACKSCATTER",
+        "D06-C-RESOLUTION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Multibeam array, beams, bathymetry, backscatter and depth-resolution context.",
+        "hinglish": "Multibeam array, beams, bathymetry, backscatter aur depth-resolution context."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual and bounded laboratory with synthetic data. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L3-M08-C01-L01"
+  ]
+}

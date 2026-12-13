@@ -1,0 +1,580 @@
+{
+  "contentType": "lesson",
+  "id": "D06-L4-M10-C01-L01",
+  "title": {
+    "en": "Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar",
+    "hinglish": "Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar"
+  },
+  "departmentId": "D06",
+  "levelId": "D06-L4",
+  "moduleId": "D06-L4-M10",
+  "chapterId": "D06-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 86,
+  "prerequisites": [
+    {
+      "id": "D06-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the prior quantities or acoustic mechanism needed here.",
+        "hinglish": "Yeh prerequisite prior quantities ya acoustic mechanism provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar with defined quantities, instrument context and a propagation boundary.",
+      "hinglish": "Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar ko defined quantities, instrument context aur propagation boundary ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar example with units and assumptions.",
+      "hinglish": "Worked Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar example units aur assumptions ke saath solve karo."
+    },
+    {
+      "en": "Connect Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar to marine science or engineering without making an operational claim.",
+      "hinglish": "Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar ko marine science ya engineering se connect karo bina operational claim ke."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Advanced interpretation moves beyond a single ray and echo. This lesson introduces ray families, multipath, shadow zones, frequency-dependent absorption and synthetic aperture sonar, and states where simple equations cease to be accurate.",
+      "sections": [
+        {
+          "id": "field",
+          "heading": "Real propagation is a field problem",
+          "paragraphs": [
+            "A ray diagram is a high-frequency or short-wavelength approximation. Diffraction, interference and finite-aperture response can matter near shadow boundaries or when wavelength is not small relative to environmental structure. Ray, normal-mode, parabolic-equation and full-wave methods use different approximations and inputs."
+          ]
+        },
+        {
+          "id": "channel",
+          "heading": "SOFAR is not a guaranteed tunnel",
+          "paragraphs": [
+            "A sound-speed minimum can refract rays toward its axis, but source angle, surface/bottom interactions, absorption, noise and changing profiles control the result. A sound channel is an environment-dependent propagation opportunity, not a fixed cable-like path."
+          ]
+        },
+        {
+          "id": "sas",
+          "heading": "Synthetic aperture trades motion for detail",
+          "paragraphs": [
+            "Synthetic aperture sonar coherently combines measurements along a moving path to synthesize a larger aperture and improve along-track resolution under suitable navigation, phase and scene-stability conditions. “Synthetic” describes the processing aperture; it does not remove uncertainty or guarantee a sharp image."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Advanced interpretation single ray aur echo se aage move karti hai. Yeh lesson ray families, multipath, shadow zones, frequency-dependent absorption aur synthetic aperture sonar introduce karta hai, aur state karta hai simple equations kahan inaccurate hoti hain.",
+      "sections": [
+        {
+          "id": "field",
+          "heading": "Real propagation field problem hai",
+          "paragraphs": [
+            "Ray diagram high-frequency ya short-wavelength approximation hai. Shadow boundaries ke paas ya jab wavelength environmental structure ke relative small ho, diffraction, interference aur finite-aperture response matter kar sakte hain. Ray, normal-mode, parabolic-equation aur full-wave methods different approximations aur inputs use karte hain."
+          ]
+        },
+        {
+          "id": "channel",
+          "heading": "SOFAR guaranteed tunnel nahi hai",
+          "paragraphs": [
+            "Sound-speed minimum rays ko axis ki taraf refract kar sakta hai, par source angle, surface/bottom interactions, absorption, noise aur changing profiles result control karte hain. Sound channel fixed cable-like path nahi, environment-dependent propagation opportunity hai."
+          ]
+        },
+        {
+          "id": "sas",
+          "heading": "Synthetic aperture motion ko detail se trade karta hai",
+          "paragraphs": [
+            "Synthetic aperture sonar moving path ke along measurements coherently combine karke larger aperture synthesize karta hai aur suitable navigation, phase aur scene-stability conditions mein along-track resolution improve karta hai. “Synthetic” processing aperture describe karta hai; uncertainty remove ya sharp image guarantee nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Multipath",
+      "definition": {
+        "en": "Multiple propagation paths from source to receiver.",
+        "hinglish": "Source se receiver tak multiple propagation paths."
+      }
+    },
+    {
+      "term": "Shadow zone",
+      "definition": {
+        "en": "Region with reduced direct arrival under a model.",
+        "hinglish": "Model ke under reduced direct arrival wala region."
+      }
+    },
+    {
+      "term": "Synthetic aperture sonar",
+      "definition": {
+        "en": "Sonar synthesising a larger aperture from motion and coherent processing.",
+        "hinglish": "Motion aur coherent processing se larger aperture synthesize karne wala sonar."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D06-M10-ATTENUATION",
+      "latex": "\\frac{I}{I_0}=e^{-\\alpha R}",
+      "caption": {
+        "en": "Simplified exponential attenuation fraction.",
+        "hinglish": "Simplified exponential attenuation fraction."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "I/I_0",
+          "name": {
+            "en": "remaining intensity fraction",
+            "hinglish": "remaining intensity fraction"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "relative intensity after attenuation",
+            "hinglish": "attenuation ke baad relative intensity"
+          }
+        },
+        {
+          "symbol": "\\alpha",
+          "name": {
+            "en": "attenuation coefficient",
+            "hinglish": "attenuation coefficient"
+          },
+          "unit": "m^{-1}",
+          "meaning": {
+            "en": "illustrative coefficient",
+            "hinglish": "illustrative coefficient"
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "range",
+            "hinglish": "range"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "one-way distance",
+            "hinglish": "one-way distance"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D06-M10-ATTENUATION",
+      "title": {
+        "en": "Apply an attenuation proxy",
+        "hinglish": "Attenuation proxy apply karo"
+      },
+      "knownValues": [
+        {
+          "en": "α = 0.001 m⁻¹",
+          "hinglish": "α = 0.001 m⁻¹"
+        },
+        {
+          "en": "R = 1000 m",
+          "hinglish": "R = 1000 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "I/I0 = exp(−0.001 × 1000).",
+          "hinglish": "I/I0 = exp(−0.001 × 1000)."
+        },
+        {
+          "en": "I/I0 = exp(−1) ≈ 0.368.",
+          "hinglish": "I/I0 = exp(−1) ≈ 0.368."
+        }
+      ],
+      "result": {
+        "en": "The teaching-model fraction is approximately 0.368.",
+        "hinglish": "Teaching-model fraction approximately 0.368 hai."
+      },
+      "interpretation": {
+        "en": "Real attenuation depends on frequency, chemistry, profile, boundaries and path geometry.",
+        "hinglish": "Real attenuation frequency, chemistry, profile, boundaries aur path geometry par depend karti hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D06-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make a major underwater-acoustic mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major underwater-acoustic mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar: simplified acoustic visual",
+        "hinglish": "Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar: simplified acoustic visual"
+      },
+      "altText": {
+        "en": "Annotated educational acoustic visual for Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar; geometry is simplified and not a propagation solution.",
+        "hinglish": "Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar ke liye annotated educational acoustic visual; geometry simplified hai, propagation solution nahi."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur written lesson available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D06-L4-M10-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D06-L4-M10-AN01",
+      "type": "acoustic-propagation",
+      "title": {
+        "en": "Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar visual model",
+        "hinglish": "Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG: simplified acoustic geometry is labelled separately from real propagation.",
+        "hinglish": "Original procedural SVG: simplified acoustic geometry ko real propagation se alag label kiya gaya hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Source and field",
+            "hinglish": "Source and field"
+          },
+          "detail": {
+            "en": "Source level and waveform enter an environment with noise and boundaries.",
+            "hinglish": "Source level aur waveform noise aur boundaries wale environment mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Loss and multipath",
+            "hinglish": "Loss and multipath"
+          },
+          "detail": {
+            "en": "Spreading, absorption, reflection, refraction and scattering alter arrivals.",
+            "hinglish": "Spreading, absorption, reflection, refraction aur scattering arrivals alter karte hain."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Decision boundary",
+            "hinglish": "Decision boundary"
+          },
+          "detail": {
+            "en": "Detection and interpretation are conditional on SNR and validation.",
+            "hinglish": "Detection aur interpretation SNR aur validation par conditional hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and written explanation; automatic motion is optional.",
+        "hinglish": "Frame controls aur written explanation use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG, frame text, equations and limitations remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par SVG, frame text, equations aur limitations available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "Educational model, not live propagation, calibrated sonar or navigation display.",
+          "hinglish": "Educational model hai, live propagation, calibrated sonar ya navigation display nahi."
+        },
+        {
+          "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+          "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+        },
+        {
+          "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+          "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Propagation modelling",
+      "hinglish": "Propagation modelling"
+    },
+    {
+      "en": "Synthetic aperture sonar planning",
+      "hinglish": "Synthetic aperture sonar planning"
+    },
+    {
+      "en": "Long-range acoustic thermometry context",
+      "hinglish": "Long-range acoustic thermometry context"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Sound-speed profiler, bathymetry and environmental sensors",
+      "hinglish": "Sound-speed profiler, bathymetry aur environmental sensors"
+    },
+    {
+      "en": "Coherent processor and navigation reference",
+      "hinglish": "Coherent processor aur navigation reference"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Sound always travels in a straight line underwater.",
+        "hinglish": "Sound underwater hamesha straight line mein travel karta hai."
+      },
+      "correction": {
+        "en": "Changing sound speed bends rays; boundaries and multipath create shadowing and multiple arrivals.",
+        "hinglish": "Sound speed change rays ko bend karta hai; boundaries aur multipath shadowing aur multiple arrivals create karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A larger dB number is automatically louder in every context.",
+        "hinglish": "Bada dB number har context mein automatically louder hota hai."
+      },
+      "correction": {
+        "en": "dB is relative: carry reference pressure, distance, bandwidth and measurement convention.",
+        "hinglish": "dB relative hai: reference pressure, distance, bandwidth aur measurement convention carry karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Side-scan sonar is a bathymetric depth map.",
+        "hinglish": "Side-scan sonar bathymetric depth map hota hai."
+      },
+      "correction": {
+        "en": "Side-scan primarily images lateral backscatter and shadows; bathymetry needs a separate depth measurement or model.",
+        "hinglish": "Side-scan primarily lateral backscatter aur shadows image karta hai; bathymetry ke liye separate depth measurement ya model chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every visual and laboratory is a bounded teaching model, not calibrated propagation software.",
+      "hinglish": "Har visual aur laboratory bounded teaching model hai, calibrated propagation software nahi."
+    },
+    {
+      "en": "Constant sound speed, straight ray, spherical spreading or one target is an explicit simplification; real propagation depends on profile, boundaries, bathymetry, frequency and noise.",
+      "hinglish": "Constant sound speed, straight ray, spherical spreading ya one target explicit simplification hai; real propagation profile, boundaries, bathymetry, frequency aur noise par depend karta hai."
+    },
+    {
+      "en": "A dB result is incomplete without its reference, distance, bandwidth and rms/peak convention.",
+      "hinglish": "Reference, distance, bandwidth aur rms/peak convention ke bina dB result incomplete hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local visuals do not solve a full-wave, normal-mode, parabolic-equation, matched-field or vendor sonar-processing model.",
+      "hinglish": "Local visuals full-wave, normal-mode, parabolic-equation, matched-field ya vendor sonar-processing model solve nahi karte."
+    },
+    {
+      "en": "A sonar image or laboratory output cannot establish target identity, navigation safety, ecological effect or survey acceptance without independent evidence.",
+      "hinglish": "Independent evidence ke bina sonar image ya laboratory output target identity, navigation safety, ecological effect ya survey acceptance establish nahi karta."
+    },
+    {
+      "en": "Acoustic effects depend on source, frequency, received level, duration, propagation, species and context; no universal threshold is claimed here.",
+      "hinglish": "Acoustic effects source, frequency, received level, duration, propagation, species aur context par depend karte hain; yahan universal threshold claim nahi hai."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Uses sound-speed profiles, echo timing, beam geometry and quality control to interpret seabed measurements.",
+        "hinglish": "Sound-speed profiles, echo timing, beam geometry aur quality control se seabed measurements interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects acoustic sensing, ranging, communication and navigation constraints to vehicle systems.",
+        "hinglish": "Acoustic sensing, ranging, communication aur navigation constraints ko vehicle systems se connect karta hai."
+      }
+    },
+    {
+      "role": "Underwater Acoustics Scientist",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Models propagation, scattering, noise, arrays and uncertainty across ocean environments.",
+        "hinglish": "Ocean environments mein propagation, scattering, noise, arrays aur uncertainty model karta hai."
+      }
+    },
+    {
+      "role": "Passive Acoustic Monitoring Analyst",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds evidence-aware workflows for hydrophones, spectra, source attribution and environmental context.",
+        "hinglish": "Hydrophones, spectra, source attribution aur environmental context ke liye evidence-aware workflow banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D06-L4-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar relationship to calculate the requested quantity.",
+        "hinglish": "Worked Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar relationship use karke requested quantity calculate karo."
+      },
+      "answer": 0.368,
+      "unit": "fraction",
+      "tolerance": 0.00736,
+      "explanation": {
+        "en": "The worked result is approximately 0.368 fraction; show units, assumptions and model boundary.",
+        "hinglish": "Worked result approximately 0.368 fraction hai; units, assumptions aur model boundary dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L4-M10-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What source, calibration, environmental and uncertainty evidence would you require before using Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar in a real workflow?",
+        "hinglish": "Real workflow mein Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar use karne se pehle kaunsa source, calibration, environmental aur uncertainty evidence chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the observable, units, reference, instrument state, sound-speed/environment context, processing and what the result cannot establish.",
+        "hinglish": "Observable, units, reference, instrument state, sound-speed/environment context, processing aur result kya establish nahi kar sakta, name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Advanced Propagation, SOFAR, Shadow Zones and Synthetic Aperture Sonar is a bounded educational acoustic model, not operational sonar or navigation guidance.",
+      "Carry units, reference conventions, environmental metadata, calibration, uncertainty and source provenance.",
+      "Use the stated geometry only within its assumptions and seek current authoritative guidance for real decisions."
+    ],
+    "hinglish": [
+      "Advanced propagation, SOFAR, shadow zones aur synthetic aperture sonar bounded educational acoustic model hai, operational sonar ya navigation guidance nahi.",
+      "Units, reference conventions, environmental metadata, calibration, uncertainty aur source provenance carry karo.",
+      "Stated geometry ko assumptions ke andar use karo aur real decisions ke liye current authoritative guidance lo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D06-L4-M10-F01",
+      "front": {
+        "en": "What must accompany an acoustic result?",
+        "hinglish": "Acoustic result ke saath kya hona chahiye?"
+      },
+      "back": {
+        "en": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source and uncertainty.",
+        "hinglish": "Quantity, units, reference, distance, bandwidth/averaging, instrument state, source aur uncertainty."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L4-M10-F02",
+      "front": {
+        "en": "Why is a simplified diagram not a propagation solution?",
+        "hinglish": "Simplified diagram propagation solution kyun nahi?"
+      },
+      "back": {
+        "en": "It idealizes profile, boundaries, roughness, bandwidth, diffraction, multipath, noise and calibration.",
+        "hinglish": "Yeh profile, boundaries, roughness, bandwidth, diffraction, multipath, noise aur calibration idealize karta hai."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    },
+    {
+      "id": "D06-L4-M10-F03",
+      "front": {
+        "en": "What is the D06 boundary?",
+        "hinglish": "D06 boundary kya hai?"
+      },
+      "back": {
+        "en": "Outputs are educational and not navigation, operational detection, military, impact-assessment or certification results.",
+        "hinglish": "Outputs educational hain, navigation, operational detection, military, impact-assessment ya certification results nahi."
+      },
+      "sourceRequirement": "Use the D06 source records for acoustic mechanism, instrument vocabulary, units and boundaries; scientific, translation and accessibility review remains queued."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-DOSITS-SOFAR-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Sound travel in the SOFAR channel",
+      "urlOrDoi": "https://dosits.org/science/movement/sofar-channel/sound-travel-in-the-sofar-channel/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SOFAR",
+        "D06-C-ATTENUATION",
+        "D06-C-PROPAGATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Sound-speed minimum, refraction, boundary loss and frequency-dependent absorption.",
+        "hinglish": "Sound-speed minimum, refraction, boundary loss aur frequency-dependent absorption."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-DOSITS-REFRACTION-2026",
+      "authority": "Discovery of Sound in the Sea",
+      "title": "Refraction",
+      "urlOrDoi": "https://dosits.org/science/movement/how-does-sound-move/refraction/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-REFRACTION",
+        "D06-C-PROPAGATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Refraction from temperature, salinity and pressure changes; local ray is simplified.",
+        "hinglish": "Temperature, salinity aur pressure changes se refraction; local ray simplified hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-OCEAN-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How far does sound travel in the ocean?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/sound.html?platform=hootsuite",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D06-C-SPEED",
+        "D06-C-SOFAR",
+        "D06-C-ENVIRONMENT"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "NOAA overview of seawater sound speed, temperature, pressure, thermoclines and the SOFAR/deep sound channel; not a site-specific prediction.",
+        "hinglish": "NOAA seawater sound speed, temperature, pressure, thermocline aur SOFAR/deep sound channel ka overview; site-specific prediction nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D06 authored batch: 3 bilingual sections, original acoustic visual. Scientific, numerical, translation, accessibility and environmental-impact review remain required."
+  },
+  "relatedLessonIds": [
+    "D06-L4-M11-C01-L01"
+  ]
+}

@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 05 model register; D01/D02/D03/D04/D05 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.12.0
+**Status:** Phase 06 model register; D01/D02/D03/D04/D05/D06 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.13.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -156,4 +156,24 @@ These records are implemented as local procedural SVG, bounded calculation and s
 | `LAB-D05-FALSECOLOUR` | False-colour composite | Channel mapping plus cloud fraction label | bands, % | Display mapping does not create measurement or remove atmosphere |
 | `LAB-D05-TIMESERIES` | Marine time-series analysis | Bounded change and slope over synthetic observations | unit, unit/month | No climate attribution or validated retrieval |
 | `LAB-D05-DASHBOARD` | Marine observation dashboard | Product selector, direct/derived stage and quality flag | %, product label | Local teaching dashboard; no live monitoring or product download |
+
+## Phase 06 D06 acoustic visual, dataset and laboratory records
+
+These records are implemented as local procedural SVG, bounded calculation and synthetic-table surfaces. They are educational acoustics demonstrations, not live sonar feeds, calibrated survey products, propagation forecasts, target classifiers, navigation aids, environmental compliance tools or instrument qualification.
+
+| ID | Surface/laboratory | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D06-M01-ACOUSTIC-WAVEFORM` | Acoustic waveform | Sinusoidal pressure-variation schematic with frequency, wavelength and amplitude labels | Hz, m, relative pressure | Simplified one-dimensional wave; not a measured waveform or full field |
+| `VIS-D06-M03-SOUND-SPEED-PROFILE` | Sound-speed profile | Piecewise temperature/salinity/depth teaching profile with refracting ray cue | m/s, °C, PSU, m | Illustrative profile; not a CTD/XBT observation or propagation forecast |
+| `VIS-D06-M05-SONAR-PULSE-ECHO` | Pulse-echo | Transmit → target → receive path with two-way travel-time annotation | m, s, m/s | Flat-range geometry; ignores platform motion, refraction, multipath and bottom slope |
+| `VIS-D06-M06-SONAR-BEAM-FAN` | Sonar beam fan | Simplified beamwidth, swath and target/backscatter arrangement | degrees, m, relative return | Schematic fan; not calibrated beam patterns, footprints or survey coverage |
+| `VIS-D06-M04-ACOUSTIC-PROPAGATION` | Acoustic propagation | Source, layered paths, attenuation and simplified shadow/duct cues | dB, m, Hz, m/s | Teaching geometry; real propagation also depends on boundaries, scattering, noise and model choice |
+| `DATA-D06-SYNTHETIC-ECHOES` | Synthetic echo table | Author-created pulse/echo rows for travel-time and interpretation practice | m, ms, m/s, relative level | Not measured sonar, bathymetry, target evidence or navigation data |
+| `LAB-D06-PULSE-ECHO` | Pulse-echo laboratory | `d=ct/2` | m, m/s, s | Constant sound speed and one target; educational range estimate only |
+| `LAB-D06-BEAM-COVERAGE` | Beam-coverage laboratory | Swath width `W≈2d tan(θ/2)` and overlap proxy | m, degrees, % | Flat-bottom geometry; no survey-standard coverage or uncertainty budget |
+| `LAB-D06-REFRACTION` | Sound-refraction laboratory | Two-layer Snell relation `sinθ₂=(c₂/c₁)sinθ₁` | degrees, m/s | Piecewise ray model; no continuous profile, wave effects or multipath forecast |
+| `LAB-D06-FREQUENCY-ATTENUATION` | Frequency-attenuation laboratory | Bounded teaching loss proportional to coefficient × frequency × distance | dB, kHz, m | Not an absorption law or frequency-specific seawater model |
+| `LAB-D06-SIDESCAN-SHADOW` | Side-scan shadow laboratory | Shadow length `L≈h/tanφ` behind a simple object | m, degrees | Flat seabed and single geometric ray; no calibrated backscatter or object classification |
+| `LAB-D06-SONAR-RESOLUTION` | Sonar-resolution laboratory | Range `cτ/2` and angular proxy `λ/D` | m, μs, Hz, degrees | Rule-of-thumb comparison; pulse shape, bandwidth, array processing and environment omitted |
+| `LAB-D06-DOPPLER` | Doppler laboratory | Simplified monostatic frequency shift `fᵣ=fₜ(c+v)/(c−v)` | Hz, m/s, m/s | Small-speed, line-of-sight teaching model; not a navigation or current sensor |
 
