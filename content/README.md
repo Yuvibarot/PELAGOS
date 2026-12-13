@@ -1,6 +1,6 @@
 # PELAGOS Content Packages
 
-Content is separated from React components and scientific model code. `../content/schema.json` is the presentation-independent contract for lessons, formulas, diagrams, simulations, assessments, flashcards, references and practical projects. Thirty-eight lesson packages currently live in `lessons/`: five reference lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. They are learner-facing but remain `needs-verification` until human review.
+Content is separated from React components and scientific model code. `../content/schema.json` is the presentation-independent contract for lessons, formulas, diagrams, simulations, assessments, flashcards, references, datasets and practical projects. Forty-eight lesson packages currently live in `lessons/`: five reference lessons, eleven D01 oceanography lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. They are learner-facing but remain `needs-verification` until human review.
 
 ## Authoring rules
 
@@ -10,6 +10,7 @@ Content is separated from React components and scientific model code. `../conten
 - D16 mathematics laboratories are declared in the lesson record, rendered by `MathLaboratory`, and must include parameters, a static fallback, assumptions, limitations and a source requirement.
 - D17 physics experiments use the same declared laboratory contract and must identify the simplified model, units, static fallback, assumptions, limitations and source requirement.
 - D18 electronics/control laboratories use the same declared contract for circuit, sensor calibration, sampling, filtering and PID models; they must remain low-risk educational demonstrations with explicit non-operational boundaries.
+- D01 oceanography datasets must expose provenance, source URL, data status, columns, units, limitations and a local asset path when bundled; observed extracts must not be presented as climatologies or forecasts.
 - `scientifically-reviewed` requires an identified human reviewer and approved source records; a checked URL is not the same as scientific review.
 - Subjective assessments are self-assessed or reviewer-assessed. They must not be presented as automatically judged with human-level accuracy.
 - Invalid lesson JSON is excluded from the runtime registry and shown as a content-integrity error; it is never silently treated as an empty lesson.

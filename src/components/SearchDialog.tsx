@@ -11,14 +11,20 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
   useEffect(() => {
     if (!open) return undefined;
     setQuery('');
-    void searchPelagosWithLessons('').then(setResults).catch(() => setResults(searchPelagos('')));
+    setResults(searchPelagos(''));
+    void searchPelagosWithLessons('').then(setResults).catch(() => undefined);
     window.setTimeout(() => inputRef.current?.focus(), 20);
     const handleKeyDown = (event: KeyboardEvent) => { if (event.key === 'Escape') onClose(); };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [open, onClose]);
 
-  useEffect(() => { let active = true; void searchPelagosWithLessons(query).then((next) => { if (active) setResults(next); }).catch(() => undefined); return () => { active = false; }; }, [query]);
+  useEffect(() => {
+    let active = true;
+    setResults(searchPelagos(query));
+    void searchPelagosWithLessons(query).then((next) => { if (active) setResults(next); }).catch(() => undefined);
+    return () => { active = false; };
+  }, [query]);
 
   if (!open) return null;
   return <div className="search-overlay" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>

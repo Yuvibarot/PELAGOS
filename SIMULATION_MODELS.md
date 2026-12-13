@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 05 model register; D18 bounded electronics/control laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.7.0
+**Status:** Phase 05 model register; D01 ocean visuals and observed dataset surface plus D18 bounded electronics/control laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.8.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -77,4 +77,16 @@ These laboratories are implemented inline in validated lesson records and render
 | `LAB-D18-M05-SAMPLING` | Sampling and aliasing | f_N=f_s/2 and illustrative alias frequency | Hz | Single sinusoid, uniform sampling; no jitter, noise or DAQ qualification |
 | `LAB-D18-M06-PID` | Single-step PID control | u≈Kₚe+KᵢeΔt+K_de/Δt | output unit, s | One discrete update; no plant, saturation, delay or stability result |
 | `LAB-D18-M08-FILTERING` | One-step low-pass filter | yₙ=yₙ₋₁+α(xₙ−yₙ₋₁) | signal unit, Hz | First-order causal smoothing; no production filter or data-recovery claim |
+
+## Phase 05 D01 ocean visual and dataset records
+
+These surfaces are implemented as bounded, local SVG or table visualizations. They are explanatory teaching aids, not forecasts, operational circulation products, certified bathymetry, navigation aids or tsunami-warning tools. The observed dataset record is a provenance-labelled extract and not a climatology.
+
+| ID | Surface | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D01-M01-CROSS-SECTION` | Ocean cross-section | Layered ocean process: surface/mixed layer, thermocline and deep-ocean schematic | m, °C, PSU | Explanatory depth bands; not a measured regional profile or forecast |
+| `VIS-D01-M02-PROFILE` | Depth-pressure, temperature and salinity profile | Bounded depth marker with illustrative temperature/salinity curves and hydrostatic context | m, Pa, °C, PSU | Profile is illustrative unless a dataset is explicitly attached; no certified CTD or pressure result |
+| `VIS-D01-M03-WAVE-TIDE` | Waves and tides | `c=λf` plus a separate harmonic tide-forcing illustration | m, s, Hz | Idealized curves; no coastal water-level, breaking-wave or tide prediction |
+| `VIS-D01-M08-CIRCULATION` | Circulation map | Coriolis/Ekman, gyre, upwelling/downwelling and overturning schematic | m/s, N/m² | Schematic mechanism map; not a nowcast, forecast or route-planning product |
+| `VIS-D01-M06-WOD-SAMPLE` | Observed WOD sample | Four local rows transcribed from the official `wodASC` sample output | m, °C | Small extract with provenance; not climatology, quality-control certification or representative basin average |
 

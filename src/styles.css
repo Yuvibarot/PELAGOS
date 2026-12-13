@@ -490,6 +490,13 @@ kbd { padding: 0.13rem 0.35rem; border: 1px solid var(--line-strong); border-rad
 .reference-list p { margin: 0; color: var(--color-muted); font-size: 0.72rem; }
 .reference-list a { width: fit-content; font-size: 0.72rem; }
 .reference-list .localized-block { color: var(--color-muted); font-size: 0.7rem; }
+.dataset-stack { display: grid; gap: 0.8rem; }
+.dataset-card { display: grid; gap: 0.75rem; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--color-surface-soft); }
+.dataset-card h3 { margin: 0; font-family: var(--font-display); font-size: 1.35rem; font-weight: 400; }
+.dataset-card > .localized-block, .dataset-provenance, .dataset-limitations { color: var(--color-muted); font-size: 0.72rem; line-height: 1.6; }
+.dataset-provenance { margin: 0; }.dataset-provenance strong, .dataset-limitations strong { color: var(--color-warm); }
+.dataset-limitations { display: grid; gap: 0.35rem; padding: 0.75rem; border-left: 2px solid var(--color-amber); background: color-mix(in srgb, var(--color-amber) 5%, transparent); }
+.dataset-limitations .localized-list { margin: 0; }
 .lesson-boundary { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 1.5rem; margin-top: 3rem; border-color: color-mix(in srgb, var(--color-amber) 35%, var(--line)); background: color-mix(in srgb, var(--color-amber) 5%, var(--color-surface-soft)); }
 .lesson-boundary h2 { color: var(--color-amber); font-size: 1.8rem; text-transform: capitalize; }
 .lesson-boundary p { color: var(--color-muted); font-size: 0.74rem; }
@@ -504,6 +511,8 @@ kbd { padding: 0.13rem 0.35rem; border: 1px solid var(--line-strong); border-rad
 .animation-player { padding: 1rem; background: var(--color-abyss-deep); }
 .animation-player-heading h3 { margin: 0.35rem 0 0; font-family: var(--font-display); font-size: 1.45rem; font-weight: 400; }
 .animation-graphic { margin: 1rem 0; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: radial-gradient(circle at 20% 30%, color-mix(in srgb, var(--color-cyan) 10%, transparent), transparent 15rem), var(--color-surface); }
+.animation-svg { display: block; width: 100%; min-height: 12rem; overflow: visible; border-bottom: 1px solid var(--line-strong); background: linear-gradient(180deg, color-mix(in srgb, var(--color-cyan) 8%, transparent), transparent 70%); }
+.animation-svg text { font-family: var(--font-mono); letter-spacing: 0.02em; }
 .animation-surface { position: relative; height: 10rem; overflow: hidden; border-bottom: 1px solid var(--line-strong); background: linear-gradient(180deg, color-mix(in srgb, var(--color-cyan) 10%, transparent), transparent 60%); }
 .animation-surface::before, .animation-surface::after { position: absolute; content: ""; }
 .animation-surface::before { inset: 20% 0 auto; height: 1px; background: var(--line-strong); box-shadow: 0 3rem var(--line), 0 6rem var(--line); }

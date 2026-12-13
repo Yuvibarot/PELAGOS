@@ -1,8 +1,8 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 05 verification framework active; 38 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.7.0
-**Date:** 2026-12-12
+**Status:** Phase 05 verification framework active; 48 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.8.0
+**Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
 
@@ -131,6 +131,33 @@ These sources were opened and checked on **2026-12-12** while authoring Electron
 | `REF-NI-SAMPLING-2026` | National Instruments | [Acquiring an Analog Signal: Bandwidth, Nyquist Sampling Theorem, and Aliasing](https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html) | Sampling, aliasing, resolution and anti-alias filtering | Checked; human review queued |
 
 The D18 records use these source IDs with scope-and-limitations text. Human review must verify circuit and control equations, numerical answers, exact source passages, marine connector/corrosion wording, electrical safety boundaries, Hinglish parity and laboratory accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 05 D01 checked source records
+
+These sources were opened and checked on **2026-12-13** while authoring Oceanography & Ocean Science. They support bounded teaching claims and source-family selection; they do not approve the lesson packages, translations, regional case studies, dataset transcription or ocean visual models.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NOAA-OCEAN-HISTORY-2026` | NOAA Ocean Exploration | [History of Ocean Exploration](https://origin.oceanexplorer.noaa.gov/history/exploration/) | Exploration history and interdisciplinary ocean-science themes | Checked; human review queued |
+| `REF-NOAA-CHALLENGER-2026` | NOAA Ocean Exploration | [Breakthrough Years: the Challenger expedition](https://oceanexplorer.noaa.gov/history/timeline-the-breakthrough-years-1866-1922/) | 1872–1876 Challenger context, sounding and instrumentation | Checked; human review queued |
+| `REF-NOAA-ONE-OCEAN-2026` | NOAA Ocean Service | [How many oceans are there?](https://oceanservice.noaa.gov/facts/howmanyoceans.html) | Connected ocean, basin names and Southern Ocean boundary caveat | Checked; human review queued |
+| `REF-NOAA-OCEAN-DEPTH-2026` | NOAA Ocean Service | [How deep is the ocean?](https://oceanservice.noaa.gov/facts/oceandepth.html) | Rounded global depth and Challenger Deep context | Checked; human review queued |
+| `REF-NOAA-THERMOCLINE-2026` | NOAA Ocean Service | [What is a thermocline?](https://oceanservice.noaa.gov/facts/thermocline.html) | Mixed layer, thermocline and depth-dependent temperature | Checked; human review queued |
+| `REF-NOAA-WAVES-CURRENTS-2026` | NOAA Ocean Service | [Currents: Waves and the Coriolis Effect](https://oceanservice.noaa.gov/education/tutorial_currents/lessons/currents_tutorial.pdf) | Waves, Coriolis, Ekman and current concepts | Checked; human review queued |
+| `REF-NOAA-TIDES-2026` | NOAA Ocean Service | [Tides and Water Levels](https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html) | Tides, tidal currents and water-level observations | Checked; human review queued |
+| `REF-NOAA-TSUNAMI-2026` | NOAA | [The science behind tsunamis](https://noaa.gov/explainers/science-behind-tsunamis) | Tsunami generation, long waves and depth dependence | Checked; human review queued |
+| `REF-NOAA-CURRENTS-2026` | NOAA Ocean Service | [What is a current?](https://oceanservice.noaa.gov/facts/current.html) | Wind, tides, density-driven and thermohaline circulation | Checked; human review queued |
+| `REF-NOAA-ACIDIFICATION-2026` | NOAA Ocean Service | [What is Ocean Acidification?](https://oceanservice.noaa.gov/facts/acidification.html) | CO₂ uptake, pH and carbonate chemistry | Checked; human review queued |
+| `REF-WHOI-VENTS-2026` | Woods Hole Oceanographic Institution | [Hydrothermal Vents](https://www.whoi.edu/ocean-encounter/hydrothermal-vents/) | Deep-sea vents and chemosynthetic ecosystems | Checked; human review queued |
+| `REF-NCEI-WOD23-2026` | NOAA NCEI | [World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database) | WOD23 observations, quality-control and access context | Checked; human review queued |
+| `REF-NCEI-WOD-SAMPLE-2026` | NOAA NCEI | [WOD sample output from wodASC](https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt) | Provenance for the bundled four-row observed profile extract | Checked; human review queued |
+| `REF-ARGO-GDAC-2026` | Argo Data Management Team | [Data from GDACs](https://argo.ucsd.edu/data/data-from-gdacs/) | Official Argo NetCDF access, metadata and quality flags | Checked; human review queued |
+| `REF-UNESCO-IOC-GOOS-2026` | UNESCO-IOC | [Essential Ocean Variables and GOOS](https://www.ioc.unesco.org/en/articles/essential-ocean-variables) | Coordinated observing and Essential Ocean Variables | Checked; human review queued |
+| `REF-NOAA-ENSO-2026` | NOAA | [Understanding El Niño & ENSO](https://www.noaa.gov/understanding-el-nino) | Coupled Pacific ENSO and TAO observations | Checked; human review queued |
+| `REF-NOAA-PMEL-INDIAN-OCEAN-2026` | NOAA Physical Sciences Laboratory | [Indian Ocean Climate and the Indian Ocean Dipole](https://www.cpc.ncep.noaa.gov/products/international/ocean_monitoring/indian/IO_monitoring_fcsts/description.html) | Indian Ocean, monsoon and basin-variability context | Checked; human review queued |
+| `REF-NOAA-HYDROGRAPHY-2026` | NOAA National Ocean Service | [Hydrography and nautical charts tutorial](https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts07_hydrography.html) | Hydrographic surveys, tides, currents and navigation context | Checked; human review queued |
+
+The D01 records use these source IDs with scope-and-limitations text. Human review must verify ocean equations, numerical answers, exact source passages, regional case-study wording, WOD sample transcription, source status, Hinglish parity, static visual alternatives and dataset accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

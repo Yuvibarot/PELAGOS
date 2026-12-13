@@ -5,7 +5,7 @@ import { AcademicSidebar } from '../components/AcademicSidebar';
 import { AnimationPlayer } from '../components/AnimationPlayer';
 import { MathLaboratory } from '../components/MathLaboratory';
 import { Breadcrumbs } from '../components/Breadcrumbs';
-import { LocalizedCards, EquationCard, FlashcardGrid, CareerPanel, KnowledgeChecks, MisconceptionsPanel, ObjectivesPanel, PrerequisitePanel, ReferencesPanel, ReviewBoundary, TerminologyPanel, WorkedExampleCard } from '../components/LessonComponents';
+import { LocalizedCards, EquationCard, FlashcardGrid, CareerPanel, DatasetPanel, KnowledgeChecks, MisconceptionsPanel, ObjectivesPanel, PrerequisitePanel, ReferencesPanel, ReviewBoundary, TerminologyPanel, WorkedExampleCard } from '../components/LessonComponents';
 import { LocalizedPair, LocalizedTextBlock, RichText } from '../components/ContentText';
 import { getLocalizedText } from '../content/localization';
 import { StatusPill } from '../components/StatusPill';
@@ -73,6 +73,7 @@ function LessonDocument({ lesson }: { lesson: LessonRecord }) {
           <TerminologyPanel items={lesson.terminology} />
           <section className="lesson-section" id="visuals"><span className="eyebrow">Mechanism visualized</span><h2>Scientific visual</h2>{lesson.media.map((media) => <article className="media-card" key={media.id}>{media.animationId ? <AnimationPlayer animation={lesson.animations.find((animation) => animation.id === media.animationId) ?? lesson.animations[0]} /> : null}<div className="media-caption"><strong><LocalizedPair text={media.caption} /></strong><LocalizedTextBlock text={media.purpose} /><small><LocalizedPair text={media.staticFallback} /> · {media.sourceCredit}</small></div></article>)}</section>
           {lesson.laboratories?.length ? <section className="lesson-section" id="laboratories"><span className="eyebrow">Practice laboratory</span><h2>Change the inputs, inspect the reasoning</h2>{lesson.laboratories.map((laboratory) => <MathLaboratory key={laboratory.id} lab={laboratory} />)}</section> : null}
+          {lesson.datasets?.length ? <DatasetPanel datasets={lesson.datasets} /> : null}
           <LocalizedCards eyebrow="Field connection" title="Real-world applications" items={lesson.applications} className="applications-section" />
           <LocalizedCards eyebrow="Instrument panel" title="Equipment examples" items={lesson.equipment} className="equipment-section" />
           <MisconceptionsPanel items={lesson.misconceptions} />
@@ -84,7 +85,7 @@ function LessonDocument({ lesson }: { lesson: LessonRecord }) {
           <ReviewBoundary status={statusLabel} notes={lesson.review.notes} assumptions={lesson.assumptions} limitations={lesson.limitations} />
           <LessonNavigation previous={previous} next={next} />
         </main>
-        <aside className="lesson-rail" aria-label="Lesson navigation"><div className="lesson-rail-sticky"><div className="lesson-progress-card"><span className="eyebrow">Reading progress</span><strong>{progress}%</strong><div className="mini-progress"><span style={{ width: `${progress}%` }} /></div><small>Local progress only; no account required.</small></div><nav className="lesson-toc"><span className="eyebrow">On this page</span><a href="#objectives">Objectives</a><a href="#explanation">Explanation</a><a href="#equations">Equations</a><a href="#examples">Worked examples</a><a href="#visuals">Scientific visual</a><a href="#checks">Knowledge checks</a><a href="#references">References</a></nav>{relatedLessons.length > 0 ? <div className="related-topics"><span className="eyebrow">Related topics</span>{relatedLessons.map((related) => <Link key={related.id} to={`/lessons/${related.id}`}>{getLocalizedText(related.title, preferences.language)} <span aria-hidden="true">↗</span></Link>)}</div> : null}</div></aside>
+        <aside className="lesson-rail" aria-label="Lesson navigation"><div className="lesson-rail-sticky"><div className="lesson-progress-card"><span className="eyebrow">Reading progress</span><strong>{progress}%</strong><div className="mini-progress"><span style={{ width: `${progress}%` }} /></div><small>Local progress only; no account required.</small></div><nav className="lesson-toc"><span className="eyebrow">On this page</span><a href="#objectives">Objectives</a><a href="#explanation">Explanation</a><a href="#equations">Equations</a><a href="#examples">Worked examples</a><a href="#visuals">Scientific visual</a>{lesson.datasets?.length ? <a href="#datasets">Dataset</a> : null}<a href="#checks">Knowledge checks</a><a href="#references">References</a></nav>{relatedLessons.length > 0 ? <div className="related-topics"><span className="eyebrow">Related topics</span>{relatedLessons.map((related) => <Link key={related.id} to={`/lessons/${related.id}`}>{getLocalizedText(related.title, preferences.language)} <span aria-hidden="true">↗</span></Link>)}</div> : null}</div></aside>
       </div>
     </div>
   </div>;

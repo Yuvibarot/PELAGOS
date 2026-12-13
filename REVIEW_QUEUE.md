@@ -1,7 +1,7 @@
 # PELAGOS — Review Queue
 
 **Status:** Open; no claims scientifically reviewed in Phase 01 foundation
-**Last updated:** 2026-12-12
+**Last updated:** 2026-12-13
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
 
@@ -42,4 +42,8 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-033 | D18 safety/environment | Marine connectors, corrosion, electrical isolation, low-voltage projects and pressure-system boundaries need safety review | Confirm that no lesson gives hazardous electrical, pressure, propulsion or deployment instructions; verify environmental-protection wording | Open |
 | RQ-034 | D18 laboratories | Five electronics/control laboratories need scientific-boundary and accessibility review | Verify circuit, calibration, sampling, filtering and PID outputs, parameter bounds, static fallbacks, keyboard labels and reduced-motion behavior | Open |
 | RQ-035 | D18 bilingual | Roman-script Hinglish has not received a human naturalness/parity review | Compare objectives, values, units, terminology, worked steps, limitations and assessment explanations in English and Hinglish | Open |
+| RQ-036 | D01 oceanography | Ocean history, basin, depth-zone, seawater-property, circulation, climate and deep-sea claims need ocean-science review | Check equations, units, scope, regional case studies, simplified-model boundaries and exact NOAA/UNESCO/WHOI source passages | Open |
+| RQ-037 | D01 observations | The bundled WOD sample extract and Argo/WOD dataset guidance need data-provenance review | Reconcile the four local rows with the official sample output, preserve sign/precision, verify metadata wording and ensure observed extract is not presented as climatology | Open |
+| RQ-038 | D01 visuals | Cross-section, depth-profile, wave/tide and circulation SVG models need scientific and accessibility review | Verify labels, mechanism sequence, static fallback, reduced motion, keyboard controls, captions and non-operational wording | Open |
+| RQ-039 | D01 bilingual | Roman-script Hinglish has not received a human naturalness/parity review | Compare objectives, numerical values, units, terminology, regional names, case studies, limitations and assessment explanations | Open |
 

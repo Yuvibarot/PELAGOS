@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { AssessmentItem, EquationRecord, FlashcardRecord, LocalizedText, ReferenceRecord, WorkedExample } from '../content/types';
+import type { AssessmentItem, DatasetRecord, EquationRecord, FlashcardRecord, LocalizedText, ReferenceRecord, WorkedExample } from '../content/types';
 import { saveFlashcardReview, saveQuizResult } from '../data/learnerDb';
 import { EquationRenderer } from './EquationRenderer';
 import { LocalizedList, LocalizedPair, LocalizedTextBlock } from './ContentText';
@@ -54,6 +54,10 @@ export function FlashcardGrid({ cards, lessonId }: { cards: FlashcardRecord[]; l
 
 export function ReferencesPanel({ references }: { references: ReferenceRecord[] }) {
   return <section className="lesson-section references-panel" id="references"><span className="eyebrow">Evidence trail</span><h2>References</h2><div className="reference-list">{references.map((reference) => <article key={reference.id}><div className="reference-heading"><span className="status-pill status-cyan">{reference.reviewStatus}</span><span className="eyebrow">{reference.id}</span></div><h3>{reference.title}</h3><p>{reference.authority}</p><a href={reference.urlOrDoi} target="_blank" rel="noreferrer">Open source <span aria-hidden="true">↗</span></a><LocalizedTextBlock text={reference.scopeAndLimitations} /></article>)}</div></section>;
+}
+
+export function DatasetPanel({ datasets }: { datasets: DatasetRecord[] }) {
+  return <section className="lesson-section dataset-panel" id="datasets"><span className="eyebrow">Observation dataset</span><h2>Read the measurement, keep the provenance</h2><div className="dataset-stack">{datasets.map((dataset) => <article className="dataset-card" key={dataset.id}><div className="reference-heading"><span className={`status-pill ${dataset.dataStatus === 'observed' ? 'status-teal' : 'status-amber'}`}>{dataset.dataStatus}</span><span className="eyebrow">{dataset.id}</span></div><h3><LocalizedPair text={dataset.title} /></h3><LocalizedTextBlock text={dataset.description} /><p className="dataset-provenance"><strong>Provenance:</strong> <LocalizedPair text={dataset.provenance} /></p><div className="technical-table-wrap"><table className="technical-table"><caption>{dataset.sourceCredit}</caption><thead><tr>{dataset.columns.map((column) => <th scope="col" key={column.id}><LocalizedPair text={column.label} />{column.unit ? ` / ${column.unit}` : ''}</th>)}</tr></thead><tbody>{dataset.rows.map((row) => <tr key={row.id}>{row.values.map((value, index) => index === 0 ? <th scope="row" key={`${row.id}-${index}`}>{value}</th> : <td key={`${row.id}-${index}`}>{value}</td>)}</tr>)}</tbody></table></div><div className="dataset-limitations"><strong>Use with care</strong><LocalizedList items={dataset.limitations} /></div><a href={dataset.sourceUrl} target="_blank" rel="noreferrer">Open source dataset or sample <span aria-hidden="true">↗</span></a></article>)}</div></section>;
 }
 
 export function ReviewBoundary({ status, notes, assumptions, limitations }: { status: string; notes: string; assumptions: LocalizedText[]; limitations: LocalizedText[] }) {

@@ -1,0 +1,634 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L4-M10-C01-L01",
+  "title": {
+    "en": "Current Research Questions: polar change, carbon, deep sea and observability",
+    "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L4",
+  "moduleId": "D01-L4-M10",
+  "chapterId": "D01-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 64,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "D01-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Current Research Questions: polar change, carbon, deep sea and observability with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Current Research Questions: polar change, carbon, deep sea and observability example and preserve units, assumptions and significant figures.",
+      "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Current Research Questions: polar change, carbon, deep sea and observability to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Research questions begin where a useful explanation meets a remaining uncertainty. Ocean science currently spans changing polar oceans, carbon uptake and acidification, deep-sea ecosystems, observing-system gaps, extreme events and the challenge of linking local measurements to global budgets.",
+      "sections": [
+        {
+          "id": "research-frontiers",
+          "heading": "From topic to testable question",
+          "paragraphs": [
+            "“Climate change affects the ocean” is a topic. A researchable question specifies a variable, region, time period, mechanism, comparison and uncertainty: for example, how a defined heat or freshwater anomaly changes a regional water-mass property under a stated observation design.",
+            "A strong question can be answered with evidence that might disagree with the hypothesis. It also states what would count as a limitation: missing polar winter observations, unresolved small-scale turbulence, sensor drift, biological adaptation or confounding circulation."
+          ],
+          "bullets": [
+            "Research question slogan se narrower hota hai.",
+            "Negative result bhi model ya sampling plan improve kar sakta hai."
+          ]
+        },
+        {
+          "id": "polar-deep",
+          "heading": "Polar oceans and deep-sea frontiers",
+          "paragraphs": [
+            "The Arctic couples sea ice, freshwater, atmosphere and basin exchange; the Southern Ocean links the Atlantic, Pacific and Indian basins through the Antarctic Circumpolar Current and exchanges heat and carbon with the atmosphere. Seasonal darkness, ice cover and harsh conditions create observing gaps.",
+            "Deep-sea work asks how carbon, particles, oxygen, pressure, geology and life interact below the surface. Vent systems, abyssal plains, trenches and seamounts require different platforms and sampling strategies; a single ROV dive cannot represent an entire deep-ocean ecosystem."
+          ],
+          "bullets": [
+            "Case study boundaries mein season, depth, platform aur regional geography include honi chahiye.",
+            "Deep-sea claims ko biological aur physical observations dono ki provenance chahiye."
+          ]
+        },
+        {
+          "id": "observability",
+          "heading": "Carbon budgets and observing-system design",
+          "paragraphs": [
+            "A simple stock-balance model compares inputs and outputs over a stated interval. It is useful for identifying what must be measured, but it cannot identify every process from a single net change. Fluxes may be direct, estimated or inferred from multiple observations.",
+            "GOOS and Essential Ocean Variables show the value of coordinated observing. Research design asks which variables must be co-located, which platforms provide continuity, how quality flags are handled and which regions remain unobserved."
+          ],
+          "bullets": [
+            "Budget ke reservoir, interval, sign convention aur units state karo.",
+            "Network ki coverage aur bias scientific result ka part hain."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Research questions wahan start hote hain jahan useful explanation ek remaining uncertainty se milti hai. Ocean science changing polar oceans, carbon uptake aur acidification, deep-sea ecosystems, observing-system gaps, extreme events aur local measurements ko global budgets se link karne ki challenge cover karti hai.",
+      "sections": [
+        {
+          "id": "research-frontiers",
+          "heading": "Topic se testable question tak",
+          "paragraphs": [
+            "A research question is narrower than a slogan.",
+            "A negative result can still improve the model or sampling plan."
+          ]
+        },
+        {
+          "id": "polar-deep",
+          "heading": "Polar oceans aur deep-sea frontiers",
+          "paragraphs": [
+            "Case study boundaries should include season, depth, platform and regional geography.",
+            "Deep-sea claims need provenance for both biological and physical observations."
+          ]
+        },
+        {
+          "id": "observability",
+          "heading": "Carbon budgets aur observing-system design",
+          "paragraphs": [
+            "State the reservoir, interval, sign convention and units of a budget.",
+            "A network’s coverage and bias are part of the scientific result."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Observability",
+      "definition": {
+        "en": "How well a system’s state or process can be inferred from available measurements.",
+        "hinglish": "Available measurements se system state ya process ko kitna infer kiya ja sakta hai."
+      }
+    },
+    {
+      "term": "Stock–flux balance",
+      "definition": {
+        "en": "A change in a reservoir represented as inputs minus outputs over a specified interval.",
+        "hinglish": "Specified interval mein reservoir change ko inputs minus outputs se represent karna."
+      }
+    },
+    {
+      "term": "Research gap",
+      "definition": {
+        "en": "A documented uncertainty, missing observation, unresolved mechanism or disagreement that motivates a study.",
+        "hinglish": "Documented uncertainty, missing observation, unresolved mechanism ya disagreement jo study motivate kare."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M10-BALANCE",
+      "latex": "\\Delta C = I - O",
+      "caption": {
+        "en": "Simplified stock balance: change in a reservoir equals input minus output over the chosen interval.",
+        "hinglish": "Simplified stock balance: chosen interval mein reservoir change input minus output ke equal hota hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "\\Delta C",
+          "name": {
+            "en": "reservoir change",
+            "hinglish": "reservoir change"
+          },
+          "unit": "units",
+          "meaning": {
+            "en": "change in stored carbon or another quantity",
+            "hinglish": "stored carbon ya another quantity ka change"
+          }
+        },
+        {
+          "symbol": "I",
+          "name": {
+            "en": "input",
+            "hinglish": "input"
+          },
+          "unit": "units/year",
+          "meaning": {
+            "en": "total input over the interval",
+            "hinglish": "interval ka total input"
+          }
+        },
+        {
+          "symbol": "O",
+          "name": {
+            "en": "output",
+            "hinglish": "output"
+          },
+          "unit": "units/year",
+          "meaning": {
+            "en": "total output over the interval",
+            "hinglish": "interval ka total output"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M10-BALANCE",
+      "title": {
+        "en": "Interpret a one-year carbon stock balance",
+        "hinglish": "One-year carbon stock balance interpret karo"
+      },
+      "knownValues": [
+        {
+          "en": "Input I = 12 arbitrary units/year",
+          "hinglish": "Input I = 12 arbitrary units/year"
+        },
+        {
+          "en": "Output O = 9 arbitrary units/year",
+          "hinglish": "Output O = 9 arbitrary units/year"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use ΔC = I − O.",
+          "hinglish": "ΔC = I − O use karo."
+        },
+        {
+          "en": "ΔC = 12 − 9 = +3 arbitrary units/year.",
+          "hinglish": "ΔC = 12 − 9 = +3 arbitrary units/year."
+        },
+        {
+          "en": "State that the sign indicates net increase under the defined system boundary.",
+          "hinglish": "State karo ki defined system boundary ke under sign net increase indicate karta hai."
+        }
+      ],
+      "result": {
+        "en": "The simplified net change is +3 arbitrary units per year.",
+        "hinglish": "Simplified net change +3 arbitrary units per year hai."
+      },
+      "interpretation": {
+        "en": "The result depends completely on what reservoir, input and output definitions were included.",
+        "hinglish": "Result poori tarah is baat par depend karta hai ki reservoir, input aur output definitions kya thi."
+      },
+      "significantFigures": {
+        "en": "The units are deliberately arbitrary because this is a structure exercise, not a measured carbon claim.",
+        "hinglish": "Units deliberately arbitrary hain kyunki yeh structure exercise hai, measured carbon claim nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Current Research Questions: polar change, carbon, deep sea and observability: original oceanographic visual",
+        "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Current Research Questions: polar change, carbon, deep sea and observability with labelled ocean variables and process stages.",
+        "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L4-M10-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L4-M10-AN01",
+      "type": "ocean-process",
+      "title": {
+        "en": "Current Research Questions: polar change, carbon, deep sea and observability visual model",
+        "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Expedition proposals use research questions to justify stations, sensors, samples, access windows and data-release plans.",
+      "hinglish": "Expedition proposals research questions se stations, sensors, samples, access windows aur data-release plans justify karte hain."
+    },
+    {
+      "en": "Ocean monitoring programmes connect polar, basin and deep-sea observations to climate and ecosystem decisions without pretending coverage is complete.",
+      "hinglish": "Ocean monitoring programmes polar, basin aur deep-sea observations ko climate aur ecosystem decisions se connect karte hain, coverage complete pretend kiye bina."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Ice-capable research vessel, autonomous surface vehicle, ROV, deep mooring, sediment trap, biogeochemical float and satellite product.",
+      "hinglish": "Ice-capable research vessel, autonomous surface vehicle, ROV, deep mooring, sediment trap, biogeochemical float aur satellite product."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L4-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Current Research Questions: polar change, carbon, deep sea and observability relationship to compute the requested quantity.",
+        "hinglish": "Worked Current Research Questions: polar change, carbon, deep sea aur observability relationship use karke requested quantity compute karo."
+      },
+      "answer": 3,
+      "unit": "arbitrary units/year",
+      "tolerance": 0.03,
+      "explanation": {
+        "en": "The worked example gives 3 arbitrary units/year; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 3 arbitrary units/year deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L4-M10-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Current Research Questions: polar change, carbon, deep sea and observability in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Current Research Questions: polar change, carbon, deep sea aur observability use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Current Research Questions: polar change, carbon, deep sea and observability is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Current Research Questions: polar change, carbon, deep sea aur observability scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L4-M10-F01",
+      "front": {
+        "en": "What boundary must be stated for Current Research Questions: polar change, carbon, deep sea and observability?",
+        "hinglish": "Current Research Questions: polar change, carbon, deep sea aur observability ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L4-M10-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L4-M10-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-UNESCO-IOC-GOOS-2026",
+      "authority": "UNESCO Intergovernmental Oceanographic Commission",
+      "title": "Essential Ocean Variables and GOOS",
+      "urlOrDoi": "https://www.ioc.unesco.org/en/articles/essential-ocean-variables",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-EOV",
+        "D01-C-OBSERVING"
+      ],
+      "scopeAndLimitations": {
+        "en": "UNESCO-IOC describes coordinated ocean observing and Essential Ocean Variables; the framework does not guarantee that every local mission measures every variable.",
+        "hinglish": "UNESCO-IOC coordinated observing aur Essential Ocean Variables describe karta hai; framework guarantee nahi karta ki har local mission har variable measure karega."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-ACIDIFICATION-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is Ocean Acidification?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/acidification.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-ACIDIFICATION",
+        "D01-C-CARBON"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CO2 uptake, pH and carbonate chemistry qualitatively; local carbonate saturation and biological response require measurements and specialist review.",
+        "hinglish": "NOAA CO2 uptake, pH aur carbonate chemistry ko qualitatively describe karta hai; local saturation aur biological response ko measurements aur specialist review chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-VENTS-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Hydrothermal Vents",
+      "urlOrDoi": "https://www.whoi.edu/ocean-encounter/hydrothermal-vents/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-DEEP-SEA",
+        "D01-C-CHEMOSYNTHESIS"
+      ],
+      "scopeAndLimitations": {
+        "en": "WHOI provides an educational introduction to mineral-rich vent fluids and associated life; it is not a complete deep-sea ecology or geochemistry survey.",
+        "hinglish": "WHOI mineral-rich vent fluids aur associated life ka educational introduction deta hai; yeh complete deep-sea ecology ya geochemistry survey nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-ONE-OCEAN-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How many oceans are there?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/howmanyoceans.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-BASINS",
+        "D01-C-SOUTHERN-OCEAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains the one connected ocean and the naming/boundary convention for five named regions; boundaries are partly conventional and may differ by authority.",
+        "hinglish": "NOAA connected global ocean aur five named regions ki naming/boundary convention explain karta hai; boundaries authority ke hisaab se differ kar sakti hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L3-M09-C01-L01",
+    "D01-L4-M11-C01-L01"
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L2-M06-C01-L01",
+  "title": {
+    "en": "Observations, Sampling and Data: from cast to evidence",
+    "hinglish": "Observations, Sampling and Data: cast se evidence tak"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L2",
+  "moduleId": "D01-L2-M06",
+  "chapterId": "D01-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 52,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "D01-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Observations, Sampling and Data: from cast to evidence with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Observations, Sampling and Data: cast se evidence tak ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Observations, Sampling and Data: from cast to evidence example and preserve units, assumptions and significant figures.",
+      "hinglish": "Observations, Sampling and Data: cast se evidence tak ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Observations, Sampling and Data: from cast to evidence to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Observations, Sampling and Data: cast se evidence tak ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Ocean data become evidence through a chain: question, platform, sensor, sampling plan, calibration, metadata, quality control, processing and interpretation. This lesson uses a small observed WOD extract to practice reading provenance before drawing a conclusion.",
+      "sections": [
+        {
+          "id": "sampling",
+          "heading": "Choose a sample that can answer the question",
+          "paragraphs": [
+            "A profile answers a vertical question better than a surface-only measurement. A mooring answers a time-series question at one location. A drifting float follows a moving water parcel approximately, while a ship survey provides spatial coverage along a route. No platform is “the most accurate” without a target question and uncertainty budget.",
+            "Sampling design includes spatial spacing, temporal cadence, depth levels, replication and missing-data handling. A dense-looking plot can still be biased if it misses a front, storm, season or water mass."
+          ],
+          "bullets": [
+            "Coverage aur representativeness different ideas hain.",
+            "Units aur timestamp ke bina measurement reproducible observation nahi hai."
+          ]
+        },
+        {
+          "id": "quality",
+          "heading": "Quality flags and data provenance",
+          "paragraphs": [
+            "NOAA WOD and Argo documentation show why data users must read variable names, file conventions and quality-control flags. A number may be observed, interpolated, climatological, delayed-mode corrected, preliminary or missing. Those states belong beside the value.",
+            "The WOD sample output is intentionally tiny. It includes location, date, depth and temperature, but not a complete set of flags or cruise metadata. The correct conclusion is narrow: we can inspect a temperature profile extract, not infer a basin climatology or an instrument certificate."
+          ],
+          "bullets": [
+            "Missing-value codes data states hain, extreme physical observations nahi.",
+            "Interpolation useful product create karta hai, direct sample ke same nahi hota."
+          ]
+        },
+        {
+          "id": "reading",
+          "heading": "Read the bundled WOD profile",
+          "paragraphs": [
+            "The four rows are from the official WOD sample output at longitude −172.2700°, latitude 61.93000° on 1934-08-07. Temperature is 8.96 °C at 0 m, 8.95 °C at 10 m, 0.90 °C at 25 m and −1.23 °C at 50 m in the sample output. Retaining the sign and precision matters; the pattern is unusual enough that it should invite verification, not a dramatic story.",
+            "The local CSV is a small offline teaching asset, not a new dataset. The source URL, source credit, extraction note and limitations remain visible in the lesson. Learners can next compare the structure with a WODselect or Argo GDAC subset and document all transformations."
+          ],
+          "bullets": [
+            "Observed rows automatically climatology nahi hote.",
+            "Sample extract ko source aur limitations preserve karni chahiye."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ocean data evidence ek chain se banta hai: question, platform, sensor, sampling plan, calibration, metadata, quality control, processing aur interpretation. Yeh lesson small observed WOD extract use karke conclusion se pehle provenance read karna practice karata hai.",
+      "sections": [
+        {
+          "id": "sampling",
+          "heading": "Question answer karne layak sample choose karo",
+          "paragraphs": [
+            "Coverage and representativeness are different ideas.",
+            "A measurement without units and timestamp is not a reproducible observation."
+          ]
+        },
+        {
+          "id": "quality",
+          "heading": "Quality flags aur data provenance",
+          "paragraphs": [
+            "Missing-value codes are data states, not extreme physical observations.",
+            "Interpolation creates a useful product but is not the same as a direct sample."
+          ]
+        },
+        {
+          "id": "reading",
+          "heading": "Bundled WOD profile read karo",
+          "paragraphs": [
+            "Observed rows are not automatically a climatology.",
+            "A sample extract must preserve its source and its limitations."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Quality control flag",
+      "definition": {
+        "en": "A coded indication of how a measurement passed, failed or remains uncertain under a documented QC process.",
+        "hinglish": "Documented QC process mein measurement kaise pass, fail ya uncertain raha uska coded indication."
+      }
+    },
+    {
+      "term": "Metadata",
+      "definition": {
+        "en": "Information describing a dataset’s platform, time, location, variables, methods, units and processing.",
+        "hinglish": "Dataset ke platform, time, location, variables, methods, units aur processing ko describe karne wali information."
+      }
+    },
+    {
+      "term": "Representativeness",
+      "definition": {
+        "en": "How well a sample supports inference about the target population, place, time or process.",
+        "hinglish": "Sample target population, place, time ya process ke baare mein inference ko kitna support karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M06-MEAN",
+      "latex": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i",
+      "caption": {
+        "en": "The arithmetic mean summarizes repeated values only when the sampling context makes that summary meaningful.",
+        "hinglish": "Arithmetic mean repeated values summarize karta hai, lekin tabhi jab sampling context summary ko meaningful banaye."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "\\bar{x}",
+          "name": {
+            "en": "sample mean",
+            "hinglish": "sample mean"
+          },
+          "unit": "same as x",
+          "meaning": {
+            "en": "average of n values",
+            "hinglish": "n values ka average"
+          }
+        },
+        {
+          "symbol": "x_i",
+          "name": {
+            "en": "observed value",
+            "hinglish": "observed value"
+          },
+          "unit": "same as x",
+          "meaning": {
+            "en": "one retained observation",
+            "hinglish": "ek retained observation"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "number of values",
+            "hinglish": "values ki sankhya"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "count of included values",
+            "hinglish": "included values ka count"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M06-MEAN",
+      "title": {
+        "en": "Average the two shallow WOD temperatures",
+        "hinglish": "Do shallow WOD temperatures ka average nikaalo"
+      },
+      "knownValues": [
+        {
+          "en": "x₁ = 8.96 °C at 0 m",
+          "hinglish": "x₁ = 8.96 °C at 0 m"
+        },
+        {
+          "en": "x₂ = 8.95 °C at 10 m",
+          "hinglish": "x₂ = 8.95 °C at 10 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Add the two retained observations: 8.96 + 8.95 = 17.91 °C.",
+          "hinglish": "Do retained observations add karo: 8.96 + 8.95 = 17.91 °C."
+        },
+        {
+          "en": "Divide by n = 2: x̄ = 17.91 / 2 = 8.955 °C.",
+          "hinglish": "n = 2 se divide karo: x̄ = 17.91 / 2 = 8.955 °C."
+        },
+        {
+          "en": "Report 8.955 °C only if the source precision and intended summary justify it.",
+          "hinglish": "8.955 °C tabhi report karo jab source precision aur intended summary justify kare."
+        }
+      ],
+      "result": {
+        "en": "The two-row mean is 8.955 °C.",
+        "hinglish": "Do-row mean 8.955 °C hai."
+      },
+      "interpretation": {
+        "en": "This is a mean of two rows at one location and date, not a mixed-layer climatology.",
+        "hinglish": "Yeh ek location aur date ki do rows ka mean hai, mixed-layer climatology nahi."
+      },
+      "significantFigures": {
+        "en": "Keep three decimal places in the calculation, then round during reporting with the review convention.",
+        "hinglish": "Calculation mein three decimal places rakho, reporting mein review convention se round karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Observations, Sampling and Data: from cast to evidence: original oceanographic visual",
+        "hinglish": "Observations, Sampling and Data: cast se evidence tak: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Observations, Sampling and Data: from cast to evidence with labelled ocean variables and process stages.",
+        "hinglish": "Observations, Sampling and Data: cast se evidence tak ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L2-M06-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L2-M06-AN01",
+      "type": "ocean-process",
+      "title": {
+        "en": "Observations, Sampling and Data: from cast to evidence visual model",
+        "hinglish": "Observations, Sampling and Data: cast se evidence tak visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D01-WOD-SAMPLE-1934",
+      "title": {
+        "en": "Observed profile extract: WOD sample output",
+        "hinglish": "Observed profile extract: WOD sample output"
+      },
+      "description": {
+        "en": "This small offline table reproduces the four depth/temperature rows shown in NOAA NCEI’s official `sampASC.txt` teaching output. It lets a learner inspect a real profile format before downloading a larger WOD or Argo subset.",
+        "hinglish": "Yeh small offline table NOAA NCEI ke official `sampASC.txt` teaching output ki four depth/temperature rows reproduce karti hai. Learner larger WOD ya Argo subset download karne se pehle real profile format inspect kar sakta hai."
+      },
+      "provenance": {
+        "en": "The header location and date are −172.2700° longitude, 61.93000° latitude, 1934-08-07; the four depth and temperature pairs are transcribed from the official sample output.",
+        "hinglish": "Header location aur date −172.2700° longitude, 61.93000° latitude, 1934-08-07 hain; four depth-temperature pairs official sample output se transcribe kiye gaye hain."
+      },
+      "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt",
+      "sourceCredit": "NOAA NCEI WOD sample output; local extract at content/data/D01-WOD-program-sample.csv",
+      "assetPath": "content/data/D01-WOD-program-sample.csv",
+      "dataStatus": "observed",
+      "columns": [
+        {
+          "id": "location",
+          "label": {
+            "en": "Location",
+            "hinglish": "Location"
+          },
+          "unit": "lon, lat"
+        },
+        {
+          "id": "date",
+          "label": {
+            "en": "Profile date",
+            "hinglish": "Profile date"
+          },
+          "unit": "UTC"
+        },
+        {
+          "id": "depth",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "temperature",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "°C"
+        }
+      ],
+      "rows": [
+        {
+          "id": "wod-0",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "0.0000",
+            "8.9600"
+          ]
+        },
+        {
+          "id": "wod-10",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "10.0000",
+            "8.9500"
+          ]
+        },
+        {
+          "id": "wod-25",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "25.0000",
+            "0.9000"
+          ]
+        },
+        {
+          "id": "wod-50",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "50.0000",
+            "−1.2300"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The sample has no salinity, oxygen, quality flag or full cruise metadata in this table; do not use it as a climatology or a navigation forecast.",
+          "hinglish": "Is sample table mein salinity, oxygen, quality flag ya full cruise metadata nahi hai; ise climatology ya navigation forecast ke roop mein use mat karo."
+        },
+        {
+          "en": "The negative temperature is retained from the source output; verify sign, precision and variable definitions before analysis.",
+          "hinglish": "Negative temperature source output se retain kiya gaya hai; analysis se pehle sign, precision aur variable definitions verify karo."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A hydrographic survey records station, datum, sound-speed inputs, tide state and QC so a chart product can be audited.",
+      "hinglish": "Hydrographic survey station, datum, sound-speed inputs, tide state aur QC record karta hai taaki chart product audit ho sake."
+    },
+    {
+      "en": "Argo, WOD, moorings and ship CTDs provide complementary views rather than interchangeable “truth.”",
+      "hinglish": "Argo, WOD, moorings aur ship CTDs complementary views dete hain, interchangeable “truth” nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Argo float, CTD rosette, mooring, tide gauge, ADCP, satellite product and NCEI/Argo data service.",
+      "hinglish": "Argo float, CTD rosette, mooring, tide gauge, ADCP, satellite product aur NCEI/Argo data service."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L2-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Observations, Sampling and Data: from cast to evidence relationship to compute the requested quantity.",
+        "hinglish": "Worked Observations, Sampling and Data: cast se evidence tak relationship use karke requested quantity compute karo."
+      },
+      "answer": 8.955,
+      "unit": "°C",
+      "tolerance": 0.08955,
+      "explanation": {
+        "en": "The worked example gives 8.955 °C; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 8.955 °C deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M06-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Observations, Sampling and Data: from cast to evidence in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Observations, Sampling and Data: cast se evidence tak use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Observations, Sampling and Data: from cast to evidence is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Observations, Sampling and Data: cast se evidence tak scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L2-M06-F01",
+      "front": {
+        "en": "What boundary must be stated for Observations, Sampling and Data: from cast to evidence?",
+        "hinglish": "Observations, Sampling and Data: cast se evidence tak ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M06-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M06-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NCEI-WOD23-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "World Ocean Database",
+      "urlOrDoi": "https://www.ncei.noaa.gov/products/world-ocean-database",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-WOD",
+        "D01-C-OCEAN-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "WOD23 is a quality-controlled public archive with historical and contemporary profiles; quality flags, methods, missing values and interpolation choices must remain visible.",
+        "hinglish": "WOD23 quality-controlled public archive hai jisme historical aur contemporary profiles hain; quality flags, methods, missing values aur interpolation choices visible rehni chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NCEI-WOD-SAMPLE-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "WOD sample output from wodASC",
+      "urlOrDoi": "https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-SAMPLE-DATA",
+        "D01-C-PROFILE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The bundled four-row teaching extract transcribes the profile values shown in the official WOD sample output: longitude, latitude, date, depth and temperature. It is an extract, not a complete cruise file.",
+        "hinglish": "Bundled four-row teaching extract official WOD sample output ke profile values transcribe karta hai: longitude, latitude, date, depth aur temperature. Yeh extract hai, complete cruise file nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ARGO-GDAC-2026",
+      "authority": "Argo Data Management Team",
+      "title": "Data from GDACs",
+      "urlOrDoi": "https://argo.ucsd.edu/data/data-from-gdacs/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-ARGO",
+        "D01-C-QC"
+      ],
+      "scopeAndLimitations": {
+        "en": "Argo GDACs provide official NetCDF profile, trajectory, metadata and technical files; learners must inspect variable names and quality-control flags.",
+        "hinglish": "Argo GDACs official NetCDF profile, trajectory, metadata aur technical files dete hain; learners ko variable names aur quality-control flags inspect karne chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-UNESCO-IOC-GOOS-2026",
+      "authority": "UNESCO Intergovernmental Oceanographic Commission",
+      "title": "Essential Ocean Variables and GOOS",
+      "urlOrDoi": "https://www.ioc.unesco.org/en/articles/essential-ocean-variables",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-EOV",
+        "D01-C-OBSERVING"
+      ],
+      "scopeAndLimitations": {
+        "en": "UNESCO-IOC describes coordinated ocean observing and Essential Ocean Variables; the framework does not guarantee that every local mission measures every variable.",
+        "hinglish": "UNESCO-IOC coordinated observing aur Essential Ocean Variables describe karta hai; framework guarantee nahi karta ki har local mission har variable measure karega."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M04-C01-L01",
+    "D01-L3-M09-C01-L01"
+  ]
+}

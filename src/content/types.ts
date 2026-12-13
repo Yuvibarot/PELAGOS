@@ -78,7 +78,7 @@ export interface AnimationFrame {
 
 export interface AnimationRecord {
   id: string;
-  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'physics-process';
+  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'physics-process' | 'ocean-cross-section' | 'depth-profile' | 'wave-tide' | 'circulation-map' | 'ocean-process';
   title: LocalizedText;
   mechanism: LocalizedText;
   controls: Array<'play' | 'pause' | 'restart' | 'step-forward' | 'step-back' | 'speed'>;
@@ -138,6 +138,26 @@ export interface LaboratoryRecord {
   assumptions: LocalizedText[];
   limitations: LocalizedText[];
   sourceRequirement: string;
+}
+
+export interface DatasetColumn {
+  id: string;
+  label: LocalizedText;
+  unit: string;
+}
+
+export interface DatasetRecord {
+  id: string;
+  title: LocalizedText;
+  description: LocalizedText;
+  provenance: LocalizedText;
+  sourceUrl: string;
+  sourceCredit: string;
+  assetPath?: string;
+  dataStatus: 'observed' | 'illustrative';
+  columns: DatasetColumn[];
+  rows: Array<{ id: string; values: string[] }>;
+  limitations: LocalizedText[];
 }
 
 export interface CareerRelevance {
@@ -215,6 +235,7 @@ export interface LessonRecord {
   media: MediaRecord[];
   animations: AnimationRecord[];
   laboratories?: LaboratoryRecord[];
+  datasets?: DatasetRecord[];
   applications: LocalizedText[];
   equipment: LocalizedText[];
   misconceptions: Array<{ misconception: LocalizedText; correction: LocalizedText }>;

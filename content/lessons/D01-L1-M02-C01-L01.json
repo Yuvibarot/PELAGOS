@@ -2,8 +2,8 @@
   "contentType": "lesson",
   "id": "D01-L1-M02-C01-L01",
   "title": {
-    "en": "Ocean Pressure: A Column of Water Above You",
-    "hinglish": "Ocean Pressure: Tumhare Upar Paani ka Column"
+    "en": "Seawater, Properties and Layers: temperature, salinity and pressure",
+    "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure"
   },
   "departmentId": "D01",
   "levelId": "D01-L1",
@@ -11,114 +11,98 @@
   "chapterId": "D01-L1-M02-C01",
   "status": "needs-verification",
   "difficulty": "introductory",
-  "estimatedMinutes": 30,
+  "estimatedMinutes": 48,
   "prerequisites": [
     {
-      "id": "FOUNDATION-QUANTITIES-UNITS",
-      "kind": "concept",
+      "id": "D01-L1-M01-C01-L01",
+      "kind": "lesson",
       "reason": {
-        "en": "Pressure calculations require consistent SI units and a clear distinction between force and area.",
-        "hinglish": "Pressure calculate karne ke liye SI units consistent rakhni hain aur force aur area ko alag samajhna hai."
-      }
-    },
-    {
-      "id": "FOUNDATION-ALGEBRA-RELATIONSHIPS",
-      "kind": "concept",
-      "reason": {
-        "en": "The hydrostatic model is a proportional relationship between depth, density, gravity and pressure.",
-        "hinglish": "Hydrostatic model depth, density, gravity aur pressure ke beech proportional relationship hai."
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
       }
     }
   ],
   "objectives": [
     {
-      "en": "Explain why hydrostatic pressure increases with depth.",
-      "hinglish": "Samjhaana ki hydrostatic pressure depth ke saath kyun badhta hai."
+      "en": "Explain Seawater, Properties and Layers: temperature, salinity and pressure with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
     },
     {
-      "en": "Use p = p₀ + ρgh with SI units and identify the assumptions behind the model.",
-      "hinglish": "p = p₀ + ρgh ko SI units ke saath use karna aur model ki assumptions identify karna."
+      "en": "Work through a numerical Seawater, Properties and Layers: temperature, salinity and pressure example and preserve units, assumptions and significant figures.",
+      "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure ka numerical example solve karke units, assumptions aur significant figures preserve karo."
     },
     {
-      "en": "Interpret a pressure estimate without confusing absolute pressure, gauge pressure or structural safety.",
-      "hinglish": "Pressure estimate ko samajhna bina absolute pressure, gauge pressure aur structural safety ko mix kiye."
+      "en": "Connect Seawater, Properties and Layers: temperature, salinity and pressure to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
     }
   ],
   "language": {
     "en": {
-      "introduction": "Imagine a narrow vertical column of seawater above a sensor. As the sensor moves deeper, the column becomes taller and its weight is supported over the sensor area. That added load is the intuition behind hydrostatic pressure.",
+      "introduction": "A seawater profile is a vertical story: heat, salt and pressure change with depth, and their combination changes density. The resulting layers are not decorative bands; they influence mixing, sound paths, instruments, circulation and the interpretation of every vertical cast.",
       "sections": [
         {
-          "id": "pressure-force-area",
-          "heading": "Pressure is force distributed over area",
+          "id": "composition",
+          "heading": "What seawater contains",
           "paragraphs": [
-            "Pressure describes how much normal force acts on each unit of area. In a fluid at rest, pressure acts in all directions, not only downward. The downward weight of water creates a gradient: lower points support the water above and therefore have higher pressure.",
-            "At the sea surface, the surrounding atmosphere contributes a reference pressure p₀. The water contribution is called gauge pressure in this simple model. The total, or absolute, pressure is the atmospheric reference plus the hydrostatic increase."
+            "Seawater is mostly water, but dissolved ions such as chloride, sodium, sulfate, magnesium, calcium and potassium contribute to salinity, conductivity, freezing behavior and density. Dissolved gases, nutrients, carbon species, particles and organisms add further chemical and biological structure.",
+            "Salinity is not simply “how much salt was poured into a bucket.” It is a measurement concept tied to composition, conductivity, temperature, pressure and the chosen scale. A CTD typically measures conductivity, temperature and pressure; salinity and density are then calculated with accepted algorithms and metadata."
           ],
           "bullets": [
-            "Pressure unit: pascal (Pa), equal to newton per square metre (N/m²).",
-            "Depth h is measured vertically below the chosen reference surface, in metres.",
-            "Density ρ is mass per volume, in kilograms per cubic metre (kg/m³)."
+            "Evaporation, precipitation, river input, ice formation, mixing aur biology se composition change hoti hai.",
+            "Temperature aur salinity ko aksar T–S structure ke roop mein summarize karte hain."
           ]
         },
         {
-          "id": "model",
-          "heading": "The hydrostatic model",
+          "id": "layers",
+          "heading": "Density, stratification and the thermocline",
           "paragraphs": [
-            "For a fluid with approximately constant density and gravitational acceleration, the model is $p = p_0 + \\rho g h$. The pressure increase alone is $\\Delta p = \\rho g h$. The deeper the point, the larger h and therefore the larger the pressure contribution from the water column.",
-            "Real seawater changes density with temperature, salinity and pressure. At introductory level, treating ρ as constant lets us see the dominant relationship without pretending that the ocean is uniform."
+            "Warm water is generally less dense than cold water, while increasing salinity generally increases density. A stable water column resists vertical displacement when lighter water lies above denser water. The thermocline is the layer where temperature changes rapidly; haloclines and pycnoclines describe rapid changes in salinity and density.",
+            "Wind, waves, tides and convection can mix the upper layer, while freshwater input, heating, cooling and ice processes can strengthen or weaken stratification. NOAA’s thermocline description is a useful starting point, but an actual profile is local and seasonal."
           ],
           "bullets": [
-            "This is a static model: it does not describe waves, currents or a rapidly moving vehicle.",
-            "A sensor reports pressure using a calibration and a chosen reference; always check whether the reading is gauge or absolute.",
-            "Pressure is not itself a prediction that a hull, seal or human body is safe."
+            "Thermocline ki depth aur sharpness season aur latitude ke saath change ho sakti hai.",
+            "Density gradient sound speed ko affect kar sakta hai, isliye sonar propagation bhi affect hoti hai."
           ]
         },
         {
-          "id": "meaning",
-          "heading": "What the estimate can and cannot tell you",
+          "id": "pressure",
+          "heading": "Pressure is a depth coordinate and a measurement problem",
           "paragraphs": [
-            "A pressure estimate is useful for interpreting CTD profiles, selecting sensor ranges and understanding why deep-ocean instruments need pressure-rated housings. It is not a substitute for material testing, engineering analysis or a certified operational limit.",
-            "For a vertical change of 10 metres, the increase is approximately ρg times 10. The exact value depends on the water properties and the local reference, so a rounded estimate should be labelled as an estimate."
+            "In a static constant-density teaching model, the water-column pressure increase is Δp = ρgh. The model makes the trend visible, but real seawater compresses slightly and density varies with temperature, salinity and pressure. Pressure sensors also require calibration, a reference, a response specification and careful unit conversion.",
+            "The local table and profile visual are meant to make a vertical measurement legible. They do not certify a housing, a seal, a person or a vehicle. At field scale, the pressure-to-depth conversion must be matched to the instrument, reference surface, gravity model and water properties."
+          ],
+          "bullets": [
+            "Gauge pressure aur absolute pressure alag quantities hain.",
+            "Rounded estimate engineering rating nahi hota."
           ]
         }
       ]
     },
     "hinglish": {
-      "introduction": "Ek narrow vertical seawater column imagine karo jo sensor ke upar hai. Sensor jitna deep jaata hai, column utna tall hota hai aur uska weight sensor area par support hota hai. Isi added load se hydrostatic pressure ka basic intuition milta hai.",
+      "introduction": "Seawater profile ek vertical story hai: depth ke saath heat, salt aur pressure change hote hain, aur inka combination density change karta hai. Resulting layers decorative bands nahi hain; yeh mixing, sound paths, instruments, circulation aur har vertical cast ki interpretation ko influence karte hain.",
       "sections": [
         {
-          "id": "pressure-force-area",
-          "heading": "Pressure ka matlab force per area hai",
+          "id": "composition",
+          "heading": "Seawater mein kya hota hai",
           "paragraphs": [
-            "Pressure batata hai ki har unit area par kitna normal force act kar raha hai. Rest mein fluid pressure sirf neeche nahi, har direction mein act karta hai. Water ka downward weight ek gradient banata hai: lower points upar ke water ko support karte hain, isliye wahan pressure zyada hota hai.",
-            "Sea surface par surrounding atmosphere ek reference pressure p₀ deta hai. Is simple model mein water ka contribution gauge pressure kehlaata hai. Total, yaani absolute, pressure atmospheric reference aur hydrostatic increase ka sum hota hai."
-          ],
-          "bullets": [
-            "Pressure ki SI unit pascal (Pa) hai, jo newton per square metre (N/m²) ke equal hai.",
-            "Depth h chosen reference surface se vertically neeche metres mein measure hoti hai.",
-            "Density ρ mass per volume hai, jiska unit kilogram per cubic metre (kg/m³) hai."
+            "Seawater composition changes with evaporation, precipitation, river input, ice formation, mixing and biology.",
+            "Temperature and salinity together are often summarized as T–S structure."
           ]
         },
         {
-          "id": "model",
-          "heading": "Hydrostatic model",
+          "id": "layers",
+          "heading": "Density, stratification aur thermocline",
           "paragraphs": [
-            "Agar fluid ki density aur gravitational acceleration approximately constant hon, model $p = p_0 + \\rho g h$ hota hai. Sirf water ki wajah se pressure increase $\\Delta p = \\rho g h$ hai. Point jitna deep hoga, h utna bada hoga aur water-column contribution bhi utna badhega.",
-            "Actual seawater ki density temperature, salinity aur pressure ke saath change hoti hai. Introductory level par ρ ko constant maan kar dominant relationship samajhte hain, lekin ocean ko perfectly uniform claim nahi karte."
-          ],
-          "bullets": [
-            "Yeh static model hai: waves, currents ya rapidly moving vehicle ko describe nahi karta.",
-            "Sensor pressure calibration aur reference par depend karta hai; reading gauge hai ya absolute, pehle check karo.",
-            "Pressure estimate se yeh decide nahi hota ki hull, seal ya human body automatically safe hai."
+            "The depth and sharpness of a thermocline can change with season and latitude.",
+            "A density gradient can affect sound speed and therefore sonar propagation."
           ]
         },
         {
-          "id": "meaning",
-          "heading": "Estimate kya bata sakta hai aur kya nahi",
+          "id": "pressure",
+          "heading": "Pressure depth coordinate bhi hai aur measurement problem bhi",
           "paragraphs": [
-            "Pressure estimate CTD profiles samajhne, sensor range choose karne aur pressure-rated instrument housings ki need dekhne mein useful hai. Yeh material testing, engineering analysis ya certified operational limit ka substitute nahi hai.",
-            "10 metres vertical change ke liye increase roughly ρg times 10 hoga. Exact value water properties aur local reference par depend karti hai, isliye rounded number ko estimate ke roop mein label karo."
+            "Gauge pressure and absolute pressure are different quantities.",
+            "A rounded estimate is not an engineering rating."
           ]
         }
       ]
@@ -126,309 +110,587 @@
   },
   "terminology": [
     {
-      "term": "Hydrostatic pressure",
+      "term": "Salinity",
       "definition": {
-        "en": "Pressure in a fluid at rest caused by the weight of the fluid and any reference pressure.",
-        "hinglish": "Rest mein fluid ka pressure jo fluid ke weight aur reference pressure se aata hai."
+        "en": "A reported measure related to dissolved salts in seawater, with scale and measurement method stated.",
+        "hinglish": "Seawater mein dissolved salts se related reported measure, jisme scale aur measurement method state hone chahiye."
       }
     },
     {
-      "term": "Gauge pressure",
+      "term": "Stratification",
       "definition": {
-        "en": "Pressure measured relative to a chosen reference, commonly the surrounding atmosphere.",
-        "hinglish": "Chosen reference ke comparison mein measured pressure, commonly surrounding atmosphere ke relative."
+        "en": "Layering caused by vertical gradients in density or other properties.",
+        "hinglish": "Density ya other properties ke vertical gradients se bani layering."
       }
     },
     {
-      "term": "Absolute pressure",
+      "term": "Thermocline",
       "definition": {
-        "en": "Pressure measured relative to an ideal vacuum; it includes the reference atmospheric contribution.",
-        "hinglish": "Ideal vacuum ke relative pressure; ismein atmospheric reference contribution include hota hai."
+        "en": "A depth interval with a relatively rapid vertical temperature change.",
+        "hinglish": "Depth interval jahan vertical temperature change relatively rapid hota hai."
       }
     }
   ],
   "equations": [
     {
-      "id": "EQ-PRESSURE-HYDROSTATIC",
-      "latex": "p = p_0 + \\rho g h",
+      "id": "EQ-D01-M02-DENSITY",
+      "latex": "\\rho = \\frac{m}{V}",
       "caption": {
-        "en": "Simplified hydrostatic pressure model for a fluid whose density is treated as constant.",
-        "hinglish": "Simplified hydrostatic pressure model jahan fluid density ko constant treat kiya gaya hai."
+        "en": "Density is mass divided by volume; seawater density additionally depends on temperature, salinity and pressure.",
+        "hinglish": "Density mass divided by volume hai; seawater density temperature, salinity aur pressure par bhi depend karti hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "\\rho",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "mass per unit volume",
+            "hinglish": "per unit volume mass"
+          }
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "en": "mass",
+            "hinglish": "mass"
+          },
+          "unit": "kg",
+          "meaning": {
+            "en": "measured or inferred mass",
+            "hinglish": "measured ya inferred mass"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "volume",
+            "hinglish": "volume"
+          },
+          "unit": "m³",
+          "meaning": {
+            "en": "occupied volume",
+            "hinglish": "occupied volume"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EQ-D01-M02-PRESSURE",
+      "latex": "\\Delta p = \\rho g h",
+      "caption": {
+        "en": "Simplified gauge-pressure increase in a constant-density water column.",
+        "hinglish": "Constant-density water column mein simplified gauge-pressure increase."
       },
       "modelType": "simplified",
       "variables": [
         {
-          "symbol": "p",
-          "name": { "en": "absolute pressure", "hinglish": "absolute pressure" },
+          "symbol": "\\Delta p",
+          "name": {
+            "en": "pressure increase",
+            "hinglish": "pressure increase"
+          },
           "unit": "Pa",
-          "meaning": { "en": "pressure at depth h", "hinglish": "depth h par pressure" }
+          "meaning": {
+            "en": "water-column contribution",
+            "hinglish": "water-column contribution"
+          }
         },
         {
-          "symbol": "p₀",
-          "name": { "en": "reference pressure", "hinglish": "reference pressure" },
-          "unit": "Pa",
-          "meaning": { "en": "pressure at the reference surface", "hinglish": "reference surface par pressure" }
-        },
-        {
-          "symbol": "ρ",
-          "name": { "en": "fluid density", "hinglish": "fluid density" },
+          "symbol": "\\rho",
+          "name": {
+            "en": "fluid density",
+            "hinglish": "fluid density"
+          },
           "unit": "kg/m³",
-          "meaning": { "en": "mass per unit volume", "hinglish": "per unit volume mass" }
+          "meaning": {
+            "en": "assumed representative density",
+            "hinglish": "assumed representative density"
+          }
         },
         {
           "symbol": "g",
-          "name": { "en": "gravitational acceleration", "hinglish": "gravitational acceleration" },
+          "name": {
+            "en": "gravitational acceleration",
+            "hinglish": "gravitational acceleration"
+          },
           "unit": "m/s²",
-          "meaning": { "en": "local gravitational acceleration used in the estimate", "hinglish": "estimate mein use ki gayi local gravitational acceleration" }
+          "meaning": {
+            "en": "local or chosen gravity value",
+            "hinglish": "local ya chosen gravity value"
+          }
         },
         {
           "symbol": "h",
-          "name": { "en": "vertical depth", "hinglish": "vertical depth" },
+          "name": {
+            "en": "vertical depth",
+            "hinglish": "vertical depth"
+          },
           "unit": "m",
-          "meaning": { "en": "distance below the reference surface", "hinglish": "reference surface se neeche distance" }
+          "meaning": {
+            "en": "distance below reference surface",
+            "hinglish": "reference surface se neeche distance"
+          }
         }
       ]
     }
   ],
   "examples": [
     {
-      "id": "EX-PRESSURE-100M",
+      "id": "EX-D01-M02-PRESSURE",
       "title": {
-        "en": "Estimate the pressure increase at 100 m",
-        "hinglish": "100 m par pressure increase estimate karo"
+        "en": "Estimate the water-column pressure increase at 100 m",
+        "hinglish": "100 m par water-column pressure increase estimate karo"
       },
       "knownValues": [
-        { "en": "ρ = 1025 kg/m³ (illustrative seawater value)", "hinglish": "ρ = 1025 kg/m³ (illustrative seawater value)" },
-        { "en": "g = 9.81 m/s²", "hinglish": "g = 9.81 m/s²" },
-        { "en": "h = 100 m", "hinglish": "h = 100 m" },
-        { "en": "We calculate Δp, not absolute pressure p.", "hinglish": "Hum Δp calculate kar rahe hain, absolute pressure p nahi." }
+        {
+          "en": "ρ = 1025 kg/m³ (illustrative seawater value)",
+          "hinglish": "ρ = 1025 kg/m³ (illustrative seawater value)"
+        },
+        {
+          "en": "g = 9.81 m/s² and h = 100 m",
+          "hinglish": "g = 9.81 m/s² aur h = 100 m"
+        },
+        {
+          "en": "Atmospheric reference is excluded because we calculate Δp.",
+          "hinglish": "Atmospheric reference exclude hai kyunki hum Δp calculate kar rahe hain."
+        }
       ],
       "steps": [
-        { "en": "Use Δp = ρgh because the atmospheric reference is not part of the requested increase.", "hinglish": "Δp = ρgh use karo kyunki requested increase mein atmospheric reference include nahi hai." },
-        { "en": "Substitute: Δp = (1025 kg/m³)(9.81 m/s²)(100 m) = 1,005,525 Pa.", "hinglish": "Substitute karo: Δp = (1025 kg/m³)(9.81 m/s²)(100 m) = 1,005,525 Pa." },
-        { "en": "Convert: 1,005,525 Pa ≈ 1.01 MPa.", "hinglish": "Convert karo: 1,005,525 Pa ≈ 1.01 MPa." }
+        {
+          "en": "Use Δp = ρgh.",
+          "hinglish": "Δp = ρgh use karo."
+        },
+        {
+          "en": "Substitute: Δp = (1025)(9.81)(100) Pa = 1,005,525 Pa.",
+          "hinglish": "Substitute karo: Δp = (1025)(9.81)(100) Pa = 1,005,525 Pa."
+        },
+        {
+          "en": "Round consistently: Δp ≈ 1.01 MPa.",
+          "hinglish": "Consistently round karo: Δp ≈ 1.01 MPa."
+        }
       ],
       "result": {
-        "en": "The estimated water-column pressure increase is 1.01 MPa, or about 10.1 bar.",
-        "hinglish": "Estimated water-column pressure increase 1.01 MPa, yaani roughly 10.1 bar hai."
+        "en": "The estimated gauge-pressure increase is 1.01 MPa.",
+        "hinglish": "Estimated gauge-pressure increase 1.01 MPa hai."
       },
       "interpretation": {
-        "en": "The three significant figures reflect the supplied values, but the rounded seawater density and constant-density model limit the physical precision.",
-        "hinglish": "Teen significant figures supplied values ko follow karte hain, lekin rounded seawater density aur constant-density model physical precision ko limit karte hain."
+        "en": "The result explains why deep instruments need pressure-rated designs, but it is not a structural safety limit.",
+        "hinglish": "Result batata hai ki deep instruments ko pressure-rated design kyun chahiye, lekin yeh structural safety limit nahi hai."
       },
       "significantFigures": {
-        "en": "Report 1.01 MPa rather than many extra digits because the inputs are illustrative and the model is simplified.",
-        "hinglish": "Bahut extra digits ke bajay 1.01 MPa report karo, kyunki inputs illustrative hain aur model simplified hai."
+        "en": "Three significant figures match the illustrative density and gravity precision.",
+        "hinglish": "Three significant figures illustrative density aur gravity precision se match karte hain."
       }
     }
   ],
   "media": [
     {
-      "id": "FIG-PRESSURE-COLUMN",
+      "id": "D01-L1-M02-MEDIA01",
       "kind": "interactive-animation",
       "purpose": {
-        "en": "Show that increasing the vertical water column increases the pressure contribution.",
-        "hinglish": "Dikhaana ki vertical water column badhne par pressure contribution badhta hai."
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
       },
       "caption": {
-        "en": "A sensor descends through a water column while the model reports the added pressure.",
-        "hinglish": "Sensor water column mein descend karta hai aur model added pressure report karta hai."
+        "en": "Seawater, Properties and Layers: temperature, salinity and pressure: original oceanographic visual",
+        "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure: original oceanographic visual"
       },
       "altText": {
-        "en": "Annotated vertical ocean column with a sensor, surface reference and increasing pressure labels at deeper frames.",
-        "hinglish": "Annotated vertical ocean column jisme sensor, surface reference aur deeper frames par increasing pressure labels hain."
+        "en": "An annotated procedural visualization for Seawater, Properties and Layers: temperature, salinity and pressure with labelled ocean variables and process stages.",
+        "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
       },
       "staticFallback": {
-        "en": "At 0 m, 50 m and 100 m, the same equation shows a larger Δp as h increases.",
-        "hinglish": "0 m, 50 m aur 100 m par same equation dikhati hai ki h badhne par Δp bada hota hai."
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
       },
-      "sourceCredit": "Original PELAGOS SVG visualization; equation scope informed by NOAA Ocean Service pressure explainer.",
-      "animationId": "ANIM-PRESSURE-COLUMN"
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L1-M02-AN01"
     }
   ],
   "animations": [
     {
-      "id": "ANIM-PRESSURE-COLUMN",
-      "type": "pressure-column",
+      "id": "D01-L1-M02-AN01",
+      "type": "depth-profile",
       "title": {
-        "en": "Descend through the pressure column",
-        "hinglish": "Pressure column mein descend karo"
+        "en": "Seawater, Properties and Layers: temperature, salinity and pressure visual model",
+        "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure visual model"
       },
       "mechanism": {
-        "en": "The frame changes depth and recomputes the simplified water-column pressure increase.",
-        "hinglish": "Frame depth change karta hai aur simplified water-column pressure increase ko recompute karta hai."
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
       },
-      "controls": ["play", "pause", "restart", "step-forward", "step-back", "speed"],
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
       "frames": [
-        { "id": "surface", "label": { "en": "Surface", "hinglish": "Surface" }, "detail": { "en": "h = 0 m; water contribution is approximately zero.", "hinglish": "h = 0 m; water contribution approximately zero hai." }, "value": 0 },
-        { "id": "mid", "label": { "en": "Mid-water", "hinglish": "Mid-water" }, "detail": { "en": "h = 50 m; the water column adds pressure.", "hinglish": "h = 50 m; water column pressure add karta hai." }, "value": 50 },
-        { "id": "deep", "label": { "en": "Deep frame", "hinglish": "Deep frame" }, "detail": { "en": "h = 100 m; the model gives a larger pressure increase.", "hinglish": "h = 100 m; model larger pressure increase deta hai." }, "value": 100 }
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
       ],
       "reducedMotion": {
-        "en": "Use the step controls; no automatic movement is required.",
-        "hinglish": "Step controls use karo; automatic movement ki zaroorat nahi hai."
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
       },
       "staticFallback": {
-        "en": "Compare the three labelled depth states and their equation values.",
-        "hinglish": "Teen labelled depth states aur unki equation values compare karo."
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
       },
       "limitations": [
-        { "en": "Density is treated as constant; real seawater varies with temperature, salinity and pressure.", "hinglish": "Density constant treat ki gayi hai; real seawater temperature, salinity aur pressure ke saath vary karta hai." },
-        { "en": "This is an educational estimate, not a hull, seal or human-safety calculator.", "hinglish": "Yeh educational estimate hai, hull, seal ya human-safety calculator nahi." }
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D01-WOD-SAMPLE-1934",
+      "title": {
+        "en": "Observed profile extract: WOD sample output",
+        "hinglish": "Observed profile extract: WOD sample output"
+      },
+      "description": {
+        "en": "This small offline table reproduces the four depth/temperature rows shown in NOAA NCEI’s official `sampASC.txt` teaching output. It lets a learner inspect a real profile format before downloading a larger WOD or Argo subset.",
+        "hinglish": "Yeh small offline table NOAA NCEI ke official `sampASC.txt` teaching output ki four depth/temperature rows reproduce karti hai. Learner larger WOD ya Argo subset download karne se pehle real profile format inspect kar sakta hai."
+      },
+      "provenance": {
+        "en": "The header location and date are −172.2700° longitude, 61.93000° latitude, 1934-08-07; the four depth and temperature pairs are transcribed from the official sample output.",
+        "hinglish": "Header location aur date −172.2700° longitude, 61.93000° latitude, 1934-08-07 hain; four depth-temperature pairs official sample output se transcribe kiye gaye hain."
+      },
+      "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt",
+      "sourceCredit": "NOAA NCEI WOD sample output; local extract at content/data/D01-WOD-program-sample.csv",
+      "assetPath": "content/data/D01-WOD-program-sample.csv",
+      "dataStatus": "observed",
+      "columns": [
+        {
+          "id": "location",
+          "label": {
+            "en": "Location",
+            "hinglish": "Location"
+          },
+          "unit": "lon, lat"
+        },
+        {
+          "id": "date",
+          "label": {
+            "en": "Profile date",
+            "hinglish": "Profile date"
+          },
+          "unit": "UTC"
+        },
+        {
+          "id": "depth",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "temperature",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "°C"
+        }
+      ],
+      "rows": [
+        {
+          "id": "wod-0",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "0.0000",
+            "8.9600"
+          ]
+        },
+        {
+          "id": "wod-10",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "10.0000",
+            "8.9500"
+          ]
+        },
+        {
+          "id": "wod-25",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "25.0000",
+            "0.9000"
+          ]
+        },
+        {
+          "id": "wod-50",
+          "values": [
+            "−172.2700°, 61.93000°",
+            "1934-08-07",
+            "50.0000",
+            "−1.2300"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The sample has no salinity, oxygen, quality flag or full cruise metadata in this table; do not use it as a climatology or a navigation forecast.",
+          "hinglish": "Is sample table mein salinity, oxygen, quality flag ya full cruise metadata nahi hai; ise climatology ya navigation forecast ke roop mein use mat karo."
+        },
+        {
+          "en": "The negative temperature is retained from the source output; verify sign, precision and variable definitions before analysis.",
+          "hinglish": "Negative temperature source output se retain kiya gaya hai; analysis se pehle sign, precision aur variable definitions verify karo."
+        }
       ]
     }
   ],
   "applications": [
     {
-      "en": "CTD instruments use pressure-related measurements to estimate depth while recording conductivity and temperature profiles.",
-      "hinglish": "CTD instruments pressure-related measurements se depth estimate karte hain aur conductivity-temperature profiles record karte hain."
+      "en": "A CTD profile reveals mixed-layer depth, thermocline structure and water-mass contrasts for an expedition.",
+      "hinglish": "CTD profile expedition ke liye mixed-layer depth, thermocline structure aur water-mass contrasts reveal karta hai."
     },
     {
-      "en": "Deep-ocean sensor packages need pressure-rated housings and calibration plans appropriate to their deployment depth.",
-      "hinglish": "Deep-ocean sensor packages ko deployment depth ke hisaab se pressure-rated housings aur calibration plans chahiye."
+      "en": "Underwater navigation and sonar interpretation can change when sound speed varies across stratified water.",
+      "hinglish": "Stratified water mein sound speed vary hone par underwater navigation aur sonar interpretation change ho sakti hai."
     }
   ],
   "equipment": [
     {
-      "en": "Pressure transducer: converts pressure into a measurable electrical signal after calibration.",
-      "hinglish": "Pressure transducer: calibration ke baad pressure ko measurable electrical signal mein convert karta hai."
-    },
-    {
-      "en": "CTD rosette: carries sensors through a water column to sample ocean properties.",
-      "hinglish": "CTD rosette: water column mein sensors carry karke ocean properties sample karti hai."
+      "en": "CTD rosette, pressure sensor, conductivity cell, thermistor, bottle sampler and expendable bathythermograph.",
+      "hinglish": "CTD rosette, pressure sensor, conductivity cell, thermistor, bottle sampler aur expendable bathythermograph."
     }
   ],
   "misconceptions": [
     {
       "misconception": {
-        "en": "Pressure in water acts only downward.",
-        "hinglish": "Water mein pressure sirf downward act karta hai."
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
       },
       "correction": {
-        "en": "Fluid pressure at rest acts in all directions; the depth gradient is what creates the net effects we calculate.",
-        "hinglish": "Resting fluid pressure har direction mein act karta hai; depth gradient net effects create karta hai."
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
       }
     },
     {
       "misconception": {
-        "en": "The formula gives the exact pressure for every ocean location.",
-        "hinglish": "Formula har ocean location ka exact pressure deta hai."
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
       },
       "correction": {
-        "en": "It is a constant-density teaching model; real profiles require measured or modelled water properties and a reference.",
-        "hinglish": "Yeh constant-density teaching model hai; real profiles ke liye measured ya modelled water properties aur reference chahiye."
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
       }
     }
   ],
   "assumptions": [
     {
-      "en": "The fluid is approximately at rest and density is treated as constant over the depth interval.",
-      "hinglish": "Fluid approximately rest mein hai aur depth interval par density ko constant treat kiya gaya hai."
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
     },
     {
-      "en": "Local gravitational acceleration is represented by 9.81 m/s² for the worked example.",
-      "hinglish": "Worked example mein local gravitational acceleration ko 9.81 m/s² represent kiya gaya hai."
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
     }
   ],
   "limitations": [
     {
-      "en": "Waves, currents, compressibility, density stratification and instrument calibration are outside this first model.",
-      "hinglish": "Waves, currents, compressibility, density stratification aur instrument calibration is first model ke scope se bahar hain."
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
     },
     {
-      "en": "No pressure number here establishes an operational limit for a vehicle, pressure vessel or diver.",
-      "hinglish": "Yahan koi pressure number vehicle, pressure vessel ya diver ki operational limit establish nahi karta."
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
     }
   ],
   "careerRelevance": [
     {
-      "role": "Oceanographic instrument technician",
+      "role": "Oceanographic Technician",
       "classification": "Essential",
       "reason": {
-        "en": "Depth and pressure reasoning supports sensor selection, calibration and data-quality checks.",
-        "hinglish": "Depth aur pressure reasoning sensor selection, calibration aur data-quality checks mein help karti hai."
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
       }
     },
     {
-      "role": "Subsea systems engineer",
+      "role": "Physical Oceanographer",
       "classification": "Recommended",
       "reason": {
-        "en": "The concept is a prerequisite for later discussions of rated housings and subsea equipment limits.",
-        "hinglish": "Yeh rated housings aur subsea equipment limits ke future discussions ka prerequisite hai."
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
       }
     }
   ],
   "assessments": [
     {
-      "id": "ASSESS-PRESSURE-01",
-      "type": "single-choice",
-      "prompt": {
-        "en": "In the constant-density model, what happens to water-column pressure increase when depth doubles?",
-        "hinglish": "Constant-density model mein depth double hone par water-column pressure increase ka kya hota hai?"
-      },
-      "options": [
-        { "id": "a", "label": { "en": "It approximately doubles.", "hinglish": "Woh approximately double hota hai." } },
-        { "id": "b", "label": { "en": "It becomes zero.", "hinglish": "Woh zero ho jaata hai." } },
-        { "id": "c", "label": { "en": "It is independent of depth.", "hinglish": "Woh depth se independent hota hai." } }
-      ],
-      "answer": "a",
-      "explanation": {
-        "en": "With ρ and g fixed, Δp = ρgh is proportional to h.",
-        "hinglish": "ρ aur g fixed hone par Δp = ρgh, h ke proportional hota hai."
-      },
-      "difficulty": "introductory",
-      "gradingMode": "automatic",
-      "sourceRequirement": "Claim pressure rises with depth: REF-NOAA-PRESSURE-2026."
-    },
-    {
-      "id": "ASSESS-PRESSURE-02",
+      "id": "D01-L1-M02-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Using ρ = 1000 kg/m³, g = 10 m/s² and h = 2 m, enter the water-column pressure increase in pascals.",
-        "hinglish": "ρ = 1000 kg/m³, g = 10 m/s² aur h = 2 m use karke water-column pressure increase pascals mein enter karo."
+        "en": "Use the worked Seawater, Properties and Layers: temperature, salinity and pressure relationship to compute the requested quantity.",
+        "hinglish": "Worked Seawater, Properties and Layers: temperature, salinity aur pressure relationship use karke requested quantity compute karo."
       },
-      "answer": 20000,
+      "answer": 1005525,
       "unit": "Pa",
-      "tolerance": 1,
+      "tolerance": 10055.25,
       "explanation": {
-        "en": "Δp = ρgh = 1000 × 10 × 2 = 20,000 Pa.",
-        "hinglish": "Δp = ρgh = 1000 × 10 × 2 = 20,000 Pa."
+        "en": "The worked example gives 1005525 Pa; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 1005525 Pa deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
       },
       "difficulty": "introductory",
       "gradingMode": "automatic",
-      "sourceRequirement": "Equation structure: EQ-PRESSURE-HYDROSTATIC."
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Seawater, Properties and Layers: temperature, salinity and pressure in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Seawater, Properties and Layers: temperature, salinity aur pressure use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
     }
   ],
   "revisionSummary": {
     "en": [
-      "Hydrostatic pressure increases with vertical depth because the supported fluid column becomes larger.",
-      "The simplified model is p = p₀ + ρgh; Δp = ρgh is the water-only increase.",
-      "Use SI units and label estimates, references, assumptions and safety boundaries."
+      "Seawater, Properties and Layers: temperature, salinity and pressure is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
     ],
     "hinglish": [
-      "Hydrostatic pressure vertical depth ke saath badhta hai kyunki supported fluid column bada hota hai.",
-      "Simplified model p = p₀ + ρgh hai; Δp = ρgh sirf water ka increase hai.",
-      "SI units use karo aur estimates, references, assumptions aur safety boundaries label karo."
+      "Seawater, Properties and Layers: temperature, salinity aur pressure scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
     ]
   },
   "flashcards": [
     {
-      "id": "FLASH-PRESSURE-01",
-      "front": { "en": "What does hydrostatic pressure describe?", "hinglish": "Hydrostatic pressure kya describe karta hai?" },
-      "back": { "en": "Pressure in a fluid at rest arising from the fluid weight and a reference pressure.", "hinglish": "Resting fluid ka pressure jo fluid weight aur reference pressure se arise hota hai." },
-      "sourceRequirement": "REF-NOAA-PRESSURE-2026"
+      "id": "D01-L1-M02-F01",
+      "front": {
+        "en": "What boundary must be stated for Seawater, Properties and Layers: temperature, salinity and pressure?",
+        "hinglish": "Seawater, Properties and Layers: temperature, salinity aur pressure ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
     },
     {
-      "id": "FLASH-PRESSURE-02",
-      "front": { "en": "What is the water-only pressure increase in the simple model?", "hinglish": "Simple model mein water-only pressure increase kya hai?" },
-      "back": { "en": "Δp = ρgh, with density, gravity and vertical depth in consistent units.", "hinglish": "Δp = ρgh, jahan density, gravity aur vertical depth consistent units mein hon." },
-      "sourceRequirement": "EQ-PRESSURE-HYDROSTATIC"
+      "id": "D01-L1-M02-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
     },
     {
-      "id": "FLASH-PRESSURE-03",
-      "front": { "en": "Why is this not a structural safety calculator?", "hinglish": "Yeh structural safety calculator kyun nahi hai?" },
-      "back": { "en": "It omits material, geometry, defects, dynamics, certification and real water-property variation.", "hinglish": "Ismein material, geometry, defects, dynamics, certification aur real water-property variation included nahi hain." },
-      "sourceRequirement": "MODEL-LIMIT-PRESSURE-01"
+      "id": "D01-L1-M02-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
     }
   ],
   "references": [
@@ -438,25 +700,60 @@
       "title": "How does pressure change with ocean depth?",
       "urlOrDoi": "https://oceanservice.noaa.gov/facts/pressure.html",
       "sourceType": "educational",
-      "accessedDate": "2026-12-12",
-      "supportsClaimIds": ["PRESSURE-INCREASES-WITH-DEPTH", "HYDROSTATIC-PRESSURE"],
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-PRESSURE",
+        "D01-C-CTD"
+      ],
       "scopeAndLimitations": {
-        "en": "Official educational explainer supporting the qualitative depth relationship; it is not a complete equation-of-state or engineering design standard.",
-        "hinglish": "Official educational explainer qualitative depth relationship support karta hai; yeh complete equation-of-state ya engineering design standard nahi hai."
+        "en": "NOAA supports the qualitative increase of pressure with depth; exact sensor conversion requires local density, gravity, calibration and reference conventions.",
+        "hinglish": "NOAA depth ke saath pressure increase ka qualitative context deta hai; exact sensor conversion ko local density, gravity, calibration aur reference conventions chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-THERMOCLINE-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is a thermocline?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/thermocline.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-THERMOCLINE",
+        "D01-C-STRATIFICATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The page describes the mixed layer, thermocline and deep temperature profile; local profiles vary seasonally, geographically and with forcing.",
+        "hinglish": "Page mixed layer, thermocline aur deep profile describe karta hai; local profiles season, location aur forcing se vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-UNESCO-IOC-GOOS-2026",
+      "authority": "UNESCO Intergovernmental Oceanographic Commission",
+      "title": "Essential Ocean Variables and GOOS",
+      "urlOrDoi": "https://www.ioc.unesco.org/en/articles/essential-ocean-variables",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-EOV",
+        "D01-C-OBSERVING"
+      ],
+      "scopeAndLimitations": {
+        "en": "UNESCO-IOC describes coordinated ocean observing and Essential Ocean Variables; the framework does not guarantee that every local mission measures every variable.",
+        "hinglish": "UNESCO-IOC coordinated observing aur Essential Ocean Variables describe karta hai; framework guarantee nahi karta ki har local mission har variable measure karega."
       },
       "reviewStatus": "checked"
     }
   ],
   "review": {
     "status": "needs-verification",
-    "lastReviewedDate": "2026-12-12",
+    "lastReviewedDate": "2026-12-13",
     "reviewer": "Unassigned",
-    "notes": "Source page checked and calculation independently reproduced. Human scientific and bilingual review is still required before publication."
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
   },
   "relatedLessonIds": [
-    "D09-L1-M02-C01-L01",
-    "D06-L1-M02-C01-L01",
-    "D04-L1-M01-C01-L01",
-    "D07-L1-M01-C01-L01"
+    "D01-L1-M01-C01-L01",
+    "D01-L1-M03-C01-L01"
   ]
 }

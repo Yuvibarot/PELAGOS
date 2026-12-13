@@ -1,0 +1,636 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L2-M05-C01-L01",
+  "title": {
+    "en": "Chemical and Biological Oceanography: gases, carbon and deep-sea life",
+    "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L2",
+  "moduleId": "D01-L2-M05",
+  "chapterId": "D01-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 54,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "D01-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Chemical and Biological Oceanography: gases, carbon and deep-sea life with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Chemical and Biological Oceanography: gases, carbon and deep-sea life example and preserve units, assumptions and significant figures.",
+      "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Chemical and Biological Oceanography: gases, carbon and deep-sea life to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The ocean is a chemical reactor and a habitat. Dissolved gases, nutrients, carbonate chemistry, particles and organisms move through linked reservoirs. A chemical measurement is never only a number: temperature, pressure, sampling method, preservation, units and analytical uncertainty shape its meaning.",
+      "sections": [
+        {
+          "id": "gases",
+          "heading": "Dissolved gases and oxygen structure",
+          "paragraphs": [
+            "Oxygen enters the ocean through air–sea exchange and photosynthesis and is consumed by respiration and decomposition. Solubility depends on temperature, salinity and pressure, while circulation and biology redistribute oxygen. A low-oxygen layer can reflect local production, restricted ventilation, high respiration or a combination.",
+            "Carbon dioxide is both a dissolved gas and part of a chemical system. When CO₂ enters seawater, it participates in equilibria involving carbonic acid, bicarbonate, carbonate and hydrogen ions. The learner should not infer pH or saturation state from a single CO₂ value without the rest of the carbonate context."
+          ],
+          "bullets": [
+            "Dissolved oxygen concentration, saturation ya partial pressure ke roop mein report ho sakta hai; units explicit honi chahiye.",
+            "Bottle sample aur in-situ optode ke response aur calibration questions different hote hain."
+          ]
+        },
+        {
+          "id": "acidification",
+          "heading": "Acidification and the carbon cycle",
+          "paragraphs": [
+            "Ocean acidification means a long-term reduction in pH primarily associated with ocean uptake of atmospheric CO₂. It does not mean that every location changes at the same rate or that “acidic” means the water is like vinegar. Carbonate-ion availability and saturation state matter for organisms that build calcium-carbonate structures.",
+            "The carbon cycle connects atmosphere, surface ocean, biology, particles, sediments and deep water. Biological uptake can move carbon downward through the biological pump, while upwelling can return dissolved carbon to the surface. A budget must name the reservoir, time interval and flux conventions."
+          ],
+          "bullets": [
+            "pH logarithmic hota hai, isliye small numerical change hydrogen-ion activity mein meaningful change represent kar sakta hai.",
+            "Ocean chemistry temperature, pressure, nutrients aur biology ke saath interact karti hai."
+          ]
+        },
+        {
+          "id": "deep-sea",
+          "heading": "Deep-sea environments",
+          "paragraphs": [
+            "Below the sunlit surface, energy arrives as sinking particles, chemical gradients, geological heat and transported organic matter. Hydrothermal vents release hot, mineral-rich fluids in volcanic regions; chemosynthetic communities use chemical energy rather than sunlight as the first energy source in their food webs.",
+            "Deep-sea environments are diverse rather than uniformly dark and empty. Pressure, cold, lack of light, low food flux, rugged terrain and episodic disturbance shape what can be observed. Sampling can damage fragile habitats, so expedition design includes both scientific and stewardship constraints."
+          ],
+          "bullets": [
+            "Hydrothermal vent temperature local fluid property hai, whole-ocean temperature nahi.",
+            "Biological presence alone energy mechanism prove nahi karti."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ocean ek chemical reactor aur habitat hai. Dissolved gases, nutrients, carbonate chemistry, particles aur organisms linked reservoirs ke through move karte hain. Chemical measurement sirf number nahi hota: temperature, pressure, sampling method, preservation, units aur analytical uncertainty uska meaning shape karte hain.",
+      "sections": [
+        {
+          "id": "gases",
+          "heading": "Dissolved gases aur oxygen structure",
+          "paragraphs": [
+            "Dissolved oxygen can be reported as concentration, saturation or partial pressure; units must be explicit.",
+            "A bottle sample and an in-situ optode have different response and calibration questions."
+          ]
+        },
+        {
+          "id": "acidification",
+          "heading": "Acidification aur carbon cycle",
+          "paragraphs": [
+            "pH is logarithmic, so a small numerical change can represent a meaningful change in hydrogen-ion activity.",
+            "Ocean chemistry interacts with temperature, pressure, nutrients and biology."
+          ]
+        },
+        {
+          "id": "deep-sea",
+          "heading": "Deep-sea environments",
+          "paragraphs": [
+            "Hydrothermal vent temperature is a local fluid property, not a whole-ocean temperature.",
+            "Biological presence does not by itself prove the mechanism supplying energy."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Ocean acidification",
+      "definition": {
+        "en": "Long-term reduction in seawater pH primarily associated with uptake of atmospheric CO₂.",
+        "hinglish": "Atmospheric CO₂ uptake se primarily associated seawater pH ka long-term reduction."
+      }
+    },
+    {
+      "term": "Carbonate system",
+      "definition": {
+        "en": "Linked dissolved CO₂, carbonic acid, bicarbonate, carbonate and hydrogen-ion chemistry.",
+        "hinglish": "Dissolved CO₂, carbonic acid, bicarbonate, carbonate aur hydrogen-ion chemistry ka linked system."
+      }
+    },
+    {
+      "term": "Chemosynthesis",
+      "definition": {
+        "en": "Production of organic matter using chemical energy rather than sunlight.",
+        "hinglish": "Sunlight ke bajay chemical energy use karke organic matter production."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M05-PH",
+      "latex": "pH = -\\log_{10}(a_{H^+})",
+      "caption": {
+        "en": "pH is defined using hydrogen-ion activity; concentration-only classroom values are a simplified interpretation.",
+        "hinglish": "pH hydrogen-ion activity se define hota hai; concentration-only classroom values simplified interpretation hain."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "pH",
+          "name": {
+            "en": "acidity measure",
+            "hinglish": "acidity measure"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "logarithmic measure based on hydrogen-ion activity",
+            "hinglish": "hydrogen-ion activity par based logarithmic measure"
+          }
+        },
+        {
+          "symbol": "a_{H^+}",
+          "name": {
+            "en": "hydrogen-ion activity",
+            "hinglish": "hydrogen-ion activity"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "effective chemical activity in the chosen convention",
+            "hinglish": "chosen convention mein effective chemical activity"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EQ-D01-M05-CARBON",
+      "latex": "\\mathrm{CO_2 + H_2O \\rightleftharpoons H_2CO_3 \\rightleftharpoons H^+ + HCO_3^-}",
+      "caption": {
+        "en": "A simplified carbonate-equilibrium pathway; full carbonate calculations include more species and constants.",
+        "hinglish": "Simplified carbonate-equilibrium pathway; full carbonate calculations mein aur species aur constants include hote hain."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "\\mathrm{CO_2}",
+          "name": {
+            "en": "dissolved carbon dioxide",
+            "hinglish": "dissolved carbon dioxide"
+          },
+          "unit": "mol/L",
+          "meaning": {
+            "en": "one dissolved carbon species",
+            "hinglish": "ek dissolved carbon species"
+          }
+        },
+        {
+          "symbol": "\\mathrm{H^+}",
+          "name": {
+            "en": "hydrogen ion",
+            "hinglish": "hydrogen ion"
+          },
+          "unit": "mol/L",
+          "meaning": {
+            "en": "ion involved in acidity",
+            "hinglish": "acidity mein involved ion"
+          }
+        },
+        {
+          "symbol": "\\mathrm{HCO_3^-}",
+          "name": {
+            "en": "bicarbonate",
+            "hinglish": "bicarbonate"
+          },
+          "unit": "mol/L",
+          "meaning": {
+            "en": "major dissolved carbonate-system species",
+            "hinglish": "major dissolved carbonate-system species"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M05-PH",
+      "title": {
+        "en": "Estimate hydrogen-ion concentration from pH 8.10",
+        "hinglish": "pH 8.10 se hydrogen-ion concentration estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "pH = 8.10",
+          "hinglish": "pH = 8.10"
+        },
+        {
+          "en": "Use the simplified activity ≈ concentration teaching assumption.",
+          "hinglish": "Simplified activity ≈ concentration teaching assumption use karo."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Rearrange: aH+ = 10^(−pH).",
+          "hinglish": "Rearrange karo: aH+ = 10^(−pH)."
+        },
+        {
+          "en": "aH+ = 10^(−8.10) ≈ 7.94 × 10⁻⁹ mol/L.",
+          "hinglish": "aH+ = 10^(−8.10) ≈ 7.94 × 10⁻⁹ mol/L."
+        },
+        {
+          "en": "Keep the result labelled as a simplified activity-to-concentration estimate.",
+          "hinglish": "Result ko simplified activity-to-concentration estimate label karo."
+        }
+      ],
+      "result": {
+        "en": "The estimated hydrogen-ion activity is 7.94 × 10⁻⁹ in the chosen simplified convention.",
+        "hinglish": "Chosen simplified convention mein estimated hydrogen-ion activity 7.94 × 10⁻⁹ hai."
+      },
+      "interpretation": {
+        "en": "A full seawater carbonate calculation needs temperature, salinity, pressure and additional carbonate measurements.",
+        "hinglish": "Full seawater carbonate calculation ko temperature, salinity, pressure aur additional carbonate measurements chahiye."
+      },
+      "significantFigures": {
+        "en": "Three significant figures are appropriate for the displayed pH precision.",
+        "hinglish": "Displayed three significant figures displayed pH precision ke liye appropriate hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Chemical and Biological Oceanography: gases, carbon and deep-sea life: original oceanographic visual",
+        "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Chemical and Biological Oceanography: gases, carbon and deep-sea life with labelled ocean variables and process stages.",
+        "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L2-M05-AN01",
+      "type": "ocean-process",
+      "title": {
+        "en": "Chemical and Biological Oceanography: gases, carbon and deep-sea life visual model",
+        "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Ocean chemistry informs carbon-cycle observations, habitat interpretation and long-term acidification monitoring.",
+      "hinglish": "Ocean chemistry carbon-cycle observations, habitat interpretation aur long-term acidification monitoring ko inform karti hai."
+    },
+    {
+      "en": "Deep-sea vehicles use chemical sensors and samplers, but deployment and contamination controls are mission-specific.",
+      "hinglish": "Deep-sea vehicles chemical sensors aur samplers use karte hain, lekin deployment aur contamination controls mission-specific hote hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Dissolved-oxygen optode, pH sensor, nutrient analyser, Niskin bottle, fluorometer and vent sampler.",
+      "hinglish": "Dissolved-oxygen optode, pH sensor, nutrient analyser, Niskin bottle, fluorometer aur vent sampler."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L2-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Chemical and Biological Oceanography: gases, carbon and deep-sea life relationship to compute the requested quantity.",
+        "hinglish": "Worked Chemical and Biological Oceanography: gases, carbon aur deep-sea life relationship use karke requested quantity compute karo."
+      },
+      "answer": 7.94e-9,
+      "unit": "mol/L",
+      "tolerance": 0.000001,
+      "explanation": {
+        "en": "The worked example gives 7.94e-9 mol/L; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 7.94e-9 mol/L deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M05-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Chemical and Biological Oceanography: gases, carbon and deep-sea life in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Chemical and Biological Oceanography: gases, carbon aur deep-sea life use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Chemical and Biological Oceanography: gases, carbon and deep-sea life is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Chemical and Biological Oceanography: gases, carbon aur deep-sea life scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L2-M05-F01",
+      "front": {
+        "en": "What boundary must be stated for Chemical and Biological Oceanography: gases, carbon and deep-sea life?",
+        "hinglish": "Chemical and Biological Oceanography: gases, carbon aur deep-sea life ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M05-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M05-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ACIDIFICATION-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is Ocean Acidification?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/acidification.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-ACIDIFICATION",
+        "D01-C-CARBON"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes CO2 uptake, pH and carbonate chemistry qualitatively; local carbonate saturation and biological response require measurements and specialist review.",
+        "hinglish": "NOAA CO2 uptake, pH aur carbonate chemistry ko qualitatively describe karta hai; local saturation aur biological response ko measurements aur specialist review chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-VENTS-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Hydrothermal Vents",
+      "urlOrDoi": "https://www.whoi.edu/ocean-encounter/hydrothermal-vents/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-DEEP-SEA",
+        "D01-C-CHEMOSYNTHESIS"
+      ],
+      "scopeAndLimitations": {
+        "en": "WHOI provides an educational introduction to mineral-rich vent fluids and associated life; it is not a complete deep-sea ecology or geochemistry survey.",
+        "hinglish": "WHOI mineral-rich vent fluids aur associated life ka educational introduction deta hai; yeh complete deep-sea ecology ya geochemistry survey nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-UNESCO-IOC-GOOS-2026",
+      "authority": "UNESCO Intergovernmental Oceanographic Commission",
+      "title": "Essential Ocean Variables and GOOS",
+      "urlOrDoi": "https://www.ioc.unesco.org/en/articles/essential-ocean-variables",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-EOV",
+        "D01-C-OBSERVING"
+      ],
+      "scopeAndLimitations": {
+        "en": "UNESCO-IOC describes coordinated ocean observing and Essential Ocean Variables; the framework does not guarantee that every local mission measures every variable.",
+        "hinglish": "UNESCO-IOC coordinated observing aur Essential Ocean Variables describe karta hai; framework guarantee nahi karta ki har local mission har variable measure karega."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D01-L3-M07-C01-L01"
+  ]
+}

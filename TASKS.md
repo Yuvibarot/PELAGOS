@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D18 bounded Phase 05 authoring batch implemented; D16/D17/D18 review gates open before the next department
+**Status:** D01 bounded Phase 05 authoring batch implemented; D01/D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -55,6 +55,13 @@
 
 ## Phase 05 — ocean core authoring
 
+- [x] Author the D01 bounded batch: one structured bilingual package for each of its 11 modules, covering ocean exploration, basins and depth zones, seawater properties, circulation, waves, tides, climate, chemistry, observations, models, regional case studies and expedition applications.
+- [x] Connect D01 concepts to hydrographic surveys, underwater navigation, scientific expeditions and the Indian, Arabian, Pacific, Atlantic, Arctic and Southern Oceans.
+- [x] Add bounded ocean SVG visuals: layered cross-section, depth/pressure/temperature/salinity profile, wave/tide demonstration, circulation map and ocean-process visual surfaces.
+- [x] Add a provenance-labelled four-row observed WOD sample extract and dataset rendering with source and limitation metadata.
+- [x] Validate D01 record structure, stable IDs, prerequisite references, equations, numerical examples, case-study content, source candidates, visual types, dataset provenance and bilingual parity.
+- [ ] Human-review D01 equations, units, worked answers, source passages, regional case studies, WOD transcription, bilingual naturalness, accessibility and visual boundaries before publication.
+
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
 - [x] Add eight interactive laboratories: vector addition, coordinate transformation, trigonometry, differentiation, integration, probability distributions, regression and measurement uncertainty.
@@ -70,7 +77,7 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D01–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Author D02–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 

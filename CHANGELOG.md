@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0 — Phase 05 D01 Oceanography & Ocean Science batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D01 lesson packages spanning exploration history, ocean basins and depth zones, seawater properties, stratification, circulation, waves, tides, tsunamis, ocean chemistry, carbon, climate, polar and deep-sea environments, observations, models and reproducible analysis.
+- Added Indian, Arabian, Pacific, Atlantic, Arctic and Southern Ocean case studies plus hydrographic-survey, underwater-navigation and scientific-expedition applications.
+- Added bounded local SVG visuals for ocean cross-sections, depth/pressure/temperature/salinity profiles, waves/tides, circulation and ocean processes with animation controls, static fallbacks and accessible descriptions.
+- Added a four-row observed NOAA NCEI WOD sample extract with local CSV provenance, source metadata, a dataset table and explicit non-climatology limitations.
+- Added ocean animation types and dataset schema/types, rendered provenance panels, and registry/unit/Playwright coverage; all D01 packages remain `needs-verification` pending human scientific, bilingual and accessibility review.
+
 ## 0.7.0 — Phase 05 D18 Electronics, Control & Instrumentation batch — 2026-12-12
 
 - Added 11 schema-validated bilingual D18 lessons spanning circuit fundamentals, components, ADCs, embedded systems, Arduino/Raspberry Pi interfaces, telemetry, sampling, filtering, feedback, PID, state-space control, fault detection, calibration, marine connectors, corrosion, isolation, reliability and research-prototyping boundaries.

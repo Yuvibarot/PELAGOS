@@ -1,0 +1,669 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L3-M08-C01-L01",
+  "title": {
+    "en": "Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning",
+    "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L3",
+  "moduleId": "D01-L3-M08",
+  "chapterId": "D01-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 62,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "D01-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning example and preserve units, assumptions and significant figures.",
+      "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Circulation is the organized movement of water across the surface, interior and boundaries of ocean basins. Wind stress, Earth rotation, pressure gradients, density differences, tides and topography combine; the useful model depends on scale and balance.",
+      "sections": [
+        {
+          "id": "coriolis",
+          "heading": "Coriolis effect is a frame effect",
+          "paragraphs": [
+            "In a rotating Earth frame, moving air and water appear deflected relative to a local straight-line path. The Coriolis parameter f = 2Ω sin φ depends on Earth’s rotation rate Ω and latitude φ. It is zero at the equator and changes sign across it.",
+            "Coriolis is not a sideways force that replaces pressure gradients or wind stress. It becomes important when its timescale competes with acceleration, friction, pressure-gradient and other terms in the momentum balance."
+          ],
+          "bullets": [
+            "Northern aur Southern Hemisphere deflections ke signs opposite hote hain.",
+            "Coordinate system ke saath sign convention state karna zaroori hai."
+          ]
+        },
+        {
+          "id": "ekman",
+          "heading": "Ekman transport and coastal upwelling",
+          "paragraphs": [
+            "Wind stress is transmitted downward through frictional coupling in an idealized Ekman layer. The depth-integrated transport is directed approximately 90° to the wind in the ideal Northern or Southern Hemisphere sign convention. Along a coast, that transport can move surface water offshore and draw deeper water upward.",
+            "Upwelling brings colder, nutrient-rich water toward the surface in many regions, but local productivity depends on light, nutrient ratios, biology and timing. A circulation arrow is a hypothesis about a balance, not proof of a local vertical flux."
+          ],
+          "bullets": [
+            "Ekman spiral aur Ekman transport related hain, identical diagrams nahi.",
+            "Coastal orientation aur hemisphere upwelling/downwelling sign determine karte hain."
+          ]
+        },
+        {
+          "id": "gyres-overturning",
+          "heading": "Gyres and thermohaline circulation",
+          "paragraphs": [
+            "Wind-driven subtropical gyres combine surface stress, Coriolis effect, basin boundaries and pressure gradients. Western boundary currents can be narrow and fast compared with broad interior return flow. Basin geometry is essential; the same wind pattern does not create the same circulation in every basin.",
+            "Thermohaline circulation is driven by density differences associated with temperature and salinity. Deep water formation, sinking, mixing, spreading and upwelling connect basins over long times. “Global conveyor belt” is a useful teaching metaphor, not a single rigid pipe or a complete predictive model."
+          ],
+          "bullets": [
+            "North Atlantic aur Southern Ocean processes multiple basins connect karte hain.",
+            "Deep currents surface currents se slower aur continuously observe karna harder hota hai."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Circulation ocean basins ki surface, interior aur boundaries par water ki organized movement hai. Wind stress, Earth rotation, pressure gradients, density differences, tides aur topography combine karte hain; useful model scale aur balance par depend karta hai.",
+      "sections": [
+        {
+          "id": "coriolis",
+          "heading": "Coriolis effect frame effect hai",
+          "paragraphs": [
+            "Northern and Southern Hemisphere deflections have opposite signs.",
+            "The sign convention must be stated with the coordinate system."
+          ]
+        },
+        {
+          "id": "ekman",
+          "heading": "Ekman transport aur coastal upwelling",
+          "paragraphs": [
+            "Ekman spiral and Ekman transport are related but not identical diagrams.",
+            "Coastal orientation and hemisphere determine the upwelling/downwelling sign."
+          ]
+        },
+        {
+          "id": "gyres-overturning",
+          "heading": "Gyres aur thermohaline circulation",
+          "paragraphs": [
+            "North Atlantic and Southern Ocean processes connect multiple basins.",
+            "Deep currents are slower and harder to observe continuously than surface currents."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Coriolis parameter",
+      "definition": {
+        "en": "f = 2Ω sin φ, the latitude-dependent rotational parameter in many geophysical balances.",
+        "hinglish": "f = 2Ω sin φ, geophysical balances mein latitude-dependent rotational parameter."
+      }
+    },
+    {
+      "term": "Ekman transport",
+      "definition": {
+        "en": "Depth-integrated wind-driven transport in an idealized frictional rotating layer.",
+        "hinglish": "Idealized frictional rotating layer mein depth-integrated wind-driven transport."
+      }
+    },
+    {
+      "term": "Gyre",
+      "definition": {
+        "en": "A large-scale basin circulation pattern shaped by wind, rotation, pressure gradients and boundaries.",
+        "hinglish": "Wind, rotation, pressure gradients aur boundaries se shaped large-scale basin circulation pattern."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M08-CORIOLIS",
+      "latex": "f = 2\\Omega \\sin\\phi",
+      "caption": {
+        "en": "Coriolis parameter for a rotating Earth frame.",
+        "hinglish": "Rotating Earth frame ke liye Coriolis parameter."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "f",
+          "name": {
+            "en": "Coriolis parameter",
+            "hinglish": "Coriolis parameter"
+          },
+          "unit": "s⁻¹",
+          "meaning": {
+            "en": "latitude-dependent rotational parameter",
+            "hinglish": "latitude-dependent rotational parameter"
+          }
+        },
+        {
+          "symbol": "\\Omega",
+          "name": {
+            "en": "Earth rotation rate",
+            "hinglish": "Earth rotation rate"
+          },
+          "unit": "s⁻¹",
+          "meaning": {
+            "en": "angular rotation rate",
+            "hinglish": "angular rotation rate"
+          }
+        },
+        {
+          "symbol": "\\phi",
+          "name": {
+            "en": "latitude",
+            "hinglish": "latitude"
+          },
+          "unit": "degree or rad",
+          "meaning": {
+            "en": "geographic latitude",
+            "hinglish": "geographic latitude"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EQ-D01-M08-EKMAN",
+      "latex": "M_E \\approx \\frac{\\tau}{\\rho |f|}",
+      "caption": {
+        "en": "Idealized magnitude of depth-integrated Ekman transport per unit width.",
+        "hinglish": "Depth-integrated Ekman transport per unit width ka idealized magnitude."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "M_E",
+          "name": {
+            "en": "Ekman transport",
+            "hinglish": "Ekman transport"
+          },
+          "unit": "m²/s",
+          "meaning": {
+            "en": "transport per unit width",
+            "hinglish": "per unit width transport"
+          }
+        },
+        {
+          "symbol": "\\tau",
+          "name": {
+            "en": "wind stress",
+            "hinglish": "wind stress"
+          },
+          "unit": "N/m²",
+          "meaning": {
+            "en": "surface stress applied by wind",
+            "hinglish": "wind se surface stress"
+          }
+        },
+        {
+          "symbol": "\\rho",
+          "name": {
+            "en": "seawater density",
+            "hinglish": "seawater density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "representative density",
+            "hinglish": "representative density"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "Coriolis parameter",
+            "hinglish": "Coriolis parameter"
+          },
+          "unit": "s⁻¹",
+          "meaning": {
+            "en": "rotational parameter magnitude",
+            "hinglish": "rotational parameter magnitude"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M08-EKMAN",
+      "title": {
+        "en": "Estimate Ekman transport magnitude at 20° latitude",
+        "hinglish": "20° latitude par Ekman transport magnitude estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "τ = 0.10 N/m²",
+          "hinglish": "τ = 0.10 N/m²"
+        },
+        {
+          "en": "ρ = 1025 kg/m³, Ω = 7.292 × 10⁻⁵ s⁻¹, φ = 20°",
+          "hinglish": "ρ = 1025 kg/m³, Ω = 7.292 × 10⁻⁵ s⁻¹, φ = 20°"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Compute |f| = 2Ω sin(20°) ≈ 4.99 × 10⁻⁵ s⁻¹.",
+          "hinglish": "|f| = 2Ω sin(20°) ≈ 4.99 × 10⁻⁵ s⁻¹ compute karo."
+        },
+        {
+          "en": "M_E ≈ 0.10 / (1025 × 4.99 × 10⁻⁵) ≈ 1.96 m²/s.",
+          "hinglish": "M_E ≈ 0.10 / (1025 × 4.99 × 10⁻⁵) ≈ 1.96 m²/s."
+        },
+        {
+          "en": "The sign and direction still require hemisphere, wind direction and coastline geometry.",
+          "hinglish": "Sign aur direction ke liye hemisphere, wind direction aur coastline geometry chahiye."
+        }
+      ],
+      "result": {
+        "en": "The idealized transport magnitude is approximately 1.96 m²/s per unit width.",
+        "hinglish": "Idealized transport magnitude approximately 1.96 m²/s per unit width hai."
+      },
+      "interpretation": {
+        "en": "This is not a local current speed and cannot alone predict upwelling intensity.",
+        "hinglish": "Yeh local current speed nahi hai aur akela upwelling intensity predict nahi kar sakta."
+      },
+      "significantFigures": {
+        "en": "Three significant figures match the rounded inputs and model scope.",
+        "hinglish": "Three significant figures rounded inputs aur model scope se match karte hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning: original oceanographic visual",
+        "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning with labelled ocean variables and process stages.",
+        "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L3-M08-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L3-M08-AN01",
+      "type": "circulation-map",
+      "title": {
+        "en": "Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning visual model",
+        "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Surface-current knowledge changes drift estimates for AUVs, floats, debris studies and shipboard sampling.",
+      "hinglish": "Surface-current knowledge AUVs, floats, debris studies aur shipboard sampling ke drift estimates change karta hai."
+    },
+    {
+      "en": "Hydrographic surveys need tide, wind, current and density context before interpreting repeat lines as seafloor change.",
+      "hinglish": "Hydrographic surveys ko repeat lines ko seafloor change interpret karne se pehle tide, wind, current aur density context chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "ADCP, surface drifter, satellite altimeter, tide gauge, wind sensor, Argo float and current-meter mooring.",
+      "hinglish": "ADCP, surface drifter, satellite altimeter, tide gauge, wind sensor, Argo float aur current-meter mooring."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L3-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning relationship to compute the requested quantity.",
+        "hinglish": "Worked Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning relationship use karke requested quantity compute karo."
+      },
+      "answer": 1.96,
+      "unit": "m²/s",
+      "tolerance": 0.0196,
+      "explanation": {
+        "en": "The worked example gives 1.96 m²/s; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 1.96 m²/s deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M08-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L3-M08-F01",
+      "front": {
+        "en": "What boundary must be stated for Ocean Circulation Dynamics: Coriolis, Ekman transport and overturning?",
+        "hinglish": "Ocean Circulation Dynamics: Coriolis, Ekman transport aur overturning ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M08-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M08-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-WAVES-CURRENTS-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "Currents: Waves and the Coriolis Effect",
+      "urlOrDoi": "https://oceanservice.noaa.gov/education/tutorial_currents/lessons/currents_tutorial.pdf",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-WAVES",
+        "D01-C-CORIOLIS",
+        "D01-C-EKMAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "The educational tutorial introduces waves, wind, Coriolis and Ekman ideas; it does not replace regional wave-current modelling.",
+        "hinglish": "Educational tutorial waves, wind, Coriolis aur Ekman ideas introduce karta hai; regional wave-current modelling ka replacement nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CURRENTS-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is a current?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/current.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-CURRENTS",
+        "D01-C-THERMOHALINE"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA identifies tides, wind and density differences as major drivers; actual current fields require observations and models.",
+        "hinglish": "NOAA tides, wind aur density differences ko major drivers batata hai; actual current fields ko observations aur models chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-UNESCO-IOC-GOOS-2026",
+      "authority": "UNESCO Intergovernmental Oceanographic Commission",
+      "title": "Essential Ocean Variables and GOOS",
+      "urlOrDoi": "https://www.ioc.unesco.org/en/articles/essential-ocean-variables",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-EOV",
+        "D01-C-OBSERVING"
+      ],
+      "scopeAndLimitations": {
+        "en": "UNESCO-IOC describes coordinated ocean observing and Essential Ocean Variables; the framework does not guarantee that every local mission measures every variable.",
+        "hinglish": "UNESCO-IOC coordinated observing aur Essential Ocean Variables describe karta hai; framework guarantee nahi karta ki har local mission har variable measure karega."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L3-M07-C01-L01",
+    "D01-L3-M09-C01-L01"
+  ]
+}

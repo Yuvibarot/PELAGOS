@@ -1,0 +1,625 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L2-M04-C01-L01",
+  "title": {
+    "en": "Physical Oceanography: observing a moving water column",
+    "hinglish": "Physical Oceanography: moving water column ko observe karna"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L2",
+  "moduleId": "D01-L2-M04",
+  "chapterId": "D01-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 50,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "D01-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Physical Oceanography: observing a moving water column with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Physical Oceanography: moving water column ko observe karna ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Physical Oceanography: observing a moving water column example and preserve units, assumptions and significant figures.",
+      "hinglish": "Physical Oceanography: moving water column ko observe karna ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Physical Oceanography: observing a moving water column to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Physical Oceanography: moving water column ko observe karna ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Physical oceanography links measurable fields—temperature, salinity, density, pressure, velocity, sea level and heat—to the motion of seawater. The central skill is not memorizing a list of variables; it is deciding which variable, reference and scale answer a field question.",
+      "sections": [
+        {
+          "id": "fields",
+          "heading": "State variables and scales",
+          "paragraphs": [
+            "A vertical CTD cast samples a profile, an ADCP estimates velocity along acoustic bins, a tide gauge records water level at a point, and a satellite observes a surface property over a wide area. Each measurement has a footprint, sampling interval, coordinate system and uncertainty.",
+            "A field can be scalar, such as temperature, or vector, such as current velocity. It can be Eulerian—measured at a fixed location—or Lagrangian—followed with a drifting platform. Confusing these viewpoints can create a false story about transport."
+          ],
+          "bullets": [
+            "Depth ya pressure, latitude/longitude, time aur quality state always record karo.",
+            "Regional average observations se construct hota hai, direct sensor reading nahi."
+          ]
+        },
+        {
+          "id": "heat",
+          "heading": "Heat content and stratification",
+          "paragraphs": [
+            "The simple heat relation Q = mc_pΔT estimates energy required to change a water mass temperature. In the ocean, heat content depends on density, heat capacity, volume, reference temperature and the depth interval. Mixing and advection move heat, while surface fluxes exchange heat with the atmosphere.",
+            "The relation is useful for dimensional reasoning, but not a complete climate budget. A field interpretation must state whether the value is a local parcel estimate, a layer integral, an anomaly relative to climatology or a model output."
+          ],
+          "bullets": [
+            "Temperature anomaly stated reference se departure hota hai.",
+            "Heat energy hai; temperature state variable hai."
+          ]
+        },
+        {
+          "id": "field-connection",
+          "heading": "From physical oceanography to survey decisions",
+          "paragraphs": [
+            "Hydrographers use depth, tide, sound speed and current context to understand where a sensor is and what the water column is doing. Underwater navigation may need a pressure reference and a sound-speed profile; a science expedition may need to sample above, within and below a thermocline.",
+            "A survey line is a decision about coverage. If a current, front or stratified layer is moving during the occupation, repeated observations may no longer represent the same water mass. This is why timestamps, station logs and metadata are part of physical oceanography, not administrative extras."
+          ],
+          "bullets": [
+            "Same instrument different deployment plan se different questions answer kar sakta hai.",
+            "Mission design mein observation aur inference ko separate karna chahiye."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Physical oceanography measurable fields—temperature, salinity, density, pressure, velocity, sea level aur heat—ko seawater motion se link karti hai. Central skill variables ki list yaad karna nahi, balki field question ke liye kaunsa variable, reference aur scale useful hai decide karna hai.",
+      "sections": [
+        {
+          "id": "fields",
+          "heading": "State variables aur scales",
+          "paragraphs": [
+            "Always record depth or pressure, latitude/longitude, time and quality state.",
+            "A regional average is a construction from observations, not a direct sensor reading."
+          ]
+        },
+        {
+          "id": "heat",
+          "heading": "Heat content aur stratification",
+          "paragraphs": [
+            "Temperature anomaly means departure from a stated reference.",
+            "Heat is energy; temperature is a state variable."
+          ]
+        },
+        {
+          "id": "field-connection",
+          "heading": "Physical oceanography se survey decisions tak",
+          "paragraphs": [
+            "The same instrument can answer different questions with a different deployment plan.",
+            "Mission design must separate observation from inference."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Eulerian observation",
+      "definition": {
+        "en": "Measurement made at a fixed location while water moves past the sensor.",
+        "hinglish": "Fixed location par measurement jab water sensor ke paas move karta hai."
+      }
+    },
+    {
+      "term": "Lagrangian observation",
+      "definition": {
+        "en": "Measurement made by following a moving water parcel or drifting platform.",
+        "hinglish": "Moving water parcel ya drifting platform ko follow karke measurement."
+      }
+    },
+    {
+      "term": "Heat content",
+      "definition": {
+        "en": "Energy associated with the thermal state of a specified water mass or layer.",
+        "hinglish": "Specified water mass ya layer ki thermal state se associated energy."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M04-HEAT",
+      "latex": "Q = \\rho V c_p \\Delta T",
+      "caption": {
+        "en": "Layer heat estimate using density, volume, heat capacity and temperature change.",
+        "hinglish": "Density, volume, heat capacity aur temperature change se layer heat estimate."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": {
+            "en": "heat energy",
+            "hinglish": "heat energy"
+          },
+          "unit": "J",
+          "meaning": {
+            "en": "energy change of the selected layer",
+            "hinglish": "selected layer ka energy change"
+          }
+        },
+        {
+          "symbol": "\\rho",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "representative water density",
+            "hinglish": "representative water density"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "volume",
+            "hinglish": "volume"
+          },
+          "unit": "m³",
+          "meaning": {
+            "en": "layer volume",
+            "hinglish": "layer volume"
+          }
+        },
+        {
+          "symbol": "c_p",
+          "name": {
+            "en": "specific heat capacity",
+            "hinglish": "specific heat capacity"
+          },
+          "unit": "J/(kg·K)",
+          "meaning": {
+            "en": "heat capacity per mass",
+            "hinglish": "per mass heat capacity"
+          }
+        },
+        {
+          "symbol": "\\Delta T",
+          "name": {
+            "en": "temperature change",
+            "hinglish": "temperature change"
+          },
+          "unit": "K",
+          "meaning": {
+            "en": "change relative to the chosen reference",
+            "hinglish": "chosen reference ke relative change"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M04-HEAT",
+      "title": {
+        "en": "Estimate heat added to a 100 m³ layer",
+        "hinglish": "100 m³ layer mein added heat estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "ρ = 1025 kg/m³",
+          "hinglish": "ρ = 1025 kg/m³"
+        },
+        {
+          "en": "V = 100 m³, cₚ = 4000 J/(kg·K), ΔT = 1 K",
+          "hinglish": "V = 100 m³, cₚ = 4000 J/(kg·K), ΔT = 1 K"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use Q = ρVcₚΔT.",
+          "hinglish": "Q = ρVcₚΔT use karo."
+        },
+        {
+          "en": "Q = (1025)(100)(4000)(1) J = 410,000,000 J.",
+          "hinglish": "Q = (1025)(100)(4000)(1) J = 410,000,000 J."
+        },
+        {
+          "en": "Report the rounded estimate as 4.10 × 10⁸ J.",
+          "hinglish": "Rounded estimate 4.10 × 10⁸ J report karo."
+        }
+      ],
+      "result": {
+        "en": "The layer heat change is approximately 4.10 × 10⁸ J.",
+        "hinglish": "Layer heat change approximately 4.10 × 10⁸ J hai."
+      },
+      "interpretation": {
+        "en": "The estimate is for a defined layer and temperature change, not the whole ocean or a forecast.",
+        "hinglish": "Estimate defined layer aur temperature change ke liye hai, whole ocean ya forecast ke liye nahi."
+      },
+      "significantFigures": {
+        "en": "Three significant figures match the stated density and heat-capacity precision.",
+        "hinglish": "Three significant figures stated density aur heat-capacity precision se match karte hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Physical Oceanography: observing a moving water column: original oceanographic visual",
+        "hinglish": "Physical Oceanography: moving water column ko observe karna: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Physical Oceanography: observing a moving water column with labelled ocean variables and process stages.",
+        "hinglish": "Physical Oceanography: moving water column ko observe karna ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L2-M04-AN01",
+      "type": "ocean-process",
+      "title": {
+        "en": "Physical Oceanography: observing a moving water column visual model",
+        "hinglish": "Physical Oceanography: moving water column ko observe karna visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Sound-speed and density profiles help hydrographic survey teams interpret sonar geometry and underwater position estimates.",
+      "hinglish": "Sound-speed aur density profiles hydrographic survey teams ko sonar geometry aur underwater position estimates interpret karne mein help karte hain."
+    },
+    {
+      "en": "A research vessel combines CTD, ADCP and meteorological measurements to connect water-column state with forcing.",
+      "hinglish": "Research vessel CTD, ADCP aur meteorological measurements combine karke water-column state ko forcing se connect karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "CTD, ADCP, tide gauge, thermistor chain, satellite altimeter and shipboard meteorological sensors.",
+      "hinglish": "CTD, ADCP, tide gauge, thermistor chain, satellite altimeter aur shipboard meteorological sensors."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Physical Oceanography: observing a moving water column relationship to compute the requested quantity.",
+        "hinglish": "Worked Physical Oceanography: moving water column ko observe karna relationship use karke requested quantity compute karo."
+      },
+      "answer": 418000000,
+      "unit": "J",
+      "tolerance": 4180000,
+      "explanation": {
+        "en": "The worked example gives 418000000 J; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 418000000 J deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Physical Oceanography: observing a moving water column in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Physical Oceanography: moving water column ko observe karna use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Physical Oceanography: observing a moving water column is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Physical Oceanography: moving water column ko observe karna scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L2-M04-F01",
+      "front": {
+        "en": "What boundary must be stated for Physical Oceanography: observing a moving water column?",
+        "hinglish": "Physical Oceanography: moving water column ko observe karna ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M04-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L2-M04-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-UNESCO-IOC-GOOS-2026",
+      "authority": "UNESCO Intergovernmental Oceanographic Commission",
+      "title": "Essential Ocean Variables and GOOS",
+      "urlOrDoi": "https://www.ioc.unesco.org/en/articles/essential-ocean-variables",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-EOV",
+        "D01-C-OBSERVING"
+      ],
+      "scopeAndLimitations": {
+        "en": "UNESCO-IOC describes coordinated ocean observing and Essential Ocean Variables; the framework does not guarantee that every local mission measures every variable.",
+        "hinglish": "UNESCO-IOC coordinated observing aur Essential Ocean Variables describe karta hai; framework guarantee nahi karta ki har local mission har variable measure karega."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-THERMOCLINE-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is a thermocline?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/thermocline.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-THERMOCLINE",
+        "D01-C-STRATIFICATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The page describes the mixed layer, thermocline and deep temperature profile; local profiles vary seasonally, geographically and with forcing.",
+        "hinglish": "Page mixed layer, thermocline aur deep profile describe karta hai; local profiles season, location aur forcing se vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA National Ocean Service",
+      "title": "Hydrography and nautical charts tutorial",
+      "urlOrDoi": "https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts07_hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-HYDROGRAPHY",
+        "D01-C-NAVIGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA connects waves, tides, currents and seabed measurements to hydrography; survey accuracy and navigation use require chart, datum and uncertainty controls.",
+        "hinglish": "NOAA waves, tides, currents aur seabed measurements ko hydrography se connect karta hai; survey accuracy aur navigation use ko chart, datum aur uncertainty controls chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M02-C01-L01",
+    "D01-L2-M06-C01-L01"
+  ]
+}

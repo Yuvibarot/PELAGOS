@@ -31,12 +31,26 @@ test('department detail lazy-loads the full blueprint record', async ({ page }) 
   await expect(page.getByText('D03-L1-M01', { exact: true })).toBeVisible();
 });
 
-test('reference lesson renders bilingual content, equation and animation controls', async ({ page }) => {
+test('D01 seawater lesson renders bilingual content, equation, dataset and animation controls', async ({ page }) => {
   await page.goto('/lessons/D01-L1-M02-C01-L01');
-  await expect(page.getByRole('heading', { name: /Ocean Pressure/i })).toBeVisible();
+  await expect(page.locator('h1').filter({ hasText: 'Seawater, Properties and Layers' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Play animation' })).toBeVisible();
   await expect(page.getByText('Learning objectives')).toBeVisible();
   await expect(page.locator('.katex').first()).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
+});
+
+test('D01 ocean visuals expose cross-section, wave, profile and circulation surfaces', async ({ page }) => {
+  const routesAndHeadings = [
+    ['/lessons/D01-L1-M01-C01-L01', /Ocean Planet and Basins/i],
+    ['/lessons/D01-L1-M03-C01-L01', /Waves, Tides and Currents/i],
+    ['/lessons/D01-L3-M08-C01-L01', /Ocean Circulation Dynamics/i],
+  ] as const;
+  for (const [route, heading] of routesAndHeadings) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator('.animation-svg')).toBeVisible();
+  }
 });
 
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
@@ -110,13 +124,13 @@ test('dashboard starts with truthful local empty state', async ({ page }) => {
 
 test('cached reference lesson remains available with the network disabled', async ({ page, context }) => {
   await page.goto('/lessons/D01-L1-M02-C01-L01');
-  await expect(page.getByRole('heading', { name: /Ocean Pressure/i })).toBeVisible();
+  await expect(page.locator('h1').filter({ hasText: 'Seawater, Properties and Layers' })).toBeVisible();
   await page.evaluate(async () => { if ('serviceWorker' in navigator) await navigator.serviceWorker.ready; });
   await page.reload();
-  await expect(page.getByRole('heading', { name: /Ocean Pressure/i })).toBeVisible();
+  await expect(page.locator('h1').filter({ hasText: 'Seawater, Properties and Layers' })).toBeVisible();
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByRole('heading', { name: /Ocean Pressure/i })).toBeVisible();
+  await expect(page.locator('h1').filter({ hasText: 'Seawater, Properties and Layers' })).toBeVisible();
   await context.setOffline(false);
 });
 

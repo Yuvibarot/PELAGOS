@@ -1,0 +1,609 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L3-M07-C01-L01",
+  "title": {
+    "en": "Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans",
+    "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L3",
+  "moduleId": "D01-L3-M07",
+  "chapterId": "D01-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 58,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "D01-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans example and preserve units, assumptions and significant figures.",
+      "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The ocean and atmosphere exchange heat, momentum, water and carbon. Climate patterns emerge from coupling across scales: daily weather, seasonal monsoons, interannual ENSO variability and long-term climate change are related but not interchangeable.",
+      "sections": [
+        {
+          "id": "coupling",
+          "heading": "Heat, momentum and moisture cross the interface",
+          "paragraphs": [
+            "Wind transfers momentum to the surface ocean, while evaporation and precipitation alter heat and freshwater budgets. Sea-surface temperature feeds back on atmospheric convection and pressure patterns. The sign and size of an exchange depend on gradients, wind, humidity, waves and the averaging interval.",
+            "A surface map is not the atmosphere, and a temperature anomaly is not a complete climate explanation. Coupled interpretation needs a reference climatology, time period, region, measurement method and a mechanism connecting ocean and atmosphere."
+          ],
+          "bullets": [
+            "Air-sea fluxes har jagah directly measured nahi hote, often estimate kiye jaate hain.",
+            "Climate anomaly stated baseline ke relative hoti hai."
+          ]
+        },
+        {
+          "id": "enso",
+          "heading": "ENSO as a coupled Pacific example",
+          "paragraphs": [
+            "NOAA describes El Niño and La Niña as warm and cool phases of coupled ocean-atmosphere variability in the equatorial Pacific. Trade winds, sea-surface temperature, rainfall and subsurface heat interact. TAO moorings, satellites, floats and other platforms provide observations for detection and prediction.",
+            "A threshold such as +0.5 °C in a named region and persistence window belongs to a documented operational definition, not a universal law of nature. The correct habit is to record the index, baseline, region, date and agency definition."
+          ],
+          "bullets": [
+            "ENSO regional weather aur ecosystems ki probabilities affect karta hai; har local event determine nahi karta.",
+            "Observation networks forecasts ko support karte hain, uncertainty remove nahi karte."
+          ]
+        },
+        {
+          "id": "monsoons-poles",
+          "heading": "Monsoons and polar oceans",
+          "paragraphs": [
+            "The Indian Ocean is strongly shaped by the seasonal heating contrast between the Asian landmass and ocean. Monsoon winds reverse seasonally and alter currents, mixing and upwelling. The Arabian Sea is a useful case for connecting wind forcing, nutrient supply and regional observation design.",
+            "Polar oceans add sea ice, brine rejection, freshwater input, changing light and ice–ocean–atmosphere feedbacks. The Arctic and Southern Ocean are not interchangeable polar laboratories: basin geometry, circulation, ice edge and connections to other basins differ."
+          ],
+          "bullets": [
+            "Indian Ocean mein distinctive monsoon coupling aur basin-scale climate role hai.",
+            "Polar observations ko ice, season, platform aur access metadata chahiye."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ocean aur atmosphere heat, momentum, water aur carbon exchange karte hain. Climate patterns scales ke coupling se emerge hote hain: daily weather, seasonal monsoon, interannual ENSO variability aur long-term climate change related hain, lekin interchangeable nahi.",
+      "sections": [
+        {
+          "id": "coupling",
+          "heading": "Interface par heat, momentum aur moisture cross karte hain",
+          "paragraphs": [
+            "Air–sea fluxes are often estimated, not directly measured everywhere.",
+            "A climate anomaly is relative to a stated baseline."
+          ]
+        },
+        {
+          "id": "enso",
+          "heading": "ENSO as a coupled Pacific example",
+          "paragraphs": [
+            "ENSO affects probabilities of regional weather and ecosystems; it does not determine every local event.",
+            "Observation networks support forecasts but do not remove uncertainty."
+          ]
+        },
+        {
+          "id": "monsoons-poles",
+          "heading": "Monsoon aur polar oceans",
+          "paragraphs": [
+            "The Indian Ocean has distinctive monsoon coupling and a basin-scale climate role.",
+            "Polar observations need ice, season, platform and access metadata."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "ENSO",
+      "definition": {
+        "en": "El Niño–Southern Oscillation, a coupled ocean-atmosphere variability pattern centered in the tropical Pacific.",
+        "hinglish": "El Niño–Southern Oscillation, tropical Pacific centered coupled ocean-atmosphere variability pattern."
+      }
+    },
+    {
+      "term": "Anomaly",
+      "definition": {
+        "en": "Difference between an observation and a stated reference climatology or baseline.",
+        "hinglish": "Observation aur stated reference climatology ya baseline ke beech difference."
+      }
+    },
+    {
+      "term": "Air–sea flux",
+      "definition": {
+        "en": "Transfer of heat, momentum, water or gas across the ocean–atmosphere interface.",
+        "hinglish": "Ocean-atmosphere interface ke across heat, momentum, water ya gas ka transfer."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M07-ANOMALY",
+      "latex": "T' = T_{obs} - T_{ref}",
+      "caption": {
+        "en": "A temperature anomaly is defined relative to a chosen baseline and reference period.",
+        "hinglish": "Temperature anomaly chosen baseline aur reference period ke relative define hoti hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "T'",
+          "name": {
+            "en": "temperature anomaly",
+            "hinglish": "temperature anomaly"
+          },
+          "unit": "°C",
+          "meaning": {
+            "en": "departure from the reference",
+            "hinglish": "reference se departure"
+          }
+        },
+        {
+          "symbol": "T_{obs}",
+          "name": {
+            "en": "observed temperature",
+            "hinglish": "observed temperature"
+          },
+          "unit": "°C",
+          "meaning": {
+            "en": "measured temperature",
+            "hinglish": "measured temperature"
+          }
+        },
+        {
+          "symbol": "T_{ref}",
+          "name": {
+            "en": "reference temperature",
+            "hinglish": "reference temperature"
+          },
+          "unit": "°C",
+          "meaning": {
+            "en": "climatology or baseline value",
+            "hinglish": "climatology ya baseline value"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M07-ANOMALY",
+      "title": {
+        "en": "Compute a simple sea-surface temperature anomaly",
+        "hinglish": "Simple sea-surface temperature anomaly compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "Observed SST = 27.1 °C",
+          "hinglish": "Observed SST = 27.1 °C"
+        },
+        {
+          "en": "Reference SST = 26.4 °C",
+          "hinglish": "Reference SST = 26.4 °C"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use T' = Tobs − Tref.",
+          "hinglish": "T' = Tobs − Tref use karo."
+        },
+        {
+          "en": "T' = 27.1 − 26.4 = +0.7 °C.",
+          "hinglish": "T' = 27.1 − 26.4 = +0.7 °C."
+        },
+        {
+          "en": "State region, baseline and persistence before calling the anomaly an ENSO indicator.",
+          "hinglish": "Anomaly ko ENSO indicator kehne se pehle region, baseline aur persistence state karo."
+        }
+      ],
+      "result": {
+        "en": "The simple anomaly is +0.7 °C.",
+        "hinglish": "Simple anomaly +0.7 °C hai."
+      },
+      "interpretation": {
+        "en": "A positive local anomaly is not by itself an ENSO declaration; coupled atmospheric response and official definitions matter.",
+        "hinglish": "Positive local anomaly alone ENSO declaration nahi hai; coupled atmospheric response aur official definitions matter karte hain."
+      },
+      "significantFigures": {
+        "en": "One decimal place matches the input temperatures.",
+        "hinglish": "One decimal place input temperatures se match karta hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L3-M07-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans: original oceanographic visual",
+        "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans with labelled ocean variables and process stages.",
+        "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L3-M07-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L3-M07-AN01",
+      "type": "ocean-process",
+      "title": {
+        "en": "Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans visual model",
+        "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Monsoon-sensitive expeditions plan observations around seasonal wind, current, rainfall and access changes.",
+      "hinglish": "Monsoon-sensitive expeditions seasonal wind, current, rainfall aur access changes ke around observations plan karti hain."
+    },
+    {
+      "en": "Climate-aware navigation and ocean monitoring use anomalies, forecasts and uncertainty without treating them as deterministic route commands.",
+      "hinglish": "Climate-aware navigation anomalies, forecasts aur uncertainty use karti hai, deterministic route commands ki tarah nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "TAO mooring, weather buoy, satellite radiometer, Argo float, ice-capable vessel and atmospheric reanalysis product.",
+      "hinglish": "TAO mooring, weather buoy, satellite radiometer, Argo float, ice-capable vessel aur atmospheric reanalysis product."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L3-M07-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans relationship to compute the requested quantity.",
+        "hinglish": "Worked Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.7,
+      "unit": "°C",
+      "tolerance": 0.006999999999999999,
+      "explanation": {
+        "en": "The worked example gives 0.7 °C; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 0.7 °C deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M07-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L3-M07-F01",
+      "front": {
+        "en": "What boundary must be stated for Air–Sea Interaction and Climate: ENSO, monsoons and polar oceans?",
+        "hinglish": "Air–Sea Interaction and Climate: ENSO, monsoon aur polar oceans ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M07-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M07-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ENSO-2026",
+      "authority": "NOAA",
+      "title": "Understanding El Niño & ENSO",
+      "urlOrDoi": "https://www.noaa.gov/understanding-el-nino",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-ENSO",
+        "D01-C-TAO"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains coupled Pacific ocean-atmosphere variability and TAO observations; thresholds and operational indices can be revised, so dates and definitions must be recorded.",
+        "hinglish": "NOAA coupled Pacific ocean-atmosphere variability aur TAO observations explain karta hai; thresholds aur operational indices revise ho sakte hain, isliye dates aur definitions record karo."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-PMEL-INDIAN-OCEAN-2026",
+      "authority": "NOAA Physical Sciences Laboratory",
+      "title": "Indian Ocean Climate and the Indian Ocean Dipole",
+      "urlOrDoi": "https://www.cpc.ncep.noaa.gov/products/international/ocean_monitoring/indian/IO_monitoring_fcsts/description.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-INDIAN-OCEAN",
+        "D01-C-MONSOON"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes Indian Ocean basin variability, monsoon influence and connections with ENSO; it is a regional overview rather than a forecast for a particular coast.",
+        "hinglish": "NOAA Indian Ocean basin variability, monsoon influence aur ENSO connections describe karta hai; yeh regional overview hai, particular coast ka forecast nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-UNESCO-IOC-GOOS-2026",
+      "authority": "UNESCO Intergovernmental Oceanographic Commission",
+      "title": "Essential Ocean Variables and GOOS",
+      "urlOrDoi": "https://www.ioc.unesco.org/en/articles/essential-ocean-variables",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-EOV",
+        "D01-C-OBSERVING"
+      ],
+      "scopeAndLimitations": {
+        "en": "UNESCO-IOC describes coordinated ocean observing and Essential Ocean Variables; the framework does not guarantee that every local mission measures every variable.",
+        "hinglish": "UNESCO-IOC coordinated observing aur Essential Ocean Variables describe karta hai; framework guarantee nahi karta ki har local mission har variable measure karega."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L3-M08-C01-L01",
+    "D01-L4-M10-C01-L01"
+  ]
+}

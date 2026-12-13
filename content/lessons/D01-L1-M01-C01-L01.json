@@ -1,0 +1,594 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L1-M01-C01-L01",
+  "title": {
+    "en": "Ocean Planet and Basins: from exploration to a connected ocean",
+    "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L1",
+  "moduleId": "D01-L1-M01",
+  "chapterId": "D01-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 42,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "en": "Explain Ocean Planet and Basins: from exploration to a connected ocean with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Ocean Planet and Basins: from exploration to a connected ocean example and preserve units, assumptions and significant figures.",
+      "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Ocean Planet and Basins: from exploration to a connected ocean to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Oceanography begins with a scale shift: the shoreline is a local boundary inside one connected, moving ocean. Historical soundings, biology, chemistry, physics and modern robots are different ways of asking questions about that system.",
+      "sections": [
+        {
+          "id": "history",
+          "heading": "How exploration became ocean science",
+          "paragraphs": [
+            "People have always used coasts and seas for travel, food and cultural exchange, but systematic ocean science required repeatable measurements. NOAA’s historical timeline highlights soundings, dredges, tide and current studies, chemical measurements and the 1872–1876 HMS Challenger expedition as part of the transition from isolated voyages to coordinated investigation.",
+            "The instrument matters as much as the ship. A sounding line, thermometer, salinometer, CTD, satellite, float or remotely operated vehicle samples a different part of the ocean and introduces different limits. A good learner asks what was measured, where, when, with which reference and with what uncertainty."
+          ]
+        },
+        {
+          "id": "basins",
+          "heading": "Basins, shelves and depth zones",
+          "paragraphs": [
+            "Continental shelves, slopes, abyssal plains, ridges and trenches shape pathways for water, sediment, life and sound. The Pacific, Atlantic, Indian, Arctic and Southern names describe major regions of the connected ocean; boundaries are geographic and conventional, not watertight walls.",
+            "Depth zones are teaching labels that organize light, pressure, temperature and ecology. The epipelagic or sunlit zone is not a fixed global layer, and deep-ocean boundaries vary with latitude, season and local conditions. NOAA reports a rounded global mean depth and a much deeper Challenger Deep in the western Pacific, which is why a single “average ocean” picture is insufficient."
+          ],
+          "bullets": [
+            "Continental shelf: land ke paas shallow margin.",
+            "Abyssal plain: broad deep seafloor region.",
+            "Trench: aksar plate convergence se associated narrow, very deep depression."
+          ]
+        },
+        {
+          "id": "case-studies",
+          "heading": "Six basins, six field questions",
+          "paragraphs": [
+            "The Indian Ocean invites questions about monsoon winds and basin asymmetry; the Arabian Sea about seasonal upwelling and productivity; the Pacific about ENSO, trenches and the largest basin scale; the Atlantic about overturning and western boundary currents; the Arctic about sea ice, freshwater and changing access; and the Southern Ocean about the Antarctic Circumpolar Current and exchange between basins.",
+            "These are not six disconnected subjects. A hydrographic expedition may cross several basins, carry the same CTD package, and still need a new sampling plan because bathymetry, stratification, ice, weather and water masses change. Oceanography is the practice of connecting local evidence to a global system without erasing regional differences."
+          ],
+          "bullets": [
+            "Case studies questions hain, har basin mein ek hi mechanism dominant hone ka claim nahi.",
+            "Map mein projection, date, depth aur data provenance retain rehna chahiye."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Oceanography scale shift se start hoti hai: shoreline ek local boundary hai ek connected, moving ocean ke andar. Historical soundings, biology, chemistry, physics aur modern robots us system ke baare mein questions poochne ke alag tareeqe hain.",
+      "sections": [
+        {
+          "id": "history",
+          "heading": "Exploration ocean science kaise bani",
+          "paragraphs": [
+            "Logon ne hamesha coasts aur seas ko travel, food aur cultural exchange ke liye use kiya, lekin systematic ocean science ko repeatable measurements chahiye the. NOAA historical timeline soundings, dredges, tide aur current studies, chemical measurements aur 1872–1876 HMS Challenger expedition ko isolated voyages se coordinated investigation ki transition ka part batata hai.",
+            "Ship se zyada instrument bhi important hota hai. Sounding line, thermometer, salinometer, CTD, satellite, float ya remotely operated vehicle ocean ke different parts sample karte hain aur different limits introduce karte hain. Learner ko poochna chahiye: kya measure hua, kahan, kab, kis reference ke saath aur kitni uncertainty ke saath?"
+          ]
+        },
+        {
+          "id": "basins",
+          "heading": "Basins, shelves aur depth zones",
+          "paragraphs": [
+            "Continental shelf: shallow margin adjacent to land.",
+            "Abyssal plain: broad deep seafloor region.",
+            "Trench: narrow, very deep depression often associated with plate convergence."
+          ]
+        },
+        {
+          "id": "case-studies",
+          "heading": "Six basins, six field questions",
+          "paragraphs": [
+            "Case studies are questions, not claims that one mechanism dominates every basin.",
+            "A map must retain projection, date, depth and data provenance."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Ocean basin",
+      "definition": {
+        "en": "A large depression of the ocean floor bounded by continental margins and/or ridges.",
+        "hinglish": "Ocean floor ka large depression jo continental margins aur/ya ridges se bounded hota hai."
+      }
+    },
+    {
+      "term": "Oceanography",
+      "definition": {
+        "en": "Interdisciplinary study of the ocean’s physical, chemical, biological and geological systems.",
+        "hinglish": "Ocean ke physical, chemical, biological aur geological systems ka interdisciplinary study."
+      }
+    },
+    {
+      "term": "Bathymetry",
+      "definition": {
+        "en": "Measurement and representation of underwater depth and seafloor shape.",
+        "hinglish": "Underwater depth aur seafloor shape ki measurement aur representation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M01-OCEAN-AREA",
+      "latex": "f_{ocean} = \\frac{A_{ocean}}{A_{Earth}} \\times 100",
+      "caption": {
+        "en": "An area fraction converts a global map into a stated percentage; it does not describe depth or volume.",
+        "hinglish": "Area fraction global map ko stated percentage mein convert karta hai; depth ya volume describe nahi karta."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "f_{ocean}",
+          "name": {
+            "en": "ocean surface fraction",
+            "hinglish": "ocean surface fraction"
+          },
+          "unit": "%",
+          "meaning": {
+            "en": "share of Earth surface covered by ocean",
+            "hinglish": "Earth surface ka ocean-covered share"
+          }
+        },
+        {
+          "symbol": "A_{ocean}",
+          "name": {
+            "en": "ocean area",
+            "hinglish": "ocean area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "area classified as ocean under the chosen boundary convention",
+            "hinglish": "chosen boundary convention ke under ocean classified area"
+          }
+        },
+        {
+          "symbol": "A_{Earth}",
+          "name": {
+            "en": "Earth surface area",
+            "hinglish": "Earth surface area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "reference surface area",
+            "hinglish": "reference surface area"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M01-AREA",
+      "title": {
+        "en": "Convert a rounded ocean-area fraction",
+        "hinglish": "Rounded ocean-area fraction convert karo"
+      },
+      "knownValues": [
+        {
+          "en": "A ocean / A Earth = 0.71 (rounded teaching value)",
+          "hinglish": "A ocean / A Earth = 0.71 (rounded teaching value)"
+        },
+        {
+          "en": "The result is a surface-area fraction, not a volume fraction.",
+          "hinglish": "Result surface-area fraction hai, volume fraction nahi."
+        }
+      ],
+      "steps": [
+        {
+          "en": "Multiply the fraction by 100: 0.71 × 100 = 71.",
+          "hinglish": "Fraction ko 100 se multiply karo: 0.71 × 100 = 71."
+        },
+        {
+          "en": "Report the rounded value as 71%.",
+          "hinglish": "Rounded value 71% report karo."
+        }
+      ],
+      "result": {
+        "en": "The rounded teaching estimate is 71% of Earth’s surface.",
+        "hinglish": "Rounded teaching estimate Earth surface ka 71% hai."
+      },
+      "interpretation": {
+        "en": "The number helps scale intuition; it says nothing about local depth, volume, biology or navigability.",
+        "hinglish": "Number scale intuition deta hai; local depth, volume, biology ya navigability ke baare mein kuch nahi batata."
+      },
+      "significantFigures": {
+        "en": "Two significant digits are appropriate because 0.71 is explicitly rounded.",
+        "hinglish": "Do significant digits appropriate hain kyunki 0.71 explicitly rounded hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Ocean Planet and Basins: from exploration to a connected ocean: original oceanographic visual",
+        "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Ocean Planet and Basins: from exploration to a connected ocean with labelled ocean variables and process stages.",
+        "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L1-M01-AN01",
+      "type": "ocean-cross-section",
+      "title": {
+        "en": "Ocean Planet and Basins: from exploration to a connected ocean visual model",
+        "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A research vessel chooses stations from basin geometry, weather windows and scientific questions.",
+      "hinglish": "Research vessel basin geometry, weather windows aur scientific questions se stations choose karta hai."
+    },
+    {
+      "en": "Underwater navigation needs a depth reference, bathymetric chart and position estimate rather than a generic basin label.",
+      "hinglish": "Underwater navigation ko generic basin label ke bajay depth reference, bathymetric chart aur position estimate chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Research vessel, echo sounder, multibeam sonar, dredge, CTD rosette and autonomous vehicle.",
+      "hinglish": "Research vessel, echo sounder, multibeam sonar, dredge, CTD rosette aur autonomous vehicle."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L1-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Ocean Planet and Basins: from exploration to a connected ocean relationship to compute the requested quantity.",
+        "hinglish": "Worked Ocean Planet and Basins: exploration se connected ocean tak relationship use karke requested quantity compute karo."
+      },
+      "answer": 71,
+      "unit": "%",
+      "tolerance": 0.71,
+      "explanation": {
+        "en": "The worked example gives 71 %; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 71 % deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L1-M01-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Ocean Planet and Basins: from exploration to a connected ocean in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Ocean Planet and Basins: exploration se connected ocean tak use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Ocean Planet and Basins: from exploration to a connected ocean is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Ocean Planet and Basins: exploration se connected ocean tak scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L1-M01-F01",
+      "front": {
+        "en": "What boundary must be stated for Ocean Planet and Basins: from exploration to a connected ocean?",
+        "hinglish": "Ocean Planet and Basins: exploration se connected ocean tak ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L1-M01-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L1-M01-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-OCEAN-HISTORY-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "History of Ocean Exploration",
+      "urlOrDoi": "https://origin.oceanexplorer.noaa.gov/history/exploration/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-HISTORY",
+        "D01-C-EXPLORATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA provides a historical overview of mapping, tides, currents, biology, chemistry and ocean-atmosphere research; it is not a complete global history of every culture or expedition.",
+        "hinglish": "NOAA mapping, tides, currents, biology, chemistry aur ocean-atmosphere research ka historical overview deta hai; yeh har culture ya expedition ki complete global history nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CHALLENGER-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Breakthrough Years: the Challenger expedition",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/history/timeline-the-breakthrough-years-1866-1922/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-CHALLENGER",
+        "D01-C-BATHYMETRY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The timeline supports the 1872–1876 Challenger context and early sounding/instrumentation; dates and interpretation should be checked against expedition literature.",
+        "hinglish": "Timeline 1872–1876 Challenger context aur early sounding/instrumentation support karta hai; dates aur interpretation expedition literature se check honi chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-ONE-OCEAN-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How many oceans are there?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/howmanyoceans.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-BASINS",
+        "D01-C-SOUTHERN-OCEAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains the one connected ocean and the naming/boundary convention for five named regions; boundaries are partly conventional and may differ by authority.",
+        "hinglish": "NOAA connected global ocean aur five named regions ki naming/boundary convention explain karta hai; boundaries authority ke hisaab se differ kar sakti hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-OCEAN-DEPTH-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "How deep is the ocean?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-DEPTH-ZONES",
+        "D01-C-MARIANA"
+      ],
+      "scopeAndLimitations": {
+        "en": "The page gives a rounded average ocean depth and Challenger Deep context; it is not a substitute for a local bathymetric grid or datum definition.",
+        "hinglish": "Page rounded average depth aur Challenger Deep context deta hai; local bathymetric grid ya datum definition ka substitute nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M02-C01-L01"
+  ]
+}

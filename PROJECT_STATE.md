@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
-**Snapshot:** 2026-12-12
-**Phase:** Phase 05 — D18 Electronics, Control & Instrumentation authoring batch
-**Overall status:** `D18 bounded authoring batch and five electronics/control laboratories implemented; scientific, bilingual and accessibility review remains queued`
+**Snapshot:** 2026-12-13
+**Phase:** Phase 05 — D01 Oceanography & Ocean Science authoring batch
+**Overall status:** `D01 bounded authoring batch, ocean visuals and sourced observation extracts implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -16,6 +16,7 @@
 - The D16 batch adds 11 structured bilingual lesson packages spanning school-level revision through master's preparation, with eight local mathematics laboratories and marine applications.
 - The D17 batch adds 11 structured bilingual lesson packages covering mechanics, fluid statics/dynamics, waves, thermal transport, optics, electricity, magnetism and physical-model validation, with seven local physics experiments.
 - The D18 batch adds 11 structured bilingual lesson packages covering circuits, components, embedded systems, interfaces, sampling, signal processing, feedback, state-space control, fault detection, marine reliability and research-prototyping boundaries, with five local electronics/control laboratories.
+- The D01 batch adds 11 structured bilingual lesson packages covering exploration history, ocean basins and depth zones, seawater properties, pressure, stratification, waves, tides, tsunamis, circulation, chemistry, carbon, climate, polar oceans, deep sea, observations, models and reproducible analysis. It adds ocean-specific SVG visuals and a provenance-labelled WOD observation extract.
 
 ## Phase 01 and Phase 02 completed
 
@@ -39,15 +40,17 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 38 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 48 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Thirty-eight lessons now have authored packages: five reference lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 226 curriculum manifest records are still blueprints.
+- Forty-eight lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 216 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
+- D01 lessons, ocean visuals and the WOD observation extract are `needs-verification`; source candidates and provenance are recorded, but no D01 claim is scientifically approved or published.
 - D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - D17 experiments are bounded educational models with static SVG fallbacks; they are not vessel, aircraft, spacecraft, pressure-hull, propulsion or instrument-certification tools.
 - D18 laboratories are bounded educational models with static SVG fallbacks; they are not electrical design, marine connector qualification, pressure-system, propulsion, vehicle-tuning or instrument-certification tools.
+- D01 visuals are bounded educational SVG/state models; they are not forecasts, navigation displays, bathymetric products, emergency warning systems or instrument-calibration certificates. The bundled WOD extract is a four-row teaching subset, not a climatology.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -71,8 +74,9 @@
 | D-014 | Mathematics laboratories keep calculation logic local to the validated lesson contract and expose assumptions/limitations beside the visual | Makes the educational model inspectable and keeps scientific computation separate from persistence and route code | Accepted |
 | D-015 | D17 uses the same lesson-level laboratory contract for bounded physics experiments | Keeps interactive mechanics and fluid reasoning data-driven, accessible and visibly limited without introducing a heavy simulation dependency | Accepted |
 | D-016 | D18 uses five explicit lesson-level laboratory kinds for circuit, calibration, sampling, filtering and PID intuition | Covers the requested electronics/control mechanisms while keeping calculations inspectable, low-memory and clearly non-operational | Accepted |
+| D-017 | D01 uses ocean-specific animation types and an explicit dataset record with provenance, source URL, local asset path and limitations | Makes cross-sections, profiles, waves, circulation and real observation extracts visible without confusing an educational model with an operational product | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D18 packages and five laboratories together with the still-open D16 and D17 gates: verify circuit/control equations, numerical answers, source passages, Roman-script Hinglish parity, electrical safety boundaries, marine reliability wording, keyboard/screen-reader behavior and static fallbacks. Do not begin another department until these review gates are recorded.
+**Exact next action:** Human-review the 11 D01 packages, ocean-specific visuals and WOD observation extract together with the still-open D16, D17 and D18 gates: verify ocean equations, numerical answers, sample-data transcription, source passages, regional case studies, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin another department until these review gates are recorded.
 

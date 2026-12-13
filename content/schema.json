@@ -126,7 +126,7 @@
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string", "minLength": 1 },
-        "type": { "enum": ["pressure-column", "buoyancy-forces", "sonar-echo", "coordinate-grid", "navigation-fusion", "physics-process"] },
+        "type": { "enum": ["pressure-column", "buoyancy-forces", "sonar-echo", "coordinate-grid", "navigation-fusion", "physics-process", "ocean-cross-section", "depth-profile", "wave-tide", "circulation-map", "ocean-process"] },
         "title": { "$ref": "#/$defs/localizedText" },
         "mechanism": { "$ref": "#/$defs/localizedText" },
         "controls": { "type": "array", "minItems": 3, "items": { "enum": ["play", "pause", "restart", "step-forward", "step-back", "speed"] } },
@@ -167,6 +167,34 @@
         "assumptions": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } },
         "limitations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } },
         "sourceRequirement": { "type": "string", "minLength": 1 }
+      }
+    },
+    "datasetColumn": {
+      "type": "object",
+      "required": ["id", "label", "unit"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "$ref": "#/$defs/localizedText" },
+        "unit": { "type": "string", "minLength": 1 }
+      }
+    },
+    "dataset": {
+      "type": "object",
+      "required": ["id", "title", "description", "provenance", "sourceUrl", "sourceCredit", "dataStatus", "columns", "rows", "limitations"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "$ref": "#/$defs/localizedText" },
+        "description": { "$ref": "#/$defs/localizedText" },
+        "provenance": { "$ref": "#/$defs/localizedText" },
+        "sourceUrl": { "type": "string", "format": "uri-reference", "minLength": 1 },
+        "sourceCredit": { "type": "string", "minLength": 1 },
+        "assetPath": { "type": "string", "minLength": 1 },
+        "dataStatus": { "enum": ["observed", "illustrative"] },
+        "columns": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/datasetColumn" } },
+        "rows": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["id", "values"], "additionalProperties": false, "properties": { "id": { "type": "string", "minLength": 1 }, "values": { "type": "array", "minItems": 1, "items": { "type": "string" } } } } },
+        "limitations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } }
       }
     },
     "careerRelevance": {
@@ -249,6 +277,7 @@
         "media": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/media" } },
         "animations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/animation" } },
         "laboratories": { "type": "array", "items": { "$ref": "#/$defs/laboratory" } },
+        "datasets": { "type": "array", "items": { "$ref": "#/$defs/dataset" } },
         "applications": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/localizedText" } },
         "equipment": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/localizedText" } },
         "misconceptions": { "type": "array", "minItems": 2, "items": { "type": "object", "required": ["misconception", "correction"], "additionalProperties": false, "properties": { "misconception": { "$ref": "#/$defs/localizedText" }, "correction": { "$ref": "#/$defs/localizedText" } } } },

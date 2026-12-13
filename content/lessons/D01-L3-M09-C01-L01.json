@@ -1,0 +1,621 @@
+{
+  "contentType": "lesson",
+  "id": "D01-L3-M09-C01-L01",
+  "title": {
+    "en": "Ocean Models and Uncertainty: from equations to defensible inference",
+    "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak"
+  },
+  "departmentId": "D01",
+  "levelId": "D01-L3",
+  "moduleId": "D01-L3-M09",
+  "chapterId": "D01-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    },
+    {
+      "id": "D01-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies the ocean vocabulary, units, observation literacy or research boundary needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye required ocean vocabulary, units, observation literacy ya research boundary provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Ocean Models and Uncertainty: from equations to defensible inference with a defined ocean region, variable, scale and evidence boundary.",
+      "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak ko defined ocean region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Ocean Models and Uncertainty: from equations to defensible inference example and preserve units, assumptions and significant figures.",
+      "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Ocean Models and Uncertainty: from equations to defensible inference to ocean observations, hydrographic surveys, underwater navigation or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak ko ocean observations, hydrographic surveys, underwater navigation ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "An ocean model is a representation built for a purpose. It can be a hand equation, a profile interpolation, a circulation model, an acoustic ray trace or a coupled climate simulation. The scientific question is whether the model is adequate for the claim being made.",
+      "sections": [
+        {
+          "id": "model",
+          "heading": "Build the boundary before the equation",
+          "paragraphs": [
+            "A model needs a domain, coordinates, variables, initial state, boundary conditions, parameters and a time step or scale. A simplified hydrostatic relation can illuminate pressure with depth, while a numerical ocean model may solve conservation equations on a grid. Both are useful only within stated assumptions.",
+            "Model complexity is not the same as truth. More grid cells can reduce one discretization error while leaving uncertain forcing, parameterization, boundary data or observation bias."
+          ],
+          "bullets": [
+            "State karo kya resolved hai aur kya parameterized.",
+            "Measured input, derived variable aur model output ko separate karo."
+          ]
+        },
+        {
+          "id": "uncertainty",
+          "heading": "Uncertainty, error and validation",
+          "paragraphs": [
+            "Uncertainty describes incomplete knowledge or variability; error is the difference from a reference that may itself be uncertain. Validation compares model output with independent observations under an agreed metric and scope. A close fit to one profile is not proof of general skill.",
+            "Hydrographic and navigation work also needs datum, calibration, latency, coverage and environmental uncertainty. A numerical output should carry units, significant figures, a confidence or uncertainty statement where available, and a failure mode that a learner can recognize."
+          ],
+          "bullets": [
+            "Possible ho to independent check use karo.",
+            "Residual patterns missing physics ya data problems reveal kar sakte hain."
+          ]
+        },
+        {
+          "id": "navigation-survey",
+          "heading": "Why simplified equations cease to be accurate",
+          "paragraphs": [
+            "The constant-density pressure model fails when density gradients matter; a straight acoustic path fails when sound speed refracts; a steady-current assumption fails during tides or weather forcing; a map-based position estimate fails when datum, timing or sensor biases are ignored.",
+            "For underwater navigation and hydrographic surveys, the safe academic move is to list the missing term and the observation that would test it. Do not turn a teaching model into an operational navigation command or a structural safety decision."
+          ],
+          "bullets": [
+            "Model boundary result ka part hai, baad ki apology nahi.",
+            "Best next measurement us uncertainty par depend karta hai jo decision ko dominate karti hai."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ocean model ek purpose ke liye banaya gaya representation hai. Yeh hand equation, profile interpolation, circulation model, acoustic ray trace ya coupled climate simulation ho sakta hai. Scientific question yeh hai ki claim ke liye model adequate hai ya nahi.",
+      "sections": [
+        {
+          "id": "model",
+          "heading": "Equation se pehle boundary build karo",
+          "paragraphs": [
+            "State what is resolved and what is parameterized.",
+            "Separate measured input, derived variable and model output."
+          ]
+        },
+        {
+          "id": "uncertainty",
+          "heading": "Uncertainty, error aur validation",
+          "paragraphs": [
+            "Use an independent check when possible.",
+            "Residual patterns can reveal missing physics or data problems."
+          ]
+        },
+        {
+          "id": "navigation-survey",
+          "heading": "Simplified equations kahan inaccurate ho jaati hain",
+          "paragraphs": [
+            "A model boundary is part of the result, not an apology after it.",
+            "The best next measurement depends on the uncertainty that dominates the decision."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Parameterization",
+      "definition": {
+        "en": "Representing unresolved processes with a simplified relationship and parameters.",
+        "hinglish": "Unresolved processes ko simplified relationship aur parameters se represent karna."
+      }
+    },
+    {
+      "term": "Residual",
+      "definition": {
+        "en": "Difference between an observation and the corresponding model or prediction value.",
+        "hinglish": "Observation aur corresponding model/prediction value ke beech difference."
+      }
+    },
+    {
+      "term": "Validation",
+      "definition": {
+        "en": "Evidence-based comparison of a model against observations for a defined purpose and scope.",
+        "hinglish": "Defined purpose aur scope ke liye model ko observations se evidence-based compare karna."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D01-M09-RMSE",
+      "latex": "RMSE = \\sqrt{\\frac{1}{n}\\sum_{i=1}^{n}(x_i - \\hat{x}_i)^2}",
+      "caption": {
+        "en": "Root-mean-square error summarizes residual magnitude for a stated dataset and metric.",
+        "hinglish": "Root-mean-square error stated dataset aur metric ke residual magnitude ko summarize karta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "RMSE",
+          "name": {
+            "en": "root-mean-square error",
+            "hinglish": "root-mean-square error"
+          },
+          "unit": "same as x",
+          "meaning": {
+            "en": "aggregate residual metric",
+            "hinglish": "aggregate residual metric"
+          }
+        },
+        {
+          "symbol": "x_i",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "same as x",
+          "meaning": {
+            "en": "observed value",
+            "hinglish": "observed value"
+          }
+        },
+        {
+          "symbol": "\\hat{x}_i",
+          "name": {
+            "en": "model value",
+            "hinglish": "model value"
+          },
+          "unit": "same as x",
+          "meaning": {
+            "en": "corresponding model output",
+            "hinglish": "corresponding model output"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "sample count",
+            "hinglish": "sample count"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "number of paired values",
+            "hinglish": "paired values ki sankhya"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D01-M09-RMSE",
+      "title": {
+        "en": "Compute RMSE for two temperature residuals",
+        "hinglish": "Do temperature residuals ka RMSE compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "Observed values: 10.0 °C and 11.0 °C",
+          "hinglish": "Observed values: 10.0 °C aur 11.0 °C"
+        },
+        {
+          "en": "Model values: 9.5 °C and 11.0 °C",
+          "hinglish": "Model values: 9.5 °C aur 11.0 °C"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Residuals are 0.5 °C and 0.0 °C; squared residuals are 0.25 and 0.",
+          "hinglish": "Residuals 0.5 °C aur 0.0 °C hain; squared residuals 0.25 aur 0 hain."
+        },
+        {
+          "en": "RMSE = √((0.25 + 0) / 2) = √0.125 ≈ 0.354 °C.",
+          "hinglish": "RMSE = √((0.25 + 0) / 2) = √0.125 ≈ 0.354 °C."
+        },
+        {
+          "en": "Round to 0.35 °C if the comparison precision supports it.",
+          "hinglish": "Agar comparison precision support kare to 0.35 °C round karo."
+        }
+      ],
+      "result": {
+        "en": "The two-point RMSE is approximately 0.354 °C.",
+        "hinglish": "Two-point RMSE approximately 0.354 °C hai."
+      },
+      "interpretation": {
+        "en": "The metric does not show bias direction, spatial coverage or whether observations are independent.",
+        "hinglish": "Metric bias direction, spatial coverage ya observations independent hain ya nahi nahi dikhata."
+      },
+      "significantFigures": {
+        "en": "Three decimals are retained for the worked calculation; reporting precision is a review choice.",
+        "hinglish": "Worked calculation mein three decimals retain hain; reporting precision is a review choice."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D01-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected ocean mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected ocean mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Ocean Models and Uncertainty: from equations to defensible inference: original oceanographic visual",
+        "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak: original oceanographic visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Ocean Models and Uncertainty: from equations to defensible inference with labelled ocean variables and process stages.",
+        "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak ke liye labelled ocean variables aur process stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; scientific context sources are listed below.",
+      "animationId": "D01-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D01-L3-M09-AN01",
+      "type": "ocean-process",
+      "title": {
+        "en": "Ocean Models and Uncertainty: from equations to defensible inference visual model",
+        "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one ocean mechanism so the learner can step through variables, observations and model boundaries.",
+        "hinglish": "Yeh original procedural visual ek ocean mechanism isolate karta hai taaki learner variables, observations aur model boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Define",
+            "hinglish": "Define"
+          },
+          "detail": {
+            "en": "Define the ocean region, depth, time, variable and observation boundary.",
+            "hinglish": "Ocean region, depth, time, variable aur observation boundary define karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Forcing",
+            "hinglish": "Forcing"
+          },
+          "detail": {
+            "en": "Add the dominant forcing or gradient: wind, gravity, density, heat, chemistry or basin geometry.",
+            "hinglish": "Dominant forcing ya gradient add karo: wind, gravity, density, heat, chemistry ya basin geometry."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Response",
+            "hinglish": "Response"
+          },
+          "detail": {
+            "en": "Inspect the movement, profile, exchange or signal while keeping the units visible.",
+            "hinglish": "Units visible rakhte hue movement, profile, exchange ya signal inspect karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Compare the visual with observations, assumptions and the stated limitation before making a claim.",
+            "hinglish": "Claim karne se pehle visual ko observations, assumptions aur stated limitation se compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled diagram, equation, worked example and data table remain available without animation.",
+        "hinglish": "Labelled diagram, equation, worked example aur data table animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a bounded teaching model, not a forecast, navigation display, bathymetric product or operational warning system.",
+          "hinglish": "Visual bounded teaching model hai, forecast, navigation display, bathymetric product ya operational warning system nahi."
+        },
+        {
+          "en": "Local conditions, unresolved scales, data gaps and instrument effects are omitted unless the lesson states them.",
+          "hinglish": "Local conditions, unresolved scales, data gaps aur instrument effects omit hain jab tak lesson unhe state na kare."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A bathymetric workflow compares sound-speed assumptions, tide corrections and repeat-survey residuals.",
+      "hinglish": "Bathymetric workflow sound-speed assumptions, tide corrections aur repeat-survey residuals compare karta hai."
+    },
+    {
+      "en": "An underwater navigation system combines model predictions with independent sensors and quality states rather than trusting one estimate.",
+      "hinglish": "Underwater navigation system one estimate trust karne ke bajay model predictions ko independent sensors aur quality states ke saath combine karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Numerical ocean model, data-assimilation system, multibeam sonar, CTD, navigation filter and quality-control dashboard.",
+      "hinglish": "Numerical ocean model, data-assimilation system, multibeam sonar, CTD, navigation filter aur quality-control dashboard."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "The named oceans are separate bodies of water with hard natural walls.",
+        "hinglish": "Named oceans separate water bodies hain jinke hard natural walls hote hain."
+      },
+      "correction": {
+        "en": "The Earth has one connected ocean; basin names describe geography, history and conventions layered on continuous water.",
+        "hinglish": "Earth ka ek connected ocean hai; basin names geography, history aur conventions ko describe karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A single profile or map is the ocean state everywhere.",
+        "hinglish": "Ek profile ya map poore ocean ka state everywhere batata hai."
+      },
+      "correction": {
+        "en": "Profiles are local observations; coverage, time, quality flags and interpolation determine what can be generalized.",
+        "hinglish": "Profiles local observations hain; coverage, time, quality flags aur interpolation se generalization decide hoti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Every current is caused by wind alone.",
+        "hinglish": "Har current sirf wind se cause hota hai."
+      },
+      "correction": {
+        "en": "Wind, tides, density differences, basin geometry and Earth rotation interact; the dominant mechanism depends on scale and location.",
+        "hinglish": "Wind, tides, density differences, basin geometry aur Earth rotation interact karte hain; dominant mechanism scale aur location par depend karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses bounded models and labels observations, estimates and interpretations separately.",
+      "hinglish": "Lesson bounded models use karta hai aur observations, estimates aur interpretations ko alag label karta hai."
+    },
+    {
+      "en": "SI units are preferred; regional conventions, datums and climatologies must be stated before comparison.",
+      "hinglish": "SI units preferred hain; comparison se pehle regional conventions, datums aur climatologies state karne hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A teaching visual is not a forecast, navigation display, bathymetric product, emergency system or instrument calibration certificate.",
+      "hinglish": "Teaching visual forecast, navigation display, bathymetric product, emergency system ya instrument calibration certificate nahi hai."
+    },
+    {
+      "en": "Local ocean conditions vary with season, latitude, bathymetry, weather, river input, ice and measurement method.",
+      "hinglish": "Local ocean conditions season, latitude, bathymetry, weather, river input, ice aur measurement method se vary karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic Technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Collects, checks and documents ocean profiles, water levels and instrument metadata.",
+        "hinglish": "Ocean profiles, water levels aur instrument metadata collect, check aur document karta hai."
+      }
+    },
+    {
+      "role": "Physical Oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses observations, dynamical models and uncertainty to explain ocean motion and climate.",
+        "hinglish": "Observations, dynamical models aur uncertainty se ocean motion aur climate explain karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Needs water-column, tide, current and seabed context before producing defensible survey products.",
+        "hinglish": "Defensible survey products banane se pehle water-column, tide, current aur seabed context chahiye."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects provenance, quality flags, reproducible workflows and regional ocean datasets.",
+        "hinglish": "Provenance, quality flags, reproducible workflows aur regional ocean datasets connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D01-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Ocean Models and Uncertainty: from equations to defensible inference relationship to compute the requested quantity.",
+        "hinglish": "Worked Ocean Models and Uncertainty: equations se defensible inference tak relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.5,
+      "unit": "°C",
+      "tolerance": 0.005,
+      "explanation": {
+        "en": "The worked example gives 0.5 °C; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 0.5 °C deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Ocean Models and Uncertainty: from equations to defensible inference in a real ocean survey or expedition?",
+        "hinglish": "Real ocean survey ya expedition mein Ocean Models and Uncertainty: equations se defensible inference tak use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, variable, depth, time, platform, units, quality state, uncertainty and an independent check; state what the model does not claim.",
+        "hinglish": "Region, variable, depth, time, platform, units, quality state, uncertainty aur independent check name karo; model kya claim nahi karta state karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated ocean model, observation provenance, units and the listed D01 sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Ocean Models and Uncertainty: from equations to defensible inference is a scoped ocean-science model, not the whole ocean system.",
+      "Observation provenance, units, time, depth, quality state and uncertainty travel with every number.",
+      "Use visuals to reason, then check the source, assumptions and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Ocean Models and Uncertainty: equations se defensible inference tak scoped ocean-science model hai, poora ocean system nahi.",
+      "Har number ke saath observation provenance, units, time, depth, quality state aur uncertainty rakho.",
+      "Visual se reasoning karo, phir field claim se pehle source, assumptions aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D01-L3-M09-F01",
+      "front": {
+        "en": "What boundary must be stated for Ocean Models and Uncertainty: from equations to defensible inference?",
+        "hinglish": "Ocean Models and Uncertainty: equations se defensible inference tak ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, depth, time, variable, platform and what the model does not claim.",
+        "hinglish": "Region, depth, time, variable, platform aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M09-F02",
+      "front": {
+        "en": "Why do observations need metadata?",
+        "hinglish": "Observations ko metadata kyun chahiye?"
+      },
+      "back": {
+        "en": "Metadata connects a value to its location, time, method, units, quality state and provenance.",
+        "hinglish": "Metadata value ko location, time, method, units, quality state aur provenance se connect karta hai."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    },
+    {
+      "id": "D01-L3-M09-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into an operational navigation, survey, warning or structural decision.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational navigation, survey, warning ya structural decision mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation and the listed D01 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NCEI-WOD23-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "World Ocean Database",
+      "urlOrDoi": "https://www.ncei.noaa.gov/products/world-ocean-database",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-WOD",
+        "D01-C-OCEAN-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "WOD23 is a quality-controlled public archive with historical and contemporary profiles; quality flags, methods, missing values and interpolation choices must remain visible.",
+        "hinglish": "WOD23 quality-controlled public archive hai jisme historical aur contemporary profiles hain; quality flags, methods, missing values aur interpolation choices visible rehni chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ARGO-GDAC-2026",
+      "authority": "Argo Data Management Team",
+      "title": "Data from GDACs",
+      "urlOrDoi": "https://argo.ucsd.edu/data/data-from-gdacs/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-ARGO",
+        "D01-C-QC"
+      ],
+      "scopeAndLimitations": {
+        "en": "Argo GDACs provide official NetCDF profile, trajectory, metadata and technical files; learners must inspect variable names and quality-control flags.",
+        "hinglish": "Argo GDACs official NetCDF profile, trajectory, metadata aur technical files dete hain; learners ko variable names aur quality-control flags inspect karne chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA National Ocean Service",
+      "title": "Hydrography and nautical charts tutorial",
+      "urlOrDoi": "https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts07_hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D01-C-HYDROGRAPHY",
+        "D01-C-NAVIGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA connects waves, tides, currents and seabed measurements to hydrography; survey accuracy and navigation use require chart, datum and uncertainty controls.",
+        "hinglish": "NOAA waves, tides, currents aur seabed measurements ko hydrography se connect karta hai; survey accuracy aur navigation use ko chart, datum aur uncertainty controls chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D01 authored batch: 3 bilingual explanatory sections, an ocean-specific visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D01-L4-M11-C01-L01"
+  ]
+}
