@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D09 Submarines & Manned Submersibles Phase 09 authoring batch implemented; D01–D09/D16/D17/D18 review gates open before the next department
+**Status:** D10 Oceanographic Instruments & Sensors Phase 10 authoring batch implemented; D01–D10/D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -113,6 +113,13 @@
 - [x] Add official WHOI/NDSF, OceanX, Triton, U.S. Naval History, ISRO and MoES source candidates, a clearly illustrative status CSV and a six-deliverable human-exploration portfolio capstone.
 - [x] Validate D09 record structure, stable IDs, prerequisite references, equations, numerical answers, source candidates, laboratory parameters, status labels, synthetic-data provenance and non-operational boundaries.
 - [ ] Human-review D09 pressure and buoyancy reasoning, vehicle status dates, Alvin/OceanX/Limiting Factor/Trieste/MATSYA-6000 wording, source passages, numerical answers, pilot-pathway claims, bilingual naturalness, accessibility and the explicit no-design/no-emergency boundary before publication.
+
+- [x] Author the D10 batch: one substantive bilingual package for each of its 11 modules, covering CTD, ADCP, Argo, drifting and moored buoys, tide and wave sensors, chemical/optical/acoustic sensors, samplers, cameras, hydrophones, loggers, telemetry, calibration, uncertainty, biofouling and observatories.
+- [x] Add eight procedural D10 instrument SVG visuals for families, sensor response, CTD profiles, sampling payloads, quality workflows, calibration, and observatory integration.
+- [x] Add a searchable local equipment encyclopedia plus four bounded D10 laboratories: CTD profile, ADCP current visualization, sensor calibration and ocean buoy monitoring.
+- [x] Add checked NOAA, OOI, Argo, NOAA NDBC/Tides and Ocean Best Practices source candidates, two clearly synthetic sensor CSVs and practical interpretation exercises.
+- [x] Validate D10 record structure, stable IDs, prerequisites, equations, numerical answers, source candidates, bilingual parity, synthetic-data labels and non-operational boundaries.
+- [ ] Human-review D10 instrument principles, CTD/ADCP/Argo/buoy claims, calibration and uncertainty equations, source passages, biofouling wording, numerical answers, bilingual naturalness, accessibility and field-operation boundaries before publication.
 
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.

@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 09 verification framework active; 132 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.16.0
+**Status:** Phase 10 verification framework active; 143 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.17.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -339,6 +339,26 @@ These official research, government and operator pages were opened and checked o
 | `REF-NDSF-ALVIN-SAFETY-2026` | National Deep Submergence Facility | [Alvin safety overview](https://ndsf.whoi.edu/alvin-safety/) | Pressure-awareness and safety-culture context without emergency procedure | Checked; human review queued |
 
 The D09 records use these source IDs with explicit scope-and-limitations text. Human review must verify pressure and buoyancy equations, historical/operational/development status labels, current programme wording, case-study source passages, pilot-pathway and career language, synthetic status-table labels, Hinglish parity, static visual alternatives, accessibility and the prohibition on pressure-hull design, life-support modification and emergency guidance before any record can advance beyond `needs-verification`.
+
+## Phase 10 D10 checked source records
+
+These official observing, education, data-service and best-practice pages were opened and checked on **2026-12-13** while authoring Oceanographic Instruments & Sensors. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, calibration constants, instrument performance, data quality, translation or field procedures are scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NOAA-CTD-2026` | NOAA Ocean Exploration | [CTD](https://oceanexplorer.noaa.gov/technology/ctd/) | CTD purpose, probes, deployment platforms and water-column context | Checked; human review queued |
+| `REF-NOAA-NISKIN-2026` | NOAA Ocean Exploration | [How to sample water from the deep sea](https://oceanexplorer.noaa.gov/expedition-feature/okeanos-ex2101-features-ctd/) | CTD rosette and Niskin discrete-sampling context | Checked; human review queued |
+| `REF-OOI-ADCP-2026` | Ocean Observatories Initiative | [Instruments](https://oceanobservatories.org/instruments/) | ADCP, velocity, CTD, oxygen, fluorometer, pH, wave and hydrophone catalogue context | Checked; human review queued |
+| `REF-OOI-INSTRUMENTS-2026` | Ocean Observatories Initiative | [Instruments](https://oceanobservatories.org/instruments/) | Instrument families and fixed/mobile observatory platforms | Checked; human review queued |
+| `REF-OOI-DATA-STREAMS-2026` | Ocean Observatories Initiative | [Understanding data streams and parameters](https://oceanobservatories.org/knowledgebase/understanding-data-streams-and-parameters/) | Reference designators, telemetered and recovered data streams | Checked; human review queued |
+| `REF-ARGO-PROGRAMME-2026` | Argo Program Office | [What makes a float part of Argo?](https://argo.ucsd.edu/about/what-makes-a-float-part-of-argo/) | Core profiling scope, measured variables, transparency and data-management context | Checked; human review queued |
+| `REF-ARGO-TELEMETRY-2026` | Argo Program Office | [Telecommunications systems](https://argo.ucsd.edu/how-do-floats-work/telecommunications-systems/) | Float profile storage, surface location and satellite transmission context | Checked; human review queued |
+| `REF-NOAA-NDBC-2026` | NOAA National Data Buoy Center | [National Data Buoy Center](https://www.ndbc.noaa.gov/) | Buoy observation portal context and real-data exercise boundary | Checked; human review queued |
+| `REF-NOAA-TIDES-2026` | NOAA Tides & Currents | [Water levels and tide products](https://tidesandcurrents.noaa.gov/products.html) | Tide-gauge water-level, datum and product-status context | Checked; human review queued |
+| `REF-OCEAN-BEST-PRACTICES-2026` | Ocean Best Practices System | [QARTOD temperature and salinity manual](https://repository.oceanbestpractices.org/bitstream/handle/11329/269/qartod_temperature_salinity_manual.pdf?isAllowed=y&sequence=1) | Quality assurance, calibration, fouling and maintenance evidence | Checked; human review queued |
+| `REF-IOC-INSTRUMENT-GUIDE-1975` | IOC / Ocean Best Practices System | [Guide to oceanographic and marine meteorological instruments and observing practices](https://legacy.repository.oceanbestpractices.org/bitstream/handle/11329/176/m004_english%5B1%5D.pdf?isAllowed=y&sequence=1) | Measurement accuracy, systematic/random error and observing-practice concepts | Checked; human review queued |
+
+The D10 records use these source IDs with explicit scope-and-limitations text. Human review must verify direct-versus-derived measurement wording, CTD/ADCP/Argo/buoy/tide-gauge claims, response and calibration equations, units, biofouling and maintenance language, source passages, synthetic CSV labels, Hinglish parity, static visual alternatives, accessibility and the explicit non-operational boundary before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

@@ -1,6 +1,6 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in Phase 01 foundation
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 10 D10 batch
 **Last updated:** 2026-12-13
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
@@ -109,4 +109,14 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-100 | D09 pilot pathway and rarity | Pilot roles, supervised training and historical selectivity are employer- and time-specific | Verify NDSF pathway sources, label historical examples, avoid universal acceptance statistics and review career wording | Open |
 | RQ-101 | D09 laboratories and visuals | Component explorer, pressure proxy, buoyancy model and observation simulator need accessibility and model review | Test controls, static labels, keyboard flow, reduced motion, visual semantics and non-operational boundaries | Open |
 | RQ-102 | D09 bilingual parity and capstone | Roman-script Hinglish, case-study provenance and human-exploration ethics need human review | Compare objectives, equations, dates, status labels, source IDs, captions, focus flow and safety language | Open |
+| RQ-103 | D10 instrument families and measured quantities | Direct measurements, proxies and derived products can be conflated across CTD, oxygen, pH, optical and acoustic sensors | Verify each instrument’s physical principle, component description, quantity, unit, output and source scope | Open |
+| RQ-104 | D10 CTD and Niskin sampling | CTD profiles and discrete water samples require alignment, trigger, pressure/depth and handling context | Recheck NOAA passages, profile language, pressure proxy units and non-SOP boundary | Open |
+| RQ-105 | D10 ADCP current visualization | Range-bin arrows can be mistaken for parcel trajectories or navigation-grade currents | Verify Doppler, scatterer, beam, blanking-distance and platform-motion wording | Open |
+| RQ-106 | D10 Argo, drifting and moored platforms | Platform names, cycles, telemetry and sampling geometry are programme- and model-specific | Recheck Argo and OOI scope, avoid inventing manufacturer specifications and preserve time-bounded wording | Open |
+| RQ-107 | D10 tide, wave, optical, chemical and acoustic sensors | Units, scales, proxy interpretation and environmental effects vary by sensor and product | Verify pH scale, oxygen/fluorescence/turbidity/hydrophone limitations and NOAA tide datum language | Open |
+| RQ-108 | D10 calibration, drift and uncertainty | Linear calibration, response-time and repeated-measurement examples may be overgeneralized | Recalculate examples, confirm uncertainty vocabulary and ensure calibration is not presented as certification | Open |
+| RQ-109 | D10 biofouling, maintenance and data quality | A smooth or telemetered record can conceal fouling, drift, clock or quality problems | Review QARTOD/IOC guidance, flags, maintenance history and raw-record preservation wording | Open |
+| RQ-110 | D10 synthetic datasets and practical exercises | Synthetic CTD/buoy rows could be mistaken for NOAA or OOI observations | Check local CSV labels, source-context wording, dataset cards and quality-gap annotation | Open |
+| RQ-111 | D10 equipment encyclopedia and laboratories | Search cards and toy labs need accessibility, keyboard, reduced-motion and mobile review | Test filtering, labels, static fallbacks, units, focus order and non-operational boundary | Open |
+| RQ-112 | D10 bilingual parity and careers | Roman-script Hinglish and role distinctions need human naturalness and scope review | Compare objectives, terms, equations, examples, source IDs and career wording before publication | Open |
 

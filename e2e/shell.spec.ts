@@ -260,6 +260,35 @@ test('D09 manned submersibles exposes case studies, pressure visuals and bounded
   await expect(page.getByText(/MATSYA-6000/i).first()).toBeVisible();
 });
 
+test('D10 oceanographic instruments exposes the encyclopedia, sensor labs and provenance-labelled profiles', async ({ page }) => {
+  const routesAndVisuals = [
+    ['/lessons/D10-L1-M01-C01-L01', /Measuring the ocean: questions before instruments/i, '.instrument-families-svg'],
+    ['/lessons/D10-L1-M03-C01-L01', /Calibration as trust/i, '.instrument-calibration-svg'],
+    ['/lessons/D10-L2-M04-C01-L01', /CTD and water sampling/i, '.ctd-profile-svg'],
+    ['/lessons/D10-L2-M05-C01-L01', /Optical, acoustic and chemical sensors/i, '.sampling-payload-svg'],
+    ['/lessons/D10-L3-M07-C01-L01', /Sensor physics and response/i, '.sensor-response-svg'],
+    ['/lessons/D10-L3-M09-C01-L01', /Instrument integration/i, '.instrument-observatory-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndVisuals) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D10-L1-M01-C01-L01');
+  await expect(page.getByRole('heading', { name: /Scientific equipment encyclopedia/i })).toBeVisible();
+  await expect(page.getByRole('textbox', { name: /Search scientific equipment/i })).toBeVisible();
+  await expect(page.getByText(/CTD rosette/i).first()).toBeVisible();
+  await page.goto('/lessons/D10-L2-M04-C01-L01');
+  await expect(page.getByRole('heading', { name: /Synthetic CTD profile explorer/i })).toBeVisible();
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await page.goto('/lessons/D10-L2-M05-C01-L01');
+  await expect(page.getByRole('heading', { name: /ADCP current-bin visualization/i })).toBeVisible();
+  await expect(page.locator('.instrument-adcp-current-lab-svg')).toBeVisible();
+  await page.goto('/lessons/D10-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Ocean buoy monitoring view/i })).toBeVisible();
+  await expect(page.getByText(/synthetic buoy record/i).first()).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

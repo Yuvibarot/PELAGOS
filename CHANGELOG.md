@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.17.0 — Phase 10 D10 Oceanographic Instruments & Sensors batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D10 lesson packages covering instrument families, CTD and Niskin sampling, ADCP, Argo, drifting/moored buoys, tide and wave sensors, pressure/temperature/conductivity, oxygen, pH, fluorometry, turbidity, cameras, hydrophones, telemetry, data loggers, calibration, uncertainty, biofouling and observatories.
+- Added eight procedural instrument SVG visuals, a searchable 23-entry equipment encyclopedia, and four bounded laboratories for CTD profiles, ADCP current bins, sensor calibration and buoy monitoring.
+- Added checked NOAA Ocean Exploration, OOI, Argo, NOAA NDBC/Tides and Ocean Best Practices source candidates plus two clearly synthetic, locally bundled CTD/buoy datasets with units, quality labels and limitations; no manufacturer specifications or live products are inferred.
+- Added D10 schema/registry, numerical/source, bilingual-parity, provenance and Playwright coverage; all D10 packages remain `needs-verification` pending human scientific, language, accessibility and field-boundary review.
+
 ## 0.16.0 — Phase 09 D09 Submarines & Manned Submersibles batch — 2026-12-13
 
 - Preserved the complete D09 buoyancy reference lesson and added 10 schema-validated bilingual packages covering underwater-exploration history, submarines versus submersibles, HOVs, pressure and pressure-hull concepts, buoyancy/ballast/trim/stability, propulsion, depth sensing, navigation, communication, cockpit instrumentation, life-support principles, scientific observation, launch/recovery, safety culture, certification awareness, case studies, pilot pathways and human-exploration ethics.

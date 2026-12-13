@@ -11,8 +11,8 @@ import d09Portfolio from '../../content/projects/D09-MANNED-SUBMERSIBLE-EXPLORAT
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(132);
-    expect(lessonRegistry.size).toBe(132);
+    expect(contentIntegrity.recordCount).toBe(143);
+    expect(lessonRegistry.size).toBe(143);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -104,6 +104,14 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D18-L2-M05-C01-L01')?.laboratories?.[0].kind).toBe('sampling');
     expect(lessonRegistry.get('D18-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('pid-control');
     expect(lessonRegistry.get('D18-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('filtering');
+    expect(lessonRegistry.get('D10-L1-M01-C01-L01')?.laboratories?.[0].kind).toBe('equipment-encyclopedia');
+    expect(lessonRegistry.get('D10-L2-M04-C01-L01')?.laboratories?.[0].kind).toBe('ctd-profile');
+    expect(lessonRegistry.get('D10-L2-M04-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D10-L2-M05-C01-L01')?.laboratories?.[0].kind).toBe('adcp-current-visualization');
+    expect(lessonRegistry.get('D10-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('ocean-buoy-monitoring');
+    expect(lessonRegistry.get('D10-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('instrument-sensor-calibration');
+    expect(lessonRegistry.get('D10-L3-M09-C01-L01')?.animations[0].type).toBe('instrument-observatory');
+    expect(lessonRegistry.get('D10-L4-M11-C01-L01')?.datasets).toHaveLength(2);
   });
 
   it('rejects malformed content instead of allowing a silent render failure', () => {
@@ -286,6 +294,30 @@ describe('PELAGOS lesson registry', () => {
       ['D09-L3-M09-C01-L01', 1200, 's'],
       ['D09-L4-M10-C01-L01', 60.3315, 'MPa'],
       ['D09-L4-M11-C01-L01', 8, 'blocks'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
+  });
+
+  it('checks D10 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D10-L1-M01-C01-L01', 0.5, 's'],
+      ['D10-L1-M02-C01-L01', 2, 'Hz'],
+      ['D10-L1-M03-C01-L01', 2.2, 'unit'],
+      ['D10-L2-M04-C01-L01', 5.03, 'MPa'],
+      ['D10-L2-M05-C01-L01', 20, 'dB'],
+      ['D10-L2-M06-C01-L01', 5, '%'],
+      ['D10-L3-M07-C01-L01', 0.632, 'fraction'],
+      ['D10-L3-M08-C01-L01', 0.04, 'unit'],
+      ['D10-L3-M09-C01-L01', 480, 'bit/s'],
+      ['D10-L4-M10-C01-L01', 12, 'count'],
+      ['D10-L4-M11-C01-L01', 0.141, 'unit'],
     ] as const;
     for (const [id, answer, unit] of expected) {
       const lesson = lessonRegistry.get(id);

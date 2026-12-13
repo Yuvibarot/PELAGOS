@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 09 model register; D01–D09 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.16.0
+**Status:** Phase 10 model register; D01–D10 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.17.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -237,4 +237,23 @@ These surfaces use local procedural SVG, static force/pressure proxies and synth
 | `LAB-D09-DEPTH-PRESSURE` | Depth-pressure visualizer | `p=ρgh` proxy with density/depth controls | Pa, MPa, kg/m³, m | No safe-depth, structural or dive decision |
 | `LAB-D09-STATIC-BUOYANCY` | Static buoyancy demonstration | `F_net=ρVg−mg` | N, kg, m³ | No dynamic stability, trim, ballast operation or vehicle control |
 | `LAB-D09-MISSION-OBSERVATION` | Mission observation simulator | Synthetic time/depth/pressure-proxy/observation rows | s, min, m, MPa, Hz | Not an expedition record, mission plan, sampling authorization or navigation output |
+
+## Phase 10 D10 oceanographic instrument visual, dataset and laboratory records
+
+| ID | Surface | Model basis | Primary units | Key assumptions / limitations |
+|---|---|---|---|---|
+| `VIS-D10-M01-FAMILIES` | Instrument families | Question → sensor/sampler → platform → evidence | labels | Conceptual selection map; no procurement or deployment specification |
+| `VIS-D10-M02-RESPONSE` | Sensor response | Input step → response curve → settled output | unit, s | First-order teaching sketch; no model-specific response characterization |
+| `VIS-D10-M04-CTD` | CTD profile | Pressure/depth plus temperature and conductivity profile | m, °C, PSU | Simplified profile; salinity/density products require algorithms and metadata |
+| `VIS-D10-M05-SAMPLING` | Sampling payload | Discrete sample/image/acoustic trace → context | labels | Evidence-chain sketch; no sample handling SOP |
+| `VIS-D10-M06-QUALITY` | Instrument quality | Raw record → checks → flags → archive | labels | Quality workflow; no automatic acceptance decision |
+| `VIS-D10-M08-CALIBRATION` | Calibration | Reference ↔ signal ↔ calibration function | units, counts | Defined range and condition required; no manufacturer constants inferred |
+| `VIS-D10-M09-OBSERVATORY` | Observatory integration | Platform → clock → telemetry/recovered stream | Hz, bit/s, metadata | Platform-specific architecture sketch; no live data stream |
+| `LAB-D10-EQUIPMENT-ENCYCLOPEDIA` | Equipment encyclopedia | Local searchable catalog of 23 instrument/quality entries | units, metadata | Educational comparison; no specifications or procurement advice |
+| `LAB-D10-CTD-PROFILE` | CTD profile explorer | Synthetic temperature/salinity-depth functions | m, °C, PSU | Clearly synthetic; no station or water-mass claim |
+| `LAB-D10-ADCP-CURRENT` | ADCP current visualization | Range/depth bins with conceptual velocity arrows | m/s, ° | Scatterer, beam and platform limits omitted from geometry |
+| `LAB-D10-INSTRUMENT-CALIBRATION` | Sensor calibration line | `y=ax+b` and residual to a reference | count, unit | Toy linear calibration; not a calibration certificate |
+| `LAB-D10-BUOY-MONITORING` | Buoy monitoring | Synthetic fixed-point time series | h, °C, hPa, µmol/kg | No forecast, verified product or representative average |
+| `DATA-D10-SYNTHETIC-CTD-PROFILE` | Synthetic CTD CSV | Labelled depth/temperature/salinity/pressure rows | m, °C, PSU, dbar | Author-created teaching record; not observed data |
+| `DATA-D10-SYNTHETIC-BUOY-TIMESERIES` | Synthetic buoy CSV | Labelled time-series and gap flag | UTC, °C, µmol/kg, hPa | Author-created teaching record; not an official station product |
 

@@ -1,0 +1,847 @@
+{
+  "contentType": "lesson",
+  "id": "D10-L2-M06-C01-L01",
+  "title": {
+    "en": "Data quality and maintenance concepts",
+    "hinglish": "Data quality aur maintenance concepts"
+  },
+  "departmentId": "D10",
+  "levelId": "D10-L2",
+  "moduleId": "D10-L2-M06",
+  "chapterId": "D10-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 42,
+  "prerequisites": [
+    {
+      "id": "D10-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson provides the ocean, physics, data or instrument concept needed here.",
+        "hinglish": "Yeh lesson yahan needed ocean, physics, data ya instrument concept provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Data quality and maintenance concepts using physical principles, components, measured quantities, units, data output, deployment context, limitations and career relevance.",
+      "hinglish": "Data quality aur maintenance concepts ko physical principles, components, measured quantities, units, data output, deployment context, limitations aur career relevance ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example and audit its units, significant figures and assumptions.",
+      "hinglish": "Worked numerical example solve karke uske units, significant figures aur assumptions audit karo."
+    },
+    {
+      "en": "Distinguish a simplified educational model from a calibrated field product, operational procedure or manufacturer specification.",
+      "hinglish": "Simplified educational model ko calibrated field product, operational procedure ya manufacturer specification se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "This lesson develops Data quality and maintenance concepts through an observation-first instrument workflow.",
+      "sections": [
+        {
+          "id": "start-with-the-measurand",
+          "heading": "Start with the measurand",
+          "paragraphs": [
+            "Define what the study wants to know before choosing hardware. A measurand is not merely a number on a screen: it includes the quantity, scale, location, time, conditions and intended interpretation. A CTD conductivity cell, an oxygen optode, an ADCP and a hydrophone each answer different observation questions. The platform changes the sampling geometry and the evidence trail."
+          ]
+        },
+        {
+          "id": "follow-the-signal",
+          "heading": "Follow the signal",
+          "paragraphs": [
+            "Every instrument has a physical interaction, a transducer or chemical response, electronics, a clock and a data representation. The output may be direct, such as a thermistor resistance, or derived, such as salinity estimated from conductivity, temperature and pressure. A derived product inherits assumptions and uncertainty from its inputs, calibration and processing."
+          ],
+          "bullets": [
+            "Ask whether the quantity is measured directly, calculated from multiple sensors or inferred from a proxy.",
+            "Check the unit, time stamp, quality flag and calibration record before comparing two products."
+          ]
+        },
+        {
+          "id": "platform-context-is-part-of-the-measurement",
+          "heading": "Platform context is part of the measurement",
+          "paragraphs": [
+            "A sensor on a ship, a drifting float, a mooring, a seabed observatory or an ROV sees a different environment. Motion, flow, pressure, light, acoustic scattering, battery state and telemetry determine what the record can support. The same instrument family can be scientifically useful in each setting while requiring different mounting, timing, quality flags and maintenance evidence."
+          ]
+        },
+        {
+          "id": "read-the-boundary",
+          "heading": "Read the boundary",
+          "paragraphs": [
+            "The goal is not to make a chart look authoritative. It is to state the physical principle, units, data path, calibration context and limitations clearly enough that another learner can reproduce the reasoning. In a professional workflow, the instrument manual, deployment plan, quality-control procedure and current data standard remain binding."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Yeh lesson Data quality aur maintenance concepts ko observation-first instrument workflow ke through develop karta hai.",
+      "sections": [
+        {
+          "id": "start-with-the-measurand",
+          "heading": "Start with the measurand",
+          "paragraphs": [
+            "Hardware choose karne se pehle study kya jaana chahti hai define karo. Measurand sirf screen par number nahi: quantity, scale, location, time, conditions aur intended interpretation include hote hain. CTD conductivity cell, oxygen optode, ADCP aur hydrophone different questions answer karte hain. Platform sampling geometry aur evidence trail change karta hai."
+          ]
+        },
+        {
+          "id": "follow-the-signal",
+          "heading": "Follow the signal",
+          "paragraphs": [
+            "Har instrument mein physical interaction, transducer ya chemical response, electronics, clock aur data representation hota hai. Output direct ho sakta hai, jaise thermistor resistance, ya derived, jaise conductivity, temperature aur pressure se estimated salinity. Derived product inputs, calibration aur processing ki assumptions aur uncertainty inherit karta hai."
+          ],
+          "bullets": [
+            "Pucho quantity directly measured hai, multiple sensors se calculate hua hai ya proxy se infer hua hai.",
+            "Do products compare karne se pehle unit, time stamp, quality flag aur calibration record check karo."
+          ]
+        },
+        {
+          "id": "platform-context-is-part-of-the-measurement",
+          "heading": "Platform context is part of the measurement",
+          "paragraphs": [
+            "Ship, drifting float, mooring, seabed observatory ya ROV par sensor different environment dekhta hai. Motion, flow, pressure, light, acoustic scattering, battery state aur telemetry decide karte hain record kya support kar sakta hai. Same instrument family har setting mein useful ho sakti hai, par mounting, timing, quality flags aur maintenance evidence different chahiye."
+          ]
+        },
+        {
+          "id": "read-the-boundary",
+          "heading": "Read the boundary",
+          "paragraphs": [
+            "Goal chart ko authoritative dikhana nahi hai. Physical principle, units, data path, calibration context aur limitations ko clearly state karna hai taaki learner reasoning reproduce kar sake. Professional workflow mein instrument manual, deployment plan, quality-control procedure aur current data standard binding rehte hain."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Measurand",
+      "definition": {
+        "en": "The quantity intended to be measured, including its stated context and scale.",
+        "hinglish": "Measure ki jaane wali quantity, with its stated context aur scale."
+      }
+    },
+    {
+      "term": "Calibration",
+      "definition": {
+        "en": "A documented relationship between an instrument response and a reference under stated conditions.",
+        "hinglish": "Stated conditions mein instrument response aur reference ke beech documented relationship."
+      }
+    },
+    {
+      "term": "Biofouling",
+      "definition": {
+        "en": "Accumulation of organisms or material on a submerged surface that can alter response or flow.",
+        "hinglish": "Submerged surface par organisms ya material ka accumulation jo response ya flow alter kar sakta hai."
+      }
+    },
+    {
+      "term": "Quality flag",
+      "definition": {
+        "en": "A label recording whether a value passed, failed or needs review under a defined rule.",
+        "hinglish": "Defined rule ke under value pass, fail ya review-needed hai yeh record karne wala label."
+      }
+    },
+    {
+      "term": "Telemetry",
+      "definition": {
+        "en": "Transfer of observations or health data from an instrument to a receiving system.",
+        "hinglish": "Instrument se observations ya health data receiving system tak transfer."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D10-M06-MISSING",
+      "latex": "q_{missing}=\\frac{n_{missing}}{n_{total}}\\times100\\%",
+      "caption": {
+        "en": "A simple missing-data fraction for a first diagnostic.",
+        "hinglish": "First diagnostic ke liye simple missing-data fraction."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "q_missing",
+          "name": {
+            "en": "missing fraction",
+            "hinglish": "missing fraction"
+          },
+          "unit": "%",
+          "meaning": {
+            "en": "share of records without a value",
+            "hinglish": "value ke bina records ka share"
+          }
+        },
+        {
+          "symbol": "n_missing",
+          "name": {
+            "en": "missing records",
+            "hinglish": "missing records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records without a usable value",
+            "hinglish": "usable value ke bina records"
+          }
+        },
+        {
+          "symbol": "n_total",
+          "name": {
+            "en": "total records",
+            "hinglish": "total records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records checked",
+            "hinglish": "checked records"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D10-M06-MISSING",
+      "title": {
+        "en": "Three missing values in sixty",
+        "hinglish": "Sixty mein teen missing values"
+      },
+      "knownValues": [
+        {
+          "en": "n_missing = 3, n_total = 60",
+          "hinglish": "n_missing = 3, n_total = 60"
+        }
+      ],
+      "steps": [
+        {
+          "en": "q_missing = 3/60 × 100%.",
+          "hinglish": "q_missing = 3/60 × 100%."
+        },
+        {
+          "en": "q_missing = 5%.",
+          "hinglish": "q_missing = 5%."
+        }
+      ],
+      "result": {
+        "en": "The first missing-data diagnostic is 5%.",
+        "hinglish": "First missing-data diagnostic 5% hai."
+      },
+      "interpretation": {
+        "en": "The fraction is a prompt for investigation; it does not say whether the remaining values are correct.",
+        "hinglish": "Fraction investigation ka prompt hai; yeh nahi batata ki remaining values correct hain."
+      },
+      "significantFigures": {
+        "en": "Report only precision supported by the inputs and teaching model; this is an interpretation exercise, not an instrument specification.",
+        "hinglish": "Inputs aur teaching model jitni precision support kare utni hi report karo; yeh interpretation exercise hai, instrument specification nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D10-M06",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a physical mechanism to a recorded data product.",
+        "hinglish": "Visual ko physical mechanism ko recorded data product se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "From raw record to quality evidence",
+        "hinglish": "Raw record se quality evidence tak"
+      },
+      "altText": {
+        "en": "Simplified visual for Data quality and maintenance concepts.",
+        "hinglish": "Data quality aur maintenance concepts ka simplified visual."
+      },
+      "staticFallback": {
+        "en": "The figure is a simplified educational schematic. It is not a sensor drawing or operational display.",
+        "hinglish": "Figure simplified educational schematic hai. Yeh sensor drawing ya operational display nahi."
+      },
+      "sourceCredit": "PELAGOS original SVG; authoritative context is listed in the lesson references.",
+      "animationId": "ANIM-D10-M06"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D10-M06",
+      "type": "instrument-quality",
+      "title": {
+        "en": "From raw record to quality evidence",
+        "hinglish": "Raw record se quality evidence tak"
+      },
+      "mechanism": {
+        "en": "Quality is an evidence workflow: inspect metadata, compare expected behavior, flag anomalies, record maintenance and preserve the original record.",
+        "hinglish": "Quality evidence workflow hai: metadata inspect karo, expected behavior se compare karo, anomalies flag karo, maintenance record karo aur original record preserve karo."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D10-M06-F1",
+          "label": {
+            "en": "Question",
+            "hinglish": "Question"
+          },
+          "detail": {
+            "en": "Question: follow the evidence chain before interpreting the value.",
+            "hinglish": "Question: value interpret karne se pehle evidence chain follow karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D10-M06-F2",
+          "label": {
+            "en": "Signal",
+            "hinglish": "Signal"
+          },
+          "detail": {
+            "en": "Signal: follow the evidence chain before interpreting the value.",
+            "hinglish": "Signal: value interpret karne se pehle evidence chain follow karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D10-M06-F3",
+          "label": {
+            "en": "Evidence",
+            "hinglish": "Evidence"
+          },
+          "detail": {
+            "en": "Evidence: follow the evidence chain before interpreting the value.",
+            "hinglish": "Evidence: value interpret karne se pehle evidence chain follow karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D10-M06-F4",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "Boundary: follow the evidence chain before interpreting the value.",
+            "hinglish": "Boundary: value interpret karne se pehle evidence chain follow karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame labels and static fallback; no motion is required to understand the observation chain.",
+        "hinglish": "Frame labels aur static fallback use karo; observation chain samajhne ke liye motion required nahi."
+      },
+      "staticFallback": {
+        "en": "The figure is a simplified educational schematic. It is not a sensor drawing or operational display.",
+        "hinglish": "Figure simplified educational schematic hai. Yeh sensor drawing ya operational display nahi."
+      },
+      "limitations": [
+        {
+          "en": "A laboratory visual cannot establish sensor fitness, calibration validity, biofouling state, deployment permissions, environmental compliance or operational readiness.",
+          "hinglish": "Laboratory visual sensor fitness, calibration validity, biofouling state, deployment permissions, environmental compliance ya operational readiness establish nahi karta."
+        },
+        {
+          "en": "Derived salinity, density, oxygen, chlorophyll and wave products depend on algorithms, scales, metadata and uncertainty budgets that are not fully represented here.",
+          "hinglish": "Derived salinity, density, oxygen, chlorophyll aur wave products algorithms, scales, metadata aur uncertainty budgets par depend karte hain jo yahan fully represented nahi."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D10-BUOY-MONITORING",
+      "kind": "ocean-buoy-monitoring",
+      "title": {
+        "en": "Ocean buoy monitoring view",
+        "hinglish": "Ocean buoy monitoring view"
+      },
+      "purpose": {
+        "en": "Inspect a synthetic fixed-point time series and consider telemetry gaps, quality flags and platform context.",
+        "hinglish": "Synthetic fixed-point time series inspect karo aur telemetry gaps, quality flags aur platform context consider karo."
+      },
+      "instructions": [
+        {
+          "en": "Switch the variable and time window.",
+          "hinglish": "Variable aur time window switch karo."
+        },
+        {
+          "en": "Explain why a buoy record is not automatically a forecast, a verified product or a representative global average.",
+          "hinglish": "Explain karo ki buoy record automatically forecast, verified product ya representative global average kyun nahi hai."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "hours",
+          "label": {
+            "en": "Window",
+            "hinglish": "Window"
+          },
+          "type": "number",
+          "min": 4,
+          "max": 72,
+          "step": 4,
+          "defaultValue": 24,
+          "unit": "h"
+        },
+        {
+          "id": "variable",
+          "label": {
+            "en": "Variable",
+            "hinglish": "Variable"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "defaultValue": "Temperature",
+          "unit": "",
+          "options": [
+            {
+              "value": "Temperature",
+              "label": {
+                "en": "Temperature",
+                "hinglish": "Temperature"
+              }
+            },
+            {
+              "value": "Pressure",
+              "label": {
+                "en": "Pressure",
+                "hinglish": "Pressure"
+              }
+            },
+            {
+              "value": "Oxygen",
+              "label": {
+                "en": "Dissolved oxygen",
+                "hinglish": "Dissolved oxygen"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written equation, labelled units and static result as the complete experiment.",
+        "hinglish": "Controls unavailable hon to written equation, labelled units aur static result ko complete experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "The lesson uses simplified sensor-response, sampling and uncertainty models with explicit units; real instruments need model-specific calibration constants, metadata, firmware and quality-control procedures.",
+          "hinglish": "Lesson simplified sensor-response, sampling aur uncertainty models use karta hai with explicit units; real instruments ko model-specific calibration constants, metadata, firmware aur quality-control procedures chahiye."
+        },
+        {
+          "en": "Platform names and instrument families are examples from the cited public catalogues; no manufacturer accuracy, depth rating, lifetime or performance specification is inferred.",
+          "hinglish": "Platform names aur instrument families cited public catalogues se examples hain; manufacturer accuracy, depth rating, lifetime ya performance specification infer nahi ki ja rahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "A laboratory visual cannot establish sensor fitness, calibration validity, biofouling state, deployment permissions, environmental compliance or operational readiness.",
+          "hinglish": "Laboratory visual sensor fitness, calibration validity, biofouling state, deployment permissions, environmental compliance ya operational readiness establish nahi karta."
+        },
+        {
+          "en": "Derived salinity, density, oxygen, chlorophyll and wave products depend on algorithms, scales, metadata and uncertainty budgets that are not fully represented here.",
+          "hinglish": "Derived salinity, density, oxygen, chlorophyll aur wave products algorithms, scales, metadata aur uncertainty budgets par depend karte hain jo yahan fully represented nahi."
+        }
+      ],
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, data-provenance and deployment-boundary review before publication."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D10-SYNTHETIC-BUOY-TIMESERIES",
+      "title": {
+        "en": "Synthetic buoy monitoring record",
+        "hinglish": "Synthetic buoy monitoring record"
+      },
+      "description": {
+        "en": "Clearly labelled time series for practicing telemetry, quality flags and trend interpretation.",
+        "hinglish": "Telemetry, quality flags aur trend interpretation practice karne ke liye clearly labelled time series."
+      },
+      "provenance": {
+        "en": "Generated for PELAGOS education; values are illustrative and are not an official buoy product.",
+        "hinglish": "PELAGOS education ke liye generated; values illustrative hain aur official buoy product nahi."
+      },
+      "sourceUrl": "https://www.ndbc.noaa.gov/",
+      "sourceCredit": "PELAGOS synthetic educational dataset; NOAA NDBC used as the real-data portal context",
+      "dataStatus": "illustrative",
+      "assetPath": "/content/data/D10-synthetic-buoy-observations.csv",
+      "columns": [
+        {
+          "id": "time_utc",
+          "label": {
+            "en": "Time",
+            "hinglish": "Time"
+          },
+          "unit": "UTC"
+        },
+        {
+          "id": "temperature_c",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "°C"
+        },
+        {
+          "id": "oxygen_umol_kg",
+          "label": {
+            "en": "Dissolved oxygen",
+            "hinglish": "Dissolved oxygen"
+          },
+          "unit": "µmol/kg"
+        },
+        {
+          "id": "pressure_hpa",
+          "label": {
+            "en": "Atmospheric pressure proxy",
+            "hinglish": "Atmospheric pressure proxy"
+          },
+          "unit": "hPa"
+        },
+        {
+          "id": "quality",
+          "label": {
+            "en": "Quality label",
+            "hinglish": "Quality label"
+          },
+          "unit": "text"
+        }
+      ],
+      "rows": [
+        {
+          "id": "buoy-1",
+          "values": [
+            "2026-01-01T00:00Z",
+            "27.1",
+            "205",
+            "1012",
+            "synthetic-good"
+          ]
+        },
+        {
+          "id": "buoy-2",
+          "values": [
+            "2026-01-01T03:00Z",
+            "27.4",
+            "203",
+            "1014",
+            "synthetic-good"
+          ]
+        },
+        {
+          "id": "buoy-3",
+          "values": [
+            "2026-01-01T06:00Z",
+            "27.5",
+            "199",
+            "1013",
+            "synthetic-good"
+          ]
+        },
+        {
+          "id": "buoy-4",
+          "values": [
+            "2026-01-01T09:00Z",
+            "27.2",
+            "198",
+            "1010",
+            "synthetic-gap-flag"
+          ]
+        },
+        {
+          "id": "buoy-5",
+          "values": [
+            "2026-01-01T12:00Z",
+            "26.9",
+            "201",
+            "1009",
+            "synthetic-good"
+          ]
+        },
+        {
+          "id": "buoy-6",
+          "values": [
+            "2026-01-01T15:00Z",
+            "26.7",
+            "207",
+            "1011",
+            "synthetic-good"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Synthetic values illustrate a short monitoring record; they are not an observed station series or forecast.",
+          "hinglish": "Synthetic values short monitoring record illustrate karte hain; observed station series ya forecast nahi."
+        },
+        {
+          "en": "The gap label is intentionally illustrative and does not define a QARTOD flag vocabulary.",
+          "hinglish": "Gap label intentionally illustrative hai aur QARTOD flag vocabulary define nahi karta."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Instrument choices shape hydrographic surveys, underwater navigation, water-column science, observatories and expedition evidence.",
+      "hinglish": "Instrument choices hydrographic surveys, underwater navigation, water-column science, observatories aur expedition evidence ko shape karte hain."
+    },
+    {
+      "en": "A career workflow links field preparation, electronics, calibration, data engineering, quality control and scientific interpretation.",
+      "hinglish": "Career workflow field preparation, electronics, calibration, data engineering, quality control aur scientific interpretation ko link karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "CTD packages, ADCPs, Argo floats, buoys, tide gauges, wave sensors, samplers, cameras, hydrophones, loggers and telemetry nodes are examples; exact specifications are source- and model-specific.",
+      "hinglish": "CTD packages, ADCPs, Argo floats, buoys, tide gauges, wave sensors, samplers, cameras, hydrophones, loggers aur telemetry nodes examples hain; exact specifications source- aur model-specific hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A more precise-looking sensor output is automatically more accurate.",
+        "hinglish": "More precise-looking sensor output automatically accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, repeatability, bias, calibration, drift, environmental response and uncertainty all matter; a smooth line can still be wrong.",
+        "hinglish": "Resolution, repeatability, bias, calibration, drift, environmental response aur uncertainty sab matter karte hain; smooth line bhi wrong ho sakti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A platform name tells you exactly what the data mean.",
+        "hinglish": "Platform name batata hai ki data ka exact meaning kya hai."
+      },
+      "correction": {
+        "en": "The instrument, variable, units, processing level, flags, timestamp and provenance must be read together.",
+        "hinglish": "Instrument, variable, units, processing level, flags, timestamp aur provenance ko saath read karna zaroori hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses simplified sensor-response, sampling and uncertainty models with explicit units; real instruments need model-specific calibration constants, metadata, firmware and quality-control procedures.",
+      "hinglish": "Lesson simplified sensor-response, sampling aur uncertainty models use karta hai with explicit units; real instruments ko model-specific calibration constants, metadata, firmware aur quality-control procedures chahiye."
+    },
+    {
+      "en": "Platform names and instrument families are examples from the cited public catalogues; no manufacturer accuracy, depth rating, lifetime or performance specification is inferred.",
+      "hinglish": "Platform names aur instrument families cited public catalogues se examples hain; manufacturer accuracy, depth rating, lifetime ya performance specification infer nahi ki ja rahi."
+    },
+    {
+      "en": "A synthetic row is a teaching record. It is not an observed ocean sample, an official station product or a substitute for raw and quality-controlled data.",
+      "hinglish": "Synthetic row teaching record hai. Yeh observed ocean sample, official station product ya raw aur quality-controlled data ka substitute nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A laboratory visual cannot establish sensor fitness, calibration validity, biofouling state, deployment permissions, environmental compliance or operational readiness.",
+      "hinglish": "Laboratory visual sensor fitness, calibration validity, biofouling state, deployment permissions, environmental compliance ya operational readiness establish nahi karta."
+    },
+    {
+      "en": "Derived salinity, density, oxygen, chlorophyll and wave products depend on algorithms, scales, metadata and uncertainty budgets that are not fully represented here.",
+      "hinglish": "Derived salinity, density, oxygen, chlorophyll aur wave products algorithms, scales, metadata aur uncertainty budgets par depend karte hain jo yahan fully represented nahi."
+    },
+    {
+      "en": "The content is educational and not a field deployment checklist, maintenance manual, manufacturer specification or professional certification.",
+      "hinglish": "Content educational hai; field deployment checklist, maintenance manual, manufacturer specification ya professional certification nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Oceanographic instrument technician",
+      "classification": "Essential",
+      "reason": {
+        "en": "Prepares, checks, documents and maintains sensors while preserving calibration and deployment metadata.",
+        "hinglish": "Sensors prepare, check, document aur maintain karta hai aur calibration aur deployment metadata preserve karta hai."
+      }
+    },
+    {
+      "role": "Ocean-data analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets time series, flags, provenance, uncertainty and derived products without confusing a proxy with a direct measurement.",
+        "hinglish": "Time series, flags, provenance, uncertainty aur derived products interpret karta hai bina proxy ko direct measurement samjhe."
+      }
+    },
+    {
+      "role": "Field oceanographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects the observation question to platform choice, sampling geometry, water-column context and practical limitations.",
+        "hinglish": "Observation question ko platform choice, sampling geometry, water-column context aur practical limitations se connect karta hai."
+      }
+    },
+    {
+      "role": "Embedded / telemetry engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Designs sampling clocks, storage, health metadata, time synchronization and communications within platform constraints.",
+        "hinglish": "Platform constraints ke andar sampling clocks, storage, health metadata, time synchronization aur communications design karta hai."
+      }
+    },
+    {
+      "role": "Marine systems quality specialist",
+      "classification": "Optional",
+      "reason": {
+        "en": "Builds traceable calibration, QA/QC, maintenance and evidence workflows for observing networks.",
+        "hinglish": "Observing networks ke liye traceable calibration, QA/QC, maintenance aur evidence workflows build karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D10-M06-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Data quality and maintenance concepts.",
+        "hinglish": "Data quality aur maintenance concepts ka worked-example result calculate karo."
+      },
+      "answer": 5,
+      "unit": "%",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "The fraction is a prompt for investigation; it does not say whether the remaining values are correct.",
+        "hinglish": "Fraction investigation ka prompt hai; yeh nahi batata ki remaining values correct hain."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, data-provenance and deployment-boundary review before publication."
+    },
+    {
+      "id": "ASSESS-D10-M06-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one metadata, calibration or environmental limitation that must accompany this result.",
+        "hinglish": "Is result ke saath ek metadata, calibration ya environmental limitation name karo."
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "A scientifically useful answer names a concrete boundary such as calibration range, fouling, platform motion, time lag, datum, quality flag, telemetry gap or processing level.",
+        "hinglish": "Scientifically useful answer concrete boundary name karta hai jaise calibration range, fouling, platform motion, time lag, datum, quality flag, telemetry gap ya processing level."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, data-provenance and deployment-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Start with the measurand and choose the instrument family to match the question.",
+      "Keep units, calibration, timestamps, quality flags and provenance with the data.",
+      "Treat derived products, synthetic rows and simplified visuals as bounded evidence, not operational truth."
+    ],
+    "hinglish": [
+      "Measurand se start karo aur question ke hisaab se instrument family choose karo.",
+      "Units, calibration, timestamps, quality flags aur provenance data ke saath rakho.",
+      "Derived products, synthetic rows aur simplified visuals ko bounded evidence samjho, operational truth nahi."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D10-M06-1",
+      "front": {
+        "en": "What does a CTD measure directly?",
+        "hinglish": "CTD directly kya measure karta hai?"
+      },
+      "back": {
+        "en": "Conductivity, temperature and pressure/depth; salinity and density are commonly derived with equations and metadata.",
+        "hinglish": "Conductivity, temperature aur pressure/depth; salinity aur density equations aur metadata se commonly derived hote hain."
+      },
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, data-provenance and deployment-boundary review before publication."
+    },
+    {
+      "id": "FC-D10-M06-2",
+      "front": {
+        "en": "Why is biofouling a data-quality issue?",
+        "hinglish": "Biofouling data-quality issue kyun hai?"
+      },
+      "back": {
+        "en": "It can change the surface, optical path, flow or response and must be documented with maintenance and checks.",
+        "hinglish": "Surface, optical path, flow ya response change ho sakta hai; maintenance aur checks ke saath document karo."
+      },
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, data-provenance and deployment-boundary review before publication."
+    },
+    {
+      "id": "FC-D10-M06-3",
+      "front": {
+        "en": "What makes a record reproducible?",
+        "hinglish": "Record reproducible kaise hota hai?"
+      },
+      "back": {
+        "en": "A clear question, instrument identity, calibration, time, units, processing, flags, uncertainty, version and citation.",
+        "hinglish": "Clear question, instrument identity, calibration, time, units, processing, flags, uncertainty, version aur citation se."
+      },
+      "sourceRequirement": "Use the listed authority for context and require scientific, numerical, translation, accessibility, data-provenance and deployment-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-NDBC-2026",
+      "authority": "NOAA National Data Buoy Center",
+      "title": "National Data Buoy Center",
+      "urlOrDoi": "https://www.ndbc.noaa.gov/",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D10-C-BUOYS",
+        "D10-C-REAL-DATA"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Authoritative access point for NOAA buoy and coastal observations; station variables, quality flags and processing status vary by product.",
+        "hinglish": "NOAA buoy aur coastal observations ka authoritative access point; variables, quality flags aur processing status product ke hisaab se vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OCEAN-BEST-PRACTICES-2026",
+      "authority": "Ocean Best Practices System",
+      "title": "QARTOD temperature and salinity manual",
+      "urlOrDoi": "https://repository.oceanbestpractices.org/bitstream/handle/11329/269/qartod_temperature_salinity_manual.pdf?isAllowed=y&sequence=1",
+      "sourceType": "standard",
+      "supportsClaimIds": [
+        "D10-C-QA",
+        "D10-C-FOULING",
+        "D10-C-CALIBRATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Best-practice and QARTOD guidance for quality assurance; local procedures and manufacturer instructions still govern a real deployment.",
+        "hinglish": "Quality assurance ke best-practice aur QARTOD guidance; real deployment mein local procedure aur manufacturer instructions govern karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OOI-DATA-STREAMS-2026",
+      "authority": "Ocean Observatories Initiative",
+      "title": "Understanding data streams and parameters",
+      "urlOrDoi": "https://oceanobservatories.org/knowledgebase/understanding-data-streams-and-parameters/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D10-C-DATA-STREAMS",
+        "D10-C-TELEMETRY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Official data-stream terminology and reference-designator context; a data stream is not automatically a validated scientific conclusion.",
+        "hinglish": "Official data-stream terminology aur reference-designator context; data stream automatically validated scientific conclusion nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D10 authored batch: structure and provenance checked; scientific, numerical, translation and accessibility review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D03-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D18-L1-M01-C01-L01"
+  ]
+}

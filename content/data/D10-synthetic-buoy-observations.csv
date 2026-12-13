@@ -1,0 +1,7 @@
+time_utc,temperature_c,oxygen_umol_kg,pressure_hpa,quality
+2026-01-01T00:00Z,27.1,205,1012,synthetic-good
+2026-01-01T03:00Z,27.4,203,1014,synthetic-good
+2026-01-01T06:00Z,27.5,199,1013,synthetic-good
+2026-01-01T09:00Z,27.2,198,1010,synthetic-gap-flag
+2026-01-01T12:00Z,26.9,201,1009,synthetic-good
+2026-01-01T15:00Z,26.7,207,1011,synthetic-good
