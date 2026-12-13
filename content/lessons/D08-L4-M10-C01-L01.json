@@ -1,0 +1,618 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L4-M10-C01-L01",
+  "title": {
+    "en": "Marine Robotics Reliability, Maintenance and Safety",
+    "hinglish": "Marine robotics reliability, maintenance aur safety"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L4",
+  "moduleId": "D08-L4-M10",
+  "chapterId": "D08-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 62,
+  "prerequisites": [
+    {
+      "id": "D08-L4-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D18-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Marine Robotics Reliability, Maintenance and Safety using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Marine robotics reliability, maintenance aur safety ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Marine Robotics Reliability, Maintenance and Safety and check units.",
+      "hinglish": "Marine robotics reliability, maintenance aur safety ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Reliability begins with requirements and interfaces, continues through design analysis, verification, integration, environmental testing, inspection, maintenance, logging and learning. A vehicle that worked once is not automatically reliable. Evidence must include configuration, conditions, anomalies and corrective action.",
+      "sections": [
+        {
+          "id": "reliability-is-built-across-the-lifecycle",
+          "heading": "Reliability is built across the lifecycle",
+          "paragraphs": [
+            "Reliability begins with requirements and interfaces, continues through design analysis, verification, integration, environmental testing, inspection, maintenance, logging and learning. A vehicle that worked once is not automatically reliable. Evidence must include configuration, conditions, anomalies and corrective action."
+          ]
+        },
+        {
+          "id": "marine-environments-attack-interfaces",
+          "heading": "Marine environments attack interfaces",
+          "paragraphs": [
+            "Salt water, pressure, vibration, shock, biofouling, temperature, humidity and repeated mating can degrade connectors, seals, coatings, bearings and batteries. Electrical isolation and corrosion control are system concerns. The correct maintenance decision depends on the approved configuration and inspection evidence, not a generic internet checklist."
+          ]
+        },
+        {
+          "id": "failure-modes-should-be-visible",
+          "heading": "Failure modes should be visible",
+          "paragraphs": [
+            "Ask what happens when a sensor is stale, a thruster saturates, a link drops, a battery estimate is wrong, a tether is loaded or a recovery beacon fails. A useful educational failure table names detection, consequence, mitigation, residual uncertainty and authority. Never imply that a plotted safe state proves real fault tolerance."
+          ]
+        },
+        {
+          "id": "reliability-data-are-learning-data",
+          "heading": "Reliability data are learning data",
+          "paragraphs": [
+            "Keep maintenance records, test conditions, software versions, serial or configuration identifiers, fault reports and lessons learned. Separate an observed failure from a suspected cause. This discipline helps operators, maintainers, researchers and software engineers communicate without turning anecdote into a universal claim."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Reliability requirements aur interfaces se begin hoti hai aur design analysis, verification, integration, environmental testing, inspection, maintenance, logging aur learning se continue hoti hai. Ek baar kaam karne wala vehicle automatically reliable nahi. Evidence mein configuration, conditions, anomalies aur corrective action include hone chahiye.",
+      "sections": [
+        {
+          "id": "reliability-is-built-across-the-lifecycle",
+          "heading": "Reliability is built across the lifecycle",
+          "paragraphs": [
+            "Reliability requirements aur interfaces se begin hoti hai aur design analysis, verification, integration, environmental testing, inspection, maintenance, logging aur learning se continue hoti hai. Ek baar kaam karne wala vehicle automatically reliable nahi. Evidence mein configuration, conditions, anomalies aur corrective action include hone chahiye."
+          ]
+        },
+        {
+          "id": "marine-environments-attack-interfaces",
+          "heading": "Marine environments attack interfaces",
+          "paragraphs": [
+            "Salt water, pressure, vibration, shock, biofouling, temperature, humidity aur repeated mating connectors, seals, coatings, bearings aur batteries degrade kar sakte hain. Electrical isolation aur corrosion control system concerns hain. Correct maintenance decision approved configuration aur inspection evidence par depend karti hai, generic internet checklist par nahi."
+          ]
+        },
+        {
+          "id": "failure-modes-should-be-visible",
+          "heading": "Failure modes should be visible",
+          "paragraphs": [
+            "Pucho jab sensor stale ho, thruster saturate ho, link drop ho, battery estimate wrong ho, tether loaded ho ya recovery beacon fail ho to kya hoga. Useful failure table detection, consequence, mitigation, residual uncertainty aur authority name karti hai. Plotted safe state real fault tolerance prove nahi karti."
+          ]
+        },
+        {
+          "id": "reliability-data-are-learning-data",
+          "heading": "Reliability data are learning data",
+          "paragraphs": [
+            "Maintenance records, test conditions, software versions, serial/configuration identifiers, fault reports aur lessons learned keep karo. Observed failure ko suspected cause se separate karo. Yeh discipline operators, maintainers, researchers aur software engineers ko communicate karne mein help karta hai bina anecdote ko universal claim banaye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Configuration item",
+      "definition": {
+        "en": "A tracked hardware, software or parameter element in a system.",
+        "hinglish": "System ka tracked hardware, software ya parameter element."
+      }
+    },
+    {
+      "term": "Failure mode",
+      "definition": {
+        "en": "A way a component or function can fail.",
+        "hinglish": "Component ya function ke fail hone ka ek tareeka."
+      }
+    },
+    {
+      "term": "Corrosion",
+      "definition": {
+        "en": "Material degradation driven by chemical or electrochemical environment.",
+        "hinglish": "Chemical ya electrochemical environment se material degradation."
+      }
+    },
+    {
+      "term": "Return to service",
+      "definition": {
+        "en": "Evidence-based decision that a system may resume an approved use.",
+        "hinglish": "Evidence-based decision ki system approved use resume kar sakta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M10-RELIABILITY",
+      "latex": "R(t)=e^{-\\lambda t}",
+      "caption": {
+        "en": "Constant-rate reliability proxy for an independent teaching example.",
+        "hinglish": "Independent teaching example ke liye constant-rate reliability proxy."
+      },
+      "modelType": "empirical",
+      "variables": [
+        {
+          "symbol": "R(t)",
+          "name": {
+            "en": "reliability proxy",
+            "hinglish": "reliability proxy"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "probability proxy under assumptions",
+            "hinglish": "assumptions ke under probability proxy"
+          }
+        },
+        {
+          "symbol": "lambda",
+          "name": {
+            "en": "failure rate",
+            "hinglish": "failure rate"
+          },
+          "unit": "1/h",
+          "meaning": {
+            "en": "constant rate assumption",
+            "hinglish": "constant rate assumption"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "h",
+          "meaning": {
+            "en": "operating time",
+            "hinglish": "operating time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M10-RELIABILITY",
+      "title": {
+        "en": "Evaluate a reliability proxy",
+        "hinglish": "Reliability proxy evaluate karo"
+      },
+      "knownValues": [
+        {
+          "en": "lambda = 0.01 h^-1 and t = 50 h",
+          "hinglish": "lambda = 0.01 h^-1 aur t = 50 h"
+        }
+      ],
+      "steps": [
+        {
+          "en": "R = e^(-0.01 × 50) = e^(-0.5).",
+          "hinglish": "R = e^(-0.01 × 50) = e^(-0.5)."
+        },
+        {
+          "en": "R ≈ 0.607, or 60.7% under the toy assumptions.",
+          "hinglish": "R ≈ 0.607, ya toy assumptions ke under 60.7%."
+        }
+      ],
+      "result": {
+        "en": "The teaching proxy is approximately 0.607.",
+        "hinglish": "Teaching proxy approximately 0.607 hai."
+      },
+      "interpretation": {
+        "en": "This is not a reliability prediction for a marine vehicle or component.",
+        "hinglish": "Yeh marine vehicle ya component ki reliability prediction nahi hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Marine Robotics Reliability, Maintenance and Safety: simplified educational visual",
+        "hinglish": "Marine robotics reliability, maintenance aur safety: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Marine Robotics Reliability, Maintenance and Safety; platform details and safety authority are simplified.",
+        "hinglish": "Marine robotics reliability, maintenance aur safety ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L4-M10-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L4-M10-AN01",
+      "type": "robotic-reliability",
+      "title": {
+        "en": "Marine Robotics Reliability, Maintenance and Safety visual model",
+        "hinglish": "Marine robotics reliability, maintenance aur safety visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Maintenance evidence and anomaly learning",
+      "hinglish": "Maintenance evidence aur anomaly learning"
+    },
+    {
+      "en": "Systems integration review",
+      "hinglish": "Systems integration review"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Connectors, seals, batteries, thrusters, logs, test fixtures and inspection records",
+      "hinglish": "Connectors, seals, batteries, thrusters, logs, test fixtures aur inspection records"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L4-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Marine Robotics Reliability, Maintenance and Safety equation to calculate the requested quantity.",
+        "hinglish": "Worked Marine robotics reliability, maintenance aur safety equation use karke requested quantity calculate karo."
+      },
+      "answer": 0.607,
+      "unit": "fraction",
+      "tolerance": 0.01214,
+      "explanation": {
+        "en": "The bounded worked result is approximately 0.607 fraction; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 0.607 fraction hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M10-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Marine Robotics Reliability, Maintenance and Safety to a real marine robot?",
+        "hinglish": "Real marine robot par Marine robotics reliability, maintenance aur safety apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine Robotics Reliability, Maintenance and Safety is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Marine robotics reliability, maintenance aur safety bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L4-M10-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M10-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M10-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ROV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Remotely Operated Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-TETHER",
+        "D08-C-ROV-PAYLOADS",
+        "D08-C-ROV-LAUNCH"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy and launch context; not an operator manual or universal specification.",
+        "hinglish": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy aur launch context; operator manual ya universal specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-ROV-SHAKEDOWN-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "2026 ROV Shakedown",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/expedition/ex2603/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-INTEGRATION",
+        "D08-C-ROV-TELEMETRY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Dated example of systems integration, testing, cameras, hydraulics, control, communications and sensors; not a general training standard.",
+        "hinglish": "Dated systems integration, testing, cameras, hydraulics, control, communications aur sensors example; general training standard nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SENTRY-ROBOTICS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "AUV Sentry",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-ARCH",
+        "D08-C-AUV-COMMS",
+        "D08-C-AUV-POWER"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One research AUV example with programmable mission, batteries, thrusters, sensors and acoustic/Iridium communication; not a universal design.",
+        "hinglish": "Programmable mission, batteries, thrusters, sensors aur acoustic/Iridium communication wala ek research AUV example; universal design nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ROS2-BROCHURE-2026",
+      "authority": "Open Robotics",
+      "title": "ROS 2 brochure",
+      "urlOrDoi": "https://docs.ros.org/en/jazzy/_downloads/adb1c3484c0da58a307d5e9ecc1c18e6/ros2-brochure-a4-print.pdf",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROS2",
+        "D08-C-DDS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "High-level ROS 2 platform and middleware context; versioned documentation and package APIs must be checked for implementation.",
+        "hinglish": "ROS 2 platform aur middleware ka high-level context; implementation ke liye versioned documentation aur package APIs check karni hongi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L4-M11-C01-L01"
+  ]
+}

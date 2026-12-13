@@ -196,6 +196,41 @@ test('D07 navigation exposes frames, GNSS, drift, acoustic geometry, fusion and 
   await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
 });
 
+test('D08 marine robotics exposes vehicle visuals, mission laboratories and simulation boundaries', async ({ page }) => {
+  const routesAndVisuals = [
+    ['/lessons/D08-L1-M01-C01-L01', /Marine Robot Families and Mission Roles/i, '.robotic-vehicle-families-svg'],
+    ['/lessons/D08-L1-M02-C01-L01', /Vehicle Architecture, Buoyancy and Propulsion/i, '.robotic-architecture-svg'],
+    ['/lessons/D08-L2-M04-C01-L01', /Cameras, Lighting, Manipulators and Sensor Payloads/i, '.robotic-sensor-payload-svg'],
+    ['/lessons/D08-L2-M06-C01-L01', /Mission Planning, Waypoints and Energy Budgets/i, '.robotic-mission-planning-svg'],
+    ['/lessons/D08-L3-M08-C01-L01', /Obstacle Avoidance, Autonomy Levels and Supervision/i, '.robotic-autonomy-loop-svg'],
+    ['/lessons/D08-L4-M09-C01-L01', /ROS 2 Fundamentals and Simulation Environments/i, '.robotic-ros2-pipeline-svg'],
+    ['/lessons/D08-L4-M10-C01-L01', /Marine Robotics Reliability, Maintenance and Safety/i, '.robotic-reliability-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndVisuals) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D08-L1-M01-C01-L01');
+  await expect(page.getByRole('heading', { name: /Vehicle equipment comparison/i })).toBeVisible();
+  await expect(page.locator('.robotics-comparison-table')).toBeVisible();
+  await page.goto('/lessons/D08-L1-M02-C01-L01');
+  await expect(page.getByRole('heading', { name: /Vehicle component explorer/i })).toBeVisible();
+  await expect(page.locator('.component-explorer-svg')).toBeVisible();
+  await page.goto('/lessons/D08-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Educational AUV mission planner/i })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Add waypoint/i })).toBeVisible();
+  await expect(page.getByText(/waypoints/i).first()).toBeVisible();
+  await expect(page.getByText(/Simulated sensor observations/i)).toBeVisible();
+  await page.goto('/lessons/D08-L3-M08-C01-L01');
+  await expect(page.getByRole('heading', { name: /Educational ROV movement simulator/i })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Forward', exact: true })).toBeVisible();
+  await expect(page.getByText(/not professional ROV operator training/i).first()).toBeVisible();
+  await page.goto('/lessons/D08-L4-M11-C01-L01');
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

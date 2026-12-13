@@ -1,0 +1,6 @@
+elapsed_time_min,waypoint,depth_m,energy_wh,temperature_c,quality
+0,1,30,0,18.2,launch-check
+18,2,34,46.5,17.9,waypoint
+36,3,40,96.0,17.4,payload-on
+54,4,32,151.3,17.8,turning
+72,5,28,205.6,18.0,recovery-window

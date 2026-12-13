@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 07 model register; D01–D07 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.14.0
+**Status:** Phase 08 model register; D01–D08 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.15.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -199,4 +199,23 @@ These records are implemented as local procedural SVG, bounded calculation and s
 | `LAB-D07-ACOUSTIC-TRIANGULATION` | Acoustic two-range triangulation | Two-circle intersection `x=(r₁²−r₂²+b²)/(2b)` | m | Two-dimensional ideal geometry; no sound-speed, timing or transponder calibration |
 | `LAB-D07-USBL-LBL-GEOMETRY` | USBL/LBL geometry | Cross-track proxy `r tan(δθ)` plus illustrative beacon spread | m, degrees, geometry score | Geometry teaching proxy; no array calibration, datum/lever-arm or acoustic solution |
 | `LAB-D07-SENSOR-FUSION` | Scalar sensor fusion | Inverse-variance weighted estimate | state unit, standard deviation | One-dimensional Gaussian teaching model; not a full EKF, integrity monitor or SLAM system |
+
+## Phase 08 D08 marine-robotics visual, dataset and laboratory records
+
+These surfaces use local procedural SVG and small deterministic state models. They are educational systems reasoning aids, not professional operator training, vehicle-control software, maintenance authorization, certification evidence, collision avoidance or operational mission guidance.
+
+| ID | Surface/laboratory | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D08-M01-VEHICLE-FAMILIES` | Vehicle families | ROV/AUV/USV/glider/hybrid connection, autonomy and mission-role comparison | categories, qualitative labels | Conceptual taxonomy; real systems vary by mission, platform and qualification |
+| `VIS-D08-M02-ARCHITECTURE` | Robotic architecture | Structure → buoyancy → propulsion → compute interface chain | N, m³, W, relative states | System sketch; no hydrodynamic, pressure-vessel or actuator certification |
+| `VIS-D08-M04-SENSOR-PAYLOAD` | Sensor payload | Camera/sonar/CTD/manipulator payload choices linked to data and power | bit/s, W, payload labels | Payload icons and trade-offs are conceptual, not instrument specifications |
+| `VIS-D08-M06-MISSION-PLANNING` | Mission planning | Waypoints, constraints, energy and observations | m, s, Wh | Relative planning sketch; no chart, clearance, battery or mission-release decision |
+| `VIS-D08-M08-AUTONOMY-LOOP` | Autonomy loop | Sense → estimate → plan → act → verify → safe state | state labels | Delegation diagram; no autonomy guarantee or collision-avoidance function |
+| `VIS-D08-M09-ROS2-PIPELINE` | ROS 2 pipeline | Nodes ↔ topics/services/actions ↔ mission application | Hz, s, message labels | Message graph only; no live ROS process or safety claim |
+| `VIS-D08-M10-RELIABILITY` | Reliability loop | Design → test → maintain → log → learn | rate proxy, time | Lifecycle teaching model; no maintenance interval or reliability prediction |
+| `DATA-D08-SYNTHETIC-AUV-MISSION` | Synthetic AUV mission table | Author-created waypoints, depth, cumulative energy, temperature and quality labels | min, m, Wh, °C | Not a vehicle log, field observation, navigation result or survey acceptance dataset |
+| `LAB-D08-VEHICLE-COMPARISON` | Equipment comparison | Qualitative connection/control/link/mission-role table | categories | Not procurement, performance, certification or suitability advice |
+| `LAB-D08-COMPONENT-EXPLORER` | Component explorer | Vehicle family → structure/propulsion/payload/link cards | categories | Teaching architecture; not a wiring, pressure or maintenance procedure |
+| `LAB-D08-AUV-MISSION-PLANNER` | AUV mission planner | Waypoint distance, time and toy `E=P(d/v)+E_r` estimate | m, m/s, min, Wh | No currents, bathymetry, reserve policy, collision avoidance or vehicle-specific battery model |
+| `LAB-D08-ROV-SIMULATOR` | ROV movement simulator | Discrete relative pose updates with heading, depth and disturbance proxy | m, m/s, degrees, fraction | Toy state only; explicitly not professional ROV operator training or piloting |
 

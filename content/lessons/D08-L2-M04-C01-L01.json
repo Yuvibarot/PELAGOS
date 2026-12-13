@@ -1,0 +1,777 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L2-M04-C01-L01",
+  "title": {
+    "en": "Cameras, Lighting, Manipulators and Sensor Payloads",
+    "hinglish": "Cameras, lighting, manipulators aur sensor payloads"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L2",
+  "moduleId": "D08-L2-M04",
+  "chapterId": "D08-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 48,
+  "prerequisites": [
+    {
+      "id": "D08-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D06-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D10-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Cameras, Lighting, Manipulators and Sensor Payloads using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Cameras, lighting, manipulators aur sensor payloads ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Cameras, Lighting, Manipulators and Sensor Payloads and check units.",
+      "hinglish": "Cameras, lighting, manipulators aur sensor payloads ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A camera produces images, a light changes the scene, sonar responds to acoustic structure, a CTD samples water properties and a manipulator changes the vehicle’s interaction with an object. Payload selection therefore affects power, data rate, mounting, calibration, field of view, disturbance and the scientific question.",
+      "sections": [
+        {
+          "id": "payloads-turn-motion-into-evidence",
+          "heading": "Payloads turn motion into evidence",
+          "paragraphs": [
+            "A camera produces images, a light changes the scene, sonar responds to acoustic structure, a CTD samples water properties and a manipulator changes the vehicle’s interaction with an object. Payload selection therefore affects power, data rate, mounting, calibration, field of view, disturbance and the scientific question."
+          ]
+        },
+        {
+          "id": "camera-and-lighting-are-coupled",
+          "heading": "Camera and lighting are coupled",
+          "paragraphs": [
+            "Underwater images depend on distance, scattering, absorption, angle, focus, dynamic range and lighting geometry. A brighter lamp does not automatically produce a better measurement: backscatter and shadows can increase. Record the geometry, exposure settings, calibration status and whether the image is qualitative or quantitative."
+          ]
+        },
+        {
+          "id": "manipulators-require-intent-and-supervision",
+          "heading": "Manipulators require intent and supervision",
+          "paragraphs": [
+            "A manipulator can collect a sample, move a valve or touch a target, but grasping force, contact geometry, visibility, vehicle reaction and the object’s fragility matter. The educational boundary is important: a manipulator diagram is not a procedure for interacting with infrastructure, wildlife or hazardous systems."
+          ]
+        },
+        {
+          "id": "payload-data-need-provenance",
+          "heading": "Payload data need provenance",
+          "paragraphs": [
+            "Name the sensor, unit, time base, frame, calibration, settings and processing path. A visually impressive frame without provenance is not automatically a scientific observation. Payload choices are also career choices: integration, field operations, instrument science and software each need different evidence."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Camera images produce karta hai, light scene change karti hai, sonar acoustic structure respond karta hai, CTD water properties sample karta hai aur manipulator object ke saath interaction change karta hai. Payload selection power, data rate, mounting, calibration, field of view, disturbance aur scientific question ko affect karta hai.",
+      "sections": [
+        {
+          "id": "payloads-turn-motion-into-evidence",
+          "heading": "Payloads turn motion into evidence",
+          "paragraphs": [
+            "Camera images produce karta hai, light scene change karti hai, sonar acoustic structure respond karta hai, CTD water properties sample karta hai aur manipulator object ke saath interaction change karta hai. Payload selection power, data rate, mounting, calibration, field of view, disturbance aur scientific question ko affect karta hai."
+          ]
+        },
+        {
+          "id": "camera-and-lighting-are-coupled",
+          "heading": "Camera and lighting are coupled",
+          "paragraphs": [
+            "Underwater images distance, scattering, absorption, angle, focus, dynamic range aur lighting geometry par depend karte hain. Brighter lamp automatically better measurement nahi banata: backscatter aur shadows badh sakte hain. Geometry, exposure settings, calibration status aur image qualitative ya quantitative hai ya nahi record karo."
+          ]
+        },
+        {
+          "id": "manipulators-require-intent-and-supervision",
+          "heading": "Manipulators require intent and supervision",
+          "paragraphs": [
+            "Manipulator sample collect, valve move ya target touch kar sakta hai, par grasping force, contact geometry, visibility, vehicle reaction aur object fragility matter karte hain. Educational boundary important hai: manipulator diagram infrastructure, wildlife ya hazardous systems ke saath interaction procedure nahi hai."
+          ]
+        },
+        {
+          "id": "payload-data-need-provenance",
+          "heading": "Payload data need provenance",
+          "paragraphs": [
+            "Sensor, unit, time base, frame, calibration, settings aur processing path name karo. Provenance ke bina impressive frame automatically scientific observation nahi. Payload choices career choices bhi hain: integration, field operations, instrument science aur software ko different evidence chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Payload",
+      "definition": {
+        "en": "Mission-specific sensing or interaction equipment carried by a vehicle.",
+        "hinglish": "Vehicle par carried mission-specific sensing ya interaction equipment."
+      }
+    },
+    {
+      "term": "Backscatter",
+      "definition": {
+        "en": "Light scattered back toward an optical sensor by particles in the water.",
+        "hinglish": "Water particles se optical sensor ki taraf scattered light."
+      }
+    },
+    {
+      "term": "Manipulator",
+      "definition": {
+        "en": "An actuated arm or tool for controlled interaction with a target.",
+        "hinglish": "Target ke saath controlled interaction ke liye actuated arm ya tool."
+      }
+    },
+    {
+      "term": "Data rate",
+      "definition": {
+        "en": "Amount of information transferred per unit time.",
+        "hinglish": "Per unit time transferred information ki amount."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M04-DATARATE",
+      "latex": "R=N_xN_y b f",
+      "caption": {
+        "en": "Uncompressed image-rate proxy for pixel dimensions, bit depth and frame rate.",
+        "hinglish": "Pixel dimensions, bit depth aur frame rate ka uncompressed image-rate proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": {
+            "en": "data rate",
+            "hinglish": "data rate"
+          },
+          "unit": "bit/s",
+          "meaning": {
+            "en": "uncompressed information rate",
+            "hinglish": "uncompressed information rate"
+          }
+        },
+        {
+          "symbol": "N_x,N_y",
+          "name": {
+            "en": "pixels per frame",
+            "hinglish": "pixels per frame"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "image dimensions",
+            "hinglish": "image dimensions"
+          }
+        },
+        {
+          "symbol": "b",
+          "name": {
+            "en": "bits per pixel",
+            "hinglish": "bits per pixel"
+          },
+          "unit": "bit/pixel",
+          "meaning": {
+            "en": "sample depth proxy",
+            "hinglish": "sample depth proxy"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "frame rate",
+            "hinglish": "frame rate"
+          },
+          "unit": "frame/s",
+          "meaning": {
+            "en": "images per second",
+            "hinglish": "images per second"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M04-DATARATE",
+      "title": {
+        "en": "Estimate an uncompressed camera stream",
+        "hinglish": "Uncompressed camera stream estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "N_x = 1,920, N_y = 1,080, b = 8",
+          "hinglish": "N_x = 1,920, N_y = 1,080, b = 8"
+        },
+        {
+          "en": "f = 30 frame/s",
+          "hinglish": "f = 30 frame/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "R = 1,920 × 1,080 × 8 × 30 = 497,664,000 bit/s.",
+          "hinglish": "R = 1,920 × 1,080 × 8 × 30 = 497,664,000 bit/s."
+        },
+        {
+          "en": "R / 10^6 ≈ 497.7 Mbit/s before compression and protocol overhead.",
+          "hinglish": "R / 10^6 ≈ 497.7 Mbit/s compression aur protocol overhead se pehle."
+        }
+      ],
+      "result": {
+        "en": "The uncompressed proxy is approximately 497.7 Mbit/s.",
+        "hinglish": "Uncompressed proxy approximately 497.7 Mbit/s hai."
+      },
+      "interpretation": {
+        "en": "Compression, colour channels, exposure, packetization and link limits are separate questions.",
+        "hinglish": "Compression, colour channels, exposure, packetization aur link limits separate questions hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Cameras, Lighting, Manipulators and Sensor Payloads: simplified educational visual",
+        "hinglish": "Cameras, lighting, manipulators aur sensor payloads: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Cameras, Lighting, Manipulators and Sensor Payloads; platform details and safety authority are simplified.",
+        "hinglish": "Cameras, lighting, manipulators aur sensor payloads ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L2-M04-AN01",
+      "type": "robotic-sensor-payload",
+      "title": {
+        "en": "Cameras, Lighting, Manipulators and Sensor Payloads visual model",
+        "hinglish": "Cameras, lighting, manipulators aur sensor payloads visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D08-COMPONENT-EXPLORER",
+      "kind": "vehicle-component-explorer",
+      "title": {
+        "en": "Vehicle component explorer",
+        "hinglish": "Vehicle component explorer"
+      },
+      "purpose": {
+        "en": "Inspect how structure, propulsion, payload and link choices change across a selected vehicle.",
+        "hinglish": "Selected vehicle mein structure, propulsion, payload aur link choices kaise change hote hain inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Choose a vehicle family and a component focus.",
+          "hinglish": "Vehicle family aur component focus choose karo."
+        },
+        {
+          "en": "Explain one interface and one environmental constraint for the chosen component.",
+          "hinglish": "Chosen component ka ek interface aur ek environmental constraint explain karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "vehicle",
+          "label": {
+            "en": "Vehicle family",
+            "hinglish": "Vehicle family"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "defaultValue": "ROV",
+          "unit": "",
+          "options": [
+            {
+              "value": "ROV",
+              "label": {
+                "en": "ROV",
+                "hinglish": "ROV"
+              }
+            },
+            {
+              "value": "AUV",
+              "label": {
+                "en": "AUV",
+                "hinglish": "AUV"
+              }
+            },
+            {
+              "value": "USV",
+              "label": {
+                "en": "USV",
+                "hinglish": "USV"
+              }
+            },
+            {
+              "value": "Glider",
+              "label": {
+                "en": "Glider",
+                "hinglish": "Glider"
+              }
+            }
+          ]
+        },
+        {
+          "id": "focus",
+          "label": {
+            "en": "Component focus",
+            "hinglish": "Component focus"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "defaultValue": "All components",
+          "unit": "",
+          "options": [
+            {
+              "value": "All components",
+              "label": {
+                "en": "All components",
+                "hinglish": "Sabhi components"
+              }
+            },
+            {
+              "value": "Structure",
+              "label": {
+                "en": "Structure",
+                "hinglish": "Structure"
+              }
+            },
+            {
+              "value": "Propulsion",
+              "label": {
+                "en": "Propulsion",
+                "hinglish": "Propulsion"
+              }
+            },
+            {
+              "value": "Payload",
+              "label": {
+                "en": "Payload",
+                "hinglish": "Payload"
+              }
+            },
+            {
+              "value": "Link",
+              "label": {
+                "en": "Link",
+                "hinglish": "Link"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written assumptions, equations and state labels as the complete static experiment.",
+        "hinglish": "Controls unavailable hon to written assumptions, equations aur state labels ko complete static experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+          "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+        },
+        {
+          "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+          "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+        },
+        {
+          "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+          "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        },
+        {
+          "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+          "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+        }
+      ],
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "applications": [
+    {
+      "en": "ROV inspection and intervention",
+      "hinglish": "ROV inspection aur intervention"
+    },
+    {
+      "en": "AUV mapping and environmental sensing",
+      "hinglish": "AUV mapping aur environmental sensing"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Cameras, lights, sonar, CTD, optical sensors and manipulators",
+      "hinglish": "Cameras, lights, sonar, CTD, optical sensors aur manipulators"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Cameras, Lighting, Manipulators and Sensor Payloads equation to calculate the requested quantity.",
+        "hinglish": "Worked Cameras, lighting, manipulators aur sensor payloads equation use karke requested quantity calculate karo."
+      },
+      "answer": 497.7,
+      "unit": "Mbit/s",
+      "tolerance": 9.954,
+      "explanation": {
+        "en": "The bounded worked result is approximately 497.7 Mbit/s; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 497.7 Mbit/s hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Cameras, Lighting, Manipulators and Sensor Payloads to a real marine robot?",
+        "hinglish": "Real marine robot par Cameras, lighting, manipulators aur sensor payloads apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Cameras, Lighting, Manipulators and Sensor Payloads is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Cameras, lighting, manipulators aur sensor payloads bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L2-M04-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L2-M04-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L2-M04-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ROV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Remotely Operated Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-TETHER",
+        "D08-C-ROV-PAYLOADS",
+        "D08-C-ROV-LAUNCH"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy and launch context; not an operator manual or universal specification.",
+        "hinglish": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy aur launch context; operator manual ya universal specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-ROV-SHAKEDOWN-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "2026 ROV Shakedown",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/expedition/ex2603/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-INTEGRATION",
+        "D08-C-ROV-TELEMETRY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Dated example of systems integration, testing, cameras, hydraulics, control, communications and sensors; not a general training standard.",
+        "hinglish": "Dated systems integration, testing, cameras, hydraulics, control, communications aur sensors example; general training standard nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SENTRY-ROBOTICS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "AUV Sentry",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-ARCH",
+        "D08-C-AUV-COMMS",
+        "D08-C-AUV-POWER"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One research AUV example with programmable mission, batteries, thrusters, sensors and acoustic/Iridium communication; not a universal design.",
+        "hinglish": "Programmable mission, batteries, thrusters, sensors aur acoustic/Iridium communication wala ek research AUV example; universal design nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L2-M05-C01-L01"
+  ]
+}

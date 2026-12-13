@@ -1,0 +1,702 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L3-M08-C01-L01",
+  "title": {
+    "en": "Obstacle Avoidance, Autonomy Levels and Supervision",
+    "hinglish": "Obstacle avoidance, autonomy levels aur supervision"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L3",
+  "moduleId": "D08-L3-M08",
+  "chapterId": "D08-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D08-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D18-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Obstacle Avoidance, Autonomy Levels and Supervision using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Obstacle avoidance, autonomy levels aur supervision ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Obstacle Avoidance, Autonomy Levels and Supervision and check units.",
+      "hinglish": "Obstacle avoidance, autonomy levels aur supervision ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A system may automate stabilization, hold a depth, follow waypoints, select a survey line, avoid an obstacle or replan after a fault. These decisions have different risk and supervision requirements. Use a precise statement such as “waypoint following under supervised mission control,” not a vague claim that a vehicle is fully autonomous.",
+      "sections": [
+        {
+          "id": "autonomy-has-levels-of-delegation",
+          "heading": "Autonomy has levels of delegation",
+          "paragraphs": [
+            "A system may automate stabilization, hold a depth, follow waypoints, select a survey line, avoid an obstacle or replan after a fault. These decisions have different risk and supervision requirements. Use a precise statement such as “waypoint following under supervised mission control,” not a vague claim that a vehicle is fully autonomous."
+          ]
+        },
+        {
+          "id": "the-autonomy-loop",
+          "heading": "The autonomy loop",
+          "paragraphs": [
+            "A useful loop is sense → estimate → plan → act → verify → safe state. Each transition needs a validity check: stale sensor data, impossible depth, actuator saturation, lost communications, conflicting observations and unexpected obstacles should trigger a defined response. The loop is a reasoning model, not a ready-made controller."
+          ]
+        },
+        {
+          "id": "obstacle-avoidance-is-not-just-a-distance-threshold",
+          "heading": "Obstacle avoidance is not just a distance threshold",
+          "paragraphs": [
+            "A safe decision depends on relative motion, uncertainty, vehicle stopping or turning behavior, sensor field of view, latency, false negatives and the consequence of failure. An educational detection range does not establish a clearance distance. Qualified systems require verified requirements, tests and operational authority."
+          ]
+        },
+        {
+          "id": "human-supervision-and-faults",
+          "heading": "Human supervision and faults",
+          "paragraphs": [
+            "Supervision includes a person or system with authority to pause, abort, recover or accept a degraded mode. Fault handling should be observable and logged. Do not hide an autonomy failure by smoothing the plot or silently substituting a measurement."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "System stabilization, depth hold, waypoint following, survey line selection, obstacle avoidance ya fault ke baad replanning automate kar sakta hai. In decisions ke risk aur supervision requirements alag hain. “Supervised mission control ke under waypoint following” jaisa precise statement use karo, vague “fully autonomous” nahi.",
+      "sections": [
+        {
+          "id": "autonomy-has-levels-of-delegation",
+          "heading": "Autonomy has levels of delegation",
+          "paragraphs": [
+            "System stabilization, depth hold, waypoint following, survey line selection, obstacle avoidance ya fault ke baad replanning automate kar sakta hai. In decisions ke risk aur supervision requirements alag hain. “Supervised mission control ke under waypoint following” jaisa precise statement use karo, vague “fully autonomous” nahi."
+          ]
+        },
+        {
+          "id": "the-autonomy-loop",
+          "heading": "The autonomy loop",
+          "paragraphs": [
+            "Useful loop sense → estimate → plan → act → verify → safe state hai. Har transition ko validity check chahiye: stale sensor data, impossible depth, actuator saturation, lost communications, conflicting observations aur unexpected obstacles defined response trigger karein. Loop reasoning model hai, ready-made controller nahi."
+          ]
+        },
+        {
+          "id": "obstacle-avoidance-is-not-just-a-distance-threshold",
+          "heading": "Obstacle avoidance is not just a distance threshold",
+          "paragraphs": [
+            "Safe decision relative motion, uncertainty, vehicle stopping/turning behavior, sensor field of view, latency, false negatives aur failure consequence par depend karta hai. Educational detection range clearance distance establish nahi karti. Qualified systems ko verified requirements, tests aur operational authority chahiye."
+          ]
+        },
+        {
+          "id": "human-supervision-and-faults",
+          "heading": "Human supervision and faults",
+          "paragraphs": [
+            "Supervision mein person ya system ke paas pause, abort, recover ya degraded mode accept karne ki authority hoti hai. Fault handling observable aur logged hona chahiye. Plot smooth karke ya measurement silently substitute karke autonomy failure hide mat karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Supervised autonomy",
+      "definition": {
+        "en": "Automated behavior bounded by human or system authority and monitoring.",
+        "hinglish": "Human ya system authority aur monitoring se bounded automated behavior."
+      }
+    },
+    {
+      "term": "Obstacle avoidance",
+      "definition": {
+        "en": "Selecting or modifying motion in response to perceived hazards and constraints.",
+        "hinglish": "Perceived hazards aur constraints ke response mein motion select/modify karna."
+      }
+    },
+    {
+      "term": "Safe state",
+      "definition": {
+        "en": "A declared degraded or stopped condition for a defined fault or uncertainty.",
+        "hinglish": "Defined fault ya uncertainty ke liye declared degraded ya stopped condition."
+      }
+    },
+    {
+      "term": "False negative",
+      "definition": {
+        "en": "A hazard exists but the system fails to detect it.",
+        "hinglish": "Hazard present ho par system detect na kare."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M08-TIME-TO-HAZARD",
+      "latex": "t=\\frac{d}{v}",
+      "caption": {
+        "en": "Closing-time proxy for a detected obstacle.",
+        "hinglish": "Detected obstacle ka closing-time proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": {
+            "en": "closing time",
+            "hinglish": "closing time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time under constant relative speed",
+            "hinglish": "constant relative speed par time"
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "separation",
+            "hinglish": "separation"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "relative separation",
+            "hinglish": "relative separation"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "relative speed",
+            "hinglish": "relative speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "closing speed proxy",
+            "hinglish": "closing speed proxy"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M08-TIME",
+      "title": {
+        "en": "Estimate closing time",
+        "hinglish": "Closing time estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "d = 12 m",
+          "hinglish": "d = 12 m"
+        },
+        {
+          "en": "v = 1.5 m/s",
+          "hinglish": "v = 1.5 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "t = 12 / 1.5 = 8 s.",
+          "hinglish": "t = 12 / 1.5 = 8 s."
+        },
+        {
+          "en": "Compare this with latency, turning response and uncertainty; do not call it a safe clearance.",
+          "hinglish": "Isse latency, turning response aur uncertainty se compare karo; ise safe clearance mat bolo."
+        }
+      ],
+      "result": {
+        "en": "The constant-speed proxy is 8 s.",
+        "hinglish": "Constant-speed proxy 8 s hai."
+      },
+      "interpretation": {
+        "en": "It says nothing about detection probability, stopping distance or collision risk.",
+        "hinglish": "Yeh detection probability, stopping distance ya collision risk ke baare mein kuch nahi kehta."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Obstacle Avoidance, Autonomy Levels and Supervision: simplified educational visual",
+        "hinglish": "Obstacle avoidance, autonomy levels aur supervision: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Obstacle Avoidance, Autonomy Levels and Supervision; platform details and safety authority are simplified.",
+        "hinglish": "Obstacle avoidance, autonomy levels aur supervision ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L3-M08-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L3-M08-AN01",
+      "type": "robotic-autonomy-loop",
+      "title": {
+        "en": "Obstacle Avoidance, Autonomy Levels and Supervision visual model",
+        "hinglish": "Obstacle avoidance, autonomy levels aur supervision visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D08-ROV-SIMULATOR",
+      "kind": "rov-simulator",
+      "title": {
+        "en": "Educational ROV movement simulator",
+        "hinglish": "Educational ROV movement simulator"
+      },
+      "purpose": {
+        "en": "Move a toy ROV state in a bounded relative world while exposing depth, heading and a simple disturbance term.",
+        "hinglish": "Bounded relative world mein toy ROV state move karo aur depth, heading aur simple disturbance term dekho."
+      },
+      "instructions": [
+        {
+          "en": "Use one movement button at a time and record the resulting state.",
+          "hinglish": "Ek baar mein ek movement button use karo aur resulting state record karo."
+        },
+        {
+          "en": "Increase disturbance and explain why the state is not a control-system or piloting result.",
+          "hinglish": "Disturbance badhao aur explain karo ki state control-system ya piloting result kyun nahi hai."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depth",
+          "label": {
+            "en": "Initial depth",
+            "hinglish": "Initial depth"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 120,
+          "step": 1,
+          "defaultValue": 20,
+          "unit": "m"
+        },
+        {
+          "id": "stepDistance",
+          "label": {
+            "en": "Step distance",
+            "hinglish": "Step distance"
+          },
+          "type": "number",
+          "min": 0.5,
+          "max": 20,
+          "step": 0.5,
+          "defaultValue": 5,
+          "unit": "m"
+        },
+        {
+          "id": "disturbance",
+          "label": {
+            "en": "Current disturbance proxy",
+            "hinglish": "Current disturbance proxy"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "defaultValue": 0.15,
+          "unit": "fraction"
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written assumptions, equations and state labels as the complete static experiment.",
+        "hinglish": "Controls unavailable hon to written assumptions, equations aur state labels ko complete static experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+          "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+        },
+        {
+          "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+          "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+        },
+        {
+          "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+          "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        },
+        {
+          "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+          "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+        }
+      ],
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Obstacle-aware survey planning research",
+      "hinglish": "Obstacle-aware survey planning research"
+    },
+    {
+      "en": "Supervised autonomy studies",
+      "hinglish": "Supervised autonomy studies"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Sonar/vision detector, estimator, planner, controller and supervisor",
+      "hinglish": "Sonar/vision detector, estimator, planner, controller aur supervisor"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L3-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Obstacle Avoidance, Autonomy Levels and Supervision equation to calculate the requested quantity.",
+        "hinglish": "Worked Obstacle avoidance, autonomy levels aur supervision equation use karke requested quantity calculate karo."
+      },
+      "answer": 8,
+      "unit": "s",
+      "tolerance": 0.16,
+      "explanation": {
+        "en": "The bounded worked result is approximately 8 s; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 8 s hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L3-M08-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Obstacle Avoidance, Autonomy Levels and Supervision to a real marine robot?",
+        "hinglish": "Real marine robot par Obstacle avoidance, autonomy levels aur supervision apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Obstacle Avoidance, Autonomy Levels and Supervision is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Obstacle avoidance, autonomy levels aur supervision bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L3-M08-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L3-M08-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L3-M08-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-AUV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Autonomous Underwater Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-auvs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-AUV-MISSION",
+        "D08-C-AUV-SENSORS",
+        "D08-C-AUV-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Untethered pre-planned mission and onboard recording context; not a mission-approval, battery or collision-avoidance specification.",
+        "hinglish": "Untethered pre-planned mission aur onboard recording context; mission approval, battery ya collision-avoidance specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-MBARI-MAPPING-AUV-2026",
+      "authority": "Monterey Bay Aquarium Research Institute",
+      "title": "Seafloor Mapping AUV",
+      "urlOrDoi": "https://www.mbari.org/technology/seafloor-mapping-auv/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-MISSION-PLANNING",
+        "D08-C-MAPPING"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Mission planning, waypoint mapping and USBL/DVL transition context for a mapping AUV; not navigation guidance.",
+        "hinglish": "Mapping AUV ke mission planning, waypoint mapping aur USBL/DVL transition ka context; navigation guidance nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-MBARI-LRAUV-2026",
+      "authority": "Monterey Bay Aquarium Research Institute",
+      "title": "Long-Range Autonomous Underwater Vehicle",
+      "urlOrDoi": "https://www.mbari.org/team/lrauv/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-LONG-RANGE",
+        "D08-C-SIMULATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Long-range AUV and open simulator/backseat-computer context; not a claim that every AUV has these capabilities.",
+        "hinglish": "Long-range AUV aur open simulator/backseat-computer context; har AUV ke paas yeh capabilities hain aisa claim nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L4-M09-C01-L01"
+  ]
+}

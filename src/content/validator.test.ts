@@ -5,12 +5,13 @@ import gisPortfolio from '../../content/projects/D04-GIS-GEOSPATIAL-PORTFOLIO.js
 import d05Portfolio from '../../content/projects/D05-MARINE-REMOTE-SENSING-PORTFOLIO.json';
 import d06Portfolio from '../../content/projects/D06-UNDERWATER-ACOUSTICS-SONAR-PORTFOLIO.json';
 import d07Portfolio from '../../content/projects/D07-UNDERWATER-NAVIGATION-PORTFOLIO.json';
+import d08Portfolio from '../../content/projects/D08-MARINE-ROBOTICS-MISSION-ANALYSIS.json';
 
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(111);
-    expect(lessonRegistry.size).toBe(111);
+    expect(contentIntegrity.recordCount).toBe(122);
+    expect(lessonRegistry.size).toBe(122);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -69,6 +70,17 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D07-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('sensor-fusion');
     expect(lessonRegistry.get('D07-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('dvl-correction');
     expect(lessonRegistry.get('D07-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D08-L1-M01-C01-L01')?.animations[0].type).toBe('robotic-vehicle-families');
+    expect(lessonRegistry.get('D08-L1-M01-C01-L01')?.laboratories?.[0].kind).toBe('equipment-comparison');
+    expect(lessonRegistry.get('D08-L1-M02-C01-L01')?.animations[0].type).toBe('robotic-architecture');
+    expect(lessonRegistry.get('D08-L1-M02-C01-L01')?.laboratories?.[0].kind).toBe('vehicle-component-explorer');
+    expect(lessonRegistry.get('D08-L2-M04-C01-L01')?.animations[0].type).toBe('robotic-sensor-payload');
+    expect(lessonRegistry.get('D08-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('auv-mission-planner');
+    expect(lessonRegistry.get('D08-L3-M08-C01-L01')?.animations[0].type).toBe('robotic-autonomy-loop');
+    expect(lessonRegistry.get('D08-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('rov-simulator');
+    expect(lessonRegistry.get('D08-L4-M09-C01-L01')?.animations[0].type).toBe('robotic-ros2-pipeline');
+    expect(lessonRegistry.get('D08-L4-M10-C01-L01')?.animations[0].type).toBe('robotic-reliability');
+    expect(lessonRegistry.get('D08-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
     expect(lessonRegistry.has('D16-L4-M11-C01-L01')).toBe(true);
     expect(lessonRegistry.get('D16-L1-M03-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['vector-addition', 'coordinate-transform']);
     expect(lessonRegistry.get('D16-L2-M04-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['differentiation', 'integration']);
@@ -121,6 +133,12 @@ describe('PELAGOS lesson registry', () => {
     expect(validateContentRecord(d07Portfolio, 'D07-UNDERWATER-NAVIGATION-PORTFOLIO.json')).toEqual([]);
     expect(d07Portfolio.contentType).toBe('practical-project');
     expect(d07Portfolio.deliverables).toHaveLength(6);
+  });
+
+  it('validates the D08 marine robotics portfolio as a separate content record', () => {
+    expect(validateContentRecord(d08Portfolio, 'D08-MARINE-ROBOTICS-MISSION-ANALYSIS.json')).toEqual([]);
+    expect(d08Portfolio.contentType).toBe('practical-project');
+    expect(d08Portfolio.deliverables).toHaveLength(6);
   });
 
   it('checks D04 worked-example answers, bilingual parity and source records', () => {
@@ -207,6 +225,30 @@ describe('PELAGOS lesson registry', () => {
       ['D07-L3-M09-C01-L01', 144, 'm'],
       ['D07-L4-M10-C01-L01', 3, 'm'],
       ['D07-L4-M11-C01-L01', 3.61, 'm'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
+  });
+
+  it('checks D08 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D08-L1-M01-C01-L01', 800, 's'],
+      ['D08-L1-M02-C01-L01', 100.55, 'N'],
+      ['D08-L1-M03-C01-L01', 500, 'Wh'],
+      ['D08-L2-M04-C01-L01', 497.7, 'Mbit/s'],
+      ['D08-L2-M05-C01-L01', 1, 's'],
+      ['D08-L2-M06-C01-L01', 93.3, 'Wh'],
+      ['D08-L3-M07-C01-L01', 5, 'm'],
+      ['D08-L3-M08-C01-L01', 8, 's'],
+      ['D08-L4-M09-C01-L01', 0.05, 's'],
+      ['D08-L4-M10-C01-L01', 0.607, 'fraction'],
+      ['D08-L4-M11-C01-L01', 8, 'segments'],
     ] as const;
     for (const [id, answer, unit] of expected) {
       const lesson = lessonRegistry.get(id);

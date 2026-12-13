@@ -1,0 +1,769 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L1-M02-C01-L01",
+  "title": {
+    "en": "Vehicle Architecture, Buoyancy and Propulsion",
+    "hinglish": "Vehicle architecture, buoyancy aur propulsion"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L1",
+  "moduleId": "D08-L1-M02",
+  "chapterId": "D08-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 44,
+  "prerequisites": [
+    {
+      "id": "D08-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D17-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Vehicle Architecture, Buoyancy and Propulsion using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Vehicle architecture, buoyancy aur propulsion ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Vehicle Architecture, Buoyancy and Propulsion and check units.",
+      "hinglish": "Vehicle architecture, buoyancy aur propulsion ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A marine robot is a coupled system: structure carries loads; buoyancy and trim establish a usable operating state; propulsion creates motion; power distributes energy; computing interprets sensors; payloads make observations; communication moves commands or evidence. A frame drawing becomes useful only when interfaces, units, limits and failure responses are named.",
+      "sections": [
+        {
+          "id": "architecture-is-an-interface-contract",
+          "heading": "Architecture is an interface contract",
+          "paragraphs": [
+            "A marine robot is a coupled system: structure carries loads; buoyancy and trim establish a usable operating state; propulsion creates motion; power distributes energy; computing interprets sensors; payloads make observations; communication moves commands or evidence. A frame drawing becomes useful only when interfaces, units, limits and failure responses are named."
+          ]
+        },
+        {
+          "id": "buoyancy-is-a-force-balance",
+          "heading": "Buoyancy is a force balance",
+          "paragraphs": [
+            "For a displaced fluid volume V, the ideal buoyant force is F_B = rho_f V g. Vehicle mass, displaced volume, center of buoyancy and center of mass determine trim and stability. Syntactic foam, pressure housings and ballast change both force and moment. A small classroom equation cannot certify a pressure vessel, a release or a real stability envelope."
+          ]
+        },
+        {
+          "id": "thrusters-have-directions-and-limits",
+          "heading": "Thrusters have directions and limits",
+          "paragraphs": [
+            "A thruster produces a force and a moment relative to the vehicle frame. Multiple thrusters can combine to produce surge, sway, heave, roll, pitch and yaw, but allocation is constrained by saturation, efficiency, flow interaction, drag, tether forces and battery voltage. Control commands therefore need a tested actuator model and a safe fallback."
+          ]
+        },
+        {
+          "id": "where-the-simplified-model-ends",
+          "heading": "Where the simplified model ends",
+          "paragraphs": [
+            "The ideal force balance ignores compressibility, free-surface effects, hydrodynamic coefficients, added mass, turbulence, cable dynamics, pressure cycling and hardware tolerances. Use it to reason about signs, units and trade-offs; use qualified engineering analysis and tests for a vehicle."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Marine robot coupled system hai: structure loads carry karta hai; buoyancy aur trim operating state establish karte hain; propulsion motion create karta hai; power energy distribute karta hai; computing sensors interpret karta hai; payloads observations banate hain; communication commands ya evidence move karta hai. Frame drawing tab useful hota hai jab interfaces, units, limits aur failure responses named hon.",
+      "sections": [
+        {
+          "id": "architecture-is-an-interface-contract",
+          "heading": "Architecture is an interface contract",
+          "paragraphs": [
+            "Marine robot coupled system hai: structure loads carry karta hai; buoyancy aur trim operating state establish karte hain; propulsion motion create karta hai; power energy distribute karta hai; computing sensors interpret karta hai; payloads observations banate hain; communication commands ya evidence move karta hai. Frame drawing tab useful hota hai jab interfaces, units, limits aur failure responses named hon."
+          ]
+        },
+        {
+          "id": "buoyancy-is-a-force-balance",
+          "heading": "Buoyancy is a force balance",
+          "paragraphs": [
+            "Displaced fluid volume V ke liye ideal buoyant force F_B = rho_f V g hai. Vehicle mass, displaced volume, center of buoyancy aur center of mass trim aur stability determine karte hain. Syntactic foam, pressure housings aur ballast force aur moment dono change karte hain. Classroom equation pressure vessel ya real stability envelope certify nahi karti."
+          ]
+        },
+        {
+          "id": "thrusters-have-directions-and-limits",
+          "heading": "Thrusters have directions and limits",
+          "paragraphs": [
+            "Thruster vehicle frame ke relative force aur moment produce karta hai. Multiple thrusters surge, sway, heave, roll, pitch aur yaw combine kar sakte hain, lekin saturation, efficiency, flow interaction, drag, tether forces aur battery voltage constraints hain. Control commands ko tested actuator model aur safe fallback chahiye."
+          ]
+        },
+        {
+          "id": "where-the-simplified-model-ends",
+          "heading": "Where the simplified model ends",
+          "paragraphs": [
+            "Ideal force balance compressibility, free-surface effects, hydrodynamic coefficients, added mass, turbulence, cable dynamics, pressure cycling aur hardware tolerances ignore karta hai. Isse signs, units aur trade-offs reason karo; vehicle ke liye qualified engineering analysis aur tests chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Buoyant force",
+      "definition": {
+        "en": "Upward force associated with displaced fluid in a simplified hydrostatic model.",
+        "hinglish": "Simplified hydrostatic model mein displaced fluid se associated upward force."
+      }
+    },
+    {
+      "term": "Trim",
+      "definition": {
+        "en": "Vehicle attitude and balance state used to describe how it sits or moves in water.",
+        "hinglish": "Vehicle water mein kis attitude aur balance state mein hai."
+      }
+    },
+    {
+      "term": "Thruster allocation",
+      "definition": {
+        "en": "Mapping desired vehicle forces and moments to available actuators.",
+        "hinglish": "Desired vehicle forces aur moments ko available actuators se map karna."
+      }
+    },
+    {
+      "term": "Added mass",
+      "definition": {
+        "en": "Fluid-inertia effect omitted by the simplest force balance.",
+        "hinglish": "Fluid-inertia effect jo simplest force balance omit karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M02-BUOYANCY",
+      "latex": "F_B=\\rho_f V g",
+      "caption": {
+        "en": "Ideal buoyant force from displaced fluid volume.",
+        "hinglish": "Displaced fluid volume se ideal buoyant force."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "F_B",
+          "name": {
+            "en": "buoyant force",
+            "hinglish": "buoyant force"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "upward force in the simplified model",
+            "hinglish": "simplified model ka upward force"
+          }
+        },
+        {
+          "symbol": "rho_f",
+          "name": {
+            "en": "fluid density",
+            "hinglish": "fluid density"
+          },
+          "unit": "kg/m^3",
+          "meaning": {
+            "en": "density of displaced fluid",
+            "hinglish": "displaced fluid ki density"
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "displaced volume",
+            "hinglish": "displaced volume"
+          },
+          "unit": "m^3",
+          "meaning": {
+            "en": "volume displaced by the vehicle",
+            "hinglish": "vehicle se displaced volume"
+          }
+        },
+        {
+          "symbol": "g",
+          "name": {
+            "en": "gravitational acceleration",
+            "hinglish": "gravitational acceleration"
+          },
+          "unit": "m/s^2",
+          "meaning": {
+            "en": "local gravity approximation",
+            "hinglish": "local gravity approximation"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M02-BUOYANCY",
+      "title": {
+        "en": "Compute ideal buoyancy",
+        "hinglish": "Ideal buoyancy compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "rho_f = 1,025 kg/m^3",
+          "hinglish": "rho_f = 1,025 kg/m^3"
+        },
+        {
+          "en": "V = 0.010 m^3 and g = 9.81 m/s^2",
+          "hinglish": "V = 0.010 m^3 aur g = 9.81 m/s^2"
+        }
+      ],
+      "steps": [
+        {
+          "en": "F_B = 1,025 × 0.010 × 9.81.",
+          "hinglish": "F_B = 1,025 × 0.010 × 9.81."
+        },
+        {
+          "en": "F_B = 100.5525 N ≈ 100.55 N.",
+          "hinglish": "F_B = 100.5525 N ≈ 100.55 N."
+        }
+      ],
+      "result": {
+        "en": "The ideal buoyant force is approximately 100.55 N.",
+        "hinglish": "Ideal buoyant force approximately 100.55 N hai."
+      },
+      "interpretation": {
+        "en": "This does not establish net buoyancy, trim, stability or pressure-vessel safety.",
+        "hinglish": "Isse net buoyancy, trim, stability ya pressure-vessel safety establish nahi hoti."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Vehicle Architecture, Buoyancy and Propulsion: simplified educational visual",
+        "hinglish": "Vehicle architecture, buoyancy aur propulsion: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Vehicle Architecture, Buoyancy and Propulsion; platform details and safety authority are simplified.",
+        "hinglish": "Vehicle architecture, buoyancy aur propulsion ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L1-M02-AN01",
+      "type": "robotic-architecture",
+      "title": {
+        "en": "Vehicle Architecture, Buoyancy and Propulsion visual model",
+        "hinglish": "Vehicle architecture, buoyancy aur propulsion visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D08-COMPONENT-EXPLORER",
+      "kind": "vehicle-component-explorer",
+      "title": {
+        "en": "Vehicle component explorer",
+        "hinglish": "Vehicle component explorer"
+      },
+      "purpose": {
+        "en": "Inspect how structure, propulsion, payload and link choices change across a selected vehicle.",
+        "hinglish": "Selected vehicle mein structure, propulsion, payload aur link choices kaise change hote hain inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Choose a vehicle family and a component focus.",
+          "hinglish": "Vehicle family aur component focus choose karo."
+        },
+        {
+          "en": "Explain one interface and one environmental constraint for the chosen component.",
+          "hinglish": "Chosen component ka ek interface aur ek environmental constraint explain karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "vehicle",
+          "label": {
+            "en": "Vehicle family",
+            "hinglish": "Vehicle family"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "defaultValue": "ROV",
+          "unit": "",
+          "options": [
+            {
+              "value": "ROV",
+              "label": {
+                "en": "ROV",
+                "hinglish": "ROV"
+              }
+            },
+            {
+              "value": "AUV",
+              "label": {
+                "en": "AUV",
+                "hinglish": "AUV"
+              }
+            },
+            {
+              "value": "USV",
+              "label": {
+                "en": "USV",
+                "hinglish": "USV"
+              }
+            },
+            {
+              "value": "Glider",
+              "label": {
+                "en": "Glider",
+                "hinglish": "Glider"
+              }
+            }
+          ]
+        },
+        {
+          "id": "focus",
+          "label": {
+            "en": "Component focus",
+            "hinglish": "Component focus"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "defaultValue": "All components",
+          "unit": "",
+          "options": [
+            {
+              "value": "All components",
+              "label": {
+                "en": "All components",
+                "hinglish": "Sabhi components"
+              }
+            },
+            {
+              "value": "Structure",
+              "label": {
+                "en": "Structure",
+                "hinglish": "Structure"
+              }
+            },
+            {
+              "value": "Propulsion",
+              "label": {
+                "en": "Propulsion",
+                "hinglish": "Propulsion"
+              }
+            },
+            {
+              "value": "Payload",
+              "label": {
+                "en": "Payload",
+                "hinglish": "Payload"
+              }
+            },
+            {
+              "value": "Link",
+              "label": {
+                "en": "Link",
+                "hinglish": "Link"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written assumptions, equations and state labels as the complete static experiment.",
+        "hinglish": "Controls unavailable hon to written assumptions, equations aur state labels ko complete static experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+          "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+        },
+        {
+          "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+          "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+        },
+        {
+          "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+          "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        },
+        {
+          "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+          "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+        }
+      ],
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Vehicle trim and payload integration",
+      "hinglish": "Vehicle trim aur payload integration"
+    },
+    {
+      "en": "Thruster and frame trade-offs",
+      "hinglish": "Thruster aur frame trade-offs"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Frames, syntactic foam, pressure housings and thruster modules",
+      "hinglish": "Frames, syntactic foam, pressure housings aur thruster modules"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L1-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Vehicle Architecture, Buoyancy and Propulsion equation to calculate the requested quantity.",
+        "hinglish": "Worked Vehicle architecture, buoyancy aur propulsion equation use karke requested quantity calculate karo."
+      },
+      "answer": 100.55,
+      "unit": "N",
+      "tolerance": 2.011,
+      "explanation": {
+        "en": "The bounded worked result is approximately 100.55 N; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 100.55 N hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Vehicle Architecture, Buoyancy and Propulsion to a real marine robot?",
+        "hinglish": "Real marine robot par Vehicle architecture, buoyancy aur propulsion apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Vehicle Architecture, Buoyancy and Propulsion is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Vehicle architecture, buoyancy aur propulsion bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L1-M02-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M02-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M02-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ROV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Remotely Operated Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-TETHER",
+        "D08-C-ROV-PAYLOADS",
+        "D08-C-ROV-LAUNCH"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy and launch context; not an operator manual or universal specification.",
+        "hinglish": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy aur launch context; operator manual ya universal specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SENTRY-ROBOTICS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "AUV Sentry",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-ARCH",
+        "D08-C-AUV-COMMS",
+        "D08-C-AUV-POWER"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One research AUV example with programmable mission, batteries, thrusters, sensors and acoustic/Iridium communication; not a universal design.",
+        "hinglish": "Programmable mission, batteries, thrusters, sensors aur acoustic/Iridium communication wala ek research AUV example; universal design nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SPRAY-GLIDER-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Spray Glider",
+      "urlOrDoi": "https://www.whoi.edu/what-we-do/explore/underwater-vehicles/auvs/spray-glider/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-GLIDER",
+        "D08-C-GLIDER-SENSORS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Research glider example using buoyancy-driven motion, wings, surfacing GPS and sensor payloads; platform-specific.",
+        "hinglish": "Buoyancy-driven motion, wings, surfacing GPS aur sensor payloads wala research glider example; platform-specific."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L1-M03-C01-L01"
+  ]
+}

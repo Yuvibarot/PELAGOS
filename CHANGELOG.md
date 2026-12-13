@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0 — Phase 08 D08 Marine Robotics & Autonomous Systems batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D08 lesson packages covering ROVs, AUVs, USVs, underwater gliders, hybrid vehicles, architecture, buoyancy, propulsion, power, batteries, tethers, payloads, communications, telemetry, mission planning, localization, mapping, autonomy, ROS 2, simulation, reliability, careers and optional programming projects.
+- Added seven procedural robotics SVG visual types and four bounded laboratories: qualitative vehicle comparison, component explorer, educational AUV mission planner and educational ROV movement simulator. All are explicitly educational and unsuitable for professional operator training, vehicle control, maintenance authorization or safety decisions.
+- Added checked NOAA, WHOI, MBARI and ROS 2 source candidates, a clearly synthetic AUV mission CSV and a six-deliverable mission-analysis portfolio capstone with source/provenance boundaries.
+- Added schema, registry, numerical, bilingual-parity, provenance and Playwright coverage; all D08 packages remain `needs-verification` pending human scientific, language and accessibility review.
+
 ## 0.14.0 — Phase 07 D07 Navigation & Positioning Systems batch — 2026-12-13
 
 - Preserved the existing D07 M01 foundation and added 10 schema-validated bilingual lesson packages covering reference frames/time, GNSS/GPS/DGNSS/RTK, INS/dead reckoning, acoustic positioning, uncertainty/geodesy, Kalman/EKF concepts, integrated navigation, SLAM and autonomous mission-navigation research design.

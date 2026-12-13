@@ -1,0 +1,587 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L4-M09-C01-L01",
+  "title": {
+    "en": "ROS 2 Fundamentals and Simulation Environments",
+    "hinglish": "ROS 2 fundamentals aur simulation environments"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L4",
+  "moduleId": "D08-L4-M09",
+  "chapterId": "D08-L4-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 64,
+  "prerequisites": [
+    {
+      "id": "D08-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D15-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain ROS 2 Fundamentals and Simulation Environments using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "ROS 2 fundamentals aur simulation environments ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for ROS 2 Fundamentals and Simulation Environments and check units.",
+      "hinglish": "ROS 2 fundamentals aur simulation environments ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "ROS 2 commonly organizes distributed robotics software into nodes and communication interfaces such as topics, services and actions. Message definitions give data shape, while executors, middleware, quality-of-service choices and timestamps affect behavior. ROS 2 is not a vehicle controller by itself and a package name is not evidence of safety.",
+      "sections": [
+        {
+          "id": "ros-2-is-a-software-integration-framework",
+          "heading": "ROS 2 is a software integration framework",
+          "paragraphs": [
+            "ROS 2 commonly organizes distributed robotics software into nodes and communication interfaces such as topics, services and actions. Message definitions give data shape, while executors, middleware, quality-of-service choices and timestamps affect behavior. ROS 2 is not a vehicle controller by itself and a package name is not evidence of safety."
+          ]
+        },
+        {
+          "id": "a-marine-graph-carries-frames-and-time",
+          "heading": "A marine graph carries frames and time",
+          "paragraphs": [
+            "A sensor node may publish a measurement, an estimator may publish state, a planner may publish a path and a controller may accept an action. Every message needs a frame and time convention, and transforms need a known authority. The nav_msgs examples of Path, Odometry and OccupancyGrid are useful interfaces, not complete marine autonomy."
+          ]
+        },
+        {
+          "id": "simulation-is-a-test-surface",
+          "heading": "Simulation is a test surface",
+          "paragraphs": [
+            "A simulator can expose interfaces, repeat an experiment, inject noise or test a planner before a field trial. Its value depends on model fidelity, validation data, parameter provenance and the questions asked. A simulation that omits tether drag, acoustic outages or pressure effects cannot answer questions about those effects."
+          ]
+        },
+        {
+          "id": "optional-programming-project",
+          "heading": "Optional programming project",
+          "paragraphs": [
+            "A safe portfolio exercise can publish a synthetic pose, route and sensor-quality message in a local process, record timestamps and write a test that rejects missing frames. Keep it offline, low-risk and synthetic. Do not connect tutorial code to a vehicle, actuator, network or pressure system."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "ROS 2 distributed robotics software ko nodes aur topics, services, actions jaise communication interfaces mein organize karta hai. Message definitions data shape deti hain, jabki executors, middleware, quality-of-service choices aur timestamps behavior affect karte hain. ROS 2 khud vehicle controller nahi aur package name safety evidence nahi.",
+      "sections": [
+        {
+          "id": "ros-2-is-a-software-integration-framework",
+          "heading": "ROS 2 is a software integration framework",
+          "paragraphs": [
+            "ROS 2 distributed robotics software ko nodes aur topics, services, actions jaise communication interfaces mein organize karta hai. Message definitions data shape deti hain, jabki executors, middleware, quality-of-service choices aur timestamps behavior affect karte hain. ROS 2 khud vehicle controller nahi aur package name safety evidence nahi."
+          ]
+        },
+        {
+          "id": "a-marine-graph-carries-frames-and-time",
+          "heading": "A marine graph carries frames and time",
+          "paragraphs": [
+            "Sensor node measurement publish kar sakta hai, estimator state, planner path aur controller action accept kar sakta hai. Har message ko frame aur time convention chahiye, aur transforms ka known authority. nav_msgs ke Path, Odometry aur OccupancyGrid useful interfaces hain, complete marine autonomy nahi."
+          ]
+        },
+        {
+          "id": "simulation-is-a-test-surface",
+          "heading": "Simulation is a test surface",
+          "paragraphs": [
+            "Simulator interfaces expose, experiment repeat, noise inject ya field trial se pehle planner test kar sakta hai. Value model fidelity, validation data, parameter provenance aur questions par depend karti hai. Tether drag, acoustic outages ya pressure effects omit karne wala simulation un effects ke baare mein answer nahi de sakta."
+          ]
+        },
+        {
+          "id": "optional-programming-project",
+          "heading": "Optional programming project",
+          "paragraphs": [
+            "Safe portfolio exercise local process mein synthetic pose, route aur sensor-quality message publish kar sakta hai, timestamps record kar sakta hai aur missing frames reject karne ka test likh sakta hai. Offline, low-risk aur synthetic rakho. Tutorial code ko vehicle, actuator, network ya pressure system se connect mat karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Node",
+      "definition": {
+        "en": "A software unit that performs computation or communicates in a robotics graph.",
+        "hinglish": "Robotics graph mein computation ya communication karne wala software unit."
+      }
+    },
+    {
+      "term": "Topic",
+      "definition": {
+        "en": "A named stream for publish/subscribe messages.",
+        "hinglish": "Publish/subscribe messages ke liye named stream."
+      }
+    },
+    {
+      "term": "Action",
+      "definition": {
+        "en": "An interface for a longer-running goal with feedback and result.",
+        "hinglish": "Feedback aur result wale longer-running goal ka interface."
+      }
+    },
+    {
+      "term": "Simulation",
+      "definition": {
+        "en": "A model-based environment used to test hypotheses and interfaces.",
+        "hinglish": "Hypotheses aur interfaces test karne ke liye model-based environment."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M09-PERIOD",
+      "latex": "T=\\frac{1}{f}",
+      "caption": {
+        "en": "Message period from a nominal publication frequency.",
+        "hinglish": "Nominal publication frequency se message period."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": {
+            "en": "period",
+            "hinglish": "period"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time between publications",
+            "hinglish": "publications ke beech time"
+          }
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "en": "frequency",
+            "hinglish": "frequency"
+          },
+          "unit": "Hz",
+          "meaning": {
+            "en": "publications per second",
+            "hinglish": "per second publications"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M09-PERIOD",
+      "title": {
+        "en": "Compute a message period",
+        "hinglish": "Message period compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "f = 20 Hz",
+          "hinglish": "f = 20 Hz"
+        }
+      ],
+      "steps": [
+        {
+          "en": "T = 1 / 20 s.",
+          "hinglish": "T = 1 / 20 s."
+        },
+        {
+          "en": "T = 0.05 s = 50 ms.",
+          "hinglish": "T = 0.05 s = 50 ms."
+        }
+      ],
+      "result": {
+        "en": "The nominal message period is 50 ms.",
+        "hinglish": "Nominal message period 50 ms hai."
+      },
+      "interpretation": {
+        "en": "Scheduling jitter, transport delay, dropped messages and timestamps are separate checks.",
+        "hinglish": "Scheduling jitter, transport delay, dropped messages aur timestamps separate checks hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L4-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "ROS 2 Fundamentals and Simulation Environments: simplified educational visual",
+        "hinglish": "ROS 2 fundamentals aur simulation environments: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for ROS 2 Fundamentals and Simulation Environments; platform details and safety authority are simplified.",
+        "hinglish": "ROS 2 fundamentals aur simulation environments ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L4-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L4-M09-AN01",
+      "type": "robotic-ros2-pipeline",
+      "title": {
+        "en": "ROS 2 Fundamentals and Simulation Environments visual model",
+        "hinglish": "ROS 2 fundamentals aur simulation environments visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Synthetic robotics software testing",
+      "hinglish": "Synthetic robotics software testing"
+    },
+    {
+      "en": "Mission-data interface prototyping",
+      "hinglish": "Mission-data interface prototyping"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "ROS 2 nodes, topics, services/actions, message definitions and simulator",
+      "hinglish": "ROS 2 nodes, topics, services/actions, message definitions aur simulator"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L4-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked ROS 2 Fundamentals and Simulation Environments equation to calculate the requested quantity.",
+        "hinglish": "Worked ROS 2 fundamentals aur simulation environments equation use karke requested quantity calculate karo."
+      },
+      "answer": 0.05,
+      "unit": "s",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "The bounded worked result is approximately 0.05 s; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 0.05 s hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying ROS 2 Fundamentals and Simulation Environments to a real marine robot?",
+        "hinglish": "Real marine robot par ROS 2 fundamentals aur simulation environments apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "ROS 2 Fundamentals and Simulation Environments is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "ROS 2 fundamentals aur simulation environments bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L4-M09-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M09-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M09-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-ROS2-BROCHURE-2026",
+      "authority": "Open Robotics",
+      "title": "ROS 2 brochure",
+      "urlOrDoi": "https://docs.ros.org/en/jazzy/_downloads/adb1c3484c0da58a307d5e9ecc1c18e6/ros2-brochure-a4-print.pdf",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROS2",
+        "D08-C-DDS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "High-level ROS 2 platform and middleware context; versioned documentation and package APIs must be checked for implementation.",
+        "hinglish": "ROS 2 platform aur middleware ka high-level context; implementation ke liye versioned documentation aur package APIs check karni hongi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ROS2-NAV-MSGS-2026",
+      "authority": "Open Robotics",
+      "title": "ROS 2 nav_msgs documentation",
+      "urlOrDoi": "https://docs.ros.org/en/ros2_packages/humble/api/nav_msgs/index.html",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-ROS2-MESSAGES",
+        "D08-C-PATH-MESSAGE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Examples of Path, Odometry and OccupancyGrid message packages; presence of a message does not guarantee an autonomy behavior.",
+        "hinglish": "Path, Odometry aur OccupancyGrid message packages ke examples; message hona autonomy behavior guarantee nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-MBARI-LRAUV-2026",
+      "authority": "Monterey Bay Aquarium Research Institute",
+      "title": "Long-Range Autonomous Underwater Vehicle",
+      "urlOrDoi": "https://www.mbari.org/team/lrauv/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-LONG-RANGE",
+        "D08-C-SIMULATION"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Long-range AUV and open simulator/backseat-computer context; not a claim that every AUV has these capabilities.",
+        "hinglish": "Long-range AUV aur open simulator/backseat-computer context; har AUV ke paas yeh capabilities hain aisa claim nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L4-M10-C01-L01"
+  ]
+}

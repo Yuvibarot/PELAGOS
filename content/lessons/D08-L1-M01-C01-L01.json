@@ -1,0 +1,730 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L1-M01-C01-L01",
+  "title": {
+    "en": "Marine Robot Families and Mission Roles",
+    "hinglish": "Marine robot families aur mission roles"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L1",
+  "moduleId": "D08-L1-M01",
+  "chapterId": "D08-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 38,
+  "prerequisites": [
+    {
+      "id": "D07-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Marine Robot Families and Mission Roles using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Marine robot families aur mission roles ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Marine Robot Families and Mission Roles and check units.",
+      "hinglish": "Marine robot families aur mission roles ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "An ROV keeps a live physical link to a surface control station, while an AUV carries its mission logic and records data onboard. A USV operates at the surface and can often relay data. A glider trades speed for endurance by changing buoyancy and using wings. A hybrid vehicle changes mode or combines capabilities. These are mission roles, not permanent labels.",
+      "sections": [
+        {
+          "id": "connection-is-the-first-systems-decision",
+          "heading": "Connection is the first systems decision",
+          "paragraphs": [
+            "An ROV keeps a live physical link to a surface control station, while an AUV carries its mission logic and records data onboard. A USV operates at the surface and can often relay data. A glider trades speed for endurance by changing buoyancy and using wings. A hybrid vehicle changes mode or combines capabilities. These are mission roles, not permanent labels."
+          ]
+        },
+        {
+          "id": "match-the-vehicle-to-the-evidence",
+          "heading": "Match the vehicle to the evidence",
+          "paragraphs": [
+            "A vehicle choice follows the evidence question: inspection may value live video and intervention; a mapping mission may value repeatable waypoints and stored sonar; a long water-column transect may value low energy; a surface survey may value communications and payload access. A credible comparison states the link, energy, payload, environment, recovery plan and human authority."
+          ]
+        },
+        {
+          "id": "autonomy-is-supervision-plus-authority",
+          "heading": "Autonomy is supervision plus authority",
+          "paragraphs": [
+            "“Autonomous” does not mean independent of people or procedures. It describes which decisions are automated, which are supervised, what data are available, how faults are handled and who can abort or recover. Even a pre-planned mission needs configuration review, launch/recovery planning and post-mission evidence."
+          ]
+        },
+        {
+          "id": "career-map",
+          "heading": "Career map",
+          "paragraphs": [
+            "Operations focuses on qualified procedures and control-room decisions; maintenance focuses on hardware health and return-to-service evidence; research focuses on questions, experiments and uncertainty; software focuses on models, interfaces, tests and reproducibility. A learner can move between them, but the evidence and safety responsibilities differ."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "ROV surface control station ke saath live physical link rakhta hai, jabki AUV mission logic aur data onboard carry karta hai. USV surface par operate karke data relay kar sakta hai. Glider buoyancy change karke wings se speed ke badle endurance leta hai. Hybrid mode change ya capabilities combine karta hai. Yeh mission roles hain, permanent labels nahi.",
+      "sections": [
+        {
+          "id": "connection-is-the-first-systems-decision",
+          "heading": "Connection is the first systems decision",
+          "paragraphs": [
+            "ROV surface control station ke saath live physical link rakhta hai, jabki AUV mission logic aur data onboard carry karta hai. USV surface par operate karke data relay kar sakta hai. Glider buoyancy change karke wings se speed ke badle endurance leta hai. Hybrid mode change ya capabilities combine karta hai. Yeh mission roles hain, permanent labels nahi."
+          ]
+        },
+        {
+          "id": "match-the-vehicle-to-the-evidence",
+          "heading": "Match the vehicle to the evidence",
+          "paragraphs": [
+            "Vehicle choice evidence question par depend karta hai: inspection mein live video aur intervention important ho sakte hain; mapping mein repeatable waypoints aur stored sonar; long water-column transect mein low energy; surface survey mein communication aur payload access. Credible comparison link, energy, payload, environment, recovery plan aur human authority state karta hai."
+          ]
+        },
+        {
+          "id": "autonomy-is-supervision-plus-authority",
+          "heading": "Autonomy is supervision plus authority",
+          "paragraphs": [
+            "“Autonomous” ka matlab people ya procedures se independent hona nahi. Isse pata chalta hai kaunse decisions automated hain, kaunse supervised, kaunsa data available hai, faults kaise handle hote hain aur abort/recovery authority kiske paas hai. Pre-planned mission ko bhi configuration review aur recovery planning chahiye."
+          ]
+        },
+        {
+          "id": "career-map",
+          "heading": "Career map",
+          "paragraphs": [
+            "Operations qualified procedures aur control-room decisions par focus karta hai; maintenance hardware health aur return-to-service evidence par; research questions, experiments aur uncertainty par; software models, interfaces, tests aur reproducibility par. Learner move kar sakta hai, par evidence aur safety responsibilities alag hain."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "ROV",
+      "definition": {
+        "en": "Remotely operated vehicle connected to a control system, commonly by a tether.",
+        "hinglish": "Tether ke through control system se connected remotely operated vehicle."
+      }
+    },
+    {
+      "term": "AUV",
+      "definition": {
+        "en": "Autonomous underwater vehicle that carries mission logic and data onboard.",
+        "hinglish": "Aisa autonomous underwater vehicle jo mission logic aur data onboard carry karta hai."
+      }
+    },
+    {
+      "term": "USV",
+      "definition": {
+        "en": "Uncrewed surface vehicle operating at the water surface.",
+        "hinglish": "Water surface par operate karne wala uncrewed surface vehicle."
+      }
+    },
+    {
+      "term": "Glider",
+      "definition": {
+        "en": "Low-power vehicle using buoyancy changes and wings to move through the water column.",
+        "hinglish": "Buoyancy changes aur wings se water column mein move karne wala low-power vehicle."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M01-TIME",
+      "latex": "t=\\frac{d}{v}",
+      "caption": {
+        "en": "A first-order travel-time estimate for a straight segment.",
+        "hinglish": "Straight segment ke liye first-order travel-time estimate."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "segment length",
+            "hinglish": "segment length"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "speed",
+            "hinglish": "speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "assumed average speed",
+            "hinglish": "assumed average speed"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "estimated travel time",
+            "hinglish": "estimated travel time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M01-TIME",
+      "title": {
+        "en": "Estimate a short segment time",
+        "hinglish": "Short segment ka time estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "d = 1,200 m",
+          "hinglish": "d = 1,200 m"
+        },
+        {
+          "en": "v = 1.5 m/s",
+          "hinglish": "v = 1.5 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "t = 1,200 / 1.5 = 800 s.",
+          "hinglish": "t = 1,200 / 1.5 = 800 s."
+        },
+        {
+          "en": "800 s / 60 = 13.3 min.",
+          "hinglish": "800 s / 60 = 13.3 min."
+        }
+      ],
+      "result": {
+        "en": "The straight-segment estimate is 800 s, or 13.3 min.",
+        "hinglish": "Straight-segment estimate 800 s, ya 13.3 min hai."
+      },
+      "interpretation": {
+        "en": "Currents, turns, acceleration, vehicle limits and recovery are omitted.",
+        "hinglish": "Currents, turns, acceleration, vehicle limits aur recovery omit hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Marine Robot Families and Mission Roles: simplified educational visual",
+        "hinglish": "Marine robot families aur mission roles: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Marine Robot Families and Mission Roles; platform details and safety authority are simplified.",
+        "hinglish": "Marine robot families aur mission roles ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L1-M01-AN01",
+      "type": "robotic-vehicle-families",
+      "title": {
+        "en": "Marine Robot Families and Mission Roles visual model",
+        "hinglish": "Marine robot families aur mission roles visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D08-VEHICLE-COMPARISON",
+      "kind": "equipment-comparison",
+      "title": {
+        "en": "Vehicle equipment comparison",
+        "hinglish": "Vehicle equipment comparison"
+      },
+      "purpose": {
+        "en": "Compare connection, control pattern, data link and mission role across vehicle families.",
+        "hinglish": "Vehicle families mein connection, control pattern, data link aur mission role compare karo."
+      },
+      "instructions": [
+        {
+          "en": "Select a vehicle or keep all vehicles visible.",
+          "hinglish": "Vehicle select karo ya sabhi vehicles visible rakho."
+        },
+        {
+          "en": "Read the qualitative row and explain which constraint drove the difference.",
+          "hinglish": "Qualitative row padho aur explain karo kis constraint ne difference drive kiya."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "focus",
+          "label": {
+            "en": "Focus vehicle",
+            "hinglish": "Focus vehicle"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "defaultValue": "All vehicles",
+          "unit": "",
+          "options": [
+            {
+              "value": "All vehicles",
+              "label": {
+                "en": "All vehicles",
+                "hinglish": "Sabhi vehicles"
+              }
+            },
+            {
+              "value": "ROV",
+              "label": {
+                "en": "ROV",
+                "hinglish": "ROV"
+              }
+            },
+            {
+              "value": "AUV",
+              "label": {
+                "en": "AUV",
+                "hinglish": "AUV"
+              }
+            },
+            {
+              "value": "USV",
+              "label": {
+                "en": "USV",
+                "hinglish": "USV"
+              }
+            },
+            {
+              "value": "Glider",
+              "label": {
+                "en": "Glider",
+                "hinglish": "Glider"
+              }
+            },
+            {
+              "value": "Hybrid",
+              "label": {
+                "en": "Hybrid",
+                "hinglish": "Hybrid"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written assumptions, equations and state labels as the complete static experiment.",
+        "hinglish": "Controls unavailable hon to written assumptions, equations aur state labels ko complete static experiment ki tarah use karo."
+      },
+      "assumptions": [
+        {
+          "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+          "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+        },
+        {
+          "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+          "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+        },
+        {
+          "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+          "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        },
+        {
+          "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+          "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+        }
+      ],
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Inspection and sampling",
+      "hinglish": "Inspection aur sampling"
+    },
+    {
+      "en": "Mapping and water-column observation",
+      "hinglish": "Mapping aur water-column observation"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "ROV, AUV, USV, glider and hybrid comparison cards",
+      "hinglish": "ROV, AUV, USV, glider aur hybrid comparison cards"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L1-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Marine Robot Families and Mission Roles equation to calculate the requested quantity.",
+        "hinglish": "Worked Marine robot families aur mission roles equation use karke requested quantity calculate karo."
+      },
+      "answer": 800,
+      "unit": "s",
+      "tolerance": 16,
+      "explanation": {
+        "en": "The bounded worked result is approximately 800 s; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 800 s hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M01-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Marine Robot Families and Mission Roles to a real marine robot?",
+        "hinglish": "Real marine robot par Marine robot families aur mission roles apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine Robot Families and Mission Roles is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Marine robot families aur mission roles bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L1-M01-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M01-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M01-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ROV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Remotely Operated Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-TETHER",
+        "D08-C-ROV-PAYLOADS",
+        "D08-C-ROV-LAUNCH"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy and launch context; not an operator manual or universal specification.",
+        "hinglish": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy aur launch context; operator manual ya universal specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-AUV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Autonomous Underwater Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-auvs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-AUV-MISSION",
+        "D08-C-AUV-SENSORS",
+        "D08-C-AUV-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Untethered pre-planned mission and onboard recording context; not a mission-approval, battery or collision-avoidance specification.",
+        "hinglish": "Untethered pre-planned mission aur onboard recording context; mission approval, battery ya collision-avoidance specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SPRAY-GLIDER-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Spray Glider",
+      "urlOrDoi": "https://www.whoi.edu/what-we-do/explore/underwater-vehicles/auvs/spray-glider/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-GLIDER",
+        "D08-C-GLIDER-SENSORS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Research glider example using buoyancy-driven motion, wings, surfacing GPS and sensor payloads; platform-specific.",
+        "hinglish": "Buoyancy-driven motion, wings, surfacing GPS aur sensor payloads wala research glider example; platform-specific."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-WAVEGLIDER-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "Wave Glider",
+      "urlOrDoi": "https://ndsf.whoi.edu/waveglider/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-USV",
+        "D08-C-SURFACE-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Surface vehicle example using wave propulsion, solar/battery energy and communications; platform-specific.",
+        "hinglish": "Wave propulsion, solar/battery energy aur communications wala surface vehicle example; platform-specific."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L1-M02-C01-L01"
+  ]
+}

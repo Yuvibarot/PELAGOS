@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D07 Navigation & Positioning Systems Phase 07 authoring batch implemented; D01–D07/D16/D17/D18 review gates open before the next department
+**Status:** D08 Marine Robotics & Autonomous Systems Phase 08 authoring batch implemented; D01–D08/D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -100,6 +100,13 @@
 - [x] Validate D07 record structure, stable IDs, prerequisite references, equations, numerical examples, source candidates, laboratory parameters, synthetic-data labels and capstone schema.
 - [ ] Human-review D07 frames/geodesy, GNSS/DGNSS/RTK wording, underwater limitations, INS/DVL/MRU/acoustic geometry, time synchronization, uncertainty, Kalman/EKF/SLAM boundaries, numerical answers, source passages, bilingual naturalness, accessibility and non-operational boundaries before publication.
 
+- [x] Author the D08 batch: one substantive bilingual package for each of its 11 modules, covering ROVs, AUVs, USVs, gliders, hybrid vehicles, architecture, buoyancy, propulsion, power, tethers, payloads, communications, mission planning, localization, mapping, autonomy, ROS 2, simulation and reliability.
+- [x] Add seven D08 procedural robotics SVG visuals for vehicle families, architecture, payloads, mission planning, autonomy loops, ROS 2 graphs and reliability.
+- [x] Add four bounded D08 laboratories: qualitative equipment comparison, vehicle component explorer, educational AUV mission planner and educational ROV movement simulator.
+- [x] Add official NOAA, WHOI, MBARI and ROS 2 source candidates, a clearly synthetic AUV mission CSV and a six-deliverable mission-analysis portfolio capstone.
+- [x] Validate D08 record structure, stable IDs, prerequisites, equations, numerical answers, source candidates, laboratory parameters, synthetic-data labels and non-training boundaries.
+- [ ] Human-review D08 vehicle taxonomy, architecture/buoyancy/propulsion, batteries/tethers, payload/link/ROS 2 wording, localization/autonomy/reliability claims, numerical answers, source passages, bilingual naturalness, accessibility and non-operational boundaries before publication.
+
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
 - [x] Add eight interactive laboratories: vector addition, coordinate transformation, trigonometry, differentiation, integration, probability distributions, regression and measurement uncertainty.
@@ -115,7 +122,7 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D08–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Author D09–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 

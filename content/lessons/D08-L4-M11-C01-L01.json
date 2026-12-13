@@ -1,0 +1,745 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L4-M11-C01-L01",
+  "title": {
+    "en": "Mission Analysis, Careers and Optional Programming Projects",
+    "hinglish": "Mission analysis, careers aur optional programming projects"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L4",
+  "moduleId": "D08-L4-M11",
+  "chapterId": "D08-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 72,
+  "prerequisites": [
+    {
+      "id": "D08-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Mission Analysis, Careers and Optional Programming Projects using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Mission analysis, careers aur optional programming projects ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Mission Analysis, Careers and Optional Programming Projects and check units.",
+      "hinglish": "Mission analysis, careers aur optional programming projects ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A strong analysis connects question → vehicle choice → architecture → payload → route → energy and communication assumptions → observations → quality checks → limitations. The capstone uses a synthetic AUV mission, not a field log. Every number is labelled as illustrative so the learner practices reasoning without mistaking the model for operational evidence.",
+      "sections": [
+        {
+          "id": "mission-analysis-is-an-evidence-chain",
+          "heading": "Mission analysis is an evidence chain",
+          "paragraphs": [
+            "A strong analysis connects question → vehicle choice → architecture → payload → route → energy and communication assumptions → observations → quality checks → limitations. The capstone uses a synthetic AUV mission, not a field log. Every number is labelled as illustrative so the learner practices reasoning without mistaking the model for operational evidence."
+          ]
+        },
+        {
+          "id": "compare-careers-by-evidence",
+          "heading": "Compare careers by evidence",
+          "paragraphs": [
+            "An operator portfolio shows procedures, communication and decision records; a maintenance portfolio shows inspection, fault isolation and configuration discipline; a research portfolio shows hypotheses, experiments and uncertainty; a software portfolio shows interfaces, tests, simulation and reproducibility. These portfolios overlap but are not interchangeable."
+          ]
+        },
+        {
+          "id": "optional-programming-projects",
+          "heading": "Optional programming projects",
+          "paragraphs": [
+            "Appropriate projects include a synthetic waypoint-energy calculator, a local ROS 2 message-schema checker, a route-coverage plot, a component trade-off table or a fault-injection notebook. Keep inputs synthetic or openly licensed, document units and assumptions, and test malformed data. Do not control hardware or claim operator competence."
+          ]
+        },
+        {
+          "id": "capstone-boundary",
+          "heading": "Capstone boundary",
+          "paragraphs": [
+            "The capstone is a learning portfolio. It must identify what the model can support, what it cannot observe, which sources support context, which claims await review and what additional qualified testing would be required. A polished animation is not a safety case."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Strong analysis question → vehicle choice → architecture → payload → route → energy aur communication assumptions → observations → quality checks → limitations connect karti hai. Capstone synthetic AUV mission use karta hai, field log nahi. Har number illustrative labelled hai taaki learner reasoning practice kare aur model ko operational evidence na samjhe.",
+      "sections": [
+        {
+          "id": "mission-analysis-is-an-evidence-chain",
+          "heading": "Mission analysis is an evidence chain",
+          "paragraphs": [
+            "Strong analysis question → vehicle choice → architecture → payload → route → energy aur communication assumptions → observations → quality checks → limitations connect karti hai. Capstone synthetic AUV mission use karta hai, field log nahi. Har number illustrative labelled hai taaki learner reasoning practice kare aur model ko operational evidence na samjhe."
+          ]
+        },
+        {
+          "id": "compare-careers-by-evidence",
+          "heading": "Compare careers by evidence",
+          "paragraphs": [
+            "Operator portfolio procedures, communication aur decision records dikhata hai; maintenance portfolio inspection, fault isolation aur configuration discipline; research portfolio hypotheses, experiments aur uncertainty; software portfolio interfaces, tests, simulation aur reproducibility. Portfolios overlap karte hain par interchangeable nahi."
+          ]
+        },
+        {
+          "id": "optional-programming-projects",
+          "heading": "Optional programming projects",
+          "paragraphs": [
+            "Suitable projects synthetic waypoint-energy calculator, local ROS 2 message-schema checker, route-coverage plot, component trade-off table ya fault-injection notebook hain. Inputs synthetic ya openly licensed rakho, units aur assumptions document karo, malformed data test karo. Hardware control ya operator competence claim mat karo."
+          ]
+        },
+        {
+          "id": "capstone-boundary",
+          "heading": "Capstone boundary",
+          "paragraphs": [
+            "Capstone learning portfolio hai. Isse identify karna hai model kya support kar sakta hai, kya observe nahi kar sakta, kaunse sources context support karte hain, kaunse claims review ke liye pending hain aur qualified testing kya chahiye. Polished animation safety case nahi hoti."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Mission analysis",
+      "definition": {
+        "en": "Traceable reasoning from question and constraints to evidence and limitations.",
+        "hinglish": "Question aur constraints se evidence aur limitations tak traceable reasoning."
+      }
+    },
+    {
+      "term": "Provenance",
+      "definition": {
+        "en": "Record of where data, parameters, code or claims came from.",
+        "hinglish": "Data, parameters, code ya claims kahan se aaye uska record."
+      }
+    },
+    {
+      "term": "Fault injection",
+      "definition": {
+        "en": "Deliberately adding a known disturbance or failure to test a model response.",
+        "hinglish": "Model response test karne ke liye known disturbance ya failure deliberately add karna."
+      }
+    },
+    {
+      "term": "Reproducibility",
+      "definition": {
+        "en": "Ability to rerun an analysis with recorded inputs, versions and assumptions.",
+        "hinglish": "Recorded inputs, versions aur assumptions ke saath analysis rerun kar paana."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M11-PRODUCTIVITY",
+      "latex": "n=\\frac{T}{t_s}",
+      "caption": {
+        "en": "Illustrative count of equal survey segments in an available time.",
+        "hinglish": "Available time mein equal survey segments ka illustrative count."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": {
+            "en": "segment count",
+            "hinglish": "segment count"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "number of equal segments",
+            "hinglish": "equal segments ki sankhya"
+          }
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "en": "available time",
+            "hinglish": "available time"
+          },
+          "unit": "h",
+          "meaning": {
+            "en": "time available for the toy exercise",
+            "hinglish": "toy exercise ke liye available time"
+          }
+        },
+        {
+          "symbol": "t_s",
+          "name": {
+            "en": "segment time",
+            "hinglish": "segment time"
+          },
+          "unit": "h",
+          "meaning": {
+            "en": "time per segment",
+            "hinglish": "per segment time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M11-PRODUCTIVITY",
+      "title": {
+        "en": "Estimate equal segments",
+        "hinglish": "Equal segments estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "T = 4 h and t_s = 0.5 h",
+          "hinglish": "T = 4 h aur t_s = 0.5 h"
+        }
+      ],
+      "steps": [
+        {
+          "en": "n = 4 / 0.5 = 8 segments.",
+          "hinglish": "n = 4 / 0.5 = 8 segments."
+        },
+        {
+          "en": "A real plan must subtract launch, recovery, communication, reserve and nonproductive time.",
+          "hinglish": "Real plan mein launch, recovery, communication, reserve aur nonproductive time subtract karna hoga."
+        }
+      ],
+      "result": {
+        "en": "The toy count is 8 equal segments.",
+        "hinglish": "Toy count 8 equal segments hai."
+      },
+      "interpretation": {
+        "en": "It is a planning arithmetic exercise, not an accepted mission plan.",
+        "hinglish": "Yeh planning arithmetic exercise hai, accepted mission plan nahi."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Mission Analysis, Careers and Optional Programming Projects: simplified educational visual",
+        "hinglish": "Mission analysis, careers aur optional programming projects: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Mission Analysis, Careers and Optional Programming Projects; platform details and safety authority are simplified.",
+        "hinglish": "Mission analysis, careers aur optional programming projects ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L4-M11-AN01",
+      "type": "robotic-reliability",
+      "title": {
+        "en": "Mission Analysis, Careers and Optional Programming Projects visual model",
+        "hinglish": "Mission analysis, careers aur optional programming projects visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "D08-SYNTHETIC-AUV-MISSION",
+      "title": {
+        "en": "Synthetic AUV mission observations",
+        "hinglish": "Synthetic AUV mission observations"
+      },
+      "description": {
+        "en": "Author-created rows for comparing a planned route, illustrative energy, depth and payload observations.",
+        "hinglish": "Planned route, illustrative energy, depth aur payload observations compare karne ke liye author-created rows."
+      },
+      "provenance": {
+        "en": "Synthetic PELAGOS values generated for education; not an AUV log, navigation result or field observation.",
+        "hinglish": "Education ke liye generated synthetic PELAGOS values; AUV log, navigation result ya field observation nahi."
+      },
+      "sourceUrl": "https://www.mbari.org/technology/seafloor-mapping-auv/",
+      "sourceCredit": "Synthetic PELAGOS data; MBARI source cited for mission-planning context, not for these values.",
+      "assetPath": "content/data/D08-simulated-auv-mission.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "time_min",
+          "label": {
+            "en": "Elapsed time",
+            "hinglish": "Elapsed time"
+          },
+          "unit": "min"
+        },
+        {
+          "id": "wp",
+          "label": {
+            "en": "Waypoint",
+            "hinglish": "Waypoint"
+          },
+          "unit": "count"
+        },
+        {
+          "id": "depth_m",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "energy_wh",
+          "label": {
+            "en": "Illustrative cumulative energy",
+            "hinglish": "Illustrative cumulative energy"
+          },
+          "unit": "Wh"
+        },
+        {
+          "id": "temperature_c",
+          "label": {
+            "en": "Synthetic temperature",
+            "hinglish": "Synthetic temperature"
+          },
+          "unit": "°C"
+        },
+        {
+          "id": "quality",
+          "label": {
+            "en": "Quality state",
+            "hinglish": "Quality state"
+          },
+          "unit": "1"
+        }
+      ],
+      "rows": [
+        {
+          "id": "AUV-001",
+          "values": [
+            "0",
+            "1",
+            "30",
+            "0",
+            "18.2",
+            "launch-check"
+          ]
+        },
+        {
+          "id": "AUV-002",
+          "values": [
+            "18",
+            "2",
+            "34",
+            "46.5",
+            "17.9",
+            "waypoint"
+          ]
+        },
+        {
+          "id": "AUV-003",
+          "values": [
+            "36",
+            "3",
+            "40",
+            "96.0",
+            "17.4",
+            "payload-on"
+          ]
+        },
+        {
+          "id": "AUV-004",
+          "values": [
+            "54",
+            "4",
+            "32",
+            "151.3",
+            "17.8",
+            "turning"
+          ]
+        },
+        {
+          "id": "AUV-005",
+          "values": [
+            "72",
+            "5",
+            "28",
+            "205.6",
+            "18.0",
+            "recovery-window"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Rows are illustrative and have no vehicle-specific calibration, covariance, current field, datum or safety authority.",
+          "hinglish": "Rows illustrative hain aur vehicle-specific calibration, covariance, current field, datum ya safety authority nahi hai."
+        },
+        {
+          "en": "Quality labels are teaching labels, not acceptance criteria for a scientific survey.",
+          "hinglish": "Quality labels teaching labels hain, scientific survey ke acceptance criteria nahi."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Synthetic mission-analysis portfolio",
+      "hinglish": "Synthetic mission-analysis portfolio"
+    },
+    {
+      "en": "Career evidence and programming practice",
+      "hinglish": "Career evidence aur programming practice"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Synthetic mission log, waypoint planner, ROS 2 schema checker and notebook",
+      "hinglish": "Synthetic mission log, waypoint planner, ROS 2 schema checker aur notebook"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L4-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Mission Analysis, Careers and Optional Programming Projects equation to calculate the requested quantity.",
+        "hinglish": "Worked Mission analysis, careers aur optional programming projects equation use karke requested quantity calculate karo."
+      },
+      "answer": 8,
+      "unit": "segments",
+      "tolerance": 0.16,
+      "explanation": {
+        "en": "The bounded worked result is approximately 8 segments; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 8 segments hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M11-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Mission Analysis, Careers and Optional Programming Projects to a real marine robot?",
+        "hinglish": "Real marine robot par Mission analysis, careers aur optional programming projects apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Mission Analysis, Careers and Optional Programming Projects is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Mission analysis, careers aur optional programming projects bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L4-M11-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M11-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L4-M11-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-AUV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Autonomous Underwater Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-auvs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-AUV-MISSION",
+        "D08-C-AUV-SENSORS",
+        "D08-C-AUV-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Untethered pre-planned mission and onboard recording context; not a mission-approval, battery or collision-avoidance specification.",
+        "hinglish": "Untethered pre-planned mission aur onboard recording context; mission approval, battery ya collision-avoidance specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-MBARI-MAPPING-AUV-2026",
+      "authority": "Monterey Bay Aquarium Research Institute",
+      "title": "Seafloor Mapping AUV",
+      "urlOrDoi": "https://www.mbari.org/technology/seafloor-mapping-auv/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-MISSION-PLANNING",
+        "D08-C-MAPPING"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Mission planning, waypoint mapping and USBL/DVL transition context for a mapping AUV; not navigation guidance.",
+        "hinglish": "Mapping AUV ke mission planning, waypoint mapping aur USBL/DVL transition ka context; navigation guidance nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ROS2-BROCHURE-2026",
+      "authority": "Open Robotics",
+      "title": "ROS 2 brochure",
+      "urlOrDoi": "https://docs.ros.org/en/jazzy/_downloads/adb1c3484c0da58a307d5e9ecc1c18e6/ros2-brochure-a4-print.pdf",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROS2",
+        "D08-C-DDS"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "High-level ROS 2 platform and middleware context; versioned documentation and package APIs must be checked for implementation.",
+        "hinglish": "ROS 2 platform aur middleware ka high-level context; implementation ke liye versioned documentation aur package APIs check karni hongi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ROS2-NAV-MSGS-2026",
+      "authority": "Open Robotics",
+      "title": "ROS 2 nav_msgs documentation",
+      "urlOrDoi": "https://docs.ros.org/en/ros2_packages/humble/api/nav_msgs/index.html",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-ROS2-MESSAGES",
+        "D08-C-PATH-MESSAGE"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Examples of Path, Odometry and OccupancyGrid message packages; presence of a message does not guarantee an autonomy behavior.",
+        "hinglish": "Path, Odometry aur OccupancyGrid message packages ke examples; message hona autonomy behavior guarantee nahi karta."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": []
+}

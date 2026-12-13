@@ -1,0 +1,162 @@
+{
+  "contentType": "practical-project",
+  "id": "D08-MARINE-ROBOTICS-MISSION-ANALYSIS",
+  "title": {
+    "en": "Synthetic Marine Robotics Mission Analysis Portfolio",
+    "hinglish": "Synthetic marine robotics mission analysis portfolio"
+  },
+  "brief": {
+    "en": "Build a reproducible bilingual evidence packet for the synthetic AUV mission table. Compare vehicle choice, architecture, payload, waypoint route, illustrative energy, telemetry fields, localization evidence, autonomy boundary and reliability assumptions. Label every value as synthetic or illustrative and explain which qualified tests would be required before any real deployment. This is a scientific analysis exercise, not professional operator training.",
+    "hinglish": "Synthetic AUV mission table ke liye reproducible bilingual evidence packet banao. Vehicle choice, architecture, payload, waypoint route, illustrative energy, telemetry fields, localization evidence, autonomy boundary aur reliability assumptions compare karo. Har value ko synthetic ya illustrative label karo aur explain karo real deployment se pehle kaunse qualified tests chahiye. Yeh scientific analysis exercise hai, professional operator training nahi."
+  },
+  "prerequisites": [
+    {
+      "id": "D08-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L4-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    },
+    {
+      "id": "D08-L4-M11-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This D08 lesson supplies a required vehicle, mission, autonomy or reliability concept.",
+        "hinglish": "Yeh D08 lesson required vehicle, mission, autonomy ya reliability concept supply karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "Vehicle-family comparison with an explicit mission question and career role distinction.",
+      "hinglish": "Explicit mission question aur career role distinction ke saath vehicle-family comparison."
+    },
+    {
+      "en": "Architecture and payload diagram showing structure, buoyancy, propulsion, power, sensors, compute and links.",
+      "hinglish": "Structure, buoyancy, propulsion, power, sensors, compute aur links show karta architecture/payload diagram."
+    },
+    {
+      "en": "Waypoint route, energy arithmetic and synthetic observation table with units and provenance.",
+      "hinglish": "Units aur provenance ke saath waypoint route, energy arithmetic aur synthetic observation table."
+    },
+    {
+      "en": "Telemetry and localization data dictionary with time, frame, quality and outage fields.",
+      "hinglish": "Time, frame, quality aur outage fields ke saath telemetry aur localization data dictionary."
+    },
+    {
+      "en": "Autonomy-loop and fault table covering stale data, lost link, obstacle evidence, actuator saturation and recovery authority.",
+      "hinglish": "Stale data, lost link, obstacle evidence, actuator saturation aur recovery authority cover karta autonomy-loop/fault table."
+    },
+    {
+      "en": "Limitations, source map, accessibility note and a clear non-operational boundary statement.",
+      "hinglish": "Limitations, source map, accessibility note aur clear non-operational boundary statement."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "System interfaces and vehicle choice are justified by the mission question.",
+      "hinglish": "System interfaces aur vehicle choice mission question se justified hain."
+    },
+    {
+      "en": "Numerical work has correct units, assumptions, significant figures and bounded interpretation.",
+      "hinglish": "Numerical work mein correct units, assumptions, significant figures aur bounded interpretation hain."
+    },
+    {
+      "en": "Synthetic values are not presented as observations, certification or operator competence.",
+      "hinglish": "Synthetic values ko observations, certification ya operator competence ke roop mein present nahi kiya gaya."
+    },
+    {
+      "en": "The analysis is bilingual, reproducible, accessible and honest about missing validation.",
+      "hinglish": "Analysis bilingual, reproducible, accessible aur missing validation ke baare mein honest hai."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "Do not use this portfolio, its route, energy estimate, autonomy diagram or code to pilot, control, maintain, certify, recover or authorize a marine vehicle. Do not connect tutorial software to actuators, batteries, pressure systems or live networks.",
+    "hinglish": "Is portfolio, route, energy estimate, autonomy diagram ya code ko marine vehicle pilot, control, maintain, certify, recover ya authorize karne ke liye use mat karo. Tutorial software ko actuators, batteries, pressure systems ya live networks se connect mat karo."
+  },
+  "sourceRequirements": [
+    "REF-NOAA-ROV-2026",
+    "REF-NOAA-AUV-2026",
+    "REF-NOAA-ROV-SHAKEDOWN-2026",
+    "REF-WHOI-SPRAY-GLIDER-2026",
+    "REF-WHOI-SENTRY-ROBOTICS-2026",
+    "REF-WHOI-WAVEGLIDER-2026",
+    "REF-MBARI-LRAUV-2026",
+    "REF-MBARI-MAPPING-AUV-2026",
+    "REF-ROS2-BROCHURE-2026",
+    "REF-ROS2-NAV-MSGS-2026"
+  ]
+}

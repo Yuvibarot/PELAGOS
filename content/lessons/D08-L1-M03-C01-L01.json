@@ -1,0 +1,623 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L1-M03-C01-L01",
+  "title": {
+    "en": "Power Systems, Batteries, Tethers and Recovery",
+    "hinglish": "Power systems, batteries, tethers aur recovery"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L1",
+  "moduleId": "D08-L1-M03",
+  "chapterId": "D08-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 42,
+  "prerequisites": [
+    {
+      "id": "D08-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D18-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Power Systems, Batteries, Tethers and Recovery using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Power systems, batteries, tethers aur recovery ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Power Systems, Batteries, Tethers and Recovery and check units.",
+      "hinglish": "Power systems, batteries, tethers aur recovery ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A battery budget must include propulsion, hotel loads, payloads, computing, communications, conversion losses, reserve and environmental effects. The simplest estimate is E = P t. It is useful for dimensional reasoning, but real capacity depends on chemistry, current, temperature, state of charge, ageing and the vehicle’s battery-management limits.",
+      "sections": [
+        {
+          "id": "energy-is-a-mission-constraint",
+          "heading": "Energy is a mission constraint",
+          "paragraphs": [
+            "A battery budget must include propulsion, hotel loads, payloads, computing, communications, conversion losses, reserve and environmental effects. The simplest estimate is E = P t. It is useful for dimensional reasoning, but real capacity depends on chemistry, current, temperature, state of charge, ageing and the vehicle’s battery-management limits."
+          ]
+        },
+        {
+          "id": "tethers-and-umbilicals-change-the-vehicle",
+          "heading": "Tethers and umbilicals change the vehicle",
+          "paragraphs": [
+            "An ROV tether can carry power, data and video, but it also adds mass, drag, bend limits, handling requirements and a failure/recovery path. An AUV avoids a continuous tether but trades live bandwidth for onboard storage and intermittent communication. A surface vehicle may use radio, cellular or satellite links depending on environment and coverage."
+          ]
+        },
+        {
+          "id": "launch-and-recovery-are-system-operations",
+          "heading": "Launch and recovery are system operations",
+          "paragraphs": [
+            "Deployment is not just a vehicle action: deck crew, lifting points, sea state, communications checks, release states, recovery geometry and abort criteria matter. A glider surfacing sequence and an AUV recovery beacon illustrate why the end of a mission must be designed at the beginning. PELAGOS describes the concepts only."
+          ]
+        },
+        {
+          "id": "electrical-and-environmental-protection",
+          "heading": "Electrical and environmental protection",
+          "paragraphs": [
+            "Marine systems need connector and cable choices, sealing, isolation, corrosion monitoring, strain relief and inspection records. A low-voltage educational project may measure a battery emulator on a bench; it must not be presented as permission to open a pressure housing, alter a battery pack or work around high energy."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Battery budget mein propulsion, hotel loads, payloads, computing, communications, conversion losses, reserve aur environmental effects include hone chahiye. Simplest estimate E = P t hai. Yeh dimensional reasoning ke liye useful hai, par real capacity chemistry, current, temperature, state of charge, ageing aur battery-management limits par depend karti hai.",
+      "sections": [
+        {
+          "id": "energy-is-a-mission-constraint",
+          "heading": "Energy is a mission constraint",
+          "paragraphs": [
+            "Battery budget mein propulsion, hotel loads, payloads, computing, communications, conversion losses, reserve aur environmental effects include hone chahiye. Simplest estimate E = P t hai. Yeh dimensional reasoning ke liye useful hai, par real capacity chemistry, current, temperature, state of charge, ageing aur battery-management limits par depend karti hai."
+          ]
+        },
+        {
+          "id": "tethers-and-umbilicals-change-the-vehicle",
+          "heading": "Tethers and umbilicals change the vehicle",
+          "paragraphs": [
+            "ROV tether power, data aur video carry kar sakta hai, par mass, drag, bend limits, handling requirements aur failure/recovery path add karta hai. AUV continuous tether avoid karta hai par live bandwidth ke badle onboard storage aur intermittent communication use karta hai. Surface vehicle environment aur coverage ke hisaab se radio, cellular ya satellite use kar sakta hai."
+          ]
+        },
+        {
+          "id": "launch-and-recovery-are-system-operations",
+          "heading": "Launch and recovery are system operations",
+          "paragraphs": [
+            "Deployment sirf vehicle action nahi: deck crew, lifting points, sea state, communications checks, release states, recovery geometry aur abort criteria matter karte hain. Glider surfacing sequence aur AUV recovery beacon dikhate hain ki mission ka end beginning mein design karna chahiye. PELAGOS sirf concepts describe karta hai."
+          ]
+        },
+        {
+          "id": "electrical-and-environmental-protection",
+          "heading": "Electrical and environmental protection",
+          "paragraphs": [
+            "Marine systems ko connector aur cable choices, sealing, isolation, corrosion monitoring, strain relief aur inspection records chahiye. Low-voltage educational project bench par battery emulator measure kar sakta hai; isse pressure housing kholne, battery pack alter karne ya high energy ke paas kaam karne ki permission nahi samajhna chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Hotel load",
+      "definition": {
+        "en": "Power used by computing, sensors, communications and support systems apart from propulsion.",
+        "hinglish": "Computing, sensors, communications aur support systems ka propulsion ke alawa power use."
+      }
+    },
+    {
+      "term": "Umbilical",
+      "definition": {
+        "en": "A tethered connection that can carry power, data or other services.",
+        "hinglish": "Tethered connection jo power, data ya other services carry kar sakta hai."
+      }
+    },
+    {
+      "term": "Reserve",
+      "definition": {
+        "en": "Energy held back for uncertainty, recovery or a defined mission condition.",
+        "hinglish": "Uncertainty, recovery ya defined mission condition ke liye held-back energy."
+      }
+    },
+    {
+      "term": "Launch and recovery",
+      "definition": {
+        "en": "The planned deployment and retrieval system around a vehicle mission.",
+        "hinglish": "Vehicle mission ke around planned deployment aur retrieval system."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M03-ENERGY",
+      "latex": "E=P t",
+      "caption": {
+        "en": "First-order energy estimate from power and time.",
+        "hinglish": "Power aur time se first-order energy estimate."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": {
+            "en": "energy",
+            "hinglish": "energy"
+          },
+          "unit": "Wh",
+          "meaning": {
+            "en": "energy consumed when P is in W and t is in h",
+            "hinglish": "jab P W aur t h mein ho to consumed energy"
+          }
+        },
+        {
+          "symbol": "P",
+          "name": {
+            "en": "power",
+            "hinglish": "power"
+          },
+          "unit": "W",
+          "meaning": {
+            "en": "average load",
+            "hinglish": "average load"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "h",
+          "meaning": {
+            "en": "operating duration",
+            "hinglish": "operating duration"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M03-ENERGY",
+      "title": {
+        "en": "Estimate hotel energy",
+        "hinglish": "Hotel energy estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "P = 250 W",
+          "hinglish": "P = 250 W"
+        },
+        {
+          "en": "t = 2 h",
+          "hinglish": "t = 2 h"
+        }
+      ],
+      "steps": [
+        {
+          "en": "E = 250 × 2 = 500 Wh.",
+          "hinglish": "E = 250 × 2 = 500 Wh."
+        },
+        {
+          "en": "Keep reserve and conversion losses separate from the ideal product.",
+          "hinglish": "Reserve aur conversion losses ko ideal product se separate rakho."
+        }
+      ],
+      "result": {
+        "en": "The idealized energy use is 500 Wh.",
+        "hinglish": "Idealized energy use 500 Wh hai."
+      },
+      "interpretation": {
+        "en": "Real battery usable energy is not a nameplate number and must be verified for the approved system.",
+        "hinglish": "Real battery usable energy nameplate number nahi hoti; approved system ke liye verify karni hoti hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Power Systems, Batteries, Tethers and Recovery: simplified educational visual",
+        "hinglish": "Power systems, batteries, tethers aur recovery: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Power Systems, Batteries, Tethers and Recovery; platform details and safety authority are simplified.",
+        "hinglish": "Power systems, batteries, tethers aur recovery ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L1-M03-AN01",
+      "type": "robotic-architecture",
+      "title": {
+        "en": "Power Systems, Batteries, Tethers and Recovery visual model",
+        "hinglish": "Power systems, batteries, tethers aur recovery visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "AUV endurance reasoning",
+      "hinglish": "AUV endurance reasoning"
+    },
+    {
+      "en": "ROV tether and topside power planning concepts",
+      "hinglish": "ROV tether aur topside power planning concepts"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Batteries, power converters, tethers, umbilicals and recovery beacons",
+      "hinglish": "Batteries, power converters, tethers, umbilicals aur recovery beacons"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L1-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Power Systems, Batteries, Tethers and Recovery equation to calculate the requested quantity.",
+        "hinglish": "Worked Power systems, batteries, tethers aur recovery equation use karke requested quantity calculate karo."
+      },
+      "answer": 500,
+      "unit": "Wh",
+      "tolerance": 10,
+      "explanation": {
+        "en": "The bounded worked result is approximately 500 Wh; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 500 Wh hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M03-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Power Systems, Batteries, Tethers and Recovery to a real marine robot?",
+        "hinglish": "Real marine robot par Power systems, batteries, tethers aur recovery apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Power Systems, Batteries, Tethers and Recovery is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Power systems, batteries, tethers aur recovery bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L1-M03-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M03-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L1-M03-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ROV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Remotely Operated Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-TETHER",
+        "D08-C-ROV-PAYLOADS",
+        "D08-C-ROV-LAUNCH"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy and launch context; not an operator manual or universal specification.",
+        "hinglish": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy aur launch context; operator manual ya universal specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-AUV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Autonomous Underwater Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-auvs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-AUV-MISSION",
+        "D08-C-AUV-SENSORS",
+        "D08-C-AUV-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Untethered pre-planned mission and onboard recording context; not a mission-approval, battery or collision-avoidance specification.",
+        "hinglish": "Untethered pre-planned mission aur onboard recording context; mission approval, battery ya collision-avoidance specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SENTRY-ROBOTICS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "AUV Sentry",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-ARCH",
+        "D08-C-AUV-COMMS",
+        "D08-C-AUV-POWER"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One research AUV example with programmable mission, batteries, thrusters, sensors and acoustic/Iridium communication; not a universal design.",
+        "hinglish": "Programmable mission, batteries, thrusters, sensors aur acoustic/Iridium communication wala ek research AUV example; universal design nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-WAVEGLIDER-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "Wave Glider",
+      "urlOrDoi": "https://ndsf.whoi.edu/waveglider/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-USV",
+        "D08-C-SURFACE-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Surface vehicle example using wave propulsion, solar/battery energy and communications; platform-specific.",
+        "hinglish": "Wave propulsion, solar/battery energy aur communications wala surface vehicle example; platform-specific."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L2-M04-C01-L01"
+  ]
+}

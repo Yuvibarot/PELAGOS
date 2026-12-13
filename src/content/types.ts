@@ -78,7 +78,7 @@ export interface AnimationFrame {
 
 export interface AnimationRecord {
   id: string;
-  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'navigation-reference-frames' | 'gnss-constellation' | 'dead-reckoning-track' | 'ins-drift' | 'acoustic-triangulation' | 'navigation-uncertainty' | 'sensor-fusion' | 'physics-process' | 'ocean-cross-section' | 'depth-profile' | 'wave-tide' | 'circulation-map' | 'ocean-process' | 'plate-tectonics' | 'trench-formation' | 'sediment-deposition' | 'geologic-cross-section' | 'seabed-terrain' | 'geophysical-survey' | 'survey-line-plan' | 'beam-coverage' | 'tidal-correction' | 'point-cloud-grid' | 'chart-production' | 'gis-layer-stack' | 'projection-distortion' | 'spatial-overlay' | 'terrain-analysis' | 'map-layout' | 'em-spectrum' | 'sensor-orbit' | 'preprocessing-pipeline' | 'radiative-transfer' | 'validation-matrix' | 'acoustic-waveform' | 'sound-speed-profile' | 'sonar-pulse-echo' | 'sonar-beam-fan' | 'acoustic-propagation';
+  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'navigation-reference-frames' | 'gnss-constellation' | 'dead-reckoning-track' | 'ins-drift' | 'acoustic-triangulation' | 'navigation-uncertainty' | 'sensor-fusion' | 'robotic-vehicle-families' | 'robotic-architecture' | 'robotic-sensor-payload' | 'robotic-mission-planning' | 'robotic-autonomy-loop' | 'robotic-ros2-pipeline' | 'robotic-reliability' | 'physics-process' | 'ocean-cross-section' | 'depth-profile' | 'wave-tide' | 'circulation-map' | 'ocean-process' | 'plate-tectonics' | 'trench-formation' | 'sediment-deposition' | 'geologic-cross-section' | 'seabed-terrain' | 'geophysical-survey' | 'survey-line-plan' | 'beam-coverage' | 'tidal-correction' | 'point-cloud-grid' | 'chart-production' | 'gis-layer-stack' | 'projection-distortion' | 'spatial-overlay' | 'terrain-analysis' | 'map-layout' | 'em-spectrum' | 'sensor-orbit' | 'preprocessing-pipeline' | 'radiative-transfer' | 'validation-matrix' | 'acoustic-waveform' | 'sound-speed-profile' | 'sonar-pulse-echo' | 'sonar-beam-fan' | 'acoustic-propagation';
   title: LocalizedText;
   mechanism: LocalizedText;
   controls: Array<'play' | 'pause' | 'restart' | 'step-forward' | 'step-back' | 'speed'>;
@@ -134,7 +134,11 @@ export type LaboratoryKind =
   | 'dvl-correction'
   | 'acoustic-triangulation'
   | 'usbl-lbl-geometry'
-  | 'sensor-fusion';
+  | 'sensor-fusion'
+  | 'rov-simulator'
+  | 'auv-mission-planner'
+  | 'vehicle-component-explorer'
+  | 'equipment-comparison';
 
 export interface LaboratoryParameterOption {
   value: string;

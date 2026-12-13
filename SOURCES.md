@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 07 verification framework active; 111 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.14.0
+**Status:** Phase 08 verification framework active; 122 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.15.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -299,6 +299,25 @@ These official positioning, hydrographic and research-vehicle pages were opened 
 | `REF-WHOI-NAV-2026` | WHOI National Deep Submergence Facility | [AUV Sentry navigation context](https://ndsf.whoi.edu/sentry/) | Existing source candidate retained for the preserved D07 M01 lesson | Checked; human review queued |
 
 The D07 records use these source IDs with scope-and-limitations text. Human review must verify frame and coordinate conventions, GNSS/RTK terminology, underwater GNSS limitations, INS/DVL/MRU/acoustic positioning descriptions, time synchronization, lever-arm/latency/datum assumptions, Kalman/EKF/SLAM boundaries, numerical examples, synthetic multi-sensor labels, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 08 D08 checked source records
+
+These official vehicle, research-institution and ROS 2 pages were opened and checked on **2026-12-13** while authoring Marine Robotics & Autonomous Systems. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, translations, numerical examples, platform-specific performance, operator competence or safety claims are scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-NOAA-ROV-2026` | NOAA Ocean Exploration | [Remotely Operated Vehicles](https://oceanexplorer.noaa.gov/technology/subs-rovs/) | ROV tether, power/data, video, cameras, lights, sonar, buoyancy and launch context | Checked; human review queued |
+| `REF-NOAA-AUV-2026` | NOAA Ocean Exploration | [Autonomous Underwater Vehicles](https://oceanexplorer.noaa.gov/technology/subs-auvs/) | Untethered pre-planned missions, onboard storage, sensors and recovery context | Checked; human review queued |
+| `REF-NOAA-ROV-SHAKEDOWN-2026` | NOAA Ocean Exploration | [2026 ROV Shakedown](https://oceanexplorer.noaa.gov/expedition/ex2603/) | Dated systems integration, testing, cameras, hydraulics, control, communications and sensors | Checked; human review queued |
+| `REF-WHOI-SPRAY-GLIDER-2026` | Woods Hole Oceanographic Institution | [Spray Glider](https://www.whoi.edu/what-we-do/explore/underwater-vehicles/auvs/spray-glider/) | Buoyancy-driven glider motion, wings, surfacing GPS and sensor payload context | Checked; human review queued |
+| `REF-WHOI-SENTRY-ROBOTICS-2026` | WHOI National Deep Submergence Facility | [AUV Sentry](https://ndsf.whoi.edu/sentry/) | Programmable AUV, batteries, thrusters, sensors and acoustic/Iridium communication example | Checked; human review queued |
+| `REF-WHOI-WAVEGLIDER-2026` | WHOI National Deep Submergence Facility | [Wave Glider](https://ndsf.whoi.edu/waveglider/) | Surface vehicle, wave propulsion, solar/battery energy and communication example | Checked; human review queued |
+| `REF-MBARI-LRAUV-2026` | Monterey Bay Aquarium Research Institute | [Long-Range Autonomous Underwater Vehicle](https://www.mbari.org/team/lrauv/) | Long-range AUV and open simulator/backseat-computer context | Checked; human review queued |
+| `REF-MBARI-MAPPING-AUV-2026` | Monterey Bay Aquarium Research Institute | [Seafloor Mapping AUV](https://www.mbari.org/technology/seafloor-mapping-auv/) | Mission planning, waypoints, mapping and USBL/DVL transition context | Checked; human review queued |
+| `REF-ROS2-BROCHURE-2026` | Open Robotics | [ROS 2 brochure](https://docs.ros.org/en/jazzy/_downloads/adb1c3484c0da58a307d5e9ecc1c18e6/ros2-brochure-a4-print.pdf) | ROS 2 platform, nodes, middleware and DDS/IDL context | Checked; human review queued |
+| `REF-ROS2-NAV-MSGS-2026` | Open Robotics | [ROS 2 nav_msgs documentation](https://docs.ros.org/en/ros2_packages/humble/api/nav_msgs/index.html) | Path, Odometry and OccupancyGrid interface examples | Checked; human review queued |
+
+The D08 records use these source IDs with scope-and-limitations text. Human review must verify vehicle taxonomy, architecture and buoyancy/propulsion wording, battery/tether and payload claims, communication/telemetry/ROS 2 terminology, localization/mapping/autonomy/reliability boundaries, numerical examples, synthetic AUV labels, Hinglish parity, static visual alternatives, accessibility and the explicit non-professional-training boundary before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 111 lessons are `needs-verification`, none published
-**Version:** 0.14.0
+**Status:** Authoring contract backed by `content/schema.json`; 122 lessons are `needs-verification`, none published
+**Version:** 0.15.0
 
 ## Lesson completeness contract
 
@@ -26,6 +26,8 @@ Every substantive lesson must have:
 - authoritative references and source-review record.
 
 Advanced lessons additionally require deeper mathematics, technical limitations, realistic case studies and relevant research literature.
+
+Marine-robotics lessons must distinguish ROV/AUV/USV/glider/hybrid examples from universal specifications, declare link, power, payload, localization and supervision assumptions, and state that browser simulators are educational models rather than professional operator training, maintenance authorization, vehicle certification or safety-critical control.
 
 ## Canonical content record
 

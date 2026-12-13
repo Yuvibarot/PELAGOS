@@ -1,0 +1,623 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L2-M05-C01-L01",
+  "title": {
+    "en": "Communication, Telemetry, Computing and Control Stations",
+    "hinglish": "Communication, telemetry, computing aur control stations"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L2",
+  "moduleId": "D08-L2-M05",
+  "chapterId": "D08-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 46,
+  "prerequisites": [
+    {
+      "id": "D08-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D18-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Communication, Telemetry, Computing and Control Stations using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Communication, telemetry, computing aur control stations ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Communication, Telemetry, Computing and Control Stations and check units.",
+      "hinglish": "Communication, telemetry, computing aur control stations ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A command, telemetry packet, image or sonar record has a data size, rate, delay, loss behavior and priority. Underwater acoustic links can be intermittent and low bandwidth; an ROV umbilical can support live video; a surfaced AUV may exchange navigation or mission evidence. The link is part of the experiment, not an invisible pipe.",
+      "sections": [
+        {
+          "id": "communication-is-an-information-budget",
+          "heading": "Communication is an information budget",
+          "paragraphs": [
+            "A command, telemetry packet, image or sonar record has a data size, rate, delay, loss behavior and priority. Underwater acoustic links can be intermittent and low bandwidth; an ROV umbilical can support live video; a surfaced AUV may exchange navigation or mission evidence. The link is part of the experiment, not an invisible pipe."
+          ]
+        },
+        {
+          "id": "telemetry-needs-time-and-meaning",
+          "heading": "Telemetry needs time and meaning",
+          "paragraphs": [
+            "A good telemetry record carries timestamps, units, coordinate frame, source sensor, quality flags and configuration identifiers. A number without time or frame can be impossible to align with a camera image or a control command. Latency also matters: a delayed observation is evidence about an earlier state."
+          ]
+        },
+        {
+          "id": "onboard-computing-and-control-stations",
+          "heading": "Onboard computing and control stations",
+          "paragraphs": [
+            "Onboard computers handle sensing, logging, control and mission logic under limited power and thermal budgets. A control station may display video, telemetry, alarms and operator inputs. Human supervision remains a systems property: authority, handover, logging, abort and recovery states must be defined."
+          ]
+        },
+        {
+          "id": "protocol-names-are-not-safety-claims",
+          "heading": "Protocol names are not safety claims",
+          "paragraphs": [
+            "Serial communication, Ethernet, CAN, acoustic modems and IP networks solve different interface problems. A protocol can move bytes; it does not prove that the bytes are correct, timely, secure, calibrated or safe. Validate message schemas, versions, units, checksums, timeouts and fault responses."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Command, telemetry packet, image ya sonar record ka data size, rate, delay, loss behavior aur priority hota hai. Underwater acoustic links intermittent aur low bandwidth ho sakte hain; ROV umbilical live video support kar sakta hai; surfaced AUV navigation ya mission evidence exchange kar sakta hai. Link experiment ka part hai, invisible pipe nahi.",
+      "sections": [
+        {
+          "id": "communication-is-an-information-budget",
+          "heading": "Communication is an information budget",
+          "paragraphs": [
+            "Command, telemetry packet, image ya sonar record ka data size, rate, delay, loss behavior aur priority hota hai. Underwater acoustic links intermittent aur low bandwidth ho sakte hain; ROV umbilical live video support kar sakta hai; surfaced AUV navigation ya mission evidence exchange kar sakta hai. Link experiment ka part hai, invisible pipe nahi."
+          ]
+        },
+        {
+          "id": "telemetry-needs-time-and-meaning",
+          "heading": "Telemetry needs time and meaning",
+          "paragraphs": [
+            "Good telemetry mein timestamps, units, coordinate frame, source sensor, quality flags aur configuration identifiers hote hain. Time ya frame ke bina number ko camera image ya control command se align karna impossible ho sakta hai. Latency bhi matter karti hai: delayed observation earlier state ka evidence hoti hai."
+          ]
+        },
+        {
+          "id": "onboard-computing-and-control-stations",
+          "heading": "Onboard computing and control stations",
+          "paragraphs": [
+            "Onboard computers limited power aur thermal budgets mein sensing, logging, control aur mission logic handle karte hain. Control station video, telemetry, alarms aur operator inputs display kar sakta hai. Human supervision systems property hai: authority, handover, logging, abort aur recovery states define hone chahiye."
+          ]
+        },
+        {
+          "id": "protocol-names-are-not-safety-claims",
+          "heading": "Protocol names are not safety claims",
+          "paragraphs": [
+            "Serial communication, Ethernet, CAN, acoustic modems aur IP networks different interface problems solve karte hain. Protocol bytes move kar sakta hai; bytes correct, timely, secure, calibrated ya safe hain yeh prove nahi hota. Message schemas, versions, units, checksums, timeouts aur fault responses validate karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Telemetry",
+      "definition": {
+        "en": "Time-stamped status and measurement information returned from a system.",
+        "hinglish": "System se returned time-stamped status aur measurement information."
+      }
+    },
+    {
+      "term": "Latency",
+      "definition": {
+        "en": "Time between an event or measurement and its receipt or use.",
+        "hinglish": "Event ya measurement aur uske receipt/use ke beech time."
+      }
+    },
+    {
+      "term": "Quality of service",
+      "definition": {
+        "en": "Communication behavior choices such as reliability, queue depth or delivery priority.",
+        "hinglish": "Reliability, queue depth ya delivery priority jaise communication behavior choices."
+      }
+    },
+    {
+      "term": "Configuration control",
+      "definition": {
+        "en": "Tracking the exact hardware, software, parameters and versions used.",
+        "hinglish": "Used hardware, software, parameters aur versions ko exact track karna."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M05-LATENCY",
+      "latex": "t=\\frac{d}{c}",
+      "caption": {
+        "en": "One-way propagation-time proxy.",
+        "hinglish": "One-way propagation-time proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": {
+            "en": "propagation time",
+            "hinglish": "propagation time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time for a signal to travel",
+            "hinglish": "signal travel ka time"
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "path length",
+            "hinglish": "path length"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "communication distance",
+            "hinglish": "communication distance"
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "propagation speed",
+            "hinglish": "propagation speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "assumed medium speed",
+            "hinglish": "assumed medium speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M05-LATENCY",
+      "title": {
+        "en": "Estimate an acoustic path delay",
+        "hinglish": "Acoustic path delay estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "d = 1,500 m",
+          "hinglish": "d = 1,500 m"
+        },
+        {
+          "en": "c = 1,500 m/s",
+          "hinglish": "c = 1,500 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "t = 1,500 / 1,500 = 1 s.",
+          "hinglish": "t = 1,500 / 1,500 = 1 s."
+        },
+        {
+          "en": "A real link also has processing, queueing, scheduling and retransmission delay.",
+          "hinglish": "Real link mein processing, queueing, scheduling aur retransmission delay bhi hota hai."
+        }
+      ],
+      "result": {
+        "en": "The propagation-only estimate is 1 s.",
+        "hinglish": "Propagation-only estimate 1 s hai."
+      },
+      "interpretation": {
+        "en": "This is not a latency guarantee or a command-response safety bound.",
+        "hinglish": "Yeh latency guarantee ya command-response safety bound nahi hai."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Communication, Telemetry, Computing and Control Stations: simplified educational visual",
+        "hinglish": "Communication, telemetry, computing aur control stations: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Communication, Telemetry, Computing and Control Stations; platform details and safety authority are simplified.",
+        "hinglish": "Communication, telemetry, computing aur control stations ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L2-M05-AN01",
+      "type": "robotic-sensor-payload",
+      "title": {
+        "en": "Communication, Telemetry, Computing and Control Stations visual model",
+        "hinglish": "Communication, telemetry, computing aur control stations visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Control-room telemetry",
+      "hinglish": "Control-room telemetry"
+    },
+    {
+      "en": "AUV store-and-forward records",
+      "hinglish": "AUV store-and-forward records"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Serial links, Ethernet, acoustic modems, onboard computers and control stations",
+      "hinglish": "Serial links, Ethernet, acoustic modems, onboard computers aur control stations"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L2-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Communication, Telemetry, Computing and Control Stations equation to calculate the requested quantity.",
+        "hinglish": "Worked Communication, telemetry, computing aur control stations equation use karke requested quantity calculate karo."
+      },
+      "answer": 1,
+      "unit": "s",
+      "tolerance": 0.02,
+      "explanation": {
+        "en": "The bounded worked result is approximately 1 s; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 1 s hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L2-M05-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Communication, Telemetry, Computing and Control Stations to a real marine robot?",
+        "hinglish": "Real marine robot par Communication, telemetry, computing aur control stations apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Communication, Telemetry, Computing and Control Stations is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Communication, telemetry, computing aur control stations bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L2-M05-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L2-M05-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L2-M05-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-ROV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Remotely Operated Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-TETHER",
+        "D08-C-ROV-PAYLOADS",
+        "D08-C-ROV-LAUNCH"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy and launch context; not an operator manual or universal specification.",
+        "hinglish": "ROV tether, power/data, video, cameras, lights, sonar, buoyancy aur launch context; operator manual ya universal specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-AUV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Autonomous Underwater Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-auvs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-AUV-MISSION",
+        "D08-C-AUV-SENSORS",
+        "D08-C-AUV-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Untethered pre-planned mission and onboard recording context; not a mission-approval, battery or collision-avoidance specification.",
+        "hinglish": "Untethered pre-planned mission aur onboard recording context; mission approval, battery ya collision-avoidance specification nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-ROV-SHAKEDOWN-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "2026 ROV Shakedown",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/expedition/ex2603/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-ROV-INTEGRATION",
+        "D08-C-ROV-TELEMETRY"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Dated example of systems integration, testing, cameras, hydraulics, control, communications and sensors; not a general training standard.",
+        "hinglish": "Dated systems integration, testing, cameras, hydraulics, control, communications aur sensors example; general training standard nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SENTRY-ROBOTICS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "AUV Sentry",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-ARCH",
+        "D08-C-AUV-COMMS",
+        "D08-C-AUV-POWER"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One research AUV example with programmable mission, batteries, thrusters, sensors and acoustic/Iridium communication; not a universal design.",
+        "hinglish": "Programmable mission, batteries, thrusters, sensors aur acoustic/Iridium communication wala ek research AUV example; universal design nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L2-M06-C01-L01"
+  ]
+}

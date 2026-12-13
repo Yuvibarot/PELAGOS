@@ -1,0 +1,597 @@
+{
+  "contentType": "lesson",
+  "id": "D08-L3-M07-C01-L01",
+  "title": {
+    "en": "Localization, Mapping and Path Planning",
+    "hinglish": "Localization, mapping aur path planning"
+  },
+  "departmentId": "D08",
+  "levelId": "D08-L3",
+  "moduleId": "D08-L3-M07",
+  "chapterId": "D08-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 58,
+  "prerequisites": [
+    {
+      "id": "D08-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D07-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    },
+    {
+      "id": "D06-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a vehicle, systems, mathematics or evidence concept needed here.",
+        "hinglish": "Yeh lesson yahan needed vehicle, systems, mathematics ya evidence concept supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Localization, Mapping and Path Planning using declared vehicle, systems and evidence assumptions.",
+      "hinglish": "Localization, mapping aur path planning ko declared vehicle, systems aur evidence assumptions ke saath explain karo."
+    },
+    {
+      "en": "Solve the worked numerical example for Localization, Mapping and Path Planning and check units.",
+      "hinglish": "Localization, mapping aur path planning ka worked numerical example solve karke units check karo."
+    },
+    {
+      "en": "Distinguish an educational model from professional robotics operation, maintenance or safety authority.",
+      "hinglish": "Educational model ko professional robotics operation, maintenance ya safety authority se distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A vehicle can combine inertial motion, depth, Doppler velocity, acoustic ranges, surface fixes, terrain features, vision or map constraints. Each sensor has a frame, time tag, bias, noise, coverage and failure mode. Localization is the process of maintaining a state estimate with uncertainty, not reading a perfect point.",
+      "sections": [
+        {
+          "id": "localization-is-an-estimate",
+          "heading": "Localization is an estimate",
+          "paragraphs": [
+            "A vehicle can combine inertial motion, depth, Doppler velocity, acoustic ranges, surface fixes, terrain features, vision or map constraints. Each sensor has a frame, time tag, bias, noise, coverage and failure mode. Localization is the process of maintaining a state estimate with uncertainty, not reading a perfect point."
+          ]
+        },
+        {
+          "id": "mapping-closes-the-loop",
+          "heading": "Mapping closes the loop",
+          "paragraphs": [
+            "A map can provide a reference for localization, and a localized vehicle can create a map. Sonar, camera, altimeter and navigation observations must be time-aligned and quality-checked. SLAM adds the challenge of estimating both pose and map; a visually plausible map can still contain scale, drift, correspondence or datum errors."
+          ]
+        },
+        {
+          "id": "acoustic-aids-and-dvl",
+          "heading": "Acoustic aids and DVL",
+          "paragraphs": [
+            "Acoustic transponders provide geometry-dependent range or bearing evidence; DVL provides velocity relative to a bottom or water reference depending on mode. Aiding can reduce drift but cannot remove poor calibration, wrong sound speed, invalid bottom lock, latency or bad association. State the aiding conditions with every result."
+          ]
+        },
+        {
+          "id": "educational-map-boundary",
+          "heading": "Educational map boundary",
+          "paragraphs": [
+            "The D08 route sketches use relative coordinates and no chart datum, geofence, bathymetric clearance or live sensor. They are appropriate for comparing assumptions and algorithms on paper. They are unsuitable for navigation, obstacle clearance or mission authorization."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Vehicle inertial motion, depth, Doppler velocity, acoustic ranges, surface fixes, terrain features, vision ya map constraints combine kar sakta hai. Har sensor ka frame, time tag, bias, noise, coverage aur failure mode hota hai. Localization uncertainty ke saath state estimate maintain karna hai, perfect point read karna nahi.",
+      "sections": [
+        {
+          "id": "localization-is-an-estimate",
+          "heading": "Localization is an estimate",
+          "paragraphs": [
+            "Vehicle inertial motion, depth, Doppler velocity, acoustic ranges, surface fixes, terrain features, vision ya map constraints combine kar sakta hai. Har sensor ka frame, time tag, bias, noise, coverage aur failure mode hota hai. Localization uncertainty ke saath state estimate maintain karna hai, perfect point read karna nahi."
+          ]
+        },
+        {
+          "id": "mapping-closes-the-loop",
+          "heading": "Mapping closes the loop",
+          "paragraphs": [
+            "Map localization ke liye reference de sakta hai aur localized vehicle map create kar sakta hai. Sonar, camera, altimeter aur navigation observations time-align aur quality-check hone chahiye. SLAM pose aur map dono estimate karta hai; visually plausible map mein scale, drift, correspondence ya datum errors ho sakte hain."
+          ]
+        },
+        {
+          "id": "acoustic-aids-and-dvl",
+          "heading": "Acoustic aids and DVL",
+          "paragraphs": [
+            "Acoustic transponders geometry-dependent range ya bearing evidence dete hain; DVL mode ke hisaab se bottom ya water relative velocity deta hai. Aiding drift reduce kar sakti hai par poor calibration, wrong sound speed, invalid bottom lock, latency ya bad association remove nahi karti. Har result ke saath aiding conditions state karo."
+          ]
+        },
+        {
+          "id": "educational-map-boundary",
+          "heading": "Educational map boundary",
+          "paragraphs": [
+            "D08 route sketches relative coordinates use karte hain aur chart datum, geofence, bathymetric clearance ya live sensor nahi. Yeh assumptions aur algorithms compare karne ke liye suitable hain. Navigation, obstacle clearance ya mission authorization ke liye unsuitable hain."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Localization",
+      "definition": {
+        "en": "Estimating vehicle state relative to a declared reference.",
+        "hinglish": "Declared reference ke relative vehicle state estimate karna."
+      }
+    },
+    {
+      "term": "SLAM",
+      "definition": {
+        "en": "Estimating pose and a map together from observations.",
+        "hinglish": "Observations se pose aur map dono estimate karna."
+      }
+    },
+    {
+      "term": "DVL",
+      "definition": {
+        "en": "Doppler velocity log providing velocity evidence under stated tracking conditions.",
+        "hinglish": "Stated tracking conditions mein velocity evidence dene wala Doppler velocity log."
+      }
+    },
+    {
+      "term": "Acoustic transponder",
+      "definition": {
+        "en": "A subsea reference device used for acoustic range or bearing evidence.",
+        "hinglish": "Acoustic range ya bearing evidence ke liye subsea reference device."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D08-M07-ERROR",
+      "latex": "e=\\sqrt{e_x^2+e_y^2}",
+      "caption": {
+        "en": "Two-dimensional position-error magnitude proxy.",
+        "hinglish": "Two-dimensional position-error magnitude proxy."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "e",
+          "name": {
+            "en": "error magnitude",
+            "hinglish": "error magnitude"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "distance between estimate and reference",
+            "hinglish": "estimate aur reference ke beech distance"
+          }
+        },
+        {
+          "symbol": "e_x,e_y",
+          "name": {
+            "en": "component errors",
+            "hinglish": "component errors"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "east/north error components",
+            "hinglish": "east/north error components"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D08-M07-ERROR",
+      "title": {
+        "en": "Compute a horizontal error magnitude",
+        "hinglish": "Horizontal error magnitude compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "e_x = 3 m and e_y = 4 m",
+          "hinglish": "e_x = 3 m aur e_y = 4 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "e = √(3² + 4²) = √25.",
+          "hinglish": "e = √(3² + 4²) = √25."
+        },
+        {
+          "en": "e = 5 m.",
+          "hinglish": "e = 5 m."
+        }
+      ],
+      "result": {
+        "en": "The illustrative horizontal error magnitude is 5 m.",
+        "hinglish": "Illustrative horizontal error magnitude 5 m hai."
+      },
+      "interpretation": {
+        "en": "Reference frame, time alignment and uncertainty model are still required.",
+        "hinglish": "Reference frame, time alignment aur uncertainty model abhi bhi required hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the stated inputs and model.",
+        "hinglish": "Stated inputs aur model jitni precision support kare utni hi precision report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D08-L3-M07-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the major robotics mechanism inspectable with an original low-memory visual.",
+        "hinglish": "Major robotics mechanism ko original low-memory visual se inspectable banana."
+      },
+      "caption": {
+        "en": "Localization, Mapping and Path Planning: simplified educational visual",
+        "hinglish": "Localization, mapping aur path planning: simplified educational visual"
+      },
+      "altText": {
+        "en": "Annotated educational robotics visual for Localization, Mapping and Path Planning; platform details and safety authority are simplified.",
+        "hinglish": "Localization, mapping aur path planning ke liye annotated educational robotics visual; platform details aur safety authority simplified hain."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and written lesson remain available without automatic motion.",
+        "hinglish": "Labelled SVG, frame text aur written lesson automatic motion ke bina available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; authoritative context is listed in the references.",
+      "animationId": "D08-L3-M07-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D08-L3-M07-AN01",
+      "type": "robotic-mission-planning",
+      "title": {
+        "en": "Localization, Mapping and Path Planning visual model",
+        "hinglish": "Localization, mapping aur path planning visual model"
+      },
+      "mechanism": {
+        "en": "Original procedural SVG separates the educational mechanism from a real vehicle or control display.",
+        "hinglish": "Original procedural SVG educational mechanism ko real vehicle ya control display se separate karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Inputs",
+            "hinglish": "Inputs"
+          },
+          "detail": {
+            "en": "Mission, vehicle, payload and environmental assumptions enter the model.",
+            "hinglish": "Mission, vehicle, payload aur environmental assumptions model mein enter hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "System relationship",
+            "hinglish": "System relationship"
+          },
+          "detail": {
+            "en": "The simplified visual connects interfaces, state or evidence.",
+            "hinglish": "Simplified visual interfaces, state ya evidence connect karta hai."
+          },
+          "value": 0.5
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The model output is labelled educational and cannot certify operations.",
+            "hinglish": "Model output educational labelled hai aur operations certify nahi kar sakta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use step controls and written descriptions; automatic motion is optional.",
+        "hinglish": "Step controls aur written descriptions use karo; automatic motion optional hai."
+      },
+      "staticFallback": {
+        "en": "The SVG labels, frames and written explanation remain available with reduced motion.",
+        "hinglish": "Reduced motion mein SVG labels, frames aur written explanation available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+          "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+        },
+        {
+          "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+          "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "AUV seafloor mapping",
+      "hinglish": "AUV seafloor mapping"
+    },
+    {
+      "en": "ROV inspection localization",
+      "hinglish": "ROV inspection localization"
+    }
+  ],
+  "equipment": [
+    {
+      "en": "DVL, USBL/LBL, INS, depth sensor, sonar and mapping computer",
+      "hinglish": "DVL, USBL/LBL, INS, depth sensor, sonar aur mapping computer"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Autonomous means the vehicle needs no human supervision.",
+        "hinglish": "Autonomous ka matlab vehicle ko human supervision ki zaroorat nahi."
+      },
+      "correction": {
+        "en": "Autonomy is a defined delegation of decisions with authority, monitoring, fault response and recovery boundaries.",
+        "hinglish": "Autonomy defined decision delegation hai jisme authority, monitoring, fault response aur recovery boundaries hoti hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator result is evidence that a real vehicle is safe or capable.",
+        "hinglish": "Simulator result real vehicle safe ya capable hone ka evidence hai."
+      },
+      "correction": {
+        "en": "It is evidence about the stated model; real capability requires vehicle-specific validation, qualified procedures and independent review.",
+        "hinglish": "Yeh stated model ka evidence hai; real capability ke liye vehicle-specific validation, qualified procedures aur independent review chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A tether, battery or protocol can be treated as a universal component specification.",
+        "hinglish": "Tether, battery ya protocol ko universal component specification samajh sakte hain."
+      },
+      "correction": {
+        "en": "Interfaces and performance depend on platform, environment, configuration, qualification and mission limits.",
+        "hinglish": "Interfaces aur performance platform, environment, configuration, qualification aur mission limits par depend karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Vehicle categories are teaching abstractions. Real vehicles mix architectures, payloads, links, control modes and mission constraints.",
+      "hinglish": "Vehicle categories teaching abstractions hain. Real vehicles architectures, payloads, links, control modes aur mission constraints mix karte hain."
+    },
+    {
+      "en": "The laboratories use small deterministic models with declared units; they omit vehicle-specific hydrodynamics, certified interfaces, fault logic and environmental qualification.",
+      "hinglish": "Laboratories declared units ke saath small deterministic models use karti hain; vehicle-specific hydrodynamics, certified interfaces, fault logic aur environmental qualification omit hoti hai."
+    },
+    {
+      "en": "A simulated state, route, energy estimate or autonomy loop is evidence about a model, not permission to operate a vehicle.",
+      "hinglish": "Simulated state, route, energy estimate ya autonomy loop model ke baare mein evidence hai, vehicle operate karne ki permission nahi."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No PELAGOS simulator is professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance or safety-critical control.",
+      "hinglish": "Koi PELAGOS simulator professional ROV operator training, maintenance authorization, vehicle certification, collision avoidance ya safety-critical control nahi hai."
+    },
+    {
+      "en": "Real marine robots require qualified procedures, configuration control, electrical and pressure safety, environmental testing, recovery planning and independent checks.",
+      "hinglish": "Real marine robots ko qualified procedures, configuration control, electrical aur pressure safety, environmental testing, recovery planning aur independent checks chahiye."
+    },
+    {
+      "en": "Source pages describe examples and educational concepts; they do not justify copying a platform-specific design or performance number into another vehicle.",
+      "hinglish": "Source pages examples aur educational concepts describe karte hain; kisi platform-specific design ya performance number ko doosre vehicle mein copy karna justified nahi."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV Operations Specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets mission plans, control-room evidence, procedures and vehicle state under qualified supervision.",
+        "hinglish": "Qualified supervision mein mission plans, control-room evidence, procedures aur vehicle state interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Maintenance Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Works with inspection, corrosion control, batteries, connectors, seals, logs and return-to-service evidence.",
+        "hinglish": "Inspection, corrosion control, batteries, connectors, seals, logs aur return-to-service evidence par kaam karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Studies sensing, mapping, autonomy, experiments and limitations using reproducible evidence.",
+        "hinglish": "Reproducible evidence ke saath sensing, mapping, autonomy, experiments aur limitations study karta hai."
+      }
+    },
+    {
+      "role": "Robotics Software Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds estimators, planners, ROS 2 nodes, simulation interfaces, telemetry and tests.",
+        "hinglish": "Estimators, planners, ROS 2 nodes, simulation interfaces, telemetry aur tests build karta hai."
+      }
+    },
+    {
+      "role": "Marine Systems Integrator",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Connects mechanical, electrical, software, payload and mission interfaces with configuration control.",
+        "hinglish": "Mechanical, electrical, software, payload aur mission interfaces ko configuration control ke saath connect karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D08-L3-M07-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Localization, Mapping and Path Planning equation to calculate the requested quantity.",
+        "hinglish": "Worked Localization, mapping aur path planning equation use karke requested quantity calculate karo."
+      },
+      "answer": 5,
+      "unit": "m",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "The bounded worked result is approximately 5 m; preserve units and assumptions.",
+        "hinglish": "Bounded worked result approximately 5 m hai; units aur assumptions preserve karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L3-M07-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What must be verified before applying Localization, Mapping and Path Planning to a real marine robot?",
+        "hinglish": "Real marine robot par Localization, mapping aur path planning apply karne se pehle kya verify karna hoga?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure and operational authority.",
+        "hinglish": "Platform, configuration, units, calibration, environmental conditions, uncertainty, source scope, qualified procedure aur operational authority name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Localization, Mapping and Path Planning is a bounded educational treatment, not an operational instruction.",
+      "Declare interfaces, units, assumptions, uncertainty and source scope.",
+      "Separate vehicle examples from universal specifications and professional authority."
+    ],
+    "hinglish": [
+      "Localization, mapping aur path planning bounded educational treatment hai, operational instruction nahi.",
+      "Interfaces, units, assumptions, uncertainty aur source scope declare karo.",
+      "Vehicle examples ko universal specifications aur professional authority se separate rakho."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D08-L3-M07-F01",
+      "front": {
+        "en": "What makes a robotics claim reproducible?",
+        "hinglish": "Robotics claim ko reproducible kya banata hai?"
+      },
+      "back": {
+        "en": "A named platform or abstraction, configuration, units, time, source, assumptions and validation boundary.",
+        "hinglish": "Named platform ya abstraction, configuration, units, time, source, assumptions aur validation boundary."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L3-M07-F02",
+      "front": {
+        "en": "Why is a simulator not operator training?",
+        "hinglish": "Simulator operator training kyun nahi hai?"
+      },
+      "back": {
+        "en": "It omits qualified procedures, hardware behavior, environmental hazards, authority, recovery and assessment.",
+        "hinglish": "Isme qualified procedures, hardware behavior, environmental hazards, authority, recovery aur assessment omit hote hain."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    },
+    {
+      "id": "D08-L3-M07-F03",
+      "front": {
+        "en": "What should every marine-robot record carry?",
+        "hinglish": "Har marine-robot record ko kya carry karna chahiye?"
+      },
+      "back": {
+        "en": "Time, units, frame, configuration, quality state, provenance and limitations.",
+        "hinglish": "Time, units, frame, configuration, quality state, provenance aur limitations."
+      },
+      "sourceRequirement": "Use the listed vehicle or software source for context, then require scientific, numerical, translation, accessibility and operational-boundary review before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-MBARI-MAPPING-AUV-2026",
+      "authority": "Monterey Bay Aquarium Research Institute",
+      "title": "Seafloor Mapping AUV",
+      "urlOrDoi": "https://www.mbari.org/technology/seafloor-mapping-auv/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-MISSION-PLANNING",
+        "D08-C-MAPPING"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Mission planning, waypoint mapping and USBL/DVL transition context for a mapping AUV; not navigation guidance.",
+        "hinglish": "Mapping AUV ke mission planning, waypoint mapping aur USBL/DVL transition ka context; navigation guidance nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-SENTRY-ROBOTICS-2026",
+      "authority": "WHOI National Deep Submergence Facility",
+      "title": "AUV Sentry",
+      "urlOrDoi": "https://ndsf.whoi.edu/sentry/",
+      "sourceType": "technical-doc",
+      "supportsClaimIds": [
+        "D08-C-AUV-ARCH",
+        "D08-C-AUV-COMMS",
+        "D08-C-AUV-POWER"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "One research AUV example with programmable mission, batteries, thrusters, sensors and acoustic/Iridium communication; not a universal design.",
+        "hinglish": "Programmable mission, batteries, thrusters, sensors aur acoustic/Iridium communication wala ek research AUV example; universal design nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-AUV-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Autonomous Underwater Vehicles",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/technology/subs-auvs/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D08-C-AUV-MISSION",
+        "D08-C-AUV-SENSORS",
+        "D08-C-AUV-LINK"
+      ],
+      "accessedDate": "2026-12-13",
+      "scopeAndLimitations": {
+        "en": "Untethered pre-planned mission and onboard recording context; not a mission-approval, battery or collision-avoidance specification.",
+        "hinglish": "Untethered pre-planned mission aur onboard recording context; mission approval, battery ya collision-avoidance specification nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D08 batch: four bilingual sections, one worked example and a platform-boundary note. Scientific, numerical, translation, accessibility and operational-boundary review remain required."
+  },
+  "relatedLessonIds": [
+    "D08-L3-M08-C01-L01"
+  ]
+}
