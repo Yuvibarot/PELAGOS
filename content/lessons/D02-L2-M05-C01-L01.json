@@ -1,0 +1,632 @@
+{
+  "contentType": "lesson",
+  "id": "D02-L2-M05-C01-L01",
+  "title": {
+    "en": "Marine Sedimentology and Turbidity Currents",
+    "hinglish": "Marine Sedimentology and Turbidity Currents"
+  },
+  "departmentId": "D02",
+  "levelId": "D02-L2",
+  "moduleId": "D02-L2-M05",
+  "chapterId": "D02-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 54,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D02-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Marine Sedimentology and Turbidity Currents with a defined geological region, variable, scale and evidence boundary.",
+      "hinglish": "Marine Sedimentology and Turbidity Currents ko defined geological region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Marine Sedimentology and Turbidity Currents example and preserve units, assumptions and significant figures.",
+      "hinglish": "Marine Sedimentology and Turbidity Currents ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Marine Sedimentology and Turbidity Currents to bathymetry, marine geophysics, geological hazards or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Marine Sedimentology and Turbidity Currents ko bathymetry, marine geophysics, geological hazards ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Sediment records are archives of transport, energy, biology, chemistry, climate and tectonic disturbance. Marine sedimentology asks how particles entered a basin, moved through it, were deposited and were later altered.",
+      "sections": [
+        {
+          "id": "sources",
+          "heading": "Sediment sources and grain-size clues",
+          "paragraphs": [
+            "Terrigenous sediment can arrive from rivers, glaciers, coastal erosion and wind; biogenic material can come from organisms; volcanic and authigenic material can form in place or arrive from eruptions and chemical reactions. Grain size, shape, mineralogy and organic content help compare sources, but mixing is common.",
+            "The Indian Ocean is a useful regional case study because monsoon-fed rivers, margins, ridges and deep basins create different sediment pathways. A case study must state its location, time interval, sampling method and whether a pattern is local or basin-wide."
+          ],
+          "bullets": [
+            "Core layer location ka sample hota hai, entire basin nahi.",
+            "Sediment source aur transport pathway related hain, identical nahi."
+          ]
+        },
+        {
+          "id": "turbidity",
+          "heading": "Turbidity currents as density-driven flows",
+          "paragraphs": [
+            "A turbidity current is denser than surrounding water because it carries suspended particles. It can accelerate downslope, erode a canyon, carry sediment across a fan and deposit grains in a size-dependent sequence. NOAA describes triggers including earthquakes, slope collapse and other disturbances, but each event requires evidence.",
+            "Turbidites are deposits, not direct movies of the flow. Reconstructing a flow from a deposit is an inverse interpretation: multiple flow histories may produce similar layers, and later erosion can remove evidence."
+          ],
+          "bullets": [
+            "Sediment concentration density aur buoyancy change karti hai.",
+            "Deposit time-integrated event record karta hai, current ki har detail nahi."
+          ]
+        },
+        {
+          "id": "settling",
+          "heading": "From suspended particle to buried layer",
+          "paragraphs": [
+            "If a particle settles at 0.001 m/s through 100 m of water in a deliberately simple vertical model, the settling time is 100,000 seconds or about 27.8 hours. Real settling depends on grain shape, aggregation, turbulence, stratification and resuspension.",
+            "The worked calculation is therefore a unit exercise, not a forecast of a canyon or fan. A sediment trap, current meter, optical sensor and core together provide stronger evidence than any one number."
+          ],
+          "bullets": [
+            "Speed terminal, mean ya illustrative hai, state karo.",
+            "Settling time aur transport time kaafi different ho sakte hain."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Sediment records transport, energy, biology, chemistry, climate aur tectonic disturbance ke archives hain. Marine sedimentology poochti hai particles basin mein kaise aaye, kaise move hue, deposit hue aur baad mein kaise alter hue.",
+      "sections": [
+        {
+          "id": "sources",
+          "heading": "Sediment sources aur grain-size clues",
+          "paragraphs": [
+            "A core layer is a sample of a location, not the entire basin.",
+            "Sediment source and transport pathway are related but not identical."
+          ]
+        },
+        {
+          "id": "turbidity",
+          "heading": "Turbidity currents density-driven flows ke roop mein",
+          "paragraphs": [
+            "Sediment concentration changes density and therefore buoyancy.",
+            "A deposit records a time-integrated event, not every detail of the current."
+          ]
+        },
+        {
+          "id": "settling",
+          "heading": "Suspended particle se buried layer tak",
+          "paragraphs": [
+            "State whether a speed is terminal, mean or illustrative.",
+            "Settling time and transport time can be very different."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Turbidite",
+      "definition": {
+        "en": "A sediment deposit interpreted as the product of a turbidity current or related sediment-laden flow.",
+        "hinglish": "Turbidity current ya related sediment-laden flow ka interpreted deposit."
+      }
+    },
+    {
+      "term": "Turbidity current",
+      "definition": {
+        "en": "A gravity-driven, sediment-laden flow whose density exceeds the surrounding water.",
+        "hinglish": "Gravity-driven sediment-laden flow jiska density surrounding water se zyada ho."
+      }
+    },
+    {
+      "term": "Abyssal fan",
+      "definition": {
+        "en": "A fan-shaped deep-sea deposit built by sediment flows at the base of a slope or canyon system.",
+        "hinglish": "Slope ya canyon system ke base par sediment flows se bana fan-shaped deep-sea deposit."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D02-M05-SETTLING",
+      "latex": "t = H/w_s",
+      "caption": {
+        "en": "A simple settling-time estimate divides vertical distance by a representative settling speed.",
+        "hinglish": "Simple settling-time estimate vertical distance ko representative settling speed se divide karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": {
+            "en": "settling time",
+            "hinglish": "settling time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time for vertical settling in the model",
+            "hinglish": "model mein vertical settling ka time"
+          }
+        },
+        {
+          "symbol": "H",
+          "name": {
+            "en": "water depth",
+            "hinglish": "water depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "vertical distance to settle",
+            "hinglish": "settle karne ki vertical distance"
+          }
+        },
+        {
+          "symbol": "w_s",
+          "name": {
+            "en": "settling speed",
+            "hinglish": "settling speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "representative downward particle speed",
+            "hinglish": "representative downward particle speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D02-M05-SETTLING",
+      "title": {
+        "en": "Estimate a simple settling time",
+        "hinglish": "Simple settling time estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "H = 100 m",
+          "hinglish": "H = 100 m"
+        },
+        {
+          "en": "wₛ = 0.001 m/s",
+          "hinglish": "wₛ = 0.001 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "t = 100 / 0.001 = 100,000 s.",
+          "hinglish": "t = 100 / 0.001 = 100,000 s."
+        },
+        {
+          "en": "Convert: 100,000 s ÷ 3,600 s/hour ≈ 27.8 h.",
+          "hinglish": "Convert karo: 100,000 s ÷ 3,600 s/hour ≈ 27.8 h."
+        },
+        {
+          "en": "State that turbulence, aggregation and resuspension are omitted.",
+          "hinglish": "State karo ki turbulence, aggregation aur resuspension omit hain."
+        }
+      ],
+      "result": {
+        "en": "The simplified settling time is about 27.8 hours.",
+        "hinglish": "Simplified settling time about 27.8 hours hai."
+      },
+      "interpretation": {
+        "en": "The number shows the scale of a slow settling process; a turbidity current can transport particles while they remain suspended.",
+        "hinglish": "Number slow settling process ka scale dikhata hai; turbidity current particles ko suspended rakhkar transport kar sakta hai."
+      },
+      "significantFigures": {
+        "en": "Three significant figures are consistent with the inputs and conversion.",
+        "hinglish": "Three significant figures inputs aur conversion ke saath consistent hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D02-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected marine-geology mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected marine-geology mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Marine Sedimentology and Turbidity Currents: original marine-geology visual",
+        "hinglish": "Marine Sedimentology and Turbidity Currents: original marine-geology visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Marine Sedimentology and Turbidity Currents with labelled geological variables and evidence stages.",
+        "hinglish": "Marine Sedimentology and Turbidity Currents ke liye labelled geological variables aur evidence stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; geological context sources are listed below.",
+      "animationId": "D02-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D02-L2-M05-AN01",
+      "type": "sediment-deposition",
+      "title": {
+        "en": "Marine Sedimentology and Turbidity Currents visual model",
+        "hinglish": "Marine Sedimentology and Turbidity Currents visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one marine-geology mechanism so the learner can step through observations, scale and interpretation boundaries.",
+        "hinglish": "Yeh original procedural visual ek marine-geology mechanism isolate karta hai taaki learner observations, scale aur interpretation boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Source",
+            "hinglish": "Source"
+          },
+          "detail": {
+            "en": "Sediment enters from a margin, river, volcano, organism or older deposit.",
+            "hinglish": "Sediment margin, river, volcano, organism ya older deposit se enter hota hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transport",
+            "hinglish": "Transport"
+          },
+          "detail": {
+            "en": "Flow speed, density contrast and slope move grains as bed load or suspended load.",
+            "hinglish": "Flow speed, density contrast aur slope grains ko bed load ya suspended load ki tarah move karte hain."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Deposition",
+            "hinglish": "Deposition"
+          },
+          "detail": {
+            "en": "Energy falls and the coarser fraction settles before finer material.",
+            "hinglish": "Energy fall hone par coarse fraction fine material se pehle settle hota hai."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Record",
+            "hinglish": "Record"
+          },
+          "detail": {
+            "en": "The layer is evidence of a process, not a complete movie of the current.",
+            "hinglish": "Layer process ka evidence hai, current ki complete movie nahi."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available without animation.",
+        "hinglish": "Labelled SVG, frame text, numerical example aur source boundary animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is a bounded teaching model, not a geological map, hazard forecast, survey product, mineral-resource estimate or emergency system.",
+          "hinglish": "Yeh bounded teaching model hai, geological map, hazard forecast, survey product, mineral-resource estimate ya emergency system nahi."
+        },
+        {
+          "en": "Vertical exaggeration, simplified geometry, missing data and non-unique causes are not resolved by the animation.",
+          "hinglish": "Vertical exaggeration, simplified geometry, missing data aur non-unique causes animation se resolve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Submarine-cable and pipeline studies use sediment transport evidence to understand where rapid flows or erosion may matter.",
+      "hinglish": "Submarine-cable aur pipeline studies sediment transport evidence se samajhte hain ki rapid flows ya erosion kahan matter kar sakte hain."
+    },
+    {
+      "en": "Climate and paleoceanography researchers use layered deposits as evidence, while checking age control and alternative transport histories.",
+      "hinglish": "Climate aur paleoceanography researchers layered deposits ko evidence ki tarah use karte hain, age control aur alternative transport histories check karte hue."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Sediment corer, sediment trap, current meter, turbidity sensor and acoustic backscatter system.",
+      "hinglish": "Sediment corer, sediment trap, current meter, turbidity sensor aur acoustic backscatter system."
+    },
+    {
+      "en": "Submarine-canyon observatory and remotely operated vehicle for context imaging.",
+      "hinglish": "Context imaging ke liye submarine-canyon observatory aur remotely operated vehicle."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A striking bathymetric shape proves its geological origin.",
+        "hinglish": "Striking bathymetric shape apni geological origin prove karti hai."
+      },
+      "correction": {
+        "en": "Morphology is evidence for a hypothesis; independent data and scale are needed to test the cause.",
+        "hinglish": "Morphology hypothesis ke liye evidence hai; cause test karne ke liye independent data aur scale chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A geophysical anomaly is a direct picture of one material.",
+        "hinglish": "Geophysical anomaly ek material ki direct picture hoti hai."
+      },
+      "correction": {
+        "en": "Anomalies are responses to physical contrasts and can be non-unique.",
+        "hinglish": "Anomalies physical contrasts ka response hain aur non-unique ho sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A teaching model can be used as an operational survey or hazard decision.",
+        "hinglish": "Teaching model ko operational survey ya hazard decision mein use kar sakte hain."
+      },
+      "correction": {
+        "en": "Use it for concepts and evidence literacy; certified work requires project-specific data, standards and qualified review.",
+        "hinglish": "Ise concepts aur evidence literacy ke liye use karo; certified work ko project-specific data, standards aur qualified review chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses simplified, two-dimensional or low-resolution representations unless a dataset is explicitly labelled otherwise.",
+      "hinglish": "Lesson simplified, two-dimensional ya low-resolution representations use karta hai jab tak dataset explicitly otherwise labelled na ho."
+    },
+    {
+      "en": "Coordinates, depth references, units, scale and data provenance must be stated before a geological interpretation is trusted.",
+      "hinglish": "Geological interpretation trust karne se pehle coordinates, depth reference, units, scale aur data provenance state karna zaroori hai."
+    },
+    {
+      "en": "A geological feature can have several plausible causes; interpretation is evidence-weighted, not a single picture read as certainty.",
+      "hinglish": "Geological feature ke kai plausible causes ho sakte hain; interpretation evidence-weighted hoti hai, ek picture ko certainty nahi maana jata."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "These visuals do not predict earthquakes, eruptions, landslides, tsunamis or mining impacts.",
+      "hinglish": "Yeh visuals earthquakes, eruptions, landslides, tsunamis ya mining impacts predict nahi karte."
+    },
+    {
+      "en": "A teaching cross-section or terrain grid is not a certified chart, survey product, resource estimate or engineering decision.",
+      "hinglish": "Teaching cross-section ya terrain grid certified chart, survey product, resource estimate ya engineering decision nahi hai."
+    },
+    {
+      "en": "Small examples omit instrument response, datum transformations, processing choices, spatial aliasing and unresolved geology.",
+      "hinglish": "Small examples instrument response, datum transformations, processing choices, spatial aliasing aur unresolved geology omit karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Geophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets geological structure from multiple geophysical observations and uncertainty.",
+        "hinglish": "Multiple geophysical observations aur uncertainty se geological structure interpret karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects seafloor processes, samples, maps and hypotheses into testable questions.",
+        "hinglish": "Seafloor processes, samples, maps aur hypotheses ko testable questions se connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds reproducible grids, anomaly products, provenance records and uncertainty summaries.",
+        "hinglish": "Reproducible grids, anomaly products, provenance records aur uncertainty summaries banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses geological context to interpret bathymetry while preserving charting and survey boundaries.",
+        "hinglish": "Geological context se bathymetry interpret karta hai aur charting/survey boundaries preserve karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D02-L2-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Marine Sedimentology and Turbidity Currents relationship to compute the requested quantity.",
+        "hinglish": "Worked Marine Sedimentology and Turbidity Currents relationship use karke requested quantity compute karo."
+      },
+      "answer": 27.8,
+      "unit": "hours",
+      "tolerance": 0.278,
+      "explanation": {
+        "en": "The worked example gives 27.8 hours; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 27.8 hours deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    },
+    {
+      "id": "D02-L2-M05-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Marine Sedimentology and Turbidity Currents in a real marine-geology survey or expedition?",
+        "hinglish": "Real marine-geology survey ya expedition mein Marine Sedimentology and Turbidity Currents use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, reference, platform, units, quality state, uncertainty, independent check and what the model does not claim.",
+        "hinglish": "Region, reference, platform, units, quality state, uncertainty, independent check aur model kya claim nahi karta name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine Sedimentology and Turbidity Currents is a scoped marine-geology model, not the whole Earth system.",
+      "Source type, scale, datum, units, uncertainty and interpretation status travel with every number or map.",
+      "Use visuals to reason, then check independent evidence and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Marine Sedimentology and Turbidity Currents scoped marine-geology model hai, poora Earth system nahi.",
+      "Har number ya map ke saath source type, scale, datum, units, uncertainty aur interpretation status rakho.",
+      "Visual se reasoning karo, phir field claim se pehle independent evidence aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D02-L2-M05-F01",
+      "front": {
+        "en": "What boundary must be stated for Marine Sedimentology and Turbidity Currents?",
+        "hinglish": "Marine Sedimentology and Turbidity Currents ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, scale, datum, observation type and what the model does not claim.",
+        "hinglish": "Region, scale, datum, observation type aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L2-M05-F02",
+      "front": {
+        "en": "Why do geophysical interpretations need independent evidence?",
+        "hinglish": "Geophysical interpretations ko independent evidence kyun chahiye?"
+      },
+      "back": {
+        "en": "Different geological structures can create similar signals; independent observations reduce but do not erase non-uniqueness.",
+        "hinglish": "Different geological structures similar signals create kar sakte hain; independent observations non-uniqueness reduce karte hain, erase nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L2-M05-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into operational survey, hazard, resource or emergency guidance.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational survey, hazard, resource ya emergency guidance mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-TURBIDITY-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is a turbidity current?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/turbidity.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-TURBIDITY",
+        "D02-C-CANYONS",
+        "D02-C-SEDIMENT-FANS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains density-driven sediment-laden flows, erosion, canyon cutting and graded deposition; flow behaviour depends on local sediment, slope and trigger conditions.",
+        "hinglish": "NOAA sediment-laden density-driven flows, erosion, canyon cutting aur graded deposition explain karta hai; flow behaviour local sediment, slope aur trigger par depend karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USGS-TURBIDITY-2009",
+      "authority": "U.S. Geological Survey",
+      "title": "Processes that initiate turbidity currents and their influence on turbidites",
+      "urlOrDoi": "https://doi.org/10.2110/jsr.2009.046",
+      "sourceType": "peer-reviewed",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-TURBIDITY",
+        "D02-C-INVERSE-INTERPRETATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The paper emphasizes multiple initiation mechanisms and warns against overly simple interpretations of turbidite deposits; it is a literature source, not a real-time hazard forecast.",
+        "hinglish": "Paper multiple initiation mechanisms aur turbidite deposits ki overly simple interpretation ke against caution deta hai; yeh literature source hai, real-time hazard forecast nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-GRID-2026",
+      "authority": "GEBCO",
+      "title": "Gridded Bathymetry Data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-BATHYMETRY",
+        "D02-C-TERRAIN-INTERPRETATION",
+        "D02-C-GRID-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO provides global terrain-model products and source-type metadata; a global grid is not the same as a local survey or a certified chart.",
+        "hinglish": "GEBCO global terrain-model products aur source-type metadata deta hai; global grid local survey ya certified chart ke barabar nahi hota."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NCEI-TRACKLINE-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "Marine Trackline Geophysical Data",
+      "urlOrDoi": "https://www.ngdc.noaa.gov/mgg/gdas/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-GEOPHYSICAL-SURVEYS",
+        "D02-C-DATA-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The trackline archive includes bathymetry, magnetics, gravity and seismic reflection data with cruise metadata; archived tracklines are not a complete map of every seafloor feature.",
+        "hinglish": "Trackline archive bathymetry, magnetics, gravity aur seismic reflection data ko cruise metadata ke saath include karta hai; archived tracklines har seafloor feature ka complete map nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D02 authored batch: 3 bilingual explanatory sections, a marine-geology visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D02-L1-M02-C01-L01",
+    "D02-L3-M09-C01-L01"
+  ]
+}

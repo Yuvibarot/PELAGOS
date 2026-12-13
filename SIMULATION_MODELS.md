@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 05 model register; D01 ocean visuals and observed dataset surface plus D18 bounded electronics/control laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.8.0
+**Status:** Phase 05 model register; D01/D02 visual and dataset surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.9.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -89,4 +89,18 @@ These surfaces are implemented as bounded, local SVG or table visualizations. Th
 | `VIS-D01-M03-WAVE-TIDE` | Waves and tides | `c=λf` plus a separate harmonic tide-forcing illustration | m, s, Hz | Idealized curves; no coastal water-level, breaking-wave or tide prediction |
 | `VIS-D01-M08-CIRCULATION` | Circulation map | Coriolis/Ekman, gyre, upwelling/downwelling and overturning schematic | m/s, N/m² | Schematic mechanism map; not a nowcast, forecast or route-planning product |
 | `VIS-D01-M06-WOD-SAMPLE` | Observed WOD sample | Four local rows transcribed from the official `wodASC` sample output | m, °C | Small extract with provenance; not climatology, quality-control certification or representative basin average |
+
+## Phase 05 D02 marine-geology visual and dataset records
+
+These surfaces are bounded, local SVG or table visualizations. They are explanatory teaching aids, not certified bathymetry, geological maps, geohazard forecasts, resource estimates, survey specifications or emergency systems. The terrain dataset is synthetic and is explicitly not a GEBCO extract.
+
+| ID | Surface | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D02-M01-GEOLOGIC-CROSS-SECTION` | Geological cross-section | Crust, mantle, sediment and marine-margin relationship schematic | m, km, Ga/Ma | Simplified 2D slice; no complete Earth interior or local stratigraphic claim |
+| `VIS-D02-M02-SEDIMENT-DEPOSITION` | Sediment deposition | Source, downslope transport, graded deposition and fan schematic | m, kg/s | Idealized flow/deposit; not a turbidity-current forecast or measured core |
+| `VIS-D02-M03-TRENCH-FORMATION` | Trench formation | Convergence, subduction and trench morphology schematic | km, cm/year | Conceptual plate-boundary model; not a geohazard prediction |
+| `VIS-D02-M04-PLATE-TECTONICS` | Plate tectonics and seafloor spreading | Divergence, ridge growth and magnetic-polarity-band teaching model | cm/year, km, Ma | Relative-motion schematic; not a plate-motion solution or crustal-age grid |
+| `VIS-D02-M06-SEABED-TERRAIN` | Interactive synthetic seabed terrain | Perspective wireframe from a 3×3 synthetic x/y/relative-depth grid | m | No geographic coordinates, datum, survey lineage or GEBCO values; vertical perspective is illustrative |
+| `VIS-D02-M07-GEOPHYSICAL-SURVEY` | Geophysical survey | Trackline acquisition, processed signal, anomaly and joint interpretation | m, s, Hz, mGal-like relative values | Method schematic; anomaly causes remain non-unique |
+| `VIS-D02-M06-TERRAIN-DATASET` | Illustrative terrain grid | Local CSV with nine procedurally authored cells; GEBCO documentation used only for context | m | Synthetic teaching data, not observed bathymetry or a resource estimate |
 

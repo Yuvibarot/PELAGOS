@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.0 — Phase 05 D02 Marine Geology & Geophysics batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D02 lesson packages spanning Earth structure, geological time, plate tectonics, continental drift, seafloor spreading, oceanic crust, marine landforms, sediments, turbidity currents, seismic, gravity, magnetic and sub-bottom methods, geohazards, hydrothermal vents, deep-sea minerals and reproducible interpretation.
+- Added scientifically sourced case-study content for the Mariana Trench, Mid-Atlantic Ridge, Indian Ocean ridge/vent systems and hydrothermal vents, with explicit source and uncertainty boundaries.
+- Added six bounded local SVG visual types with accessible animation controls and static fallbacks: plate tectonics, trench formation, sediment deposition, geological cross-section, synthetic seabed terrain and geophysical survey.
+- Added an explicitly illustrative 3×3 seabed terrain CSV and dataset panel metadata; it is not presented as GEBCO data, certified bathymetry, a hazard forecast or a resource estimate.
+- Added D02 schema/type, registry, unit and Playwright coverage; all D02 packages remain `needs-verification` pending human scientific, bilingual and accessibility review.
+
 ## 0.8.0 — Phase 05 D01 Oceanography & Ocean Science batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D01 lesson packages spanning exploration history, ocean basins and depth zones, seawater properties, stratification, circulation, waves, tides, tsunamis, ocean chemistry, carbon, climate, polar and deep-sea environments, observations, models and reproducible analysis.

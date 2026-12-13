@@ -126,7 +126,7 @@
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string", "minLength": 1 },
-        "type": { "enum": ["pressure-column", "buoyancy-forces", "sonar-echo", "coordinate-grid", "navigation-fusion", "physics-process", "ocean-cross-section", "depth-profile", "wave-tide", "circulation-map", "ocean-process"] },
+        "type": { "enum": ["pressure-column", "buoyancy-forces", "sonar-echo", "coordinate-grid", "navigation-fusion", "physics-process", "ocean-cross-section", "depth-profile", "wave-tide", "circulation-map", "ocean-process", "plate-tectonics", "trench-formation", "sediment-deposition", "geologic-cross-section", "seabed-terrain", "geophysical-survey"] },
         "title": { "$ref": "#/$defs/localizedText" },
         "mechanism": { "$ref": "#/$defs/localizedText" },
         "controls": { "type": "array", "minItems": 3, "items": { "enum": ["play", "pause", "restart", "step-forward", "step-back", "speed"] } },

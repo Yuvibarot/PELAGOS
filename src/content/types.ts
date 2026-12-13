@@ -78,7 +78,7 @@ export interface AnimationFrame {
 
 export interface AnimationRecord {
   id: string;
-  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'physics-process' | 'ocean-cross-section' | 'depth-profile' | 'wave-tide' | 'circulation-map' | 'ocean-process';
+  type: 'pressure-column' | 'buoyancy-forces' | 'sonar-echo' | 'coordinate-grid' | 'navigation-fusion' | 'physics-process' | 'ocean-cross-section' | 'depth-profile' | 'wave-tide' | 'circulation-map' | 'ocean-process' | 'plate-tectonics' | 'trench-formation' | 'sediment-deposition' | 'geologic-cross-section' | 'seabed-terrain' | 'geophysical-survey';
   title: LocalizedText;
   mechanism: LocalizedText;
   controls: Array<'play' | 'pause' | 'restart' | 'step-forward' | 'step-back' | 'speed'>;

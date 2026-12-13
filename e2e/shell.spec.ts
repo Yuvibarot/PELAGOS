@@ -53,6 +53,25 @@ test('D01 ocean visuals expose cross-section, wave, profile and circulation surf
   }
 });
 
+test('D02 marine geology lessons expose geological visuals and terrain provenance', async ({ page }) => {
+  const routesAndHeadings = [
+    ['/lessons/D02-L1-M01-C01-L01', /Earth Structure and the Seafloor/i, '.geologic-cross-section-svg'],
+    ['/lessons/D02-L1-M02-C01-L01', /Rocks, Sediments and Marine Landforms/i, '.sediment-deposition-svg'],
+    ['/lessons/D02-L2-M04-C01-L01', /Plate Tectonics and Seafloor Spreading/i, '.plate-tectonics-svg'],
+    ['/lessons/D02-L2-M06-C01-L01', /Geophysical Observation Methods and Bathymetric Interpretation/i, '.seabed-terrain-svg'],
+    ['/lessons/D02-L3-M07-C01-L01', /Marine Seismic Methods and Sub-Bottom Profiling/i, '.geophysical-survey-svg'],
+    ['/lessons/D02-L4-M10-C01-L01', /Inverse Problems, Geohazards and Deep-Sea Minerals/i, '.geophysical-survey-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndHeadings) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D02-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

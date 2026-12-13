@@ -1,8 +1,8 @@
 # PELAGOS — Project Bible
 
-**Status:** Phase 04 local learning infrastructure implemented; academic authoring remains deliberately bounded
-**Version:** 0.4.0
-**Date:** 2026-12-12
+**Status:** Phase 05 D02 bounded academic authoring batch implemented; human scientific review remains required
+**Version:** 0.9.0
+**Date:** 2026-12-13
 **Tagline:** From the Abyss to the Cosmos.
 
 ## Mission
@@ -40,7 +40,7 @@ Levels:
 
 Cross-department prerequisites are represented as a directed graph. The graph must be checked for cycles and broken references during content validation.
 
-The complete machine-readable inventory is `curriculum/manifest.json`; most lesson records remain blueprint contracts. Five validated bilingual reference lessons are now learner-facing with `needs-verification` status. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
+The complete machine-readable inventory is `curriculum/manifest.json`; most lesson records remain blueprint contracts. Fifty-nine substantive bilingual lesson packages are now learner-facing with `needs-verification` status: five reference packages plus D01, D02, D16, D17 and D18 batches. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
 
 ## Scope and route inventory
 

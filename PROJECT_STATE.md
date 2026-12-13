@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-13
-**Phase:** Phase 05 — D01 Oceanography & Ocean Science authoring batch
-**Overall status:** `D01 bounded authoring batch, ocean visuals and sourced observation extracts implemented; scientific, bilingual and accessibility review remains queued`
+**Phase:** Phase 05 — D02 Marine Geology & Geophysics authoring batch
+**Overall status:** `D02 bounded authoring batch, geological visuals and illustrative terrain dataset implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -17,6 +17,7 @@
 - The D17 batch adds 11 structured bilingual lesson packages covering mechanics, fluid statics/dynamics, waves, thermal transport, optics, electricity, magnetism and physical-model validation, with seven local physics experiments.
 - The D18 batch adds 11 structured bilingual lesson packages covering circuits, components, embedded systems, interfaces, sampling, signal processing, feedback, state-space control, fault detection, marine reliability and research-prototyping boundaries, with five local electronics/control laboratories.
 - The D01 batch adds 11 structured bilingual lesson packages covering exploration history, ocean basins and depth zones, seawater properties, pressure, stratification, waves, tides, tsunamis, circulation, chemistry, carbon, climate, polar oceans, deep sea, observations, models and reproducible analysis. It adds ocean-specific SVG visuals and a provenance-labelled WOD observation extract.
+- The D02 batch adds 11 structured bilingual lesson packages covering Earth structure, geological time, plate tectonics, seafloor spreading, marine landforms, sediments, turbidity currents, seismic, gravity, magnetic and sub-bottom methods, geohazards, hydrothermal vents and deep-sea mineral-resource evidence. It adds content-driven geological SVG visuals and an explicitly illustrative terrain grid.
 
 ## Phase 01 and Phase 02 completed
 
@@ -40,17 +41,19 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 48 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 59 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Forty-eight lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 216 curriculum manifest records are still blueprints.
+- Fifty-nine lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 205 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
 - D01 lessons, ocean visuals and the WOD observation extract are `needs-verification`; source candidates and provenance are recorded, but no D01 claim is scientifically approved or published.
+- D02 lessons, geological visuals and the illustrative terrain grid are `needs-verification`; source candidates are recorded, but no D02 claim, terrain interpretation or mining-environment statement is scientifically approved or published.
 - D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - D17 experiments are bounded educational models with static SVG fallbacks; they are not vessel, aircraft, spacecraft, pressure-hull, propulsion or instrument-certification tools.
 - D18 laboratories are bounded educational models with static SVG fallbacks; they are not electrical design, marine connector qualification, pressure-system, propulsion, vehicle-tuning or instrument-certification tools.
 - D01 visuals are bounded educational SVG/state models; they are not forecasts, navigation displays, bathymetric products, emergency warning systems or instrument-calibration certificates. The bundled WOD extract is a four-row teaching subset, not a climatology.
+- D02 visuals are bounded educational SVG/state models; the seabed terrain is a synthetic perspective example, not a GEBCO extract, certified bathymetry, geohazard forecast or mineral-resource estimate.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -75,8 +78,9 @@
 | D-015 | D17 uses the same lesson-level laboratory contract for bounded physics experiments | Keeps interactive mechanics and fluid reasoning data-driven, accessible and visibly limited without introducing a heavy simulation dependency | Accepted |
 | D-016 | D18 uses five explicit lesson-level laboratory kinds for circuit, calibration, sampling, filtering and PID intuition | Covers the requested electronics/control mechanisms while keeping calculations inspectable, low-memory and clearly non-operational | Accepted |
 | D-017 | D01 uses ocean-specific animation types and an explicit dataset record with provenance, source URL, local asset path and limitations | Makes cross-sections, profiles, waves, circulation and real observation extracts visible without confusing an educational model with an operational product | Accepted |
+| D-018 | D02 uses six marine-geology visual types and an explicitly illustrative terrain-grid dataset | Makes plate motion, trench formation, sediment deposition, geological cross-sections, terrain interpretation and geophysical survey logic inspectable without introducing a heavy 3D dependency or fabricated measurements | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D01 packages, ocean-specific visuals and WOD observation extract together with the still-open D16, D17 and D18 gates: verify ocean equations, numerical answers, sample-data transcription, source passages, regional case studies, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin another department until these review gates are recorded.
+**Exact next action:** Human-review the 11 D02 packages, geological visuals and illustrative terrain dataset together with the still-open D01, D16, D17 and D18 gates: verify geology/geophysics equations, numerical answers, source passages, Mariana/Mid-Atlantic/Indian Ocean case studies, deep-sea-mining uncertainty wording, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin another department until these review gates are recorded.
 

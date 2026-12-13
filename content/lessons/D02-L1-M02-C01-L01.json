@@ -1,0 +1,636 @@
+{
+  "contentType": "lesson",
+  "id": "D02-L1-M02-C01-L01",
+  "title": {
+    "en": "Rocks, Sediments and Marine Landforms",
+    "hinglish": "Rocks, Sediments and Marine Landforms"
+  },
+  "departmentId": "D02",
+  "levelId": "D02-L1",
+  "moduleId": "D02-L1-M02",
+  "chapterId": "D02-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 44,
+  "prerequisites": [
+    {
+      "id": "D02-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Rocks, Sediments and Marine Landforms with a defined geological region, variable, scale and evidence boundary.",
+      "hinglish": "Rocks, Sediments and Marine Landforms ko defined geological region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Rocks, Sediments and Marine Landforms example and preserve units, assumptions and significant figures.",
+      "hinglish": "Rocks, Sediments and Marine Landforms ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Rocks, Sediments and Marine Landforms to bathymetry, marine geophysics, geological hazards or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Rocks, Sediments and Marine Landforms ko bathymetry, marine geophysics, geological hazards ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The seabed is built, modified and reworked by rock formation, weathering, transport, settling, burial, uplift and erosion. Reading a marine landform means linking shape to possible process while keeping alternative explanations open.",
+      "sections": [
+        {
+          "id": "rocks",
+          "heading": "Rock, mineral and sediment are different evidence",
+          "paragraphs": [
+            "A mineral is a naturally occurring solid with a characteristic composition and structure; a rock is an aggregate of minerals or mineraloid material; sediment is loose material that can be transported and deposited. Marine geology uses all three, but a grain, core layer or outcrop supports different claims.",
+            "Oceanic basalt can form from cooling magma at ridges or volcanoes. Sediment can come from continents, organisms, volcanic ash, chemical precipitation or reworking of older seabed. Composition, grain size, sorting and layering help narrow the possibilities but rarely identify a full history alone."
+          ],
+          "bullets": [
+            "Core vertical sample hota hai, automatically complete history nahi.",
+            "Grain size transport aur energy clues deta hai, single guaranteed source nahi."
+          ]
+        },
+        {
+          "id": "margins",
+          "heading": "Margins and deep-basin landforms",
+          "paragraphs": [
+            "The shelf, slope and rise form a transition from continent to deep basin. Submarine canyons can cut across the shelf and slope; sediment fans and abyssal plains can record repeated downslope transport. Seamounts, guyots, ridges and volcanic plateaus create relief that affects currents, habitats and acoustic mapping.",
+            "A landform map should show scale, vertical exaggeration, contour interval and the depth reference. The same feature may look gentle in a regional map and steep in a locally exaggerated perspective, so visual drama is not evidence by itself."
+          ],
+          "bullets": [
+            "Depth positive elevation hai ya datum se neeche negative value, yeh poochna zaroori hai.",
+            "Contour pattern data coverage aur interpolation se bhi shape ho sakta hai, sirf geology se nahi."
+          ]
+        },
+        {
+          "id": "transport",
+          "heading": "From source to deposit",
+          "paragraphs": [
+            "Sediment transport can occur as bed load, suspended load or dissolved/chemical transport, depending on grain size, density, flow and energy. A deposit may become coarser-to-finer upward or show multiple events, but the interpretation must state whether it is an observation, an experiment or a simplified teaching pattern.",
+            "A tiny flux example makes units concrete: if a 20 m² cross-section carries 0.5 kg/m³ of suspended sediment at 0.2 m/s, the simplified mass flux is 2 kg/s. Real flows vary in time and space and require measured concentration, velocity and geometry."
+          ],
+          "bullets": [
+            "Flux rate hota hai; deposit ka total mass nahi.",
+            "Transport, deposition aur later erosion final layer ko sab affect kar sakte hain."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Seabed rock formation, weathering, transport, settling, burial, uplift aur erosion se build, modify aur rework hota hai. Marine landform read karna shape ko possible process se link karna hai, alternatives open rakhte hue.",
+      "sections": [
+        {
+          "id": "rocks",
+          "heading": "Rock, mineral aur sediment alag evidence hain",
+          "paragraphs": [
+            "A core is a vertical sample, not automatically a complete history.",
+            "Grain size describes transport and energy clues, not a single guaranteed source."
+          ]
+        },
+        {
+          "id": "margins",
+          "heading": "Margins aur deep-basin landforms",
+          "paragraphs": [
+            "Always ask whether depth is positive elevation or negative below a datum.",
+            "A contour pattern can be shaped by data coverage and interpolation as well as geology."
+          ]
+        },
+        {
+          "id": "transport",
+          "heading": "Source se deposit tak",
+          "paragraphs": [
+            "Flux is a rate; it is not the total mass in a deposit.",
+            "Transport, deposition and later erosion can all affect the final layer."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Sediment",
+      "definition": {
+        "en": "Loose particles or precipitated material that can be transported and deposited.",
+        "hinglish": "Loose particles ya precipitated material jo transport aur deposit ho sakta hai."
+      }
+    },
+    {
+      "term": "Continental slope",
+      "definition": {
+        "en": "The relatively steep transition from the shelf toward the deep ocean basin.",
+        "hinglish": "Shelf se deep ocean basin ki taraf relatively steep transition."
+      }
+    },
+    {
+      "term": "Sediment fan",
+      "definition": {
+        "en": "A deposit that spreads where a sediment-laden flow loses energy at the base of a slope or canyon.",
+        "hinglish": "Slope ya canyon ke base par sediment-laden flow energy lose kare to spread hone wala deposit."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D02-M02-FLUX",
+      "latex": "Q_s = A C u",
+      "caption": {
+        "en": "A simplified suspended-sediment mass flux multiplies cross-sectional area, concentration and mean speed.",
+        "hinglish": "Simplified suspended-sediment mass flux cross-sectional area, concentration aur mean speed ko multiply karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "Q_s",
+          "name": {
+            "en": "sediment mass flux",
+            "hinglish": "sediment mass flux"
+          },
+          "unit": "kg/s",
+          "meaning": {
+            "en": "mass transported per unit time",
+            "hinglish": "unit time mein transported mass"
+          }
+        },
+        {
+          "symbol": "A",
+          "name": {
+            "en": "flow cross-sectional area",
+            "hinglish": "flow cross-sectional area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "idealized area carrying the flow",
+            "hinglish": "flow carry karne wali idealized area"
+          }
+        },
+        {
+          "symbol": "C",
+          "name": {
+            "en": "sediment concentration",
+            "hinglish": "sediment concentration"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "suspended sediment mass per water volume",
+            "hinglish": "water volume per suspended sediment mass"
+          }
+        },
+        {
+          "symbol": "u",
+          "name": {
+            "en": "mean speed",
+            "hinglish": "mean speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "representative along-flow speed",
+            "hinglish": "representative along-flow speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D02-M02-FLUX",
+      "title": {
+        "en": "Compute a simplified sediment flux",
+        "hinglish": "Simplified sediment flux compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "A = 20 m²",
+          "hinglish": "A = 20 m²"
+        },
+        {
+          "en": "C = 0.5 kg/m³; u = 0.2 m/s",
+          "hinglish": "C = 0.5 kg/m³; u = 0.2 m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Substitute: Qs = 20 × 0.5 × 0.2.",
+          "hinglish": "Substitute karo: Qs = 20 × 0.5 × 0.2."
+        },
+        {
+          "en": "Qs = 2 kg/s after multiplying the units.",
+          "hinglish": "Units multiply karne ke baad Qs = 2 kg/s."
+        },
+        {
+          "en": "Label it as a representative flux for the chosen cross-section and time, not a whole canyon total.",
+          "hinglish": "Ise chosen cross-section aur time ka representative flux label karo, whole canyon total nahi."
+        }
+      ],
+      "result": {
+        "en": "The simplified mass flux is 2 kg/s.",
+        "hinglish": "Simplified mass flux 2 kg/s hai."
+      },
+      "interpretation": {
+        "en": "Changing concentration or speed changes the flux linearly in this model.",
+        "hinglish": "Is model mein concentration ya speed change hone par flux linearly change hota hai."
+      },
+      "significantFigures": {
+        "en": "Two significant figures match the inputs.",
+        "hinglish": "Do significant figures inputs se match karte hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D02-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected marine-geology mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected marine-geology mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Rocks, Sediments and Marine Landforms: original marine-geology visual",
+        "hinglish": "Rocks, Sediments and Marine Landforms: original marine-geology visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Rocks, Sediments and Marine Landforms with labelled geological variables and evidence stages.",
+        "hinglish": "Rocks, Sediments and Marine Landforms ke liye labelled geological variables aur evidence stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; geological context sources are listed below.",
+      "animationId": "D02-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D02-L1-M02-AN01",
+      "type": "sediment-deposition",
+      "title": {
+        "en": "Rocks, Sediments and Marine Landforms visual model",
+        "hinglish": "Rocks, Sediments and Marine Landforms visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one marine-geology mechanism so the learner can step through observations, scale and interpretation boundaries.",
+        "hinglish": "Yeh original procedural visual ek marine-geology mechanism isolate karta hai taaki learner observations, scale aur interpretation boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Source",
+            "hinglish": "Source"
+          },
+          "detail": {
+            "en": "Sediment enters from a margin, river, volcano, organism or older deposit.",
+            "hinglish": "Sediment margin, river, volcano, organism ya older deposit se enter hota hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Transport",
+            "hinglish": "Transport"
+          },
+          "detail": {
+            "en": "Flow speed, density contrast and slope move grains as bed load or suspended load.",
+            "hinglish": "Flow speed, density contrast aur slope grains ko bed load ya suspended load ki tarah move karte hain."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Deposition",
+            "hinglish": "Deposition"
+          },
+          "detail": {
+            "en": "Energy falls and the coarser fraction settles before finer material.",
+            "hinglish": "Energy fall hone par coarse fraction fine material se pehle settle hota hai."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Record",
+            "hinglish": "Record"
+          },
+          "detail": {
+            "en": "The layer is evidence of a process, not a complete movie of the current.",
+            "hinglish": "Layer process ka evidence hai, current ki complete movie nahi."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available without animation.",
+        "hinglish": "Labelled SVG, frame text, numerical example aur source boundary animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is a bounded teaching model, not a geological map, hazard forecast, survey product, mineral-resource estimate or emergency system.",
+          "hinglish": "Yeh bounded teaching model hai, geological map, hazard forecast, survey product, mineral-resource estimate ya emergency system nahi."
+        },
+        {
+          "en": "Vertical exaggeration, simplified geometry, missing data and non-unique causes are not resolved by the animation.",
+          "hinglish": "Vertical exaggeration, simplified geometry, missing data aur non-unique causes animation se resolve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Sedimentologists use cores, grain-size data and sub-bottom profiles to reconstruct depositional environments.",
+      "hinglish": "Sedimentologists cores, grain-size data aur sub-bottom profiles se depositional environments reconstruct karte hain."
+    },
+    {
+      "en": "Marine geophysics supports cable-route, habitat, slope and resource studies by revealing where sediment is soft, layered or unstable.",
+      "hinglish": "Marine geophysics cable-route, habitat, slope aur resource studies ko support karta hai by showing sediment soft, layered ya unstable kahan hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Multicorer, gravity corer, box corer, sediment trap, grab sampler and optical backscatter sensor.",
+      "hinglish": "Multicorer, gravity corer, box corer, sediment trap, grab sampler aur optical backscatter sensor."
+    },
+    {
+      "en": "Sub-bottom profiler and remotely operated vehicle camera for context.",
+      "hinglish": "Context ke liye sub-bottom profiler aur remotely operated vehicle camera."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A striking bathymetric shape proves its geological origin.",
+        "hinglish": "Striking bathymetric shape apni geological origin prove karti hai."
+      },
+      "correction": {
+        "en": "Morphology is evidence for a hypothesis; independent data and scale are needed to test the cause.",
+        "hinglish": "Morphology hypothesis ke liye evidence hai; cause test karne ke liye independent data aur scale chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A geophysical anomaly is a direct picture of one material.",
+        "hinglish": "Geophysical anomaly ek material ki direct picture hoti hai."
+      },
+      "correction": {
+        "en": "Anomalies are responses to physical contrasts and can be non-unique.",
+        "hinglish": "Anomalies physical contrasts ka response hain aur non-unique ho sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A teaching model can be used as an operational survey or hazard decision.",
+        "hinglish": "Teaching model ko operational survey ya hazard decision mein use kar sakte hain."
+      },
+      "correction": {
+        "en": "Use it for concepts and evidence literacy; certified work requires project-specific data, standards and qualified review.",
+        "hinglish": "Ise concepts aur evidence literacy ke liye use karo; certified work ko project-specific data, standards aur qualified review chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses simplified, two-dimensional or low-resolution representations unless a dataset is explicitly labelled otherwise.",
+      "hinglish": "Lesson simplified, two-dimensional ya low-resolution representations use karta hai jab tak dataset explicitly otherwise labelled na ho."
+    },
+    {
+      "en": "Coordinates, depth references, units, scale and data provenance must be stated before a geological interpretation is trusted.",
+      "hinglish": "Geological interpretation trust karne se pehle coordinates, depth reference, units, scale aur data provenance state karna zaroori hai."
+    },
+    {
+      "en": "A geological feature can have several plausible causes; interpretation is evidence-weighted, not a single picture read as certainty.",
+      "hinglish": "Geological feature ke kai plausible causes ho sakte hain; interpretation evidence-weighted hoti hai, ek picture ko certainty nahi maana jata."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "These visuals do not predict earthquakes, eruptions, landslides, tsunamis or mining impacts.",
+      "hinglish": "Yeh visuals earthquakes, eruptions, landslides, tsunamis ya mining impacts predict nahi karte."
+    },
+    {
+      "en": "A teaching cross-section or terrain grid is not a certified chart, survey product, resource estimate or engineering decision.",
+      "hinglish": "Teaching cross-section ya terrain grid certified chart, survey product, resource estimate ya engineering decision nahi hai."
+    },
+    {
+      "en": "Small examples omit instrument response, datum transformations, processing choices, spatial aliasing and unresolved geology.",
+      "hinglish": "Small examples instrument response, datum transformations, processing choices, spatial aliasing aur unresolved geology omit karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Geophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets geological structure from multiple geophysical observations and uncertainty.",
+        "hinglish": "Multiple geophysical observations aur uncertainty se geological structure interpret karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects seafloor processes, samples, maps and hypotheses into testable questions.",
+        "hinglish": "Seafloor processes, samples, maps aur hypotheses ko testable questions se connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds reproducible grids, anomaly products, provenance records and uncertainty summaries.",
+        "hinglish": "Reproducible grids, anomaly products, provenance records aur uncertainty summaries banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses geological context to interpret bathymetry while preserving charting and survey boundaries.",
+        "hinglish": "Geological context se bathymetry interpret karta hai aur charting/survey boundaries preserve karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D02-L1-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Rocks, Sediments and Marine Landforms relationship to compute the requested quantity.",
+        "hinglish": "Worked Rocks, Sediments and Marine Landforms relationship use karke requested quantity compute karo."
+      },
+      "answer": 2,
+      "unit": "kg/s",
+      "tolerance": 0.02,
+      "explanation": {
+        "en": "The worked example gives 2 kg/s; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 2 kg/s deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    },
+    {
+      "id": "D02-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Rocks, Sediments and Marine Landforms in a real marine-geology survey or expedition?",
+        "hinglish": "Real marine-geology survey ya expedition mein Rocks, Sediments and Marine Landforms use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, reference, platform, units, quality state, uncertainty, independent check and what the model does not claim.",
+        "hinglish": "Region, reference, platform, units, quality state, uncertainty, independent check aur model kya claim nahi karta name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Rocks, Sediments and Marine Landforms is a scoped marine-geology model, not the whole Earth system.",
+      "Source type, scale, datum, units, uncertainty and interpretation status travel with every number or map.",
+      "Use visuals to reason, then check independent evidence and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Rocks, Sediments and Marine Landforms scoped marine-geology model hai, poora Earth system nahi.",
+      "Har number ya map ke saath source type, scale, datum, units, uncertainty aur interpretation status rakho.",
+      "Visual se reasoning karo, phir field claim se pehle independent evidence aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D02-L1-M02-F01",
+      "front": {
+        "en": "What boundary must be stated for Rocks, Sediments and Marine Landforms?",
+        "hinglish": "Rocks, Sediments and Marine Landforms ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, scale, datum, observation type and what the model does not claim.",
+        "hinglish": "Region, scale, datum, observation type aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L1-M02-F02",
+      "front": {
+        "en": "Why do geophysical interpretations need independent evidence?",
+        "hinglish": "Geophysical interpretations ko independent evidence kyun chahiye?"
+      },
+      "back": {
+        "en": "Different geological structures can create similar signals; independent observations reduce but do not erase non-uniqueness.",
+        "hinglish": "Different geological structures similar signals create kar sakte hain; independent observations non-uniqueness reduce karte hain, erase nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L1-M02-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into operational survey, hazard, resource or emergency guidance.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational survey, hazard, resource ya emergency guidance mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-TURBIDITY-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is a turbidity current?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/turbidity.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-TURBIDITY",
+        "D02-C-CANYONS",
+        "D02-C-SEDIMENT-FANS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains density-driven sediment-laden flows, erosion, canyon cutting and graded deposition; flow behaviour depends on local sediment, slope and trigger conditions.",
+        "hinglish": "NOAA sediment-laden density-driven flows, erosion, canyon cutting aur graded deposition explain karta hai; flow behaviour local sediment, slope aur trigger par depend karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USGS-TURBIDITY-2009",
+      "authority": "U.S. Geological Survey",
+      "title": "Processes that initiate turbidity currents and their influence on turbidites",
+      "urlOrDoi": "https://doi.org/10.2110/jsr.2009.046",
+      "sourceType": "peer-reviewed",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-TURBIDITY",
+        "D02-C-INVERSE-INTERPRETATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The paper emphasizes multiple initiation mechanisms and warns against overly simple interpretations of turbidite deposits; it is a literature source, not a real-time hazard forecast.",
+        "hinglish": "Paper multiple initiation mechanisms aur turbidite deposits ki overly simple interpretation ke against caution deta hai; yeh literature source hai, real-time hazard forecast nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-GRID-2026",
+      "authority": "GEBCO",
+      "title": "Gridded Bathymetry Data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-BATHYMETRY",
+        "D02-C-TERRAIN-INTERPRETATION",
+        "D02-C-GRID-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO provides global terrain-model products and source-type metadata; a global grid is not the same as a local survey or a certified chart.",
+        "hinglish": "GEBCO global terrain-model products aur source-type metadata deta hai; global grid local survey ya certified chart ke barabar nahi hota."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NCEI-TRACKLINE-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "Marine Trackline Geophysical Data",
+      "urlOrDoi": "https://www.ngdc.noaa.gov/mgg/gdas/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-GEOPHYSICAL-SURVEYS",
+        "D02-C-DATA-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The trackline archive includes bathymetry, magnetics, gravity and seismic reflection data with cruise metadata; archived tracklines are not a complete map of every seafloor feature.",
+        "hinglish": "Trackline archive bathymetry, magnetics, gravity aur seismic reflection data ko cruise metadata ke saath include karta hai; archived tracklines har seafloor feature ka complete map nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D02 authored batch: 3 bilingual explanatory sections, a marine-geology visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D02-L1-M03-C01-L01",
+    "D02-L2-M05-C01-L01"
+  ]
+}

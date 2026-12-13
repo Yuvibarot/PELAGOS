@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 05 verification framework active; 48 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.8.0
+**Status:** Phase 05 verification framework active; 59 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.9.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -158,6 +158,32 @@ These sources were opened and checked on **2026-12-13** while authoring Oceanogr
 | `REF-NOAA-HYDROGRAPHY-2026` | NOAA National Ocean Service | [Hydrography and nautical charts tutorial](https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts07_hydrography.html) | Hydrographic surveys, tides, currents and navigation context | Checked; human review queued |
 
 The D01 records use these source IDs with scope-and-limitations text. Human review must verify ocean equations, numerical answers, exact source passages, regional case-study wording, WOD sample transcription, source status, Hinglish parity, static visual alternatives and dataset accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 05 D02 checked source records
+
+These sources were opened and checked on **2026-12-13** while authoring Marine Geology & Geophysics. They support bounded teaching claims and source-family selection; they do not approve the lesson packages, translations, terrain interpretation, hazard statements or deep-sea-mining environmental conclusions.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-USGS-DYNAMIC-EARTH-2026` | U.S. Geological Survey | [This Dynamic Earth: Developing the theory of plate tectonics](https://pubs.usgs.gov/gip/dynamic/developing.html) | Continental drift evidence, magnetic striping, seafloor spreading and plate-boundary context | Checked; human review queued |
+| `REF-USGS-PLATE-SPEED-2026` | U.S. Geological Survey | [How fast do tectonic plates move?](https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move) | Plate-rate scale and geological-time conversion | Checked; human review queued |
+| `REF-GEBCO-GRID-2026` | GEBCO | [Gridded Bathymetry Data](https://www.gebco.net/data-products/gridded-bathymetry-data) | Global terrain grids, source-type awareness and bathymetric interpretation boundaries | Checked; human review queued |
+| `REF-NOAA-MARIANA-MAPPING-2026` | NOAA Ocean Exploration | [Seafloor Mapping](https://oceanexplorer.noaa.gov/explainers/mapping/) | Mariana Trench, Challenger Deep and direct versus satellite-derived mapping context | Checked; human review queued |
+| `REF-NOAA-MID-ATLANTIC-RIDGE-2026` | NOAA Ocean Exploration | [NOAA Explorers Dive Into the Mysteries of the Mid-Atlantic Ridge](https://oceanexplorer.noaa.gov/news/noaa-dives-mid-atlantic-ridge/) | Mid-Atlantic Ridge divergence, volcanism, earthquakes and vent exploration | Checked; human review queued |
+| `REF-NOAA-TURBIDITY-2026` | NOAA Ocean Service | [What is a turbidity current?](https://oceanservice.noaa.gov/facts/turbidity.html) | Density-driven sediment flows, submarine canyons and graded deposits | Checked; human review queued |
+| `REF-NCEI-MARINE-GEOPHYSICS-2026` | NOAA NCEI | [Marine Geophysics](https://www.ncei.noaa.gov/products/marine-geology-geophysics/geophysics) | Gravity, magnetic and marine seismic reflection data families | Checked; human review queued |
+| `REF-NCEI-TRACKLINE-2026` | NOAA NCEI | [Marine Trackline Geophysical Data](https://www.ngdc.noaa.gov/mgg/gdas/) | Bathymetry, magnetics, gravity, seismic and cruise metadata provenance | Checked; human review queued |
+| `REF-NOAA-SUBBOTTOM-2026` | NOAA Ocean Exploration | [Sub-Bottom Profiler](https://oceanexplorer.noaa.gov/technology/sub-bottom-profiler/) | Shallow stratigraphy and complementary geological observations | Checked; human review queued |
+| `REF-NOAA-SOMP-GEOPHYSICS-2026` | NOAA Integrated Ocean and Coastal Mapping | [Standard Ocean Mapping Protocol](https://iocm.noaa.gov/standards/standard-ocean-mapping-protocol.html) | Sub-bottom profiling and magnetometry method boundaries | Checked; human review queued |
+| `REF-NOAA-VENTS-2026` | NOAA Ocean Exploration | [Hydrothermal Vents Fact Sheet](https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf) | Vent formation near spreading systems and Indian Ocean ridge context | Checked; human review queued |
+| `REF-WHOI-VENTS-2026` | Woods Hole Oceanographic Institution | [Hydrothermal vents](https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/seafloor-below/hydrothermal-vents/) | Magma-heated fluids, pressure, mineral precipitation and vent ecosystems | Checked; human review queued |
+| `REF-WHOI-INDIAN-VENTS-2017` | Woods Hole Oceanographic Institution / IIOE2 | [Hydrothermal activity is widespread in the Indian Ocean](https://web.whoi.edu/iioe2/wp-content/uploads/sites/90/2017/09/Humphris_Indian_Ocean_talk.pdf) | Indian Ocean vent-system case-study lead | Checked; human review queued |
+| `REF-USGS-TURBIDITY-2009` | U.S. Geological Survey | [Processes that initiate turbidity currents and their influence on turbidites](https://doi.org/10.2110/jsr.2009.046) | Multiple turbidity-current initiation mechanisms and inverse interpretation | Checked; human review queued |
+| `REF-BOEM-MAGNETIC-2014` | Bureau of Ocean Energy Management | [What is a marine magnetic survey?](https://www.boem.gov/sites/default/files/about-boem/BOEM-Regions/Atlantic-Region/Outreach-Meetings/Non-Acoustic-Sources-Handout.pdf) | Magnetic-field variation and non-unique subsurface interpretation | Checked; human review queued |
+| `REF-ISA-FAQ-2026` | International Seabed Authority | [Q&A on the ISA](https://isa.org.jm/faq-for-media/) | Mineral categories, exploration-contract status and regulatory context | Checked; human review queued |
+| `REF-ISA-ENV-THRESHOLDS-2026` | International Seabed Authority | [Environment Thresholds](https://isa.org.jm/protection-of-the-marine-environment/environment-thresholds/) | Environmental indicators, monitoring, uncertainty and precaution | Checked; human review queued |
+
+The D02 records use these source IDs with scope-and-limitations text. Human review must verify geological equations, numerical examples, source passages, Mariana/Mid-Atlantic/Indian Ocean case-study wording, terrain-grid labelling, sub-bottom and geophysical-method boundaries, deep-sea-mining status/uncertainty language, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

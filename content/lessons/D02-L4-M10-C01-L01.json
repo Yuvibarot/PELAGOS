@@ -1,0 +1,693 @@
+{
+  "contentType": "lesson",
+  "id": "D02-L4-M10-C01-L01",
+  "title": {
+    "en": "Inverse Problems, Geohazards and Deep-Sea Minerals",
+    "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals"
+  },
+  "departmentId": "D02",
+  "levelId": "D02-L4",
+  "moduleId": "D02-L4-M10",
+  "chapterId": "D02-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 72,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D02-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Inverse Problems, Geohazards and Deep-Sea Minerals with a defined geological region, variable, scale and evidence boundary.",
+      "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals ko defined geological region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Inverse Problems, Geohazards and Deep-Sea Minerals example and preserve units, assumptions and significant figures.",
+      "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Inverse Problems, Geohazards and Deep-Sea Minerals to bathymetry, marine geophysics, geological hazards or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals ko bathymetry, marine geophysics, geological hazards ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "An inverse problem starts with observations and asks which hidden structure or process could have produced them. Marine geophysics is full of inverse problems: turning gravity, magnetics, seismic arrivals, bathymetry or samples into a geological model while acknowledging non-uniqueness.",
+      "sections": [
+        {
+          "id": "inverse",
+          "heading": "Forward and inverse thinking",
+          "paragraphs": [
+            "A forward model starts with a proposed structure and predicts an observation. An inverse method starts with observations and searches for models that fit them. Different density arrangements can produce similar gravity anomalies; different layer sequences can resemble one seismic profile. Additional data and physically defensible priors reduce, but do not magically erase, ambiguity.",
+            "A weighted residual objective makes the logic explicit: compare observation and model, scale by uncertainty, then inspect what the fit leaves unexplained. A low numerical misfit is not proof that the geology is correct."
+          ],
+          "bullets": [
+            "Non-uniqueness scientific result hai, software failure nahi.",
+            "Model complexity ko evidence aur purpose justify karna chahiye."
+          ]
+        },
+        {
+          "id": "hazards",
+          "heading": "Geohazard inference and communication",
+          "paragraphs": [
+            "A geohazard workflow can combine terrain, sediments, seismicity, slope, volcanic setting and historical evidence. The output should state the scenario, evidence, uncertainty, time window and what it cannot predict. A research interpretation is not an emergency warning or a design certificate.",
+            "For an expedition, the safer educational question is: what observations would reduce uncertainty? That may include repeat bathymetry, cores, pore-water chemistry, seismometers, hydrophones or higher-resolution profiles, subject to trained teams and approved procedures."
+          ],
+          "bullets": [
+            "Scenario forecast nahi hota.",
+            "More data model ko change bhi kar sakta hai, sirf more certain nahi banata."
+          ]
+        },
+        {
+          "id": "minerals",
+          "heading": "Deep-sea minerals: evidence, value and environmental uncertainty",
+          "paragraphs": [
+            "Polymetallic nodules, polymetallic sulphides and cobalt-rich ferromanganese crusts are categories discussed in international seabed-resource work. The existence of a mineral category does not establish economic viability, ecological acceptability or permission to exploit it.",
+            "The International Seabed Authority describes exploration contracts, environmental impact statements, monitoring, precaution and protected reference areas in its current materials. Environmental implications include physical disturbance, sediment plumes, habitat loss or alteration, noise and incomplete knowledge of recovery; the magnitude, duration and ecosystem consequences are research questions that must not be presented as settled facts."
+          ],
+          "bullets": [
+            "“Resource occurrence”, “exploration”, “exploitation”, “impact” aur “regulation” ko separate rakho.",
+            "Status ke liye current legal sources use karo; diagram ya headline se policy infer mat karo."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Inverse problem observations se start hoti hai aur poochti hai kaunsa hidden structure ya process unhe produce kar sakta hai. Marine geophysics inverse problems se bhari hai: gravity, magnetics, seismic arrivals, bathymetry ya samples ko geological model mein turn karna, non-uniqueness acknowledge karte hue.",
+      "sections": [
+        {
+          "id": "inverse",
+          "heading": "Forward aur inverse thinking",
+          "paragraphs": [
+            "Non-uniqueness is a scientific result, not a software failure.",
+            "Model complexity should be justified by evidence and purpose."
+          ]
+        },
+        {
+          "id": "hazards",
+          "heading": "Geohazard inference aur communication",
+          "paragraphs": [
+            "A scenario is not a forecast.",
+            "More data can change a model rather than merely make it more certain."
+          ]
+        },
+        {
+          "id": "minerals",
+          "heading": "Deep-sea minerals: evidence, value aur environmental uncertainty",
+          "paragraphs": [
+            "Separate “resource occurrence,” “exploration,” “exploitation,” “impact” and “regulation.”",
+            "Use current legal sources for status; do not infer policy from a diagram or headline."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Inverse problem",
+      "definition": {
+        "en": "Inferring hidden causes or structure from measured effects or observations.",
+        "hinglish": "Measured effects ya observations se hidden causes ya structure infer karna."
+      }
+    },
+    {
+      "term": "Non-uniqueness",
+      "definition": {
+        "en": "The condition in which more than one model can explain the available observations.",
+        "hinglish": "Jab available observations ko ek se zyada models explain kar sakte hain."
+      }
+    },
+    {
+      "term": "Precautionary approach",
+      "definition": {
+        "en": "A decision principle that treats uncertainty and potential serious harm as reasons for careful evidence, monitoring and controls.",
+        "hinglish": "Uncertainty aur potential serious harm ko careful evidence, monitoring aur controls ka reason maanne wala decision principle."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D02-M10-MISFIT",
+      "latex": "J = \\sum_i \\frac{(d_i-m_i)^2}{\\sigma_i^2}",
+      "caption": {
+        "en": "A weighted least-squares objective compares observations d with model values m using stated uncertainties σ.",
+        "hinglish": "Weighted least-squares objective observations d aur model values m ko stated uncertainties σ ke saath compare karta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "J",
+          "name": {
+            "en": "weighted misfit",
+            "hinglish": "weighted misfit"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "sum of normalized squared residuals",
+            "hinglish": "normalized squared residuals ka sum"
+          }
+        },
+        {
+          "symbol": "d_i",
+          "name": {
+            "en": "observation",
+            "hinglish": "observation"
+          },
+          "unit": "data-specific",
+          "meaning": {
+            "en": "measured value i",
+            "hinglish": "measured value i"
+          }
+        },
+        {
+          "symbol": "m_i",
+          "name": {
+            "en": "model value",
+            "hinglish": "model value"
+          },
+          "unit": "data-specific",
+          "meaning": {
+            "en": "predicted value i from the model",
+            "hinglish": "model ka predicted value i"
+          }
+        },
+        {
+          "symbol": "σ_i",
+          "name": {
+            "en": "standard uncertainty",
+            "hinglish": "standard uncertainty"
+          },
+          "unit": "data-specific",
+          "meaning": {
+            "en": "uncertainty assigned to observation i",
+            "hinglish": "observation i ko assigned uncertainty"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D02-M10-MISFIT",
+      "title": {
+        "en": "Calculate a small weighted misfit",
+        "hinglish": "Small weighted misfit calculate karo"
+      },
+      "knownValues": [
+        {
+          "en": "Residuals dᵢ − mᵢ = 2, 1 and 1 units",
+          "hinglish": "Residuals dᵢ − mᵢ = 2, 1 aur 1 units"
+        },
+        {
+          "en": "σᵢ = 1 unit for all three observations",
+          "hinglish": "Teenon observations ke liye σᵢ = 1 unit"
+        }
+      ],
+      "steps": [
+        {
+          "en": "J = (2²/1²) + (1²/1²) + (1²/1²).",
+          "hinglish": "J = (2²/1²) + (1²/1²) + (1²/1²)."
+        },
+        {
+          "en": "J = 4 + 1 + 1 = 6.",
+          "hinglish": "J = 4 + 1 + 1 = 6."
+        },
+        {
+          "en": "State that model comparison also needs data quality, complexity, prior assumptions and geological plausibility.",
+          "hinglish": "State karo ki model comparison ko data quality, complexity, prior assumptions aur geological plausibility bhi chahiye."
+        }
+      ],
+      "result": {
+        "en": "The weighted misfit is 6.",
+        "hinglish": "Weighted misfit 6 hai."
+      },
+      "interpretation": {
+        "en": "A smaller objective can be useful, but it is not a certificate that one geological model is true.",
+        "hinglish": "Smaller objective useful ho sakta hai, lekin yeh geological model ke true hone ka certificate nahi."
+      },
+      "significantFigures": {
+        "en": "The residuals and uncertainties are given to one significant digit.",
+        "hinglish": "Residuals aur uncertainties one significant digit par diye gaye hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D02-L4-M10-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected marine-geology mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected marine-geology mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Inverse Problems, Geohazards and Deep-Sea Minerals: original marine-geology visual",
+        "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals: original marine-geology visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Inverse Problems, Geohazards and Deep-Sea Minerals with labelled geological variables and evidence stages.",
+        "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals ke liye labelled geological variables aur evidence stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; geological context sources are listed below.",
+      "animationId": "D02-L4-M10-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D02-L4-M10-AN01",
+      "type": "geophysical-survey",
+      "title": {
+        "en": "Inverse Problems, Geohazards and Deep-Sea Minerals visual model",
+        "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one marine-geology mechanism so the learner can step through observations, scale and interpretation boundaries.",
+        "hinglish": "Yeh original procedural visual ek marine-geology mechanism isolate karta hai taaki learner observations, scale aur interpretation boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Acquire",
+            "hinglish": "Acquire"
+          },
+          "detail": {
+            "en": "A vessel or vehicle records bathymetry, seismic, gravity, magnetic or thermal observations along a track.",
+            "hinglish": "Vessel ya vehicle track ke along bathymetry, seismic, gravity, magnetic ya thermal observations record karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Process",
+            "hinglish": "Process"
+          },
+          "detail": {
+            "en": "Position, motion, reference, filtering and calibration turn raw signals into comparable measurements.",
+            "hinglish": "Position, motion, reference, filtering aur calibration raw signals ko comparable measurements mein turn karte hain."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Anomaly",
+            "hinglish": "Anomaly"
+          },
+          "detail": {
+            "en": "A difference from a reference highlights a candidate structure or boundary.",
+            "hinglish": "Reference se difference candidate structure ya boundary highlight karta hai."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Interpret",
+            "hinglish": "Interpret"
+          },
+          "detail": {
+            "en": "Combine independent evidence and state what remains non-unique or unresolved.",
+            "hinglish": "Independent evidence combine karo aur jo non-unique ya unresolved hai use state karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available without animation.",
+        "hinglish": "Labelled SVG, frame text, numerical example aur source boundary animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is a bounded teaching model, not a geological map, hazard forecast, survey product, mineral-resource estimate or emergency system.",
+          "hinglish": "Yeh bounded teaching model hai, geological map, hazard forecast, survey product, mineral-resource estimate ya emergency system nahi."
+        },
+        {
+          "en": "Vertical exaggeration, simplified geometry, missing data and non-unique causes are not resolved by the animation.",
+          "hinglish": "Vertical exaggeration, simplified geometry, missing data aur non-unique causes animation se resolve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Researchers use inverse methods to compare crustal structure, sediment thickness, hazard scenarios and resource hypotheses.",
+      "hinglish": "Researchers inverse methods se crustal structure, sediment thickness, hazard scenarios aur resource hypotheses compare karte hain."
+    },
+    {
+      "en": "Environmental review for seabed minerals requires baseline observations, monitoring design and explicit uncertainty rather than a single speculative impact number.",
+      "hinglish": "Seabed minerals ke environmental review ko baseline observations, monitoring design aur explicit uncertainty chahiye, single speculative impact number nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Marine geophysical survey suite, sediment and water-column sampling, seismometers, hydrophones and environmental baseline instruments.",
+      "hinglish": "Marine geophysical survey suite, sediment aur water-column sampling, seismometers, hydrophones aur environmental baseline instruments."
+    },
+    {
+      "en": "Reproducible inversion notebook with model, residual, uncertainty and provenance records.",
+      "hinglish": "Model, residual, uncertainty aur provenance records wala reproducible inversion notebook."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A striking bathymetric shape proves its geological origin.",
+        "hinglish": "Striking bathymetric shape apni geological origin prove karti hai."
+      },
+      "correction": {
+        "en": "Morphology is evidence for a hypothesis; independent data and scale are needed to test the cause.",
+        "hinglish": "Morphology hypothesis ke liye evidence hai; cause test karne ke liye independent data aur scale chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A geophysical anomaly is a direct picture of one material.",
+        "hinglish": "Geophysical anomaly ek material ki direct picture hoti hai."
+      },
+      "correction": {
+        "en": "Anomalies are responses to physical contrasts and can be non-unique.",
+        "hinglish": "Anomalies physical contrasts ka response hain aur non-unique ho sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A teaching model can be used as an operational survey or hazard decision.",
+        "hinglish": "Teaching model ko operational survey ya hazard decision mein use kar sakte hain."
+      },
+      "correction": {
+        "en": "Use it for concepts and evidence literacy; certified work requires project-specific data, standards and qualified review.",
+        "hinglish": "Ise concepts aur evidence literacy ke liye use karo; certified work ko project-specific data, standards aur qualified review chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses simplified, two-dimensional or low-resolution representations unless a dataset is explicitly labelled otherwise.",
+      "hinglish": "Lesson simplified, two-dimensional ya low-resolution representations use karta hai jab tak dataset explicitly otherwise labelled na ho."
+    },
+    {
+      "en": "Coordinates, depth references, units, scale and data provenance must be stated before a geological interpretation is trusted.",
+      "hinglish": "Geological interpretation trust karne se pehle coordinates, depth reference, units, scale aur data provenance state karna zaroori hai."
+    },
+    {
+      "en": "A geological feature can have several plausible causes; interpretation is evidence-weighted, not a single picture read as certainty.",
+      "hinglish": "Geological feature ke kai plausible causes ho sakte hain; interpretation evidence-weighted hoti hai, ek picture ko certainty nahi maana jata."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "These visuals do not predict earthquakes, eruptions, landslides, tsunamis or mining impacts.",
+      "hinglish": "Yeh visuals earthquakes, eruptions, landslides, tsunamis ya mining impacts predict nahi karte."
+    },
+    {
+      "en": "A teaching cross-section or terrain grid is not a certified chart, survey product, resource estimate or engineering decision.",
+      "hinglish": "Teaching cross-section ya terrain grid certified chart, survey product, resource estimate ya engineering decision nahi hai."
+    },
+    {
+      "en": "Small examples omit instrument response, datum transformations, processing choices, spatial aliasing and unresolved geology.",
+      "hinglish": "Small examples instrument response, datum transformations, processing choices, spatial aliasing aur unresolved geology omit karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Geophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets geological structure from multiple geophysical observations and uncertainty.",
+        "hinglish": "Multiple geophysical observations aur uncertainty se geological structure interpret karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects seafloor processes, samples, maps and hypotheses into testable questions.",
+        "hinglish": "Seafloor processes, samples, maps aur hypotheses ko testable questions se connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds reproducible grids, anomaly products, provenance records and uncertainty summaries.",
+        "hinglish": "Reproducible grids, anomaly products, provenance records aur uncertainty summaries banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses geological context to interpret bathymetry while preserving charting and survey boundaries.",
+        "hinglish": "Geological context se bathymetry interpret karta hai aur charting/survey boundaries preserve karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D02-L4-M10-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Inverse Problems, Geohazards and Deep-Sea Minerals relationship to compute the requested quantity.",
+        "hinglish": "Worked Inverse Problems, Geohazards and Deep-Sea Minerals relationship use karke requested quantity compute karo."
+      },
+      "answer": 6,
+      "unit": "weighted residual units",
+      "tolerance": 0.06,
+      "explanation": {
+        "en": "The worked example gives 6 weighted residual units; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 6 weighted residual units deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    },
+    {
+      "id": "D02-L4-M10-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Inverse Problems, Geohazards and Deep-Sea Minerals in a real marine-geology survey or expedition?",
+        "hinglish": "Real marine-geology survey ya expedition mein Inverse Problems, Geohazards and Deep-Sea Minerals use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, reference, platform, units, quality state, uncertainty, independent check and what the model does not claim.",
+        "hinglish": "Region, reference, platform, units, quality state, uncertainty, independent check aur model kya claim nahi karta name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Inverse Problems, Geohazards and Deep-Sea Minerals is a scoped marine-geology model, not the whole Earth system.",
+      "Source type, scale, datum, units, uncertainty and interpretation status travel with every number or map.",
+      "Use visuals to reason, then check independent evidence and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Inverse Problems, Geohazards and Deep-Sea Minerals scoped marine-geology model hai, poora Earth system nahi.",
+      "Har number ya map ke saath source type, scale, datum, units, uncertainty aur interpretation status rakho.",
+      "Visual se reasoning karo, phir field claim se pehle independent evidence aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D02-L4-M10-F01",
+      "front": {
+        "en": "What boundary must be stated for Inverse Problems, Geohazards and Deep-Sea Minerals?",
+        "hinglish": "Inverse Problems, Geohazards and Deep-Sea Minerals ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, scale, datum, observation type and what the model does not claim.",
+        "hinglish": "Region, scale, datum, observation type aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L4-M10-F02",
+      "front": {
+        "en": "Why do geophysical interpretations need independent evidence?",
+        "hinglish": "Geophysical interpretations ko independent evidence kyun chahiye?"
+      },
+      "back": {
+        "en": "Different geological structures can create similar signals; independent observations reduce but do not erase non-uniqueness.",
+        "hinglish": "Different geological structures similar signals create kar sakte hain; independent observations non-uniqueness reduce karte hain, erase nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L4-M10-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into operational survey, hazard, resource or emergency guidance.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational survey, hazard, resource ya emergency guidance mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NCEI-MARINE-GEOPHYSICS-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "Marine Geophysics",
+      "urlOrDoi": "https://www.ncei.noaa.gov/products/marine-geology-geophysics/geophysics",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-GRAVITY",
+        "D02-C-MAGNETICS",
+        "D02-C-SEISMIC-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "NCEI catalogues marine geophysics products including gravity, magnetic and marine seismic reflection data; catalogue availability does not imply uniform quality or resolution.",
+        "hinglish": "NCEI gravity, magnetic aur marine seismic reflection data jaise marine geophysics products catalogue karta hai; catalogue availability uniform quality ya resolution imply nahi karti."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ISA-FAQ-2026",
+      "authority": "International Seabed Authority",
+      "title": "Q&A on the ISA",
+      "urlOrDoi": "https://isa.org.jm/faq-for-media/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-MINERALS",
+        "D02-C-DEEP-SEA-MINING"
+      ],
+      "scopeAndLimitations": {
+        "en": "The ISA FAQ describes mineral-resource categories, exploration-contract status and the regulatory context at its access date; legal status is time-sensitive and jurisdiction-specific.",
+        "hinglish": "ISA FAQ mineral-resource categories, exploration-contract status aur regulatory context ko access date par describe karta hai; legal status time-sensitive aur jurisdiction-specific hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ISA-ENV-THRESHOLDS-2026",
+      "authority": "International Seabed Authority",
+      "title": "Environment Thresholds",
+      "urlOrDoi": "https://isa.org.jm/protection-of-the-marine-environment/environment-thresholds/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-DEEP-SEA-MINING",
+        "D02-C-ENVIRONMENTAL-EVIDENCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The ISA page describes ongoing work on environmental thresholds, indicators, monitoring and uncertainty; it does not establish that impacts are fully known or resolved.",
+        "hinglish": "ISA page environmental thresholds, indicators, monitoring aur uncertainty par ongoing work describe karta hai; yeh impacts fully known ya resolved hain aisa establish nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-VENTS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Hydrothermal Vents Fact Sheet",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-VENTS",
+        "D02-C-INDIAN-OCEAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "The fact sheet describes vent formation near spreading systems and subduction zones, including ridge systems in the Indian Ocean; distribution and activity status require source-specific checking.",
+        "hinglish": "Fact sheet spreading systems aur subduction zones ke paas vent formation, Indian Ocean ridge systems samet, describe karta hai; distribution aur activity status source-specific checking maangte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-VENTS-2026",
+      "authority": "Woods Hole Oceanographic Institution",
+      "title": "Hydrothermal vents",
+      "urlOrDoi": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/seafloor-below/hydrothermal-vents/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-VENT-CHEMISTRY",
+        "D02-C-VENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "WHOI explains the relationship between magma-heated fluids, pressure, mineral precipitation and vent ecosystems; examples are not a global vent inventory.",
+        "hinglish": "WHOI magma-heated fluids, pressure, mineral precipitation aur vent ecosystems ka relationship explain karta hai; examples global vent inventory nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USGS-TURBIDITY-2009",
+      "authority": "U.S. Geological Survey",
+      "title": "Processes that initiate turbidity currents and their influence on turbidites",
+      "urlOrDoi": "https://doi.org/10.2110/jsr.2009.046",
+      "sourceType": "peer-reviewed",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-TURBIDITY",
+        "D02-C-INVERSE-INTERPRETATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The paper emphasizes multiple initiation mechanisms and warns against overly simple interpretations of turbidite deposits; it is a literature source, not a real-time hazard forecast.",
+        "hinglish": "Paper multiple initiation mechanisms aur turbidite deposits ki overly simple interpretation ke against caution deta hai; yeh literature source hai, real-time hazard forecast nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D02 authored batch: 3 bilingual explanatory sections, a marine-geology visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D02-L3-M09-C01-L01",
+    "D02-L4-M11-C01-L01"
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "contentType": "lesson",
+  "id": "D02-L1-M03-C01-L01",
+  "title": {
+    "en": "Earthquakes, Submarine Volcanoes and Hazards",
+    "hinglish": "Earthquakes, Submarine Volcanoes and Hazards"
+  },
+  "departmentId": "D02",
+  "levelId": "D02-L1",
+  "moduleId": "D02-L1-M03",
+  "chapterId": "D02-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 46,
+  "prerequisites": [
+    {
+      "id": "D02-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Earthquakes, Submarine Volcanoes and Hazards with a defined geological region, variable, scale and evidence boundary.",
+      "hinglish": "Earthquakes, Submarine Volcanoes and Hazards ko defined geological region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Earthquakes, Submarine Volcanoes and Hazards example and preserve units, assumptions and significant figures.",
+      "hinglish": "Earthquakes, Submarine Volcanoes and Hazards ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Earthquakes, Submarine Volcanoes and Hazards to bathymetry, marine geophysics, geological hazards or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Earthquakes, Submarine Volcanoes and Hazards ko bathymetry, marine geophysics, geological hazards ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Earthquakes and volcanoes are expressions of stored and released energy in a changing crust. Underwater, their geological signatures interact with trenches, ridges, slopes, sediment and water, so a hazard lesson must separate observed structure from a prediction claim.",
+      "sections": [
+        {
+          "id": "earthquakes",
+          "heading": "What a marine earthquake record can show",
+          "paragraphs": [
+            "An earthquake catalogue, seafloor rupture, aftershock pattern or seismic profile can show that deformation occurred, but each record has a different resolution and bias. Location uncertainty, depth reference, sensor geometry and detection threshold matter before comparing events.",
+            "A simple travel-time calculation is useful for intuition: if a disturbance travels 60 km at 6 km/s in a uniform teaching model, the travel time is 10 s. Real seismic paths bend, change speed with material and include phase picks and instrument uncertainty."
+          ],
+          "bullets": [
+            "Detection complete source characterization ke barabar nahi.",
+            "Magnitude ya intensity label har jagah seabed damage directly describe nahi karta."
+          ]
+        },
+        {
+          "id": "volcanoes",
+          "heading": "Submarine volcanoes and hydrothermal systems",
+          "paragraphs": [
+            "Submarine eruptions can build seamounts, lava flows and volcanic plateaus. Near spreading centres, seawater can circulate through fractures, react with hot crust and return as mineral-rich hydrothermal fluid; the vent is a geological and chemical interface, not simply an underwater chimney.",
+            "The Mid-Atlantic Ridge is a useful case study because it combines divergent motion, volcanism, earthquakes and hydrothermal exploration. Indian Ocean ridge systems also contain documented vent settings, but a regional example must retain its site, survey date and source rather than implying uniform activity."
+          ],
+          "bullets": [
+            "Ek vent field evidence nahi hai ki har ridge segment equally active hai.",
+            "Temperature, chemistry aur mineral precipitates vent systems ke andar aur beech vary karte hain."
+          ]
+        },
+        {
+          "id": "hazards",
+          "heading": "Hazard awareness without false prediction",
+          "paragraphs": [
+            "Submarine landslides, earthquakes, volcanic eruptions and tsunami-generating processes are real hazard topics, but a classroom cross-section cannot provide an alert, return period or safe route. A responsible interpretation names the mechanism, evidence, uncertainty and authority that would be required for an operational decision.",
+            "For expeditions, the practical lesson is to read official warnings and mission procedures, preserve communication and safety boundaries, and never turn a simplified geological diagram into emergency guidance."
+          ],
+          "bullets": [
+            "Hazard awareness emergency procedure nahi hai.",
+            "Fault ya trench ka map next event ka forecast nahi hota."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Earthquakes aur volcanoes changing crust mein stored aur released energy ke expressions hain. Underwater unke geological signatures trenches, ridges, slopes, sediment aur water ke saath interact karte hain; isliye hazard lesson observed structure ko prediction claim se separate rakhta hai.",
+      "sections": [
+        {
+          "id": "earthquakes",
+          "heading": "Marine earthquake record kya dikha sakta hai",
+          "paragraphs": [
+            "Detection is not the same as complete source characterization.",
+            "A magnitude or intensity label does not directly describe seabed damage everywhere."
+          ]
+        },
+        {
+          "id": "volcanoes",
+          "heading": "Submarine volcanoes aur hydrothermal systems",
+          "paragraphs": [
+            "A vent field is not evidence that every ridge segment is equally active.",
+            "Temperature, chemistry and mineral precipitates vary within and between vent systems."
+          ]
+        },
+        {
+          "id": "hazards",
+          "heading": "False prediction ke bina hazard awareness",
+          "paragraphs": [
+            "Hazard awareness is not an emergency procedure.",
+            "A map of a fault or trench is not a forecast of the next event."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Subduction",
+      "definition": {
+        "en": "The descent of one lithospheric plate beneath another at a convergent boundary.",
+        "hinglish": "Convergent boundary par ek lithospheric plate ka doosri ke neeche descend karna."
+      }
+    },
+    {
+      "term": "Seamount",
+      "definition": {
+        "en": "A submarine volcanic mountain that does not rise above the sea surface.",
+        "hinglish": "Submarine volcanic mountain jo sea surface ke upar nahi aata."
+      }
+    },
+    {
+      "term": "Hydrothermal vent",
+      "definition": {
+        "en": "A seafloor opening where heated, chemically altered fluid exits the crust.",
+        "hinglish": "Seafloor opening jahan heated, chemically altered fluid crust se bahar nikalta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D02-M03-TRAVEL",
+      "latex": "t = d/v",
+      "caption": {
+        "en": "A uniform-path travel-time model divides distance by representative wave speed.",
+        "hinglish": "Uniform-path travel-time model distance ko representative wave speed se divide karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": {
+            "en": "travel time",
+            "hinglish": "travel time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time between source and receiver in the model",
+            "hinglish": "model mein source aur receiver ke beech time"
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "path length",
+            "hinglish": "path length"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "idealized distance travelled",
+            "hinglish": "idealized travelled distance"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "wave speed",
+            "hinglish": "wave speed"
+          },
+          "unit": "km/s",
+          "meaning": {
+            "en": "representative propagation speed",
+            "hinglish": "representative propagation speed"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D02-M03-TRAVEL",
+      "title": {
+        "en": "Estimate a uniform seismic travel time",
+        "hinglish": "Uniform seismic travel time estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "d = 60 km",
+          "hinglish": "d = 60 km"
+        },
+        {
+          "en": "v = 6 km/s",
+          "hinglish": "v = 6 km/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use t = d/v.",
+          "hinglish": "t = d/v use karo."
+        },
+        {
+          "en": "t = 60 / 6 = 10 s.",
+          "hinglish": "t = 60 / 6 = 10 s."
+        },
+        {
+          "en": "State that real paths and phase picks add uncertainty.",
+          "hinglish": "State karo ki real paths aur phase picks uncertainty add karte hain."
+        }
+      ],
+      "result": {
+        "en": "The simplified travel time is 10 s.",
+        "hinglish": "Simplified travel time 10 s hai."
+      },
+      "interpretation": {
+        "en": "This is a scale estimate for one uniform path, not an earthquake-location result.",
+        "hinglish": "Yeh ek uniform path ka scale estimate hai, earthquake-location result nahi."
+      },
+      "significantFigures": {
+        "en": "The inputs are given to one significant digit, so 10 s is not more precise than that.",
+        "hinglish": "Inputs one significant digit par diye gaye hain, isliye 10 s usse zyada precise nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D02-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected marine-geology mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected marine-geology mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Earthquakes, Submarine Volcanoes and Hazards: original marine-geology visual",
+        "hinglish": "Earthquakes, Submarine Volcanoes and Hazards: original marine-geology visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Earthquakes, Submarine Volcanoes and Hazards with labelled geological variables and evidence stages.",
+        "hinglish": "Earthquakes, Submarine Volcanoes and Hazards ke liye labelled geological variables aur evidence stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; geological context sources are listed below.",
+      "animationId": "D02-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D02-L1-M03-AN01",
+      "type": "trench-formation",
+      "title": {
+        "en": "Earthquakes, Submarine Volcanoes and Hazards visual model",
+        "hinglish": "Earthquakes, Submarine Volcanoes and Hazards visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one marine-geology mechanism so the learner can step through observations, scale and interpretation boundaries.",
+        "hinglish": "Yeh original procedural visual ek marine-geology mechanism isolate karta hai taaki learner observations, scale aur interpretation boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Convergence",
+            "hinglish": "Convergence"
+          },
+          "detail": {
+            "en": "Two plates move toward a convergent boundary in the chosen reference frame.",
+            "hinglish": "Chosen reference frame mein do plates convergent boundary ki taraf move karti hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Subduction",
+            "hinglish": "Subduction"
+          },
+          "detail": {
+            "en": "One plate bends and descends beneath the other, changing the seafloor profile.",
+            "hinglish": "Ek plate bend hokar doosri ke neeche descend karti hai aur seafloor profile change hota hai."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Trench",
+            "hinglish": "Trench"
+          },
+          "detail": {
+            "en": "A long, narrow depression forms at the plate interface in the teaching cross-section.",
+            "hinglish": "Teaching cross-section mein plate interface par long, narrow depression form hota hai."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Evidence",
+            "hinglish": "Evidence"
+          },
+          "detail": {
+            "en": "Compare bathymetry, earthquakes, volcanoes and sediment before assigning a hazard meaning.",
+            "hinglish": "Hazard meaning assign karne se pehle bathymetry, earthquakes, volcanoes aur sediment compare karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available without animation.",
+        "hinglish": "Labelled SVG, frame text, numerical example aur source boundary animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is a bounded teaching model, not a geological map, hazard forecast, survey product, mineral-resource estimate or emergency system.",
+          "hinglish": "Yeh bounded teaching model hai, geological map, hazard forecast, survey product, mineral-resource estimate ya emergency system nahi."
+        },
+        {
+          "en": "Vertical exaggeration, simplified geometry, missing data and non-unique causes are not resolved by the animation.",
+          "hinglish": "Vertical exaggeration, simplified geometry, missing data aur non-unique causes animation se resolve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Geohazard researchers combine bathymetry, seismicity, slope geometry, deposits and historical evidence to define questions.",
+      "hinglish": "Geohazard researchers bathymetry, seismicity, slope geometry, deposits aur historical evidence combine karke questions define karte hain."
+    },
+    {
+      "en": "Expedition teams use geological hazard awareness to plan observation priorities, not to claim a private warning system.",
+      "hinglish": "Expedition teams geological hazard awareness se observation priorities plan karte hain, private warning system claim nahi karte."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Seismometer, hydrophone, multibeam sonar, sub-bottom profiler and ROV imaging system.",
+      "hinglish": "Seismometer, hydrophone, multibeam sonar, sub-bottom profiler aur ROV imaging system."
+    },
+    {
+      "en": "Volcanic rock samples and water-chemistry sensors help connect structure to process.",
+      "hinglish": "Volcanic rock samples aur water-chemistry sensors structure ko process se connect karne mein help karte hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A striking bathymetric shape proves its geological origin.",
+        "hinglish": "Striking bathymetric shape apni geological origin prove karti hai."
+      },
+      "correction": {
+        "en": "Morphology is evidence for a hypothesis; independent data and scale are needed to test the cause.",
+        "hinglish": "Morphology hypothesis ke liye evidence hai; cause test karne ke liye independent data aur scale chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A geophysical anomaly is a direct picture of one material.",
+        "hinglish": "Geophysical anomaly ek material ki direct picture hoti hai."
+      },
+      "correction": {
+        "en": "Anomalies are responses to physical contrasts and can be non-unique.",
+        "hinglish": "Anomalies physical contrasts ka response hain aur non-unique ho sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A teaching model can be used as an operational survey or hazard decision.",
+        "hinglish": "Teaching model ko operational survey ya hazard decision mein use kar sakte hain."
+      },
+      "correction": {
+        "en": "Use it for concepts and evidence literacy; certified work requires project-specific data, standards and qualified review.",
+        "hinglish": "Ise concepts aur evidence literacy ke liye use karo; certified work ko project-specific data, standards aur qualified review chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses simplified, two-dimensional or low-resolution representations unless a dataset is explicitly labelled otherwise.",
+      "hinglish": "Lesson simplified, two-dimensional ya low-resolution representations use karta hai jab tak dataset explicitly otherwise labelled na ho."
+    },
+    {
+      "en": "Coordinates, depth references, units, scale and data provenance must be stated before a geological interpretation is trusted.",
+      "hinglish": "Geological interpretation trust karne se pehle coordinates, depth reference, units, scale aur data provenance state karna zaroori hai."
+    },
+    {
+      "en": "A geological feature can have several plausible causes; interpretation is evidence-weighted, not a single picture read as certainty.",
+      "hinglish": "Geological feature ke kai plausible causes ho sakte hain; interpretation evidence-weighted hoti hai, ek picture ko certainty nahi maana jata."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "These visuals do not predict earthquakes, eruptions, landslides, tsunamis or mining impacts.",
+      "hinglish": "Yeh visuals earthquakes, eruptions, landslides, tsunamis ya mining impacts predict nahi karte."
+    },
+    {
+      "en": "A teaching cross-section or terrain grid is not a certified chart, survey product, resource estimate or engineering decision.",
+      "hinglish": "Teaching cross-section ya terrain grid certified chart, survey product, resource estimate ya engineering decision nahi hai."
+    },
+    {
+      "en": "Small examples omit instrument response, datum transformations, processing choices, spatial aliasing and unresolved geology.",
+      "hinglish": "Small examples instrument response, datum transformations, processing choices, spatial aliasing aur unresolved geology omit karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Geophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets geological structure from multiple geophysical observations and uncertainty.",
+        "hinglish": "Multiple geophysical observations aur uncertainty se geological structure interpret karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects seafloor processes, samples, maps and hypotheses into testable questions.",
+        "hinglish": "Seafloor processes, samples, maps aur hypotheses ko testable questions se connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds reproducible grids, anomaly products, provenance records and uncertainty summaries.",
+        "hinglish": "Reproducible grids, anomaly products, provenance records aur uncertainty summaries banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses geological context to interpret bathymetry while preserving charting and survey boundaries.",
+        "hinglish": "Geological context se bathymetry interpret karta hai aur charting/survey boundaries preserve karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D02-L1-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Earthquakes, Submarine Volcanoes and Hazards relationship to compute the requested quantity.",
+        "hinglish": "Worked Earthquakes, Submarine Volcanoes and Hazards relationship use karke requested quantity compute karo."
+      },
+      "answer": 10,
+      "unit": "s",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "The worked example gives 10 s; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 10 s deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    },
+    {
+      "id": "D02-L1-M03-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Earthquakes, Submarine Volcanoes and Hazards in a real marine-geology survey or expedition?",
+        "hinglish": "Real marine-geology survey ya expedition mein Earthquakes, Submarine Volcanoes and Hazards use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, reference, platform, units, quality state, uncertainty, independent check and what the model does not claim.",
+        "hinglish": "Region, reference, platform, units, quality state, uncertainty, independent check aur model kya claim nahi karta name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Earthquakes, Submarine Volcanoes and Hazards is a scoped marine-geology model, not the whole Earth system.",
+      "Source type, scale, datum, units, uncertainty and interpretation status travel with every number or map.",
+      "Use visuals to reason, then check independent evidence and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Earthquakes, Submarine Volcanoes and Hazards scoped marine-geology model hai, poora Earth system nahi.",
+      "Har number ya map ke saath source type, scale, datum, units, uncertainty aur interpretation status rakho.",
+      "Visual se reasoning karo, phir field claim se pehle independent evidence aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D02-L1-M03-F01",
+      "front": {
+        "en": "What boundary must be stated for Earthquakes, Submarine Volcanoes and Hazards?",
+        "hinglish": "Earthquakes, Submarine Volcanoes and Hazards ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, scale, datum, observation type and what the model does not claim.",
+        "hinglish": "Region, scale, datum, observation type aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L1-M03-F02",
+      "front": {
+        "en": "Why do geophysical interpretations need independent evidence?",
+        "hinglish": "Geophysical interpretations ko independent evidence kyun chahiye?"
+      },
+      "back": {
+        "en": "Different geological structures can create similar signals; independent observations reduce but do not erase non-uniqueness.",
+        "hinglish": "Different geological structures similar signals create kar sakte hain; independent observations non-uniqueness reduce karte hain, erase nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L1-M03-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into operational survey, hazard, resource or emergency guidance.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational survey, hazard, resource ya emergency guidance mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-USGS-DYNAMIC-EARTH-2026",
+      "authority": "U.S. Geological Survey",
+      "title": "This Dynamic Earth: Developing the theory of plate tectonics",
+      "urlOrDoi": "https://pubs.usgs.gov/gip/dynamic/developing.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-EARTH-STRUCTURE",
+        "D02-C-PLATE-EVIDENCE",
+        "D02-C-SEAFLOOR-SPREADING"
+      ],
+      "scopeAndLimitations": {
+        "en": "USGS describes the evidence that connected seafloor mapping, magnetic reversals, seafloor spreading and plate-boundary patterns; it is an educational overview, not a local hazard assessment.",
+        "hinglish": "USGS connected seafloor mapping, magnetic reversals, seafloor spreading aur plate-boundary patterns ki evidence describe karta hai; yeh educational overview hai, local hazard assessment nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-MID-ATLANTIC-RIDGE-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Watch Live: NOAA Explorers Dive Into the Mysteries of the Mid-Atlantic Ridge",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/news/noaa-dives-mid-atlantic-ridge/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-MID-ATLANTIC-RIDGE",
+        "D02-C-VENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes the Mid-Atlantic Ridge as a divergent boundary with volcanic, earthquake and hydrothermal-vent context; the expedition page is not a complete ridge catalogue.",
+        "hinglish": "NOAA Mid-Atlantic Ridge ko divergent boundary aur volcanic, earthquake aur hydrothermal-vent context ke saath describe karta hai; expedition page complete ridge catalogue nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-VENTS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Hydrothermal Vents Fact Sheet",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-VENTS",
+        "D02-C-INDIAN-OCEAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "The fact sheet describes vent formation near spreading systems and subduction zones, including ridge systems in the Indian Ocean; distribution and activity status require source-specific checking.",
+        "hinglish": "Fact sheet spreading systems aur subduction zones ke paas vent formation, Indian Ocean ridge systems samet, describe karta hai; distribution aur activity status source-specific checking maangte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-MARIANA-MAPPING-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Seafloor Mapping",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/explainers/mapping/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-MARIANA",
+        "D02-C-BATHYMETRY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA uses the Mariana Trench and Challenger Deep to explain high-resolution seafloor mapping and the difference between satellite-derived estimates and direct mapping.",
+        "hinglish": "NOAA Mariana Trench aur Challenger Deep se high-resolution seafloor mapping aur satellite estimates versus direct mapping ka difference explain karta hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D02 authored batch: 3 bilingual explanatory sections, a marine-geology visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D02-L2-M04-C01-L01",
+    "D02-L3-M09-C01-L01"
+  ]
+}

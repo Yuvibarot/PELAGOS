@@ -1,0 +1,674 @@
+{
+  "contentType": "lesson",
+  "id": "D02-L3-M09-C01-L01",
+  "title": {
+    "en": "Basin, Terrain and Geological Hazard Interpretation",
+    "hinglish": "Basin, Terrain and Geological Hazard Interpretation"
+  },
+  "departmentId": "D02",
+  "levelId": "D02-L3",
+  "moduleId": "D02-L3-M09",
+  "chapterId": "D02-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 64,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D02-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Basin, Terrain and Geological Hazard Interpretation with a defined geological region, variable, scale and evidence boundary.",
+      "hinglish": "Basin, Terrain and Geological Hazard Interpretation ko defined geological region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Basin, Terrain and Geological Hazard Interpretation example and preserve units, assumptions and significant figures.",
+      "hinglish": "Basin, Terrain and Geological Hazard Interpretation ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Basin, Terrain and Geological Hazard Interpretation to bathymetry, marine geophysics, geological hazards or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Basin, Terrain and Geological Hazard Interpretation ko bathymetry, marine geophysics, geological hazards ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Interpretation turns maps and profiles into a geological story, but the story must remain conditional. A ridge, trench, canyon, landslide scar, seamount or sediment wave can be recognized morphologically, while its age, process and hazard relevance require additional evidence.",
+      "sections": [
+        {
+          "id": "terrain",
+          "heading": "Read a seabed terrain model in layers",
+          "paragraphs": [
+            "Start with coordinates, vertical datum, scale, grid spacing, uncertainty and source type. Then inspect slope, curvature, lineaments, drainage-like channels, relief and relation to known plate or sediment settings. Perspective can help recognition, but a 3D view is still a transformation of data.",
+            "The Mariana Trench is a useful example of extreme relief and the need for high-resolution mapping. A trench-shaped depression alone does not tell you the full subduction geometry, sediment history or earthquake recurrence."
+          ],
+          "bullets": [
+            "Measured depth, interpolated depth aur interpreted feature separate rakho.",
+            "Local high seamount, mound, artifact ya interpolation effect ho sakta hai."
+          ]
+        },
+        {
+          "id": "hazards",
+          "heading": "Geological hazards are mechanisms plus evidence",
+          "paragraphs": [
+            "Submarine landslides can affect slopes, canyons, deltas and volcanic islands; earthquakes and eruptions can disturb the seabed and water column; sediment flows can damage infrastructure. Hazard analysis needs event history, geometry, material properties, triggers, recurrence information and uncertainty.",
+            "A safety factor is useful as a conceptual ratio, but a single ratio cannot certify a slope, cable route or structure. The value depends on how resisting and driving terms were defined, what data support them and how uncertainty was handled."
+          ],
+          "bullets": [
+            "Hazard maps evidence aur uncertainty communicate karte hain, event certainty nahi.",
+            "Classroom ratio design acceptance criterion nahi hai."
+          ]
+        },
+        {
+          "id": "case",
+          "heading": "Case-study reasoning: Pacific, Atlantic and Indian Ocean",
+          "paragraphs": [
+            "The Pacific combines trenches, island arcs and seamount chains; the Mid-Atlantic Ridge expresses divergence and volcanic relief; the Indian Ocean includes spreading ridges, transforms, sediment-rich margins and documented vent settings. Comparing them is useful only when the map scale, feature definition and evidence type are held visible.",
+            "For hydrographic surveys, geological context guides line spacing and follow-up questions, but charting and navigation products require their own standards, datum controls and quality procedures."
+          ],
+          "bullets": [
+            "Ek basin ka hazard rate evidence ke bina doosre basin mein transfer mat karo.",
+            "Case study bounded example hai, universal rule nahi."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Interpretation maps aur profiles ko geological story mein convert karti hai, lekin story conditional rehni chahiye. Ridge, trench, canyon, landslide scar, seamount ya sediment wave morphology se recognize ho sakte hain; unki age, process aur hazard relevance ke liye extra evidence chahiye.",
+      "sections": [
+        {
+          "id": "terrain",
+          "heading": "Seabed terrain model ko layers mein read karo",
+          "paragraphs": [
+            "Keep measured depth, interpolated depth and interpreted feature separate.",
+            "A local high can be a seamount, mound, artifact or interpolation effect."
+          ]
+        },
+        {
+          "id": "hazards",
+          "heading": "Geological hazards mechanisms plus evidence hote hain",
+          "paragraphs": [
+            "Hazard maps communicate evidence and uncertainty, not certainty of an event.",
+            "A classroom ratio is not a design acceptance criterion."
+          ]
+        },
+        {
+          "id": "case",
+          "heading": "Case-study reasoning: Pacific, Atlantic aur Indian Ocean",
+          "paragraphs": [
+            "Do not transfer a hazard rate from one basin to another without evidence.",
+            "A case study is a bounded example, not a universal rule."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Slope stability",
+      "definition": {
+        "en": "The balance between forces resisting and driving movement on a slope under stated conditions.",
+        "hinglish": "Stated conditions mein slope movement ko resist aur drive karne wali forces ka balance."
+      }
+    },
+    {
+      "term": "Vertical exaggeration",
+      "definition": {
+        "en": "A display choice that scales vertical relief differently from horizontal distance.",
+        "hinglish": "Display choice jahan vertical relief horizontal distance se different scale par show hota hai."
+      }
+    },
+    {
+      "term": "Geohazard",
+      "definition": {
+        "en": "A geological process or condition that can produce harm under a defined exposure and consequence context.",
+        "hinglish": "Defined exposure aur consequence context mein harm produce karne wala geological process ya condition."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D02-M09-FACTOR",
+      "latex": "FS = \\frac{R}{D}",
+      "caption": {
+        "en": "A conceptual factor of safety compares resisting and driving terms; it is not a site-design calculation here.",
+        "hinglish": "Conceptual factor of safety resisting aur driving terms compare karta hai; yahan site-design calculation nahi hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "FS",
+          "name": {
+            "en": "factor of safety",
+            "hinglish": "factor of safety"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "ratio of defined resisting to driving terms",
+            "hinglish": "defined resisting aur driving terms ka ratio"
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "resisting term",
+            "hinglish": "resisting term"
+          },
+          "unit": "arbitrary consistent units",
+          "meaning": {
+            "en": "sum of selected resisting effects",
+            "hinglish": "selected resisting effects ka sum"
+          }
+        },
+        {
+          "symbol": "D",
+          "name": {
+            "en": "driving term",
+            "hinglish": "driving term"
+          },
+          "unit": "arbitrary consistent units",
+          "meaning": {
+            "en": "sum of selected driving effects",
+            "hinglish": "selected driving effects ka sum"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D02-M09-FACTOR",
+      "title": {
+        "en": "Compute a conceptual stability ratio",
+        "hinglish": "Conceptual stability ratio compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "R = 1.2 units",
+          "hinglish": "R = 1.2 units"
+        },
+        {
+          "en": "D = 1.0 unit",
+          "hinglish": "D = 1.0 unit"
+        }
+      ],
+      "steps": [
+        {
+          "en": "FS = R/D = 1.2/1.0.",
+          "hinglish": "FS = R/D = 1.2/1.0."
+        },
+        {
+          "en": "FS = 1.2.",
+          "hinglish": "FS = 1.2."
+        },
+        {
+          "en": "State that no operational conclusion follows without a real geotechnical model and uncertainty analysis.",
+          "hinglish": "State karo ki real geotechnical model aur uncertainty analysis ke bina operational conclusion nahi nikalta."
+        }
+      ],
+      "result": {
+        "en": "The conceptual ratio is 1.2.",
+        "hinglish": "Conceptual ratio 1.2 hai."
+      },
+      "interpretation": {
+        "en": "The value only illustrates a ratio; it does not classify the slope as safe or unsafe.",
+        "hinglish": "Value sirf ratio illustrate karta hai; slope ko safe ya unsafe classify nahi karta."
+      },
+      "significantFigures": {
+        "en": "The ratio is reported to two significant figures because the inputs are.",
+        "hinglish": "Ratio two significant figures mein report hota hai kyunki inputs waise hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D02-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected marine-geology mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected marine-geology mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Basin, Terrain and Geological Hazard Interpretation: original marine-geology visual",
+        "hinglish": "Basin, Terrain and Geological Hazard Interpretation: original marine-geology visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Basin, Terrain and Geological Hazard Interpretation with labelled geological variables and evidence stages.",
+        "hinglish": "Basin, Terrain and Geological Hazard Interpretation ke liye labelled geological variables aur evidence stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; geological context sources are listed below.",
+      "animationId": "D02-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D02-L3-M09-AN01",
+      "type": "seabed-terrain",
+      "title": {
+        "en": "Basin, Terrain and Geological Hazard Interpretation visual model",
+        "hinglish": "Basin, Terrain and Geological Hazard Interpretation visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one marine-geology mechanism so the learner can step through observations, scale and interpretation boundaries.",
+        "hinglish": "Yeh original procedural visual ek marine-geology mechanism isolate karta hai taaki learner observations, scale aur interpretation boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Grid",
+            "hinglish": "Grid"
+          },
+          "detail": {
+            "en": "Begin with x, y and relative-depth cells; no geography is implied by the synthetic example.",
+            "hinglish": "x, y aur relative-depth cells se start karo; synthetic example geography imply nahi karta."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Perspective",
+            "hinglish": "Perspective"
+          },
+          "detail": {
+            "en": "Tilt the low-memory wireframe so relief becomes visible without changing the values.",
+            "hinglish": "Low-memory wireframe tilt karo taaki relief visible ho, values change na hon."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Feature",
+            "hinglish": "Feature"
+          },
+          "detail": {
+            "en": "Identify a high, low, channel-like line or slope only as a candidate interpretation.",
+            "hinglish": "High, low, channel-like line ya slope ko candidate interpretation ki tarah identify karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Provenance",
+            "hinglish": "Provenance"
+          },
+          "detail": {
+            "en": "Check source type, scale, datum, interpolation and vertical exaggeration before naming geology.",
+            "hinglish": "Geology name karne se pehle source type, scale, datum, interpolation aur vertical exaggeration check karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available without animation.",
+        "hinglish": "Labelled SVG, frame text, numerical example aur source boundary animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is a bounded teaching model, not a geological map, hazard forecast, survey product, mineral-resource estimate or emergency system.",
+          "hinglish": "Yeh bounded teaching model hai, geological map, hazard forecast, survey product, mineral-resource estimate ya emergency system nahi."
+        },
+        {
+          "en": "Vertical exaggeration, simplified geometry, missing data and non-unique causes are not resolved by the animation.",
+          "hinglish": "Vertical exaggeration, simplified geometry, missing data aur non-unique causes animation se resolve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Bathymetric interpretation supports geological mapping, expedition station selection and non-operational route planning exercises.",
+      "hinglish": "Bathymetric interpretation geological mapping, expedition station selection aur non-operational route planning exercises support karti hai."
+    },
+    {
+      "en": "Hazard researchers combine terrain, sediment, seismicity and history before communicating a conditional assessment.",
+      "hinglish": "Hazard researchers conditional assessment communicate karne se pehle terrain, sediment, seismicity aur history combine karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "High-resolution multibeam sonar, sub-bottom profiler, seismic array, sediment cores and geotechnical sensors.",
+      "hinglish": "High-resolution multibeam sonar, sub-bottom profiler, seismic array, sediment cores aur geotechnical sensors."
+    },
+    {
+      "en": "GIS workstation with slope, curvature, uncertainty and source-type layers.",
+      "hinglish": "Slope, curvature, uncertainty aur source-type layers wala GIS workstation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A striking bathymetric shape proves its geological origin.",
+        "hinglish": "Striking bathymetric shape apni geological origin prove karti hai."
+      },
+      "correction": {
+        "en": "Morphology is evidence for a hypothesis; independent data and scale are needed to test the cause.",
+        "hinglish": "Morphology hypothesis ke liye evidence hai; cause test karne ke liye independent data aur scale chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A geophysical anomaly is a direct picture of one material.",
+        "hinglish": "Geophysical anomaly ek material ki direct picture hoti hai."
+      },
+      "correction": {
+        "en": "Anomalies are responses to physical contrasts and can be non-unique.",
+        "hinglish": "Anomalies physical contrasts ka response hain aur non-unique ho sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A teaching model can be used as an operational survey or hazard decision.",
+        "hinglish": "Teaching model ko operational survey ya hazard decision mein use kar sakte hain."
+      },
+      "correction": {
+        "en": "Use it for concepts and evidence literacy; certified work requires project-specific data, standards and qualified review.",
+        "hinglish": "Ise concepts aur evidence literacy ke liye use karo; certified work ko project-specific data, standards aur qualified review chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses simplified, two-dimensional or low-resolution representations unless a dataset is explicitly labelled otherwise.",
+      "hinglish": "Lesson simplified, two-dimensional ya low-resolution representations use karta hai jab tak dataset explicitly otherwise labelled na ho."
+    },
+    {
+      "en": "Coordinates, depth references, units, scale and data provenance must be stated before a geological interpretation is trusted.",
+      "hinglish": "Geological interpretation trust karne se pehle coordinates, depth reference, units, scale aur data provenance state karna zaroori hai."
+    },
+    {
+      "en": "A geological feature can have several plausible causes; interpretation is evidence-weighted, not a single picture read as certainty.",
+      "hinglish": "Geological feature ke kai plausible causes ho sakte hain; interpretation evidence-weighted hoti hai, ek picture ko certainty nahi maana jata."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "These visuals do not predict earthquakes, eruptions, landslides, tsunamis or mining impacts.",
+      "hinglish": "Yeh visuals earthquakes, eruptions, landslides, tsunamis ya mining impacts predict nahi karte."
+    },
+    {
+      "en": "A teaching cross-section or terrain grid is not a certified chart, survey product, resource estimate or engineering decision.",
+      "hinglish": "Teaching cross-section ya terrain grid certified chart, survey product, resource estimate ya engineering decision nahi hai."
+    },
+    {
+      "en": "Small examples omit instrument response, datum transformations, processing choices, spatial aliasing and unresolved geology.",
+      "hinglish": "Small examples instrument response, datum transformations, processing choices, spatial aliasing aur unresolved geology omit karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Geophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets geological structure from multiple geophysical observations and uncertainty.",
+        "hinglish": "Multiple geophysical observations aur uncertainty se geological structure interpret karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects seafloor processes, samples, maps and hypotheses into testable questions.",
+        "hinglish": "Seafloor processes, samples, maps aur hypotheses ko testable questions se connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds reproducible grids, anomaly products, provenance records and uncertainty summaries.",
+        "hinglish": "Reproducible grids, anomaly products, provenance records aur uncertainty summaries banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses geological context to interpret bathymetry while preserving charting and survey boundaries.",
+        "hinglish": "Geological context se bathymetry interpret karta hai aur charting/survey boundaries preserve karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D02-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Basin, Terrain and Geological Hazard Interpretation relationship to compute the requested quantity.",
+        "hinglish": "Worked Basin, Terrain and Geological Hazard Interpretation relationship use karke requested quantity compute karo."
+      },
+      "answer": 1.2,
+      "unit": "dimensionless",
+      "tolerance": 0.012,
+      "explanation": {
+        "en": "The worked example gives 1.2 dimensionless; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 1.2 dimensionless deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    },
+    {
+      "id": "D02-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Basin, Terrain and Geological Hazard Interpretation in a real marine-geology survey or expedition?",
+        "hinglish": "Real marine-geology survey ya expedition mein Basin, Terrain and Geological Hazard Interpretation use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, reference, platform, units, quality state, uncertainty, independent check and what the model does not claim.",
+        "hinglish": "Region, reference, platform, units, quality state, uncertainty, independent check aur model kya claim nahi karta name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Basin, Terrain and Geological Hazard Interpretation is a scoped marine-geology model, not the whole Earth system.",
+      "Source type, scale, datum, units, uncertainty and interpretation status travel with every number or map.",
+      "Use visuals to reason, then check independent evidence and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Basin, Terrain and Geological Hazard Interpretation scoped marine-geology model hai, poora Earth system nahi.",
+      "Har number ya map ke saath source type, scale, datum, units, uncertainty aur interpretation status rakho.",
+      "Visual se reasoning karo, phir field claim se pehle independent evidence aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D02-L3-M09-F01",
+      "front": {
+        "en": "What boundary must be stated for Basin, Terrain and Geological Hazard Interpretation?",
+        "hinglish": "Basin, Terrain and Geological Hazard Interpretation ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, scale, datum, observation type and what the model does not claim.",
+        "hinglish": "Region, scale, datum, observation type aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L3-M09-F02",
+      "front": {
+        "en": "Why do geophysical interpretations need independent evidence?",
+        "hinglish": "Geophysical interpretations ko independent evidence kyun chahiye?"
+      },
+      "back": {
+        "en": "Different geological structures can create similar signals; independent observations reduce but do not erase non-uniqueness.",
+        "hinglish": "Different geological structures similar signals create kar sakte hain; independent observations non-uniqueness reduce karte hain, erase nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L3-M09-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into operational survey, hazard, resource or emergency guidance.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational survey, hazard, resource ya emergency guidance mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-MARIANA-MAPPING-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Seafloor Mapping",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/explainers/mapping/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-MARIANA",
+        "D02-C-BATHYMETRY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA uses the Mariana Trench and Challenger Deep to explain high-resolution seafloor mapping and the difference between satellite-derived estimates and direct mapping.",
+        "hinglish": "NOAA Mariana Trench aur Challenger Deep se high-resolution seafloor mapping aur satellite estimates versus direct mapping ka difference explain karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-GRID-2026",
+      "authority": "GEBCO",
+      "title": "Gridded Bathymetry Data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-BATHYMETRY",
+        "D02-C-TERRAIN-INTERPRETATION",
+        "D02-C-GRID-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO provides global terrain-model products and source-type metadata; a global grid is not the same as a local survey or a certified chart.",
+        "hinglish": "GEBCO global terrain-model products aur source-type metadata deta hai; global grid local survey ya certified chart ke barabar nahi hota."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-TURBIDITY-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is a turbidity current?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/turbidity.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-TURBIDITY",
+        "D02-C-CANYONS",
+        "D02-C-SEDIMENT-FANS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains density-driven sediment-laden flows, erosion, canyon cutting and graded deposition; flow behaviour depends on local sediment, slope and trigger conditions.",
+        "hinglish": "NOAA sediment-laden density-driven flows, erosion, canyon cutting aur graded deposition explain karta hai; flow behaviour local sediment, slope aur trigger par depend karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-MID-ATLANTIC-RIDGE-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Watch Live: NOAA Explorers Dive Into the Mysteries of the Mid-Atlantic Ridge",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/news/noaa-dives-mid-atlantic-ridge/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-MID-ATLANTIC-RIDGE",
+        "D02-C-VENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes the Mid-Atlantic Ridge as a divergent boundary with volcanic, earthquake and hydrothermal-vent context; the expedition page is not a complete ridge catalogue.",
+        "hinglish": "NOAA Mid-Atlantic Ridge ko divergent boundary aur volcanic, earthquake aur hydrothermal-vent context ke saath describe karta hai; expedition page complete ridge catalogue nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-INDIAN-VENTS-2017",
+      "authority": "Woods Hole Oceanographic Institution / IIOE2",
+      "title": "Hydrothermal activity is widespread in the Indian Ocean",
+      "urlOrDoi": "https://web.whoi.edu/iioe2/wp-content/uploads/sites/90/2017/09/Humphris_Indian_Ocean_talk.pdf",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-INDIAN-OCEAN",
+        "D02-C-VENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "This presentation is used as a regional case-study lead for Indian Ocean vent settings; specific site counts and status require checking against current primary datasets.",
+        "hinglish": "Yeh presentation Indian Ocean vent settings ke regional case-study lead ke liye use hoti hai; specific site counts aur status current primary datasets se check karne honge."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NCEI-TRACKLINE-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "Marine Trackline Geophysical Data",
+      "urlOrDoi": "https://www.ngdc.noaa.gov/mgg/gdas/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-GEOPHYSICAL-SURVEYS",
+        "D02-C-DATA-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The trackline archive includes bathymetry, magnetics, gravity and seismic reflection data with cruise metadata; archived tracklines are not a complete map of every seafloor feature.",
+        "hinglish": "Trackline archive bathymetry, magnetics, gravity aur seismic reflection data ko cruise metadata ke saath include karta hai; archived tracklines har seafloor feature ka complete map nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D02 authored batch: 3 bilingual explanatory sections, a marine-geology visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D02-L2-M06-C01-L01",
+    "D02-L4-M10-C01-L01"
+  ]
+}

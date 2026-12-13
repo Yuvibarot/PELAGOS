@@ -1,0 +1,648 @@
+{
+  "contentType": "lesson",
+  "id": "D02-L2-M04-C01-L01",
+  "title": {
+    "en": "Plate Tectonics and Seafloor Spreading",
+    "hinglish": "Plate Tectonics and Seafloor Spreading"
+  },
+  "departmentId": "D02",
+  "levelId": "D02-L2",
+  "moduleId": "D02-L2-M04",
+  "chapterId": "D02-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 52,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D02-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies Earth-science vocabulary, units, observation literacy or research-boundary discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye Earth-science vocabulary, units, observation literacy ya research-boundary discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Plate Tectonics and Seafloor Spreading with a defined geological region, variable, scale and evidence boundary.",
+      "hinglish": "Plate Tectonics and Seafloor Spreading ko defined geological region, variable, scale aur evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Plate Tectonics and Seafloor Spreading example and preserve units, assumptions and significant figures.",
+      "hinglish": "Plate Tectonics and Seafloor Spreading ka numerical example solve karke units, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Plate Tectonics and Seafloor Spreading to bathymetry, marine geophysics, geological hazards or scientific expeditions without turning a teaching model into operational advice.",
+      "hinglish": "Plate Tectonics and Seafloor Spreading ko bathymetry, marine geophysics, geological hazards ya scientific expeditions se connect karo bina teaching model ko operational advice banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Plate tectonics becomes persuasive when different observations tell the same story: matching geological patterns, young crust at ridges, magnetic reversals, earthquake belts and the geometry of trenches and transforms. Seafloor spreading is a mechanism within that larger theory, not a synonym for all plate motion.",
+      "sections": [
+        {
+          "id": "evidence",
+          "heading": "From continental drift to a testable theory",
+          "paragraphs": [
+            "Wegener’s continental-drift proposal was not accepted simply because coastlines looked similar. The later evidence chain included ocean-floor topography, paleomagnetism, age patterns, earthquake distributions and a physically plausible plate system. Science advanced because observations were compared and mechanisms were tested.",
+            "Magnetic minerals in cooling basalt can preserve the direction of the geomagnetic field. Repeated reversals can therefore appear as roughly symmetric magnetic stripes on either side of a spreading centre, provided the age and acquisition assumptions are handled carefully."
+          ],
+          "bullets": [
+            "Correlation evidence hai, complete mechanism nahi.",
+            "Magnetic stripes rock formation aur magnetization ke through field history record karte hain, seabed par painted lines nahi."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Divergent, convergent and transform boundaries",
+          "paragraphs": [
+            "At a divergent boundary, plates move apart and new oceanic crust can form. At a convergent boundary, one plate may subduct beneath another, producing trenches, earthquakes and volcanic arcs. At a transform boundary, plates slide laterally and earthquakes can occur without creating or consuming crust at the boundary itself.",
+            "The Mid-Atlantic Ridge is a clear teaching example of divergence, while the Mariana Trench is a convergent setting. The Indian Ocean includes spreading ridges and transform offsets; a basin-scale label should not hide local plate geometry."
+          ],
+          "bullets": [
+            "Arrow direction chosen reference frame ki relative motion hoti hai.",
+            "Plate boundaries width aur complexity wali zones hain, infinitely thin lines nahi."
+          ]
+        },
+        {
+          "id": "rate",
+          "heading": "Turning a plate rate into geological distance",
+          "paragraphs": [
+            "A rate becomes intuitive when multiplied by a geological interval. If a boundary opens at 6 cm/year for 1 million years, the one-sided displacement in the simple example is 60 km. Real spreading rates may be half-rates or full rates depending on the wording, and reference frames must be explicit.",
+            "Seafloor spreading also interacts with cooling, subsidence, hydrothermal circulation and sediment cover. A geometric animation shows relative motion; it does not determine crustal composition or local hazard probability by itself."
+          ],
+          "bullets": [
+            "Reported rate full spreading hai ya half spreading, yeh poochna zaroori hai.",
+            "Unit conversion geological argument ka part hai, cosmetic step nahi."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Plate tectonics tab persuasive banti hai jab different observations same story batate hain: matching geological patterns, ridges par young crust, magnetic reversals, earthquake belts aur trenches/transforms ki geometry. Seafloor spreading larger theory ka ek mechanism hai, all plate motion ka synonym nahi.",
+      "sections": [
+        {
+          "id": "evidence",
+          "heading": "Continental drift se testable theory tak",
+          "paragraphs": [
+            "A correlation is evidence, not a complete mechanism by itself.",
+            "Magnetic stripes record field history through rock formation and magnetization, not painted lines on the seabed."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Divergent, convergent aur transform boundaries",
+          "paragraphs": [
+            "The arrow direction is relative motion in a chosen reference frame.",
+            "Plate boundaries are zones with width and complexity, not infinitely thin lines."
+          ]
+        },
+        {
+          "id": "rate",
+          "heading": "Plate rate ko geological distance mein convert karna",
+          "paragraphs": [
+            "Always ask whether a reported rate is full spreading or half spreading.",
+            "Unit conversion is part of the geological argument, not a cosmetic step."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Seafloor spreading",
+      "definition": {
+        "en": "Formation and outward movement of new oceanic crust at a divergent boundary.",
+        "hinglish": "Divergent boundary par new oceanic crust ka formation aur outward movement."
+      }
+    },
+    {
+      "term": "Magnetic anomaly",
+      "definition": {
+        "en": "A measured departure from a reference magnetic field that may reflect magnetized rock, geometry or processing.",
+        "hinglish": "Reference magnetic field se measured departure jo magnetized rock, geometry ya processing reflect kar sakta hai."
+      }
+    },
+    {
+      "term": "Transform boundary",
+      "definition": {
+        "en": "A plate boundary where relative motion is mainly parallel to the boundary.",
+        "hinglish": "Plate boundary jahan relative motion mainly boundary ke parallel hoti hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D02-M04-RATE",
+      "latex": "d = v t",
+      "caption": {
+        "en": "Distance from a plate rate depends on the stated rate, duration and reference frame.",
+        "hinglish": "Plate rate se distance stated rate, duration aur reference frame par depend karta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "one-sided model displacement",
+            "hinglish": "one-sided model displacement"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "plate speed",
+            "hinglish": "plate speed"
+          },
+          "unit": "cm/year",
+          "meaning": {
+            "en": "stated relative or half-spreading speed",
+            "hinglish": "stated relative ya half-spreading speed"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "duration",
+            "hinglish": "duration"
+          },
+          "unit": "year",
+          "meaning": {
+            "en": "geological time interval",
+            "hinglish": "geological time interval"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D02-M04-RATE",
+      "title": {
+        "en": "Estimate spreading distance over one million years",
+        "hinglish": "One million years mein spreading distance estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "v = 6 cm/year",
+          "hinglish": "v = 6 cm/year"
+        },
+        {
+          "en": "t = 1,000,000 years",
+          "hinglish": "t = 1,000,000 years"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Convert: 6 cm/year × 1,000,000 years = 6,000,000 cm.",
+          "hinglish": "Convert karo: 6 cm/year × 1,000,000 years = 6,000,000 cm."
+        },
+        {
+          "en": "Divide by 100,000 cm/km: d = 60 km.",
+          "hinglish": "100,000 cm/km se divide karo: d = 60 km."
+        },
+        {
+          "en": "Label this as one-sided displacement for the stated rate, not automatically the full ridge opening.",
+          "hinglish": "Ise stated rate ka one-sided displacement label karo, automatically full ridge opening nahi."
+        }
+      ],
+      "result": {
+        "en": "The one-sided model distance is 60 km.",
+        "hinglish": "One-sided model distance 60 km hai."
+      },
+      "interpretation": {
+        "en": "The result shows why centimetres per year produce basin-scale structure over millions of years.",
+        "hinglish": "Result dikhata hai ki millions of years mein centimetres per year basin-scale structure bana sakte hain."
+      },
+      "significantFigures": {
+        "en": "The conversion keeps two significant figures from the rate.",
+        "hinglish": "Conversion rate ke two significant figures retain karta hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D02-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make the selected marine-geology mechanism inspectable through a staged, low-memory visual with a static fallback.",
+        "hinglish": "Selected marine-geology mechanism ko staged, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Plate Tectonics and Seafloor Spreading: original marine-geology visual",
+        "hinglish": "Plate Tectonics and Seafloor Spreading: original marine-geology visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Plate Tectonics and Seafloor Spreading with labelled geological variables and evidence stages.",
+        "hinglish": "Plate Tectonics and Seafloor Spreading ke liye labelled geological variables aur evidence stages wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; geological context sources are listed below.",
+      "animationId": "D02-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D02-L2-M04-AN01",
+      "type": "plate-tectonics",
+      "title": {
+        "en": "Plate Tectonics and Seafloor Spreading visual model",
+        "hinglish": "Plate Tectonics and Seafloor Spreading visual model"
+      },
+      "mechanism": {
+        "en": "This original procedural visual isolates one marine-geology mechanism so the learner can step through observations, scale and interpretation boundaries.",
+        "hinglish": "Yeh original procedural visual ek marine-geology mechanism isolate karta hai taaki learner observations, scale aur interpretation boundaries ko step-through kar sake."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Evidence",
+            "hinglish": "Evidence"
+          },
+          "detail": {
+            "en": "Magnetic reversals, crustal ages and boundary patterns provide independent clues.",
+            "hinglish": "Magnetic reversals, crustal ages aur boundary patterns independent clues provide karte hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Divergence",
+            "hinglish": "Divergence"
+          },
+          "detail": {
+            "en": "Magma rises at a spreading centre and new oceanic crust is added in the model.",
+            "hinglish": "Spreading centre par magma rise hota hai aur model mein new oceanic crust add hoti hai."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Symmetry",
+            "hinglish": "Symmetry"
+          },
+          "detail": {
+            "en": "Bands move away from the ridge as a record of changing magnetic polarity.",
+            "hinglish": "Changing magnetic polarity ka record bands ridge se away move karte hain."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Reference",
+            "hinglish": "Reference"
+          },
+          "detail": {
+            "en": "The arrows are relative motion; rate, frame, age and uncertainty remain explicit.",
+            "hinglish": "Arrows relative motion hain; rate, frame, age aur uncertainty explicit rehte hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the static labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur static labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available without animation.",
+        "hinglish": "Labelled SVG, frame text, numerical example aur source boundary animation ke bina available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is a bounded teaching model, not a geological map, hazard forecast, survey product, mineral-resource estimate or emergency system.",
+          "hinglish": "Yeh bounded teaching model hai, geological map, hazard forecast, survey product, mineral-resource estimate ya emergency system nahi."
+        },
+        {
+          "en": "Vertical exaggeration, simplified geometry, missing data and non-unique causes are not resolved by the animation.",
+          "hinglish": "Vertical exaggeration, simplified geometry, missing data aur non-unique causes animation se resolve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine geophysicists compare bathymetry, magnetic stripes, heat flow and earthquake patterns to test plate-boundary interpretations.",
+      "hinglish": "Marine geophysicists bathymetry, magnetic stripes, heat flow aur earthquake patterns compare karke plate-boundary interpretations test karte hain."
+    },
+    {
+      "en": "A research vessel can combine multibeam mapping, magnetics, gravity and rock sampling across a ridge or transform zone.",
+      "hinglish": "Research vessel ridge ya transform zone across multibeam mapping, magnetics, gravity aur rock sampling combine kar sakta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Towed magnetometer, marine gravimeter, multibeam echo sounder, seismic system and dredge.",
+      "hinglish": "Towed magnetometer, marine gravimeter, multibeam echo sounder, seismic system aur dredge."
+    },
+    {
+      "en": "GPS, ship-motion sensors and navigation metadata connect observations to a reference frame.",
+      "hinglish": "GPS, ship-motion sensors aur navigation metadata observations ko reference frame se connect karte hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A striking bathymetric shape proves its geological origin.",
+        "hinglish": "Striking bathymetric shape apni geological origin prove karti hai."
+      },
+      "correction": {
+        "en": "Morphology is evidence for a hypothesis; independent data and scale are needed to test the cause.",
+        "hinglish": "Morphology hypothesis ke liye evidence hai; cause test karne ke liye independent data aur scale chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A geophysical anomaly is a direct picture of one material.",
+        "hinglish": "Geophysical anomaly ek material ki direct picture hoti hai."
+      },
+      "correction": {
+        "en": "Anomalies are responses to physical contrasts and can be non-unique.",
+        "hinglish": "Anomalies physical contrasts ka response hain aur non-unique ho sakte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A teaching model can be used as an operational survey or hazard decision.",
+        "hinglish": "Teaching model ko operational survey ya hazard decision mein use kar sakte hain."
+      },
+      "correction": {
+        "en": "Use it for concepts and evidence literacy; certified work requires project-specific data, standards and qualified review.",
+        "hinglish": "Ise concepts aur evidence literacy ke liye use karo; certified work ko project-specific data, standards aur qualified review chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "The lesson uses simplified, two-dimensional or low-resolution representations unless a dataset is explicitly labelled otherwise.",
+      "hinglish": "Lesson simplified, two-dimensional ya low-resolution representations use karta hai jab tak dataset explicitly otherwise labelled na ho."
+    },
+    {
+      "en": "Coordinates, depth references, units, scale and data provenance must be stated before a geological interpretation is trusted.",
+      "hinglish": "Geological interpretation trust karne se pehle coordinates, depth reference, units, scale aur data provenance state karna zaroori hai."
+    },
+    {
+      "en": "A geological feature can have several plausible causes; interpretation is evidence-weighted, not a single picture read as certainty.",
+      "hinglish": "Geological feature ke kai plausible causes ho sakte hain; interpretation evidence-weighted hoti hai, ek picture ko certainty nahi maana jata."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "These visuals do not predict earthquakes, eruptions, landslides, tsunamis or mining impacts.",
+      "hinglish": "Yeh visuals earthquakes, eruptions, landslides, tsunamis ya mining impacts predict nahi karte."
+    },
+    {
+      "en": "A teaching cross-section or terrain grid is not a certified chart, survey product, resource estimate or engineering decision.",
+      "hinglish": "Teaching cross-section ya terrain grid certified chart, survey product, resource estimate ya engineering decision nahi hai."
+    },
+    {
+      "en": "Small examples omit instrument response, datum transformations, processing choices, spatial aliasing and unresolved geology.",
+      "hinglish": "Small examples instrument response, datum transformations, processing choices, spatial aliasing aur unresolved geology omit karte hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Geophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Interprets geological structure from multiple geophysical observations and uncertainty.",
+        "hinglish": "Multiple geophysical observations aur uncertainty se geological structure interpret karta hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects seafloor processes, samples, maps and hypotheses into testable questions.",
+        "hinglish": "Seafloor processes, samples, maps aur hypotheses ko testable questions se connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Builds reproducible grids, anomaly products, provenance records and uncertainty summaries.",
+        "hinglish": "Reproducible grids, anomaly products, provenance records aur uncertainty summaries banata hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses geological context to interpret bathymetry while preserving charting and survey boundaries.",
+        "hinglish": "Geological context se bathymetry interpret karta hai aur charting/survey boundaries preserve karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D02-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Plate Tectonics and Seafloor Spreading relationship to compute the requested quantity.",
+        "hinglish": "Worked Plate Tectonics and Seafloor Spreading relationship use karke requested quantity compute karo."
+      },
+      "answer": 60,
+      "unit": "km",
+      "tolerance": 0.6,
+      "explanation": {
+        "en": "The worked example gives 60 km; show the equation, unit conversion, assumptions and interpretation.",
+        "hinglish": "Worked example 60 km deta hai; equation, unit conversion, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    },
+    {
+      "id": "D02-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence would you collect before using Plate Tectonics and Seafloor Spreading in a real marine-geology survey or expedition?",
+        "hinglish": "Real marine-geology survey ya expedition mein Plate Tectonics and Seafloor Spreading use karne se pehle kaunsa evidence collect karoge?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the region, reference, platform, units, quality state, uncertainty, independent check and what the model does not claim.",
+        "hinglish": "Region, reference, platform, units, quality state, uncertainty, independent check aur model kya claim nahi karta name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D02 geological model, the observation provenance and the listed NOAA/NCEI, GEBCO, USGS, WHOI or ISA sources."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Plate Tectonics and Seafloor Spreading is a scoped marine-geology model, not the whole Earth system.",
+      "Source type, scale, datum, units, uncertainty and interpretation status travel with every number or map.",
+      "Use visuals to reason, then check independent evidence and limitations before making a field claim."
+    ],
+    "hinglish": [
+      "Plate Tectonics and Seafloor Spreading scoped marine-geology model hai, poora Earth system nahi.",
+      "Har number ya map ke saath source type, scale, datum, units, uncertainty aur interpretation status rakho.",
+      "Visual se reasoning karo, phir field claim se pehle independent evidence aur limitations check karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D02-L2-M04-F01",
+      "front": {
+        "en": "What boundary must be stated for Plate Tectonics and Seafloor Spreading?",
+        "hinglish": "Plate Tectonics and Seafloor Spreading ke liye kaunsi boundary state karni chahiye?"
+      },
+      "back": {
+        "en": "Region, scale, datum, observation type and what the model does not claim.",
+        "hinglish": "Region, scale, datum, observation type aur model kya claim nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L2-M04-F02",
+      "front": {
+        "en": "Why do geophysical interpretations need independent evidence?",
+        "hinglish": "Geophysical interpretations ko independent evidence kyun chahiye?"
+      },
+      "back": {
+        "en": "Different geological structures can create similar signals; independent observations reduce but do not erase non-uniqueness.",
+        "hinglish": "Different geological structures similar signals create kar sakte hain; independent observations non-uniqueness reduce karte hain, erase nahi."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    },
+    {
+      "id": "D02-L2-M04-F03",
+      "front": {
+        "en": "What is the safe academic boundary?",
+        "hinglish": "Safe academic boundary kya hai?"
+      },
+      "back": {
+        "en": "Use the lesson for concepts and evidence literacy; do not turn it into operational survey, hazard, resource or emergency guidance.",
+        "hinglish": "Lesson ko concepts aur evidence literacy ke liye use karo; ise operational survey, hazard, resource ya emergency guidance mat banao."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions and the listed D02 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-USGS-DYNAMIC-EARTH-2026",
+      "authority": "U.S. Geological Survey",
+      "title": "This Dynamic Earth: Developing the theory of plate tectonics",
+      "urlOrDoi": "https://pubs.usgs.gov/gip/dynamic/developing.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-EARTH-STRUCTURE",
+        "D02-C-PLATE-EVIDENCE",
+        "D02-C-SEAFLOOR-SPREADING"
+      ],
+      "scopeAndLimitations": {
+        "en": "USGS describes the evidence that connected seafloor mapping, magnetic reversals, seafloor spreading and plate-boundary patterns; it is an educational overview, not a local hazard assessment.",
+        "hinglish": "USGS connected seafloor mapping, magnetic reversals, seafloor spreading aur plate-boundary patterns ki evidence describe karta hai; yeh educational overview hai, local hazard assessment nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-USGS-PLATE-SPEED-2026",
+      "authority": "U.S. Geological Survey",
+      "title": "How fast do tectonic plates move?",
+      "urlOrDoi": "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-PLATE-RATE",
+        "D02-C-GEOLOGICAL-TIME"
+      ],
+      "scopeAndLimitations": {
+        "en": "USGS gives scale context for plate motion and explains that GPS and magnetic records constrain rates; rates vary by plate and location.",
+        "hinglish": "USGS plate motion ka scale context aur GPS/magnetic records se rates constrain karna explain karta hai; rates plate aur location ke hisaab se vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-MID-ATLANTIC-RIDGE-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Watch Live: NOAA Explorers Dive Into the Mysteries of the Mid-Atlantic Ridge",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/news/noaa-dives-mid-atlantic-ridge/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-MID-ATLANTIC-RIDGE",
+        "D02-C-VENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes the Mid-Atlantic Ridge as a divergent boundary with volcanic, earthquake and hydrothermal-vent context; the expedition page is not a complete ridge catalogue.",
+        "hinglish": "NOAA Mid-Atlantic Ridge ko divergent boundary aur volcanic, earthquake aur hydrothermal-vent context ke saath describe karta hai; expedition page complete ridge catalogue nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-VENTS-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "Hydrothermal Vents Fact Sheet",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-VENTS",
+        "D02-C-INDIAN-OCEAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "The fact sheet describes vent formation near spreading systems and subduction zones, including ridge systems in the Indian Ocean; distribution and activity status require source-specific checking.",
+        "hinglish": "Fact sheet spreading systems aur subduction zones ke paas vent formation, Indian Ocean ridge systems samet, describe karta hai; distribution aur activity status source-specific checking maangte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WHOI-INDIAN-VENTS-2017",
+      "authority": "Woods Hole Oceanographic Institution / IIOE2",
+      "title": "Hydrothermal activity is widespread in the Indian Ocean",
+      "urlOrDoi": "https://web.whoi.edu/iioe2/wp-content/uploads/sites/90/2017/09/Humphris_Indian_Ocean_talk.pdf",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D02-C-INDIAN-OCEAN",
+        "D02-C-VENTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "This presentation is used as a regional case-study lead for Indian Ocean vent settings; specific site counts and status require checking against current primary datasets.",
+        "hinglish": "Yeh presentation Indian Ocean vent settings ke regional case-study lead ke liye use hoti hai; specific site counts aur status current primary datasets se check karne honge."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D02 authored batch: 3 bilingual explanatory sections, a marine-geology visual and a numerical example are recorded. Scientific, source-passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D02-L1-M01-C01-L01",
+    "D02-L3-M08-C01-L01"
+  ]
+}
