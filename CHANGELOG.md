@@ -3,7 +3,7 @@
 ## 0.17.0 — Phase 10 D10 Oceanographic Instruments & Sensors batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D10 lesson packages covering instrument families, CTD and Niskin sampling, ADCP, Argo, drifting/moored buoys, tide and wave sensors, pressure/temperature/conductivity, oxygen, pH, fluorometry, turbidity, cameras, hydrophones, telemetry, data loggers, calibration, uncertainty, biofouling and observatories.
-- Added eight procedural instrument SVG visuals, a searchable 23-entry equipment encyclopedia, and four bounded laboratories for CTD profiles, ADCP current bins, sensor calibration and buoy monitoring.
+- Added seven procedural instrument SVG visuals, a searchable 23-entry equipment encyclopedia, and four bounded laboratories for CTD profiles, ADCP current bins, sensor calibration and buoy monitoring.
 - Added checked NOAA Ocean Exploration, OOI, Argo, NOAA NDBC/Tides and Ocean Best Practices source candidates plus two clearly synthetic, locally bundled CTD/buoy datasets with units, quality labels and limitations; no manufacturer specifications or live products are inferred.
 - Added D10 schema/registry, numerical/source, bilingual-parity, provenance and Playwright coverage; all D10 packages remain `needs-verification` pending human scientific, language, accessibility and field-boundary review.
 

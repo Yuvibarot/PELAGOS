@@ -115,7 +115,7 @@
 - [ ] Human-review D09 pressure and buoyancy reasoning, vehicle status dates, Alvin/OceanX/Limiting Factor/Trieste/MATSYA-6000 wording, source passages, numerical answers, pilot-pathway claims, bilingual naturalness, accessibility and the explicit no-design/no-emergency boundary before publication.
 
 - [x] Author the D10 batch: one substantive bilingual package for each of its 11 modules, covering CTD, ADCP, Argo, drifting and moored buoys, tide and wave sensors, chemical/optical/acoustic sensors, samplers, cameras, hydrophones, loggers, telemetry, calibration, uncertainty, biofouling and observatories.
-- [x] Add eight procedural D10 instrument SVG visuals for families, sensor response, CTD profiles, sampling payloads, quality workflows, calibration, and observatory integration.
+- [x] Add seven procedural D10 instrument SVG visuals for families, sensor response, CTD profiles, sampling payloads, quality workflows, calibration, and observatory integration.
 - [x] Add a searchable local equipment encyclopedia plus four bounded D10 laboratories: CTD profile, ADCP current visualization, sensor calibration and ocean buoy monitoring.
 - [x] Add checked NOAA, OOI, Argo, NOAA NDBC/Tides and Ocean Best Practices source candidates, two clearly synthetic sensor CSVs and practical interpretation exercises.
 - [x] Validate D10 record structure, stable IDs, prerequisites, equations, numerical answers, source candidates, bilingual parity, synthetic-data labels and non-operational boundaries.
