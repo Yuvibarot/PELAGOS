@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.11.0 — Phase 05 D04 GIS & Geospatial Engineering batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D04 lesson packages covering GIS fundamentals, spatial thinking, vector/raster data, topology, spatial databases, CRS and projections, datum transformations, georeferencing, digitization, joins, buffers, overlays, interpolation, terrain, DEMs, 3D GIS, uncertainty, web mapping and marine spatial planning.
+- Added five procedural geospatial SVG visual types and a bounded local GIS map explorer with selectable layers, coordinate inspection, style changes, measurements and simplified spatial operations.
+- Added a local mixed-provenance GeoJSON layer pack: four observed WOD points plus clearly labelled illustrative coastline, protected-area, cable-route and bathymetry geometries; no illustrative feature is presented as an authority dataset.
+- Added a six-deliverable GIS portfolio capstone covering coastline mapping, MPA overlay, bathymetric visualization, cable-route screening and ocean monitoring with explicit non-navigation/non-regulatory boundaries.
+- Added checked QGIS, IETF GeoJSON, OGC GeoPackage/GeoTIFF, Esri Shapefile, PostGIS, Unidata NetCDF, Natural Earth, NOAA NCEI and GEBCO source candidates; all D04 records remain `needs-verification` pending human review.
+- Added schema, registry, unit and Playwright coverage for D04 visuals, the local GIS laboratory, mixed-data provenance and capstone validation.
+
 ## 0.10.0 — Phase 05 D03 Hydrography & Ocean Mapping batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D03 lesson packages covering hydrography fundamentals, survey objectives, nautical charts, bathymetry, geodesy, datums, tidal and sound-speed corrections, positioning, motion compensation, single-beam, multibeam, side-scan, survey planning, coverage, calibration, uncertainty, QA/QC, point clouds, gridding, contours, classification, data management, GEBCO, Seabed 2030 and professional mapping case studies.

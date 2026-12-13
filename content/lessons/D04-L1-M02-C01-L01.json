@@ -1,0 +1,753 @@
+{
+  "contentType": "lesson",
+  "id": "D04-L1-M02-C01-L01",
+  "title": {
+    "en": "Layers and Spatial Questions",
+    "hinglish": "Layers and Spatial Questions"
+  },
+  "departmentId": "D04",
+  "levelId": "D04-L1",
+  "moduleId": "D04-L1-M02",
+  "chapterId": "D04-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 52,
+  "prerequisites": [
+    {
+      "id": "D04-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Layers and Spatial Questions with explicit geometry, attributes, CRS, scale and provenance boundaries.",
+      "hinglish": "Layers and Spatial Questions ko explicit geometry, attributes, CRS, scale aur provenance boundaries ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Layers and Spatial Questions example while preserving units, coordinate conventions, assumptions and significant figures.",
+      "hinglish": "Layers and Spatial Questions ka numerical example solve karke units, coordinate conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Apply Layers and Spatial Questions to marine mapping, QGIS workflows, ocean monitoring or spatial planning without turning the lesson into an operational or regulatory product.",
+      "hinglish": "Layers and Spatial Questions ko marine mapping, QGIS workflows, ocean monitoring ya spatial planning par apply karo bina lesson ko operational ya regulatory product banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "GIS turns a broad question into layers that can be compared: where are observations, what surrounds them, which features overlap, and what attributes explain the pattern? Vector geometry represents discrete objects; raster cells represent a field sampled over space. Both are useful, and both can mislead when their resolution, topology or attributes are ignored.",
+      "sections": [
+        {
+          "id": "models",
+          "heading": "Vector, raster and attributes",
+          "paragraphs": [
+            "Points, lines and polygons are vector geometries with tables of attributes. A bathymetry or temperature surface is often raster-like: every cell has a value, cell size and reference. A layer is not only what is drawn; its fields, no-data values, date, CRS and source determine how it can be analysed.",
+            "A vector layer is useful for discrete objects; a raster is useful for a spatial field when that representation fits the question."
+          ],
+          "bullets": [
+            "Use cell size, no-data rules and attributes as part of the interpretation.",
+            "Choose the representation that answers the question rather than the format that looks easiest."
+          ]
+        },
+        {
+          "id": "topology",
+          "heading": "Topology prevents impossible relationships",
+          "paragraphs": [
+            "Topology describes relationships such as shared boundaries, connected lines and polygons without gaps or overlaps. A cable route can be a connected line, while neighbouring management polygons may be expected to share edges. A visually small gap can change an overlay result, and duplicate boundaries can double-count an area.",
+            "Topology rules are project-specific; do not impose a rule without stating the intended use."
+          ],
+          "bullets": [
+            "Topology rules project-specific hote hain; intended use state kiye bina rule impose mat karo."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "QGIS layer and attribute walkthrough",
+          "paragraphs": [
+            "Load the D04 GeoJSON, open the Layers panel and inspect one feature with the Identify tool. Filter the attribute table by `layer` or `source_status`, then change a categorical style. Notice that filtering changes what is displayed but does not repair coordinates or provenance. For a real project, export a documented copy rather than overwriting source evidence.",
+            "Record filter expression, selected features and export date."
+          ],
+          "bullets": [
+            "Filter expression, selected features aur export date record karo."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "GIS broad question ko compare hone wali layers mein turn karta hai: observations kahan hain, unke around kya hai, kaunse features overlap karte hain aur pattern explain karne wale attributes kya hain? Vector geometry discrete objects represent karti hai; raster cells space par sampled field represent karte hain. Dono useful hain aur dono mislead kar sakte hain agar resolution, topology ya attributes ignore hon.",
+      "sections": [
+        {
+          "id": "models",
+          "heading": "Vector, raster aur attributes",
+          "paragraphs": [
+            "Points, lines aur polygons vector geometries hain jinke saath attribute tables hoti hain. Bathymetry ya temperature surface aksar raster-like hoti hai: har cell ka value, cell size aur reference hota hai. Layer sirf drawing nahi; fields, no-data values, date, CRS aur source decide karte hain analysis kaise hoga.",
+            "Discrete objects ke liye vector layer useful hai; spatial field ke liye raster useful hai jab representation question ko fit kare."
+          ],
+          "bullets": [
+            "Cell size, no-data rules aur attributes ko interpretation ka part samjho.",
+            "Jo format easiest dikhe uske bajay question answer karne wali representation choose karo."
+          ]
+        },
+        {
+          "id": "topology",
+          "heading": "Topology impossible relationships ko rokta hai",
+          "paragraphs": [
+            "Topology shared boundaries, connected lines aur gaps/overlaps ke bina polygons jaise relationships describe karta hai. Cable route connected line ho sakta hai, jabki neighbouring management polygons shared edges expect kar sakte hain. Chhota visual gap overlay result change kar sakta hai, aur duplicate boundaries area ko double-count kar sakti hain.",
+            "A topology error is evidence for review, not automatic proof of bad science."
+          ],
+          "bullets": [
+            "Topology error review ka evidence hai, bad science ka automatic proof nahi."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "QGIS layer aur attribute walkthrough",
+          "paragraphs": [
+            "D04 GeoJSON load karo, Layers panel open karo aur Identify tool se ek feature inspect karo. Attribute table ko `layer` ya `source_status` se filter karo, phir categorical style change karo. Dhyan do filtering display change karta hai par coordinates ya provenance repair nahi karta. Real project mein source evidence overwrite karne ke bajay documented copy export karo.",
+            "Use layer names that explain geometry, time and status."
+          ],
+          "bullets": [
+            "Geometry, time aur status explain karne wale layer names use karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Vector",
+      "definition": {
+        "en": "A spatial representation using points, lines or polygons with attributes.",
+        "hinglish": "Attributes ke saath points, lines ya polygons use karne wali spatial representation."
+      }
+    },
+    {
+      "term": "Raster",
+      "definition": {
+        "en": "A grid of cells carrying values across an area.",
+        "hinglish": "Area ke across values carry karne wali cells ki grid."
+      }
+    },
+    {
+      "term": "Topology",
+      "definition": {
+        "en": "Rules and relationships describing how geometries connect, meet or overlap.",
+        "hinglish": "Geometries kaise connect, meet ya overlap karti hain, uske rules aur relationships."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D04-M02-AREA",
+      "latex": "A = W H",
+      "caption": {
+        "en": "A rectangular teaching extent has area equal to width times height.",
+        "hinglish": "Rectangular teaching extent ka area width ko height se multiply karke milta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": {
+            "en": "area",
+            "hinglish": "area"
+          },
+          "unit": "km²",
+          "meaning": {
+            "en": "area of the stated rectangle",
+            "hinglish": "stated rectangle ka area"
+          }
+        },
+        {
+          "symbol": "W",
+          "name": {
+            "en": "width",
+            "hinglish": "width"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "east-west extent",
+            "hinglish": "east-west extent"
+          }
+        },
+        {
+          "symbol": "H",
+          "name": {
+            "en": "height",
+            "hinglish": "height"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "north-south extent",
+            "hinglish": "north-south extent"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D04-M02-AREA",
+      "title": {
+        "en": "Estimate a rectangular analysis extent",
+        "hinglish": "Rectangular analysis extent estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "Width W = 2 km",
+          "hinglish": "Width W = 2 km"
+        },
+        {
+          "en": "Height H = 3 km",
+          "hinglish": "Height H = 3 km"
+        }
+      ],
+      "steps": [
+        {
+          "en": "A = W H.",
+          "hinglish": "A = W H."
+        },
+        {
+          "en": "A = 2 km × 3 km = 6 km².",
+          "hinglish": "A = 2 km × 3 km = 6 km²."
+        }
+      ],
+      "result": {
+        "en": "The rectangular extent is 6 km² before masking or overlay.",
+        "hinglish": "Masking ya overlay se pehle rectangular extent 6 km² hai."
+      },
+      "interpretation": {
+        "en": "Real polygon area depends on geometry, CRS and geodesic or projected measurement method.",
+        "hinglish": "Real polygon area geometry, CRS aur geodesic ya projected measurement method par depend karta hai."
+      },
+      "significantFigures": {
+        "en": "The result is an exact teaching multiplication but not a claim about the irregular local layers.",
+        "hinglish": "Result exact teaching multiplication hai, irregular local layers ka claim nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D04-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one geospatial representation, transformation, analysis or provenance decision inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek geospatial representation, transformation, analysis ya provenance decision ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Layers and Spatial Questions: original educational GIS visual",
+        "hinglish": "Layers and Spatial Questions: original educational GIS visual"
+      },
+      "altText": {
+        "en": "An annotated procedural GIS visualization for Layers and Spatial Questions with labelled layers, coordinates, operations and limitations.",
+        "hinglish": "Layers and Spatial Questions ke liye labelled layers, coordinates, operations aur limitations wala annotated procedural GIS visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; GIS context sources are listed below.",
+      "animationId": "D04-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D04-L1-M02-AN01",
+      "type": "gis-layer-stack",
+      "title": {
+        "en": "Layers and Spatial Questions visual model",
+        "hinglish": "Layers and Spatial Questions visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a GIS representation, CRS decision, spatial operation or reproducibility boundary with a readable static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG GIS representation, CRS decision, spatial operation ya reproducibility boundary ko readable static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Question",
+            "hinglish": "Question"
+          },
+          "detail": {
+            "en": "Start with a spatial question, not a decorative basemap.",
+            "hinglish": "Decorative basemap se nahi, spatial question se start karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Layers",
+            "hinglish": "Layers"
+          },
+          "detail": {
+            "en": "Geometry, attributes, time and provenance form a layer.",
+            "hinglish": "Geometry, attributes, time aur provenance ek layer banate hain."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Inspect",
+            "hinglish": "Inspect"
+          },
+          "detail": {
+            "en": "Coordinate reference and scale determine what a measurement means.",
+            "hinglish": "Coordinate reference aur scale decide karte hain measurement ka meaning."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Decide",
+            "hinglish": "Decide"
+          },
+          "detail": {
+            "en": "A map communicates evidence; it does not manufacture certainty.",
+            "hinglish": "Map evidence communicate karta hai; certainty manufacture nahi karta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; no automatic motion is required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a full GIS engine, authoritative map, legal boundary, route approval, survey product or environmental decision system.",
+          "hinglish": "Yeh educational model hai, full GIS engine, authoritative map, legal boundary, route approval, survey product ya environmental decision system nahi."
+        },
+        {
+          "en": "Simplified geometry, limited local data, omitted uncertainty and software-version differences are not solved by the visual.",
+          "hinglish": "Simplified geometry, limited local data, omitted uncertainty aur software-version differences visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D04-GIS-SAMPLE-LAYERS-01",
+      "title": {
+        "en": "Local GIS layer pack: observed points plus teaching geometries",
+        "hinglish": "Local GIS layer pack: observed points plus teaching geometries"
+      },
+      "description": {
+        "en": "A small offline GeoJSON FeatureCollection for learning layer selection, coordinate inspection, styling and spatial-analysis vocabulary. Four point features reuse the observed WOD sample; coastline, protected-area, cable-route and bathymetry geometries are explicitly illustrative.",
+        "hinglish": "Layer selection, coordinate inspection, styling aur spatial-analysis vocabulary seekhne ke liye small offline GeoJSON FeatureCollection. Four point features observed WOD sample reuse karte hain; coastline, protected-area, cable-route aur bathymetry geometries explicitly illustrative hain."
+      },
+      "provenance": {
+        "en": "Mixed-provenance teaching asset: four points transcribed from NOAA NCEI WOD sample output; remaining geometries authored by PELAGOS for local interaction practice. All features use GeoJSON longitude/latitude coordinates in WGS 84.",
+        "hinglish": "Mixed-provenance teaching asset: four points NOAA NCEI WOD sample output se transcribe hain; remaining geometries PELAGOS ne local interaction practice ke liye author kiye hain. Saare features WGS 84 GeoJSON longitude/latitude coordinates use karte hain."
+      },
+      "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt",
+      "sourceCredit": "NOAA NCEI WOD sample points plus original PELAGOS teaching geometries; Natural Earth is an optional public-domain comparison source.",
+      "assetPath": "content/data/D04-gis-sample-layers.geojson",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "layer_id",
+          "label": {
+            "en": "layer",
+            "hinglish": "layer"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "geometry",
+          "label": {
+            "en": "geometry",
+            "hinglish": "geometry"
+          },
+          "unit": "type"
+        },
+        {
+          "id": "feature_count",
+          "label": {
+            "en": "feature count",
+            "hinglish": "feature count"
+          },
+          "unit": "count"
+        },
+        {
+          "id": "source_status",
+          "label": {
+            "en": "source status",
+            "hinglish": "source status"
+          },
+          "unit": "state"
+        },
+        {
+          "id": "crs",
+          "label": {
+            "en": "coordinate reference",
+            "hinglish": "coordinate reference"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "fields",
+          "label": {
+            "en": "example fields",
+            "hinglish": "example fields"
+          },
+          "unit": "names"
+        }
+      ],
+      "rows": [
+        {
+          "id": "observations",
+          "values": [
+            "observations",
+            "Point",
+            "4",
+            "observed extract",
+            "EPSG:4326",
+            "longitude, latitude, date, depth, temperature"
+          ]
+        },
+        {
+          "id": "coastline",
+          "values": [
+            "coastline",
+            "LineString",
+            "1",
+            "illustrative",
+            "EPSG:4326",
+            "layer, label, source_status"
+          ]
+        },
+        {
+          "id": "protected",
+          "values": [
+            "protected",
+            "Polygon",
+            "1",
+            "illustrative",
+            "EPSG:4326",
+            "layer, label, source_status"
+          ]
+        },
+        {
+          "id": "cable",
+          "values": [
+            "cable",
+            "LineString",
+            "1",
+            "illustrative",
+            "EPSG:4326",
+            "layer, label, source_status"
+          ]
+        },
+        {
+          "id": "bathymetry",
+          "values": [
+            "bathymetry",
+            "Polygon cells",
+            "6",
+            "illustrative",
+            "EPSG:4326",
+            "depth_m, cell_status, source_status"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local teaching GeoJSON mixes four observed WOD points with clearly labelled author-created illustrative geometries; it is not a coastline, MPA, cable or bathymetry authority dataset.",
+          "hinglish": "Local teaching GeoJSON four observed WOD points ko clearly labelled author-created illustrative geometries ke saath mix karta hai; yeh coastline, MPA, cable ya bathymetry authority dataset nahi hai."
+        },
+        {
+          "en": "Map measurements in geographic degrees are not automatically metres; projection, datum, geodesic method and area of use must be stated.",
+          "hinglish": "Geographic degrees mein map measurements automatically metres nahi hote; projection, datum, geodesic method aur area of use state karna zaroori hai."
+        },
+        {
+          "en": "Interpolation, styling, buffering and overlay create derived results whose uncertainty and validity depend on the inputs and method.",
+          "hinglish": "Interpolation, styling, buffering aur overlay derived results create karte hain jinki uncertainty aur validity inputs aur method par depend karti hai."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine spatial planning compares habitats, shipping, fishing, cables and protected-area proposals as separate layers.",
+      "hinglish": "Marine spatial planning habitats, shipping, fishing, cables aur protected-area proposals ko separate layers ke roop mein compare karti hai."
+    },
+    {
+      "en": "A survey processor uses attributes and topology checks to keep linework connected and feature identities traceable.",
+      "hinglish": "Survey processor attributes aur topology checks use karke linework connected aur feature identities traceable rakhta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "QGIS Layers panel, attribute table, Identify tool, selection/filter tools and topology or geometry-checking tools.",
+      "hinglish": "QGIS Layers panel, attribute table, Identify tool, selection/filter tools aur topology ya geometry-checking tools."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "If two layers line up on screen, their CRS and measurements must be correct.",
+        "hinglish": "Agar do layers screen par align hoti hain to unka CRS aur measurement correct hona hi chahiye."
+      },
+      "correction": {
+        "en": "On-the-fly display can hide source-CRS or analysis mistakes; inspect each layer CRS and transform before processing.",
+        "hinglish": "On-the-fly display source-CRS ya analysis mistakes hide kar sakta hai; processing se pehle har layer CRS aur transform inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A more detailed map is always more accurate.",
+        "hinglish": "Zyada detailed map hamesha zyada accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, scale, positional accuracy, attribute quality and date are different properties.",
+        "hinglish": "Resolution, scale, positional accuracy, attribute quality aur date alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A buffer or interpolation creates new measured evidence.",
+        "hinglish": "Buffer ya interpolation naya measured evidence create karta hai."
+      },
+      "correction": {
+        "en": "These are derived operations; they require assumptions, input quality and an explicit uncertainty statement.",
+        "hinglish": "Yeh derived operations hain; inhe assumptions, input quality aur explicit uncertainty statement chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A GIS result is meaningful only when geometry, attributes, CRS, scale, time, provenance and intended use travel together.",
+      "hinglish": "GIS result tabhi meaningful hota hai jab geometry, attributes, CRS, scale, time, provenance aur intended use saath travel karein."
+    },
+    {
+      "en": "The D04 laboratory uses a small local feature collection and bounded calculations; it is not a full GIS engine or a legal boundary service.",
+      "hinglish": "D04 laboratory small local feature collection aur bounded calculations use karti hai; yeh full GIS engine ya legal boundary service nahi hai."
+    },
+    {
+      "en": "QGIS menu paths and software behavior can change with release, provider and operating system; verify the local installation before following a tutorial.",
+      "hinglish": "QGIS menu paths aur software behavior release, provider aur operating system ke saath change ho sakte hain; tutorial follow karne se pehle local installation verify karo."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local teaching GeoJSON mixes four observed WOD points with clearly labelled author-created illustrative geometries; it is not a coastline, MPA, cable or bathymetry authority dataset.",
+      "hinglish": "Local teaching GeoJSON four observed WOD points ko clearly labelled author-created illustrative geometries ke saath mix karta hai; yeh coastline, MPA, cable ya bathymetry authority dataset nahi hai."
+    },
+    {
+      "en": "Map measurements in geographic degrees are not automatically metres; projection, datum, geodesic method and area of use must be stated.",
+      "hinglish": "Geographic degrees mein map measurements automatically metres nahi hote; projection, datum, geodesic method aur area of use state karna zaroori hai."
+    },
+    {
+      "en": "Interpolation, styling, buffering and overlay create derived results whose uncertainty and validity depend on the inputs and method.",
+      "hinglish": "Interpolation, styling, buffering aur overlay derived results create karte hain jinki uncertainty aur validity inputs aur method par depend karti hai."
+    },
+    {
+      "en": "All maps, layers, measurements and projects in this batch are educational and unsuitable for navigation, regulatory boundaries, route approval or engineering decisions.",
+      "hinglish": "Is batch ke saare maps, layers, measurements aur projects educational hain aur navigation, regulatory boundaries, route approval ya engineering decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine GIS Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds, checks and communicates spatial layers for surveys, habitat, infrastructure and monitoring decisions.",
+        "hinglish": "Surveys, habitat, infrastructure aur monitoring decisions ke liye spatial layers build, check aur communicate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reliable data models, CRS metadata, spatial indexes, transformations and reproducible pipelines.",
+        "hinglish": "Reliable data models, CRS metadata, spatial indexes, transformations aur reproducible pipelines design karta hai."
+      }
+    },
+    {
+      "role": "Cartographer / Web Mapping Developer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Turns spatial evidence into legible maps and browser interfaces while preserving scale, provenance and uncertainty.",
+        "hinglish": "Spatial evidence ko legible maps aur browser interfaces mein turn karta hai, scale, provenance aur uncertainty preserve karte hue."
+      }
+    },
+    {
+      "role": "Ocean Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Combines raster, vector and observation data to analyse marine patterns without confusing interpolation with measurement.",
+        "hinglish": "Raster, vector aur observation data combine karke marine patterns analyse karta hai bina interpolation ko measurement samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D04-L1-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Layers and Spatial Questions relationship to compute the requested quantity.",
+        "hinglish": "Worked Layers and Spatial Questions relationship use karke requested quantity compute karo."
+      },
+      "answer": 6,
+      "unit": "km²",
+      "tolerance": 0.12,
+      "explanation": {
+        "en": "The worked example gives approximately 6 km²; show the equation, CRS/units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 6 km² deta hai; equation, CRS/units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    },
+    {
+      "id": "D04-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Layers and Spatial Questions in a professional marine GIS workflow?",
+        "hinglish": "Professional marine GIS workflow mein Layers and Spatial Questions use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check and educational boundary.",
+        "hinglish": "Question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check aur educational boundary name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Layers and Spatial Questions is a scoped GIS model, not an authoritative map, legal boundary or operational decision product.",
+      "Carry geometry, attributes, CRS, scale, date, provenance, processing method and uncertainty with every result.",
+      "Use the QGIS walkthrough and local laboratory to reason, then consult official documentation and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Layers and Spatial Questions scoped GIS model hai, authoritative map, legal boundary ya operational decision product nahi.",
+      "Har result ke saath geometry, attributes, CRS, scale, date, provenance, processing method aur uncertainty rakho.",
+      "QGIS walkthrough aur local laboratory se reasoning karo, phir professional claim se pehle official documentation aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D04-L1-M02-F01",
+      "front": {
+        "en": "What must travel with a Layers and Spatial Questions result?",
+        "hinglish": "Layers and Spatial Questions result ke saath kya travel karna chahiye?"
+      },
+      "back": {
+        "en": "Geometry, attributes, CRS, scale, date, source, processing method and limitations.",
+        "hinglish": "Geometry, attributes, CRS, scale, date, source, processing method aur limitations."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L1-M02-F02",
+      "front": {
+        "en": "Why can a visually aligned map still be wrong?",
+        "hinglish": "Visually aligned map phir bhi wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "On-the-fly display, generalized scale, datum mismatch or unknown provenance can hide analysis limits.",
+        "hinglish": "On-the-fly display, generalized scale, datum mismatch ya unknown provenance analysis limits hide kar sakte hain."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L1-M02-F03",
+      "front": {
+        "en": "What does the D04 lab not provide?",
+        "hinglish": "D04 lab kya provide nahi karti?"
+      },
+      "back": {
+        "en": "It does not provide a GIS engine, authoritative boundaries, navigation, permitting, route approval or environmental decisions.",
+        "hinglish": "Yeh GIS engine, authoritative boundaries, navigation, permitting, route approval ya environmental decisions provide nahi karti."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-QGIS-344-MANUAL-2026",
+      "authority": "QGIS Project",
+      "title": "QGIS 3.44 User Guide",
+      "urlOrDoi": "https://docs.qgis.org/3.44/en/docs/user_manual/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-QGIS",
+        "D04-C-LAYERS",
+        "D04-C-FORMATS",
+        "D04-C-WEB-MAPS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The official user guide documents QGIS workflows, supported raster/vector data, processing and 3D capabilities. Menu names and behavior can change between releases.",
+        "hinglish": "Official QGIS user guide QGIS workflows, raster/vector data, processing aur 3D capabilities document karta hai. Release ke saath menu names aur behavior change ho sakte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IETF-RFC7946-2026",
+      "authority": "Internet Engineering Task Force",
+      "title": "RFC 7946: The GeoJSON Format",
+      "urlOrDoi": "https://datatracker.ietf.org/doc/rfc7946/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOJSON",
+        "D04-C-CRS"
+      ],
+      "scopeAndLimitations": {
+        "en": "RFC 7946 specifies GeoJSON and restricts its coordinate reference system to WGS 84 longitude/latitude coordinates; it is not a universal CRS container.",
+        "hinglish": "RFC 7946 GeoJSON specify karta hai aur WGS 84 longitude/latitude coordinates tak CRS restrict karta hai; yeh universal CRS container nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OGC-GEOPACKAGE-140-2026",
+      "authority": "Open Geospatial Consortium",
+      "title": "GeoPackage Encoding Standard 1.4.0",
+      "urlOrDoi": "https://www.ogc.org/standards/geopackage/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOPACKAGE",
+        "D04-C-OFFLINE-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "OGC defines GeoPackage as an open SQLite-based container for vector features, tiles, raster map tiles and non-spatial tables.",
+        "hinglish": "OGC GeoPackage ko vector features, tiles, raster map tiles aur non-spatial tables ke liye open SQLite-based container define karta hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D04 authored batch: 3 bilingual explanatory sections, GIS visual, QGIS workflow and numerical example with provenance-labelled local layer data. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D04-L1-M03-C01-L01",
+    "D04-L2-M05-C01-L01"
+  ]
+}

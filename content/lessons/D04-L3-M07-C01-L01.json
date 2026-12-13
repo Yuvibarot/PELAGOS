@@ -1,0 +1,641 @@
+{
+  "contentType": "lesson",
+  "id": "D04-L3-M07-C01-L01",
+  "title": {
+    "en": "Geodesy and Transformations",
+    "hinglish": "Geodesy and Transformations"
+  },
+  "departmentId": "D04",
+  "levelId": "D04-L3",
+  "moduleId": "D04-L3-M07",
+  "chapterId": "D04-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 78,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Geodesy and Transformations with explicit geometry, attributes, CRS, scale and provenance boundaries.",
+      "hinglish": "Geodesy and Transformations ko explicit geometry, attributes, CRS, scale aur provenance boundaries ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Geodesy and Transformations example while preserving units, coordinate conventions, assumptions and significant figures.",
+      "hinglish": "Geodesy and Transformations ka numerical example solve karke units, coordinate conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Apply Geodesy and Transformations to marine mapping, QGIS workflows, ocean monitoring or spatial planning without turning the lesson into an operational or regulatory product.",
+      "hinglish": "Geodesy and Transformations ko marine mapping, QGIS workflows, ocean monitoring ya spatial planning par apply karo bina lesson ko operational ya regulatory product banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Geodesy supplies the reference thinking behind positions, heights and transformations. A GIS transformation is not merely moving pixels on a screen: it expresses a model between datums or frames, with parameters, area of use and residual uncertainty. Georeferencing adds another layer of reasoning because control points, source-map quality and transformation choice affect the result.",
+      "sections": [
+        {
+          "id": "reference",
+          "heading": "Reference surfaces and frames",
+          "paragraphs": [
+            "Latitude and longitude locate a point relative to a reference ellipsoid and datum/frame. Heights may refer to an ellipsoid, geoid or another vertical datum. A marine GIS can overlay a track and a DEM while still mixing horizontal or vertical reference assumptions. Metadata must name the reference, epoch when relevant, units and transformation.",
+            "A coordinate pair without a CRS is incomplete evidence."
+          ],
+          "bullets": [
+            "CRS ke bina coordinate pair incomplete evidence hai."
+          ]
+        },
+        {
+          "id": "georeference",
+          "heading": "Ground control and residuals",
+          "paragraphs": [
+            "Georeferencing links identifiable control points in an unreferenced image or vector layer to known coordinates. The transformation can fit the control points while still failing between them if the source is warped, the points are clustered or the model is too simple. Preserve the original, control-point table, target CRS, resampling choice and residual report.",
+            "Use well-distributed control points tied to visible, stable features."
+          ],
+          "bullets": [
+            "Visible, stable features se tied well-distributed control points use karo."
+          ]
+        },
+        {
+          "id": "qgis",
+          "heading": "QGIS transformation walkthrough",
+          "paragraphs": [
+            "Open Georeferencer with a copy of an unreferenced teaching image or vector layer. Add control points, define the target CRS and transformation, inspect the residual report and export to a new GeoPackage or GeoTIFF. Compare the result against an independent reference rather than judging only by visual alignment.",
+            "Store control-point coordinates and transformation parameters with the output."
+          ],
+          "bullets": [
+            "Control-point coordinates aur transformation parameters output ke saath store karo."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Geodesy positions, heights aur transformations ke peeche reference thinking supply karti hai. GIS transformation sirf screen par pixels move karna nahi: yeh datums ya frames ke beech model express karta hai, parameters, area of use aur residual uncertainty ke saath. Georeferencing mein aur reasoning chahiye kyunki control points, source-map quality aur transformation choice result affect karte hain.",
+      "sections": [
+        {
+          "id": "reference",
+          "heading": "Reference surfaces aur frames",
+          "paragraphs": [
+            "Latitude aur longitude reference ellipsoid aur datum/frame ke relative point locate karte hain. Heights ellipsoid, geoid ya kisi aur vertical datum ke relative ho sakti hain. Marine GIS track aur DEM overlay kar sakta hai par horizontal ya vertical reference assumptions mix ho sakti hain. Metadata mein reference, relevant epoch, units aur transformation name karo.",
+            "Do not silently assign a CRS to rescue an unknown dataset."
+          ],
+          "bullets": [
+            "Unknown dataset ko rescue karne ke liye silently CRS assign mat karo."
+          ]
+        },
+        {
+          "id": "georeference",
+          "heading": "Ground control aur residuals",
+          "paragraphs": [
+            "Georeferencing unreferenced image ya vector layer ke identifiable control points ko known coordinates se link karta hai. Transformation control points fit kar sakta hai par unke beech fail ho sakta hai agar source warped ho, points clustered hon ya model too simple ho. Original, control-point table, target CRS, resampling choice aur residual report preserve karo.",
+            "Residuals are diagnostics, not proof of absolute truth."
+          ],
+          "bullets": [
+            "Residuals diagnostics hain, absolute truth ka proof nahi."
+          ]
+        },
+        {
+          "id": "qgis",
+          "heading": "QGIS transformation walkthrough",
+          "paragraphs": [
+            "Unreferenced teaching image ya vector layer ki copy ke saath Georeferencer open karo. Control points add karo, target CRS aur transformation define karo, residual report inspect karo aur new GeoPackage ya GeoTIFF mein export karo. Result ko independent reference se compare karo, sirf visual alignment se judge mat karo.",
+            "If the source datum is unknown, mark the output as unresolved."
+          ],
+          "bullets": [
+            "Source datum unknown ho to output ko unresolved mark karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Geodesy",
+      "definition": {
+        "en": "The science of measuring and representing Earth’s geometry, gravity and reference systems.",
+        "hinglish": "Earth ki geometry, gravity aur reference systems measure aur represent karne ki science."
+      }
+    },
+    {
+      "term": "Ground control point",
+      "definition": {
+        "en": "A point whose image/vector location is linked to a known coordinate reference.",
+        "hinglish": "Aisa point jiska image/vector location known coordinate reference se linked ho."
+      }
+    },
+    {
+      "term": "Residual",
+      "definition": {
+        "en": "The difference between an observed or control coordinate and its modelled transformed value.",
+        "hinglish": "Observed/control coordinate aur modelled transformed value ka difference."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D04-M07-RMSE",
+      "latex": "RMSE = \\sqrt{\\frac{1}{n}\\sum_{i=1}^{n}(e_i)^2}",
+      "caption": {
+        "en": "Root-mean-square error of scalar control residuals in a bounded teaching example.",
+        "hinglish": "Bounded teaching example mein scalar control residuals ka root-mean-square error."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "RMSE",
+          "name": {
+            "en": "root-mean-square error",
+            "hinglish": "root-mean-square error"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "typical size of the residuals under this calculation",
+            "hinglish": "is calculation ke under residuals ka typical size"
+          }
+        },
+        {
+          "symbol": "e_i",
+          "name": {
+            "en": "residual",
+            "hinglish": "residual"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "difference for control point i",
+            "hinglish": "control point i ka difference"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "number of points",
+            "hinglish": "points ki sankhya"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "number of residuals",
+            "hinglish": "residuals ki sankhya"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D04-M07-RMSE",
+      "title": {
+        "en": "Compute RMSE for three residuals",
+        "hinglish": "Three residuals ka RMSE compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "Residuals = 1 m, 2 m and 2 m",
+          "hinglish": "Residuals = 1 m, 2 m aur 2 m"
+        },
+        {
+          "en": "n = 3",
+          "hinglish": "n = 3"
+        }
+      ],
+      "steps": [
+        {
+          "en": "RMSE = √[(1² + 2² + 2²) / 3].",
+          "hinglish": "RMSE = √[(1² + 2² + 2²) / 3]."
+        },
+        {
+          "en": "RMSE = √(9/3) = √3 = 1.73 m.",
+          "hinglish": "RMSE = √(9/3) = √3 = 1.73 m."
+        }
+      ],
+      "result": {
+        "en": "The scalar teaching RMSE is 1.73 m.",
+        "hinglish": "Scalar teaching RMSE 1.73 m hai."
+      },
+      "interpretation": {
+        "en": "This is not a full positional-accuracy statement: residual distribution, control quality, transformation model and independent checks still matter.",
+        "hinglish": "Yeh full positional-accuracy statement nahi: residual distribution, control quality, transformation model aur independent checks matter karte hain."
+      },
+      "significantFigures": {
+        "en": "The result is rounded to two decimal places to match the input precision.",
+        "hinglish": "Input precision ke saath match karne ke liye result two decimal places mein rounded hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D04-L3-M07-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one geospatial representation, transformation, analysis or provenance decision inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek geospatial representation, transformation, analysis ya provenance decision ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Geodesy and Transformations: original educational GIS visual",
+        "hinglish": "Geodesy and Transformations: original educational GIS visual"
+      },
+      "altText": {
+        "en": "An annotated procedural GIS visualization for Geodesy and Transformations with labelled layers, coordinates, operations and limitations.",
+        "hinglish": "Geodesy and Transformations ke liye labelled layers, coordinates, operations aur limitations wala annotated procedural GIS visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; GIS context sources are listed below.",
+      "animationId": "D04-L3-M07-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D04-L3-M07-AN01",
+      "type": "projection-distortion",
+      "title": {
+        "en": "Geodesy and Transformations visual model",
+        "hinglish": "Geodesy and Transformations visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a GIS representation, CRS decision, spatial operation or reproducibility boundary with a readable static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG GIS representation, CRS decision, spatial operation ya reproducibility boundary ko readable static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Globe",
+            "hinglish": "Globe"
+          },
+          "detail": {
+            "en": "A curved Earth cannot be flattened without changing some property.",
+            "hinglish": "Curved Earth ko flatten karne par kuch property change hogi."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Choose",
+            "hinglish": "Choose"
+          },
+          "detail": {
+            "en": "Select a projection and datum for the place, purpose and scale.",
+            "hinglish": "Place, purpose aur scale ke liye projection aur datum select karo."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform"
+          },
+          "detail": {
+            "en": "On-the-fly display can align layers while source coordinates remain different.",
+            "hinglish": "On-the-fly display layers align kar sakta hai jab source coordinates different rahen."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Measure",
+            "hinglish": "Measure"
+          },
+          "detail": {
+            "en": "Use a suitable projected or geodesic method before measuring.",
+            "hinglish": "Measure se pehle suitable projected ya geodesic method use karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; no automatic motion is required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a full GIS engine, authoritative map, legal boundary, route approval, survey product or environmental decision system.",
+          "hinglish": "Yeh educational model hai, full GIS engine, authoritative map, legal boundary, route approval, survey product ya environmental decision system nahi."
+        },
+        {
+          "en": "Simplified geometry, limited local data, omitted uncertainty and software-version differences are not solved by the visual.",
+          "hinglish": "Simplified geometry, limited local data, omitted uncertainty aur software-version differences visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Bathymetric and coastline layers require consistent horizontal and vertical references before measuring overlaps or change.",
+      "hinglish": "Bathymetric aur coastline layers ko overlap ya change measure karne se pehle consistent horizontal aur vertical references chahiye."
+    },
+    {
+      "en": "A geospatial engineer documents datum transformations so a future analyst can reproduce or challenge the result.",
+      "hinglish": "Geospatial engineer datum transformations document karta hai taaki future analyst result reproduce ya challenge kar sake."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "QGIS Georeferencer, control-point table, EPSG/CRS search, transformation log, independent check layer and metadata editor.",
+      "hinglish": "QGIS Georeferencer, control-point table, EPSG/CRS search, transformation log, independent check layer aur metadata editor."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "If two layers line up on screen, their CRS and measurements must be correct.",
+        "hinglish": "Agar do layers screen par align hoti hain to unka CRS aur measurement correct hona hi chahiye."
+      },
+      "correction": {
+        "en": "On-the-fly display can hide source-CRS or analysis mistakes; inspect each layer CRS and transform before processing.",
+        "hinglish": "On-the-fly display source-CRS ya analysis mistakes hide kar sakta hai; processing se pehle har layer CRS aur transform inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A more detailed map is always more accurate.",
+        "hinglish": "Zyada detailed map hamesha zyada accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, scale, positional accuracy, attribute quality and date are different properties.",
+        "hinglish": "Resolution, scale, positional accuracy, attribute quality aur date alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A buffer or interpolation creates new measured evidence.",
+        "hinglish": "Buffer ya interpolation naya measured evidence create karta hai."
+      },
+      "correction": {
+        "en": "These are derived operations; they require assumptions, input quality and an explicit uncertainty statement.",
+        "hinglish": "Yeh derived operations hain; inhe assumptions, input quality aur explicit uncertainty statement chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A GIS result is meaningful only when geometry, attributes, CRS, scale, time, provenance and intended use travel together.",
+      "hinglish": "GIS result tabhi meaningful hota hai jab geometry, attributes, CRS, scale, time, provenance aur intended use saath travel karein."
+    },
+    {
+      "en": "The D04 laboratory uses a small local feature collection and bounded calculations; it is not a full GIS engine or a legal boundary service.",
+      "hinglish": "D04 laboratory small local feature collection aur bounded calculations use karti hai; yeh full GIS engine ya legal boundary service nahi hai."
+    },
+    {
+      "en": "QGIS menu paths and software behavior can change with release, provider and operating system; verify the local installation before following a tutorial.",
+      "hinglish": "QGIS menu paths aur software behavior release, provider aur operating system ke saath change ho sakte hain; tutorial follow karne se pehle local installation verify karo."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local teaching GeoJSON mixes four observed WOD points with clearly labelled author-created illustrative geometries; it is not a coastline, MPA, cable or bathymetry authority dataset.",
+      "hinglish": "Local teaching GeoJSON four observed WOD points ko clearly labelled author-created illustrative geometries ke saath mix karta hai; yeh coastline, MPA, cable ya bathymetry authority dataset nahi hai."
+    },
+    {
+      "en": "Map measurements in geographic degrees are not automatically metres; projection, datum, geodesic method and area of use must be stated.",
+      "hinglish": "Geographic degrees mein map measurements automatically metres nahi hote; projection, datum, geodesic method aur area of use state karna zaroori hai."
+    },
+    {
+      "en": "Interpolation, styling, buffering and overlay create derived results whose uncertainty and validity depend on the inputs and method.",
+      "hinglish": "Interpolation, styling, buffering aur overlay derived results create karte hain jinki uncertainty aur validity inputs aur method par depend karti hai."
+    },
+    {
+      "en": "All maps, layers, measurements and projects in this batch are educational and unsuitable for navigation, regulatory boundaries, route approval or engineering decisions.",
+      "hinglish": "Is batch ke saare maps, layers, measurements aur projects educational hain aur navigation, regulatory boundaries, route approval ya engineering decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine GIS Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds, checks and communicates spatial layers for surveys, habitat, infrastructure and monitoring decisions.",
+        "hinglish": "Surveys, habitat, infrastructure aur monitoring decisions ke liye spatial layers build, check aur communicate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reliable data models, CRS metadata, spatial indexes, transformations and reproducible pipelines.",
+        "hinglish": "Reliable data models, CRS metadata, spatial indexes, transformations aur reproducible pipelines design karta hai."
+      }
+    },
+    {
+      "role": "Cartographer / Web Mapping Developer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Turns spatial evidence into legible maps and browser interfaces while preserving scale, provenance and uncertainty.",
+        "hinglish": "Spatial evidence ko legible maps aur browser interfaces mein turn karta hai, scale, provenance aur uncertainty preserve karte hue."
+      }
+    },
+    {
+      "role": "Ocean Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Combines raster, vector and observation data to analyse marine patterns without confusing interpolation with measurement.",
+        "hinglish": "Raster, vector aur observation data combine karke marine patterns analyse karta hai bina interpolation ko measurement samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D04-L3-M07-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Geodesy and Transformations relationship to compute the requested quantity.",
+        "hinglish": "Worked Geodesy and Transformations relationship use karke requested quantity compute karo."
+      },
+      "answer": 1.73,
+      "unit": "m RMSE",
+      "tolerance": 0.0346,
+      "explanation": {
+        "en": "The worked example gives approximately 1.73 m RMSE; show the equation, CRS/units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 1.73 m RMSE deta hai; equation, CRS/units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    },
+    {
+      "id": "D04-L3-M07-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Geodesy and Transformations in a professional marine GIS workflow?",
+        "hinglish": "Professional marine GIS workflow mein Geodesy and Transformations use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check and educational boundary.",
+        "hinglish": "Question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check aur educational boundary name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Geodesy and Transformations is a scoped GIS model, not an authoritative map, legal boundary or operational decision product.",
+      "Carry geometry, attributes, CRS, scale, date, provenance, processing method and uncertainty with every result.",
+      "Use the QGIS walkthrough and local laboratory to reason, then consult official documentation and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Geodesy and Transformations scoped GIS model hai, authoritative map, legal boundary ya operational decision product nahi.",
+      "Har result ke saath geometry, attributes, CRS, scale, date, provenance, processing method aur uncertainty rakho.",
+      "QGIS walkthrough aur local laboratory se reasoning karo, phir professional claim se pehle official documentation aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D04-L3-M07-F01",
+      "front": {
+        "en": "What must travel with a Geodesy and Transformations result?",
+        "hinglish": "Geodesy and Transformations result ke saath kya travel karna chahiye?"
+      },
+      "back": {
+        "en": "Geometry, attributes, CRS, scale, date, source, processing method and limitations.",
+        "hinglish": "Geometry, attributes, CRS, scale, date, source, processing method aur limitations."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L3-M07-F02",
+      "front": {
+        "en": "Why can a visually aligned map still be wrong?",
+        "hinglish": "Visually aligned map phir bhi wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "On-the-fly display, generalized scale, datum mismatch or unknown provenance can hide analysis limits.",
+        "hinglish": "On-the-fly display, generalized scale, datum mismatch ya unknown provenance analysis limits hide kar sakte hain."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L3-M07-F03",
+      "front": {
+        "en": "What does the D04 lab not provide?",
+        "hinglish": "D04 lab kya provide nahi karti?"
+      },
+      "back": {
+        "en": "It does not provide a GIS engine, authoritative boundaries, navigation, permitting, route approval or environmental decisions.",
+        "hinglish": "Yeh GIS engine, authoritative boundaries, navigation, permitting, route approval ya environmental decisions provide nahi karti."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-QGIS-CRS-344-2026",
+      "authority": "QGIS Project",
+      "title": "Working with Projections",
+      "urlOrDoi": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-CRS",
+        "D04-C-PROJECTIONS",
+        "D04-C-TRANSFORMS"
+      ],
+      "scopeAndLimitations": {
+        "en": "QGIS documents project CRSs, on-the-fly transformation and the need to choose a suitable reference system for the question and area.",
+        "hinglish": "QGIS project CRS, on-the-fly transformation aur area/question ke liye suitable reference system choose karne ki need document karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-QGIS-GEOREFERENCER-344-2026",
+      "authority": "QGIS Project",
+      "title": "Georeferencer",
+      "urlOrDoi": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/georeferencer.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOREFERENCE",
+        "D04-C-GCP"
+      ],
+      "scopeAndLimitations": {
+        "en": "QGIS describes ground control points, transformation settings and output formats for aligning unreferenced raster or vector material.",
+        "hinglish": "QGIS ground control points, transformation settings aur unreferenced raster/vector material align karne ke output formats describe karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IETF-RFC7946-2026",
+      "authority": "Internet Engineering Task Force",
+      "title": "RFC 7946: The GeoJSON Format",
+      "urlOrDoi": "https://datatracker.ietf.org/doc/rfc7946/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOJSON",
+        "D04-C-CRS"
+      ],
+      "scopeAndLimitations": {
+        "en": "RFC 7946 specifies GeoJSON and restricts its coordinate reference system to WGS 84 longitude/latitude coordinates; it is not a universal CRS container.",
+        "hinglish": "RFC 7946 GeoJSON specify karta hai aur WGS 84 longitude/latitude coordinates tak CRS restrict karta hai; yeh universal CRS container nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OGC-GEOTIFF-11-2026",
+      "authority": "Open Geospatial Consortium",
+      "title": "OGC GeoTIFF Standard 1.1",
+      "urlOrDoi": "https://www.ogc.org/standards/geotiff/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOTIFF",
+        "D04-C-RASTER"
+      ],
+      "scopeAndLimitations": {
+        "en": "OGC GeoTIFF defines requirements for storing georeferencing information with TIFF imagery and raster data.",
+        "hinglish": "OGC GeoTIFF TIFF imagery aur raster data ke saath georeferencing information store karne ke requirements define karta hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D04 authored batch: 3 bilingual explanatory sections, GIS visual, QGIS workflow and numerical example. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D04-L3-M08-C01-L01",
+    "D04-L4-M11-C01-L01"
+  ]
+}

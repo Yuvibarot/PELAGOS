@@ -97,6 +97,27 @@ test('D03 hydrography flagship exposes mapping visuals, laboratories and synthet
   await expect(page.locator('#D03-M10-LAB-3D-title')).toBeVisible();
 });
 
+test('D04 GIS department exposes CRS, layer, terrain and local map laboratory workflows', async ({ page }) => {
+  const routesAndVisuals = [
+    ['/lessons/D04-L1-M01-C01-L01', /Maps, Coordinates and Scale/i, '.gis-layer-stack-svg'],
+    ['/lessons/D04-L2-M04-C01-L01', /Coordinate Reference Systems/i, '.projection-distortion-svg'],
+    ['/lessons/D04-L2-M05-C01-L01', /Vector, Raster and Terrain/i, '.terrain-analysis-svg'],
+    ['/lessons/D04-L4-M11-C01-L01', /Reproducible Geospatial Research/i, '.map-layout-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndVisuals) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D04-L1-M01-C01-L01');
+  await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await page.goto('/lessons/D04-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Local GIS map explorer/i })).toBeVisible();
+  await expect(page.locator('.gis-map-lab-svg')).toBeVisible();
+  await expect(page.getByLabel(/Layer/i).first()).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

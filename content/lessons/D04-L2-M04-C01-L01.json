@@ -1,0 +1,914 @@
+{
+  "contentType": "lesson",
+  "id": "D04-L2-M04-C01-L01",
+  "title": {
+    "en": "Coordinate Reference Systems",
+    "hinglish": "Coordinate Reference Systems"
+  },
+  "departmentId": "D04",
+  "levelId": "D04-L2",
+  "moduleId": "D04-L2-M04",
+  "chapterId": "D04-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 62,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Coordinate Reference Systems with explicit geometry, attributes, CRS, scale and provenance boundaries.",
+      "hinglish": "Coordinate Reference Systems ko explicit geometry, attributes, CRS, scale aur provenance boundaries ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Coordinate Reference Systems example while preserving units, coordinate conventions, assumptions and significant figures.",
+      "hinglish": "Coordinate Reference Systems ka numerical example solve karke units, coordinate conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Apply Coordinate Reference Systems to marine mapping, QGIS workflows, ocean monitoring or spatial planning without turning the lesson into an operational or regulatory product.",
+      "hinglish": "Coordinate Reference Systems ko marine mapping, QGIS workflows, ocean monitoring ya spatial planning par apply karo bina lesson ko operational ya regulatory product banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A coordinate reference system (CRS) says what coordinates mean. Geographic coordinates use angles on a reference ellipsoid; projected coordinates use a map projection to place positions on a plane. A datum or reference frame supplies the relationship to Earth. QGIS can display layers together through on-the-fly transformation, but analysis still requires deliberate CRS choices.",
+      "sections": [
+        {
+          "id": "parts",
+          "heading": "CRS has several parts",
+          "paragraphs": [
+            "Read a CRS as a package: coordinate system, datum/reference frame, projection method if projected, units, axis order and area of use. EPSG identifiers are useful names, not magic truth. WGS 84 longitude/latitude in GeoJSON is not interchangeable with a local projected engineering CRS simply because both display on a screen.",
+            "Record source CRS and project CRS separately."
+          ],
+          "bullets": [
+            "Source CRS aur project CRS separately record karo."
+          ]
+        },
+        {
+          "id": "distortion",
+          "heading": "Projection distortion is a design trade-off",
+          "paragraphs": [
+            "No flat map preserves every property everywhere. A projection can preserve angles locally, area approximately, distance along selected lines or a useful compromise. Distortion grows with distance from the projection’s natural lines or chosen region. The correct question is not “which projection is best?” but “best for what, where and at what scale?”",
+            "Do not measure degrees as metres without a stated method."
+          ],
+          "bullets": [
+            "Stated method ke bina degrees ko metres mein measure mat karo."
+          ]
+        },
+        {
+          "id": "qgis",
+          "heading": "QGIS CRS walkthrough",
+          "paragraphs": [
+            "In QGIS, inspect the CRS of the local GeoJSON, the project CRS and the status-bar units. Toggle on-the-fly display, then use a projected or geodesic measurement tool deliberately. Reproject a copy only after recording the source CRS, target CRS, transformation choice and output path. Keep the raw layer unchanged.",
+            "Compare display alignment with analysis coordinates."
+          ],
+          "bullets": [
+            "Display alignment ko analysis coordinates se compare karo."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Coordinate reference system (CRS) batata hai coordinates ka meaning kya hai. Geographic coordinates reference ellipsoid par angles use karte hain; projected coordinates map projection se positions ko plane par place karte hain. Datum ya reference frame Earth ke saath relationship deta hai. QGIS on-the-fly transformation se layers saath dikha sakta hai, par analysis ke liye deliberate CRS choice phir bhi chahiye.",
+      "sections": [
+        {
+          "id": "parts",
+          "heading": "CRS ke several parts hote hain",
+          "paragraphs": [
+            "CRS ko package samjho: coordinate system, datum/reference frame, projected hone par projection method, units, axis order aur area of use. EPSG identifiers useful names hain, magic truth nahi. GeoJSON ka WGS 84 longitude/latitude local projected engineering CRS ke saath interchangeable nahi hai sirf isliye ki dono screen par display hote hain.",
+            "State whether a distance or area is planar, geodesic or an approximation."
+          ],
+          "bullets": [
+            "Distance ya area planar, geodesic ya approximation hai, state karo."
+          ]
+        },
+        {
+          "id": "distortion",
+          "heading": "Projection distortion design trade-off hai",
+          "paragraphs": [
+            "Koi flat map har jagah har property preserve nahi karta. Projection local angles, approximate area, selected lines ke along distance ya useful compromise preserve kar sakta hai. Natural lines ya chosen region se door distortion grow hoti hai. Correct question “best projection kaunsa?” nahi, “kis purpose, place aur scale ke liye best?” hai.",
+            "On-the-fly alignment does not erase datum or scale differences."
+          ],
+          "bullets": [
+            "On-the-fly alignment datum ya scale differences erase nahi karta."
+          ]
+        },
+        {
+          "id": "qgis",
+          "heading": "QGIS CRS walkthrough",
+          "paragraphs": [
+            "QGIS mein local GeoJSON ka CRS, project CRS aur status-bar units inspect karo. On-the-fly display toggle karo, phir projected ya geodesic measurement tool deliberately use karo. Source CRS, target CRS, transformation choice aur output path record karne ke baad hi copy reproject karo. Raw layer unchanged rakho.",
+            "A failed or ambiguous transform is a review stop, not a silent default."
+          ],
+          "bullets": [
+            "Failed ya ambiguous transform review stop hai, silent default nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Geographic CRS",
+      "definition": {
+        "en": "A CRS whose coordinates are angular positions such as longitude and latitude.",
+        "hinglish": "Aisa CRS jiske coordinates longitude aur latitude jaise angular positions hote hain."
+      }
+    },
+    {
+      "term": "Projected CRS",
+      "definition": {
+        "en": "A CRS that maps a curved reference surface to planar coordinates with stated units.",
+        "hinglish": "Aisa CRS jo curved reference surface ko stated units wale planar coordinates mein map karta hai."
+      }
+    },
+    {
+      "term": "Datum transformation",
+      "definition": {
+        "en": "A transformation between reference surfaces or frames that changes coordinate values under a stated model.",
+        "hinglish": "Stated model ke under reference surfaces ya frames ke beech transformation jo coordinate values change karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D04-M04-LONGITUDE",
+      "latex": "d \\approx R\\cos(\\varphi)\\Delta\\lambda",
+      "caption": {
+        "en": "A local spherical approximation for east-west distance at latitude φ.",
+        "hinglish": "Latitude φ par east-west distance ka local spherical approximation."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": {
+            "en": "east-west distance",
+            "hinglish": "east-west distance"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "approximate distance along a parallel",
+            "hinglish": "parallel ke along approximate distance"
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "Earth radius",
+            "hinglish": "Earth radius"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "chosen spherical radius",
+            "hinglish": "chosen spherical radius"
+          }
+        },
+        {
+          "symbol": "\\varphi",
+          "name": {
+            "en": "latitude",
+            "hinglish": "latitude"
+          },
+          "unit": "rad",
+          "meaning": {
+            "en": "mean latitude",
+            "hinglish": "mean latitude"
+          }
+        },
+        {
+          "symbol": "\\Delta\\lambda",
+          "name": {
+            "en": "longitude change",
+            "hinglish": "longitude change"
+          },
+          "unit": "rad",
+          "meaning": {
+            "en": "longitude difference in radians",
+            "hinglish": "radians mein longitude difference"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D04-M04-LONGITUDE",
+      "title": {
+        "en": "Estimate one degree of longitude at 60° latitude",
+        "hinglish": "60° latitude par one degree longitude estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "R = 6,371,000 m",
+          "hinglish": "R = 6,371,000 m"
+        },
+        {
+          "en": "φ = 60°, cos φ = 0.5",
+          "hinglish": "φ = 60°, cos φ = 0.5"
+        },
+        {
+          "en": "Δλ = 1° = 0.017453 rad",
+          "hinglish": "Δλ = 1° = 0.017453 rad"
+        }
+      ],
+      "steps": [
+        {
+          "en": "d ≈ R cos(φ) Δλ.",
+          "hinglish": "d ≈ R cos(φ) Δλ."
+        },
+        {
+          "en": "d ≈ 6,371,000 × 0.5 × 0.017453 = 55,597 m.",
+          "hinglish": "d ≈ 6,371,000 × 0.5 × 0.017453 = 55,597 m."
+        },
+        {
+          "en": "55,597 m / 1,000 ≈ 55.6 km.",
+          "hinglish": "55,597 m / 1,000 ≈ 55.6 km."
+        }
+      ],
+      "result": {
+        "en": "One degree of longitude is approximately 55.6 km at 60° latitude in this model.",
+        "hinglish": "Is model mein 60° latitude par one degree longitude approximately 55.6 km hai."
+      },
+      "interpretation": {
+        "en": "The approximation ignores ellipsoidal details and is not a replacement for a geodesic library or project CRS.",
+        "hinglish": "Approximation ellipsoidal details ignore karta hai aur geodesic library ya project CRS ka replacement nahi."
+      },
+      "significantFigures": {
+        "en": "The input angle is converted to radians before multiplication.",
+        "hinglish": "Multiplication se pehle input angle radians mein convert kiya gaya hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D04-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one geospatial representation, transformation, analysis or provenance decision inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek geospatial representation, transformation, analysis ya provenance decision ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Coordinate Reference Systems: original educational GIS visual",
+        "hinglish": "Coordinate Reference Systems: original educational GIS visual"
+      },
+      "altText": {
+        "en": "An annotated procedural GIS visualization for Coordinate Reference Systems with labelled layers, coordinates, operations and limitations.",
+        "hinglish": "Coordinate Reference Systems ke liye labelled layers, coordinates, operations aur limitations wala annotated procedural GIS visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; GIS context sources are listed below.",
+      "animationId": "D04-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D04-L2-M04-AN01",
+      "type": "projection-distortion",
+      "title": {
+        "en": "Coordinate Reference Systems visual model",
+        "hinglish": "Coordinate Reference Systems visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a GIS representation, CRS decision, spatial operation or reproducibility boundary with a readable static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG GIS representation, CRS decision, spatial operation ya reproducibility boundary ko readable static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Globe",
+            "hinglish": "Globe"
+          },
+          "detail": {
+            "en": "A curved Earth cannot be flattened without changing some property.",
+            "hinglish": "Curved Earth ko flatten karne par kuch property change hogi."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Choose",
+            "hinglish": "Choose"
+          },
+          "detail": {
+            "en": "Select a projection and datum for the place, purpose and scale.",
+            "hinglish": "Place, purpose aur scale ke liye projection aur datum select karo."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Transform",
+            "hinglish": "Transform"
+          },
+          "detail": {
+            "en": "On-the-fly display can align layers while source coordinates remain different.",
+            "hinglish": "On-the-fly display layers align kar sakta hai jab source coordinates different rahen."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Measure",
+            "hinglish": "Measure"
+          },
+          "detail": {
+            "en": "Use a suitable projected or geodesic method before measuring.",
+            "hinglish": "Measure se pehle suitable projected ya geodesic method use karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; no automatic motion is required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a full GIS engine, authoritative map, legal boundary, route approval, survey product or environmental decision system.",
+          "hinglish": "Yeh educational model hai, full GIS engine, authoritative map, legal boundary, route approval, survey product ya environmental decision system nahi."
+        },
+        {
+          "en": "Simplified geometry, limited local data, omitted uncertainty and software-version differences are not solved by the visual.",
+          "hinglish": "Simplified geometry, limited local data, omitted uncertainty aur software-version differences visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D04-M06-LAB-GIS-MAP",
+      "kind": "gis-map-explorer",
+      "title": {
+        "en": "Local GIS map explorer",
+        "hinglish": "Local GIS map explorer"
+      },
+      "purpose": {
+        "en": "Select a local layer, inspect a coordinate, compare a geographic versus metric frame, change the map style and run one deliberately simplified spatial operation.",
+        "hinglish": "Local layer select karo, coordinate inspect karo, geographic versus metric frame compare karo, map style change karo aur ek deliberately simplified spatial operation run karo."
+      },
+      "instructions": [
+        {
+          "en": "Start with the observed WOD points, then switch to an illustrative layer and read its source status.",
+          "hinglish": "Observed WOD points se start karo, phir illustrative layer switch karke source status read karo."
+        },
+        {
+          "en": "Inspect the coordinate pair and compare the approximate WGS 84 distance with the local-metric distance.",
+          "hinglish": "Coordinate pair inspect karo aur approximate WGS 84 distance ko local-metric distance se compare karo."
+        },
+        {
+          "en": "Change style and operation, then state which result is display logic and which claim would require real data and review.",
+          "hinglish": "Style aur operation change karo, phir state karo kaunsa result display logic hai aur kaunsa claim real data aur review maangega."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "layer",
+          "label": {
+            "en": "Layer",
+            "hinglish": "Layer"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "observations",
+          "unit": "",
+          "options": [
+            {
+              "value": "observations",
+              "label": {
+                "en": "Observed WOD points",
+                "hinglish": "Observed WOD points"
+              }
+            },
+            {
+              "value": "coastline",
+              "label": {
+                "en": "Illustrative coastline",
+                "hinglish": "Illustrative coastline"
+              }
+            },
+            {
+              "value": "protected",
+              "label": {
+                "en": "Illustrative MPA polygon",
+                "hinglish": "Illustrative MPA polygon"
+              }
+            },
+            {
+              "value": "cable",
+              "label": {
+                "en": "Illustrative cable route",
+                "hinglish": "Illustrative cable route"
+              }
+            },
+            {
+              "value": "bathymetry",
+              "label": {
+                "en": "Illustrative bathymetry cells",
+                "hinglish": "Illustrative bathymetry cells"
+              }
+            }
+          ]
+        },
+        {
+          "id": "frame",
+          "label": {
+            "en": "Coordinate frame",
+            "hinglish": "Coordinate frame"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "wgs84",
+          "unit": "",
+          "options": [
+            {
+              "value": "wgs84",
+              "label": {
+                "en": "WGS 84 geographic degrees",
+                "hinglish": "WGS 84 geographic degrees"
+              }
+            },
+            {
+              "value": "local-metric",
+              "label": {
+                "en": "Local metric teaching frame",
+                "hinglish": "Local metric teaching frame"
+              }
+            }
+          ]
+        },
+        {
+          "id": "style",
+          "label": {
+            "en": "Map style",
+            "hinglish": "Map style"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "source",
+          "unit": "",
+          "options": [
+            {
+              "value": "source",
+              "label": {
+                "en": "Source-status colours",
+                "hinglish": "Source-status colours"
+              }
+            },
+            {
+              "value": "categorical",
+              "label": {
+                "en": "Categorical layer colours",
+                "hinglish": "Categorical layer colours"
+              }
+            },
+            {
+              "value": "elevation",
+              "label": {
+                "en": "Depth/elevation ramp",
+                "hinglish": "Depth/elevation ramp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "operation",
+          "label": {
+            "en": "Spatial operation",
+            "hinglish": "Spatial operation"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "inspect",
+          "unit": "",
+          "options": [
+            {
+              "value": "inspect",
+              "label": {
+                "en": "Inspect coordinates",
+                "hinglish": "Inspect coordinates"
+              }
+            },
+            {
+              "value": "buffer",
+              "label": {
+                "en": "Illustrative buffer",
+                "hinglish": "Illustrative buffer"
+              }
+            },
+            {
+              "value": "overlay",
+              "label": {
+                "en": "Illustrative overlay",
+                "hinglish": "Illustrative overlay"
+              }
+            },
+            {
+              "value": "join",
+              "label": {
+                "en": "Illustrative spatial join",
+                "hinglish": "Illustrative spatial join"
+              }
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "label": {
+            "en": "Longitude or X",
+            "hinglish": "Longitude ya X"
+          },
+          "type": "number",
+          "min": -180,
+          "max": 180,
+          "step": 0.01,
+          "defaultValue": -172.27,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "y",
+          "label": {
+            "en": "Latitude or Y",
+            "hinglish": "Latitude ya Y"
+          },
+          "type": "number",
+          "min": -90,
+          "max": 90,
+          "step": 0.01,
+          "defaultValue": 61.93,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "x2",
+          "label": {
+            "en": "Second longitude or X",
+            "hinglish": "Second longitude ya X"
+          },
+          "type": "number",
+          "min": -180,
+          "max": 180,
+          "step": 0.01,
+          "defaultValue": -172.2,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "y2",
+          "label": {
+            "en": "Second latitude or Y",
+            "hinglish": "Second latitude ya Y"
+          },
+          "type": "number",
+          "min": -90,
+          "max": 90,
+          "step": 0.01,
+          "defaultValue": 61.98,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "radius",
+          "label": {
+            "en": "Buffer radius",
+            "hinglish": "Buffer radius"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "defaultValue": 5,
+          "unit": "map unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "The selected layer, coordinate values, approximate distance and operation text remain available in the result panel without motion or external map tiles.",
+        "hinglish": "Motion ya external map tiles ke bina selected layer, coordinate values, approximate distance aur operation text result panel mein available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Layer counts are fixed metadata for this tiny local teaching pack, not a database query.",
+          "hinglish": "Layer counts tiny local teaching pack ka fixed metadata hain, database query nahi."
+        },
+        {
+          "en": "WGS 84 distance uses a local spherical approximation; local-metric mode treats coordinates as already comparable map units.",
+          "hinglish": "WGS 84 distance local spherical approximation use karta hai; local-metric mode coordinates ko already comparable map units treat karta hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The map is not a GIS engine: it does not parse arbitrary GeoJSON, execute real overlay, validate topology or create legal boundaries.",
+          "hinglish": "Map GIS engine nahi hai: arbitrary GeoJSON parse, real overlay execute, topology validate ya legal boundaries create nahi karta."
+        },
+        {
+          "en": "No layer, buffer, cable route, MPA or bathymetric display should be used for navigation, permitting, engineering or environmental decisions.",
+          "hinglish": "Kisi layer, buffer, cable route, MPA ya bathymetric display ko navigation, permitting, engineering ya environmental decisions mein use nahi karna chahiye."
+        }
+      ],
+      "sourceRequirement": "Use RFC 7946, QGIS CRS documentation, the local D04 GeoJSON provenance and the lesson source records; label all operations as simplified educational results."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Survey, cable and habitat analyses need a CRS that makes the intended distance or area meaningful in the region of interest.",
+      "hinglish": "Survey, cable aur habitat analyses ko region of interest mein intended distance ya area meaningful banane wala CRS chahiye."
+    },
+    {
+      "en": "An ocean data engineer records CRS and transformations beside each GeoJSON, GeoTIFF or NetCDF variable.",
+      "hinglish": "Ocean data engineer har GeoJSON, GeoTIFF ya NetCDF variable ke saath CRS aur transformations record karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "QGIS CRS selector, EPSG search, coordinate inspector, geodesic/projected measurement tools and transformation log.",
+      "hinglish": "QGIS CRS selector, EPSG search, coordinate inspector, geodesic/projected measurement tools aur transformation log."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "If two layers line up on screen, their CRS and measurements must be correct.",
+        "hinglish": "Agar do layers screen par align hoti hain to unka CRS aur measurement correct hona hi chahiye."
+      },
+      "correction": {
+        "en": "On-the-fly display can hide source-CRS or analysis mistakes; inspect each layer CRS and transform before processing.",
+        "hinglish": "On-the-fly display source-CRS ya analysis mistakes hide kar sakta hai; processing se pehle har layer CRS aur transform inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A more detailed map is always more accurate.",
+        "hinglish": "Zyada detailed map hamesha zyada accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, scale, positional accuracy, attribute quality and date are different properties.",
+        "hinglish": "Resolution, scale, positional accuracy, attribute quality aur date alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A buffer or interpolation creates new measured evidence.",
+        "hinglish": "Buffer ya interpolation naya measured evidence create karta hai."
+      },
+      "correction": {
+        "en": "These are derived operations; they require assumptions, input quality and an explicit uncertainty statement.",
+        "hinglish": "Yeh derived operations hain; inhe assumptions, input quality aur explicit uncertainty statement chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A GIS result is meaningful only when geometry, attributes, CRS, scale, time, provenance and intended use travel together.",
+      "hinglish": "GIS result tabhi meaningful hota hai jab geometry, attributes, CRS, scale, time, provenance aur intended use saath travel karein."
+    },
+    {
+      "en": "The D04 laboratory uses a small local feature collection and bounded calculations; it is not a full GIS engine or a legal boundary service.",
+      "hinglish": "D04 laboratory small local feature collection aur bounded calculations use karti hai; yeh full GIS engine ya legal boundary service nahi hai."
+    },
+    {
+      "en": "QGIS menu paths and software behavior can change with release, provider and operating system; verify the local installation before following a tutorial.",
+      "hinglish": "QGIS menu paths aur software behavior release, provider aur operating system ke saath change ho sakte hain; tutorial follow karne se pehle local installation verify karo."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local teaching GeoJSON mixes four observed WOD points with clearly labelled author-created illustrative geometries; it is not a coastline, MPA, cable or bathymetry authority dataset.",
+      "hinglish": "Local teaching GeoJSON four observed WOD points ko clearly labelled author-created illustrative geometries ke saath mix karta hai; yeh coastline, MPA, cable ya bathymetry authority dataset nahi hai."
+    },
+    {
+      "en": "Map measurements in geographic degrees are not automatically metres; projection, datum, geodesic method and area of use must be stated.",
+      "hinglish": "Geographic degrees mein map measurements automatically metres nahi hote; projection, datum, geodesic method aur area of use state karna zaroori hai."
+    },
+    {
+      "en": "Interpolation, styling, buffering and overlay create derived results whose uncertainty and validity depend on the inputs and method.",
+      "hinglish": "Interpolation, styling, buffering aur overlay derived results create karte hain jinki uncertainty aur validity inputs aur method par depend karti hai."
+    },
+    {
+      "en": "All maps, layers, measurements and projects in this batch are educational and unsuitable for navigation, regulatory boundaries, route approval or engineering decisions.",
+      "hinglish": "Is batch ke saare maps, layers, measurements aur projects educational hain aur navigation, regulatory boundaries, route approval ya engineering decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine GIS Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds, checks and communicates spatial layers for surveys, habitat, infrastructure and monitoring decisions.",
+        "hinglish": "Surveys, habitat, infrastructure aur monitoring decisions ke liye spatial layers build, check aur communicate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reliable data models, CRS metadata, spatial indexes, transformations and reproducible pipelines.",
+        "hinglish": "Reliable data models, CRS metadata, spatial indexes, transformations aur reproducible pipelines design karta hai."
+      }
+    },
+    {
+      "role": "Cartographer / Web Mapping Developer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Turns spatial evidence into legible maps and browser interfaces while preserving scale, provenance and uncertainty.",
+        "hinglish": "Spatial evidence ko legible maps aur browser interfaces mein turn karta hai, scale, provenance aur uncertainty preserve karte hue."
+      }
+    },
+    {
+      "role": "Ocean Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Combines raster, vector and observation data to analyse marine patterns without confusing interpolation with measurement.",
+        "hinglish": "Raster, vector aur observation data combine karke marine patterns analyse karta hai bina interpolation ko measurement samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D04-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Coordinate Reference Systems relationship to compute the requested quantity.",
+        "hinglish": "Worked Coordinate Reference Systems relationship use karke requested quantity compute karo."
+      },
+      "answer": 55.6,
+      "unit": "km",
+      "tolerance": 1.112,
+      "explanation": {
+        "en": "The worked example gives approximately 55.6 km; show the equation, CRS/units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 55.6 km deta hai; equation, CRS/units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    },
+    {
+      "id": "D04-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Coordinate Reference Systems in a professional marine GIS workflow?",
+        "hinglish": "Professional marine GIS workflow mein Coordinate Reference Systems use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check and educational boundary.",
+        "hinglish": "Question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check aur educational boundary name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Coordinate Reference Systems is a scoped GIS model, not an authoritative map, legal boundary or operational decision product.",
+      "Carry geometry, attributes, CRS, scale, date, provenance, processing method and uncertainty with every result.",
+      "Use the QGIS walkthrough and local laboratory to reason, then consult official documentation and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Coordinate Reference Systems scoped GIS model hai, authoritative map, legal boundary ya operational decision product nahi.",
+      "Har result ke saath geometry, attributes, CRS, scale, date, provenance, processing method aur uncertainty rakho.",
+      "QGIS walkthrough aur local laboratory se reasoning karo, phir professional claim se pehle official documentation aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D04-L2-M04-F01",
+      "front": {
+        "en": "What must travel with a Coordinate Reference Systems result?",
+        "hinglish": "Coordinate Reference Systems result ke saath kya travel karna chahiye?"
+      },
+      "back": {
+        "en": "Geometry, attributes, CRS, scale, date, source, processing method and limitations.",
+        "hinglish": "Geometry, attributes, CRS, scale, date, source, processing method aur limitations."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L2-M04-F02",
+      "front": {
+        "en": "Why can a visually aligned map still be wrong?",
+        "hinglish": "Visually aligned map phir bhi wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "On-the-fly display, generalized scale, datum mismatch or unknown provenance can hide analysis limits.",
+        "hinglish": "On-the-fly display, generalized scale, datum mismatch ya unknown provenance analysis limits hide kar sakte hain."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L2-M04-F03",
+      "front": {
+        "en": "What does the D04 lab not provide?",
+        "hinglish": "D04 lab kya provide nahi karti?"
+      },
+      "back": {
+        "en": "It does not provide a GIS engine, authoritative boundaries, navigation, permitting, route approval or environmental decisions.",
+        "hinglish": "Yeh GIS engine, authoritative boundaries, navigation, permitting, route approval ya environmental decisions provide nahi karti."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-QGIS-CRS-344-2026",
+      "authority": "QGIS Project",
+      "title": "Working with Projections",
+      "urlOrDoi": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-CRS",
+        "D04-C-PROJECTIONS",
+        "D04-C-TRANSFORMS"
+      ],
+      "scopeAndLimitations": {
+        "en": "QGIS documents project CRSs, on-the-fly transformation and the need to choose a suitable reference system for the question and area.",
+        "hinglish": "QGIS project CRS, on-the-fly transformation aur area/question ke liye suitable reference system choose karne ki need document karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IETF-RFC7946-2026",
+      "authority": "Internet Engineering Task Force",
+      "title": "RFC 7946: The GeoJSON Format",
+      "urlOrDoi": "https://datatracker.ietf.org/doc/rfc7946/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOJSON",
+        "D04-C-CRS"
+      ],
+      "scopeAndLimitations": {
+        "en": "RFC 7946 specifies GeoJSON and restricts its coordinate reference system to WGS 84 longitude/latitude coordinates; it is not a universal CRS container.",
+        "hinglish": "RFC 7946 GeoJSON specify karta hai aur WGS 84 longitude/latitude coordinates tak CRS restrict karta hai; yeh universal CRS container nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OGC-GEOPACKAGE-140-2026",
+      "authority": "Open Geospatial Consortium",
+      "title": "GeoPackage Encoding Standard 1.4.0",
+      "urlOrDoi": "https://www.ogc.org/standards/geopackage/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOPACKAGE",
+        "D04-C-OFFLINE-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "OGC defines GeoPackage as an open SQLite-based container for vector features, tiles, raster map tiles and non-spatial tables.",
+        "hinglish": "OGC GeoPackage ko vector features, tiles, raster map tiles aur non-spatial tables ke liye open SQLite-based container define karta hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D04 authored batch: 3 bilingual explanatory sections, GIS visual, QGIS workflow and numerical example with a bounded local map laboratory. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D04-L2-M05-C01-L01",
+    "D04-L3-M07-C01-L01"
+  ]
+}

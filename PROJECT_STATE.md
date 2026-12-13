@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-13
-**Phase:** Phase 05 — D03 Hydrography & Ocean Mapping authoring batch
-**Overall status:** `D03 flagship authoring batch, hydrographic visuals, laboratories, synthetic sounding dataset and capstone implemented; scientific, bilingual and accessibility review remains queued`
+**Phase:** Phase 05 — D04 GIS & Geospatial Engineering authoring batch
+**Overall status:** `D04 GIS batch, mixed-provenance local layer pack, geospatial visuals, map laboratory and portfolio capstone implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -19,6 +19,7 @@
 - The D01 batch adds 11 structured bilingual lesson packages covering exploration history, ocean basins and depth zones, seawater properties, pressure, stratification, waves, tides, tsunamis, circulation, chemistry, carbon, climate, polar oceans, deep sea, observations, models and reproducible analysis. It adds ocean-specific SVG visuals and a provenance-labelled WOD observation extract.
 - The D02 batch adds 11 structured bilingual lesson packages covering Earth structure, geological time, plate tectonics, seafloor spreading, marine landforms, sediments, turbidity currents, seismic, gravity, magnetic and sub-bottom methods, geohazards, hydrothermal vents and deep-sea mineral-resource evidence. It adds content-driven geological SVG visuals and an explicitly illustrative terrain grid.
 - The D03 batch adds 11 structured bilingual lesson packages covering hydrography fundamentals, survey objectives, charts, bathymetry, geodesy, datums, tidal and sound-speed corrections, positioning, vessel motion, single-beam, multibeam, side-scan, line planning, coverage, calibration, uncertainty, QA/QC, point clouds, gridding, contours, classification, data management, GEBCO, Seabed 2030, professional case studies and a beginner-to-advanced capstone. It adds five hydrographic SVG visual types, seven bounded mapping laboratories and an explicitly synthetic sounding strip.
+- The D04 batch adds 11 structured bilingual lesson packages covering GIS fundamentals, spatial thinking, vector/raster data, attributes, topology, spatial databases, CRS/projections, datum transformations, georeferencing, digitization, joins, buffers, overlays, interpolation, terrain, DEMs, 3D GIS, uncertainty, web mapping and marine spatial planning. It adds five geospatial SVG visual types, a bounded local map explorer, a mixed-provenance GeoJSON layer pack and a six-deliverable GIS portfolio capstone.
 
 ## Phase 01 and Phase 02 completed
 
@@ -42,21 +43,23 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 70 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 80 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Seventy lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 194 curriculum manifest records are still blueprints.
+- Eighty lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D04 GIS lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 184 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
 - D01 lessons, ocean visuals and the WOD observation extract are `needs-verification`; source candidates and provenance are recorded, but no D01 claim is scientifically approved or published.
 - D02 lessons, geological visuals and the illustrative terrain grid are `needs-verification`; source candidates are recorded, but no D02 claim, terrain interpretation or mining-environment statement is scientifically approved or published.
 - D03 lessons, hydrographic visuals, seven mapping laboratories, the synthetic sounding strip and the capstone are `needs-verification`; official IHO/NOAA/GEBCO candidates are recorded, but no D03 claim, correction, chart-like output or Category A/B education statement is scientifically approved or professionally qualifying.
+- D04 lessons, geospatial visuals, the GIS map laboratory, mixed-provenance GeoJSON layer pack and portfolio capstone are `needs-verification`; QGIS, OGC, IETF, Unidata, Natural Earth, NOAA NCEI and GEBCO source candidates are recorded, but no D04 claim or spatial-analysis output is scientifically approved.
 - D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - D17 experiments are bounded educational models with static SVG fallbacks; they are not vessel, aircraft, spacecraft, pressure-hull, propulsion or instrument-certification tools.
 - D18 laboratories are bounded educational models with static SVG fallbacks; they are not electrical design, marine connector qualification, pressure-system, propulsion, vehicle-tuning or instrument-certification tools.
 - D01 visuals are bounded educational SVG/state models; they are not forecasts, navigation displays, bathymetric products, emergency warning systems or instrument-calibration certificates. The bundled WOD extract is a four-row teaching subset, not a climatology.
 - D02 visuals are bounded educational SVG/state models; the seabed terrain is a synthetic perspective example, not a GEBCO extract, certified bathymetry, geohazard forecast or mineral-resource estimate.
 - D03 visuals and laboratories are bounded educational SVG/state models; the sounding strip is synthetic, chart-like outputs are not navigation products, and Category A/B content is explanatory rather than a qualification.
+- D04 visuals and laboratory calculations are bounded educational SVG/state models; the local GeoJSON combines four observed WOD points with author-created illustrative geometries, and all maps, measurements and portfolio outputs are unsuitable for navigation, regulatory boundaries, route approval or engineering decisions.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -83,8 +86,9 @@
 | D-017 | D01 uses ocean-specific animation types and an explicit dataset record with provenance, source URL, local asset path and limitations | Makes cross-sections, profiles, waves, circulation and real observation extracts visible without confusing an educational model with an operational product | Accepted |
 | D-018 | D02 uses six marine-geology visual types and an explicitly illustrative terrain-grid dataset | Makes plate motion, trench formation, sediment deposition, geological cross-sections, terrain interpretation and geophysical survey logic inspectable without introducing a heavy 3D dependency or fabricated measurements | Accepted |
 | D-019 | D03 uses five hydrographic visual types, seven bounded mapping laboratories and a synthetic sounding strip | Makes survey planning, beam coverage, datum correction, uncertainty, point-cloud cleaning, gridding, chart production and 3D terrain interpretation inspectable without presenting educational outputs as navigation or professional qualification | Accepted |
+| D-020 | D04 uses five geospatial visual types, one bounded local map explorer, a mixed-provenance GeoJSON layer pack and a portfolio capstone | Makes CRS, layers, styling, measurements and simplified spatial operations inspectable while keeping observed data separate from illustrative geometries and clearly outside navigation or regulatory use | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D03 packages, seven laboratories, five hydrographic visuals, synthetic sounding dataset and capstone together with the still-open D01, D02, D16, D17 and D18 gates: verify IHO edition/scope wording, datums and sign conventions, equations, numerical answers, source passages, GEBCO/Seabed 2030 claims, Category A/B non-certification wording, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D04 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D04 packages, five geospatial visuals, local map laboratory, mixed-provenance GeoJSON layer pack and portfolio capstone together with the still-open D01, D02, D03, D16, D17 and D18 gates: verify CRS/projection wording, format claims, spatial-analysis assumptions, numerical answers, source passages, observed-versus-illustrative provenance, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D05 or another phase until these review gates are recorded.
 

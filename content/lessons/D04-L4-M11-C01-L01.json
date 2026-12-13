@@ -1,0 +1,1224 @@
+{
+  "contentType": "lesson",
+  "id": "D04-L4-M11-C01-L01",
+  "title": {
+    "en": "Reproducible Geospatial Research",
+    "hinglish": "Reproducible Geospatial Research"
+  },
+  "departmentId": "D04",
+  "levelId": "D04-L4",
+  "moduleId": "D04-L4-M11",
+  "chapterId": "D04-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 92,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies quantities, observation literacy, map reasoning, CRS awareness or research discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye quantities, observation literacy, map reasoning, CRS awareness ya research discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Reproducible Geospatial Research with explicit geometry, attributes, CRS, scale and provenance boundaries.",
+      "hinglish": "Reproducible Geospatial Research ko explicit geometry, attributes, CRS, scale aur provenance boundaries ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Reproducible Geospatial Research example while preserving units, coordinate conventions, assumptions and significant figures.",
+      "hinglish": "Reproducible Geospatial Research ka numerical example solve karke units, coordinate conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Apply Reproducible Geospatial Research to marine mapping, QGIS workflows, ocean monitoring or spatial planning without turning the lesson into an operational or regulatory product.",
+      "hinglish": "Reproducible Geospatial Research ko marine mapping, QGIS workflows, ocean monitoring ya spatial planning par apply karo bina lesson ko operational ya regulatory product banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Reproducible geospatial research makes a spatial claim inspectable from source data to final map. The workflow names the question, data versions, licenses, CRS, transformations, processing parameters, exclusions, visual design and uncertainty. QGIS projects, GeoPackages, processing history, SQL in PostGIS and web-map metadata can all contribute to the chain.",
+      "sections": [
+        {
+          "id": "formats",
+          "heading": "From desktop files to spatial databases",
+          "paragraphs": [
+            "A GeoPackage is useful for a portable project package; a PostGIS database is useful for concurrent queries, indexes, constraints and server workflows. GeoJSON is convenient for web features but has a limited CRS model. NetCDF is appropriate for multidimensional scientific arrays when conventions and metadata are maintained. Choose the smallest robust format that preserves the evidence needed for the question.",
+            "Do not convert formats without recording what may be lost."
+          ],
+          "bullets": [
+            "Record kiye bina format convert mat karo ki kya lose ho sakta hai."
+          ]
+        },
+        {
+          "id": "portfolio",
+          "heading": "Five marine GIS project briefs",
+          "paragraphs": [
+            "Coastline mapping: compare a public-domain generalized coastline with an explicitly local teaching layer and report scale. Marine protected areas: overlay candidate habitat observations with an illustrative polygon while marking it non-regulatory. Bathymetric visualization: style a grid with depth units and vertical reference. Cable-route analysis: buffer an illustrative line and inspect constraints. Ocean monitoring: map observed WOD points with date, depth and temperature while preserving the extract boundary.",
+            "Each brief needs a question, data dictionary, method and limitation register."
+          ],
+          "bullets": [
+            "Har brief ko question, data dictionary, method aur limitation register chahiye."
+          ]
+        },
+        {
+          "id": "web",
+          "heading": "Web mapping and delivery",
+          "paragraphs": [
+            "A web map may use local files, a static GeoJSON, a tile service or an API. Convenience introduces dependencies: network access, tile licensing, service version, rate limits, browser rendering and privacy. PELAGOS therefore keeps its core lab local and treats external web maps as optional references, not as a hidden requirement.",
+            "Bundle the minimum data needed for an offline exercise."
+          ],
+          "bullets": [
+            "Offline exercise ke liye minimum required data bundle karo."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Reproducible geospatial research spatial claim ko source data se final map tak inspectable banata hai. Workflow question, data versions, licenses, CRS, transformations, processing parameters, exclusions, visual design aur uncertainty name karta hai. QGIS projects, GeoPackages, processing history, PostGIS SQL aur web-map metadata chain mein contribute kar sakte hain.",
+      "sections": [
+        {
+          "id": "formats",
+          "heading": "Desktop files se spatial databases tak",
+          "paragraphs": [
+            "GeoPackage portable project package ke liye useful hai; PostGIS concurrent queries, indexes, constraints aur server workflows ke liye useful hai. GeoJSON web features ke liye convenient hai par CRS model limited hai. NetCDF multidimensional scientific arrays ke liye appropriate hai jab conventions aur metadata maintained hon. Question ke liye required evidence preserve karne wala smallest robust format choose karo.",
+            "A file extension is not a complete data dictionary."
+          ],
+          "bullets": [
+            "File extension complete data dictionary nahi hai."
+          ]
+        },
+        {
+          "id": "portfolio",
+          "heading": "Five marine GIS project briefs",
+          "paragraphs": [
+            "Coastline mapping: public-domain generalized coastline ko explicitly local teaching layer se compare karke scale report karo. Marine protected areas: candidate habitat observations ko illustrative polygon ke saath overlay karo while non-regulatory mark karo. Bathymetric visualization: depth units aur vertical reference ke saath grid style karo. Cable-route analysis: illustrative line buffer karke constraints inspect karo. Ocean monitoring: observed WOD points ko date, depth aur temperature ke saath map karo while extract boundary preserve karo.",
+            "Each output must distinguish observed, derived and illustrative layers."
+          ],
+          "bullets": [
+            "Har output observed, derived aur illustrative layers distinguish kare."
+          ]
+        },
+        {
+          "id": "web",
+          "heading": "Web mapping aur delivery",
+          "paragraphs": [
+            "Web map local files, static GeoJSON, tile service ya API use kar sakta hai. Convenience dependencies laati hai: network access, tile licensing, service version, rate limits, browser rendering aur privacy. PELAGOS core lab ko local rakhta hai aur external web maps ko optional references treat karta hai, hidden requirement nahi.",
+            "Publish a map with an explicit source, date, licence and coordinate reference."
+          ],
+          "bullets": [
+            "Map ko explicit source, date, licence aur coordinate reference ke saath publish karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Reproducibility",
+      "definition": {
+        "en": "The ability for another analyst to inspect and rerun a stated workflow from preserved inputs and instructions.",
+        "hinglish": "Preserved inputs aur instructions se another analyst ka stated workflow inspect aur rerun kar paana."
+      }
+    },
+    {
+      "term": "PostGIS",
+      "definition": {
+        "en": "A PostgreSQL extension for storing, indexing, querying and processing spatial data.",
+        "hinglish": "Spatial data store, index, query aur process karne wala PostgreSQL extension."
+      }
+    },
+    {
+      "term": "Web map",
+      "definition": {
+        "en": "A browser-delivered map interface whose data, tiles, code and dependencies must be documented.",
+        "hinglish": "Browser-delivered map interface jiske data, tiles, code aur dependencies document karne chahiye."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D04-M11-COVERAGE",
+      "latex": "P = \\frac{n_{selected}}{n_{total}}\\times100",
+      "caption": {
+        "en": "A simple selection-coverage percentage for a documented teaching filter.",
+        "hinglish": "Documented teaching filter ke liye simple selection-coverage percentage."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": {
+            "en": "selection percentage",
+            "hinglish": "selection percentage"
+          },
+          "unit": "%",
+          "meaning": {
+            "en": "share of records satisfying the filter",
+            "hinglish": "filter satisfy karne wale records ka share"
+          }
+        },
+        {
+          "symbol": "n_{selected}",
+          "name": {
+            "en": "selected records",
+            "hinglish": "selected records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records passing the stated condition",
+            "hinglish": "stated condition pass karne wale records"
+          }
+        },
+        {
+          "symbol": "n_{total}",
+          "name": {
+            "en": "total records",
+            "hinglish": "total records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records in the documented input",
+            "hinglish": "documented input ke records"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D04-M11-COVERAGE",
+      "title": {
+        "en": "Summarize a documented monitoring filter",
+        "hinglish": "Documented monitoring filter summarize karo"
+      },
+      "knownValues": [
+        {
+          "en": "n_selected = 12 observations",
+          "hinglish": "n_selected = 12 observations"
+        },
+        {
+          "en": "n_total = 15 observations",
+          "hinglish": "n_total = 15 observations"
+        }
+      ],
+      "steps": [
+        {
+          "en": "P = (12 / 15) × 100.",
+          "hinglish": "P = (12 / 15) × 100."
+        },
+        {
+          "en": "P = 80%.",
+          "hinglish": "P = 80%."
+        }
+      ],
+      "result": {
+        "en": "80% of the documented input passed the stated filter; the remaining 20% still need an explanation.",
+        "hinglish": "Documented input ka 80% stated filter pass karta hai; remaining 20% ko explanation chahiye."
+      },
+      "interpretation": {
+        "en": "This is a reporting percentage, not data completeness, representativeness or monitoring quality.",
+        "hinglish": "Yeh reporting percentage hai, data completeness, representativeness ya monitoring quality nahi."
+      },
+      "significantFigures": {
+        "en": "Keep the filter, denominator and excluded-record reason beside the percentage.",
+        "hinglish": "Percentage ke saath filter, denominator aur excluded-record reason rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D04-L4-M11-MEDIA01",
+      "kind": "map",
+      "purpose": {
+        "en": "Make one geospatial representation, transformation, analysis or provenance decision inspectable through an original low-memory visual with a static fallback.",
+        "hinglish": "Ek geospatial representation, transformation, analysis ya provenance decision ko original low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Reproducible Geospatial Research: original educational GIS visual",
+        "hinglish": "Reproducible Geospatial Research: original educational GIS visual"
+      },
+      "altText": {
+        "en": "An annotated procedural GIS visualization for Reproducible Geospatial Research with labelled layers, coordinates, operations and limitations.",
+        "hinglish": "Reproducible Geospatial Research ke liye labelled layers, coordinates, operations aur limitations wala annotated procedural GIS visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; GIS context sources are listed below.",
+      "animationId": "D04-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D04-L4-M11-AN01",
+      "type": "map-layout",
+      "title": {
+        "en": "Reproducible Geospatial Research visual model",
+        "hinglish": "Reproducible Geospatial Research visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a GIS representation, CRS decision, spatial operation or reproducibility boundary with a readable static state.",
+        "hinglish": "Yeh original PELAGOS procedural SVG GIS representation, CRS decision, spatial operation ya reproducibility boundary ko readable static state ke saath stage karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Compose",
+            "hinglish": "Compose"
+          },
+          "detail": {
+            "en": "Choose extent, scale, hierarchy, symbols and labels for the reader.",
+            "hinglish": "Reader ke liye extent, scale, hierarchy, symbols aur labels choose karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Document",
+            "hinglish": "Document"
+          },
+          "detail": {
+            "en": "Add legend, north reference, scale, CRS, date and source.",
+            "hinglish": "Legend, north reference, scale, CRS, date aur source add karo."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Publish",
+            "hinglish": "Publish"
+          },
+          "detail": {
+            "en": "Web maps trade convenience against tiles, access, licensing and versioning.",
+            "hinglish": "Web maps convenience ke badle tiles, access, licensing aur versioning trade karte hain."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Reproduce",
+            "hinglish": "Reproduce"
+          },
+          "detail": {
+            "en": "Save style, processing steps, data version and limitations.",
+            "hinglish": "Style, processing steps, data version aur limitations save karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls, labelled SVG and written explanation; no automatic motion is required.",
+        "hinglish": "Frame controls, labelled SVG aur written explanation use karo; automatic motion required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a full GIS engine, authoritative map, legal boundary, route approval, survey product or environmental decision system.",
+          "hinglish": "Yeh educational model hai, full GIS engine, authoritative map, legal boundary, route approval, survey product ya environmental decision system nahi."
+        },
+        {
+          "en": "Simplified geometry, limited local data, omitted uncertainty and software-version differences are not solved by the visual.",
+          "hinglish": "Simplified geometry, limited local data, omitted uncertainty aur software-version differences visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D04-M06-LAB-GIS-MAP",
+      "kind": "gis-map-explorer",
+      "title": {
+        "en": "Local GIS map explorer",
+        "hinglish": "Local GIS map explorer"
+      },
+      "purpose": {
+        "en": "Select a local layer, inspect a coordinate, compare a geographic versus metric frame, change the map style and run one deliberately simplified spatial operation.",
+        "hinglish": "Local layer select karo, coordinate inspect karo, geographic versus metric frame compare karo, map style change karo aur ek deliberately simplified spatial operation run karo."
+      },
+      "instructions": [
+        {
+          "en": "Start with the observed WOD points, then switch to an illustrative layer and read its source status.",
+          "hinglish": "Observed WOD points se start karo, phir illustrative layer switch karke source status read karo."
+        },
+        {
+          "en": "Inspect the coordinate pair and compare the approximate WGS 84 distance with the local-metric distance.",
+          "hinglish": "Coordinate pair inspect karo aur approximate WGS 84 distance ko local-metric distance se compare karo."
+        },
+        {
+          "en": "Change style and operation, then state which result is display logic and which claim would require real data and review.",
+          "hinglish": "Style aur operation change karo, phir state karo kaunsa result display logic hai aur kaunsa claim real data aur review maangega."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "layer",
+          "label": {
+            "en": "Layer",
+            "hinglish": "Layer"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "observations",
+          "unit": "",
+          "options": [
+            {
+              "value": "observations",
+              "label": {
+                "en": "Observed WOD points",
+                "hinglish": "Observed WOD points"
+              }
+            },
+            {
+              "value": "coastline",
+              "label": {
+                "en": "Illustrative coastline",
+                "hinglish": "Illustrative coastline"
+              }
+            },
+            {
+              "value": "protected",
+              "label": {
+                "en": "Illustrative MPA polygon",
+                "hinglish": "Illustrative MPA polygon"
+              }
+            },
+            {
+              "value": "cable",
+              "label": {
+                "en": "Illustrative cable route",
+                "hinglish": "Illustrative cable route"
+              }
+            },
+            {
+              "value": "bathymetry",
+              "label": {
+                "en": "Illustrative bathymetry cells",
+                "hinglish": "Illustrative bathymetry cells"
+              }
+            }
+          ]
+        },
+        {
+          "id": "frame",
+          "label": {
+            "en": "Coordinate frame",
+            "hinglish": "Coordinate frame"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "wgs84",
+          "unit": "",
+          "options": [
+            {
+              "value": "wgs84",
+              "label": {
+                "en": "WGS 84 geographic degrees",
+                "hinglish": "WGS 84 geographic degrees"
+              }
+            },
+            {
+              "value": "local-metric",
+              "label": {
+                "en": "Local metric teaching frame",
+                "hinglish": "Local metric teaching frame"
+              }
+            }
+          ]
+        },
+        {
+          "id": "style",
+          "label": {
+            "en": "Map style",
+            "hinglish": "Map style"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "source",
+          "unit": "",
+          "options": [
+            {
+              "value": "source",
+              "label": {
+                "en": "Source-status colours",
+                "hinglish": "Source-status colours"
+              }
+            },
+            {
+              "value": "categorical",
+              "label": {
+                "en": "Categorical layer colours",
+                "hinglish": "Categorical layer colours"
+              }
+            },
+            {
+              "value": "elevation",
+              "label": {
+                "en": "Depth/elevation ramp",
+                "hinglish": "Depth/elevation ramp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "operation",
+          "label": {
+            "en": "Spatial operation",
+            "hinglish": "Spatial operation"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "inspect",
+          "unit": "",
+          "options": [
+            {
+              "value": "inspect",
+              "label": {
+                "en": "Inspect coordinates",
+                "hinglish": "Inspect coordinates"
+              }
+            },
+            {
+              "value": "buffer",
+              "label": {
+                "en": "Illustrative buffer",
+                "hinglish": "Illustrative buffer"
+              }
+            },
+            {
+              "value": "overlay",
+              "label": {
+                "en": "Illustrative overlay",
+                "hinglish": "Illustrative overlay"
+              }
+            },
+            {
+              "value": "join",
+              "label": {
+                "en": "Illustrative spatial join",
+                "hinglish": "Illustrative spatial join"
+              }
+            }
+          ]
+        },
+        {
+          "id": "x",
+          "label": {
+            "en": "Longitude or X",
+            "hinglish": "Longitude ya X"
+          },
+          "type": "number",
+          "min": -180,
+          "max": 180,
+          "step": 0.01,
+          "defaultValue": -172.27,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "y",
+          "label": {
+            "en": "Latitude or Y",
+            "hinglish": "Latitude ya Y"
+          },
+          "type": "number",
+          "min": -90,
+          "max": 90,
+          "step": 0.01,
+          "defaultValue": 61.93,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "x2",
+          "label": {
+            "en": "Second longitude or X",
+            "hinglish": "Second longitude ya X"
+          },
+          "type": "number",
+          "min": -180,
+          "max": 180,
+          "step": 0.01,
+          "defaultValue": -172.2,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "y2",
+          "label": {
+            "en": "Second latitude or Y",
+            "hinglish": "Second latitude ya Y"
+          },
+          "type": "number",
+          "min": -90,
+          "max": 90,
+          "step": 0.01,
+          "defaultValue": 61.98,
+          "unit": "° / map unit"
+        },
+        {
+          "id": "radius",
+          "label": {
+            "en": "Buffer radius",
+            "hinglish": "Buffer radius"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "defaultValue": 5,
+          "unit": "map unit"
+        }
+      ],
+      "staticFallback": {
+        "en": "The selected layer, coordinate values, approximate distance and operation text remain available in the result panel without motion or external map tiles.",
+        "hinglish": "Motion ya external map tiles ke bina selected layer, coordinate values, approximate distance aur operation text result panel mein available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Layer counts are fixed metadata for this tiny local teaching pack, not a database query.",
+          "hinglish": "Layer counts tiny local teaching pack ka fixed metadata hain, database query nahi."
+        },
+        {
+          "en": "WGS 84 distance uses a local spherical approximation; local-metric mode treats coordinates as already comparable map units.",
+          "hinglish": "WGS 84 distance local spherical approximation use karta hai; local-metric mode coordinates ko already comparable map units treat karta hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The map is not a GIS engine: it does not parse arbitrary GeoJSON, execute real overlay, validate topology or create legal boundaries.",
+          "hinglish": "Map GIS engine nahi hai: arbitrary GeoJSON parse, real overlay execute, topology validate ya legal boundaries create nahi karta."
+        },
+        {
+          "en": "No layer, buffer, cable route, MPA or bathymetric display should be used for navigation, permitting, engineering or environmental decisions.",
+          "hinglish": "Kisi layer, buffer, cable route, MPA ya bathymetric display ko navigation, permitting, engineering ya environmental decisions mein use nahi karna chahiye."
+        }
+      ],
+      "sourceRequirement": "Use RFC 7946, QGIS CRS documentation, the local D04 GeoJSON provenance and the lesson source records; label all operations as simplified educational results."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D04-GIS-SAMPLE-LAYERS-01",
+      "title": {
+        "en": "Local GIS layer pack: observed points plus teaching geometries",
+        "hinglish": "Local GIS layer pack: observed points plus teaching geometries"
+      },
+      "description": {
+        "en": "A small offline GeoJSON FeatureCollection for learning layer selection, coordinate inspection, styling and spatial-analysis vocabulary. Four point features reuse the observed WOD sample; coastline, protected-area, cable-route and bathymetry geometries are explicitly illustrative.",
+        "hinglish": "Layer selection, coordinate inspection, styling aur spatial-analysis vocabulary seekhne ke liye small offline GeoJSON FeatureCollection. Four point features observed WOD sample reuse karte hain; coastline, protected-area, cable-route aur bathymetry geometries explicitly illustrative hain."
+      },
+      "provenance": {
+        "en": "Mixed-provenance teaching asset: four points transcribed from NOAA NCEI WOD sample output; remaining geometries authored by PELAGOS for local interaction practice. All features use GeoJSON longitude/latitude coordinates in WGS 84.",
+        "hinglish": "Mixed-provenance teaching asset: four points NOAA NCEI WOD sample output se transcribe hain; remaining geometries PELAGOS ne local interaction practice ke liye author kiye hain. Saare features WGS 84 GeoJSON longitude/latitude coordinates use karte hain."
+      },
+      "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt",
+      "sourceCredit": "NOAA NCEI WOD sample points plus original PELAGOS teaching geometries; Natural Earth is an optional public-domain comparison source.",
+      "assetPath": "content/data/D04-gis-sample-layers.geojson",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "layer_id",
+          "label": {
+            "en": "layer",
+            "hinglish": "layer"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "geometry",
+          "label": {
+            "en": "geometry",
+            "hinglish": "geometry"
+          },
+          "unit": "type"
+        },
+        {
+          "id": "feature_count",
+          "label": {
+            "en": "feature count",
+            "hinglish": "feature count"
+          },
+          "unit": "count"
+        },
+        {
+          "id": "source_status",
+          "label": {
+            "en": "source status",
+            "hinglish": "source status"
+          },
+          "unit": "state"
+        },
+        {
+          "id": "crs",
+          "label": {
+            "en": "coordinate reference",
+            "hinglish": "coordinate reference"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "fields",
+          "label": {
+            "en": "example fields",
+            "hinglish": "example fields"
+          },
+          "unit": "names"
+        }
+      ],
+      "rows": [
+        {
+          "id": "observations",
+          "values": [
+            "observations",
+            "Point",
+            "4",
+            "observed extract",
+            "EPSG:4326",
+            "longitude, latitude, date, depth, temperature"
+          ]
+        },
+        {
+          "id": "coastline",
+          "values": [
+            "coastline",
+            "LineString",
+            "1",
+            "illustrative",
+            "EPSG:4326",
+            "layer, label, source_status"
+          ]
+        },
+        {
+          "id": "protected",
+          "values": [
+            "protected",
+            "Polygon",
+            "1",
+            "illustrative",
+            "EPSG:4326",
+            "layer, label, source_status"
+          ]
+        },
+        {
+          "id": "cable",
+          "values": [
+            "cable",
+            "LineString",
+            "1",
+            "illustrative",
+            "EPSG:4326",
+            "layer, label, source_status"
+          ]
+        },
+        {
+          "id": "bathymetry",
+          "values": [
+            "bathymetry",
+            "Polygon cells",
+            "6",
+            "illustrative",
+            "EPSG:4326",
+            "depth_m, cell_status, source_status"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The local teaching GeoJSON mixes four observed WOD points with clearly labelled author-created illustrative geometries; it is not a coastline, MPA, cable or bathymetry authority dataset.",
+          "hinglish": "Local teaching GeoJSON four observed WOD points ko clearly labelled author-created illustrative geometries ke saath mix karta hai; yeh coastline, MPA, cable ya bathymetry authority dataset nahi hai."
+        },
+        {
+          "en": "Map measurements in geographic degrees are not automatically metres; projection, datum, geodesic method and area of use must be stated.",
+          "hinglish": "Geographic degrees mein map measurements automatically metres nahi hote; projection, datum, geodesic method aur area of use state karna zaroori hai."
+        },
+        {
+          "en": "Interpolation, styling, buffering and overlay create derived results whose uncertainty and validity depend on the inputs and method.",
+          "hinglish": "Interpolation, styling, buffering aur overlay derived results create karte hain jinki uncertainty aur validity inputs aur method par depend karti hai."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "An ocean data scientist packages a local observation map, processing record, source links and limitation register for review.",
+      "hinglish": "Ocean data scientist local observation map, processing record, source links aur limitation register review ke liye package karta hai."
+    },
+    {
+      "en": "A marine geospatial engineer uses PostGIS or GeoPackage to preserve a queryable, versioned layer set before web delivery.",
+      "hinglish": "Marine geospatial engineer web delivery se pehle queryable, versioned layer set preserve karne ke liye PostGIS ya GeoPackage use karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "QGIS project, GeoPackage, GeoJSON, optional PostGIS connection, NetCDF metadata, Git or another versioned archive and web-map manifest.",
+      "hinglish": "QGIS project, GeoPackage, GeoJSON, optional PostGIS connection, NetCDF metadata, Git ya versioned archive aur web-map manifest."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "If two layers line up on screen, their CRS and measurements must be correct.",
+        "hinglish": "Agar do layers screen par align hoti hain to unka CRS aur measurement correct hona hi chahiye."
+      },
+      "correction": {
+        "en": "On-the-fly display can hide source-CRS or analysis mistakes; inspect each layer CRS and transform before processing.",
+        "hinglish": "On-the-fly display source-CRS ya analysis mistakes hide kar sakta hai; processing se pehle har layer CRS aur transform inspect karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A more detailed map is always more accurate.",
+        "hinglish": "Zyada detailed map hamesha zyada accurate hota hai."
+      },
+      "correction": {
+        "en": "Resolution, scale, positional accuracy, attribute quality and date are different properties.",
+        "hinglish": "Resolution, scale, positional accuracy, attribute quality aur date alag properties hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A buffer or interpolation creates new measured evidence.",
+        "hinglish": "Buffer ya interpolation naya measured evidence create karta hai."
+      },
+      "correction": {
+        "en": "These are derived operations; they require assumptions, input quality and an explicit uncertainty statement.",
+        "hinglish": "Yeh derived operations hain; inhe assumptions, input quality aur explicit uncertainty statement chahiye."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "A GIS result is meaningful only when geometry, attributes, CRS, scale, time, provenance and intended use travel together.",
+      "hinglish": "GIS result tabhi meaningful hota hai jab geometry, attributes, CRS, scale, time, provenance aur intended use saath travel karein."
+    },
+    {
+      "en": "The D04 laboratory uses a small local feature collection and bounded calculations; it is not a full GIS engine or a legal boundary service.",
+      "hinglish": "D04 laboratory small local feature collection aur bounded calculations use karti hai; yeh full GIS engine ya legal boundary service nahi hai."
+    },
+    {
+      "en": "QGIS menu paths and software behavior can change with release, provider and operating system; verify the local installation before following a tutorial.",
+      "hinglish": "QGIS menu paths aur software behavior release, provider aur operating system ke saath change ho sakte hain; tutorial follow karne se pehle local installation verify karo."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local teaching GeoJSON mixes four observed WOD points with clearly labelled author-created illustrative geometries; it is not a coastline, MPA, cable or bathymetry authority dataset.",
+      "hinglish": "Local teaching GeoJSON four observed WOD points ko clearly labelled author-created illustrative geometries ke saath mix karta hai; yeh coastline, MPA, cable ya bathymetry authority dataset nahi hai."
+    },
+    {
+      "en": "Map measurements in geographic degrees are not automatically metres; projection, datum, geodesic method and area of use must be stated.",
+      "hinglish": "Geographic degrees mein map measurements automatically metres nahi hote; projection, datum, geodesic method aur area of use state karna zaroori hai."
+    },
+    {
+      "en": "Interpolation, styling, buffering and overlay create derived results whose uncertainty and validity depend on the inputs and method.",
+      "hinglish": "Interpolation, styling, buffering aur overlay derived results create karte hain jinki uncertainty aur validity inputs aur method par depend karti hai."
+    },
+    {
+      "en": "All maps, layers, measurements and projects in this batch are educational and unsuitable for navigation, regulatory boundaries, route approval or engineering decisions.",
+      "hinglish": "Is batch ke saare maps, layers, measurements aur projects educational hain aur navigation, regulatory boundaries, route approval ya engineering decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine GIS Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Builds, checks and communicates spatial layers for surveys, habitat, infrastructure and monitoring decisions.",
+        "hinglish": "Surveys, habitat, infrastructure aur monitoring decisions ke liye spatial layers build, check aur communicate karta hai."
+      }
+    },
+    {
+      "role": "Geospatial Data Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Designs reliable data models, CRS metadata, spatial indexes, transformations and reproducible pipelines.",
+        "hinglish": "Reliable data models, CRS metadata, spatial indexes, transformations aur reproducible pipelines design karta hai."
+      }
+    },
+    {
+      "role": "Cartographer / Web Mapping Developer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Turns spatial evidence into legible maps and browser interfaces while preserving scale, provenance and uncertainty.",
+        "hinglish": "Spatial evidence ko legible maps aur browser interfaces mein turn karta hai, scale, provenance aur uncertainty preserve karte hue."
+      }
+    },
+    {
+      "role": "Ocean Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Combines raster, vector and observation data to analyse marine patterns without confusing interpolation with measurement.",
+        "hinglish": "Raster, vector aur observation data combine karke marine patterns analyse karta hai bina interpolation ko measurement samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D04-L4-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Reproducible Geospatial Research relationship to compute the requested quantity.",
+        "hinglish": "Worked Reproducible Geospatial Research relationship use karke requested quantity compute karo."
+      },
+      "answer": 80,
+      "unit": "%",
+      "tolerance": 1.6,
+      "explanation": {
+        "en": "The worked example gives approximately 80 %; show the equation, CRS/units, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 80 % deta hai; equation, CRS/units, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    },
+    {
+      "id": "D04-L4-M11-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Reproducible Geospatial Research in a professional marine GIS workflow?",
+        "hinglish": "Professional marine GIS workflow mein Reproducible Geospatial Research use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check and educational boundary.",
+        "hinglish": "Question, geometry, attributes, CRS, scale, date, source, licence, processing method, uncertainty, independent check aur educational boundary name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D04 GIS model, CRS/format assumptions, local dataset provenance and the listed QGIS, OGC, IETF, Unidata or Natural Earth source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Reproducible Geospatial Research is a scoped GIS model, not an authoritative map, legal boundary or operational decision product.",
+      "Carry geometry, attributes, CRS, scale, date, provenance, processing method and uncertainty with every result.",
+      "Use the QGIS walkthrough and local laboratory to reason, then consult official documentation and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Reproducible Geospatial Research scoped GIS model hai, authoritative map, legal boundary ya operational decision product nahi.",
+      "Har result ke saath geometry, attributes, CRS, scale, date, provenance, processing method aur uncertainty rakho.",
+      "QGIS walkthrough aur local laboratory se reasoning karo, phir professional claim se pehle official documentation aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D04-L4-M11-F01",
+      "front": {
+        "en": "What must travel with a Reproducible Geospatial Research result?",
+        "hinglish": "Reproducible Geospatial Research result ke saath kya travel karna chahiye?"
+      },
+      "back": {
+        "en": "Geometry, attributes, CRS, scale, date, source, processing method and limitations.",
+        "hinglish": "Geometry, attributes, CRS, scale, date, source, processing method aur limitations."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L4-M11-F02",
+      "front": {
+        "en": "Why can a visually aligned map still be wrong?",
+        "hinglish": "Visually aligned map phir bhi wrong kyun ho sakta hai?"
+      },
+      "back": {
+        "en": "On-the-fly display, generalized scale, datum mismatch or unknown provenance can hide analysis limits.",
+        "hinglish": "On-the-fly display, generalized scale, datum mismatch ya unknown provenance analysis limits hide kar sakte hain."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    },
+    {
+      "id": "D04-L4-M11-F03",
+      "front": {
+        "en": "What does the D04 lab not provide?",
+        "hinglish": "D04 lab kya provide nahi karti?"
+      },
+      "back": {
+        "en": "It does not provide a GIS engine, authoritative boundaries, navigation, permitting, route approval or environmental decisions.",
+        "hinglish": "Yeh GIS engine, authoritative boundaries, navigation, permitting, route approval ya environmental decisions provide nahi karti."
+      },
+      "sourceRequirement": "Review the D04 lesson explanation, format limitations, coordinate reference assumptions and listed source records."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-QGIS-344-MANUAL-2026",
+      "authority": "QGIS Project",
+      "title": "QGIS 3.44 User Guide",
+      "urlOrDoi": "https://docs.qgis.org/3.44/en/docs/user_manual/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-QGIS",
+        "D04-C-LAYERS",
+        "D04-C-FORMATS",
+        "D04-C-WEB-MAPS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The official user guide documents QGIS workflows, supported raster/vector data, processing and 3D capabilities. Menu names and behavior can change between releases.",
+        "hinglish": "Official QGIS user guide QGIS workflows, raster/vector data, processing aur 3D capabilities document karta hai. Release ke saath menu names aur behavior change ho sakte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-QGIS-CRS-344-2026",
+      "authority": "QGIS Project",
+      "title": "Working with Projections",
+      "urlOrDoi": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-CRS",
+        "D04-C-PROJECTIONS",
+        "D04-C-TRANSFORMS"
+      ],
+      "scopeAndLimitations": {
+        "en": "QGIS documents project CRSs, on-the-fly transformation and the need to choose a suitable reference system for the question and area.",
+        "hinglish": "QGIS project CRS, on-the-fly transformation aur area/question ke liye suitable reference system choose karne ki need document karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-QGIS-GEOREFERENCER-344-2026",
+      "authority": "QGIS Project",
+      "title": "Georeferencer",
+      "urlOrDoi": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/georeferencer.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOREFERENCE",
+        "D04-C-GCP"
+      ],
+      "scopeAndLimitations": {
+        "en": "QGIS describes ground control points, transformation settings and output formats for aligning unreferenced raster or vector material.",
+        "hinglish": "QGIS ground control points, transformation settings aur unreferenced raster/vector material align karne ke output formats describe karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IETF-RFC7946-2026",
+      "authority": "Internet Engineering Task Force",
+      "title": "RFC 7946: The GeoJSON Format",
+      "urlOrDoi": "https://datatracker.ietf.org/doc/rfc7946/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOJSON",
+        "D04-C-CRS"
+      ],
+      "scopeAndLimitations": {
+        "en": "RFC 7946 specifies GeoJSON and restricts its coordinate reference system to WGS 84 longitude/latitude coordinates; it is not a universal CRS container.",
+        "hinglish": "RFC 7946 GeoJSON specify karta hai aur WGS 84 longitude/latitude coordinates tak CRS restrict karta hai; yeh universal CRS container nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OGC-GEOPACKAGE-140-2026",
+      "authority": "Open Geospatial Consortium",
+      "title": "GeoPackage Encoding Standard 1.4.0",
+      "urlOrDoi": "https://www.ogc.org/standards/geopackage/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOPACKAGE",
+        "D04-C-OFFLINE-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "OGC defines GeoPackage as an open SQLite-based container for vector features, tiles, raster map tiles and non-spatial tables.",
+        "hinglish": "OGC GeoPackage ko vector features, tiles, raster map tiles aur non-spatial tables ke liye open SQLite-based container define karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OGC-GEOTIFF-11-2026",
+      "authority": "Open Geospatial Consortium",
+      "title": "OGC GeoTIFF Standard 1.1",
+      "urlOrDoi": "https://www.ogc.org/standards/geotiff/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-GEOTIFF",
+        "D04-C-RASTER"
+      ],
+      "scopeAndLimitations": {
+        "en": "OGC GeoTIFF defines requirements for storing georeferencing information with TIFF imagery and raster data.",
+        "hinglish": "OGC GeoTIFF TIFF imagery aur raster data ke saath georeferencing information store karne ke requirements define karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-ESRI-SHAPEFILE-TECHNICAL-1998",
+      "authority": "Esri",
+      "title": "ESRI Shapefile Technical Description",
+      "urlOrDoi": "https://support.esri.com/en-us/technical-paper/esri-shapefile-technical-description-254",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-SHAPEFILE",
+        "D04-C-VECTOR"
+      ],
+      "scopeAndLimitations": {
+        "en": "The technical description documents the legacy Shapefile geometry and record structure; a Shapefile is a family of related files and has practical limits.",
+        "hinglish": "Technical description legacy Shapefile geometry aur record structure document karta hai; Shapefile related files ki family hai aur practical limits rakhta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-POSTGIS-MANUAL-2026",
+      "authority": "PostGIS Project",
+      "title": "PostGIS spatial database documentation",
+      "urlOrDoi": "https://postgis.net/docs/postgis-en.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-POSTGIS",
+        "D04-C-SPATIAL-DATABASE"
+      ],
+      "scopeAndLimitations": {
+        "en": "PostGIS extends PostgreSQL with geometry/geography types, spatial indexes and spatial functions; installation and database administration are outside this lesson.",
+        "hinglish": "PostGIS PostgreSQL ko geometry/geography types, spatial indexes aur spatial functions se extend karta hai; installation aur database administration is lesson ke bahar hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-UNIDATA-NETCDF-BEST-PRACTICES-2026",
+      "authority": "UCAR Unidata",
+      "title": "NetCDF Users Guide: Writing NetCDF Files and Best Practices",
+      "urlOrDoi": "https://docs.unidata.ucar.edu/netcdf/NUG/best_practices.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-NETCDF",
+        "D04-C-CF"
+      ],
+      "scopeAndLimitations": {
+        "en": "Unidata recommends explicit conventions and describes coordinate systems and metadata; CF conventions are especially relevant for gridded scientific datasets.",
+        "hinglish": "Unidata explicit conventions aur coordinate systems/metadata describe karta hai; gridded scientific datasets ke liye CF conventions especially relevant hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NATURALEARTH-TERMS-2026",
+      "authority": "Natural Earth",
+      "title": "Natural Earth Terms of Use",
+      "urlOrDoi": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-OPEN-DATA",
+        "D04-C-COASTLINE"
+      ],
+      "scopeAndLimitations": {
+        "en": "Natural Earth states that its published vector and raster map data are public domain. Scale, generalization and source limitations still matter for analysis.",
+        "hinglish": "Natural Earth ke published vector aur raster map data public domain hain. Scale, generalization aur source limitations analysis mein phir bhi matter karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NATURALEARTH-110M-COASTLINE-2026",
+      "authority": "Natural Earth",
+      "title": "1:110m Physical Vectors: Coastline",
+      "urlOrDoi": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-COASTLINE",
+        "D04-C-SCALE"
+      ],
+      "scopeAndLimitations": {
+        "en": "The 1:110m coastline is a generalized global reference layer with documented scale and known source limitations; it is not a local shoreline survey.",
+        "hinglish": "1:110m coastline generalized global reference layer hai jisme documented scale aur source limitations hain; yeh local shoreline survey nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NCEI-WOD-SAMPLE-2026",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "WOD sample output from wodASC",
+      "urlOrDoi": "https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-OCEAN-MONITORING",
+        "D04-C-OBSERVATIONS"
+      ],
+      "scopeAndLimitations": {
+        "en": "The local observed points reuse the four-row WOD sample extract already bundled in D01. It is a tiny observed extract, not a climatology or monitoring network.",
+        "hinglish": "Local observed points D01 mein bundled four-row WOD sample extract reuse karte hain. Yeh tiny observed extract hai, climatology ya monitoring network nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-GRID-2026",
+      "authority": "GEBCO",
+      "title": "Gridded Bathymetry Data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D04-C-BATHYMETRY",
+        "D04-C-RASTER"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO is an authoritative open bathymetry context source; the local GIS teaching geometries are not GEBCO values.",
+        "hinglish": "GEBCO authoritative open bathymetry context source hai; local GIS teaching geometries GEBCO values nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D04 authored batch: 3 bilingual explanatory sections, GIS visual, QGIS workflow and numerical example with a bounded local map laboratory with provenance-labelled local layer data. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D04-L3-M08-C01-L01",
+    "D03-L4-M11-C01-L01"
+  ]
+}

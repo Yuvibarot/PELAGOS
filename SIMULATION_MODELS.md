@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 05 model register; D01/D02/D03 visual and dataset surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.10.0
+**Status:** Phase 05 model register; D01/D02/D03/D04 visual and dataset surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.11.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -124,4 +124,18 @@ These records are implemented inline in validated lesson packages and rendered b
 | `LAB-D03-M09-POINT-CLOUD` | Point-cloud cleaning | Reversible flag count and retention percentage | points, % | Flag is review state, not automatic deletion |
 | `LAB-D03-M09-GRID` | Bathymetric gridding | Cell mean plus occupancy metadata | m, cells, % | Cell size, interpolation and uncertainty remain external inputs |
 | `LAB-D03-M10-3D` | 3D seabed visualization | `R_display=E R_measured` | m, × | Vertical exaggeration changes appearance, not measurement |
+
+## Phase 05 D04 GIS visual, dataset and laboratory records
+
+These records are implemented as local SVG, table and bounded calculation surfaces. They are educational GIS demonstrations, not authoritative geospatial services, official charts, regulatory boundary tools, route-approval tools or navigation aids. The local GeoJSON intentionally mixes four observed WOD points with author-created illustrative geometries.
+
+| ID | Surface/laboratory | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D04-M01-LAYER-STACK` | GIS layer stack | Question → layers → coordinate inspection → decision schematic | categories, degrees | Layer hierarchy does not validate source accuracy or legal authority |
+| `VIS-D04-M04-PROJECTION-DISTORTION` | Projection and distortion | Globe-to-map trade-off with geographic and projected-frame comparison | degrees, m, km | Simplified visual; no universal projection recommendation or datum service |
+| `VIS-D04-M05-TERRAIN-ANALYSIS` | Raster/terrain analysis | Cells → surface → derivative → interpretation sequence | cells, m | Illustrative terrain logic; no measured DEM or survey-grade surface |
+| `VIS-D04-M06-SPATIAL-OVERLAY` | Spatial overlay workflow | Prepare → buffer → overlay → explain sequence | categories, m | Derived result depends on geometry, CRS, scale, time and topology |
+| `VIS-D04-M11-MAP-LAYOUT` | Reproducible map layout | Compose → document → publish → reproduce sequence | scale, CRS, date | Layout communicates evidence but does not create accuracy or authority |
+| `VIS-D04-DATASET-LAYERS` | Mixed-provenance local layer pack | Four observed WOD points plus illustrative coastline, protected-area, cable and bathymetry cells in GeoJSON | degrees, m, °C, PSU | Observed points are a tiny extract; other geometries are not authority datasets |
+| `LAB-D04-M06-GIS-MAP` | Local GIS map explorer | Layer selection, coordinate inspection, bounded spherical/local-metric distance, styles and simplified inspect/buffer/overlay/join outputs | degrees, m, km, m² | Limited local adapter; no full GIS engine, geodesic library, legal boundary or navigation output |
 

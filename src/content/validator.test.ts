@@ -1,12 +1,13 @@
 import { contentIntegrity, lessonRegistry } from './registry';
 import { validateContentRecord } from './validator';
 import capstone from '../../content/projects/D03-CAPSTONE-HYDROGRAPHIC-MAPPING.json';
+import gisPortfolio from '../../content/projects/D04-GIS-GEOSPATIAL-PORTFOLIO.json';
 
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(70);
-    expect(lessonRegistry.size).toBe(70);
+    expect(contentIntegrity.recordCount).toBe(80);
+    expect(lessonRegistry.size).toBe(80);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -28,6 +29,12 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D03-L3-M09-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['point-cloud-cleaning', 'bathymetric-gridding']);
     expect(lessonRegistry.get('D03-L4-M10-C01-L01')?.laboratories?.[0].kind).toBe('seabed-3d-visualization');
     expect(lessonRegistry.get('D03-L4-M11-C01-L01')?.animations[0].type).toBe('chart-production');
+    expect(lessonRegistry.get('D04-L1-M01-C01-L01')?.animations[0].type).toBe('gis-layer-stack');
+    expect(lessonRegistry.get('D04-L2-M04-C01-L01')?.animations[0].type).toBe('projection-distortion');
+    expect(lessonRegistry.get('D04-L2-M05-C01-L01')?.animations[0].type).toBe('terrain-analysis');
+    expect(lessonRegistry.get('D04-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('gis-map-explorer');
+    expect(lessonRegistry.get('D04-L2-M06-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D04-L4-M11-C01-L01')?.animations[0].type).toBe('map-layout');
     expect(lessonRegistry.has('D16-L4-M11-C01-L01')).toBe(true);
     expect(lessonRegistry.get('D16-L1-M03-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['vector-addition', 'coordinate-transform']);
     expect(lessonRegistry.get('D16-L2-M04-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['differentiation', 'integration']);
@@ -56,5 +63,35 @@ describe('PELAGOS lesson registry', () => {
     expect(validateContentRecord(capstone, 'D03-CAPSTONE-HYDROGRAPHIC-MAPPING.json')).toEqual([]);
     expect(capstone.contentType).toBe('practical-project');
     expect(capstone.prerequisites.every((prerequisite) => prerequisite.kind === 'lesson')).toBe(true);
+  });
+
+  it('validates the D04 GIS portfolio as a separate content record', () => {
+    expect(validateContentRecord(gisPortfolio, 'D04-GIS-GEOSPATIAL-PORTFOLIO.json')).toEqual([]);
+    expect(gisPortfolio.contentType).toBe('practical-project');
+    expect(gisPortfolio.deliverables).toHaveLength(6);
+  });
+
+  it('checks D04 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D04-L1-M01-C01-L01', 1000, 'm'],
+      ['D04-L1-M02-C01-L01', 6, 'km²'],
+      ['D04-L1-M03-C01-L01', 50000, 'scale denominator'],
+      ['D04-L2-M04-C01-L01', 55.6, 'km'],
+      ['D04-L2-M05-C01-L01', 40, 'kB'],
+      ['D04-L2-M06-C01-L01', 785398, 'm²'],
+      ['D04-L3-M07-C01-L01', 1.73, 'm RMSE'],
+      ['D04-L3-M08-C01-L01', 90, '%'],
+      ['D04-L3-M09-C01-L01', 75, 'm apparent relief'],
+      ['D04-L4-M10-C01-L01', 11.6, 'value unit'],
+      ['D04-L4-M11-C01-L01', 80, '%'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
   });
 });

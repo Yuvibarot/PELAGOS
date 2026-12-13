@@ -1,0 +1,148 @@
+{
+  "contentType": "practical-project",
+  "id": "D04-GIS-GEOSPATIAL-PORTFOLIO",
+  "title": {
+    "en": "Marine GIS and Geospatial Engineering Portfolio",
+    "hinglish": "Marine GIS and Geospatial Engineering Portfolio"
+  },
+  "brief": {
+    "en": "Build five connected, beginner-to-research educational GIS products from the local D04 layer pack and documented open-data references: coastline mapping, marine protected-area overlay, bathymetric visualization, cable-route analysis and ocean monitoring. Every product must preserve CRS, scale, source status, licence, processing steps, uncertainty and a clear educational boundary.",
+    "hinglish": "Local D04 layer pack aur documented open-data references se five connected beginner-to-research educational GIS products banao: coastline mapping, marine protected-area overlay, bathymetric visualization, cable-route analysis aur ocean monitoring. Har product mein CRS, scale, source status, licence, processing steps, uncertainty aur clear educational boundary preserve honi chahiye."
+  },
+  "prerequisites": [
+    {
+      "id": "D04-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D04-L4-M11-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the D04 portfolio workflow.",
+        "hinglish": "Yeh lesson D04 portfolio workflow ka required part provide karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A coastline comparison map using the public-domain Natural Earth reference link and a local illustrative layer, with scale/generalization discussion.",
+      "hinglish": "Public-domain Natural Earth reference link aur local illustrative layer use karke coastline comparison map, scale/generalization discussion ke saath."
+    },
+    {
+      "en": "A non-regulatory marine protected-area overlay exercise with observed/illustrative status, spatial join or intersection method and stakeholder/uncertainty note.",
+      "hinglish": "Observed/illustrative status, spatial join ya intersection method aur stakeholder/uncertainty note wala non-regulatory marine protected-area overlay exercise."
+    },
+    {
+      "en": "A bathymetric or terrain visualization with raster/vector format note, units, vertical reference, cell size, colour ramp and 3D exaggeration label.",
+      "hinglish": "Raster/vector format note, units, vertical reference, cell size, colour ramp aur 3D exaggeration label wali bathymetric/terrain visualization."
+    },
+    {
+      "en": "An illustrative cable-route screening map with buffer/overlay parameters, CRS choice, exclusions and an explicit statement that it is not route approval.",
+      "hinglish": "Buffer/overlay parameters, CRS choice, exclusions aur “route approval nahi” statement wali illustrative cable-route screening map."
+    },
+    {
+      "en": "An ocean-monitoring map from the observed WOD extract with date, depth, temperature, source link, filter logic and a reproducible export manifest.",
+      "hinglish": "Date, depth, temperature, source link, filter logic aur reproducible export manifest wali observed WOD extract se ocean-monitoring map."
+    },
+    {
+      "en": "A final methods and limitations report containing project file, data dictionary, source/licence table, processing history, checks, uncertainty and review questions.",
+      "hinglish": "Project file, data dictionary, source/licence table, processing history, checks, uncertainty aur review questions wala final methods/limitations report."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Foundation: geometry, attributes, units, CRS, scale, file formats and source status are correctly identified.",
+      "hinglish": "Foundation: geometry, attributes, units, CRS, scale, file formats aur source status correctly identify kiye gaye hain."
+    },
+    {
+      "en": "Workflow: QGIS project, layer styling, analysis parameters, exports and metadata are reproducible from preserved inputs.",
+      "hinglish": "Workflow: preserved inputs se QGIS project, layer styling, analysis parameters, exports aur metadata reproducible hain."
+    },
+    {
+      "en": "Interpretation: observed, derived, interpolated and illustrative evidence are separated; coordinate errors and projection distortions are discussed.",
+      "hinglish": "Interpretation: observed, derived, interpolated aur illustrative evidence separate hain; coordinate errors aur projection distortions discuss kiye gaye hain."
+    },
+    {
+      "en": "Research boundary: no claim of official coastline, MPA designation, navigation-safe route, survey-grade bathymetry or environmental approval is made.",
+      "hinglish": "Research boundary: official coastline, MPA designation, navigation-safe route, survey-grade bathymetry ya environmental approval ka claim nahi kiya gaya."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This portfolio is an offline educational exercise using a mixed local layer pack and open-data references. Do not use its maps, buffers, boundaries, bathymetry, cable screens or monitoring interpretations for navigation, permitting, engineering, regulatory submission or environmental decisions.",
+    "hinglish": "Yeh portfolio mixed local layer pack aur open-data references use karne wali offline educational exercise hai. Iske maps, buffers, boundaries, bathymetry, cable screens ya monitoring interpretations ko navigation, permitting, engineering, regulatory submission ya environmental decisions mein use mat karo."
+  },
+  "sourceRequirements": [
+    "REF-QGIS-344-MANUAL-2026",
+    "REF-QGIS-CRS-344-2026",
+    "REF-QGIS-GEOREFERENCER-344-2026",
+    "REF-IETF-RFC7946-2026",
+    "REF-OGC-GEOPACKAGE-140-2026",
+    "REF-OGC-GEOTIFF-11-2026",
+    "REF-POSTGIS-MANUAL-2026",
+    "REF-UNIDATA-NETCDF-BEST-PRACTICES-2026",
+    "REF-NATURALEARTH-TERMS-2026",
+    "REF-NATURALEARTH-110M-COASTLINE-2026",
+    "REF-NCEI-WOD-SAMPLE-2026",
+    "REF-GEBCO-GRID-2026"
+  ]
+}

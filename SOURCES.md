@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 05 verification framework active; 70 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.10.0
+**Status:** Phase 05 verification framework active; 80 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.11.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -208,6 +208,28 @@ These sources were opened and checked on **2026-12-13** while authoring Hydrogra
 | `REF-GEBCO-SEABED2030-2026` | GEBCO / The Nippon Foundation | [Seabed 2030 Project](https://www.gebco.net/about-us/seabed2030-project) | Global mapping initiative and open-data context | Checked; human review queued |
 
 The D03 records use these source IDs with scope-and-limitations text. Human review must verify IHO edition and scope wording, datums and sign conventions, equations, numerical examples, source passages, GEBCO/Seabed 2030 wording, Category A/B non-certification, synthetic-data provenance, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 05 D04 checked source records
+
+These sources were opened and checked on **2026-12-13** while authoring GIS & Geospatial Engineering. They support bounded format, CRS, QGIS, open-data and observation-context claims; they do not approve the lesson packages, translations, illustrative geometries, spatial-analysis outputs or portfolio decisions.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-QGIS-344-MANUAL-2026` | QGIS Project | [QGIS 3.44 User Guide](https://docs.qgis.org/3.44/en/docs/user_manual/) | QGIS layer, raster/vector, Processing, 3D and web-mapping tutorial context | Checked; human review queued |
+| `REF-QGIS-CRS-344-2026` | QGIS Project | [Working with Projections](https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html) | Project CRS, on-the-fly transformation, projection choice and measurement caveats | Checked; human review queued |
+| `REF-QGIS-GEOREFERENCER-344-2026` | QGIS Project | [Georeferencer](https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/georeferencer.html) | Ground-control points, transformation, residuals and output workflow | Checked; human review queued |
+| `REF-IETF-RFC7946-2026` | Internet Engineering Task Force | [RFC 7946: The GeoJSON Format](https://datatracker.ietf.org/doc/rfc7946/) | GeoJSON structure and WGS 84 longitude/latitude boundary | Checked; human review queued |
+| `REF-OGC-GEOPACKAGE-140-2026` | Open Geospatial Consortium | [GeoPackage Encoding Standard](https://www.ogc.org/standards/geopackage/) | SQLite-based vector/raster/tile/non-spatial container context | Checked; human review queued |
+| `REF-OGC-GEOTIFF-11-2026` | Open Geospatial Consortium | [OGC GeoTIFF Standard](https://www.ogc.org/standards/geotiff/) | Raster georeferencing and GeoTIFF context | Checked; human review queued |
+| `REF-ESRI-SHAPEFILE-TECHNICAL-1998` | Esri | [ESRI Shapefile Technical Description](https://support.esri.com/en-us/technical-paper/esri-shapefile-technical-description-254) | Legacy Shapefile geometry, record structure and practical limits | Checked; human review queued |
+| `REF-POSTGIS-MANUAL-2026` | PostGIS Project | [PostGIS documentation](https://postgis.net/docs/postgis-en.html) | Spatial database types, indexes and functions | Checked; human review queued |
+| `REF-UNIDATA-NETCDF-BEST-PRACTICES-2026` | UCAR Unidata | [NetCDF Best Practices](https://docs.unidata.ucar.edu/netcdf/NUG/best_practices.html) | NetCDF metadata, coordinate systems and gridded-science conventions | Checked; human review queued |
+| `REF-NATURALEARTH-TERMS-2026` | Natural Earth | [Terms of Use](https://www.naturalearthdata.com/about/terms-of-use/) | Public-domain comparison-source and scale/generalization context | Checked; human review queued |
+| `REF-NATURALEARTH-110M-COASTLINE-2026` | Natural Earth | [1:110m Physical Vectors: Coastline](https://www.naturalearthdata.com/downloads/110m-physical-vectors/) | Generalized coastline comparison and scale limitation | Checked; human review queued |
+| `REF-NCEI-WOD-SAMPLE-2026` | NOAA National Centers for Environmental Information | [WOD sample output](https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt) | Provenance for the four observed points copied into the local D04 layer pack | Checked; human review queued |
+| `REF-GEBCO-GRID-2026` | GEBCO | [Gridded Bathymetry Data](https://www.gebco.net/data-products/gridded-bathymetry-data) | Open bathymetry context; local teaching cells are not GEBCO values | Checked; human review queued |
+
+The D04 records use these source IDs with scope-and-limitations text. Human review must verify CRS/projection and format claims, spatial-analysis assumptions, numerical examples, exact source passages, Natural Earth licensing/scale wording, the WOD transcription, observed-versus-illustrative provenance, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 
