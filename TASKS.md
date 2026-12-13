@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D02 bounded Phase 05 authoring batch implemented; D01/D02/D16/D17/D18 review gates open before the next department
+**Status:** D03 flagship Phase 05 authoring batch implemented; D01/D02/D03/D16/D17/D18 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -68,6 +68,11 @@
 - [x] Add an explicitly illustrative 3×3 seabed terrain grid with source, datum, scale and non-GEBCO limitations.
 - [x] Validate D02 record structure, stable IDs, prerequisite references, equations, numerical examples, case studies, source candidates, visual types, terrain provenance and bilingual parity.
 - [ ] Human-review D02 equations, units, worked answers, source passages, Mariana/Mid-Atlantic/Indian Ocean cases, terrain labelling, deep-sea-mining uncertainty, bilingual naturalness, accessibility and visual boundaries before publication.
+- [x] Author the D03 flagship batch: one substantive bilingual package for each of its 11 modules, covering hydrography, charts, datums, survey systems, QA/QC, uncertainty, mapping workflows, open bathymetry and professional case studies.
+- [x] Add D03 interactive laboratories for line planning, beam coverage, tidal correction, sounding uncertainty, point-cloud cleaning, bathymetric gridding and 3D seabed visualization.
+- [x] Add D03 official IHO/NOAA/GEBCO source candidates, a synthetic sounding dataset, a beginner-to-advanced mapping capstone and explicit Category A/B non-certification boundaries.
+- [x] Validate D03 record structure, stable IDs, prerequisite references, equations, numerical examples, source candidates, laboratory parameters, synthetic-data labels and capstone schema.
+- [ ] Human-review D03 equations, datums/sign conventions, IHO S-44/S-100/S-5A/S-5B scope, source passages, GEBCO/Seabed 2030 wording, bilingual naturalness, accessibility and non-navigation boundaries before publication.
 
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
@@ -84,7 +89,7 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D03–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Author D04–D13 and D19–D20 in reviewed batches, maintaining the blueprint IDs.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 

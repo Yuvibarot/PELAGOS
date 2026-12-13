@@ -1,0 +1,113 @@
+{
+  "contentType": "practical-project",
+  "id": "D03-CAPSTONE-HYDROGRAPHIC-MAPPING",
+  "title": {
+    "en": "Hydrographic Mapping Evidence Capstone",
+    "hinglish": "Hydrographic Mapping Evidence Capstone"
+  },
+  "brief": {
+    "en": "Build a complete beginner-to-advanced educational mapping evidence package from the synthetic D03 sounding strip. Start with units, local coordinates, quality flags and the stated chart-datum convention. Progress through line planning, tidal reduction, uncertainty budgeting, point-cloud review, bathymetric gridding, contour or 3D visualization, and a reproducibility report. The final product must be clearly labelled educational and unsuitable for real-world navigation.",
+    "hinglish": "D03 synthetic sounding strip se beginner-to-advanced educational mapping evidence package banao. Units, local coordinates, quality flags aur stated chart-datum convention se start karo. Line planning, tidal reduction, uncertainty budget, point-cloud review, bathymetric gridding, contour ya 3D visualization aur reproducibility report tak progress karo. Final product ko clearly educational aur real-world navigation ke liye unsuitable label karna hoga."
+  },
+  "prerequisites": [
+    {
+      "id": "D03-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the capstone workflow.",
+        "hinglish": "Yeh lesson capstone workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D03-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the capstone workflow.",
+        "hinglish": "Yeh lesson capstone workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D03-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the capstone workflow.",
+        "hinglish": "Yeh lesson capstone workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D03-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the capstone workflow.",
+        "hinglish": "Yeh lesson capstone workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D03-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the capstone workflow.",
+        "hinglish": "Yeh lesson capstone workflow ka required part provide karta hai."
+      }
+    },
+    {
+      "id": "D03-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required part of the capstone workflow.",
+        "hinglish": "Yeh lesson capstone workflow ka required part provide karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A data dictionary stating units, local coordinate meaning, quality flags, chart-datum sign convention and synthetic provenance.",
+      "hinglish": "Data dictionary jisme units, local coordinate meaning, quality flags, chart-datum sign convention aur synthetic provenance stated ho."
+    },
+    {
+      "en": "A line-planning note with width, spacing, overlap, assumptions and a statement of what the plan does not model.",
+      "hinglish": "Line-planning note jisme width, spacing, overlap, assumptions aur plan kya model nahi karta stated ho."
+    },
+    {
+      "en": "A corrected sounding table, point-cloud review log and grid/terrain visualization with axes, units, datum, cell size and educational non-navigation label.",
+      "hinglish": "Corrected sounding table, point-cloud review log aur axes, units, datum, cell size aur educational non-navigation label wali grid/terrain visualization."
+    },
+    {
+      "en": "An uncertainty and reproducibility report with at least one independent comparison, a quality limitation register and source IDs.",
+      "hinglish": "At least one independent comparison, quality limitation register aur source IDs wali uncertainty aur reproducibility report."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Beginner foundation: arithmetic, units, coordinates, sign convention and clear terminology are correct.",
+      "hinglish": "Beginner foundation: arithmetic, units, coordinates, sign convention aur clear terminology correct hain."
+    },
+    {
+      "en": "Intermediate workflow: corrections, flags, coverage, grid choices and provenance are explicit and reproducible.",
+      "hinglish": "Intermediate workflow: corrections, flags, coverage, grid choices aur provenance explicit aur reproducible hain."
+    },
+    {
+      "en": "Advanced interpretation: uncertainty, independent checks, scale, datum limitations and alternative explanations are discussed.",
+      "hinglish": "Advanced interpretation: uncertainty, independent checks, scale, datum limitations aur alternative explanations discuss kiye gaye hain."
+    },
+    {
+      "en": "Professional boundary: no claim of chart acceptance, navigation safety, Category A/B qualification or real-survey authority is made.",
+      "hinglish": "Professional boundary: chart acceptance, navigation safety, Category A/B qualification ya real-survey authority ka claim nahi kiya gaya."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This capstone is an offline educational exercise using synthetic data. Do not use its charts, depths, routes, uncertainty values or visual outputs for navigation, vessel operations, engineering, construction, regulatory submissions or safety decisions.",
+    "hinglish": "Yeh capstone synthetic data use karne wali offline educational exercise hai. Iske charts, depths, routes, uncertainty values ya visual outputs ko navigation, vessel operations, engineering, construction, regulatory submissions ya safety decisions mein use mat karo."
+  },
+  "sourceRequirements": [
+    "REF-IHO-S44-2024",
+    "REF-IHO-S100-521-2025",
+    "REF-IHO-S5A-2026",
+    "REF-IHO-S5B-2026",
+    "REF-IHO-IBSC-FAQ-2025",
+    "REF-NOAA-DATUMS-2026",
+    "REF-NOAA-TIDAL-DATUMS-2026",
+    "REF-GEBCO-GRID-2026",
+    "REF-GEBCO-SEABED2030-2026"
+  ]
+}

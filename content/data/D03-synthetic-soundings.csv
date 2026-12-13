@@ -1,0 +1,10 @@
+sounding_id,line_id,x_m,y_m,observed_depth_m,water_level_m,quality_flag
+S01,L01,0,0,24.6,0.8,accepted
+S02,L01,50,0,24.4,0.8,accepted
+S03,L01,100,0,24.7,0.8,accepted
+S04,L02,0,50,25.1,0.6,accepted
+S05,L02,50,50,25.0,0.6,review
+S06,L02,100,50,25.2,0.6,accepted
+S07,L03,0,100,25.8,0.4,accepted
+S08,L03,50,100,25.6,0.4,accepted
+S09,L03,100,100,25.7,0.4,flagged

@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 05 D02 authoring batch implemented and automatically validated; human review and device-specific release hardening remain
-**Version:** 0.9.0
+**Status:** Phase 05 D03 flagship Hydrography & Ocean Mapping authoring batch implemented and automatically validated; human review and device-specific release hardening remain
+**Version:** 0.10.0
 **Date:** 2026-12-13
 
 ## Architecture principles
@@ -122,7 +122,7 @@ AppShell
 
 Content components receive validated records and do not fetch sources or write IndexedDB directly. Pure model functions have no React, DOM, network or persistence imports. `src/data/learnerDb.ts` owns typed IndexedDB operations; feature components call repository functions rather than reaching into stores. A component must not render an enabled-looking control without behavior.
 
-Authored content currently lives in `content/lessons/*.json`, is validated at runtime with Ajv 2020-12 and loaded through `src/content/registry.ts`. Invalid records are excluded from the registry and render a truthful integrity error route. KaTeX and the lesson registry are lazy-loaded so the shell does not pay the lesson bundle cost on initial entry. D01 oceanography records include optional provenance-labelled dataset tables rendered by `DatasetPanel`; D02 records add an illustrative terrain-grid dataset and content-driven plate, trench, sediment, cross-section, terrain and geophysical-survey visual types. D16 mathematics, D17 physics and D18 electronics/control laboratory records remain content data. `src/components/MathLaboratory.tsx` owns only the bounded presentation/calculation adapter and exposes the model boundary to learners.
+Authored content currently lives in `content/lessons/*.json`, while practical projects live in `content/projects/*.json`; records are validated at runtime with Ajv 2020-12 and lesson records are loaded through `src/content/registry.ts`. Invalid lesson records are excluded from the registry and render a truthful integrity error route. KaTeX and the lesson registry are lazy-loaded so the shell does not pay the lesson bundle cost on initial entry. D01 oceanography records include provenance-labelled dataset tables; D02 records add an illustrative terrain-grid dataset and geological visual types. D03 records add a synthetic sounding strip, hydrographic visual types and seven bounded mapping laboratories. D16 mathematics, D17 physics and D18 electronics/control laboratory records remain content data. `src/components/MathLaboratory.tsx` owns only the bounded presentation/calculation adapter and exposes the model boundary to learners.
 
 ## Offline and PWA strategy
 

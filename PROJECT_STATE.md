@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-13
-**Phase:** Phase 05 — D02 Marine Geology & Geophysics authoring batch
-**Overall status:** `D02 bounded authoring batch, geological visuals and illustrative terrain dataset implemented; scientific, bilingual and accessibility review remains queued`
+**Phase:** Phase 05 — D03 Hydrography & Ocean Mapping authoring batch
+**Overall status:** `D03 flagship authoring batch, hydrographic visuals, laboratories, synthetic sounding dataset and capstone implemented; scientific, bilingual and accessibility review remains queued`
 
 ## Repository baseline
 
@@ -18,6 +18,7 @@
 - The D18 batch adds 11 structured bilingual lesson packages covering circuits, components, embedded systems, interfaces, sampling, signal processing, feedback, state-space control, fault detection, marine reliability and research-prototyping boundaries, with five local electronics/control laboratories.
 - The D01 batch adds 11 structured bilingual lesson packages covering exploration history, ocean basins and depth zones, seawater properties, pressure, stratification, waves, tides, tsunamis, circulation, chemistry, carbon, climate, polar oceans, deep sea, observations, models and reproducible analysis. It adds ocean-specific SVG visuals and a provenance-labelled WOD observation extract.
 - The D02 batch adds 11 structured bilingual lesson packages covering Earth structure, geological time, plate tectonics, seafloor spreading, marine landforms, sediments, turbidity currents, seismic, gravity, magnetic and sub-bottom methods, geohazards, hydrothermal vents and deep-sea mineral-resource evidence. It adds content-driven geological SVG visuals and an explicitly illustrative terrain grid.
+- The D03 batch adds 11 structured bilingual lesson packages covering hydrography fundamentals, survey objectives, charts, bathymetry, geodesy, datums, tidal and sound-speed corrections, positioning, vessel motion, single-beam, multibeam, side-scan, line planning, coverage, calibration, uncertainty, QA/QC, point clouds, gridding, contours, classification, data management, GEBCO, Seabed 2030, professional case studies and a beginner-to-advanced capstone. It adds five hydrographic SVG visual types, seven bounded mapping laboratories and an explicitly synthetic sounding strip.
 
 ## Phase 01 and Phase 02 completed
 
@@ -41,19 +42,21 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 59 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 70 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- Fifty-nine lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 205 curriculum manifest records are still blueprints.
+- Seventy lessons now have authored packages: five reference lessons, eleven D01 oceanography lessons, eleven D02 marine geology lessons, eleven D03 hydrography lessons, eleven D16 mathematics lessons, eleven D17 physics lessons and eleven D18 electronics/control lessons. The remaining 194 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
 - D01 lessons, ocean visuals and the WOD observation extract are `needs-verification`; source candidates and provenance are recorded, but no D01 claim is scientifically approved or published.
 - D02 lessons, geological visuals and the illustrative terrain grid are `needs-verification`; source candidates are recorded, but no D02 claim, terrain interpretation or mining-environment statement is scientifically approved or published.
+- D03 lessons, hydrographic visuals, seven mapping laboratories, the synthetic sounding strip and the capstone are `needs-verification`; official IHO/NOAA/GEBCO candidates are recorded, but no D03 claim, correction, chart-like output or Category A/B education statement is scientifically approved or professionally qualifying.
 - D16 laboratories are bounded educational models with static SVG fallbacks; they are not calibrated navigation, survey, sensor or safety tools.
 - D17 experiments are bounded educational models with static SVG fallbacks; they are not vessel, aircraft, spacecraft, pressure-hull, propulsion or instrument-certification tools.
 - D18 laboratories are bounded educational models with static SVG fallbacks; they are not electrical design, marine connector qualification, pressure-system, propulsion, vehicle-tuning or instrument-certification tools.
 - D01 visuals are bounded educational SVG/state models; they are not forecasts, navigation displays, bathymetric products, emergency warning systems or instrument-calibration certificates. The bundled WOD extract is a four-row teaching subset, not a climatology.
 - D02 visuals are bounded educational SVG/state models; the seabed terrain is a synthetic perspective example, not a GEBCO extract, certified bathymetry, geohazard forecast or mineral-resource estimate.
+- D03 visuals and laboratories are bounded educational SVG/state models; the sounding strip is synthetic, chart-like outputs are not navigation products, and Category A/B content is explanatory rather than a qualification.
 - PWA shell caching and explicit authored-lesson package storage are implemented; package-version update UX, storage-quota guards, removal cleanup and browser coverage are complete. Device-specific quota measurement and interrupted-download auditing remain release checks.
 - The learner-data adapter is implemented with a v2 schema and backup/restore, but no cloud sync, account or backend exists by design.
 
@@ -79,8 +82,9 @@
 | D-016 | D18 uses five explicit lesson-level laboratory kinds for circuit, calibration, sampling, filtering and PID intuition | Covers the requested electronics/control mechanisms while keeping calculations inspectable, low-memory and clearly non-operational | Accepted |
 | D-017 | D01 uses ocean-specific animation types and an explicit dataset record with provenance, source URL, local asset path and limitations | Makes cross-sections, profiles, waves, circulation and real observation extracts visible without confusing an educational model with an operational product | Accepted |
 | D-018 | D02 uses six marine-geology visual types and an explicitly illustrative terrain-grid dataset | Makes plate motion, trench formation, sediment deposition, geological cross-sections, terrain interpretation and geophysical survey logic inspectable without introducing a heavy 3D dependency or fabricated measurements | Accepted |
+| D-019 | D03 uses five hydrographic visual types, seven bounded mapping laboratories and a synthetic sounding strip | Makes survey planning, beam coverage, datum correction, uncertainty, point-cloud cleaning, gridding, chart production and 3D terrain interpretation inspectable without presenting educational outputs as navigation or professional qualification | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D02 packages, geological visuals and illustrative terrain dataset together with the still-open D01, D16, D17 and D18 gates: verify geology/geophysics equations, numerical answers, source passages, Mariana/Mid-Atlantic/Indian Ocean case studies, deep-sea-mining uncertainty wording, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin another department until these review gates are recorded.
+**Exact next action:** Human-review the 11 D03 packages, seven laboratories, five hydrographic visuals, synthetic sounding dataset and capstone together with the still-open D01, D02, D16, D17 and D18 gates: verify IHO edition/scope wording, datums and sign conventions, equations, numerical answers, source passages, GEBCO/Seabed 2030 claims, Category A/B non-certification wording, Roman-script Hinglish parity, model boundaries, keyboard/screen-reader behavior and reduced-motion fallbacks. Do not begin D04 or another phase until these review gates are recorded.
 

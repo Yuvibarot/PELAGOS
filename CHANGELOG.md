@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.0 — Phase 05 D03 Hydrography & Ocean Mapping batch — 2026-12-13
+
+- Added 11 schema-validated bilingual D03 lesson packages covering hydrography fundamentals, survey objectives, nautical charts, bathymetry, geodesy, datums, tidal and sound-speed corrections, positioning, motion compensation, single-beam, multibeam, side-scan, survey planning, coverage, calibration, uncertainty, QA/QC, point clouds, gridding, contours, classification, data management, GEBCO, Seabed 2030 and professional mapping case studies.
+- Added a complete beginner-to-advanced hydrographic mapping capstone project with deliverables, rubric, source requirements and an explicit non-navigation safety boundary.
+- Added seven bounded hydrography laboratories: survey line planning, beam coverage, tidal correction, sounding uncertainty, point-cloud cleaning, bathymetric gridding and 3D seabed visualization.
+- Added five procedural hydrographic SVG visual types, a nine-row clearly synthetic sounding dataset and official IHO S-44/S-100/S-5A/S-5B, NOAA and GEBCO source candidates; all D03 records remain `needs-verification` pending human review.
+- Added schema, registry, unit and Playwright coverage for D03 visuals, laboratories, dataset provenance and capstone validation.
+
 ## 0.9.0 — Phase 05 D02 Marine Geology & Geophysics batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D02 lesson packages spanning Earth structure, geological time, plate tectonics, continental drift, seafloor spreading, oceanic crust, marine landforms, sediments, turbidity currents, seismic, gravity, magnetic and sub-bottom methods, geohazards, hydrothermal vents, deep-sea minerals and reproducible interpretation.

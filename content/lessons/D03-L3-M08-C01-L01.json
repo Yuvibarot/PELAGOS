@@ -1,0 +1,604 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L3-M08-C01-L01",
+  "title": {
+    "en": "Patch Tests and Calibration Concepts",
+    "hinglish": "Patch Tests and Calibration Concepts"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L3",
+  "moduleId": "D03-L3-M08",
+  "chapterId": "D03-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 62,
+  "prerequisites": [
+    {
+      "id": "D03-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Patch Tests and Calibration Concepts with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Patch Tests and Calibration Concepts ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Patch Tests and Calibration Concepts example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Patch Tests and Calibration Concepts ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Patch Tests and Calibration Concepts to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Patch Tests and Calibration Concepts ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Calibration connects a sensor system to a reference or a known relationship. A patch test is an educational name for a set of manoeuvres and comparisons used to estimate timing, alignment and other systematic offsets in a multibeam installation. This lesson introduces the reasoning without providing operational vessel instructions or claiming a field qualification.",
+      "sections": [
+        {
+          "id": "why",
+          "heading": "Why installation geometry matters",
+          "paragraphs": [
+            "A transducer, motion sensor, GNSS antenna and vessel reference point occupy different locations and orientations. Lever arms, alignment angles, latency and time synchronization affect where a sounding is placed and how the beam intersects the seabed. If those relationships are wrong, a smooth-looking surface can contain systematic artefacts.",
+            "Calibration is therefore a model-fitting and evidence problem. The team chooses observations that make a parameter visible, compares independent passes or surfaces, estimates an offset and records the conditions under which it was determined."
+          ],
+          "bullets": [
+            "Calibration parameters installation aur configuration par depend karte hain.",
+            "Patch test magical button ya universal constant nahi."
+          ]
+        },
+        {
+          "id": "latency",
+          "heading": "A timing offset becomes a distance offset",
+          "paragraphs": [
+            "If a vessel moves at 5 m/s and the time assigned to a sounding is late by 0.20 s, a simple along-track displacement is 1.0 m. That calculation is useful for intuition; real patch-test interpretation also depends on geometry, slope, beam angle, motion, synchronization and the manoeuvre used.",
+            "Alignment errors can produce depth-dependent or across-track patterns. The important habit is to inspect the spatial signature of an error and compare it against a physical or system hypothesis rather than tuning parameters until a picture looks smooth."
+          ],
+          "bullets": [
+            "Latency position shift kar sakti hai bina true depth change kiye.",
+            "Residual pattern investigate karne ka evidence hai, automatic parameter label nahi."
+          ]
+        },
+        {
+          "id": "process",
+          "heading": "Calibration records are part of the dataset",
+          "paragraphs": [
+            "A calibration record should name the sensor configuration, reference, date, environmental conditions, processing version, estimated parameter, uncertainty and acceptance decision. If the installation changes, the previous calibration may no longer transfer. Reproducibility requires preserving both raw comparisons and the chosen values.",
+            "Educationally, the learner should be able to explain what a patch test seeks to estimate, what evidence would identify an error and why a calibration result has scope. That is different from conducting a real test on a vessel."
+          ],
+          "bullets": [
+            "Calibration result ko processed grid ke andar hide mat karo.",
+            "Operational tests competent personnel aur project procedures require karte hain."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Calibration sensor system ko reference ya known relationship se connect karti hai. Patch test educational naam hai un manoeuvres aur comparisons ke set ka jisse multibeam installation mein timing, alignment aur other systematic offsets estimate kiye jaate hain. Yeh lesson reasoning introduce karta hai bina operational vessel instructions ya field qualification claim kiye.",
+      "sections": [
+        {
+          "id": "why",
+          "heading": "Installation geometry kyun matter karti hai",
+          "paragraphs": [
+            "Calibration parameters depend on the installation and configuration.",
+            "A patch test is not a magical button or a universal constant."
+          ]
+        },
+        {
+          "id": "latency",
+          "heading": "Timing offset distance offset banta hai",
+          "paragraphs": [
+            "Latency may shift position without changing true depth.",
+            "A residual pattern is evidence to investigate, not an automatic parameter label."
+          ]
+        },
+        {
+          "id": "process",
+          "heading": "Calibration records dataset ka part hain",
+          "paragraphs": [
+            "Do not hide a calibration result inside a processed grid.",
+            "Operational tests require competent personnel and project procedures."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Patch test",
+      "definition": {
+        "en": "A comparative calibration procedure used to estimate systematic installation or timing parameters in a hydrographic system.",
+        "hinglish": "Hydrographic system mein systematic installation ya timing parameters estimate karne ki comparative calibration procedure."
+      }
+    },
+    {
+      "term": "Latency",
+      "definition": {
+        "en": "A time offset between an event and the timestamp assigned to its measurement.",
+        "hinglish": "Event aur measurement ko assigned timestamp ke beech time offset."
+      }
+    },
+    {
+      "term": "Lever arm",
+      "definition": {
+        "en": "A vector between sensor reference points whose components affect the spatial placement of measurements.",
+        "hinglish": "Sensor reference points ke beech vector jo measurements ki spatial placement affect karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M08-LATENCY",
+      "latex": "\\Delta x = v\\Delta t",
+      "caption": {
+        "en": "A simple along-track model converts a timing offset into a distance offset.",
+        "hinglish": "Simple along-track model timing offset ko distance offset mein convert karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "\\Delta x",
+          "name": {
+            "en": "along-track offset",
+            "hinglish": "along-track offset"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "position shift in the travel direction",
+            "hinglish": "travel direction mein position shift"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "vessel speed",
+            "hinglish": "vessel speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "representative speed during the test",
+            "hinglish": "test ke dauraan representative speed"
+          }
+        },
+        {
+          "symbol": "\\Delta t",
+          "name": {
+            "en": "time offset",
+            "hinglish": "time offset"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "latency or timestamp error",
+            "hinglish": "latency ya timestamp error"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M08-LATENCY",
+      "title": {
+        "en": "Estimate an along-track timing shift",
+        "hinglish": "Along-track timing shift estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "v = 5 m/s",
+          "hinglish": "v = 5 m/s"
+        },
+        {
+          "en": "Δt = 0.20 s",
+          "hinglish": "Δt = 0.20 s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Δx = vΔt = 5 × 0.20.",
+          "hinglish": "Δx = vΔt = 5 × 0.20."
+        },
+        {
+          "en": "Δx = 1.0 m.",
+          "hinglish": "Δx = 1.0 m."
+        },
+        {
+          "en": "State that this is one component of a calibration problem, not a complete patch-test solution.",
+          "hinglish": "State karo ki yeh calibration problem ka ek component hai, complete patch-test solution nahi."
+        }
+      ],
+      "result": {
+        "en": "The simplified along-track shift is 1.0 m.",
+        "hinglish": "Simplified along-track shift 1.0 m hai."
+      },
+      "interpretation": {
+        "en": "The calculation makes latency visible; it does not estimate a vessel’s actual latency.",
+        "hinglish": "Calculation latency ko visible banata hai; vessel ki actual latency estimate nahi karta."
+      },
+      "significantFigures": {
+        "en": "The input precision supports a result reported to the tenth of a metre.",
+        "hinglish": "Input precision tenth of a metre tak result support karti hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L3-M08-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Patch Tests and Calibration Concepts: original educational hydrography visual",
+        "hinglish": "Patch Tests and Calibration Concepts: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Patch Tests and Calibration Concepts with labelled measurements, references and quality boundaries.",
+        "hinglish": "Patch Tests and Calibration Concepts ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L3-M08-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L3-M08-AN01",
+      "type": "geophysical-survey",
+      "title": {
+        "en": "Patch Tests and Calibration Concepts visual model",
+        "hinglish": "Patch Tests and Calibration Concepts visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Acquire",
+            "hinglish": "Acquire"
+          },
+          "detail": {
+            "en": "Position, motion, sound speed, water level and acoustic measurements are logged together.",
+            "hinglish": "Position, motion, sound speed, water level aur acoustic measurements saath log hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Compare",
+            "hinglish": "Compare"
+          },
+          "detail": {
+            "en": "Cross-lines, repeat lines or reference surfaces expose systematic differences.",
+            "hinglish": "Cross-lines, repeat lines ya reference surfaces systematic differences expose karte hain."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Quantify",
+            "hinglish": "Quantify"
+          },
+          "detail": {
+            "en": "Quality flags and uncertainty describe what the product can support.",
+            "hinglish": "Quality flags aur uncertainty describe karte hain product kya support kar sakta hai."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Standards and responsible authorities decide acceptance; the lesson does not.",
+            "hinglish": "Standards aur responsible authorities acceptance decide karte hain; lesson nahi."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "A multibeam survey for a cable route needs stable offsets and timing before a terrain model is used to discuss clearance or seabed constraints.",
+      "hinglish": "Cable-route multibeam survey ko stable offsets aur timing chahiye before terrain model clearance ya seabed constraints discuss kare."
+    },
+    {
+      "en": "A wreck survey may use repeated passes to distinguish a real protruding feature from a calibration or motion artefact.",
+      "hinglish": "Wreck survey repeated passes use karke real protruding feature ko calibration ya motion artefact se distinguish kar sakti hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Multibeam system, motion reference, positioning system, calibration targets or terrain, synchronized time source, acquisition logs and comparison software.",
+      "hinglish": "Multibeam system, motion reference, positioning system, calibration target ya terrain, synchronized time source, acquisition logs aur comparison software."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L3-M08-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Patch Tests and Calibration Concepts relationship to compute the requested quantity.",
+        "hinglish": "Worked Patch Tests and Calibration Concepts relationship use karke requested quantity compute karo."
+      },
+      "answer": 1,
+      "unit": "m",
+      "tolerance": 0.02,
+      "explanation": {
+        "en": "The worked example gives approximately 1 m; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 1 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L3-M08-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Patch Tests and Calibration Concepts in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Patch Tests and Calibration Concepts use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Patch Tests and Calibration Concepts is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Patch Tests and Calibration Concepts scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L3-M08-F01",
+      "front": {
+        "en": "What reference boundary matters for Patch Tests and Calibration Concepts?",
+        "hinglish": "Patch Tests and Calibration Concepts ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L3-M08-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L3-M08-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-SPEED-2022",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Sound Speed Corrections for Multibeam Surveys",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/specs/HSSD_2022.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SOUND-SPEED",
+        "D03-C-MBES-QC"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains that sound-speed profiles affect both depth and apparent sounding position in multibeam systems; actual requirements are project-specific.",
+        "hinglish": "NOAA explain karta hai ki sound-speed profiles multibeam mein depth aur apparent sounding position dono affect karte hain; actual requirements project-specific hote hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDRO-EQUIPMENT-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Hydrographic survey equipment",
+      "urlOrDoi": "https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SINGLEBEAM",
+        "D03-C-MULTIBEAM",
+        "D03-C-SIDESCAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes single-beam, multibeam and side-scan sonar roles, including the use of side scan with depth-sounding systems for coverage and feature detection.",
+        "hinglish": "NOAA single-beam, multibeam aur side-scan sonar ke roles describe karta hai, including coverage aur feature detection ke liye side scan ka use."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L2-M05-C01-L01",
+    "D03-L4-M10-C01-L01"
+  ]
+}

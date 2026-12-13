@@ -1,0 +1,917 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L4-M11-C01-L01",
+  "title": {
+    "en": "Bathymetric Data Quality and Reproducibility",
+    "hinglish": "Bathymetric Data Quality and Reproducibility"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L4",
+  "moduleId": "D03-L4-M11",
+  "chapterId": "D03-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 90,
+  "prerequisites": [
+    {
+      "id": "D03-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Bathymetric Data Quality and Reproducibility with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Bathymetric Data Quality and Reproducibility ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Bathymetric Data Quality and Reproducibility example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Bathymetric Data Quality and Reproducibility ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Bathymetric Data Quality and Reproducibility to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Bathymetric Data Quality and Reproducibility ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A flagship hydrographer must be able to move from a small dataset to a defensible evidence package: define the question, preserve provenance, document corrections, quantify quality, produce a surface, compare it to independent checks and communicate what the product is not. Reproducibility is the bridge between a good lesson and professional practice.",
+      "sections": [
+        {
+          "id": "open",
+          "heading": "GEBCO, Seabed 2030 and open mapping",
+          "paragraphs": [
+            "GEBCO provides global bathymetric grid products and source-type metadata. Seabed 2030 is a collaborative initiative within the IHO-IOC GEBCO framework that aims to facilitate complete mapping of the global ocean floor by 2030. These resources support science, planning and data literacy, but a global compilation is not automatically a local survey or official chart.",
+            "When using an open bathymetric dataset, record version, resolution, coordinate reference, vertical reference, compilation method, source type, access date, licence and limitations. A learner should be able to say whether a cell came from direct sounding, a compilation or an estimate before interpreting a sharp-looking feature."
+          ],
+          "bullets": [
+            "Open ka matlab uncertainty-free nahi.",
+            "Dataset version aur provenance claim ka part hain."
+          ]
+        },
+        {
+          "id": "repro",
+          "heading": "Reproducible bathymetric evidence",
+          "paragraphs": [
+            "A reproducible workflow has stable inputs, a documented transformation sequence, explicit parameters, deterministic outputs where possible, tests, visual checks and an audit trail. It keeps raw and derived data separate. It labels synthetic, observed, provisional and reviewed states so a future user does not confuse a classroom example with a measurement.",
+            "A quality record should allow another learner to reproduce a number such as RMSE, trace a rejected point back to its original row and understand why a contour or grid has gaps. Reproducibility does not guarantee truth, but it makes disagreement testable."
+          ],
+          "bullets": [
+            "Original file aur possible ho to checksum ya version preserve karo.",
+            "Reproducible result scientifically wrong ho sakta hai; review phir bhi zaroori hai."
+          ]
+        },
+        {
+          "id": "capstone",
+          "heading": "Beginner-to-advanced hydrographic mapping capstone",
+          "paragraphs": [
+            "The capstone begins with beginner tasks: inspect the synthetic sounding table, identify units and flags, plot local x/y positions and write the datum convention. It then progresses to intermediate tasks: apply the teaching tidal reduction, plan line spacing, compute a cell mean, create a simple occupancy report and explain why a flagged point is not automatically deleted.",
+            "Advanced work adds a quality narrative, a sounding uncertainty budget, a chart-like educational visualization with prominent non-navigation labeling, a comparison against an independent check or synthetic reference and a reproducibility note. The learner must submit evidence, not just a polished image."
+          ],
+          "bullets": [
+            "Required deliverables mein assumptions, limitations aur source IDs include karo.",
+            "Capstone academic preparation demonstrate karta hai, Category A/B certification nahi."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Flagship hydrographer ko small dataset se defensible evidence package tak move karna aana chahiye: question define karna, provenance preserve karna, corrections document karna, quality quantify karna, surface produce karna, independent checks se compare karna aur communicate karna ki product kya nahi hai. Reproducibility good lesson aur professional practice ke beech bridge hai.",
+      "sections": [
+        {
+          "id": "open",
+          "heading": "GEBCO, Seabed 2030 aur open mapping",
+          "paragraphs": [
+            "Open does not mean uncertainty-free.",
+            "Dataset version and provenance are part of the claim."
+          ]
+        },
+        {
+          "id": "repro",
+          "heading": "Reproducible bathymetric evidence",
+          "paragraphs": [
+            "Preserve the original file and checksum or version where possible.",
+            "A reproducible result can still be scientifically wrong; review remains necessary."
+          ]
+        },
+        {
+          "id": "capstone",
+          "heading": "Beginner-to-advanced hydrographic mapping capstone",
+          "paragraphs": [
+            "Required deliverables must include assumptions, limitations and source IDs.",
+            "The capstone demonstrates academic preparation, not Category A/B certification."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Provenance",
+      "definition": {
+        "en": "A traceable record of source, version, transformation, reference system and access history.",
+        "hinglish": "Source, version, transformation, reference system aur access history ka traceable record."
+      }
+    },
+    {
+      "term": "RMSE",
+      "definition": {
+        "en": "Root mean square error, a summary of differences between estimates and reference values under a stated comparison.",
+        "hinglish": "Stated comparison ke under estimates aur reference values ke differences ka root mean square error."
+      }
+    },
+    {
+      "term": "Reproducibility",
+      "definition": {
+        "en": "The ability to repeat an analysis from documented inputs, methods, assumptions and expected outputs.",
+        "hinglish": "Documented inputs, methods, assumptions aur expected outputs se analysis repeat karne ki ability."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M11-RMSE",
+      "latex": "RMSE = \\sqrt{\\frac{1}{n}\\sum_{i=1}^{n}(z_i-\\hat{z}_i)^2}",
+      "caption": {
+        "en": "RMSE summarizes the magnitude of differences between observed and reference or estimated values in a stated comparison.",
+        "hinglish": "RMSE stated comparison mein observed aur reference ya estimated values ke differences ka magnitude summarize karta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "RMSE",
+          "name": {
+            "en": "root mean square error",
+            "hinglish": "root mean square error"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "summary of squared residual differences",
+            "hinglish": "squared residual differences ka summary"
+          }
+        },
+        {
+          "symbol": "z_i",
+          "name": {
+            "en": "observed value",
+            "hinglish": "observed value"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "value being compared",
+            "hinglish": "compare ki ja rahi value"
+          }
+        },
+        {
+          "symbol": "\\hat{z}_i",
+          "name": {
+            "en": "reference or estimate",
+            "hinglish": "reference ya estimate"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "comparison value",
+            "hinglish": "comparison value"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "number of comparisons",
+            "hinglish": "comparisons ki sankhya"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "number of paired values",
+            "hinglish": "paired values ki count"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M11-RMSE",
+      "title": {
+        "en": "Compute a small comparison error",
+        "hinglish": "Small comparison error compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "Errors = 0.2, −0.1, 0.3 m",
+          "hinglish": "Errors = 0.2, −0.1, 0.3 m"
+        },
+        {
+          "en": "n = 3",
+          "hinglish": "n = 3"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Square and sum: 0.2² + (−0.1)² + 0.3² = 0.14 m².",
+          "hinglish": "Square aur sum: 0.2² + (−0.1)² + 0.3² = 0.14 m²."
+        },
+        {
+          "en": "RMSE = √(0.14/3) ≈ 0.216 m.",
+          "hinglish": "RMSE = √(0.14/3) ≈ 0.216 m."
+        },
+        {
+          "en": "Report about 0.22 m and state the reference, sample selection and limitations.",
+          "hinglish": "About 0.22 m report karo aur reference, sample selection aur limitations state karo."
+        }
+      ],
+      "result": {
+        "en": "The small comparison RMSE is about 0.22 m.",
+        "hinglish": "Small comparison RMSE about 0.22 m hai."
+      },
+      "interpretation": {
+        "en": "RMSE depends on which points, reference and processing state were compared.",
+        "hinglish": "RMSE kis points, reference aur processing state ko compare kiya gaya us par depend karta hai."
+      },
+      "significantFigures": {
+        "en": "The final report uses two decimal places to avoid implying millimetre-level knowledge.",
+        "hinglish": "Final report two decimal places use karta hai taaki millimetre-level knowledge imply na ho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L4-M11-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Bathymetric Data Quality and Reproducibility: original educational hydrography visual",
+        "hinglish": "Bathymetric Data Quality and Reproducibility: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Bathymetric Data Quality and Reproducibility with labelled measurements, references and quality boundaries.",
+        "hinglish": "Bathymetric Data Quality and Reproducibility ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L4-M11-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L4-M11-AN01",
+      "type": "chart-production",
+      "title": {
+        "en": "Bathymetric Data Quality and Reproducibility visual model",
+        "hinglish": "Bathymetric Data Quality and Reproducibility visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Soundings",
+            "hinglish": "Soundings"
+          },
+          "detail": {
+            "en": "Start with positioned, referenced and quality-labelled observations.",
+            "hinglish": "Positioned, referenced aur quality-labelled observations se start karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Surface",
+            "hinglish": "Surface"
+          },
+          "detail": {
+            "en": "Build a grid or terrain model with resolution, gaps and uncertainty visible.",
+            "hinglish": "Resolution, gaps aur uncertainty visible rakhkar grid ya terrain model banao."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Contours",
+            "hinglish": "Contours"
+          },
+          "detail": {
+            "en": "Derive contours and attributed layers from the surface.",
+            "hinglish": "Surface se contours aur attributed layers derive karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Release",
+            "hinglish": "Release"
+          },
+          "detail": {
+            "en": "Label the product, provenance, intended use and non-navigation educational boundary.",
+            "hinglish": "Product, provenance, intended use aur non-navigation educational boundary label karo."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D03-SYNTHETIC-SOUNDINGS-01",
+      "title": {
+        "en": "Illustrative hydrographic sounding strip",
+        "hinglish": "Illustrative hydrographic sounding strip"
+      },
+      "description": {
+        "en": "A small synthetic point set for practising line IDs, tidal reduction, quality flags and gridding. Values are authored for PELAGOS and are not observations from a named survey.",
+        "hinglish": "Chhota synthetic point set jisme line IDs, tidal reduction, quality flags aur gridding practice hoti hai. Values PELAGOS ke liye authored hain aur kisi named survey ki observations nahi hain."
+      },
+      "provenance": {
+        "en": "Original PELAGOS teaching data with arbitrary local x/y coordinates and a stated chart-datum sign convention; official IHO/NOAA/GEBCO documentation supplies context only.",
+        "hinglish": "Original PELAGOS teaching data jisme arbitrary local x/y coordinates aur stated chart-datum sign convention hai; official IHO/NOAA/GEBCO documentation sirf context provide karti hai."
+      },
+      "sourceUrl": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceCredit": "Original PELAGOS synthetic dataset; IHO S-44 is the standards context, not the source of these values.",
+      "assetPath": "content/data/D03-synthetic-soundings.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "sounding_id",
+          "label": {
+            "en": "sounding",
+            "hinglish": "sounding"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "line_id",
+          "label": {
+            "en": "line",
+            "hinglish": "line"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "x_m",
+          "label": {
+            "en": "local x",
+            "hinglish": "local x"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "y_m",
+          "label": {
+            "en": "local y",
+            "hinglish": "local y"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "observed_depth_m",
+          "label": {
+            "en": "observed depth",
+            "hinglish": "observed depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "water_level_m",
+          "label": {
+            "en": "water level above chart datum",
+            "hinglish": "chart datum se upar water level"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "quality_flag",
+          "label": {
+            "en": "quality flag",
+            "hinglish": "quality flag"
+          },
+          "unit": "state"
+        }
+      ],
+      "rows": [
+        {
+          "id": "s01",
+          "values": [
+            "S01",
+            "L01",
+            "0",
+            "0",
+            "24.6",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s02",
+          "values": [
+            "S02",
+            "L01",
+            "50",
+            "0",
+            "24.4",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s03",
+          "values": [
+            "S03",
+            "L01",
+            "100",
+            "0",
+            "24.7",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s04",
+          "values": [
+            "S04",
+            "L02",
+            "0",
+            "50",
+            "25.1",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s05",
+          "values": [
+            "S05",
+            "L02",
+            "50",
+            "50",
+            "25.0",
+            "0.6",
+            "review"
+          ]
+        },
+        {
+          "id": "s06",
+          "values": [
+            "S06",
+            "L02",
+            "100",
+            "50",
+            "25.2",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s07",
+          "values": [
+            "S07",
+            "L03",
+            "0",
+            "100",
+            "25.8",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s08",
+          "values": [
+            "S08",
+            "L03",
+            "50",
+            "100",
+            "25.6",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s09",
+          "values": [
+            "S09",
+            "L03",
+            "100",
+            "100",
+            "25.7",
+            "0.4",
+            "flagged"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Coordinates are local and synthetic; no geographic datum, tide-station relationship, vessel motion, sound-speed profile or uncertainty metadata is supplied.",
+          "hinglish": "Coordinates local aur synthetic hain; geographic datum, tide-station relationship, vessel motion, sound-speed profile ya uncertainty metadata supplied nahi hai."
+        },
+        {
+          "en": "Use the rows to practise workflow reasoning only; do not export them to a chart, navigation system or survey report.",
+          "hinglish": "Rows ko sirf workflow reasoning practice ke liye use karo; inhe chart, navigation system ya survey report mein export mat karo."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Scientific mapping initiatives, open-data portals, chart agencies, offshore projects and environmental surveys all benefit from reproducible bathymetric metadata.",
+      "hinglish": "Scientific mapping initiatives, open-data portals, chart agencies, offshore projects aur environmental surveys reproducible bathymetric metadata se benefit karte hain."
+    },
+    {
+      "en": "A capstone evidence package can be reviewed by another learner without granting it operational or regulatory authority.",
+      "hinglish": "Capstone evidence package another learner review kar sakta hai bina use operational ya regulatory authority diye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Versioned CSV or point cloud, GIS or notebook environment, grid/contour tools, source register, quality checklist and local backup.",
+      "hinglish": "Versioned CSV ya point cloud, GIS ya notebook environment, grid/contour tools, source register, quality checklist aur local backup."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L4-M11-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Bathymetric Data Quality and Reproducibility relationship to compute the requested quantity.",
+        "hinglish": "Worked Bathymetric Data Quality and Reproducibility relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.22,
+      "unit": "m RMSE",
+      "tolerance": 0.0044,
+      "explanation": {
+        "en": "The worked example gives approximately 0.22 m RMSE; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 0.22 m RMSE deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L4-M11-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Bathymetric Data Quality and Reproducibility in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Bathymetric Data Quality and Reproducibility use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Bathymetric Data Quality and Reproducibility is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Bathymetric Data Quality and Reproducibility scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L4-M11-F01",
+      "front": {
+        "en": "What reference boundary matters for Bathymetric Data Quality and Reproducibility?",
+        "hinglish": "Bathymetric Data Quality and Reproducibility ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L4-M11-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L4-M11-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S100-521-2025",
+      "authority": "International Hydrographic Organization",
+      "title": "S-100 Universal Hydrographic Data Model, Edition 5.2.1",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-100/S-100%20Ed%205.2.1_FINAL.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-S100",
+        "D03-C-DATA-MANAGEMENT",
+        "D03-C-CHART-PRODUCTION"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-100 provides a contemporary hydrographic geospatial data framework aligned with ISO 19100 concepts and supports multiple digital product specifications.",
+        "hinglish": "S-100 contemporary hydrographic geospatial data framework provide karta hai, ISO 19100 concepts ke saath aligned hai aur multiple digital product specifications support karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-GI-REGISTRY-2026",
+      "authority": "International Hydrographic Organization",
+      "title": "IHO Geospatial Information Registry",
+      "urlOrDoi": "https://registry.iho.int/document/list.do",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-S100-PRODUCTS",
+        "D03-C-S102"
+      ],
+      "scopeAndLimitations": {
+        "en": "The registry records current S-100 product specifications and versions, including S-102 Bathymetric Surface. Version and implementation status are time-sensitive.",
+        "hinglish": "Registry current S-100 product specifications aur versions record karta hai, S-102 Bathymetric Surface samet. Version aur implementation status time-sensitive hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-STANDARDS-2026",
+      "authority": "International Hydrographic Organization",
+      "title": "IHO Standards and Specifications",
+      "urlOrDoi": "https://iho.int/standards-and-specifications",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-STANDARDS-VERSION",
+        "D03-C-CATEGORY-EDUCATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "The IHO standards page is the current index used to identify published S-44, S-5A, S-5B, S-8A and S-8B editions at the access date.",
+        "hinglish": "IHO standards page access date par published S-44, S-5A, S-5B, S-8A aur S-8B editions identify karne ka current index hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-GRID-2026",
+      "authority": "GEBCO",
+      "title": "Gridded Bathymetry Data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-GEBCO",
+        "D03-C-GRIDDED-BATHYMETRY",
+        "D03-C-DATA-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO provides global bathymetric grids and source-type metadata; a global compilation is not the same as a local survey or official navigational chart.",
+        "hinglish": "GEBCO global bathymetric grids aur source-type metadata deta hai; global compilation local survey ya official navigational chart ke barabar nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-SEABED2030-2026",
+      "authority": "GEBCO / The Nippon Foundation",
+      "title": "The Nippon Foundation-GEBCO Seabed 2030 Project",
+      "urlOrDoi": "https://www.gebco.net/about-us/seabed2030-project",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SEABED2030",
+        "D03-C-OPEN-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "Seabed 2030 is a collaborative initiative aiming to facilitate complete mapping of the global ocean floor by 2030; goals and map completeness are not the same as local chart authority.",
+        "hinglish": "Seabed 2030 2030 tak global ocean floor ki complete mapping facilitate karne wali collaborative initiative hai; goal aur map completeness local chart authority ke same nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-IBSC-FAQ-2025",
+      "authority": "International Hydrographic Organization / FIG / ICA IBSC",
+      "title": "IBSC Frequently Asked Questions, Version 1.0.3",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-5/IBSC_2025_EN_FAQ_v1.0.3.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-CATEGORY-BOUNDARY"
+      ],
+      "scopeAndLimitations": {
+        "en": "The FAQ explicitly distinguishes Category A/B-trained hydrographers from certified hydrographers and explains that training alone does not confer the designation.",
+        "hinglish": "FAQ Category A/B-trained hydrographers aur certified hydrographers ka difference explicitly batata hai; training alone designation confer nahi karti."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S5A-2026",
+      "authority": "International Hydrographic Organization / FIG / ICA IBSC",
+      "title": "S-5A Standards of Competence for Category A Hydrographic Surveyors, Edition 2.0.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-5/S-5A_ED%202.0.0_FINAL.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-CATEGORY-A",
+        "D03-C-CAPSTONE"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-5A describes a Category A competence standard for recognized programmes. PELAGOS provides academic preparation only and is not an IBSC-recognized programme.",
+        "hinglish": "S-5A recognized programmes ke liye Category A competence standard describe karta hai. PELAGOS sirf academic preparation deta hai aur IBSC-recognized programme nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S5B-2026",
+      "authority": "International Hydrographic Organization / FIG / ICA IBSC",
+      "title": "S-5B Standards of Competence for Category B Hydrographic Surveyors, Edition 2.0.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-5/S-5B_ED%202.0.0_FINAL.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-CATEGORY-B",
+        "D03-C-CAPSTONE"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-5B describes the practical comprehension expected in a Category B programme. Programme recognition, field experience and any individual certification are separate processes.",
+        "hinglish": "S-5B Category B programme mein expected practical comprehension describe karta hai. Programme recognition, field experience aur individual certification alag processes hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example with clearly labelled synthetic dataset context. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L3-M07-C01-L01",
+    "D03-L4-M10-C01-L01"
+  ]
+}

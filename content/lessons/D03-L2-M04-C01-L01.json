@@ -1,0 +1,728 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L2-M04-C01-L01",
+  "title": {
+    "en": "Survey Planning",
+    "hinglish": "Survey Planning"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L2",
+  "moduleId": "D03-L2-M04",
+  "chapterId": "D03-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 58,
+  "prerequisites": [
+    {
+      "id": "D03-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Survey Planning with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Survey Planning ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Survey Planning example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Survey Planning ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Survey Planning to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Survey Planning ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Survey planning turns an intended mapping question into a geometry, sensor, time and quality strategy. The plan must make coverage and overlap visible while acknowledging that depth, terrain, weather, vessel motion, sound speed, line turns and data quality can change the achieved result.",
+      "sections": [
+        {
+          "id": "purpose",
+          "heading": "Start with purpose and scale",
+          "paragraphs": [
+            "A survey for a navigation product, a cable route, a wreck, a habitat map or a regional science question does not automatically need the same resolution or coverage. The area boundary, feature size, vertical reference, horizontal control, quality requirement and deliverable should be written before line spacing is chosen.",
+            "S-44 provides a standards context based on intended use and measurable parameters, but it does not tell every project how to set up equipment or process data. A responsible authority or project specification remains necessary."
+          ],
+          "bullets": [
+            "Scale aur quality statement ke bina “high resolution” incomplete hai.",
+            "Final product acquisition decisions ko start se influence karna chahiye."
+          ]
+        },
+        {
+          "id": "geometry",
+          "heading": "Line spacing, overlap and turns",
+          "paragraphs": [
+            "For parallel lines, a simple planning model uses cross-track width divided by effective spacing, then adds an endpoint convention. Planned overlap reduces nominal spacing, which can improve continuity but also increases track distance and time. Actual swath width varies with depth, beam angle, slope, sound speed and quality filters.",
+            "The laboratory makes this trade visible. It is deliberately not a route optimizer: it does not know shoals, traffic, weather, fuel, turn radius, restricted areas or data gaps. Those require professional planning tools and mission-specific review."
+          ],
+          "bullets": [
+            "Overlap ko reason ke saath plan karo, decorative percentage ke roop mein nahi.",
+            "Line count coverage certificate nahi hai."
+          ]
+        },
+        {
+          "id": "risk",
+          "heading": "Risk, redundancy and adaptive planning",
+          "paragraphs": [
+            "Survey teams plan control lines, cross-lines, repeat lines and calibration windows when independent checks matter. A multibeam line can have apparently complete coverage while still carrying systematic errors, poor outer beams or sound-speed artefacts. Adaptive planning uses observed quality to decide whether more data are needed.",
+            "A transparent plan records decisions and triggers: what would cause a line to be repeated, what constitutes a gap, which observations must be collected again and which outputs are provisional. That is the beginning of quality assurance rather than a promise of perfection."
+          ],
+          "bullets": [
+            "Redundancy evidence hai, default mein wasted track nahi.",
+            "Adaptive plan ko original plan aur change ka reason preserve karna chahiye."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Survey planning intended mapping question ko geometry, sensor, time aur quality strategy mein turn karti hai. Plan coverage aur overlap visible banata hai aur saath hi maanta hai ki depth, terrain, weather, vessel motion, sound speed, line turns aur data quality achieved result ko change kar sakte hain.",
+      "sections": [
+        {
+          "id": "purpose",
+          "heading": "Purpose aur scale se start karo",
+          "paragraphs": [
+            "“High resolution” is incomplete without a scale and quality statement.",
+            "The final product should influence acquisition decisions from the start."
+          ]
+        },
+        {
+          "id": "geometry",
+          "heading": "Line spacing, overlap aur turns",
+          "paragraphs": [
+            "Plan overlap with a reason, not as a decorative percentage.",
+            "Line count is not a coverage certificate."
+          ]
+        },
+        {
+          "id": "risk",
+          "heading": "Risk, redundancy aur adaptive planning",
+          "paragraphs": [
+            "Redundancy is evidence, not wasted track by default.",
+            "An adaptive plan must preserve the original plan and the reason for change."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Coverage",
+      "definition": {
+        "en": "The spatial extent or fraction of the intended area represented by observations under a stated mask or rule.",
+        "hinglish": "Stated mask ya rule ke under intended area ka observations se represented spatial extent ya fraction."
+      }
+    },
+    {
+      "term": "Overlap",
+      "definition": {
+        "en": "Shared observed width between adjacent survey lines, usually planned to support continuity or quality.",
+        "hinglish": "Adjacent survey lines ke beech shared observed width, jo continuity ya quality support karne ke liye plan hoti hai."
+      }
+    },
+    {
+      "term": "Cross-line",
+      "definition": {
+        "en": "A line oriented differently from the main pattern to provide an independent check or comparison.",
+        "hinglish": "Main pattern se different orientation wali line jo independent check ya comparison provide karti hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M04-LINES",
+      "latex": "N = \\left\\lceil \\frac{W}{s(1-o)} \\right\\rceil + 1",
+      "caption": {
+        "en": "A bounded planning estimate for line count uses width, nominal spacing and overlap fraction.",
+        "hinglish": "Bounded planning estimate line count ke liye width, nominal spacing aur overlap fraction use karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "N",
+          "name": {
+            "en": "line count",
+            "hinglish": "line count"
+          },
+          "unit": "lines",
+          "meaning": {
+            "en": "planned parallel lines",
+            "hinglish": "planned parallel lines"
+          }
+        },
+        {
+          "symbol": "W",
+          "name": {
+            "en": "cross-track width",
+            "hinglish": "cross-track width"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "width perpendicular to the main lines",
+            "hinglish": "main lines ke perpendicular width"
+          }
+        },
+        {
+          "symbol": "s",
+          "name": {
+            "en": "nominal spacing",
+            "hinglish": "nominal spacing"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "planned distance between adjacent lines",
+            "hinglish": "adjacent lines ke beech planned distance"
+          }
+        },
+        {
+          "symbol": "o",
+          "name": {
+            "en": "overlap fraction",
+            "hinglish": "overlap fraction"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "planned overlap expressed from 0 to 1",
+            "hinglish": "0 se 1 tak planned overlap"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M04-LINES",
+      "title": {
+        "en": "Plan a simple line count",
+        "hinglish": "Simple line count plan karo"
+      },
+      "knownValues": [
+        {
+          "en": "W = 800 m",
+          "hinglish": "W = 800 m"
+        },
+        {
+          "en": "s = 100 m",
+          "hinglish": "s = 100 m"
+        },
+        {
+          "en": "o = 20% = 0.2",
+          "hinglish": "o = 20% = 0.2"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Effective spacing = 100 × (1 − 0.2) = 80 m.",
+          "hinglish": "Effective spacing = 100 × (1 − 0.2) = 80 m."
+        },
+        {
+          "en": "N = ceil(800/80) + 1 = 11 lines in the generic model.",
+          "hinglish": "N = ceil(800/80) + 1 = 11 lines generic model mein."
+        },
+        {
+          "en": "State that turns, boundaries, hazards, gaps and achieved coverage are outside this simple count.",
+          "hinglish": "State karo ki turns, boundaries, hazards, gaps aur achieved coverage is simple count ke bahar hain."
+        }
+      ],
+      "result": {
+        "en": "The formula gives 11 lines for the stated 800 m width, 100 m spacing and 20% overlap.",
+        "hinglish": "Stated 800 m width, 100 m spacing aur 20% overlap ke liye formula 11 lines deta hai."
+      },
+      "interpretation": {
+        "en": "The answer is a planning count, not an achieved-coverage result.",
+        "hinglish": "Answer planning count hai, achieved-coverage result nahi."
+      },
+      "significantFigures": {
+        "en": "The result is reported as a whole line count.",
+        "hinglish": "Result whole line count ke roop mein report hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L2-M04-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Survey Planning: original educational hydrography visual",
+        "hinglish": "Survey Planning: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Survey Planning with labelled measurements, references and quality boundaries.",
+        "hinglish": "Survey Planning ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L2-M04-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L2-M04-AN01",
+      "type": "survey-line-plan",
+      "title": {
+        "en": "Survey Planning visual model",
+        "hinglish": "Survey Planning visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Objective",
+            "hinglish": "Objective"
+          },
+          "detail": {
+            "en": "Start with intended use, area boundary, scale and quality requirement.",
+            "hinglish": "Intended use, area boundary, scale aur quality requirement se start karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Spacing",
+            "hinglish": "Spacing"
+          },
+          "detail": {
+            "en": "Set nominal line spacing and planned overlap; a simple model turns them into a line count.",
+            "hinglish": "Nominal line spacing aur planned overlap set karo; simple model inhe line count mein turn karta hai."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Checks",
+            "hinglish": "Checks"
+          },
+          "detail": {
+            "en": "Add cross-lines, control lines or repeats when independent evidence matters.",
+            "hinglish": "Independent evidence matter karne par cross-lines, control lines ya repeats add karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The plan is educational and does not account for traffic, hazards, weather or authority acceptance.",
+            "hinglish": "Plan educational hai aur traffic, hazards, weather ya authority acceptance account nahi karta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D03-M04-LAB-LINE-PLAN",
+      "kind": "survey-line-planning",
+      "title": {
+        "en": "Survey line planning",
+        "hinglish": "Survey line planning"
+      },
+      "purpose": {
+        "en": "Explore how width, nominal spacing and planned overlap change a simple line count.",
+        "hinglish": "Width, nominal spacing aur planned overlap simple line count ko kaise change karte hain, explore karo."
+      },
+      "instructions": [
+        {
+          "en": "Set the cross-track width and nominal line spacing.",
+          "hinglish": "Cross-track width aur nominal line spacing set karo."
+        },
+        {
+          "en": "Add planned overlap to see the effective spacing.",
+          "hinglish": "Effective spacing dekhne ke liye planned overlap add karo."
+        },
+        {
+          "en": "Read the line count and total track-distance estimate; name what the model omits.",
+          "hinglish": "Line count aur total track-distance estimate read karo; model kya omit karta hai name karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "crossTrackWidth",
+          "label": {
+            "en": "Area width",
+            "hinglish": "Area width"
+          },
+          "type": "number",
+          "min": 100,
+          "max": 3000,
+          "step": 10,
+          "defaultValue": 800,
+          "unit": "m"
+        },
+        {
+          "id": "lineSpacing",
+          "label": {
+            "en": "Nominal line spacing",
+            "hinglish": "Nominal line spacing"
+          },
+          "type": "number",
+          "min": 10,
+          "max": 500,
+          "step": 5,
+          "defaultValue": 100,
+          "unit": "m"
+        },
+        {
+          "id": "overlap",
+          "label": {
+            "en": "Planned overlap",
+            "hinglish": "Planned overlap"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 80,
+          "step": 5,
+          "defaultValue": 20,
+          "unit": "%"
+        },
+        {
+          "id": "lineLength",
+          "label": {
+            "en": "Line length",
+            "hinglish": "Line length"
+          },
+          "type": "number",
+          "min": 100,
+          "max": 5000,
+          "step": 50,
+          "defaultValue": 1200,
+          "unit": "m"
+        }
+      ],
+      "staticFallback": {
+        "en": "The numeric result, labelled SVG and written steps remain available without animation or external data.",
+        "hinglish": "Animation ya external data ke bina numeric result, labelled SVG aur written steps available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Parameters are bounded teaching values and do not represent a survey specification, instrument performance or navigation product.",
+          "hinglish": "Parameters bounded teaching values hain; yeh survey specification, instrument performance ya navigation product represent nahi karte."
+        },
+        {
+          "en": "The selected sign convention, coordinate frame and unit are part of the result and must travel with the number.",
+          "hinglish": "Selected sign convention, coordinate frame aur unit result ka part hain aur number ke saath travel karne chahiye."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real hydrographic work requires project-specific standards, calibration, environmental observations, metadata, qualified review and traceable processing.",
+          "hinglish": "Real hydrographic work ko project-specific standards, calibration, environmental observations, metadata, qualified review aur traceable processing chahiye."
+        },
+        {
+          "en": "This laboratory is educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+          "hinglish": "Yeh laboratory educational hai aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hai."
+        }
+      ],
+      "sourceRequirement": "Use IHO S-44, NOAA hydrographic guidance and the lesson source records; do not treat the output as a certified survey result."
+    }
+  ],
+  "applications": [
+    {
+      "en": "A survey for an offshore wind site may need dense lines around foundations, cable corridors and environmental constraints rather than uniform density everywhere.",
+      "hinglish": "Offshore wind site survey ko foundations, cable corridors aur environmental constraints ke around dense lines chahiye ho sakti hain, har jagah uniform density nahi."
+    },
+    {
+      "en": "A wreck survey may combine a search pattern, cross-lines and feature-focused passes while preserving a clear difference between reconnaissance and charting.",
+      "hinglish": "Wreck survey search pattern, cross-lines aur feature-focused passes combine kar sakta hai aur reconnaissance aur charting ka clear difference preserve karta hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Survey planning/GIS software, vessel navigation display, multibeam or single-beam system, side-scan sonar, tide/sound-speed inputs and line logs.",
+      "hinglish": "Survey planning/GIS software, vessel navigation display, multibeam ya single-beam system, side-scan sonar, tide/sound-speed inputs aur line logs."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L2-M04-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Survey Planning relationship to compute the requested quantity.",
+        "hinglish": "Worked Survey Planning relationship use karke requested quantity compute karo."
+      },
+      "answer": 11,
+      "unit": "lines",
+      "tolerance": 0.22,
+      "explanation": {
+        "en": "The worked example gives approximately 11 lines; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 11 lines deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L2-M04-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Survey Planning in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Survey Planning use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Survey Planning is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Survey Planning scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L2-M04-F01",
+      "front": {
+        "en": "What reference boundary matters for Survey Planning?",
+        "hinglish": "Survey Planning ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L2-M04-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L2-M04-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Learn about hydrography",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/learn/learn-about-hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-OBJECTIVES",
+        "D03-C-SURVEY-SENSORS",
+        "D03-C-CHARTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains hydrographic surveys, depth measurement and chart-safety context for its national programme; local charting authorities and specifications vary.",
+        "hinglish": "NOAA hydrographic surveys, depth measurement aur chart-safety context explain karta hai; local charting authorities aur specifications vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDRO-EQUIPMENT-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Hydrographic survey equipment",
+      "urlOrDoi": "https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SINGLEBEAM",
+        "D03-C-MULTIBEAM",
+        "D03-C-SIDESCAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes single-beam, multibeam and side-scan sonar roles, including the use of side scan with depth-sounding systems for coverage and feature detection.",
+        "hinglish": "NOAA single-beam, multibeam aur side-scan sonar ke roles describe karta hai, including coverage aur feature detection ke liye side scan ka use."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example and bounded laboratory work. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L2-M05-C01-L01",
+    "D03-L3-M07-C01-L01"
+  ]
+}

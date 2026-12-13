@@ -1,0 +1,1030 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L3-M09-C01-L01",
+  "title": {
+    "en": "Modern Seafloor Mapping Workflows",
+    "hinglish": "Modern Seafloor Mapping Workflows"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L3",
+  "moduleId": "D03-L3-M09",
+  "chapterId": "D03-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 72,
+  "prerequisites": [
+    {
+      "id": "D03-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Modern Seafloor Mapping Workflows with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Modern Seafloor Mapping Workflows ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Modern Seafloor Mapping Workflows example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Modern Seafloor Mapping Workflows ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Modern Seafloor Mapping Workflows to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Modern Seafloor Mapping Workflows ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Modern seafloor mapping is a chain from raw observations to point clouds, grids, terrain models, contours, classifications and managed products. Each transformation can add value while also adding assumptions. A flagship hydrography learner should be able to name the transformation, the data it consumes, the metadata it must preserve and the uncertainty it can introduce.",
+      "sections": [
+        {
+          "id": "pointcloud",
+          "heading": "Point clouds and cleaning",
+          "paragraphs": [
+            "A point cloud preserves individual soundings with position, depth, time, quality and lineage. Cleaning may flag noise, remove duplicates, classify seabed or separate a target, but it should never destroy the only copy of an observation. Automated thresholds are useful for triage; human or rule-based review is needed where terrain changes quickly or an apparent outlier may be real.",
+            "Point-cloud cleaning should be auditable. Keep the original point, the test or threshold, the flag, the reviewer and the final state. A clean-looking cloud without those records is visually persuasive but scientifically weak."
+          ],
+          "bullets": [
+            "Flag reversible review state hai.",
+            "Local slope aur feature edges global outlier rules ko challenge karte hain."
+          ]
+        },
+        {
+          "id": "grid",
+          "heading": "Gridding, interpolation and contours",
+          "paragraphs": [
+            "Gridding assigns observations to cells or nodes so a surface can be analysed and visualized. Choices include cell size, binning, weighted means, minimum/maximum rules, interpolation, uncertainty propagation and gap handling. A contour is a derived line from a surface; it is not an additional sounding.",
+            "A small cell can preserve detail but reveal gaps; a large cell can look complete while smoothing a feature. The correct resolution depends on sounding density, feature scale, uncertainty and intended use. “More pixels” is not automatically more information."
+          ],
+          "bullets": [
+            "Grid cell mean har point ki truth nahi.",
+            "Contours source surface ke assumptions aur gaps inherit karti hain."
+          ]
+        },
+        {
+          "id": "classification",
+          "heading": "Seabed classification and terrain interpretation",
+          "paragraphs": [
+            "Terrain models describe morphology; backscatter, samples and geology help interpret material or habitat. A ridge, channel, mound or shadow is a candidate feature until scale, reference, independent data and local context support a stronger interpretation. Classification should preserve confidence or evidence state rather than overstate a label.",
+            "The synthetic dataset is intentionally small. It lets the learner average soundings, identify a review point and discuss occupancy without pretending to reproduce a real seabed. The workflow is more important than the decorative surface."
+          ],
+          "bullets": [
+            "Interpretation measurement ke upar ek layer hai.",
+            "Same morphology ke more than one plausible cause ho sakte hain."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Modern seafloor mapping raw observations se point clouds, grids, terrain models, contours, classifications aur managed products tak chain hai. Har transformation value add kar sakti hai aur assumptions bhi. Flagship hydrography learner ko transformation, input data, preserve karne wala metadata aur introduced uncertainty name karna aana chahiye.",
+      "sections": [
+        {
+          "id": "pointcloud",
+          "heading": "Point clouds aur cleaning",
+          "paragraphs": [
+            "A flag is a reversible review state.",
+            "Local slope and feature edges challenge global outlier rules."
+          ]
+        },
+        {
+          "id": "grid",
+          "heading": "Gridding, interpolation aur contours",
+          "paragraphs": [
+            "A grid cell mean is not the same as truth at every point.",
+            "Contours inherit the assumptions and gaps of their source surface."
+          ]
+        },
+        {
+          "id": "classification",
+          "heading": "Seabed classification aur terrain interpretation",
+          "paragraphs": [
+            "Interpretation is a layer above measurement.",
+            "The same morphology can have more than one plausible cause."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Point cloud",
+      "definition": {
+        "en": "A collection of positioned observations represented as individual points with attributes.",
+        "hinglish": "Attributes ke saath positioned individual observations ka collection."
+      }
+    },
+    {
+      "term": "Gridding",
+      "definition": {
+        "en": "Representing scattered observations on a regular or structured surface of cells or nodes.",
+        "hinglish": "Scattered observations ko regular ya structured cells/nodes surface par represent karna."
+      }
+    },
+    {
+      "term": "Contour",
+      "definition": {
+        "en": "A line connecting equal values derived from a surface or field under a stated interval.",
+        "hinglish": "Stated interval ke under equal values ko connect karne wali derived line."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M09-MEAN",
+      "latex": "\bar{z} = \frac{z_1+z_2+z_3}{3}",
+      "caption": {
+        "en": "A simple cell mean aggregates three soundings for an illustrative grid cell.",
+        "hinglish": "Simple cell mean illustrative grid cell ke liye three soundings aggregate karta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "\\bar{z}",
+          "name": {
+            "en": "cell mean depth",
+            "hinglish": "cell mean depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "mean of selected soundings in the cell",
+            "hinglish": "cell mein selected soundings ka mean"
+          }
+        },
+        {
+          "symbol": "z_i",
+          "name": {
+            "en": "sounding depth",
+            "hinglish": "sounding depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "one selected sounding",
+            "hinglish": "ek selected sounding"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M09-MEAN",
+      "title": {
+        "en": "Compute an illustrative grid-cell mean",
+        "hinglish": "Illustrative grid-cell mean compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "z1 = 12 m",
+          "hinglish": "z1 = 12 m"
+        },
+        {
+          "en": "z2 = 14 m",
+          "hinglish": "z2 = 14 m"
+        },
+        {
+          "en": "z3 = 13 m",
+          "hinglish": "z3 = 13 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "z bar = (12 + 14 + 13) / 3.",
+          "hinglish": "z bar = (12 + 14 + 13) / 3."
+        },
+        {
+          "en": "z bar = 13 m.",
+          "hinglish": "z bar = 13 m."
+        },
+        {
+          "en": "State cell size, selection rule, gaps and uncertainty before interpreting the value.",
+          "hinglish": "Value interpret karne se pehle cell size, selection rule, gaps aur uncertainty state karo."
+        }
+      ],
+      "result": {
+        "en": "The illustrative cell mean is 13 m.",
+        "hinglish": "Illustrative cell mean 13 m hai."
+      },
+      "interpretation": {
+        "en": "A mean is a stated aggregation rule, not a guarantee that the cell is uniform.",
+        "hinglish": "Mean stated aggregation rule hai, cell uniform hone ki guarantee nahi."
+      },
+      "significantFigures": {
+        "en": "The inputs are whole metres, so the result is not reported with extra decimal places.",
+        "hinglish": "Inputs whole metres hain, isliye result extra decimal places ke saath report nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L3-M09-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Modern Seafloor Mapping Workflows: original educational hydrography visual",
+        "hinglish": "Modern Seafloor Mapping Workflows: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Modern Seafloor Mapping Workflows with labelled measurements, references and quality boundaries.",
+        "hinglish": "Modern Seafloor Mapping Workflows ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L3-M09-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L3-M09-AN01",
+      "type": "point-cloud-grid",
+      "title": {
+        "en": "Modern Seafloor Mapping Workflows visual model",
+        "hinglish": "Modern Seafloor Mapping Workflows visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Points",
+            "hinglish": "Points"
+          },
+          "detail": {
+            "en": "Keep individual soundings with position, depth, time and quality state.",
+            "hinglish": "Individual soundings ko position, depth, time aur quality state ke saath keep karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Flags",
+            "hinglish": "Flags"
+          },
+          "detail": {
+            "en": "Review suspicious points without assuming every unusual point is wrong.",
+            "hinglish": "Suspicious points review karo bina har unusual point ko wrong assume kiye."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Grid",
+            "hinglish": "Grid"
+          },
+          "detail": {
+            "en": "Aggregate or interpolate under an explicit cell-size and gap rule.",
+            "hinglish": "Explicit cell-size aur gap rule ke under aggregate ya interpolate karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Product",
+            "hinglish": "Product"
+          },
+          "detail": {
+            "en": "Contours and terrain are derived products with inherited assumptions.",
+            "hinglish": "Contours aur terrain inherited assumptions wale derived products hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D03-M09-LAB-POINT-CLOUD",
+      "kind": "point-cloud-cleaning",
+      "title": {
+        "en": "Point-cloud cleaning",
+        "hinglish": "Point-cloud cleaning"
+      },
+      "purpose": {
+        "en": "Flag a bounded number of points while preserving the distinction between review state and deletion.",
+        "hinglish": "Bounded number of points flag karo aur review state aur deletion ka distinction preserve karo."
+      },
+      "instructions": [
+        {
+          "en": "Change the number of points flagged for review.",
+          "hinglish": "Review ke liye flagged points ka number change karo."
+        },
+        {
+          "en": "Compare retained-point percentage.",
+          "hinglish": "Retained-point percentage compare karo."
+        },
+        {
+          "en": "Write an audit note explaining why a flag does not prove an outlier is wrong.",
+          "hinglish": "Audit note likho ki flag outlier ke wrong hone ka proof kyun nahi hai."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "totalPoints",
+          "label": {
+            "en": "Total points",
+            "hinglish": "Total points"
+          },
+          "type": "number",
+          "min": 4,
+          "max": 18,
+          "step": 1,
+          "defaultValue": 12,
+          "unit": "points"
+        },
+        {
+          "id": "flaggedPoints",
+          "label": {
+            "en": "Flagged for review",
+            "hinglish": "Review ke liye flagged"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "defaultValue": 2,
+          "unit": "points"
+        }
+      ],
+      "staticFallback": {
+        "en": "The numeric result, labelled SVG and written steps remain available without animation or external data.",
+        "hinglish": "Animation ya external data ke bina numeric result, labelled SVG aur written steps available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Parameters are bounded teaching values and do not represent a survey specification, instrument performance or navigation product.",
+          "hinglish": "Parameters bounded teaching values hain; yeh survey specification, instrument performance ya navigation product represent nahi karte."
+        },
+        {
+          "en": "The selected sign convention, coordinate frame and unit are part of the result and must travel with the number.",
+          "hinglish": "Selected sign convention, coordinate frame aur unit result ka part hain aur number ke saath travel karne chahiye."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real hydrographic work requires project-specific standards, calibration, environmental observations, metadata, qualified review and traceable processing.",
+          "hinglish": "Real hydrographic work ko project-specific standards, calibration, environmental observations, metadata, qualified review aur traceable processing chahiye."
+        },
+        {
+          "en": "This laboratory is educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+          "hinglish": "Yeh laboratory educational hai aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hai."
+        }
+      ],
+      "sourceRequirement": "Use IHO S-44, NOAA hydrographic guidance and the lesson source records; do not treat the output as a certified survey result."
+    },
+    {
+      "id": "D03-M09-LAB-GRID",
+      "kind": "bathymetric-gridding",
+      "title": {
+        "en": "Bathymetric gridding",
+        "hinglish": "Bathymetric gridding"
+      },
+      "purpose": {
+        "en": "Aggregate three soundings into a cell mean while tracking occupancy as metadata rather than accuracy.",
+        "hinglish": "Teen soundings ko cell mean mein aggregate karo aur occupancy ko accuracy se alag metadata ki tarah track karo."
+      },
+      "instructions": [
+        {
+          "en": "Change the three depths and inspect the cell mean.",
+          "hinglish": "Teen depths change karke cell mean inspect karo."
+        },
+        {
+          "en": "Change occupied and total cells to calculate a coverage metadata value.",
+          "hinglish": "Coverage metadata calculate karne ke liye occupied aur total cells change karo."
+        },
+        {
+          "en": "State why cell size, interpolation, uncertainty and density must accompany a grid.",
+          "hinglish": "State karo ki grid ke saath cell size, interpolation, uncertainty aur density kyun chahiye."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depthA",
+          "label": {
+            "en": "Sounding A",
+            "hinglish": "Sounding A"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 12,
+          "unit": "m"
+        },
+        {
+          "id": "depthB",
+          "label": {
+            "en": "Sounding B",
+            "hinglish": "Sounding B"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 14,
+          "unit": "m"
+        },
+        {
+          "id": "depthC",
+          "label": {
+            "en": "Sounding C",
+            "hinglish": "Sounding C"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 13,
+          "unit": "m"
+        },
+        {
+          "id": "occupiedCells",
+          "label": {
+            "en": "Occupied cells",
+            "hinglish": "Occupied cells"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "defaultValue": 42,
+          "unit": "cells"
+        },
+        {
+          "id": "totalCells",
+          "label": {
+            "en": "Total cells",
+            "hinglish": "Total cells"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "defaultValue": 50,
+          "unit": "cells"
+        }
+      ],
+      "staticFallback": {
+        "en": "The numeric result, labelled SVG and written steps remain available without animation or external data.",
+        "hinglish": "Animation ya external data ke bina numeric result, labelled SVG aur written steps available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Parameters are bounded teaching values and do not represent a survey specification, instrument performance or navigation product.",
+          "hinglish": "Parameters bounded teaching values hain; yeh survey specification, instrument performance ya navigation product represent nahi karte."
+        },
+        {
+          "en": "The selected sign convention, coordinate frame and unit are part of the result and must travel with the number.",
+          "hinglish": "Selected sign convention, coordinate frame aur unit result ka part hain aur number ke saath travel karne chahiye."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real hydrographic work requires project-specific standards, calibration, environmental observations, metadata, qualified review and traceable processing.",
+          "hinglish": "Real hydrographic work ko project-specific standards, calibration, environmental observations, metadata, qualified review aur traceable processing chahiye."
+        },
+        {
+          "en": "This laboratory is educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+          "hinglish": "Yeh laboratory educational hai aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hai."
+        }
+      ],
+      "sourceRequirement": "Use IHO S-44, NOAA hydrographic guidance and the lesson source records; do not treat the output as a certified survey result."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D03-SYNTHETIC-SOUNDINGS-01",
+      "title": {
+        "en": "Illustrative hydrographic sounding strip",
+        "hinglish": "Illustrative hydrographic sounding strip"
+      },
+      "description": {
+        "en": "A small synthetic point set for practising line IDs, tidal reduction, quality flags and gridding. Values are authored for PELAGOS and are not observations from a named survey.",
+        "hinglish": "Chhota synthetic point set jisme line IDs, tidal reduction, quality flags aur gridding practice hoti hai. Values PELAGOS ke liye authored hain aur kisi named survey ki observations nahi hain."
+      },
+      "provenance": {
+        "en": "Original PELAGOS teaching data with arbitrary local x/y coordinates and a stated chart-datum sign convention; official IHO/NOAA/GEBCO documentation supplies context only.",
+        "hinglish": "Original PELAGOS teaching data jisme arbitrary local x/y coordinates aur stated chart-datum sign convention hai; official IHO/NOAA/GEBCO documentation sirf context provide karti hai."
+      },
+      "sourceUrl": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceCredit": "Original PELAGOS synthetic dataset; IHO S-44 is the standards context, not the source of these values.",
+      "assetPath": "content/data/D03-synthetic-soundings.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "sounding_id",
+          "label": {
+            "en": "sounding",
+            "hinglish": "sounding"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "line_id",
+          "label": {
+            "en": "line",
+            "hinglish": "line"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "x_m",
+          "label": {
+            "en": "local x",
+            "hinglish": "local x"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "y_m",
+          "label": {
+            "en": "local y",
+            "hinglish": "local y"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "observed_depth_m",
+          "label": {
+            "en": "observed depth",
+            "hinglish": "observed depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "water_level_m",
+          "label": {
+            "en": "water level above chart datum",
+            "hinglish": "chart datum se upar water level"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "quality_flag",
+          "label": {
+            "en": "quality flag",
+            "hinglish": "quality flag"
+          },
+          "unit": "state"
+        }
+      ],
+      "rows": [
+        {
+          "id": "s01",
+          "values": [
+            "S01",
+            "L01",
+            "0",
+            "0",
+            "24.6",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s02",
+          "values": [
+            "S02",
+            "L01",
+            "50",
+            "0",
+            "24.4",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s03",
+          "values": [
+            "S03",
+            "L01",
+            "100",
+            "0",
+            "24.7",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s04",
+          "values": [
+            "S04",
+            "L02",
+            "0",
+            "50",
+            "25.1",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s05",
+          "values": [
+            "S05",
+            "L02",
+            "50",
+            "50",
+            "25.0",
+            "0.6",
+            "review"
+          ]
+        },
+        {
+          "id": "s06",
+          "values": [
+            "S06",
+            "L02",
+            "100",
+            "50",
+            "25.2",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s07",
+          "values": [
+            "S07",
+            "L03",
+            "0",
+            "100",
+            "25.8",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s08",
+          "values": [
+            "S08",
+            "L03",
+            "50",
+            "100",
+            "25.6",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s09",
+          "values": [
+            "S09",
+            "L03",
+            "100",
+            "100",
+            "25.7",
+            "0.4",
+            "flagged"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Coordinates are local and synthetic; no geographic datum, tide-station relationship, vessel motion, sound-speed profile or uncertainty metadata is supplied.",
+          "hinglish": "Coordinates local aur synthetic hain; geographic datum, tide-station relationship, vessel motion, sound-speed profile ya uncertainty metadata supplied nahi hai."
+        },
+        {
+          "en": "Use the rows to practise workflow reasoning only; do not export them to a chart, navigation system or survey report.",
+          "hinglish": "Rows ko sirf workflow reasoning practice ke liye use karo; inhe chart, navigation system ya survey report mein export mat karo."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Scientific mapping uses grids and terrain models to compare ridges, channels, habitats, landslides and sediment pathways.",
+      "hinglish": "Scientific mapping grids aur terrain models use karke ridges, channels, habitats, landslides aur sediment pathways compare karti hai."
+    },
+    {
+      "en": "Cable routes, wind-farm planning and wreck surveys require the derived surface to remain traceable to the original observations and quality state.",
+      "hinglish": "Cable routes, wind-farm planning aur wreck surveys mein derived surface ko original observations aur quality state se traceable rehna chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Point-cloud editor, gridding and contour tools, GIS, metadata catalogue, versioned storage, cross-line checks and classification layers.",
+      "hinglish": "Point-cloud editor, gridding aur contour tools, GIS, metadata catalogue, versioned storage, cross-line checks aur classification layers."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L3-M09-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Modern Seafloor Mapping Workflows relationship to compute the requested quantity.",
+        "hinglish": "Worked Modern Seafloor Mapping Workflows relationship use karke requested quantity compute karo."
+      },
+      "answer": 13,
+      "unit": "m",
+      "tolerance": 0.26,
+      "explanation": {
+        "en": "The worked example gives approximately 13 m; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 13 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L3-M09-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Modern Seafloor Mapping Workflows in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Modern Seafloor Mapping Workflows use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Modern Seafloor Mapping Workflows is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Modern Seafloor Mapping Workflows scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L3-M09-F01",
+      "front": {
+        "en": "What reference boundary matters for Modern Seafloor Mapping Workflows?",
+        "hinglish": "Modern Seafloor Mapping Workflows ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L3-M09-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L3-M09-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S100-521-2025",
+      "authority": "International Hydrographic Organization",
+      "title": "S-100 Universal Hydrographic Data Model, Edition 5.2.1",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-100/S-100%20Ed%205.2.1_FINAL.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-S100",
+        "D03-C-DATA-MANAGEMENT",
+        "D03-C-CHART-PRODUCTION"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-100 provides a contemporary hydrographic geospatial data framework aligned with ISO 19100 concepts and supports multiple digital product specifications.",
+        "hinglish": "S-100 contemporary hydrographic geospatial data framework provide karta hai, ISO 19100 concepts ke saath aligned hai aur multiple digital product specifications support karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-GI-REGISTRY-2026",
+      "authority": "International Hydrographic Organization",
+      "title": "IHO Geospatial Information Registry",
+      "urlOrDoi": "https://registry.iho.int/document/list.do",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-S100-PRODUCTS",
+        "D03-C-S102"
+      ],
+      "scopeAndLimitations": {
+        "en": "The registry records current S-100 product specifications and versions, including S-102 Bathymetric Surface. Version and implementation status are time-sensitive.",
+        "hinglish": "Registry current S-100 product specifications aur versions record karta hai, S-102 Bathymetric Surface samet. Version aur implementation status time-sensitive hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Learn about hydrography",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/learn/learn-about-hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-OBJECTIVES",
+        "D03-C-SURVEY-SENSORS",
+        "D03-C-CHARTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains hydrographic surveys, depth measurement and chart-safety context for its national programme; local charting authorities and specifications vary.",
+        "hinglish": "NOAA hydrographic surveys, depth measurement aur chart-safety context explain karta hai; local charting authorities aur specifications vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-GRID-2026",
+      "authority": "GEBCO",
+      "title": "Gridded Bathymetry Data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-GEBCO",
+        "D03-C-GRIDDED-BATHYMETRY",
+        "D03-C-DATA-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO provides global bathymetric grids and source-type metadata; a global compilation is not the same as a local survey or official navigational chart.",
+        "hinglish": "GEBCO global bathymetric grids aur source-type metadata deta hai; global compilation local survey ya official navigational chart ke barabar nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example and bounded laboratory work with clearly labelled synthetic dataset context. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L2-M06-C01-L01",
+    "D03-L4-M10-C01-L01"
+  ]
+}

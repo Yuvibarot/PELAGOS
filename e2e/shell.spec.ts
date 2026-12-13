@@ -72,6 +72,31 @@ test('D02 marine geology lessons expose geological visuals and terrain provenanc
   await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
 });
 
+test('D03 hydrography flagship exposes mapping visuals, laboratories and synthetic provenance', async ({ page }) => {
+  const routesAndHeadings = [
+    ['/lessons/D03-L1-M01-C01-L01', /What Hydrographers Measure/i, '.survey-line-plan-svg'],
+    ['/lessons/D03-L1-M02-C01-L01', /Soundings, Datums and Charts/i, '.tidal-correction-svg'],
+    ['/lessons/D03-L2-M04-C01-L01', /Survey Planning/i, '.survey-line-plan-svg'],
+    ['/lessons/D03-L2-M05-C01-L01', /Single-Beam and Multibeam Echo Sounding/i, '.beam-coverage-svg'],
+    ['/lessons/D03-L3-M09-C01-L01', /Modern Seafloor Mapping Workflows/i, '.point-cloud-grid-svg'],
+    ['/lessons/D03-L4-M10-C01-L01', /Research Survey Design/i, '.seabed-terrain-svg'],
+    ['/lessons/D03-L4-M11-C01-L01', /Bathymetric Data Quality and Reproducibility/i, '.chart-production-svg'],
+  ] as const;
+  for (const [route, heading, visual] of routesAndHeadings) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator(visual)).toBeVisible();
+  }
+  await page.goto('/lessons/D03-L1-M02-C01-L01');
+  await expect(page.getByRole('heading', { name: /Read the measurement, keep the provenance/i })).toBeVisible();
+  await expect(page.locator('.dataset-card .status-pill').filter({ hasText: 'illustrative' })).toBeVisible();
+  await page.goto('/lessons/D03-L3-M09-C01-L01');
+  await expect(page.getByRole('heading', { name: /Point-cloud cleaning/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Bathymetric gridding/i })).toBeVisible();
+  await page.goto('/lessons/D03-L4-M10-C01-L01');
+  await expect(page.locator('#D03-M10-LAB-3D-title')).toBeVisible();
+});
+
 test('D16 calculus lesson renders bilingual math laboratories', async ({ page }) => {
   await page.goto('/lessons/D16-L2-M04-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Calculus: Rates, Accumulation and Several Variables' })).toBeVisible();

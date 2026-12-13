@@ -1,0 +1,838 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L1-M02-C01-L01",
+  "title": {
+    "en": "Soundings, Datums and Charts",
+    "hinglish": "Soundings, Datums and Charts"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L1",
+  "moduleId": "D03-L1-M02",
+  "chapterId": "D03-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 52,
+  "prerequisites": [
+    {
+      "id": "D03-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Soundings, Datums and Charts with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Soundings, Datums and Charts ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Soundings, Datums and Charts example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Soundings, Datums and Charts ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Soundings, Datums and Charts to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Soundings, Datums and Charts ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A charted depth is a relationship between a measured water depth and a chosen reference system. Hydrography becomes trustworthy when the learner can move deliberately between latitude/longitude, horizontal datum, vertical datum, chart datum, instantaneous water level and the depth value finally shown in a product.",
+      "sections": [
+        {
+          "id": "geodesy",
+          "heading": "Horizontal positions are reference-dependent",
+          "paragraphs": [
+            "Latitude and longitude describe positions on a reference surface, not an abstract grid floating independently of Earth. A horizontal datum or geodetic reference frame specifies the ellipsoid, origin, orientation and realization used to make positions comparable. Coordinate order, units, epoch and projection still need to be recorded.",
+            "For a hydrographic line, a small horizontal error can shift a sounding relative to a shoal, obstruction or contour. The correct question is not “what are the coordinates?” but “coordinates in which frame, at what epoch, from which positioning solution, with what uncertainty?”"
+          ],
+          "bullets": [
+            "WGS 84 reference system context hai, har field solution ki guarantee nahi.",
+            "Longitude conventions aur coordinate order explicit honi chahiye."
+          ]
+        },
+        {
+          "id": "vertical",
+          "heading": "Vertical datums and chart datum",
+          "paragraphs": [
+            "A vertical datum is a reference surface for heights or depths. It may be ellipsoidal, orthometric or tidal. A chart datum is the water-level reference to which chart soundings are reduced in a given charting system; it is not automatically mean sea level and it is not globally interchangeable.",
+            "Tidal datums are local and connected to observations and control points. A water level above chart datum changes the relationship between depth below the instantaneous surface and depth below chart datum. The sign convention must be written before arithmetic begins."
+          ],
+          "bullets": [
+            "Datum surface ya reference hai, khud correction value nahi.",
+            "Local tidal datum ko different oceanographic conditions across bina evidence extend mat karo."
+          ]
+        },
+        {
+          "id": "reduction",
+          "heading": "A small tidal-reduction exercise",
+          "paragraphs": [
+            "Suppose an echo sounder reports 24.6 m below the instantaneous water surface and the water level is 0.8 m above the chosen chart datum. Under the stated positive-above-datum convention, the bottom is 25.4 m below chart datum. A negative water level would reduce that chart-referenced depth in this simple convention.",
+            "That arithmetic is not a chart-production approval. A real reduction needs time synchronization, the chosen datum, water-level observations or an accepted model, latency and uncertainty. The synthetic sounding strip in this lesson is deliberately local and illustrative so the learner can practise carrying metadata with each value."
+          ],
+          "bullets": [
+            "Equation ke saath datum aur sign convention likho.",
+            "Missing datum ke saath plausible number incomplete evidence hai."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Charted depth measured water depth aur chosen reference system ke beech relationship hai. Hydrography tab trustworthy banti hai jab learner latitude/longitude, horizontal datum, vertical datum, chart datum, instantaneous water level aur final product ke depth value ke beech deliberately move kar sake.",
+      "sections": [
+        {
+          "id": "geodesy",
+          "heading": "Horizontal positions reference-dependent hoti hain",
+          "paragraphs": [
+            "WGS 84 is a reference system context, not a guarantee of every field solution.",
+            "Longitude conventions and coordinate order must be explicit."
+          ]
+        },
+        {
+          "id": "vertical",
+          "heading": "Vertical datums aur chart datum",
+          "paragraphs": [
+            "A datum is a surface or reference, not a correction value by itself.",
+            "Do not extend a local tidal datum across different oceanographic conditions without evidence."
+          ]
+        },
+        {
+          "id": "reduction",
+          "heading": "Small tidal-reduction exercise",
+          "paragraphs": [
+            "Write the datum and sign convention beside the equation.",
+            "A plausible number with a missing datum is incomplete evidence."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Horizontal datum",
+      "definition": {
+        "en": "A reference system used to specify horizontal positions on Earth.",
+        "hinglish": "Earth par horizontal positions specify karne ke liye reference system."
+      }
+    },
+    {
+      "term": "Vertical datum",
+      "definition": {
+        "en": "A reference surface from which heights or depths are reckoned.",
+        "hinglish": "Reference surface jisse heights ya depths reckon ki jaati hain."
+      }
+    },
+    {
+      "term": "Chart datum",
+      "definition": {
+        "en": "A water-level reference used by a charting authority for charted soundings in a specified area.",
+        "hinglish": "Specified area mein charted soundings ke liye charting authority ka water-level reference."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M02-DATUM",
+      "latex": "D_{chart} = D_{surface} + h_{water}",
+      "caption": {
+        "en": "Under the stated convention, positive water level above chart datum is added to depth below the instantaneous surface.",
+        "hinglish": "Stated convention mein chart datum se upar positive water level ko instantaneous surface depth mein add kiya jaata hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "D_{chart}",
+          "name": {
+            "en": "depth below chart datum",
+            "hinglish": "chart datum se neeche depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "reduced chart-referenced depth",
+            "hinglish": "reduced chart-referenced depth"
+          }
+        },
+        {
+          "symbol": "D_{surface}",
+          "name": {
+            "en": "depth below instantaneous surface",
+            "hinglish": "instantaneous surface se depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "echo-sounded depth",
+            "hinglish": "echo-sounded depth"
+          }
+        },
+        {
+          "symbol": "h_{water}",
+          "name": {
+            "en": "water level above chart datum",
+            "hinglish": "chart datum se upar water level"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "instantaneous water level in the stated sign convention",
+            "hinglish": "stated sign convention mein instantaneous water level"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M02-DATUM",
+      "title": {
+        "en": "Reduce one sounding to chart datum",
+        "hinglish": "Ek sounding ko chart datum par reduce karo"
+      },
+      "knownValues": [
+        {
+          "en": "D surface = 24.6 m",
+          "hinglish": "D surface = 24.6 m"
+        },
+        {
+          "en": "h water = +0.8 m",
+          "hinglish": "h water = +0.8 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Write D chart = D surface + h water for the stated convention.",
+          "hinglish": "Stated convention ke liye D chart = D surface + h water likho."
+        },
+        {
+          "en": "D chart = 24.6 + 0.8 = 25.4 m.",
+          "hinglish": "D chart = 24.6 + 0.8 = 25.4 m."
+        },
+        {
+          "en": "Record the local datum, time and uncertainty before treating the result as evidence.",
+          "hinglish": "Result ko evidence maan-ne se pehle local datum, time aur uncertainty record karo."
+        }
+      ],
+      "result": {
+        "en": "The teaching reduction is 25.4 m below chart datum.",
+        "hinglish": "Teaching reduction chart datum se 25.4 m neeche hai."
+      },
+      "interpretation": {
+        "en": "The result follows one explicit sign convention and is not a charted navigation value.",
+        "hinglish": "Result ek explicit sign convention follow karta hai aur charted navigation value nahi hai."
+      },
+      "significantFigures": {
+        "en": "The result is reported to the tenth of a metre because the inputs are.",
+        "hinglish": "Result tenth of a metre tak report hai kyunki inputs bhi waise hi hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L1-M02-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Soundings, Datums and Charts: original educational hydrography visual",
+        "hinglish": "Soundings, Datums and Charts: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Soundings, Datums and Charts with labelled measurements, references and quality boundaries.",
+        "hinglish": "Soundings, Datums and Charts ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L1-M02-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L1-M02-AN01",
+      "type": "tidal-correction",
+      "title": {
+        "en": "Soundings, Datums and Charts visual model",
+        "hinglish": "Soundings, Datums and Charts visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Observe",
+            "hinglish": "Observe"
+          },
+          "detail": {
+            "en": "A sounding is measured below the instantaneous water surface.",
+            "hinglish": "Sounding instantaneous water surface se neeche measure hoti hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Reference",
+            "hinglish": "Reference"
+          },
+          "detail": {
+            "en": "The water level is related to a selected chart datum with an explicit sign convention.",
+            "hinglish": "Water level explicit sign convention ke saath selected chart datum se related hota hai."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Reduce",
+            "hinglish": "Reduce"
+          },
+          "detail": {
+            "en": "Apply the teaching relationship and preserve time, datum and uncertainty metadata.",
+            "hinglish": "Teaching relationship apply karo aur time, datum aur uncertainty metadata preserve karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "A local educational reduction is not a chart or navigation correction.",
+            "hinglish": "Local educational reduction chart ya navigation correction nahi."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D03-SYNTHETIC-SOUNDINGS-01",
+      "title": {
+        "en": "Illustrative hydrographic sounding strip",
+        "hinglish": "Illustrative hydrographic sounding strip"
+      },
+      "description": {
+        "en": "A small synthetic point set for practising line IDs, tidal reduction, quality flags and gridding. Values are authored for PELAGOS and are not observations from a named survey.",
+        "hinglish": "Chhota synthetic point set jisme line IDs, tidal reduction, quality flags aur gridding practice hoti hai. Values PELAGOS ke liye authored hain aur kisi named survey ki observations nahi hain."
+      },
+      "provenance": {
+        "en": "Original PELAGOS teaching data with arbitrary local x/y coordinates and a stated chart-datum sign convention; official IHO/NOAA/GEBCO documentation supplies context only.",
+        "hinglish": "Original PELAGOS teaching data jisme arbitrary local x/y coordinates aur stated chart-datum sign convention hai; official IHO/NOAA/GEBCO documentation sirf context provide karti hai."
+      },
+      "sourceUrl": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceCredit": "Original PELAGOS synthetic dataset; IHO S-44 is the standards context, not the source of these values.",
+      "assetPath": "content/data/D03-synthetic-soundings.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "sounding_id",
+          "label": {
+            "en": "sounding",
+            "hinglish": "sounding"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "line_id",
+          "label": {
+            "en": "line",
+            "hinglish": "line"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "x_m",
+          "label": {
+            "en": "local x",
+            "hinglish": "local x"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "y_m",
+          "label": {
+            "en": "local y",
+            "hinglish": "local y"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "observed_depth_m",
+          "label": {
+            "en": "observed depth",
+            "hinglish": "observed depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "water_level_m",
+          "label": {
+            "en": "water level above chart datum",
+            "hinglish": "chart datum se upar water level"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "quality_flag",
+          "label": {
+            "en": "quality flag",
+            "hinglish": "quality flag"
+          },
+          "unit": "state"
+        }
+      ],
+      "rows": [
+        {
+          "id": "s01",
+          "values": [
+            "S01",
+            "L01",
+            "0",
+            "0",
+            "24.6",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s02",
+          "values": [
+            "S02",
+            "L01",
+            "50",
+            "0",
+            "24.4",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s03",
+          "values": [
+            "S03",
+            "L01",
+            "100",
+            "0",
+            "24.7",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s04",
+          "values": [
+            "S04",
+            "L02",
+            "0",
+            "50",
+            "25.1",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s05",
+          "values": [
+            "S05",
+            "L02",
+            "50",
+            "50",
+            "25.0",
+            "0.6",
+            "review"
+          ]
+        },
+        {
+          "id": "s06",
+          "values": [
+            "S06",
+            "L02",
+            "100",
+            "50",
+            "25.2",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s07",
+          "values": [
+            "S07",
+            "L03",
+            "0",
+            "100",
+            "25.8",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s08",
+          "values": [
+            "S08",
+            "L03",
+            "50",
+            "100",
+            "25.6",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s09",
+          "values": [
+            "S09",
+            "L03",
+            "100",
+            "100",
+            "25.7",
+            "0.4",
+            "flagged"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Coordinates are local and synthetic; no geographic datum, tide-station relationship, vessel motion, sound-speed profile or uncertainty metadata is supplied.",
+          "hinglish": "Coordinates local aur synthetic hain; geographic datum, tide-station relationship, vessel motion, sound-speed profile ya uncertainty metadata supplied nahi hai."
+        },
+        {
+          "en": "Use the rows to practise workflow reasoning only; do not export them to a chart, navigation system or survey report.",
+          "hinglish": "Rows ko sirf workflow reasoning practice ke liye use karo; inhe chart, navigation system ya survey report mein export mat karo."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Nautical charts, dredging, coastal engineering and environmental monitoring all depend on compatible horizontal and vertical references.",
+      "hinglish": "Nautical charts, dredging, coastal engineering aur environmental monitoring compatible horizontal aur vertical references par depend karte hain."
+    },
+    {
+      "en": "GEBCO grids and open datasets must retain their stated vertical reference and compilation lineage before being compared to local soundings.",
+      "hinglish": "GEBCO grids aur open datasets ko local soundings se compare karne se pehle stated vertical reference aur compilation lineage retain karni chahiye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "GNSS receiver, geodetic control, tide gauge or water-level model, benchmark records, datum-transformation tools and chart metadata.",
+      "hinglish": "GNSS receiver, geodetic control, tide gauge ya water-level model, benchmark records, datum-transformation tools aur chart metadata."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L1-M02-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Soundings, Datums and Charts relationship to compute the requested quantity.",
+        "hinglish": "Worked Soundings, Datums and Charts relationship use karke requested quantity compute karo."
+      },
+      "answer": 25.4,
+      "unit": "m",
+      "tolerance": 0.508,
+      "explanation": {
+        "en": "The worked example gives approximately 25.4 m; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 25.4 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L1-M02-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Soundings, Datums and Charts in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Soundings, Datums and Charts use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Soundings, Datums and Charts is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Soundings, Datums and Charts scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L1-M02-F01",
+      "front": {
+        "en": "What reference boundary matters for Soundings, Datums and Charts?",
+        "hinglish": "Soundings, Datums and Charts ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L1-M02-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L1-M02-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-DATUMS-2026",
+      "authority": "NOAA National Geodetic Survey / CO-OPS",
+      "title": "Datums and Reference Frames",
+      "urlOrDoi": "https://geodesy.noaa.gov/datums/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-GEODESY",
+        "D03-C-HORIZONTAL-DATUM",
+        "D03-C-VERTICAL-DATUM"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes geodetic reference frames, ellipsoid-based positions, orthometric datums and the need to state the reference system for mapping.",
+        "hinglish": "NOAA geodetic reference frames, ellipsoid-based positions, orthometric datums aur mapping mein reference system state karne ki need describe karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-VERTICAL-DATUMS-2026",
+      "authority": "NOAA National Geodetic Survey",
+      "title": "Vertical Datums",
+      "urlOrDoi": "https://geodesy.noaa.gov/datums/vertical/index.shtml",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-VERTICAL-DATUM",
+        "D03-C-DATUM-TRANSFORM"
+      ],
+      "scopeAndLimitations": {
+        "en": "A vertical datum is a reference surface for heights; national examples and transformations do not replace local survey control or hydrographic specifications.",
+        "hinglish": "Vertical datum heights ke liye reference surface hai; national examples aur transformations local survey control ya hydrographic specifications ka replacement nahi hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-TIDAL-DATUMS-2026",
+      "authority": "NOAA Tides and Currents",
+      "title": "Tidal Datums",
+      "urlOrDoi": "https://tidesandcurrents.noaa.gov/datum_options.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-CHART-DATUM",
+        "D03-C-TIDAL-CORRECTION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA defines tidal datums as local references derived from observations and emphasizes that they should not be extended across differing oceanographic conditions without evidence.",
+        "hinglish": "NOAA tidal datums ko observations se derived local references define karta hai aur kehta hai ki different oceanographic conditions mein bina evidence extend nahi karna chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-GEBCO-GRID-2026",
+      "authority": "GEBCO",
+      "title": "Gridded Bathymetry Data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-GEBCO",
+        "D03-C-GRIDDED-BATHYMETRY",
+        "D03-C-DATA-PROVENANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO provides global bathymetric grids and source-type metadata; a global compilation is not the same as a local survey or official navigational chart.",
+        "hinglish": "GEBCO global bathymetric grids aur source-type metadata deta hai; global compilation local survey ya official navigational chart ke barabar nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example with clearly labelled synthetic dataset context. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M03-C01-L01",
+    "D03-L3-M07-C01-L01"
+  ]
+}

@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 05 verification framework active; 59 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.9.0
+**Status:** Phase 05 verification framework active; 70 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.10.0
 **Date:** 2026-12-13
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -184,6 +184,30 @@ These sources were opened and checked on **2026-12-13** while authoring Marine G
 | `REF-ISA-ENV-THRESHOLDS-2026` | International Seabed Authority | [Environment Thresholds](https://isa.org.jm/protection-of-the-marine-environment/environment-thresholds/) | Environmental indicators, monitoring, uncertainty and precaution | Checked; human review queued |
 
 The D02 records use these source IDs with scope-and-limitations text. Human review must verify geological equations, numerical examples, source passages, Mariana/Mid-Atlantic/Indian Ocean case-study wording, terrain-grid labelling, sub-bottom and geophysical-method boundaries, deep-sea-mining status/uncertainty language, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
+
+## Phase 05 D03 checked source records
+
+These sources were opened and checked on **2026-12-13** while authoring Hydrography & Ocean Mapping. They support bounded teaching claims and official-source selection; they do not approve the lesson packages, translations, synthetic sounding data, chart-like visuals, laboratory outputs or professional qualification wording.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-IHO-S44-2024` | International Hydrographic Organization | [S-44 Standards for Hydrographic Surveys, Edition 6.2.0](https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf) | Intended use, bathymetric coverage, uncertainty, quality and responsible-authority boundary | Checked; human review queued |
+| `REF-IHO-S100-521-2025` | International Hydrographic Organization | [S-100 Universal Hydrographic Data Model, Edition 5.2.1](https://iho.int/uploads/user/pubs/standards/s-100/S-100%20Ed%205.2.1_FINAL.pdf) | Digital hydrographic data framework, metadata and interoperable product context | Checked; human review queued |
+| `REF-IHO-GI-REGISTRY-2026` | International Hydrographic Organization | [IHO Geospatial Information Registry](https://registry.iho.int/document/list.do) | Current S-100 product/version index, including S-102 Bathymetric Surface | Checked; human review queued |
+| `REF-IHO-STANDARDS-2026` | International Hydrographic Organization | [IHO Standards and Specifications](https://iho.int/standards-and-specifications) | Current edition index for S-44 and IBSC competence standards | Checked; human review queued |
+| `REF-IHO-S5A-2026` | IHO / FIG / ICA IBSC | [S-5A Category A Hydrographic Surveyors, Edition 2.0.0](https://iho.int/uploads/user/pubs/standards/s-5/S-5A_ED%202.0.0_FINAL.pdf) | Category A competence purpose and capstone context; not a PELAGOS qualification | Checked; human review queued |
+| `REF-IHO-S5B-2026` | IHO / FIG / ICA IBSC | [S-5B Category B Hydrographic Surveyors, Edition 2.0.0](https://iho.int/uploads/user/pubs/standards/s-5/S-5B_ED%202.0.0_FINAL.pdf) | Category B practical-comprehension purpose; not a PELAGOS qualification | Checked; human review queued |
+| `REF-IHO-IBSC-FAQ-2025` | IHO / FIG / ICA IBSC | [IBSC Frequently Asked Questions, Version 1.0.3](https://iho.int/uploads/user/pubs/standards/s-5/IBSC_2025_EN_FAQ_v1.0.3.pdf) | Distinguishes Category A/B-trained from certified hydrographers | Checked; human review queued |
+| `REF-NOAA-HYDROGRAPHY-2026` | NOAA Office of Coast Survey | [Learn about hydrography](https://nauticalcharts.noaa.gov/learn/learn-about-hydrography.html) | Survey objectives, water-depth measurement and charting context | Checked; human review queued |
+| `REF-NOAA-HYDRO-EQUIPMENT-2026` | NOAA Office of Coast Survey | [Hydrographic survey equipment](https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html) | Single-beam, multibeam and side-scan roles | Checked; human review queued |
+| `REF-NOAA-SOUND-SPEED-2022` | NOAA Office of Coast Survey | [Sound Speed Corrections for Multibeam Surveys](https://nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/specs/HSSD_2022.pdf) | Sound-speed effects on depth and apparent sounding position | Checked; human review queued |
+| `REF-NOAA-DATUMS-2026` | NOAA National Geodetic Survey / CO-OPS | [Datums and Reference Frames](https://geodesy.noaa.gov/datums/) | Horizontal datums, geodetic reference frames and ellipsoid context | Checked; human review queued |
+| `REF-NOAA-VERTICAL-DATUMS-2026` | NOAA National Geodetic Survey | [Vertical Datums](https://geodesy.noaa.gov/datums/vertical/index.shtml) | Vertical reference surfaces and transformation boundaries | Checked; human review queued |
+| `REF-NOAA-TIDAL-DATUMS-2026` | NOAA Tides and Currents | [Tidal Datums](https://tidesandcurrents.noaa.gov/datum_options.html) | Local tidal references, chart datum and water-level context | Checked; human review queued |
+| `REF-GEBCO-GRID-2026` | GEBCO | [Gridded Bathymetry Data](https://www.gebco.net/data-products/gridded-bathymetry-data) | Open bathymetric grids, source type and compilation limitations | Checked; human review queued |
+| `REF-GEBCO-SEABED2030-2026` | GEBCO / The Nippon Foundation | [Seabed 2030 Project](https://www.gebco.net/about-us/seabed2030-project) | Global mapping initiative and open-data context | Checked; human review queued |
+
+The D03 records use these source IDs with scope-and-limitations text. Human review must verify IHO edition and scope wording, datums and sign conventions, equations, numerical examples, source passages, GEBCO/Seabed 2030 wording, Category A/B non-certification, synthetic-data provenance, Hinglish parity, static visual alternatives and accessibility before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

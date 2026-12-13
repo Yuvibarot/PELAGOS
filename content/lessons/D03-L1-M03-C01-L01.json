@@ -1,0 +1,605 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L1-M03-C01-L01",
+  "title": {
+    "en": "Survey Day Narrative",
+    "hinglish": "Survey Day Narrative"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L1",
+  "moduleId": "D03-L1-M03",
+  "chapterId": "D03-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 48,
+  "prerequisites": [
+    {
+      "id": "D03-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Survey Day Narrative with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Survey Day Narrative ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Survey Day Narrative example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Survey Day Narrative ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Survey Day Narrative to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Survey Day Narrative ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A survey day is a chain of decisions made while the vessel, sensors, water column and seabed are changing. Telling the day as a narrative helps a beginner see how planning, positioning, acquisition, calibration checks, quality control and data management fit together.",
+      "sections": [
+        {
+          "id": "before",
+          "heading": "Before leaving the line",
+          "paragraphs": [
+            "The team defines the area, intended use, line plan, sensor suite, reference frames, environmental observations, acceptance criteria and safety boundaries. A line plan is not just a set of parallel tracks: it expresses coverage, overlap, turns, hazards, weather limits and the expected resolution of the final product.",
+            "A short mobilization checklist can catch large errors. Confirm offsets, installation geometry, time sources, sound-speed instruments, water-level source, file naming, backups and the calibration or patch-test plan. Each item is a traceability question, not a ritual."
+          ],
+          "bullets": [
+            "Sensor choose karne se pehle survey objectives likho.",
+            "Missing time reference precise measurements ko bhi corrupt kar sakta hai."
+          ]
+        },
+        {
+          "id": "during",
+          "heading": "While the vessel is moving",
+          "paragraphs": [
+            "Position and motion are sampled alongside acoustic or optical measurements. The acquisition team watches coverage, data gaps, sound-speed behaviour, water level, vessel speed, line adherence and obvious returns. A research survey may deliberately pause for a profile or re-run a line; that decision belongs in the log.",
+            "For intuition, speed conversion is useful. Five nautical miles per hour maintained for 20 minutes gives 1.667 nautical miles, approximately 3.09 km. This is a distance estimate, not a promise that the vessel covered 3.09 km of valid seabed."
+          ],
+          "bullets": [
+            "Track distance valid mapped area ke equal nahi.",
+            "Log explain karta hai data accept, repeat ya exclude kyun hua."
+          ]
+        },
+        {
+          "id": "after",
+          "heading": "After acquisition: evidence becomes a dataset",
+          "paragraphs": [
+            "Processing applies corrections, rejects or flags suspicious records, estimates quality and produces a versioned output. A grid or chart layer is a derived product; the raw observations and processing decisions must remain recoverable so another analyst can reproduce or challenge the result.",
+            "This is also where professional boundaries matter. A classroom learner can practise a log, calculate distance and inspect a synthetic point set. A charting authority or project lead must decide whether the achieved survey meets the specification and whether the product can be released for its intended use."
+          ],
+          "bullets": [
+            "Raw observations ki only copy overwrite mat karo.",
+            "Processing history scientific result ka part hai."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Survey day decisions ki chain hoti hai jab vessel, sensors, water column aur seabed change ho rahe hote hain. Day ko narrative ki tarah dekhne se beginner ko planning, positioning, acquisition, calibration checks, quality control aur data management ka connection samajh aata hai.",
+      "sections": [
+        {
+          "id": "before",
+          "heading": "Line par jaane se pehle",
+          "paragraphs": [
+            "Survey objectives should be written before choosing the sensor.",
+            "A missing time reference can corrupt otherwise precise measurements."
+          ]
+        },
+        {
+          "id": "during",
+          "heading": "Vessel move karte waqt",
+          "paragraphs": [
+            "Track distance is not the same as valid mapped area.",
+            "A log explains why data were accepted, repeated or excluded."
+          ]
+        },
+        {
+          "id": "after",
+          "heading": "Acquisition ke baad evidence dataset banta hai",
+          "paragraphs": [
+            "Never overwrite the only copy of raw observations.",
+            "Processing history is part of the scientific result."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Line plan",
+      "definition": {
+        "en": "A planned set of survey tracks designed to meet coverage, overlap, resolution and operational constraints.",
+        "hinglish": "Coverage, overlap, resolution aur operational constraints meet karne ke liye planned survey tracks ka set."
+      }
+    },
+    {
+      "term": "Calibration",
+      "definition": {
+        "en": "A comparison or adjustment process that characterizes sensor or system response against a reference.",
+        "hinglish": "Reference ke against sensor ya system response characterize karne ka comparison ya adjustment process."
+      }
+    },
+    {
+      "term": "Traceability",
+      "definition": {
+        "en": "The ability to connect a result to inputs, references, processing and decisions.",
+        "hinglish": "Result ko inputs, references, processing aur decisions se connect karne ki ability."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M03-DISTANCE",
+      "latex": "s = vt",
+      "caption": {
+        "en": "A unit-conversion model estimates track distance from speed and elapsed time.",
+        "hinglish": "Unit-conversion model speed aur elapsed time se track distance estimate karta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "s",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "estimated track distance",
+            "hinglish": "estimated track distance"
+          }
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "en": "speed",
+            "hinglish": "speed"
+          },
+          "unit": "nautical miles/hour",
+          "meaning": {
+            "en": "vessel speed",
+            "hinglish": "vessel speed"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "time",
+            "hinglish": "time"
+          },
+          "unit": "hour",
+          "meaning": {
+            "en": "elapsed travel time",
+            "hinglish": "elapsed travel time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M03-DISTANCE",
+      "title": {
+        "en": "Estimate track distance from vessel speed",
+        "hinglish": "Vessel speed se track distance estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "v = 5 kn",
+          "hinglish": "v = 5 kn"
+        },
+        {
+          "en": "t = 20 min = 1/3 h",
+          "hinglish": "t = 20 min = 1/3 h"
+        }
+      ],
+      "steps": [
+        {
+          "en": "s = 5 × 1/3 = 1.667 nautical miles.",
+          "hinglish": "s = 5 × 1/3 = 1.667 nautical miles."
+        },
+        {
+          "en": "Use 1 nautical mile = 1.852 km: 1.667 × 1.852 ≈ 3.09 km.",
+          "hinglish": "1 nautical mile = 1.852 km use karo: 1.667 × 1.852 ≈ 3.09 km."
+        },
+        {
+          "en": "State that turns, drift, gaps and invalid data are not represented.",
+          "hinglish": "State karo ki turns, drift, gaps aur invalid data represent nahi hain."
+        }
+      ],
+      "result": {
+        "en": "The estimated vessel-track distance is about 3.09 km.",
+        "hinglish": "Estimated vessel-track distance about 3.09 km hai."
+      },
+      "interpretation": {
+        "en": "The calculation supports planning intuition, not valid-sounding coverage.",
+        "hinglish": "Calculation planning intuition support karta hai, valid-sounding coverage nahi."
+      },
+      "significantFigures": {
+        "en": "The conversion is reported to three significant figures because the nautical-mile conversion is precise enough for this exercise.",
+        "hinglish": "Conversion three significant figures tak report hai kyunki exercise ke liye nautical-mile conversion sufficient hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L1-M03-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Survey Day Narrative: original educational hydrography visual",
+        "hinglish": "Survey Day Narrative: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Survey Day Narrative with labelled measurements, references and quality boundaries.",
+        "hinglish": "Survey Day Narrative ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L1-M03-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L1-M03-AN01",
+      "type": "geophysical-survey",
+      "title": {
+        "en": "Survey Day Narrative visual model",
+        "hinglish": "Survey Day Narrative visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Acquire",
+            "hinglish": "Acquire"
+          },
+          "detail": {
+            "en": "Position, motion, sound speed, water level and acoustic measurements are logged together.",
+            "hinglish": "Position, motion, sound speed, water level aur acoustic measurements saath log hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Compare",
+            "hinglish": "Compare"
+          },
+          "detail": {
+            "en": "Cross-lines, repeat lines or reference surfaces expose systematic differences.",
+            "hinglish": "Cross-lines, repeat lines ya reference surfaces systematic differences expose karte hain."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Quantify",
+            "hinglish": "Quantify"
+          },
+          "detail": {
+            "en": "Quality flags and uncertainty describe what the product can support.",
+            "hinglish": "Quality flags aur uncertainty describe karte hain product kya support kar sakta hai."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Standards and responsible authorities decide acceptance; the lesson does not.",
+            "hinglish": "Standards aur responsible authorities acceptance decide karte hain; lesson nahi."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Scientific mapping, wreck surveys, cable-route reconnaissance, offshore wind screening and environmental transects all need a documented survey-day workflow.",
+      "hinglish": "Scientific mapping, wreck surveys, cable-route reconnaissance, offshore wind screening aur environmental transects ko documented survey-day workflow chahiye."
+    },
+    {
+      "en": "An expedition log becomes a bridge between the vessel crew, processing team, scientist, client and future data user.",
+      "hinglish": "Expedition log vessel crew, processing team, scientist, client aur future data user ke beech bridge banata hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Survey planning software, GNSS, motion sensor, echo sounder, sound-speed profiler, water-level source, acquisition workstation and redundant storage.",
+      "hinglish": "Survey planning software, GNSS, motion sensor, echo sounder, sound-speed profiler, water-level source, acquisition workstation aur redundant storage."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L1-M03-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Survey Day Narrative relationship to compute the requested quantity.",
+        "hinglish": "Worked Survey Day Narrative relationship use karke requested quantity compute karo."
+      },
+      "answer": 3.09,
+      "unit": "km",
+      "tolerance": 0.0618,
+      "explanation": {
+        "en": "The worked example gives approximately 3.09 km; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 3.09 km deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L1-M03-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Survey Day Narrative in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Survey Day Narrative use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Survey Day Narrative is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Survey Day Narrative scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L1-M03-F01",
+      "front": {
+        "en": "What reference boundary matters for Survey Day Narrative?",
+        "hinglish": "Survey Day Narrative ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L1-M03-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L1-M03-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Learn about hydrography",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/learn/learn-about-hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-OBJECTIVES",
+        "D03-C-SURVEY-SENSORS",
+        "D03-C-CHARTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains hydrographic surveys, depth measurement and chart-safety context for its national programme; local charting authorities and specifications vary.",
+        "hinglish": "NOAA hydrographic surveys, depth measurement aur chart-safety context explain karta hai; local charting authorities aur specifications vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDRO-EQUIPMENT-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Hydrographic survey equipment",
+      "urlOrDoi": "https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SINGLEBEAM",
+        "D03-C-MULTIBEAM",
+        "D03-C-SIDESCAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes single-beam, multibeam and side-scan sonar roles, including the use of side scan with depth-sounding systems for coverage and feature detection.",
+        "hinglish": "NOAA single-beam, multibeam aur side-scan sonar ke roles describe karta hai, including coverage aur feature detection ke liye side scan ka use."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L2-M04-C01-L01",
+    "D03-L2-M05-C01-L01"
+  ]
+}

@@ -1,0 +1,885 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L2-M06-C01-L01",
+  "title": {
+    "en": "Quality Control and Deliverables",
+    "hinglish": "Quality Control and Deliverables"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L2",
+  "moduleId": "D03-L2-M06",
+  "chapterId": "D03-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D03-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Quality Control and Deliverables with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Quality Control and Deliverables ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Quality Control and Deliverables example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Quality Control and Deliverables ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Quality Control and Deliverables to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Quality Control and Deliverables ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Quality control asks whether the observations and derived products meet the stated purpose, while quality assurance asks whether the process is designed to produce and demonstrate that quality. Hydrographic QC is therefore more than deleting ugly points: it combines independent checks, data lineage, correction review, uncertainty, coverage and deliverable acceptance.",
+      "sections": [
+        {
+          "id": "checks",
+          "heading": "Checks across acquisition and processing",
+          "paragraphs": [
+            "During acquisition, teams monitor navigation, time, motion, sound speed, water level, line adherence, coverage and obvious artefacts. During processing, they review bottom detection, spikes, gaps, refraction, tide application, cross-line comparisons, datum transformations and metadata. The same symptom can have different causes, so a QC flag should preserve evidence for investigation.",
+            "A simple coverage percentage can tell how many cells in a stated grid contain selected data. It cannot tell whether the cells are accurate, representative, correctly referenced or safe for navigation. Metadata measures and measurement-quality measures must not be collapsed into one “confidence” number."
+          ],
+          "bullets": [
+            "Flagging deletion ke equal nahi.",
+            "Acceptance criteria results inspect karne se pehle written honi chahiye."
+          ]
+        },
+        {
+          "id": "outlier",
+          "heading": "Outliers, gaps and repeat observations",
+          "paragraphs": [
+            "An outlier is a record that disagrees with a local or physical expectation under a chosen rule. It may be a bad return, a real object, a steep edge, a timing issue or a processing artefact. A robust workflow stores the original value, the flag reason, the test used, the reviewer and the final decision.",
+            "Repeat lines and cross-lines provide evidence about repeatability and systematic differences. If all lines share the same offset, deleting individual points may hide the problem. Good QC makes it easier to discover a systematic error, not merely a prettier surface."
+          ],
+          "bullets": [
+            "Sirf global threshold nahi, local context aur physics use karo.",
+            "Real seabed feature outlier jaisa dikh sakta hai."
+          ]
+        },
+        {
+          "id": "deliverables",
+          "heading": "Deliverables and data status",
+          "paragraphs": [
+            "A deliverable should state its purpose, coverage, coordinate reference, vertical reference, units, resolution, uncertainty summary, processing version, source observations, known gaps and release status. A grid may be provisional, internal, research-grade or charting-grade depending on the authority and specification that govern it.",
+            "The synthetic sounding strip includes accepted, review and flagged states to practise this language. It is not a chart. The educational boundary is intentionally prominent because a visually convincing chart-like graphic can create dangerous false confidence."
+          ],
+          "bullets": [
+            "Har derived product ko provenance chain chahiye.",
+            "Defined area, rule aur quality statement ke bina “complete” meaningless hai."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Quality control poochta hai observations aur derived products stated purpose meet karte hain ya nahi; quality assurance poochta hai process quality produce aur demonstrate karne ke liye designed hai ya nahi. Hydrographic QC sirf ugly points delete karna nahi: independent checks, data lineage, correction review, uncertainty, coverage aur deliverable acceptance combine hote hain.",
+      "sections": [
+        {
+          "id": "checks",
+          "heading": "Acquisition aur processing ke checks",
+          "paragraphs": [
+            "Flagging is not the same as deletion.",
+            "Acceptance criteria must be written before results are inspected."
+          ]
+        },
+        {
+          "id": "outlier",
+          "heading": "Outliers, gaps aur repeat observations",
+          "paragraphs": [
+            "Use local context and physics, not only a global threshold.",
+            "A real seabed feature can look like an outlier."
+          ]
+        },
+        {
+          "id": "deliverables",
+          "heading": "Deliverables aur data status",
+          "paragraphs": [
+            "Every derived product needs a provenance chain.",
+            "“Complete” is meaningless without a defined area, rule and quality statement."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Quality assurance",
+      "definition": {
+        "en": "Planned processes that provide confidence that required quality can be achieved and demonstrated.",
+        "hinglish": "Planned processes jo confidence provide karte hain ki required quality achieve aur demonstrate ho sakti hai."
+      }
+    },
+    {
+      "term": "Quality control",
+      "definition": {
+        "en": "Checks and decisions applied to observations and products to identify, characterize and manage quality issues.",
+        "hinglish": "Observations aur products par applied checks aur decisions jo quality issues identify, characterize aur manage karte hain."
+      }
+    },
+    {
+      "term": "Outlier",
+      "definition": {
+        "en": "A record that is unusual under a stated rule or context and therefore requires investigation, not automatic deletion.",
+        "hinglish": "Stated rule ya context ke under unusual record jise investigation chahiye, automatic deletion nahi."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M06-COVERAGE",
+      "latex": "C = \frac{N_{filled}}{N_{total}}\times100",
+      "caption": {
+        "en": "A stated-grid occupancy percentage is a metadata measure of selected filled cells.",
+        "hinglish": "Stated-grid occupancy percentage selected filled cells ka metadata measure hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": {
+            "en": "occupancy percentage",
+            "hinglish": "occupancy percentage"
+          },
+          "unit": "%",
+          "meaning": {
+            "en": "selected cells containing data",
+            "hinglish": "data wale selected cells"
+          }
+        },
+        {
+          "symbol": "N_{filled}",
+          "name": {
+            "en": "filled cells",
+            "hinglish": "filled cells"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "cells with selected observations",
+            "hinglish": "selected observations wale cells"
+          }
+        },
+        {
+          "symbol": "N_{total}",
+          "name": {
+            "en": "total cells",
+            "hinglish": "total cells"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "cells in the stated grid",
+            "hinglish": "stated grid ke cells"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M06-COVERAGE",
+      "title": {
+        "en": "Compute a grid occupancy percentage",
+        "hinglish": "Grid occupancy percentage compute karo"
+      },
+      "knownValues": [
+        {
+          "en": "N filled = 240",
+          "hinglish": "N filled = 240"
+        },
+        {
+          "en": "N total = 300",
+          "hinglish": "N total = 300"
+        }
+      ],
+      "steps": [
+        {
+          "en": "C = (240/300) × 100.",
+          "hinglish": "C = (240/300) × 100."
+        },
+        {
+          "en": "C = 80%.",
+          "hinglish": "C = 80%."
+        },
+        {
+          "en": "Add that occupancy does not describe accuracy, resolution, datum correctness or geological completeness.",
+          "hinglish": "Add karo ki occupancy accuracy, resolution, datum correctness ya geological completeness describe nahi karta."
+        }
+      ],
+      "result": {
+        "en": "The stated occupancy is 80%.",
+        "hinglish": "Stated occupancy 80% hai."
+      },
+      "interpretation": {
+        "en": "It is useful metadata, not a chart acceptance certificate.",
+        "hinglish": "Yeh useful metadata hai, chart acceptance certificate nahi."
+      },
+      "significantFigures": {
+        "en": "The count-based percentage is reported as a whole number.",
+        "hinglish": "Count-based percentage whole number mein report hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L2-M06-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Quality Control and Deliverables: original educational hydrography visual",
+        "hinglish": "Quality Control and Deliverables: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Quality Control and Deliverables with labelled measurements, references and quality boundaries.",
+        "hinglish": "Quality Control and Deliverables ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L2-M06-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L2-M06-AN01",
+      "type": "point-cloud-grid",
+      "title": {
+        "en": "Quality Control and Deliverables visual model",
+        "hinglish": "Quality Control and Deliverables visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Points",
+            "hinglish": "Points"
+          },
+          "detail": {
+            "en": "Keep individual soundings with position, depth, time and quality state.",
+            "hinglish": "Individual soundings ko position, depth, time aur quality state ke saath keep karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Flags",
+            "hinglish": "Flags"
+          },
+          "detail": {
+            "en": "Review suspicious points without assuming every unusual point is wrong.",
+            "hinglish": "Suspicious points review karo bina har unusual point ko wrong assume kiye."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Grid",
+            "hinglish": "Grid"
+          },
+          "detail": {
+            "en": "Aggregate or interpolate under an explicit cell-size and gap rule.",
+            "hinglish": "Explicit cell-size aur gap rule ke under aggregate ya interpolate karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Product",
+            "hinglish": "Product"
+          },
+          "detail": {
+            "en": "Contours and terrain are derived products with inherited assumptions.",
+            "hinglish": "Contours aur terrain inherited assumptions wale derived products hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D03-M06-LAB-TIDE",
+      "kind": "tidal-correction",
+      "title": {
+        "en": "Tidal correction and chart datum",
+        "hinglish": "Tidal correction aur chart datum"
+      },
+      "purpose": {
+        "en": "Apply one explicit water-level sign convention to an observed depth without hiding the datum boundary.",
+        "hinglish": "Ek explicit water-level sign convention ko observed depth par apply karo bina datum boundary hide kiye."
+      },
+      "instructions": [
+        {
+          "en": "State the sign convention before changing the input.",
+          "hinglish": "Input change karne se pehle sign convention state karo."
+        },
+        {
+          "en": "Vary the water level above or below chart datum.",
+          "hinglish": "Chart datum se upar ya neeche water level vary karo."
+        },
+        {
+          "en": "Check why local observations and datum relationships are required in real reductions.",
+          "hinglish": "Check karo ki real reductions mein local observations aur datum relationships kyun chahiye."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "observedDepth",
+          "label": {
+            "en": "Depth below instantaneous surface",
+            "hinglish": "Instantaneous surface se depth"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 1000,
+          "step": 0.1,
+          "defaultValue": 24.6,
+          "unit": "m"
+        },
+        {
+          "id": "waterLevel",
+          "label": {
+            "en": "Water level above chart datum",
+            "hinglish": "Chart datum se upar water level"
+          },
+          "type": "number",
+          "min": -5,
+          "max": 5,
+          "step": 0.1,
+          "defaultValue": 0.8,
+          "unit": "m"
+        }
+      ],
+      "staticFallback": {
+        "en": "The numeric result, labelled SVG and written steps remain available without animation or external data.",
+        "hinglish": "Animation ya external data ke bina numeric result, labelled SVG aur written steps available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Parameters are bounded teaching values and do not represent a survey specification, instrument performance or navigation product.",
+          "hinglish": "Parameters bounded teaching values hain; yeh survey specification, instrument performance ya navigation product represent nahi karte."
+        },
+        {
+          "en": "The selected sign convention, coordinate frame and unit are part of the result and must travel with the number.",
+          "hinglish": "Selected sign convention, coordinate frame aur unit result ka part hain aur number ke saath travel karne chahiye."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real hydrographic work requires project-specific standards, calibration, environmental observations, metadata, qualified review and traceable processing.",
+          "hinglish": "Real hydrographic work ko project-specific standards, calibration, environmental observations, metadata, qualified review aur traceable processing chahiye."
+        },
+        {
+          "en": "This laboratory is educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+          "hinglish": "Yeh laboratory educational hai aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hai."
+        }
+      ],
+      "sourceRequirement": "Use IHO S-44, NOAA hydrographic guidance and the lesson source records; do not treat the output as a certified survey result."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D03-SYNTHETIC-SOUNDINGS-01",
+      "title": {
+        "en": "Illustrative hydrographic sounding strip",
+        "hinglish": "Illustrative hydrographic sounding strip"
+      },
+      "description": {
+        "en": "A small synthetic point set for practising line IDs, tidal reduction, quality flags and gridding. Values are authored for PELAGOS and are not observations from a named survey.",
+        "hinglish": "Chhota synthetic point set jisme line IDs, tidal reduction, quality flags aur gridding practice hoti hai. Values PELAGOS ke liye authored hain aur kisi named survey ki observations nahi hain."
+      },
+      "provenance": {
+        "en": "Original PELAGOS teaching data with arbitrary local x/y coordinates and a stated chart-datum sign convention; official IHO/NOAA/GEBCO documentation supplies context only.",
+        "hinglish": "Original PELAGOS teaching data jisme arbitrary local x/y coordinates aur stated chart-datum sign convention hai; official IHO/NOAA/GEBCO documentation sirf context provide karti hai."
+      },
+      "sourceUrl": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceCredit": "Original PELAGOS synthetic dataset; IHO S-44 is the standards context, not the source of these values.",
+      "assetPath": "content/data/D03-synthetic-soundings.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "sounding_id",
+          "label": {
+            "en": "sounding",
+            "hinglish": "sounding"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "line_id",
+          "label": {
+            "en": "line",
+            "hinglish": "line"
+          },
+          "unit": "code"
+        },
+        {
+          "id": "x_m",
+          "label": {
+            "en": "local x",
+            "hinglish": "local x"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "y_m",
+          "label": {
+            "en": "local y",
+            "hinglish": "local y"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "observed_depth_m",
+          "label": {
+            "en": "observed depth",
+            "hinglish": "observed depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "water_level_m",
+          "label": {
+            "en": "water level above chart datum",
+            "hinglish": "chart datum se upar water level"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "quality_flag",
+          "label": {
+            "en": "quality flag",
+            "hinglish": "quality flag"
+          },
+          "unit": "state"
+        }
+      ],
+      "rows": [
+        {
+          "id": "s01",
+          "values": [
+            "S01",
+            "L01",
+            "0",
+            "0",
+            "24.6",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s02",
+          "values": [
+            "S02",
+            "L01",
+            "50",
+            "0",
+            "24.4",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s03",
+          "values": [
+            "S03",
+            "L01",
+            "100",
+            "0",
+            "24.7",
+            "0.8",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s04",
+          "values": [
+            "S04",
+            "L02",
+            "0",
+            "50",
+            "25.1",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s05",
+          "values": [
+            "S05",
+            "L02",
+            "50",
+            "50",
+            "25.0",
+            "0.6",
+            "review"
+          ]
+        },
+        {
+          "id": "s06",
+          "values": [
+            "S06",
+            "L02",
+            "100",
+            "50",
+            "25.2",
+            "0.6",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s07",
+          "values": [
+            "S07",
+            "L03",
+            "0",
+            "100",
+            "25.8",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s08",
+          "values": [
+            "S08",
+            "L03",
+            "50",
+            "100",
+            "25.6",
+            "0.4",
+            "accepted"
+          ]
+        },
+        {
+          "id": "s09",
+          "values": [
+            "S09",
+            "L03",
+            "100",
+            "100",
+            "25.7",
+            "0.4",
+            "flagged"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Coordinates are local and synthetic; no geographic datum, tide-station relationship, vessel motion, sound-speed profile or uncertainty metadata is supplied.",
+          "hinglish": "Coordinates local aur synthetic hain; geographic datum, tide-station relationship, vessel motion, sound-speed profile ya uncertainty metadata supplied nahi hai."
+        },
+        {
+          "en": "Use the rows to practise workflow reasoning only; do not export them to a chart, navigation system or survey report.",
+          "hinglish": "Rows ko sirf workflow reasoning practice ke liye use karo; inhe chart, navigation system ya survey report mein export mat karo."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Chart production, cable-route data rooms, offshore wind site screening and environmental monitoring all need auditable quality states.",
+      "hinglish": "Chart production, cable-route data rooms, offshore wind site screening aur environmental monitoring ko auditable quality states chahiye."
+    },
+    {
+      "en": "A reproducible QC record lets a future analyst understand why a point, line or grid cell was kept, flagged or excluded.",
+      "hinglish": "Reproducible QC record future analyst ko samajhne deta hai ki point, line ya grid cell keep, flag ya exclude kyun hua."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "QC dashboard, cross-line comparison, point-cloud editor, gridding software, metadata catalogue, source-control system and review checklist.",
+      "hinglish": "QC dashboard, cross-line comparison, point-cloud editor, gridding software, metadata catalogue, source-control system aur review checklist."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L2-M06-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Quality Control and Deliverables relationship to compute the requested quantity.",
+        "hinglish": "Worked Quality Control and Deliverables relationship use karke requested quantity compute karo."
+      },
+      "answer": 80,
+      "unit": "%",
+      "tolerance": 1.6,
+      "explanation": {
+        "en": "The worked example gives approximately 80 %; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 80 % deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L2-M06-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Quality Control and Deliverables in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Quality Control and Deliverables use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Quality Control and Deliverables is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Quality Control and Deliverables scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L2-M06-F01",
+      "front": {
+        "en": "What reference boundary matters for Quality Control and Deliverables?",
+        "hinglish": "Quality Control and Deliverables ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L2-M06-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L2-M06-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Learn about hydrography",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/learn/learn-about-hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-OBJECTIVES",
+        "D03-C-SURVEY-SENSORS",
+        "D03-C-CHARTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains hydrographic surveys, depth measurement and chart-safety context for its national programme; local charting authorities and specifications vary.",
+        "hinglish": "NOAA hydrographic surveys, depth measurement aur chart-safety context explain karta hai; local charting authorities aur specifications vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDRO-EQUIPMENT-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Hydrographic survey equipment",
+      "urlOrDoi": "https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SINGLEBEAM",
+        "D03-C-MULTIBEAM",
+        "D03-C-SIDESCAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes single-beam, multibeam and side-scan sonar roles, including the use of side scan with depth-sounding systems for coverage and feature detection.",
+        "hinglish": "NOAA single-beam, multibeam aur side-scan sonar ke roles describe karta hai, including coverage aur feature detection ke liye side scan ka use."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example and bounded laboratory work with clearly labelled synthetic dataset context. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L3-M07-C01-L01",
+    "D03-L3-M08-C01-L01"
+  ]
+}

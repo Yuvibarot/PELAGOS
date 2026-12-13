@@ -1,0 +1,612 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L1-M01-C01-L01",
+  "title": {
+    "en": "What Hydrographers Measure",
+    "hinglish": "What Hydrographers Measure"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L1",
+  "moduleId": "D03-L1-M01",
+  "chapterId": "D03-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 46,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-EVIDENCE-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain What Hydrographers Measure with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "What Hydrographers Measure ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical What Hydrographers Measure example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "What Hydrographers Measure ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect What Hydrographers Measure to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "What Hydrographers Measure ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Hydrography turns a moving, opaque ocean into measurements that can be located, referenced, checked and communicated. The central objects are not just depths: a hydrographer manages position, time, water level, sound speed, vessel motion, seafloor returns, uncertainty and the purpose of the final product.",
+      "sections": [
+        {
+          "id": "object",
+          "heading": "A sounding is a measurement with context",
+          "paragraphs": [
+            "A sounding is a depth observation tied to a horizontal position, a time, a vertical reference and an acquisition method. Without those fields, a number such as 24.6 m cannot answer whether the value is below the instantaneous surface, a chart datum or an ellipsoid-related surface.",
+            "Hydrographic survey objectives vary. A national charting office may prioritize safety of navigation; a scientist may map geomorphology; a cable-route or wind-farm project may need a fit-for-purpose terrain and obstruction inventory. The intended use determines the specification, density, coverage and review depth."
+          ],
+          "bullets": [
+            "Reference state kiye bina depth chart depth nahi hoti.",
+            "Dense point cloud bhi biased ya poorly referenced ho sakta hai."
+          ]
+        },
+        {
+          "id": "echo",
+          "heading": "How an echo becomes a range",
+          "paragraphs": [
+            "An echo sounder measures a travel time and uses a sound-speed model to infer range. In a simple vertical, uniform-water model, the pulse travels down and back, so the one-way distance is half the product of sound speed and round-trip time. Oblique beams and layered sound speed require ray-path reasoning rather than one constant.",
+            "The numeric model is useful because it exposes units and assumptions. It does not include transducer draft, latency, refraction, motion, water level or sensor uncertainty. Those corrections are not optional decoration: they are part of making observations comparable."
+          ],
+          "bullets": [
+            "One-way range aur round-trip travel distance ko distinguish karo.",
+            "Geometry aur refraction matter karne par stated sound-speed profile use karo."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "From observation to usable evidence",
+          "paragraphs": [
+            "A defensible workflow records acquisition settings, navigation, sensor offsets, motion, environmental observations, quality flags and processing history. The result may become a sounding set, point cloud, grid, contour product, chart layer or research terrain model, but each product inherits limitations from the observations and transformations before it.",
+            "Hydrographers therefore ask two questions together: what does this measurement say, and what would make that interpretation wrong? That habit links beginner arithmetic to professional quality assurance without pretending that a classroom exercise is a survey deliverable."
+          ],
+          "bullets": [
+            "Product ka purpose state hona chahiye.",
+            "Map data aur metadata se supported argument hota hai."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Hydrography moving aur opaque ocean ko aise measurements mein turn karti hai jinhe locate, reference, check aur communicate kiya ja sakta hai. Central objects sirf depths nahi hain: hydrographer position, time, water level, sound speed, vessel motion, seafloor returns, uncertainty aur final product ka purpose manage karta hai.",
+      "sections": [
+        {
+          "id": "object",
+          "heading": "Sounding context ke saath measurement hai",
+          "paragraphs": [
+            "Depth is not the same as chart depth until the reference is stated.",
+            "A dense point cloud can still be biased or poorly referenced."
+          ]
+        },
+        {
+          "id": "echo",
+          "heading": "Echo range kaise banta hai",
+          "paragraphs": [
+            "Always distinguish one-way range from round-trip travel distance.",
+            "Use a stated sound-speed profile when geometry and refraction matter."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Observation se usable evidence tak",
+          "paragraphs": [
+            "A product must state what it is for.",
+            "A map is an argument supported by data and metadata."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Sounding",
+      "definition": {
+        "en": "A measured water depth or related depth observation with position and reference information.",
+        "hinglish": "Position aur reference information ke saath measured water depth ya related depth observation."
+      }
+    },
+    {
+      "term": "Hydrography",
+      "definition": {
+        "en": "The measurement and description of water bodies and their physical features for an intended use.",
+        "hinglish": "Intended use ke liye water bodies aur unki physical features ka measurement aur description."
+      }
+    },
+    {
+      "term": "Swath",
+      "definition": {
+        "en": "The across-track band of seafloor observed by a multibeam or other mapping system.",
+        "hinglish": "Multibeam ya mapping system se observed across-track seafloor band."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M01-RANGE",
+      "latex": "r = \frac{ct}{2}",
+      "caption": {
+        "en": "A simple echo-ranging model converts round-trip travel time to one-way range.",
+        "hinglish": "Simple echo-ranging model round-trip travel time ko one-way range mein convert karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": {
+            "en": "one-way range",
+            "hinglish": "one-way range"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "distance from transducer to reflecting surface",
+            "hinglish": "transducer se reflecting surface tak distance"
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "sound speed",
+            "hinglish": "sound speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "representative propagation speed",
+            "hinglish": "representative propagation speed"
+          }
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "en": "round-trip time",
+            "hinglish": "round-trip time"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "time from transmission to return",
+            "hinglish": "transmission se return tak time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M01-RANGE",
+      "title": {
+        "en": "Estimate a vertical echo range",
+        "hinglish": "Vertical echo range estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "c = 1500 m/s",
+          "hinglish": "c = 1500 m/s"
+        },
+        {
+          "en": "t = 2.4 s round trip",
+          "hinglish": "t = 2.4 s round trip"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Use r = ct/2 because the pulse travels down and back.",
+          "hinglish": "r = ct/2 use karo kyunki pulse down aur back travel karta hai."
+        },
+        {
+          "en": "r = (1500 × 2.4) / 2 = 1800 m.",
+          "hinglish": "r = (1500 × 2.4) / 2 = 1800 m."
+        },
+        {
+          "en": "Name the omitted effects: sound-speed variation, motion, draft, latency, water level and uncertainty.",
+          "hinglish": "Omitted effects name karo: sound-speed variation, motion, draft, latency, water level aur uncertainty."
+        }
+      ],
+      "result": {
+        "en": "The simplified one-way range is 1800 m.",
+        "hinglish": "Simplified one-way range 1800 m hai."
+      },
+      "interpretation": {
+        "en": "This is an echo-ranging exercise, not an accepted sounding or navigational depth.",
+        "hinglish": "Yeh echo-ranging exercise hai, accepted sounding ya navigational depth nahi."
+      },
+      "significantFigures": {
+        "en": "The inputs support two significant figures in the result.",
+        "hinglish": "Inputs result mein two significant figures support karte hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L1-M01-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "What Hydrographers Measure: original educational hydrography visual",
+        "hinglish": "What Hydrographers Measure: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for What Hydrographers Measure with labelled measurements, references and quality boundaries.",
+        "hinglish": "What Hydrographers Measure ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L1-M01-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L1-M01-AN01",
+      "type": "survey-line-plan",
+      "title": {
+        "en": "What Hydrographers Measure visual model",
+        "hinglish": "What Hydrographers Measure visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Objective",
+            "hinglish": "Objective"
+          },
+          "detail": {
+            "en": "Start with intended use, area boundary, scale and quality requirement.",
+            "hinglish": "Intended use, area boundary, scale aur quality requirement se start karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Spacing",
+            "hinglish": "Spacing"
+          },
+          "detail": {
+            "en": "Set nominal line spacing and planned overlap; a simple model turns them into a line count.",
+            "hinglish": "Nominal line spacing aur planned overlap set karo; simple model inhe line count mein turn karta hai."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Checks",
+            "hinglish": "Checks"
+          },
+          "detail": {
+            "en": "Add cross-lines, control lines or repeats when independent evidence matters.",
+            "hinglish": "Independent evidence matter karne par cross-lines, control lines ya repeats add karo."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Boundary",
+            "hinglish": "Boundary"
+          },
+          "detail": {
+            "en": "The plan is educational and does not account for traffic, hazards, weather or authority acceptance.",
+            "hinglish": "Plan educational hai aur traffic, hazards, weather ya authority acceptance account nahi karta."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Charting, scientific seafloor mapping, offshore infrastructure and environmental surveys all begin by defining what must be measured and why.",
+      "hinglish": "Charting, scientific seafloor mapping, offshore infrastructure aur environmental surveys sab pehle define karte hain ki kya aur kyun measure karna hai."
+    },
+    {
+      "en": "A research expedition can use the same basic sounding concept while applying a different density, accuracy and data-release requirement.",
+      "hinglish": "Research expedition same basic sounding concept use kar sakti hai lekin density, accuracy aur data-release requirement different ho sakti hai."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "GNSS or positioning system, motion reference unit, echo sounder, sound-speed observations, water-level observations and acquisition logging.",
+      "hinglish": "GNSS ya positioning system, motion reference unit, echo sounder, sound-speed observations, water-level observations aur acquisition logging."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L1-M01-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked What Hydrographers Measure relationship to compute the requested quantity.",
+        "hinglish": "Worked What Hydrographers Measure relationship use karke requested quantity compute karo."
+      },
+      "answer": 1800,
+      "unit": "m",
+      "tolerance": 36,
+      "explanation": {
+        "en": "The worked example gives approximately 1800 m; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 1800 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L1-M01-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using What Hydrographers Measure in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein What Hydrographers Measure use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "What Hydrographers Measure is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "What Hydrographers Measure scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L1-M01-F01",
+      "front": {
+        "en": "What reference boundary matters for What Hydrographers Measure?",
+        "hinglish": "What Hydrographers Measure ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L1-M01-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L1-M01-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Learn about hydrography",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/learn/learn-about-hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-OBJECTIVES",
+        "D03-C-SURVEY-SENSORS",
+        "D03-C-CHARTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains hydrographic surveys, depth measurement and chart-safety context for its national programme; local charting authorities and specifications vary.",
+        "hinglish": "NOAA hydrographic surveys, depth measurement aur chart-safety context explain karta hai; local charting authorities aur specifications vary karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-SPEED-2022",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Sound Speed Corrections for Multibeam Surveys",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/specs/HSSD_2022.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SOUND-SPEED",
+        "D03-C-MBES-QC"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains that sound-speed profiles affect both depth and apparent sounding position in multibeam systems; actual requirements are project-specific.",
+        "hinglish": "NOAA explain karta hai ki sound-speed profiles multibeam mein depth aur apparent sounding position dono affect karte hain; actual requirements project-specific hote hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M02-C01-L01",
+    "D03-L2-M04-C01-L01"
+  ]
+}

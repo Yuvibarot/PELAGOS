@@ -1,0 +1,716 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L2-M05-C01-L01",
+  "title": {
+    "en": "Single-Beam and Multibeam Echo Sounding",
+    "hinglish": "Single-Beam and Multibeam Echo Sounding"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L2",
+  "moduleId": "D03-L2-M05",
+  "chapterId": "D03-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 64,
+  "prerequisites": [
+    {
+      "id": "D03-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Single-Beam and Multibeam Echo Sounding with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Single-Beam and Multibeam Echo Sounding ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Single-Beam and Multibeam Echo Sounding example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Single-Beam and Multibeam Echo Sounding ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Single-Beam and Multibeam Echo Sounding to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Single-Beam and Multibeam Echo Sounding ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Single-beam and multibeam systems both use acoustic travel time, but they sample the seabed differently. Understanding the geometry of a single footprint, a swath of beams and a side-scan image helps the learner choose evidence appropriate to the mapping question without treating one sensor as universally superior.",
+      "sections": [
+        {
+          "id": "single",
+          "heading": "Single-beam soundings",
+          "paragraphs": [
+            "A single-beam echo sounder usually produces a sounding beneath or near the vessel track. It can be efficient for profiles, reconnaissance, shallow work or places where a narrow measurement is appropriate, but between lines the seabed is not directly observed. Line spacing therefore becomes part of the interpretation.",
+            "A single return also needs a bottom-detection decision. Multiple returns, vegetation, bubbles, steep slopes, soft sediment and noise can make “the bottom” a processing and interpretation question rather than a single obvious pixel."
+          ],
+          "bullets": [
+            "Soundings ki line continuous swath nahi.",
+            "Bottom detection uncertainty ke saath measurement decision hai."
+          ]
+        },
+        {
+          "id": "multi",
+          "heading": "Multibeam swaths and sound speed",
+          "paragraphs": [
+            "A multibeam system emits and receives many beams across track, producing a swath whose width depends on depth, beam angle and seabed geometry. A teaching footprint model is w = 2d tan(θ/2). The model is useful for line planning but cannot replace beam-pattern, refraction, motion and quality analysis.",
+            "NOAA notes that sound-speed profiles affect depth and apparent sounding position because oblique rays refract through layers. An incorrect profile can bend a swath into systematic artefacts even when the raw timing looks precise."
+          ],
+          "bullets": [
+            "Wide theoretical swath hamesha usable swath nahi.",
+            "Sound speed geometry ko bhi affect karta hai, sirf scalar conversion ko nahi."
+          ]
+        },
+        {
+          "id": "side",
+          "heading": "Side scan as complementary evidence",
+          "paragraphs": [
+            "Side-scan sonar is primarily an image of acoustic backscatter and shadow, useful for detecting texture, objects and seabed contrasts. It does not automatically provide the same depth measurement as a sounding system. NOAA describes side scan used with single-beam or multibeam systems when fuller bottom coverage and feature detection are needed.",
+            "A wreck workflow may use side scan to find a target, multibeam to measure its relief and a calibrated position to locate it. The interpretation remains a fusion of sensor strengths, not a claim that one image answers every question."
+          ],
+          "bullets": [
+            "Backscatter brightness khud material label nahi.",
+            "Feature detection aur depth measurement distinguish karo."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Single-beam aur multibeam systems dono acoustic travel time use karte hain, lekin seabed ko differently sample karte hain. Single footprint, beams ki swath aur side-scan image ki geometry samajhne se learner mapping question ke liye appropriate evidence choose kar sakta hai bina kisi ek sensor ko universally superior maane.",
+      "sections": [
+        {
+          "id": "single",
+          "heading": "Single-beam soundings",
+          "paragraphs": [
+            "A line of soundings is not a continuous swath.",
+            "Bottom detection is a measurement decision with uncertainty."
+          ]
+        },
+        {
+          "id": "multi",
+          "heading": "Multibeam swaths aur sound speed",
+          "paragraphs": [
+            "A wide theoretical swath is not always usable swath.",
+            "Sound speed affects geometry, not only a scalar conversion."
+          ]
+        },
+        {
+          "id": "side",
+          "heading": "Side scan complementary evidence ke roop mein",
+          "paragraphs": [
+            "Backscatter brightness is not a material label by itself.",
+            "Feature detection and depth measurement should be distinguished."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Single-beam echo sounder",
+      "definition": {
+        "en": "An acoustic depth system that measures a narrow or near-nadir profile along a track.",
+        "hinglish": "Acoustic depth system jo track ke along narrow ya near-nadir profile measure karta hai."
+      }
+    },
+    {
+      "term": "Multibeam echo sounder",
+      "definition": {
+        "en": "An acoustic system that measures many across-track beams to form a swath of soundings.",
+        "hinglish": "Acoustic system jo across-track many beams measure karke soundings ki swath banata hai."
+      }
+    },
+    {
+      "term": "Side-scan sonar",
+      "definition": {
+        "en": "An acoustic imaging system that records seabed backscatter and shadow patterns.",
+        "hinglish": "Acoustic imaging system jo seabed backscatter aur shadow patterns record karta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M05-FOOTPRINT",
+      "latex": "w = 2d\\tan\\left(\\frac{\\theta}{2}\\right)",
+      "caption": {
+        "en": "A simple flat-bottom beam-footprint model links depth and beam angle to across-track width.",
+        "hinglish": "Simple flat-bottom beam-footprint model depth aur beam angle ko across-track width se link karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": {
+            "en": "footprint width",
+            "hinglish": "footprint width"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "idealized across-track footprint",
+            "hinglish": "idealized across-track footprint"
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "depth",
+            "hinglish": "depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "water depth to the bottom",
+            "hinglish": "bottom tak water depth"
+          }
+        },
+        {
+          "symbol": "\\theta",
+          "name": {
+            "en": "beam angle",
+            "hinglish": "beam angle"
+          },
+          "unit": "degree",
+          "meaning": {
+            "en": "full across-track angle",
+            "hinglish": "full across-track angle"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M05-ECHO",
+      "title": {
+        "en": "Estimate a one-way echo depth",
+        "hinglish": "One-way echo depth estimate karo"
+      },
+      "knownValues": [
+        {
+          "en": "c = 1500 m/s",
+          "hinglish": "c = 1500 m/s"
+        },
+        {
+          "en": "t = 0.8 s round trip",
+          "hinglish": "t = 0.8 s round trip"
+        }
+      ],
+      "steps": [
+        {
+          "en": "d = ct/2 because the measured time includes the return path.",
+          "hinglish": "d = ct/2 kyunki measured time return path ko bhi include karta hai."
+        },
+        {
+          "en": "d = 1500 × 0.8 / 2 = 600 m.",
+          "hinglish": "d = 1500 × 0.8 / 2 = 600 m."
+        },
+        {
+          "en": "A real system must account for sound-speed profile, draft, motion, latency and datum corrections.",
+          "hinglish": "Real system ko sound-speed profile, draft, motion, latency aur datum corrections account karne honge."
+        }
+      ],
+      "result": {
+        "en": "The uniform-water model gives 600 m.",
+        "hinglish": "Uniform-water model 600 m deta hai."
+      },
+      "interpretation": {
+        "en": "This is a worked acoustic-range example, not a validated sounding.",
+        "hinglish": "Yeh worked acoustic-range example hai, validated sounding nahi."
+      },
+      "significantFigures": {
+        "en": "The answer is reported to two significant figures from the time input.",
+        "hinglish": "Answer time input se two significant figures tak report hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L2-M05-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Single-Beam and Multibeam Echo Sounding: original educational hydrography visual",
+        "hinglish": "Single-Beam and Multibeam Echo Sounding: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Single-Beam and Multibeam Echo Sounding with labelled measurements, references and quality boundaries.",
+        "hinglish": "Single-Beam and Multibeam Echo Sounding ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L2-M05-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L2-M05-AN01",
+      "type": "beam-coverage",
+      "title": {
+        "en": "Single-Beam and Multibeam Echo Sounding visual model",
+        "hinglish": "Single-Beam and Multibeam Echo Sounding visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Pulse",
+            "hinglish": "Pulse"
+          },
+          "detail": {
+            "en": "A pulse travels through the water column and returns from the seabed.",
+            "hinglish": "Pulse water column se travel karke seabed se return hota hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Swath",
+            "hinglish": "Swath"
+          },
+          "detail": {
+            "en": "Across-track beams form an idealized footprint that grows with depth and angle.",
+            "hinglish": "Across-track beams idealized footprint banate hain jo depth aur angle ke saath grow karta hai."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Overlap",
+            "hinglish": "Overlap"
+          },
+          "detail": {
+            "en": "Planned overlap improves continuity but does not guarantee valid coverage.",
+            "hinglish": "Planned overlap continuity improve karta hai lekin valid coverage guarantee nahi."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Correction",
+            "hinglish": "Correction"
+          },
+          "detail": {
+            "en": "Sound speed, motion, slope, beam pattern and quality rules change the achieved swath.",
+            "hinglish": "Sound speed, motion, slope, beam pattern aur quality rules achieved swath change karte hain."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D03-M05-LAB-BEAM-COVERAGE",
+      "kind": "beam-coverage",
+      "title": {
+        "en": "Beam footprint and coverage",
+        "hinglish": "Beam footprint aur coverage"
+      },
+      "purpose": {
+        "en": "Estimate an idealized swath width from depth and beam angle, then reduce it for planned overlap.",
+        "hinglish": "Depth aur beam angle se idealized swath width estimate karo, phir planned overlap ke liye reduce karo."
+      },
+      "instructions": [
+        {
+          "en": "Change depth or beam angle and observe the idealized footprint.",
+          "hinglish": "Depth ya beam angle change karke idealized footprint observe karo."
+        },
+        {
+          "en": "Add overlap and compare usable line spacing.",
+          "hinglish": "Overlap add karke usable line spacing compare karo."
+        },
+        {
+          "en": "Explain why real beam patterns, slope, sound speed and quality rules matter.",
+          "hinglish": "Explain karo ki real beam patterns, slope, sound speed aur quality rules kyun matter karte hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depth",
+          "label": {
+            "en": "Water depth",
+            "hinglish": "Water depth"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 500,
+          "step": 1,
+          "defaultValue": 50,
+          "unit": "m"
+        },
+        {
+          "id": "beamAngle",
+          "label": {
+            "en": "Across-track beam angle",
+            "hinglish": "Across-track beam angle"
+          },
+          "type": "number",
+          "min": 10,
+          "max": 160,
+          "step": 5,
+          "defaultValue": 120,
+          "unit": "°"
+        },
+        {
+          "id": "overlap",
+          "label": {
+            "en": "Planned overlap",
+            "hinglish": "Planned overlap"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 80,
+          "step": 5,
+          "defaultValue": 20,
+          "unit": "%"
+        }
+      ],
+      "staticFallback": {
+        "en": "The numeric result, labelled SVG and written steps remain available without animation or external data.",
+        "hinglish": "Animation ya external data ke bina numeric result, labelled SVG aur written steps available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Parameters are bounded teaching values and do not represent a survey specification, instrument performance or navigation product.",
+          "hinglish": "Parameters bounded teaching values hain; yeh survey specification, instrument performance ya navigation product represent nahi karte."
+        },
+        {
+          "en": "The selected sign convention, coordinate frame and unit are part of the result and must travel with the number.",
+          "hinglish": "Selected sign convention, coordinate frame aur unit result ka part hain aur number ke saath travel karne chahiye."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real hydrographic work requires project-specific standards, calibration, environmental observations, metadata, qualified review and traceable processing.",
+          "hinglish": "Real hydrographic work ko project-specific standards, calibration, environmental observations, metadata, qualified review aur traceable processing chahiye."
+        },
+        {
+          "en": "This laboratory is educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+          "hinglish": "Yeh laboratory educational hai aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hai."
+        }
+      ],
+      "sourceRequirement": "Use IHO S-44, NOAA hydrographic guidance and the lesson source records; do not treat the output as a certified survey result."
+    }
+  ],
+  "applications": [
+    {
+      "en": "A scientific mapping cruise may combine multibeam terrain, side-scan texture and sediment samples to interpret seabed processes.",
+      "hinglish": "Scientific mapping cruise multibeam terrain, side-scan texture aur sediment samples combine karke seabed processes interpret kar sakti hai."
+    },
+    {
+      "en": "A wreck survey separates search, position, relief and charting evidence so that each sensor has a defined role.",
+      "hinglish": "Wreck survey search, position, relief aur charting evidence separate karti hai taaki har sensor ka defined role ho."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Single-beam or multibeam transducer, sound-speed profiler, motion reference unit, GNSS, acquisition software and side-scan sonar where appropriate.",
+      "hinglish": "Single-beam ya multibeam transducer, sound-speed profiler, motion reference unit, GNSS, acquisition software aur appropriate ho to side-scan sonar."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L2-M05-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Single-Beam and Multibeam Echo Sounding relationship to compute the requested quantity.",
+        "hinglish": "Worked Single-Beam and Multibeam Echo Sounding relationship use karke requested quantity compute karo."
+      },
+      "answer": 600,
+      "unit": "m",
+      "tolerance": 12,
+      "explanation": {
+        "en": "The worked example gives approximately 600 m; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 600 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L2-M05-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Single-Beam and Multibeam Echo Sounding in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Single-Beam and Multibeam Echo Sounding use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Single-Beam and Multibeam Echo Sounding is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Single-Beam and Multibeam Echo Sounding scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L2-M05-F01",
+      "front": {
+        "en": "What reference boundary matters for Single-Beam and Multibeam Echo Sounding?",
+        "hinglish": "Single-Beam and Multibeam Echo Sounding ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L2-M05-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L2-M05-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-HYDRO-EQUIPMENT-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Hydrographic survey equipment",
+      "urlOrDoi": "https://www.nauticalcharts.noaa.gov/learn/hydrographic-survey-equipment.html",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SINGLEBEAM",
+        "D03-C-MULTIBEAM",
+        "D03-C-SIDESCAN"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes single-beam, multibeam and side-scan sonar roles, including the use of side scan with depth-sounding systems for coverage and feature detection.",
+        "hinglish": "NOAA single-beam, multibeam aur side-scan sonar ke roles describe karta hai, including coverage aur feature detection ke liye side scan ka use."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-SPEED-2022",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Sound Speed Corrections for Multibeam Surveys",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/specs/HSSD_2022.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SOUND-SPEED",
+        "D03-C-MBES-QC"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains that sound-speed profiles affect both depth and apparent sounding position in multibeam systems; actual requirements are project-specific.",
+        "hinglish": "NOAA explain karta hai ki sound-speed profiles multibeam mein depth aur apparent sounding position dono affect karte hain; actual requirements project-specific hote hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-HYDROGRAPHY-2026",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Learn about hydrography",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/learn/learn-about-hydrography.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-OBJECTIVES",
+        "D03-C-SURVEY-SENSORS",
+        "D03-C-CHARTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains hydrographic surveys, depth measurement and chart-safety context for its national programme; local charting authorities and specifications vary.",
+        "hinglish": "NOAA hydrographic surveys, depth measurement aur chart-safety context explain karta hai; local charting authorities aur specifications vary karte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example and bounded laboratory work. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D03-L2-M06-C01-L01"
+  ]
+}

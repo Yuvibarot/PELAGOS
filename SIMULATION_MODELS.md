@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 05 model register; D01/D02 visual and dataset surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.9.0
+**Status:** Phase 05 model register; D01/D02/D03 visual and dataset surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.10.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -103,4 +103,25 @@ These surfaces are bounded, local SVG or table visualizations. They are explanat
 | `VIS-D02-M06-SEABED-TERRAIN` | Interactive synthetic seabed terrain | Perspective wireframe from a 3×3 synthetic x/y/relative-depth grid | m | No geographic coordinates, datum, survey lineage or GEBCO values; vertical perspective is illustrative |
 | `VIS-D02-M07-GEOPHYSICAL-SURVEY` | Geophysical survey | Trackline acquisition, processed signal, anomaly and joint interpretation | m, s, Hz, mGal-like relative values | Method schematic; anomaly causes remain non-unique |
 | `VIS-D02-M06-TERRAIN-DATASET` | Illustrative terrain grid | Local CSV with nine procedurally authored cells; GEBCO documentation used only for context | m | Synthetic teaching data, not observed bathymetry or a resource estimate |
+
+## Phase 05 D03 hydrography visual, dataset and laboratory records
+
+These records are implemented inline in validated lesson packages and rendered by local SVG/laboratory adapters. They are educational models and are unsuitable for real-world navigation, chart acceptance, vessel operations or professional qualification.
+
+| ID | Surface/laboratory | Model/data basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D03-M01-SURVEY-LINE-PLAN` | Survey line plan | Width, nominal spacing, overlap and a staged coverage plan | m, %, lines | Planning schematic; no traffic, hazard, weather or authority acceptance model |
+| `VIS-D03-M02-BEAM-COVERAGE` | Beam coverage | `w=2d tan(θ/2)` footprint and overlap schematic | m, degree, % | Flat-bottom idealization; no beam pattern, refraction, motion or QC acceptance |
+| `VIS-D03-M03-TIDAL-CORRECTION` | Tidal correction | Instantaneous surface, chart datum and explicit sign convention | m, time | Local teaching reduction; no chart correction or datum transformation service |
+| `VIS-D03-M04-POINT-CLOUD-GRID` | Point-cloud and chart-production sequence | Soundings, reversible flags, grid cells, contours and release boundary | m, cells, % | Processing schematic; no automatic outlier truth or chart certification |
+| `VIS-D03-M05-SEABED-TERRAIN` | Interactive 3D seabed terrain | Low-memory perspective wireframe from synthetic relative relief | m, × | Display exaggeration only; no geographic coordinates, GEBCO values or navigation use |
+| `VIS-D03-M06-CHART-PRODUCTION` | Chart-production sequence | Soundings → surface → contours → attributed educational layer | m, datum, scale | Chart-like educational sequence; not an official chart or navigation aid |
+| `VIS-D03-M07-SYNTHETIC-SOUNDINGS` | Illustrative sounding strip | Nine procedurally authored local x/y/depth/water-level/quality rows | m, code, state | Synthetic data with no geographic datum, tide-station relationship or survey lineage |
+| `LAB-D03-M04-LINE-PLAN` | Survey line planning | `N=ceil(W/[s(1-o)])+1` | m, %, lines | Bounded planning estimate; no route optimization or achieved coverage |
+| `LAB-D03-M05-BEAM-COVERAGE` | Beam footprint and coverage | `w=2d tan(θ/2)` | m, degree, % | Idealized swath; no production beam model |
+| `LAB-D03-M06-TIDAL-CORRECTION` | Tidal correction and chart datum | `D_chart=D_surface+h_water` under stated sign convention | m | Sign-convention exercise; no official reduction |
+| `LAB-D03-M07-UNCERTAINTY` | Sounding uncertainty budget | Root-sum-square of four independent teaching components | m | Independence and standard-component assumptions are explicit |
+| `LAB-D03-M09-POINT-CLOUD` | Point-cloud cleaning | Reversible flag count and retention percentage | points, % | Flag is review state, not automatic deletion |
+| `LAB-D03-M09-GRID` | Bathymetric gridding | Cell mean plus occupancy metadata | m, cells, % | Cell size, interpolation and uncertainty remain external inputs |
+| `LAB-D03-M10-3D` | 3D seabed visualization | `R_display=E R_measured` | m, × | Vertical exaggeration changes appearance, not measurement |
 

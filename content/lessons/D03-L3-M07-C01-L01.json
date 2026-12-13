@@ -1,0 +1,724 @@
+{
+  "contentType": "lesson",
+  "id": "D03-L3-M07-C01-L01",
+  "title": {
+    "en": "Uncertainty Budgets and Standards",
+    "hinglish": "Uncertainty Budgets and Standards"
+  },
+  "departmentId": "D03",
+  "levelId": "D03-L3",
+  "moduleId": "D03-L3-M07",
+  "chapterId": "D03-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 66,
+  "prerequisites": [
+    {
+      "id": "D03-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This prerequisite supplies units, observation literacy, datum awareness, survey reasoning or quality discipline needed for the lesson.",
+        "hinglish": "Yeh prerequisite lesson ke liye units, observation literacy, datum awareness, survey reasoning ya quality discipline provide karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Uncertainty Budgets and Standards with an explicit purpose, reference system, scale and quality boundary.",
+      "hinglish": "Uncertainty Budgets and Standards ko explicit purpose, reference system, scale aur quality boundary ke saath explain karo."
+    },
+    {
+      "en": "Work through a numerical Uncertainty Budgets and Standards example while preserving units, sign conventions, assumptions and significant figures.",
+      "hinglish": "Uncertainty Budgets and Standards ka numerical example solve karke units, sign conventions, assumptions aur significant figures preserve karo."
+    },
+    {
+      "en": "Connect Uncertainty Budgets and Standards to scientific mapping, charts, offshore work, wreck surveys or environmental surveys without turning the lesson into operational navigation guidance.",
+      "hinglish": "Uncertainty Budgets and Standards ko scientific mapping, charts, offshore work, wreck surveys ya environmental surveys se connect karo bina lesson ko operational navigation guidance banaye."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Hydrographic uncertainty is a structured way to describe how imperfect position, depth, motion, water level, sound speed, calibration and processing contribute to a result. It is not a vague apology attached after the map is drawn. An uncertainty budget supports decisions about intended use, coverage, repeatability and whether a specification has been achieved.",
+      "sections": [
+        {
+          "id": "components",
+          "heading": "Components, biases and correlations",
+          "paragraphs": [
+            "A budget separates quantities such as sensor repeatability, sound-speed uncertainty, water-level uncertainty, motion estimation and positioning. Some components are random-like, some are systematic or bias-like, and some are correlated across lines. A root-sum-square calculation is a teaching model for independent standard components, not a universal rule for every survey.",
+            "The distinction matters because repeating a line may reduce some random contributions while leaving a common datum or calibration bias unchanged. A professional budget states the measurand, probability or uncertainty meaning, coverage factor if used, units and how components were estimated."
+          ],
+          "bullets": [
+            "Uncertainty measurand aur method se linked hoti hai.",
+            "Bias ko square root mein add karne se woh random nahi ban jaata."
+          ]
+        },
+        {
+          "id": "standards",
+          "heading": "What S-44 contributes",
+          "paragraphs": [
+            "S-44 provides minimum standards for hydrographic surveys, organized around intended use and measurable parameters such as horizontal and vertical uncertainty and bathymetric coverage. It encourages technology-independent thinking: the standard concerns achieved performance, not loyalty to one sensor brand or acquisition recipe.",
+            "S-44 does not itself grant an individual competence certificate or decide every project’s acceptance. The responsible authority or client specification determines whether achieved data meet the required standard. PELAGOS teaches the vocabulary and reasoning, not a professional sign-off."
+          ],
+          "bullets": [
+            "Standards requirements define karte hain; field judgement replace nahi karte.",
+            "Survey order ya category intended use aur specification se tied hona chahiye."
+          ]
+        },
+        {
+          "id": "reporting",
+          "heading": "Report uncertainty with the data",
+          "paragraphs": [
+            "A final grid can hide variation if it contains only one depth per cell. A useful report may include sounding density, uncertainty summaries, coverage, vertical reference, cell size, interpolation method, quality flags, gaps and validation comparisons. The number is easier to trust when the path from observation to product is visible.",
+            "The laboratory combines four bounded components to show the arithmetic. It does not estimate a real survey’s uncertainty because it has no field calibration, environmental observations, correlation model or standards-based acceptance context."
+          ],
+          "bullets": [
+            "Input support se zyada precision report mat karo.",
+            "Small uncertainty number missing datum ya poor data lineage ko rescue nahi kar sakta."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Hydrographic uncertainty structured way hai jo batata hai imperfect position, depth, motion, water level, sound speed, calibration aur processing result mein kaise contribute karte hain. Yeh map draw hone ke baad laga hua vague apology nahi. Uncertainty budget intended use, coverage, repeatability aur specification achievement decisions support karta hai.",
+      "sections": [
+        {
+          "id": "components",
+          "heading": "Components, biases aur correlations",
+          "paragraphs": [
+            "Uncertainty is linked to a measurand and method.",
+            "A bias is not made random by adding it to a square root."
+          ]
+        },
+        {
+          "id": "standards",
+          "heading": "S-44 kya contribute karta hai",
+          "paragraphs": [
+            "Standards define requirements; they do not replace field judgement.",
+            "A survey order or category must be tied to an intended use and specification."
+          ]
+        },
+        {
+          "id": "reporting",
+          "heading": "Uncertainty ko data ke saath report karo",
+          "paragraphs": [
+            "Do not report more precision than the input supports.",
+            "A small uncertainty number cannot rescue a missing datum or poor data lineage."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "Total vertical uncertainty",
+      "definition": {
+        "en": "An uncertainty description for vertical measurement or depth under a stated confidence and method.",
+        "hinglish": "Stated confidence aur method ke under vertical measurement ya depth ka uncertainty description."
+      }
+    },
+    {
+      "term": "A priori uncertainty",
+      "definition": {
+        "en": "An uncertainty estimate made before or independently of the achieved dataset, using expected components.",
+        "hinglish": "Expected components use karke achieved dataset se pehle ya independently banaya gaya uncertainty estimate."
+      }
+    },
+    {
+      "term": "A posteriori uncertainty",
+      "definition": {
+        "en": "An uncertainty estimate informed by achieved observations, checks and processing results.",
+        "hinglish": "Achieved observations, checks aur processing results se informed uncertainty estimate."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D03-M07-RSS",
+      "latex": "u_c = \\sqrt{u_1^2+u_2^2+u_3^2+u_4^2}",
+      "caption": {
+        "en": "A root-sum-square teaching model combines independent standard uncertainty components.",
+        "hinglish": "Root-sum-square teaching model independent standard uncertainty components combine karta hai."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "u_c",
+          "name": {
+            "en": "combined standard uncertainty",
+            "hinglish": "combined standard uncertainty"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "combined uncertainty under the stated model",
+            "hinglish": "stated model ke under combined uncertainty"
+          }
+        },
+        {
+          "symbol": "u_i",
+          "name": {
+            "en": "component uncertainty",
+            "hinglish": "component uncertainty"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "one standard component",
+            "hinglish": "ek standard component"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D03-M07-RSS",
+      "title": {
+        "en": "Combine four uncertainty components",
+        "hinglish": "Chaar uncertainty components combine karo"
+      },
+      "knownValues": [
+        {
+          "en": "u sensor = 0.30 m",
+          "hinglish": "u sensor = 0.30 m"
+        },
+        {
+          "en": "u sound speed = 0.20 m",
+          "hinglish": "u sound speed = 0.20 m"
+        },
+        {
+          "en": "u tide = 0.25 m",
+          "hinglish": "u tide = 0.25 m"
+        },
+        {
+          "en": "u motion = 0.15 m",
+          "hinglish": "u motion = 0.15 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "u c = √(0.30² + 0.20² + 0.25² + 0.15²).",
+          "hinglish": "u c = √(0.30² + 0.20² + 0.25² + 0.15²)."
+        },
+        {
+          "en": "u c = √0.215 ≈ 0.46 m; a rounded lesson report is 0.5 m.",
+          "hinglish": "u c = √0.215 ≈ 0.46 m; rounded lesson report 0.5 m hai."
+        },
+        {
+          "en": "State that independence, standard-component meaning and coverage are assumptions.",
+          "hinglish": "State karo ki independence, standard-component meaning aur coverage assumptions hain."
+        }
+      ],
+      "result": {
+        "en": "The illustrative combined uncertainty is about 0.46 m, rounded to 0.5 m.",
+        "hinglish": "Illustrative combined uncertainty about 0.46 m hai, rounded 0.5 m."
+      },
+      "interpretation": {
+        "en": "The laboratory default is intentionally bounded and not a survey acceptance result.",
+        "hinglish": "Laboratory default intentionally bounded hai aur survey acceptance result nahi."
+      },
+      "significantFigures": {
+        "en": "Two decimal places show the calculation; the rounded report avoids false precision.",
+        "hinglish": "Two decimal places calculation dikhate hain; rounded report false precision avoid karta hai."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "D03-L3-M07-MEDIA01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Make one hydrographic measurement or mapping decision inspectable through an original, low-memory visual with a static fallback.",
+        "hinglish": "Ek hydrographic measurement ya mapping decision ko original, low-memory visual aur static fallback se inspectable banana."
+      },
+      "caption": {
+        "en": "Uncertainty Budgets and Standards: original educational hydrography visual",
+        "hinglish": "Uncertainty Budgets and Standards: original educational hydrography visual"
+      },
+      "altText": {
+        "en": "An annotated procedural visualization for Uncertainty Budgets and Standards with labelled measurements, references and quality boundaries.",
+        "hinglish": "Uncertainty Budgets and Standards ke liye labelled measurements, references aur quality boundaries wala annotated procedural visualization."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text and lesson explanation remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text aur lesson explanation available rehte hain."
+      },
+      "sourceCredit": "Original PELAGOS procedural SVG; hydrographic context sources are listed below.",
+      "animationId": "D03-L3-M07-AN01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "D03-L3-M07-AN01",
+      "type": "geophysical-survey",
+      "title": {
+        "en": "Uncertainty Budgets and Standards visual model",
+        "hinglish": "Uncertainty Budgets and Standards visual model"
+      },
+      "mechanism": {
+        "en": "This original PELAGOS procedural SVG stages a hydrographic measurement, correction or mapping decision with a static fallback and explicit model boundary.",
+        "hinglish": "Yeh original PELAGOS procedural SVG hydrographic measurement, correction ya mapping decision ko static fallback aur explicit model boundary ke saath stages karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Acquire",
+            "hinglish": "Acquire"
+          },
+          "detail": {
+            "en": "Position, motion, sound speed, water level and acoustic measurements are logged together.",
+            "hinglish": "Position, motion, sound speed, water level aur acoustic measurements saath log hote hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Compare",
+            "hinglish": "Compare"
+          },
+          "detail": {
+            "en": "Cross-lines, repeat lines or reference surfaces expose systematic differences.",
+            "hinglish": "Cross-lines, repeat lines ya reference surfaces systematic differences expose karte hain."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Quantify",
+            "hinglish": "Quantify"
+          },
+          "detail": {
+            "en": "Quality flags and uncertainty describe what the product can support.",
+            "hinglish": "Quality flags aur uncertainty describe karte hain product kya support kar sakta hai."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Review",
+            "hinglish": "Review"
+          },
+          "detail": {
+            "en": "Standards and responsible authorities decide acceptance; the lesson does not.",
+            "hinglish": "Standards aur responsible authorities acceptance decide karte hain; lesson nahi."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the frame controls and the labelled SVG; no automatic movement is required.",
+        "hinglish": "Frame controls aur labelled SVG use karo; automatic movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "The labelled SVG, frame text, numerical example and source boundary remain available with motion reduced.",
+        "hinglish": "Motion reduced hone par labelled SVG, frame text, numerical example aur source boundary available rehte hain."
+      },
+      "limitations": [
+        {
+          "en": "This is an educational model, not a certified survey, nautical chart, navigation aid, route decision, instrument calibration or authority acceptance test.",
+          "hinglish": "Yeh educational model hai, certified survey, nautical chart, navigation aid, route decision, instrument calibration ya authority acceptance test nahi."
+        },
+        {
+          "en": "Simplified geometry, missing environmental data, datum transformations, processing choices and unresolved uncertainty are not solved by the visual.",
+          "hinglish": "Simplified geometry, missing environmental data, datum transformations, processing choices aur unresolved uncertainty visual se solve nahi hote."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "D03-M07-LAB-UNCERTAINTY",
+      "kind": "sounding-uncertainty",
+      "title": {
+        "en": "Sounding uncertainty budget",
+        "hinglish": "Sounding uncertainty budget"
+      },
+      "purpose": {
+        "en": "Combine bounded standard components to see how an uncertainty budget grows and why independence is an assumption.",
+        "hinglish": "Bounded standard components combine karke dekho uncertainty budget kaise grow karta hai aur independence ek assumption kyun hai."
+      },
+      "instructions": [
+        {
+          "en": "Set one or more standard uncertainty components.",
+          "hinglish": "Ek ya zyada standard uncertainty components set karo."
+        },
+        {
+          "en": "Read the root-sum-square result.",
+          "hinglish": "Root-sum-square result read karo."
+        },
+        {
+          "en": "Explain which correlations, biases or specification choices are missing.",
+          "hinglish": "Explain karo kaunse correlations, biases ya specification choices missing hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "sensor",
+          "label": {
+            "en": "Sensor component",
+            "hinglish": "Sensor component"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "defaultValue": 0.3,
+          "unit": "m"
+        },
+        {
+          "id": "soundSpeed",
+          "label": {
+            "en": "Sound-speed component",
+            "hinglish": "Sound-speed component"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "defaultValue": 0.2,
+          "unit": "m"
+        },
+        {
+          "id": "tide",
+          "label": {
+            "en": "Water-level component",
+            "hinglish": "Water-level component"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "defaultValue": 0.25,
+          "unit": "m"
+        },
+        {
+          "id": "motion",
+          "label": {
+            "en": "Motion component",
+            "hinglish": "Motion component"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "defaultValue": 0.15,
+          "unit": "m"
+        }
+      ],
+      "staticFallback": {
+        "en": "The numeric result, labelled SVG and written steps remain available without animation or external data.",
+        "hinglish": "Animation ya external data ke bina numeric result, labelled SVG aur written steps available rehte hain."
+      },
+      "assumptions": [
+        {
+          "en": "Parameters are bounded teaching values and do not represent a survey specification, instrument performance or navigation product.",
+          "hinglish": "Parameters bounded teaching values hain; yeh survey specification, instrument performance ya navigation product represent nahi karte."
+        },
+        {
+          "en": "The selected sign convention, coordinate frame and unit are part of the result and must travel with the number.",
+          "hinglish": "Selected sign convention, coordinate frame aur unit result ka part hain aur number ke saath travel karne chahiye."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real hydrographic work requires project-specific standards, calibration, environmental observations, metadata, qualified review and traceable processing.",
+          "hinglish": "Real hydrographic work ko project-specific standards, calibration, environmental observations, metadata, qualified review aur traceable processing chahiye."
+        },
+        {
+          "en": "This laboratory is educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+          "hinglish": "Yeh laboratory educational hai aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hai."
+        }
+      ],
+      "sourceRequirement": "Use IHO S-44, NOAA hydrographic guidance and the lesson source records; do not treat the output as a certified survey result."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Survey specifications, offshore construction, dredging and chart compilation use uncertainty to decide whether a depth or position is fit for an intended purpose.",
+      "hinglish": "Survey specifications, offshore construction, dredging aur chart compilation uncertainty use karke decide karte hain ki depth ya position intended purpose ke liye fit hai ya nahi."
+    },
+    {
+      "en": "A research scientist uses uncertainty to compare repeat surveys without turning small differences into unsupported geological change.",
+      "hinglish": "Research scientist uncertainty use karke repeat surveys compare karta hai bina small differences ko unsupported geological change banaye."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Calibrated sensors, motion and positioning records, water-level observations, sound-speed profiles, check lines, statistical tools and uncertainty budget templates.",
+      "hinglish": "Calibrated sensors, motion aur positioning records, water-level observations, sound-speed profiles, check lines, statistical tools aur uncertainty budget templates."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A dense or beautiful bathymetric surface is automatically safe for navigation.",
+        "hinglish": "Dense ya beautiful bathymetric surface automatically navigation ke liye safe hoti hai."
+      },
+      "correction": {
+        "en": "Navigation suitability depends on authority, standards, reference systems, uncertainty, coverage, data age and intended use.",
+        "hinglish": "Navigation suitability authority, standards, reference systems, uncertainty, coverage, data age aur intended use par depend karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A flagged sounding is definitely wrong and should be deleted.",
+        "hinglish": "Flagged sounding definitely wrong hoti hai aur delete kar deni chahiye."
+      },
+      "correction": {
+        "en": "A flag starts an investigation; it may identify noise, a real feature, a systematic issue or a processing artefact.",
+        "hinglish": "Flag investigation start karta hai; yeh noise, real feature, systematic issue ya processing artefact identify kar sakta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Completing a lesson or capstone makes someone Category A or Category B qualified.",
+        "hinglish": "Lesson ya capstone complete karne se koi Category A ya Category B qualified ban jaata hai."
+      },
+      "correction": {
+        "en": "PELAGOS offers academic preparation only. Programme recognition, field competence and individual certification are separate IBSC or national processes.",
+        "hinglish": "PELAGOS sirf academic preparation deta hai. Programme recognition, field competence aur individual certification separate IBSC ya national processes hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Every sounding, chart layer and visual must carry its coordinate frame, vertical reference, units, provenance and quality state.",
+      "hinglish": "Har sounding, chart layer aur visual ke saath coordinate frame, vertical reference, units, provenance aur quality state carry honi chahiye."
+    },
+    {
+      "en": "The lessons use small, bounded teaching models; they do not reproduce a survey specification, instrument firmware, chart-production workflow or navigation database.",
+      "hinglish": "Lessons small, bounded teaching models use karte hain; yeh survey specification, instrument firmware, chart-production workflow ya navigation database reproduce nahi karte."
+    },
+    {
+      "en": "A hydrographic interpretation is evidence-weighted: measurements, corrections, uncertainty and independent checks matter as much as the attractive map.",
+      "hinglish": "Hydrographic interpretation evidence-weighted hoti hai: measurements, corrections, uncertainty aur independent checks attractive map jitne hi important hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "All charts, grids, point clouds and simulators in this batch are educational and unsuitable for real-world navigation, chart acceptance, vessel operations or safety decisions.",
+      "hinglish": "Is batch ke saare charts, grids, point clouds aur simulators educational hain aur real-world navigation, chart acceptance, vessel operations ya safety decisions ke liye unsuitable hain."
+    },
+    {
+      "en": "Real surveys require competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata and responsible-authority review.",
+      "hinglish": "Real surveys ko competent personnel, project-specific specifications, calibration, environmental observations, traceable metadata aur responsible-authority review chahiye."
+    },
+    {
+      "en": "S-44, S-100, S-5A/S-5B and data-service versions change; the lesson records the access date and must be rechecked before use in a professional context.",
+      "hinglish": "S-44, S-100, S-5A/S-5B aur data-service versions change ho sakte hain; lesson access date record karta hai aur professional context se pehle recheck karna hoga."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plans, acquires and evaluates water-depth and seafloor observations within a specification and quality system.",
+        "hinglish": "Specification aur quality system ke andar water-depth aur seafloor observations plan, acquire aur evaluate karta hai."
+      }
+    },
+    {
+      "role": "Nautical Cartographer / Marine Geospatial Analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Transforms validated hydrographic observations into attributed, versioned and fit-for-purpose geospatial products.",
+        "hinglish": "Validated hydrographic observations ko attributed, versioned aur fit-for-purpose geospatial products mein transform karta hai."
+      }
+    },
+    {
+      "role": "Survey Data Processor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains sound-speed, motion, tide, calibration, outlier, grid and provenance workflows.",
+        "hinglish": "Sound-speed, motion, tide, calibration, outlier, grid aur provenance workflows maintain karta hai."
+      }
+    },
+    {
+      "role": "Marine Geospatial Data Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Quantifies uncertainty, compares datasets and builds reproducible terrain and quality-control products.",
+        "hinglish": "Uncertainty quantify karta hai, datasets compare karta hai aur reproducible terrain/quality-control products banata hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "D03-L3-M07-Q01",
+      "type": "numeric",
+      "prompt": {
+        "en": "Use the worked Uncertainty Budgets and Standards relationship to compute the requested quantity.",
+        "hinglish": "Worked Uncertainty Budgets and Standards relationship use karke requested quantity compute karo."
+      },
+      "answer": 0.46,
+      "unit": "m",
+      "tolerance": 0.0092,
+      "explanation": {
+        "en": "The worked example gives approximately 0.46 m; show the equation, reference, assumptions and interpretation.",
+        "hinglish": "Worked example approximately 0.46 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    },
+    {
+      "id": "D03-L3-M07-Q02",
+      "type": "scenario",
+      "prompt": {
+        "en": "What evidence and metadata would you require before using Uncertainty Budgets and Standards in a professional mapping workflow?",
+        "hinglish": "Professional mapping workflow mein Uncertainty Budgets and Standards use karne se pehle kaunsa evidence aur metadata chahiye?"
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "Name the intended use, coordinate and vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check and non-navigation boundary.",
+        "hinglish": "Intended use, coordinate aur vertical references, source, calibration/correction state, units, uncertainty, quality state, independent check aur non-navigation boundary name karo."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the stated D03 hydrographic model, its sign convention, dataset provenance and the listed IHO, NOAA or GEBCO source records."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Uncertainty Budgets and Standards is a scoped hydrographic model, not a complete survey specification or navigation product.",
+      "Carry purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance and quality state with every result.",
+      "Use the visual and laboratory to reason, then consult official standards and qualified review before making a professional claim."
+    ],
+    "hinglish": [
+      "Uncertainty Budgets and Standards scoped hydrographic model hai, complete survey specification ya navigation product nahi.",
+      "Har result ke saath purpose, coordinate frame, vertical datum, units, corrections, uncertainty, provenance aur quality state rakho.",
+      "Visual aur laboratory se reasoning karo, phir professional claim se pehle official standards aur qualified review consult karo."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "D03-L3-M07-F01",
+      "front": {
+        "en": "What reference boundary matters for Uncertainty Budgets and Standards?",
+        "hinglish": "Uncertainty Budgets and Standards ke liye kaunsi reference boundary matter karti hai?"
+      },
+      "back": {
+        "en": "Intended use, coordinate frame, vertical reference, units, source and quality state.",
+        "hinglish": "Intended use, coordinate frame, vertical reference, units, source aur quality state."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L3-M07-F02",
+      "front": {
+        "en": "Why must hydrographic products preserve provenance?",
+        "hinglish": "Hydrographic products ko provenance kyun preserve karni chahiye?"
+      },
+      "back": {
+        "en": "Because a derived depth, grid or chart layer is only interpretable when its source and transformations are known.",
+        "hinglish": "Kyuki derived depth, grid ya chart layer tabhi interpretable hoti hai jab source aur transformations known hon."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    },
+    {
+      "id": "D03-L3-M07-F03",
+      "front": {
+        "en": "What does PELAGOS not provide?",
+        "hinglish": "PELAGOS kya provide nahi karta?"
+      },
+      "back": {
+        "en": "It does not provide Category A/B qualifications, certified survey acceptance, operational navigation data or safety decisions.",
+        "hinglish": "Yeh Category A/B qualifications, certified survey acceptance, operational navigation data ya safety decisions provide nahi karta."
+      },
+      "sourceRequirement": "Review the lesson explanation, assumptions, limitations and the listed D03 sources."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-IHO-S44-2024",
+      "authority": "International Hydrographic Organization",
+      "title": "S-44 Standards for Hydrographic Surveys, Edition 6.2.0",
+      "urlOrDoi": "https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SURVEY-STANDARDS",
+        "D03-C-COVERAGE",
+        "D03-C-UNCERTAINTY",
+        "D03-C-QAQC"
+      ],
+      "scopeAndLimitations": {
+        "en": "S-44 defines minimum hydrographic survey standards and emphasizes intended use, uncertainty, coverage and responsible-authority acceptance. It is not an operating procedure or a qualification awarded by PELAGOS.",
+        "hinglish": "S-44 minimum hydrographic survey standards define karta hai aur intended use, uncertainty, coverage aur responsible-authority acceptance par emphasis karta hai. Yeh operating procedure ya PELAGOS se milne wali qualification nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-SOUND-SPEED-2022",
+      "authority": "NOAA Office of Coast Survey",
+      "title": "Sound Speed Corrections for Multibeam Surveys",
+      "urlOrDoi": "https://nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/specs/HSSD_2022.pdf",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-SOUND-SPEED",
+        "D03-C-MBES-QC"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA explains that sound-speed profiles affect both depth and apparent sounding position in multibeam systems; actual requirements are project-specific.",
+        "hinglish": "NOAA explain karta hai ki sound-speed profiles multibeam mein depth aur apparent sounding position dono affect karte hain; actual requirements project-specific hote hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-DATUMS-2026",
+      "authority": "NOAA National Geodetic Survey / CO-OPS",
+      "title": "Datums and Reference Frames",
+      "urlOrDoi": "https://geodesy.noaa.gov/datums/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-GEODESY",
+        "D03-C-HORIZONTAL-DATUM",
+        "D03-C-VERTICAL-DATUM"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA describes geodetic reference frames, ellipsoid-based positions, orthometric datums and the need to state the reference system for mapping.",
+        "hinglish": "NOAA geodetic reference frames, ellipsoid-based positions, orthometric datums aur mapping mein reference system state karne ki need describe karta hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-VERTICAL-DATUMS-2026",
+      "authority": "NOAA National Geodetic Survey",
+      "title": "Vertical Datums",
+      "urlOrDoi": "https://geodesy.noaa.gov/datums/vertical/index.shtml",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-13",
+      "supportsClaimIds": [
+        "D03-C-VERTICAL-DATUM",
+        "D03-C-DATUM-TRANSFORM"
+      ],
+      "scopeAndLimitations": {
+        "en": "A vertical datum is a reference surface for heights; national examples and transformations do not replace local survey control or hydrographic specifications.",
+        "hinglish": "Vertical datum heights ke liye reference surface hai; national examples aur transformations local survey control ya hydrographic specifications ka replacement nahi hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-13",
+    "reviewer": "Unassigned",
+    "notes": "D03 authored batch: 3 bilingual explanatory sections, hydrographic visual, numerical example and bounded laboratory work. Scientific, official-source passage, bilingual and accessibility review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L3-M08-C01-L01",
+    "D03-L4-M11-C01-L01"
+  ]
+}
