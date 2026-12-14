@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.21.0 — Phase 14 D19 Diving, Safety & Expedition Readiness batch — 2026-12-14
+
+- Added 11 schema-validated bilingual D19 lesson packages covering water confidence, snorkeling, recreational/scientific/commercial diving distinctions, diving physics, pressure, physiology, equipment identification, medical fitness, BOSIET/HUET awareness, PPE, hazard assessment, expedition preparation, fatigue, seasickness, environmental hazards, safety management, ethics and career readiness.
+- Added 11 original safety SVG visual records, educational constant-density pressure and static buoyancy demonstrations, and a role-based career readiness conversation for survey, robotics, scientific-diving, commercial-diving and expedition-support contexts.
+- Added checked NOAA, AAUS, OSHA, OPITO, DAN, IMCA, IMO, CDC, USCG and recreational-agency source records with explicit jurisdiction and medical limitations; no decompression schedules, unsupervised emergency procedures, medical clearance, certification or dive authorization were added.
+- Added D19 schema/type/registry, numerical/source, bilingual-parity, safety-boundary and Playwright coverage; all D19 packages remain `needs-verification` pending human review.
+
 ## 0.20.0 — Phase 13 D13 Marine Biology, Ecology & Conservation batch — 2026-12-14
 
 - Added 11 schema-validated bilingual D13 lesson packages covering marine biology terminology, ecosystems, food webs, plankton/nekton/benthos, coral and kelp habitats, adaptations, deep-sea organisms, chemosynthesis, biodiversity, taxonomy, sampling, eDNA, pollution, dead zones, microplastics, MPAs, conservation and ocean technology.

@@ -1,0 +1,570 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L1-M01-C01-L01",
+  "title": {
+    "en": "Water Confidence and Diving Pathways",
+    "hinglish": "Water confidence aur diving pathways"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L1",
+  "moduleId": "D19-L1-M01",
+  "chapterId": "D19-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 34,
+  "prerequisites": [
+    {
+      "id": "D01-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Water Confidence and Diving Pathways using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Water confidence aur diving pathways ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Start by separating “I am comfortable near water” from “I am trained and authorized for a dive task.” This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "Start by separating “I am comfortable near water” from “I am trained and authorized for a dive task.”",
+            "Swimming ability, water confidence and snorkeling can help a learner understand the environment, but they do not demonstrate breathing-gas management, buoyancy control, team procedures or medical fitness."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "An engineer may support a dive team through sensors, cameras, data, logistics or equipment assurance without being a diver. If a role includes water entry, the employer and training organization define the competence pathway."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "Never treat a checklist, online lesson or water confidence as permission to scuba dive. In-water skills require an accredited instructor, appropriate equipment and a controlled environment.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Pehle “main water ke paas comfortable hoon” ko “main dive task ke liye trained aur authorized hoon” se separate karo. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Pehle “main water ke paas comfortable hoon” ko “main dive task ke liye trained aur authorized hoon” se separate karo.",
+            "Swimming ability, water confidence aur snorkeling environment samajhne mein help karte hain, par breathing-gas management, buoyancy control, team procedures ya medical fitness demonstrate nahi karte."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Engineer diver bane bina sensors, cameras, data, logistics ya equipment assurance se dive team support kar sakta hai. Agar role mein water entry hai, employer aur training organization competence pathway define karte hain."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Checklist, online lesson ya water confidence ko scuba dive permission mat samjho. In-water skills ke liye accredited instructor, suitable equipment aur controlled environment chahiye.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "water confidence",
+      "definition": {
+        "en": "Comfort and basic self-management around water; not proof of diving competence.",
+        "hinglish": "Water ke aas-paas comfort aur basic self-management; diving competence ka proof nahi."
+      }
+    },
+    {
+      "term": "scientific diving",
+      "definition": {
+        "en": "Diving conducted to support research under an organizational scientific-diving program.",
+        "hinglish": "Research support ke liye organizational scientific-diving program ke under ki gayi diving."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M01-PATHWAY",
+      "latex": "P = N_{mathrm{observed}} / N_{mathrm{required}}",
+      "caption": {
+        "en": "A teaching completeness fraction for a training conversation, not a certification score.",
+        "hinglish": "Training conversation ke liye teaching completeness fraction, certification score nahi."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": {
+            "en": "completeness fraction",
+            "hinglish": "completeness fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "observed learning elements divided by the elements a program defines",
+            "hinglish": "observed learning elements ko program-defined elements se divide kiya gaya hai"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M01-PATHWAY",
+      "title": {
+        "en": "A preparation conversation",
+        "hinglish": "Preparation conversation"
+      },
+      "knownValues": [
+        {
+          "en": "N_observed = 4 learning topics",
+          "hinglish": "N_observed = 4 learning topics"
+        },
+        {
+          "en": "N_required = 5 topics defined by the program",
+          "hinglish": "N_required = program ne 5 topics define kiye"
+        }
+      ],
+      "steps": [
+        {
+          "en": "P = 4 / 5.",
+          "hinglish": "P = 4 / 5."
+        },
+        {
+          "en": "P = 0.80, so one topic still needs supervised evidence.",
+          "hinglish": "P = 0.80, isliye ek topic ko supervised evidence abhi chahiye."
+        }
+      ],
+      "result": {
+        "en": "The illustrative completeness fraction is 0.80.",
+        "hinglish": "Illustrative completeness fraction 0.80 hai."
+      },
+      "interpretation": {
+        "en": "This fraction cannot issue a certification or determine readiness; a qualified program decides how competence is assessed.",
+        "hinglish": "Yeh fraction certification issue ya readiness determine nahi kar sakta; qualified program competence assessment decide karta hai."
+      },
+      "significantFigures": {
+        "en": "Two decimal places are enough for this teaching fraction.",
+        "hinglish": "Is teaching fraction ke liye two decimal places enough hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "A pathway from water confidence to supervised training",
+        "hinglish": "Water confidence se supervised training tak pathway"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Water Confidence and Diving Pathways.",
+        "hinglish": "Water confidence aur diving pathways ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A four-stage pathway: confidence, snorkeling awareness, recreational instruction, then scientific or occupational programs where applicable.",
+        "hinglish": "Four-stage pathway: confidence, snorkeling awareness, recreational instruction, phir applicable scientific ya occupational program."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M01",
+      "type": "dive-water-confidence",
+      "title": {
+        "en": "A pathway from water confidence to supervised training",
+        "hinglish": "Water confidence se supervised training tak pathway"
+      },
+      "mechanism": {
+        "en": "Swimming readiness, snorkeling, recreational scuba, scientific diving and commercial diving are different contexts with different supervision, competence and governance.",
+        "hinglish": "Swimming readiness, snorkeling, recreational scuba, scientific diving aur commercial diving alag contexts hain; inmein supervision, competence aur governance alag hoti hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M01-1",
+          "label": {
+            "en": "Water confidence",
+            "hinglish": "Water confidence"
+          },
+          "detail": {
+            "en": "Comfort and basic water skills are foundations, not a dive qualification.",
+            "hinglish": "Comfort aur basic water skills foundation hain, dive qualification nahi."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M01-2",
+          "label": {
+            "en": "Snorkeling awareness",
+            "hinglish": "Snorkeling awareness"
+          },
+          "detail": {
+            "en": "Breathing, visibility and surface support change the task context.",
+            "hinglish": "Breathing, visibility aur surface support task context change karte hain."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M01-3",
+          "label": {
+            "en": "Recreational course",
+            "hinglish": "Recreational course"
+          },
+          "detail": {
+            "en": "An accredited instructor observes confined and open-water competence.",
+            "hinglish": "Accredited instructor confined aur open-water competence observe karta hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M01-4",
+          "label": {
+            "en": "Scientific or commercial program",
+            "hinglish": "Scientific ya commercial program"
+          },
+          "detail": {
+            "en": "Institutional or occupational programs add medical, team and documentation controls.",
+            "hinglish": "Institutional ya occupational programs medical, team aur documentation controls add karte hain."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A four-stage pathway: confidence, snorkeling awareness, recreational instruction, then scientific or occupational programs where applicable.",
+        "hinglish": "Four-stage pathway: confidence, snorkeling awareness, recreational instruction, phir applicable scientific ya occupational program."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Ocean-data or survey engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Build water confidence and understand the boundaries before deciding whether any supervised water-entry training is relevant.",
+        "hinglish": "Water confidence build karo aur boundaries samjho; phir decide karo ki supervised water-entry training relevant hai ya nahi."
+      }
+    },
+    {
+      "role": "Scientific diver candidate",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Use an institution-approved pathway; recreational certification is not automatically scientific-diving authorization.",
+        "hinglish": "Institution-approved pathway use karo; recreational certification automatically scientific-diving authorization nahi hoti."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M01-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Water Confidence and Diving Pathways.",
+        "hinglish": "Water confidence aur diving pathways ka worked-example result calculate karo."
+      },
+      "answer": 0.8,
+      "unit": "fraction",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "This fraction cannot issue a certification or determine readiness; a qualified program decides how competence is assessed.",
+        "hinglish": "Yeh fraction certification issue ya readiness determine nahi kar sakta; qualified program competence assessment decide karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M01-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M01-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M01-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M01-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-PADI",
+      "authority": "PADI",
+      "title": "Scuba Diving Certification FAQ",
+      "urlOrDoi": "https://www.padi.com/us/en/support/scuba-certification-faqs",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-RECREATIONAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "One recreational training agency example; it is not evidence that all agencies, employers or jurisdictions use the same pathway.",
+        "hinglish": "Ek recreational training agency ka example; sab agencies, employers ya jurisdictions same pathway use karte hain aisa evidence nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-AAUS",
+      "authority": "American Academy of Underwater Sciences",
+      "title": "AAUS Standards for Scientific Diving",
+      "urlOrDoi": "https://www.aaus.org/AAUS/Diving_Standards.aspx",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2025",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-SCIENTIFIC"
+      ],
+      "scopeAndLimitations": {
+        "en": "AAUS describes consensual minimum standards and organization-specific diving safety manuals; local institutions and jurisdictions may add requirements.",
+        "hinglish": "AAUS consensual minimum standards aur organization-specific diving safety manuals describe karta hai; local institutions aur jurisdictions extra requirements add kar sakte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-OSHA",
+      "authority": "U.S. Occupational Safety and Health Administration",
+      "title": "1910 Subpart T — Commercial Diving Operations",
+      "urlOrDoi": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910SubpartT",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-COMMERCIAL",
+        "CLAIM-D19-PROGRAM"
+      ],
+      "scopeAndLimitations": {
+        "en": "A U.S. occupational standard; it is not a universal legal requirement and does not replace the law where the work occurs.",
+        "hinglish": "Yeh U.S. occupational standard hai; universal legal requirement nahi aur work location ke law ko replace nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-DAN-FITNESS",
+      "authority": "Divers Alert Network",
+      "title": "Fitness to dive",
+      "urlOrDoi": "https://dan.org/health-medicine/travelers-medical-guide/planning-and-preparedness/fitness-to-dive/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-MEDICAL",
+        "CLAIM-D19-SEASICKNESS"
+      ],
+      "scopeAndLimitations": {
+        "en": "General diver-health education; medical decisions belong to an appropriately qualified clinician familiar with diving medicine.",
+        "hinglish": "General diver-health education; medical decisions appropriately qualified diving-medicine clinician ko dene chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

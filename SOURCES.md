@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 13 verification framework active; 176 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.20.0
+**Status:** Phase 14 verification framework active; 187 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.21.0
 **Date:** 2026-12-14
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -451,6 +451,35 @@ These authoritative catalogues, datasets, institutional explainers and image sou
 | `DATA-D13-SYNTHETIC-BIODIVERSITY-OBSERVATIONS` | Synthetic biodiversity CSV | Author-created habitat/depth/group/method/count rows | Not a real site, species inventory, occurrence dataset or management record |
 
 The D13 records use these source IDs with explicit scope-and-limitations text. Human review must verify scientific names and synonymy, habitat/depth/adaptation wording, chemosynthesis and eDNA claims, biodiversity arithmetic, pollution/dead-zone/MPA scope, image credit and reuse conditions, synthetic-data labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and conservation boundaries before any record can advance beyond `needs-verification`.
+
+## Phase 14 D19 checked source records
+
+These official and professional source pages were checked on **2026-12-14** while authoring Diving, Safety & Expedition Readiness. “Checked” means relevant and reachable for the bounded claim; it does not mean PELAGOS provides medical clearance, certification, legal advice, emergency procedure or dive authorization.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-D19-NOAA-PRESSURE` | NOAA Ocean Service | [How does pressure change with ocean depth?](https://oceanservice.noaa.gov/facts/pressure.html) | Hydrostatic pressure and depth intuition | Checked; not a dive table, equipment limit or operating plan |
+| `REF-D19-NOAA-DIVING-STANDARDS` / `REF-D19-NOAA-FITNESS` | NOAA Office of Marine and Aviation Operations | [NOAA Diving Standards and Safety Manual](https://www.omao.noaa.gov/sites/default/files/2025-06/2025%20NDSSM%20NOAA%20Diving%20Standards%20and%20Safety%20Manual.pdf) and [Fitness to Dive](https://www.omao.noaa.gov/omao/fitness-dive) | Program controls, equipment/medical awareness and watermanship context | Checked; NOAA-specific, not universal |
+| `REF-D19-AAUS` | American Academy of Underwater Sciences | [AAUS Standards for Scientific Diving](https://www.aaus.org/AAUS/Diving_Standards.aspx) | Scientific-diving program and manual distinction | Checked; organizational minimum standards, not personal authorization |
+| `REF-D19-OSHA` | U.S. Occupational Safety and Health Administration | [1910 Subpart T — Commercial Diving Operations](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910SubpartT) | U.S. commercial-diving occupational scope | Checked; jurisdiction-specific |
+| `REF-D19-OPITO` / `REF-D19-OPITO-MARINE` | OPITO | [Basic Offshore Safety and Emergency Response](https://opito.com/standards-and-qualifications/industry-standards-library/oil-and-gas/basic-emergency-response) and [Marine standards library](https://opito.com/standards-and-qualifications/industry-standards-library/marine) | BOSIET/HUET awareness and offshore-training context | Checked; exact variant, centre and employer requirement require direct confirmation |
+| `REF-D19-DAN-FITNESS` / `REF-D19-DAN-SCREEN` | Divers Alert Network | [Fitness to dive](https://dan.org/health-medicine/travelers-medical-guide/planning-and-preparedness/fitness-to-dive/) and [screening questionnaire](https://dan.org/health-medicine/travelers-medical-guide/appendix/preparticipation-screening-questionnaire/) | Medical and exercise-awareness boundary | Checked; not diagnosis or self-clearance |
+| `REF-D19-IMCA` | International Marine Contractors Association | [Health, fitness and medical issues in diving operations](https://www.imca-int.com/resources/technical-library/document/c4325a5b-c55b-ee11-8def-6045bdc208e3/) | Commercial diving contractor and fitness context | Checked; recommended practice, not universal law |
+| `REF-D19-IMO-FATIGUE` | International Maritime Organization | [Fatigue](https://www.imo.org/en/ourwork/humanelement/pages/fatigue.aspx) | Maritime fatigue and duty-of-care awareness | Checked; not a personal sleep prescription |
+| `REF-D19-CDC-MOTION` | Centers for Disease Control and Prevention | [Motion sickness](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html) | Seasickness and travel-health awareness | Checked; medication decisions require clinical advice |
+| `REF-D19-USCG-PFD` | U.S. Coast Guard | [Personal flotation devices](https://www.dco.uscg.mil/CG-ENG-4/PFD/) | PFD categories and approval context | Checked; vessel and country requirements vary |
+| `REF-D19-PADI` | PADI | [Scuba certification FAQ](https://www.padi.com/us/en/support/scuba-certification-faqs) | One example of recreational training scope | Checked; not evidence of universal equivalence |
+
+### D19 authored evidence records
+
+| ID | Surface | Model/data basis | Key boundary |
+|---|---|---|---|
+| `VIS-D19-M01`–`VIS-D19-M11` | Original water-confidence, pressure, equipment, hazard, team, medical, training, human-factors, expedition and career SVGs | Bounded relationship diagrams with accessible frames and static fallbacks | Not a dive procedure, medical decision, certification or emergency system |
+| `LAB-D19-DIVE-PRESSURE` | Constant-density pressure visualizer | `p_g = ρgh` plus illustrative surface reference | Not a depth limit, gas plan, decompression schedule or hull calculator |
+| `LAB-D19-DIVE-BUOYANCY` | Static buoyancy demonstration | `F_B = ρVg`, `W = mg` | Not trim, stability, ballast control or operating guidance |
+| `LAB-D19-READINESS-CHECKLIST` | Role-based career readiness conversation | Role → preparation topics → responsible owner | Not a qualification, medical clearance, employer eligibility or dive authorization |
+
+The D19 records use these source IDs with explicit scope-and-limitations text. Human review must verify pressure/physiology wording, recreational/scientific/commercial scope, BOSIET/HUET currency, medical and seasickness boundaries, PPE wording, fatigue examples, role checklists, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and no-procedure safety labels before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

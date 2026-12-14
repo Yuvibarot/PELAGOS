@@ -1,0 +1,570 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L1-M03-C01-L01",
+  "title": {
+    "en": "Expedition Preparation and Equipment Identification",
+    "hinglish": "Expedition preparation aur equipment identification"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L1",
+  "moduleId": "D19-L1-M03",
+  "chapterId": "D19-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 36,
+  "prerequisites": [
+    {
+      "id": "D19-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Expedition Preparation and Equipment Identification using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Expedition preparation aur equipment identification ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Expedition readiness starts before the water: the team matches equipment, people, environment, documentation and support. This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "Expedition readiness starts before the water: the team matches equipment, people, environment, documentation and support.",
+            "Equipment identification is useful for engineers because a regulator is not a pressure sensor, a buoyancy device is not a lifejacket, and a surface-supplied system is not interchangeable with scuba. Names and functions must remain precise."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "A realistic preparation record includes role, training scope, medical paperwork, equipment ownership, service status, environmental forecast, communications plan and a named supervisor or provider."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "Do not infer compatibility, serviceability or emergency function from a photograph or an online lesson.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Expedition readiness water se pehle start hoti hai: team equipment, people, environment, documentation aur support ko match karti hai. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Expedition readiness water se pehle start hoti hai: team equipment, people, environment, documentation aur support ko match karti hai.",
+            "Equipment identification engineers ke liye useful hai kyunki regulator pressure sensor nahi, buoyancy device lifejacket nahi, aur surface-supplied system scuba ke saath interchangeable nahi hota. Names aur functions precise hone chahiye."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Realistic preparation record mein role, training scope, medical paperwork, equipment ownership, service status, environmental forecast, communications plan aur named supervisor/provider include hote hain."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Photo ya online lesson se compatibility, serviceability ya emergency function infer mat karo.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "exposure protection",
+      "definition": {
+        "en": "Clothing or systems that reduce thermal stress and protect the body from the environment.",
+        "hinglish": "Aise clothing ya systems jo thermal stress reduce karein aur body ko environment se protect karein."
+      }
+    },
+    {
+      "term": "equipment identification",
+      "definition": {
+        "en": "Recognizing a component, purpose, interface and boundary without assuming it is safe or serviceable.",
+        "hinglish": "Component, purpose, interface aur boundary recognize karna bina safe ya serviceable assume kiye."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M03-TIME",
+      "latex": "T_{mathrm{total}} = T_{mathrm{travel}} + T_{mathrm{induction}} + T_{mathrm{buffer}}",
+      "caption": {
+        "en": "A transparent expedition time budget, not an operating schedule.",
+        "hinglish": "Transparent expedition time budget, operating schedule nahi."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "T_total",
+          "name": {
+            "en": "total preparation window",
+            "hinglish": "total preparation window"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "time allocated for the three teaching categories",
+            "hinglish": "teen teaching categories ke liye allocated time"
+          }
+        },
+        {
+          "symbol": "T_travel",
+          "name": {
+            "en": "travel time",
+            "hinglish": "travel time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "time in transit",
+            "hinglish": "transit ka time"
+          }
+        },
+        {
+          "symbol": "T_induction",
+          "name": {
+            "en": "induction time",
+            "hinglish": "induction time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "time for site and team induction",
+            "hinglish": "site aur team induction ka time"
+          }
+        },
+        {
+          "symbol": "T_buffer",
+          "name": {
+            "en": "buffer time",
+            "hinglish": "buffer time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "non-operational contingency time",
+            "hinglish": "non-operational contingency time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M03-TIME",
+      "title": {
+        "en": "A planning window",
+        "hinglish": "Planning window"
+      },
+      "knownValues": [
+        {
+          "en": "T_travel = 45 min, T_induction = 60 min, T_buffer = 30 min",
+          "hinglish": "T_travel = 45 min, T_induction = 60 min, T_buffer = 30 min"
+        }
+      ],
+      "steps": [
+        {
+          "en": "T_total = 45 + 60 + 30 min.",
+          "hinglish": "T_total = 45 + 60 + 30 min."
+        },
+        {
+          "en": "T_total = 135 min.",
+          "hinglish": "T_total = 135 min."
+        }
+      ],
+      "result": {
+        "en": "The illustrative preparation window is 135 min.",
+        "hinglish": "Illustrative preparation window 135 min hai."
+      },
+      "interpretation": {
+        "en": "A time budget makes hidden preparation visible; it does not authorize a launch, entry or task.",
+        "hinglish": "Time budget hidden preparation visible banata hai; launch, entry ya task authorize nahi karta."
+      },
+      "significantFigures": {
+        "en": "Keep the input times as whole minutes.",
+        "hinglish": "Input times ko whole minutes mein rakho."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M03",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "Equipment as a system, not a costume",
+        "hinglish": "Equipment ko system samjho, costume nahi"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Expedition Preparation and Equipment Identification.",
+        "hinglish": "Expedition preparation aur equipment identification ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A four-step equipment reasoning loop: purpose, environment, inspection evidence and supervised use.",
+        "hinglish": "Four-step equipment reasoning loop: purpose, environment, inspection evidence aur supervised use."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M03"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M03",
+      "type": "dive-equipment",
+      "title": {
+        "en": "Equipment as a system, not a costume",
+        "hinglish": "Equipment ko system samjho, costume nahi"
+      },
+      "mechanism": {
+        "en": "Masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cutting tools and surface-support equipment have distinct functions and inspection ownership.",
+        "hinglish": "Masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cutting tools aur surface-support equipment ke distinct functions aur inspection ownership hote hain."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M03-1",
+          "label": {
+            "en": "Identify purpose",
+            "hinglish": "Purpose identify karo"
+          },
+          "detail": {
+            "en": "A component label should state what it does and what it does not prove.",
+            "hinglish": "Component label ko batana chahiye ki woh kya karta hai aur kya prove nahi karta."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M03-2",
+          "label": {
+            "en": "Match environment",
+            "hinglish": "Environment match karo"
+          },
+          "detail": {
+            "en": "Cold, current, visibility, boat operations and remoteness change the equipment context.",
+            "hinglish": "Cold, current, visibility, boat operations aur remoteness equipment context change karte hain."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M03-3",
+          "label": {
+            "en": "Inspect and document",
+            "hinglish": "Inspect aur document karo"
+          },
+          "detail": {
+            "en": "Condition, compatibility, service history and ownership need competent checks.",
+            "hinglish": "Condition, compatibility, service history aur ownership ko competent checks chahiye."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M03-4",
+          "label": {
+            "en": "Use under supervision",
+            "hinglish": "Supervision mein use karo"
+          },
+          "detail": {
+            "en": "Identification is educational; handling and use require trained supervision.",
+            "hinglish": "Identification educational hai; handling aur use trained supervision require karte hain."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A four-step equipment reasoning loop: purpose, environment, inspection evidence and supervised use.",
+        "hinglish": "Four-step equipment reasoning loop: purpose, environment, inspection evidence aur supervised use."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Expedition logistics or deck support",
+      "classification": "Essential",
+      "reason": {
+        "en": "Track equipment ownership, inspection evidence, PPE and transfer constraints with the responsible supervisor.",
+        "hinglish": "Equipment ownership, inspection evidence, PPE aur transfer constraints ko responsible supervisor ke saath track karo."
+      }
+    },
+    {
+      "role": "Underwater imaging engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Understand lighting, cameras, housings and handling boundaries without treating identification as authorization to enter the water.",
+        "hinglish": "Lighting, cameras, housings aur handling boundaries samjho bina identification ko water-entry authorization samjhe."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M03-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Expedition Preparation and Equipment Identification.",
+        "hinglish": "Expedition preparation aur equipment identification ka worked-example result calculate karo."
+      },
+      "answer": 135,
+      "unit": "min",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "A time budget makes hidden preparation visible; it does not authorize a launch, entry or task.",
+        "hinglish": "Time budget hidden preparation visible banata hai; launch, entry ya task authorize nahi karta."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M03-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M03-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M03-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M03-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-NOAA-DIVING-STANDARDS",
+      "authority": "NOAA Office of Marine and Aviation Operations",
+      "title": "NOAA Diving Standards and Safety Manual",
+      "urlOrDoi": "https://www.omao.noaa.gov/sites/default/files/2025-06/2025%20NDSSM%20NOAA%20Diving%20Standards%20and%20Safety%20Manual.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2025",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-PROGRAM",
+        "CLAIM-D19-EQUIPMENT"
+      ],
+      "scopeAndLimitations": {
+        "en": "A NOAA program manual for NOAA operations; it is not a universal recreational or commercial rulebook.",
+        "hinglish": "Yeh NOAA operations ka program manual hai; universal recreational ya commercial rulebook nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-USCG-PFD",
+      "authority": "U.S. Coast Guard",
+      "title": "Personal flotation devices",
+      "urlOrDoi": "https://www.dco.uscg.mil/CG-ENG-4/PFD/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-PPE",
+        "CLAIM-D19-EXPEDITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "U.S. Coast Guard equipment categories and approval context; vessel and country requirements vary.",
+        "hinglish": "U.S. Coast Guard equipment categories aur approval context; vessel aur country requirements vary karte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

@@ -11,8 +11,8 @@ import d09Portfolio from '../../content/projects/D09-MANNED-SUBMERSIBLE-EXPLORAT
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(176);
-    expect(lessonRegistry.size).toBe(176);
+    expect(contentIntegrity.recordCount).toBe(187);
+    expect(lessonRegistry.size).toBe(187);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -131,10 +131,25 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D13-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('biodiversity-explorer');
     expect(lessonRegistry.get('D13-L4-M10-C01-L01')?.animations[0].type).toBe('marine-protected-area');
     expect(lessonRegistry.get('D13-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D19-L1-M01-C01-L01')?.animations[0].type).toBe('dive-water-confidence');
+    expect(lessonRegistry.get('D19-L1-M02-C01-L01')?.animations[0].type).toBe('dive-pressure-physiology');
+    expect(lessonRegistry.get('D19-L1-M02-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['dive-pressure-visualizer', 'dive-buoyancy-demonstration']);
+    expect(lessonRegistry.get('D19-L1-M03-C01-L01')?.animations[0].type).toBe('dive-equipment');
+    expect(lessonRegistry.get('D19-L2-M04-C01-L01')?.animations[0].type).toBe('dive-hazard-matrix');
+    expect(lessonRegistry.get('D19-L2-M05-C01-L01')?.animations[0].type).toBe('dive-team-communication');
+    expect(lessonRegistry.get('D19-L2-M06-C01-L01')?.animations[0].type).toBe('dive-medical-fitness');
+    expect(lessonRegistry.get('D19-L3-M07-C01-L01')?.animations[0].type).toBe('dive-risk-barriers');
+    expect(lessonRegistry.get('D19-L3-M08-C01-L01')?.animations[0].type).toBe('dive-human-factors');
+    expect(lessonRegistry.get('D19-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('diving-readiness-checklist');
+    expect(lessonRegistry.get('D19-L4-M10-C01-L01')?.animations[0].type).toBe('dive-expedition-prep');
+    expect(lessonRegistry.get('D19-L4-M11-C01-L01')?.animations[0].type).toBe('dive-career-readiness');
     for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D12')) {
       for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
     }
     for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D13')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+    }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D19')) {
       for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
     }
   });
@@ -217,6 +232,33 @@ describe('PELAGOS lesson registry', () => {
       expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(4);
       expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
       expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
+  });
+
+  it('checks D19 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D19-L1-M01-C01-L01', 0.8, 'fraction'],
+      ['D19-L1-M02-C01-L01', 100.6, 'kPa gauge'],
+      ['D19-L1-M03-C01-L01', 135, 'min'],
+      ['D19-L2-M04-C01-L01', 12, 'arbitrary risk unit'],
+      ['D19-L2-M05-C01-L01', 0.8, 'fraction'],
+      ['D19-L2-M06-C01-L01', 0.5, 'L'],
+      ['D19-L3-M07-C01-L01', 0.833, 'fraction'],
+      ['D19-L3-M08-C01-L01', 0.7, 'fraction'],
+      ['D19-L3-M09-C01-L01', 0.8, 'fraction'],
+      ['D19-L4-M10-C01-L01', 0.75, 'fraction'],
+      ['D19-L4-M11-C01-L01', 1, 'arbitrary impact unit'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(3);
+      expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(3);
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+      expect(lesson?.limitations.some((limitation) => limitation.en.includes('decompression') || limitation.en.includes('medical'))).toBe(true);
     }
   });
 

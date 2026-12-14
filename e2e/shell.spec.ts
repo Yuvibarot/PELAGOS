@@ -410,6 +410,25 @@ test('D13 marine biology exposes sourced species, biodiversity and sampling labo
   await expect(page.getByText(/Synthetic biodiversity observation rows/i).first()).toBeVisible();
 });
 
+test('D19 diving readiness keeps pressure, buoyancy and training boundaries visible', async ({ page }) => {
+  await page.goto('/lessons/D19-L1-M01-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: /Water Confidence and Diving Pathways/i })).toBeVisible();
+  await expect(page.locator('.diving-water-svg')).toBeVisible();
+  await page.goto('/lessons/D19-L1-M02-C01-L01');
+  await expect(page.getByRole('heading', { name: /Pressure and depth visualizer/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Static buoyancy demonstration/i })).toBeVisible();
+  await expect(page.getByText(/does not establish a depth limit/i)).toBeVisible();
+  await page.goto('/lessons/D19-L1-M03-C01-L01');
+  await expect(page.locator('.diving-equipment-svg')).toBeVisible();
+  await page.goto('/lessons/D19-L3-M09-C01-L01');
+  await expect(page.getByRole('heading', { name: /Career readiness conversation/i })).toBeVisible();
+  await expect(page.getByText(/do not grant a qualification/i)).toBeVisible();
+  await page.getByRole('checkbox').first().check();
+  await expect(page.getByText(/1\/4 preparation topics checked/i)).toBeVisible();
+  await page.goto('/lessons/D19-L4-M11-C01-L01');
+  await expect(page.locator('.diving-career-svg')).toBeVisible();
+});
+
 test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
   await page.goto('/lessons/D18-L1-M01-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();

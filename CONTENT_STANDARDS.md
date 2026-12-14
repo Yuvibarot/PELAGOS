@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 176 lessons are `needs-verification`, none published
-**Version:** 0.20.0
+**Status:** Authoring contract backed by `content/schema.json`; 187 lessons are `needs-verification`, none published
+**Version:** 0.21.0
 
 ## Lesson completeness contract
 
@@ -136,4 +136,8 @@ Lesson content is immutable package data. Completion, progress, study sessions, 
 ## Phase 13 D13 biology boundary
 
 D13 records must distinguish taxonomy, observation, habitat, depth range, adaptation, proxy, interpretation and conservation decision. WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and profile sources are cited with scope-and-limitation text. Species ranges are teaching or source-scoped records; remote imagery is optional and must retain credit plus a local fallback; eDNA signals, AI-assisted labels and biodiversity metrics are not direct censuses or legal determinations. The species encyclopedia, biodiversity explorer and marine sampling laboratories are educational and unsuitable for field inventory, species handling, environmental approval, protected-status decisions or management authorization.
+
+## Phase 14 D19 diving-readiness boundary
+
+D19 records must distinguish water confidence, recreational certification, scientific-diving authorization, commercial-diving qualification, offshore survival awareness, medical fitness and operational authorization. NOAA, AAUS, OSHA, OPITO, DAN, IMCA, IMO, CDC and USCG references are cited with scope-and-limitation text. Pressure and buoyancy interactives are educational models only; the readiness checklist is a role-specific preparation conversation. No package may provide decompression schedules, unsupervised emergency procedures, medical clearance, pressure-hull guidance, certification or dive authorization.
 

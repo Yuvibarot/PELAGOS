@@ -1,0 +1,575 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L2-M05-C01-L01",
+  "title": {
+    "en": "Communications, Team Roles and Documentation",
+    "hinglish": "Communication, team roles aur documentation"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L2",
+  "moduleId": "D19-L2-M05",
+  "chapterId": "D19-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 41,
+  "prerequisites": [
+    {
+      "id": "D19-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Communications, Team Roles and Documentation using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Communication, team roles aur documentation ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Safe expeditions rely on shared mental models: everyone should know the objective, role boundaries and escalation path. This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "Safe expeditions rely on shared mental models: everyone should know the objective, role boundaries and escalation path.",
+            "Documentation is not bureaucracy for its own sake. It preserves conditions, equipment state, training scope, handovers and decisions so that a team can detect drift."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "Instrument logs, versioned software, synchronized time and unambiguous units are part of the safety record when an engineer supports a dive or expedition."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "This lesson does not provide radio phrases, lost-diver procedures or emergency command scripts. Those belong to the current approved site or employer manual and supervised training.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Safe expeditions shared mental models par rely karti hain: sabko objective, role boundaries aur escalation path pata hona chahiye. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Safe expeditions shared mental models par rely karti hain: sabko objective, role boundaries aur escalation path pata hona chahiye.",
+            "Documentation sirf bureaucracy nahi hai. Yeh conditions, equipment state, training scope, handovers aur decisions preserve karta hai taaki team drift detect kar sake."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Engineer jab dive ya expedition support karta hai, tab instrument logs, versioned software, synchronized time aur unambiguous units safety record ka part hote hain."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Yeh lesson radio phrases, lost-diver procedures ya emergency command scripts provide nahi karta. Yeh current approved site/employer manual aur supervised training ka domain hai.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "closed-loop communication",
+      "definition": {
+        "en": "A message is sent, acknowledged and checked for shared meaning.",
+        "hinglish": "Message send, acknowledge aur shared meaning ke liye check kiya jata hai."
+      }
+    },
+    {
+      "term": "near miss",
+      "definition": {
+        "en": "An event that could have caused harm but did not, and can reveal weak barriers.",
+        "hinglish": "Aisa event jisme harm ho sakta tha par hua nahi, aur weak barriers reveal ho sakte hain."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M05-COMPLETENESS",
+      "latex": "C = N_{mathrm{complete}} / N_{mathrm{required}}",
+      "caption": {
+        "en": "A document-completeness fraction for a teaching record.",
+        "hinglish": "Teaching record ke liye document-completeness fraction."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": {
+            "en": "completeness fraction",
+            "hinglish": "completeness fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "complete required records divided by total required records",
+            "hinglish": "complete required records ko total required records se divide kiya gaya hai"
+          }
+        },
+        {
+          "symbol": "N_complete",
+          "name": {
+            "en": "complete records",
+            "hinglish": "complete records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records with the required fields",
+            "hinglish": "required fields wale records"
+          }
+        },
+        {
+          "symbol": "N_required",
+          "name": {
+            "en": "required records",
+            "hinglish": "required records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records expected by the teaching scenario",
+            "hinglish": "teaching scenario mein expected records"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M05-COMPLETENESS",
+      "title": {
+        "en": "A handover record",
+        "hinglish": "Handover record"
+      },
+      "knownValues": [
+        {
+          "en": "8 complete records out of 10 required fields",
+          "hinglish": "10 required fields mein se 8 complete records"
+        }
+      ],
+      "steps": [
+        {
+          "en": "C = 8 / 10.",
+          "hinglish": "C = 8 / 10."
+        },
+        {
+          "en": "C = 0.80; the remaining fields need an owner before the handover is considered complete.",
+          "hinglish": "C = 0.80; handover complete maan-ne se pehle remaining fields ko owner chahiye."
+        }
+      ],
+      "result": {
+        "en": "The illustrative record completeness is 0.80.",
+        "hinglish": "Illustrative record completeness 0.80 hai."
+      },
+      "interpretation": {
+        "en": "Completeness is not competence and does not prove that the activity is safe.",
+        "hinglish": "Completeness competence nahi hai aur activity safe hai yeh prove nahi karta."
+      },
+      "significantFigures": {
+        "en": "Report the fraction to two decimal places.",
+        "hinglish": "Fraction ko two decimal places mein report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M05",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "A dive team is a communication system",
+        "hinglish": "Dive team ek communication system hai"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Communications, Team Roles and Documentation.",
+        "hinglish": "Communication, team roles aur documentation ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A four-step communication loop: roles, shared picture, evidence and learning.",
+        "hinglish": "Four-step communication loop: roles, shared picture, evidence aur learning."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M05"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M05",
+      "type": "dive-team-communication",
+      "title": {
+        "en": "A dive team is a communication system",
+        "hinglish": "Dive team ek communication system hai"
+      },
+      "mechanism": {
+        "en": "Briefings, role clarity, check-in expectations, plain language, records and debriefs make safety information shared rather than trapped in one person’s memory.",
+        "hinglish": "Briefings, role clarity, check-in expectations, plain language, records aur debriefs safety information ko shared banate hain, sirf ek person ki memory mein nahi rakhte."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M05-1",
+          "label": {
+            "en": "Brief roles",
+            "hinglish": "Roles brief karo"
+          },
+          "detail": {
+            "en": "Diver, buddy, supervisor, boat crew, medic and data lead have different responsibilities.",
+            "hinglish": "Diver, buddy, supervisor, boat crew, medic aur data lead ki responsibilities alag hoti hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M05-2",
+          "label": {
+            "en": "Confirm shared picture",
+            "hinglish": "Shared picture confirm karo"
+          },
+          "detail": {
+            "en": "Closed-loop communication checks that the message was received and understood.",
+            "hinglish": "Closed-loop communication check karta hai ki message receive aur understand hua."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M05-3",
+          "label": {
+            "en": "Record evidence",
+            "hinglish": "Evidence record karo"
+          },
+          "detail": {
+            "en": "Logs connect people, equipment, time, place, condition and decision.",
+            "hinglish": "Logs people, equipment, time, place, condition aur decision ko connect karte hain."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M05-4",
+          "label": {
+            "en": "Debrief and learn",
+            "hinglish": "Debrief aur learn karo"
+          },
+          "detail": {
+            "en": "A debrief turns a near miss or uncertainty into learning.",
+            "hinglish": "Debrief near miss ya uncertainty ko learning mein turn karta hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A four-step communication loop: roles, shared picture, evidence and learning.",
+        "hinglish": "Four-step communication loop: roles, shared picture, evidence aur learning."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Expedition data lead",
+      "classification": "Essential",
+      "reason": {
+        "en": "Maintain time, position, instrument and decision provenance so technical evidence remains interpretable.",
+        "hinglish": "Time, position, instrument aur decision provenance maintain karo taaki technical evidence interpretable rahe."
+      }
+    },
+    {
+      "role": "Dive team member",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Use the current approved communication and documentation system under the responsible supervisor.",
+        "hinglish": "Responsible supervisor ke under current approved communication aur documentation system use karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M05-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Communications, Team Roles and Documentation.",
+        "hinglish": "Communication, team roles aur documentation ka worked-example result calculate karo."
+      },
+      "answer": 0.8,
+      "unit": "fraction",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "Completeness is not competence and does not prove that the activity is safe.",
+        "hinglish": "Completeness competence nahi hai aur activity safe hai yeh prove nahi karta."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M05-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M05-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M05-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M05-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-NOAA-DIVING-STANDARDS",
+      "authority": "NOAA Office of Marine and Aviation Operations",
+      "title": "NOAA Diving Standards and Safety Manual",
+      "urlOrDoi": "https://www.omao.noaa.gov/sites/default/files/2025-06/2025%20NDSSM%20NOAA%20Diving%20Standards%20and%20Safety%20Manual.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2025",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-PROGRAM",
+        "CLAIM-D19-EQUIPMENT"
+      ],
+      "scopeAndLimitations": {
+        "en": "A NOAA program manual for NOAA operations; it is not a universal recreational or commercial rulebook.",
+        "hinglish": "Yeh NOAA operations ka program manual hai; universal recreational ya commercial rulebook nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-OSHA",
+      "authority": "U.S. Occupational Safety and Health Administration",
+      "title": "1910 Subpart T — Commercial Diving Operations",
+      "urlOrDoi": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910SubpartT",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-COMMERCIAL",
+        "CLAIM-D19-PROGRAM"
+      ],
+      "scopeAndLimitations": {
+        "en": "A U.S. occupational standard; it is not a universal legal requirement and does not replace the law where the work occurs.",
+        "hinglish": "Yeh U.S. occupational standard hai; universal legal requirement nahi aur work location ke law ko replace nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-AAUS",
+      "authority": "American Academy of Underwater Sciences",
+      "title": "AAUS Standards for Scientific Diving",
+      "urlOrDoi": "https://www.aaus.org/AAUS/Diving_Standards.aspx",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2025",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-SCIENTIFIC"
+      ],
+      "scopeAndLimitations": {
+        "en": "AAUS describes consensual minimum standards and organization-specific diving safety manuals; local institutions and jurisdictions may add requirements.",
+        "hinglish": "AAUS consensual minimum standards aur organization-specific diving safety manuals describe karta hai; local institutions aur jurisdictions extra requirements add kar sakte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

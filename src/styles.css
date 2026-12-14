@@ -912,3 +912,111 @@ kbd { padding: 0.13rem 0.35rem; border: 1px solid var(--line-strong); border-rad
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+.diving-laboratory {
+  border-color: color-mix(in srgb, var(--color-amber) 42%, var(--line));
+  background: linear-gradient(145deg, color-mix(in srgb, var(--color-amber) 5%, var(--color-surface-soft)), var(--color-surface-soft));
+}
+
+.diving-safety-note {
+  padding: .8rem .9rem;
+  border-left: 2px solid var(--color-amber);
+  color: var(--color-muted);
+  background: color-mix(in srgb, var(--color-amber) 7%, transparent);
+  font-size: .74rem;
+  line-height: 1.55;
+}
+
+.diving-safety-note strong {
+  color: var(--color-warm);
+}
+
+.diving-svg {
+  display: block;
+  width: 100%;
+  min-height: 15rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--color-abyss-deep);
+}
+
+.diving-readout,
+.diving-readiness-result {
+  display: grid;
+  gap: .35rem;
+  margin-top: .7rem;
+  padding: .8rem;
+  border-left: 2px solid var(--color-amber);
+  background: color-mix(in srgb, var(--color-amber) 6%, transparent);
+}
+
+.diving-readout strong,
+.diving-readiness-result strong {
+  color: var(--color-warm);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.diving-readout span,
+.diving-readout small,
+.diving-readiness-result span {
+  color: var(--color-muted);
+  font-size: .72rem;
+  line-height: 1.5;
+}
+
+.diving-readiness-layout {
+  display: grid;
+  grid-template-columns: minmax(13rem, .42fr) minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.diving-checklist {
+  display: grid;
+  gap: .6rem;
+  margin: 0;
+  padding: .9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--color-abyss-deep) 55%, transparent);
+}
+
+.diving-checklist legend {
+  padding: 0 .35rem;
+  color: var(--color-warm);
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  text-transform: uppercase;
+}
+
+.diving-checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: .6rem;
+  padding: .65rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  color: var(--color-muted);
+  font-size: .76rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.diving-checklist label:hover,
+.diving-checklist label:has(input:focus-visible) {
+  border-color: var(--color-cyan);
+  color: var(--color-warm);
+}
+
+.diving-checklist input {
+  flex: 0 0 auto;
+  margin-top: .2rem;
+  accent-color: var(--color-amber);
+}
+
+@media (max-width: 760px) {
+  .diving-readiness-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D13 Marine Biology, Ecology & Conservation Phase 13 authoring batch implemented; D01–D13/D16/D17/D18 review gates open before the next department
+**Status:** D19 Diving, Safety & Expedition Readiness Phase 14 authoring batch implemented; D01–D13/D16–D19 review gates open before the next department
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -139,6 +139,12 @@
 - [x] Validate D13 record structure, stable IDs, prerequisite references, equations, numerical answers, source candidates, bilingual structure, image fallbacks, synthetic-data labels and non-operational boundaries.
 - [ ] Human-review D13 taxonomy, habitat/depth and adaptation wording, ecosystem/chemosynthesis claims, eDNA interpretation, biodiversity arithmetic, pollution/dead-zone/MPA scope, imagery rights/availability, bilingual naturalness, accessibility and conservation boundaries before publication.
 
+- [x] Author the D19 batch: one substantive bilingual package for each of its 11 modules, covering water confidence, snorkeling, recreational/scientific/commercial diving distinctions, diving physics, pressure, physiology, equipment identification, medical fitness, BOSIET/HUET awareness, PPE, hazard assessment, expedition readiness, fatigue, seasickness, environmental hazards, safety culture and career-specific readiness.
+- [x] Add 11 original D19 safety SVG visuals, educational pressure and buoyancy demonstrations, and a role-based career-readiness conversation surface.
+- [x] Add checked NOAA, AAUS, OSHA, OPITO, DAN, IMCA, IMO, CDC, USCG and recreational-agency source candidates with explicit scope limitations; do not invent universal certification, medical or employer requirements.
+- [x] Validate D19 record structure, stable IDs, prerequisite references, equations, numerical examples, source candidates, bilingual structure, supervised-training boundaries and no-procedure safety limits.
+- [ ] Human-review D19 pressure/physiology wording, recreational/scientific/commercial scope, BOSIET/HUET currency, medical and seasickness boundaries, PPE wording, fatigue examples, bilingual naturalness, accessibility and no-procedure limits before publication.
+
 - [x] Author the D16 bounded batch: one substantive bilingual package for each of its 11 modules, from quantities and units through research derivations.
 - [x] Connect D16 concepts to sonar, vessel navigation, bathymetry, pressure, sensor measurement, uncertainty and ocean data analysis.
 - [x] Add eight interactive laboratories: vector addition, coordinate transformation, trigonometry, differentiation, integration, probability distributions, regression and measurement uncertainty.
@@ -154,14 +160,14 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D19–D20 in reviewed batches, maintaining the blueprint IDs.
+- [ ] Author D20 in a reviewed batch, maintaining the blueprint IDs, only after D19 review gates are recorded.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 
 ## Phase 06 — laboratories and data/AI
 
 - [ ] Extract and unit-test shared pure scientific model functions, then add pressure, sound-refraction and bathymetry labs.
-- [ ] Add D14 and D15 with coding/non-programming separation and local examples, only after the D13 review gate is recorded.
+- [ ] Add D14 and D15 with coding/non-programming separation and local examples, only after the D19 and earlier review gates are recorded.
 - [ ] Add local retrieval assistant with lesson citations.
 
 ## Phase 07 — optional tracks, careers and release hardening

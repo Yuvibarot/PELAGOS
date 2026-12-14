@@ -1,6 +1,6 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11, Phase 12 D12 and Phase 13 D13 batches
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11, Phase 12 D12, Phase 13 D13 and Phase 14 D19 batches
 **Last updated:** 2026-12-14
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
@@ -149,4 +149,12 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-140 | D13 imagery and licenses | Remote NOAA/USGS URLs may change and reuse terms need confirmation | Verify image credits, direct URLs, licensing/public-domain status and offline fallbacks | Open |
 | RQ-141 | D13 AI/sonar/camera links | Assistive classification and sensor proxies can be mistaken for confirmed IDs | Review precision example, validation language, provenance and human-in-loop boundary | Open |
 | RQ-142 | D13 laboratories, dataset and bilingual parity | Encyclopedia, biodiversity/eDNA controls, synthetic rows and Hinglish need human review | Test filters, image failure fallback, keyboard flow, reduced motion, units, source links and conservation limits | Open |
+| RQ-143 | D19 pressure and physiology | Constant-density equations and gas-law examples can be overread as dive-planning advice | Recalculate units and confirm no decompression, ascent, equalization or treatment instruction is present | Open |
+| RQ-144 | D19 recreational/scientific/commercial scope | Credentials and authorizations have different owners and jurisdictions | Verify pathway distinctions against current agency, AAUS, occupational and institutional sources | Open |
+| RQ-145 | D19 BOSIET/HUET awareness | Course variants, EBS equipment, validity and employer requirements can change | Check current OPITO product pages and retain awareness-only wording without universal requirements | Open |
+| RQ-146 | D19 medical fitness and seasickness | Health guidance can be mistaken for diagnosis or clearance | Review DAN, NOAA, IMCA and CDC scope; keep clinician/program decision boundary explicit | Open |
+| RQ-147 | D19 PPE and environmental hazards | PFD, exposure protection, currents, cold, visibility and vessel hazards are context-dependent | Verify equipment categories and remove implied selection, handling or emergency procedures | Open |
+| RQ-148 | D19 fatigue and safety culture | Workload fractions and culture language can be overread as operational thresholds | Review IMO fatigue scope, human-factors examples and non-prescriptive boundary | Open |
+| RQ-149 | D19 career readiness prompts | Role checklists could be mistaken for employer eligibility or certification | Confirm every role item points to employer, institution, accredited provider or clinician | Open |
+| RQ-150 | D19 bilingual/accessibility/safety boundary | Hinglish, keyboard flow, reduced motion and no-procedure labels require human review | Exercise pressure/buoyancy/readiness labs and all safety visuals at narrow/wide widths | Open |
 

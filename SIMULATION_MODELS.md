@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 13 model register; D01–D13 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.20.0
+**Status:** Phase 14 model register; D01–D13 and D16–D19 visual, dataset and laboratory surfaces implemented, shared scientific-model extraction remains planned
+**Version:** 0.21.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -307,4 +307,22 @@ These surfaces use local procedural SVG, static force/pressure proxies and synth
 | `LAB-D13-BIODIVERSITY-EXPLORER` | Habitat/effort chart | Synthetic observed richness curve and functional-group bars | count, passes, relative bars | Not abundance, richness of a real site or ecosystem-health score |
 | `LAB-D13-MARINE-SAMPLING` | eDNA evidence chain | `p = r_target/r_total` | reads, fraction | Synthetic signal fraction; not abundance, biomass or live-presence probability |
 | `DATA-D13-SYNTHETIC-BIODIVERSITY-OBSERVATIONS` | Synthetic biodiversity CSV | Labelled habitat, depth, group, method and count rows | m, count, labels | Author-created illustrative data; not a real survey, species inventory or management record |
+
+## Phase 14 D19 diving-readiness visual and laboratory records
+
+| ID | Surface | Model | Units / outputs | Boundary |
+|---|---|---|---|---|
+| `VIS-D19-M01` | Water-confidence pathway | Water confidence → snorkeling awareness → recreational course → scientific/occupational program | labels, stages | Not a qualification or permission to enter water |
+| `VIS-D19-M02` | Pressure/physiology column | `p_g = ρgh` plus training/medical gate | Pa, kPa, m | Not a dive table, gas plan, ascent/equalization or treatment model |
+| `VIS-D19-M03` | Equipment system | Component purpose → environment → inspection owner → supervised use | labels | Not compatibility, serviceability or handling guidance |
+| `VIS-D19-M04/M07` | Hazard/barrier matrix | Hazard → likelihood/severity teaching proxy → barrier → review | ordinal labels | Not an acceptable-risk threshold or operational risk assessment |
+| `VIS-D19-M05` | Team communication | Brief → confirm → record → debrief | labels | Not radio phrases, lost-diver procedure or emergency command |
+| `VIS-D19-M06` | Medical fitness gate | Self-awareness → screening → clinical review → program decision | labels | Not diagnosis or medical clearance |
+| `VIS-D19-M08` | Human-factors loop | Workload → rest → speak up → learn | labels, ratio context | Not sleep, medication or watch prescription |
+| `VIS-D19-M09` | Training pathways | Recreational ↔ scientific ↔ commercial ↔ offshore lanes | labels | Not universal equivalence or certification advice |
+| `VIS-D19-M10` | Expedition ethics | Scope → people/permissions → minimal impact → evidence closure | labels | Not a permit, field plan or wildlife-handling procedure |
+| `VIS-D19-M11` | Career readiness | Role → hazards → training owner → evidence | labels | Not job eligibility, medical clearance or dive authorization |
+| `LAB-D19-DIVE-PRESSURE` | Pressure and depth visualizer | `p_g = ρgh`, `p_abs = p_g + p_surface` | m, kg/m³, kPa | Constant-density teaching proxy; no operational use |
+| `LAB-D19-DIVE-BUOYANCY` | Static buoyancy demonstration | `F_B = ρVg`, `W = mg` | N, m³, kg/m³ | Static force sign only; no trim, stability or ballast instruction |
+| `LAB-D19-READINESS-CHECKLIST` | Career readiness conversation | Role selection → preparation topics → responsible owner | labels, checked topics | Not a certificate, clearance, employer decision or authorization |
 

@@ -1,0 +1,572 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L3-M08-C01-L01",
+  "title": {
+    "en": "Human Factors, Fatigue and Incident Learning",
+    "hinglish": "Human factors, fatigue aur incident learning"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L3",
+  "moduleId": "D19-L3-M08",
+  "chapterId": "D19-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 47,
+  "prerequisites": [
+    {
+      "id": "D19-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Human Factors, Fatigue and Incident Learning using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Human factors, fatigue aur incident learning ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Safety culture is observable in how a team treats fatigue, uncertainty, mistakes and stop-work concerns. This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "Safety culture is observable in how a team treats fatigue, uncertainty, mistakes and stop-work concerns.",
+            "IMO fatigue guidance treats fatigue as a hazard that can impair alertness and safe performance. Seasickness and stress can add to workload; a checklist cannot erase an exhausted or unwell person’s limitations."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "Human-factors engineering can expose confusing interfaces, alarm overload, poor lighting, awkward equipment handling, missing handovers and unrealistic timelines before they become incidents."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "The lesson discusses fatigue awareness only. It does not prescribe sleep, stimulants, medication, watch schedules or emergency actions.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Safety culture is baat se observable hoti hai ki team fatigue, uncertainty, mistakes aur stop-work concerns ko kaise treat karti hai. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Safety culture is baat se observable hoti hai ki team fatigue, uncertainty, mistakes aur stop-work concerns ko kaise treat karti hai.",
+            "IMO fatigue guidance fatigue ko hazard treat karta hai jo alertness aur safe performance impair kar sakta hai. Seasickness aur stress workload add kar sakte hain; checklist exhausted ya unwell person ki limitations erase nahi kar sakta."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Human-factors engineering confusing interfaces, alarm overload, poor lighting, awkward equipment handling, missing handovers aur unrealistic timelines ko incident se pehle expose kar sakti hai."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Lesson sirf fatigue awareness discuss karta hai. Sleep, stimulants, medication, watch schedules ya emergency actions prescribe nahi karta.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "fatigue",
+      "definition": {
+        "en": "A state of physical or mental impairment that can reduce alertness and safe performance.",
+        "hinglish": "Physical ya mental impairment ki state jo alertness aur safe performance reduce kar sakti hai."
+      }
+    },
+    {
+      "term": "just culture",
+      "definition": {
+        "en": "A learning culture that distinguishes human error, risky choices and reckless behaviour without hiding evidence.",
+        "hinglish": "Learning culture jo human error, risky choices aur reckless behaviour ko distinguish kare bina evidence hide kiye."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M08-WORKLOAD",
+      "latex": "F_{mathrm{load}} = T_{mathrm{task}} / T_{mathrm{available}}",
+      "caption": {
+        "en": "A teaching workload ratio used to reveal schedule pressure.",
+        "hinglish": "Schedule pressure reveal karne wala teaching workload ratio."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "F_load",
+          "name": {
+            "en": "workload ratio",
+            "hinglish": "workload ratio"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "task time divided by available time in the exercise",
+            "hinglish": "exercise mein task time ko available time se divide kiya gaya hai"
+          }
+        },
+        {
+          "symbol": "T_task",
+          "name": {
+            "en": "task time",
+            "hinglish": "task time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "time needed by the exercise",
+            "hinglish": "exercise ko chahiye time"
+          }
+        },
+        {
+          "symbol": "T_available",
+          "name": {
+            "en": "available time",
+            "hinglish": "available time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "time offered by the exercise",
+            "hinglish": "exercise ka offered time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M08-WORKLOAD",
+      "title": {
+        "en": "A schedule-pressure example",
+        "hinglish": "Schedule-pressure example"
+      },
+      "knownValues": [
+        {
+          "en": "T_task = 70 min, T_available = 100 min",
+          "hinglish": "T_task = 70 min, T_available = 100 min"
+        }
+      ],
+      "steps": [
+        {
+          "en": "F_load = 70 / 100.",
+          "hinglish": "F_load = 70 / 100."
+        },
+        {
+          "en": "F_load = 0.70; the remaining 0.30 is not automatically a safe buffer.",
+          "hinglish": "F_load = 0.70; remaining 0.30 automatically safe buffer nahi hai."
+        }
+      ],
+      "result": {
+        "en": "The illustrative workload ratio is 0.70.",
+        "hinglish": "Illustrative workload ratio 0.70 hai."
+      },
+      "interpretation": {
+        "en": "Real fatigue assessment needs people, shift, sleep, environment and duty context; this ratio only opens a conversation.",
+        "hinglish": "Real fatigue assessment ko people, shift, sleep, environment aur duty context chahiye; ratio sirf conversation open karta hai."
+      },
+      "significantFigures": {
+        "en": "Report two decimal places.",
+        "hinglish": "Two decimal places report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M08",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "Human performance changes with workload and fatigue",
+        "hinglish": "Workload aur fatigue ke saath human performance change hoti hai"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Human Factors, Fatigue and Incident Learning.",
+        "hinglish": "Human factors, fatigue aur incident learning ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A human-factors loop linking workload, recovery, speaking up and learning.",
+        "hinglish": "Workload, recovery, speaking up aur learning ko link karta human-factors loop."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M08"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M08",
+      "type": "dive-human-factors",
+      "title": {
+        "en": "Human performance changes with workload and fatigue",
+        "hinglish": "Workload aur fatigue ke saath human performance change hoti hai"
+      },
+      "mechanism": {
+        "en": "Fatigue, seasickness, stress, poor handover and ambiguity can weaken barriers even when people are trained; professional culture makes these signals discussable.",
+        "hinglish": "Fatigue, seasickness, stress, poor handover aur ambiguity trained people ke hote hue bhi barriers weak kar sakte hain; professional culture in signals ko discussable banata hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M08-1",
+          "label": {
+            "en": "Workload",
+            "hinglish": "Workload"
+          },
+          "detail": {
+            "en": "Time pressure can compress checks and communication.",
+            "hinglish": "Time pressure checks aur communication compress kar sakta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M08-2",
+          "label": {
+            "en": "Rest and recovery",
+            "hinglish": "Rest aur recovery"
+          },
+          "detail": {
+            "en": "Rest is a system responsibility as well as a personal responsibility.",
+            "hinglish": "Rest personal responsibility ke saath system responsibility bhi hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M08-3",
+          "label": {
+            "en": "Speak up",
+            "hinglish": "Speak up"
+          },
+          "detail": {
+            "en": "A concern raised early can protect the whole team.",
+            "hinglish": "Early raised concern poori team ko protect kar sakta hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M08-4",
+          "label": {
+            "en": "Learn without blame",
+            "hinglish": "Blame ke bina learn karo"
+          },
+          "detail": {
+            "en": "Near misses and weak signals are evidence for improvement.",
+            "hinglish": "Near misses aur weak signals improvement ke evidence hain."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A human-factors loop linking workload, recovery, speaking up and learning.",
+        "hinglish": "Workload, recovery, speaking up aur learning ko link karta human-factors loop."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Expedition coordinator",
+      "classification": "Essential",
+      "reason": {
+        "en": "Plan realistic workload, rest, handovers and escalation without treating people as interchangeable components.",
+        "hinglish": "Realistic workload, rest, handovers aur escalation plan karo bina people ko interchangeable components samjhe."
+      }
+    },
+    {
+      "role": "Data or software engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Design alerts, logs and interfaces that support attention rather than create hidden workload.",
+        "hinglish": "Aise alerts, logs aur interfaces design karo jo attention support karein, hidden workload create nahi."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M08-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Human Factors, Fatigue and Incident Learning.",
+        "hinglish": "Human factors, fatigue aur incident learning ka worked-example result calculate karo."
+      },
+      "answer": 0.7,
+      "unit": "fraction",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "Real fatigue assessment needs people, shift, sleep, environment and duty context; this ratio only opens a conversation.",
+        "hinglish": "Real fatigue assessment ko people, shift, sleep, environment aur duty context chahiye; ratio sirf conversation open karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M08-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M08-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M08-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M08-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-IMO-FATIGUE",
+      "authority": "International Maritime Organization",
+      "title": "Fatigue",
+      "urlOrDoi": "https://www.imo.org/en/ourwork/humanelement/pages/fatigue.aspx",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-FATIGUE"
+      ],
+      "scopeAndLimitations": {
+        "en": "Maritime fatigue guidance is a system and duty-of-care topic; it is not a personal sleep prescription.",
+        "hinglish": "Maritime fatigue guidance system aur duty-of-care topic hai; personal sleep prescription nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-CDC-MOTION",
+      "authority": "Centers for Disease Control and Prevention",
+      "title": "Motion sickness",
+      "urlOrDoi": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-SEASICKNESS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Travel-health education; medication choices and individual contraindications require a clinician or pharmacist.",
+        "hinglish": "Travel-health education; medication choices aur individual contraindications clinician ya pharmacist se discuss karni chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-DAN-FITNESS",
+      "authority": "Divers Alert Network",
+      "title": "Fitness to dive",
+      "urlOrDoi": "https://dan.org/health-medicine/travelers-medical-guide/planning-and-preparedness/fitness-to-dive/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-MEDICAL",
+        "CLAIM-D19-SEASICKNESS"
+      ],
+      "scopeAndLimitations": {
+        "en": "General diver-health education; medical decisions belong to an appropriately qualified clinician familiar with diving medicine.",
+        "hinglish": "General diver-health education; medical decisions appropriately qualified diving-medicine clinician ko dene chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

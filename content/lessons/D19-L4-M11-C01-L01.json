@@ -1,0 +1,607 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L4-M11-C01-L01",
+  "title": {
+    "en": "Expedition Risk Research and Career Readiness",
+    "hinglish": "Expedition risk research aur career readiness"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L4",
+  "moduleId": "D19-L4-M11",
+  "chapterId": "D19-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "D19-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Expedition Risk Research and Career Readiness using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Expedition risk research aur career readiness ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The strongest readiness plan is honest about what the learner can do, what requires supervised training and who is authorized to decide. This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "The strongest readiness plan is honest about what the learner can do, what requires supervised training and who is authorized to decide.",
+            "A data engineer may need offshore induction but not diver certification. A scientific diver needs an institution-approved scientific program and medical process. A commercial diver needs occupational qualification and employer competence assurance. A roboticist may operate an ROV without being a diver, but still needs marine and deck safety competence."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "A useful portfolio contains a role map, hazard register, source comparison, training questions, instrument/data plan, fatigue and seasickness awareness plan and a reflection on the non-operational boundary."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "No readiness checklist can certify a person, clear a medical condition, authorize a dive or replace an accredited provider.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Strongest readiness plan honestly batata hai learner kya kar sakta hai, kya supervised training require karta hai aur decision ka authorized owner kaun hai. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Strongest readiness plan honestly batata hai learner kya kar sakta hai, kya supervised training require karta hai aur decision ka authorized owner kaun hai.",
+            "Data engineer ko offshore induction chahiye ho sakta hai par diver certification nahi. Scientific diver ko institution-approved scientific program aur medical process chahiye. Commercial diver ko occupational qualification aur employer competence assurance chahiye. Roboticist diver bane bina ROV operate kar sakta hai, par marine aur deck safety competence phir bhi chahiye."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Useful portfolio mein role map, hazard register, source comparison, training questions, instrument/data plan, fatigue/seasickness awareness plan aur non-operational boundary par reflection hota hai."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Koi readiness checklist person ko certify, medical condition clear, dive authorize ya accredited provider replace nahi kar sakti.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "role readiness",
+      "definition": {
+        "en": "Evidence that a person understands the role scope, hazards, training owner and next supervised step.",
+        "hinglish": "Evidence ki person role scope, hazards, training owner aur next supervised step samajhta hai."
+      }
+    },
+    {
+      "term": "career-specific checklist",
+      "definition": {
+        "en": "A preparation conversation tailored to a role; not a certificate, medical clearance or operational sign-off.",
+        "hinglish": "Role ke hisaab se preparation conversation; certificate, medical clearance ya operational sign-off nahi."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M11-EXPECTED",
+      "latex": "L_{mathrm{teach}} = p \times I",
+      "caption": {
+        "en": "Illustrative expected-impact product for comparing research questions, not for operational risk acceptance.",
+        "hinglish": "Research questions compare karne ke liye illustrative expected-impact product, operational risk acceptance ke liye nahi."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "L_teach",
+          "name": {
+            "en": "teaching expected impact",
+            "hinglish": "teaching expected impact"
+          },
+          "unit": "arbitrary impact unit",
+          "meaning": {
+            "en": "probability proxy multiplied by impact proxy",
+            "hinglish": "probability proxy ko impact proxy se multiply kiya gaya hai"
+          }
+        },
+        {
+          "symbol": "p",
+          "name": {
+            "en": "illustrative probability proxy",
+            "hinglish": "illustrative probability proxy"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "a scenario value supplied by the exercise",
+            "hinglish": "exercise ka scenario value"
+          }
+        },
+        {
+          "symbol": "I",
+          "name": {
+            "en": "illustrative impact proxy",
+            "hinglish": "illustrative impact proxy"
+          },
+          "unit": "impact units",
+          "meaning": {
+            "en": "a scenario consequence value supplied by the exercise",
+            "hinglish": "exercise ka scenario consequence value"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M11-EXPECTED",
+      "title": {
+        "en": "A research-priority comparison",
+        "hinglish": "Research-priority comparison"
+      },
+      "knownValues": [
+        {
+          "en": "p = 0.20, I = 5 impact units",
+          "hinglish": "p = 0.20, I = 5 impact units"
+        }
+      ],
+      "steps": [
+        {
+          "en": "L_teach = 0.20 × 5.",
+          "hinglish": "L_teach = 0.20 × 5."
+        },
+        {
+          "en": "L_teach = 1.0 arbitrary impact unit.",
+          "hinglish": "L_teach = 1.0 arbitrary impact unit."
+        }
+      ],
+      "result": {
+        "en": "The illustrative expected-impact product is 1.0 arbitrary impact unit.",
+        "hinglish": "Illustrative expected-impact product 1.0 arbitrary impact unit hai."
+      },
+      "interpretation": {
+        "en": "The product does not establish an acceptable risk, a permit, a dive plan or a career decision.",
+        "hinglish": "Product acceptable risk, permit, dive plan ya career decision establish nahi karta."
+      },
+      "significantFigures": {
+        "en": "Report one decimal place because the inputs are coarse teaching proxies.",
+        "hinglish": "Inputs coarse teaching proxies hain, isliye one decimal place report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M11",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "Readiness is role-specific and evidence-based",
+        "hinglish": "Readiness role-specific aur evidence-based hoti hai"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Expedition Risk Research and Career Readiness.",
+        "hinglish": "Expedition risk research aur career readiness ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A career-readiness loop that maps role, hazards, training ownership and evidence.",
+        "hinglish": "Role, hazards, training ownership aur evidence map karta career-readiness loop."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M11"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M11",
+      "type": "dive-career-readiness",
+      "title": {
+        "en": "Readiness is role-specific and evidence-based",
+        "hinglish": "Readiness role-specific aur evidence-based hoti hai"
+      },
+      "mechanism": {
+        "en": "A marine career may involve diving, robotics, vessel operations, data, logistics or science; readiness is the match between a role, its hazards, verified competence and the responsible organization.",
+        "hinglish": "Marine career diving, robotics, vessel operations, data, logistics ya science involve kar sakta hai; readiness role, hazards, verified competence aur responsible organization ka match hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M11-1",
+          "label": {
+            "en": "Choose role",
+            "hinglish": "Role choose karo"
+          },
+          "detail": {
+            "en": "The same ocean project creates different readiness needs for each role.",
+            "hinglish": "Same ocean project har role ke liye different readiness needs create karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M11-2",
+          "label": {
+            "en": "Map hazards",
+            "hinglish": "Hazards map karo"
+          },
+          "detail": {
+            "en": "Water entry is only one hazard among vessel, deck, weather and fatigue hazards.",
+            "hinglish": "Water entry vessel, deck, weather aur fatigue hazards mein se sirf ek hazard hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M11-3",
+          "label": {
+            "en": "Find training owner",
+            "hinglish": "Training owner find karo"
+          },
+          "detail": {
+            "en": "Employer, institution, regulator and training provider may own different decisions.",
+            "hinglish": "Employer, institution, regulator aur training provider different decisions own kar sakte hain."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M11-4",
+          "label": {
+            "en": "Review evidence",
+            "hinglish": "Evidence review karo"
+          },
+          "detail": {
+            "en": "A portfolio shows reflection and evidence, not a license.",
+            "hinglish": "Portfolio reflection aur evidence dikhata hai, license nahi."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A career-readiness loop that maps role, hazards, training ownership and evidence.",
+        "hinglish": "Role, hazards, training ownership aur evidence map karta career-readiness loop."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "AI/data engineering student",
+      "classification": "Essential",
+      "reason": {
+        "en": "Build scientific, data, marine-safety and communication readiness without assuming diving is required.",
+        "hinglish": "Scientific, data, marine-safety aur communication readiness build karo bina diving required assume kiye."
+      }
+    },
+    {
+      "role": "Scientific or commercial diver candidate",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Use the role-specific accredited pathway, medical process, logged competence and employer/institution authorization.",
+        "hinglish": "Role-specific accredited pathway, medical process, logged competence aur employer/institution authorization use karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M11-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Expedition Risk Research and Career Readiness.",
+        "hinglish": "Expedition risk research aur career readiness ka worked-example result calculate karo."
+      },
+      "answer": 1,
+      "unit": "arbitrary impact unit",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "The product does not establish an acceptable risk, a permit, a dive plan or a career decision.",
+        "hinglish": "Product acceptable risk, permit, dive plan ya career decision establish nahi karta."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M11-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M11-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M11-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M11-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-AAUS",
+      "authority": "American Academy of Underwater Sciences",
+      "title": "AAUS Standards for Scientific Diving",
+      "urlOrDoi": "https://www.aaus.org/AAUS/Diving_Standards.aspx",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2025",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-SCIENTIFIC"
+      ],
+      "scopeAndLimitations": {
+        "en": "AAUS describes consensual minimum standards and organization-specific diving safety manuals; local institutions and jurisdictions may add requirements.",
+        "hinglish": "AAUS consensual minimum standards aur organization-specific diving safety manuals describe karta hai; local institutions aur jurisdictions extra requirements add kar sakte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-OSHA",
+      "authority": "U.S. Occupational Safety and Health Administration",
+      "title": "1910 Subpart T — Commercial Diving Operations",
+      "urlOrDoi": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910SubpartT",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-COMMERCIAL",
+        "CLAIM-D19-PROGRAM"
+      ],
+      "scopeAndLimitations": {
+        "en": "A U.S. occupational standard; it is not a universal legal requirement and does not replace the law where the work occurs.",
+        "hinglish": "Yeh U.S. occupational standard hai; universal legal requirement nahi aur work location ke law ko replace nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-OPITO",
+      "authority": "OPITO",
+      "title": "Basic Offshore Safety Induction and Emergency Training (BOSIET) with CA-EBS",
+      "urlOrDoi": "https://opito.com/standards-and-qualifications/industry-standards-library/oil-and-gas/basic-emergency-response",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-BOSIET"
+      ],
+      "scopeAndLimitations": {
+        "en": "OPITO standard page for offshore safety training; exact course variant, centre, medical entry and employer requirement must be checked directly.",
+        "hinglish": "Offshore safety training ka OPITO standard page; exact course variant, centre, medical entry aur employer requirement directly check karni hogi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-IMO-FATIGUE",
+      "authority": "International Maritime Organization",
+      "title": "Fatigue",
+      "urlOrDoi": "https://www.imo.org/en/ourwork/humanelement/pages/fatigue.aspx",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-FATIGUE"
+      ],
+      "scopeAndLimitations": {
+        "en": "Maritime fatigue guidance is a system and duty-of-care topic; it is not a personal sleep prescription.",
+        "hinglish": "Maritime fatigue guidance system aur duty-of-care topic hai; personal sleep prescription nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-IMCA",
+      "authority": "International Marine Contractors Association",
+      "title": "Guidance on health, fitness and medical issues in diving operations",
+      "urlOrDoi": "https://www.imca-int.com/resources/technical-library/document/c4325a5b-c55b-ee11-8def-6045bdc208e3/",
+      "sourceType": "technical-doc",
+      "publicationOrVersionDate": "2026",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-COMMERCIAL",
+        "CLAIM-D19-MEDICAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "Current recommended practice for commercial diving contractors; it does not establish a universal personal qualification or replace local regulation.",
+        "hinglish": "Commercial diving contractors ke liye current recommended practice; universal personal qualification ya local regulation ka replacement nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

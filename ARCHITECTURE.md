@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 13 D13 Marine Biology, Ecology & Conservation authoring batch implemented and automatically validated; human biological, taxonomic, ecological and conservation-scope review remains
-**Version:** 0.20.0
+**Status:** Phase 14 D19 Diving, Safety & Expedition Readiness authoring batch implemented and automatically validated; human safety, medical, regulatory-scope and accessibility review remains
+**Version:** 0.21.0
 **Date:** 2026-12-13
 
 ## Architecture principles
@@ -131,6 +131,8 @@ The D11 maritime batch adds official IMO and vessel-source references, eleven pr
 The D12 offshore/subsea batch adds BOEM, ICPC/UNEP-WCMC, IMCA, operator-case and NOAA source references, eleven procedural subsea visuals, and two declared laboratory adapters in `src/components/SubseaEngineeringLaboratory.tsx`: a synthetic route-survey scenario and an infrastructure-inspection evidence scenario. Both use bounded local state and SVG/table fallbacks; no corridor, load, inspection flag, ROV concept, contractor role or environmental trade-off is an installation approval, integrity verdict, repair instruction, permit, navigation aid or professional training claim.
 
 The D13 marine-biology batch adds WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and NOAA-hosted image references, twelve procedural ecological visuals, a local source-scoped species catalogue and three declared laboratory adapters in `src/components/MarineBiologyLaboratory.tsx`: species encyclopedia, biodiversity explorer and marine sampling/eDNA. Remote imagery is optional and always has a local SVG fallback; catalogue ranges are teaching or source-scoped records, and no species label, AI output, eDNA signal, biodiversity metric or MPA fraction is a field inventory, abundance estimate, legal determination, permit or conservation decision.
+
+The D19 diving-readiness batch adds official NOAA, AAUS, OSHA, OPITO, DAN, IMCA, IMO, CDC and USCG source references, eleven procedural safety visuals, and three declared laboratory adapters in `src/components/DivingLaboratory.tsx`: constant-density pressure, static buoyancy and role-based readiness prompts. All D19 surfaces stop at awareness and preparation; they do not provide decompression schedules, unsupervised emergency procedures, medical clearance, pressure-hull guidance, certification or dive authorization.
 
 ## Offline and PWA strategy
 

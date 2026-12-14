@@ -1,0 +1,576 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L2-M06-C01-L01",
+  "title": {
+    "en": "Environmental and Medical Awareness",
+    "hinglish": "Environmental aur medical awareness"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L2",
+  "moduleId": "D19-L2-M06",
+  "chapterId": "D19-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 48,
+  "prerequisites": [
+    {
+      "id": "D19-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Environmental and Medical Awareness using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Environmental aur medical awareness ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Readiness includes the human body and mind, not only equipment and documents. This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "Readiness includes the human body and mind, not only equipment and documents.",
+            "Pressure, immersion, cold, heat, exertion, motion and stress interact. Seasickness can impair attention; medication suitability is individual; acute illness or unresolved symptoms are reasons to seek professional advice rather than guess."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "An engineer should design health information handling with privacy, clear escalation and no hidden self-clearance. A dashboard can remind a person to ask, but it cannot decide fitness."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "Do not self-diagnose, alter medication, or use this lesson to decide whether to dive. Medical fitness belongs to a qualified clinician and the responsible program.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Readiness mein sirf equipment aur documents nahi, human body aur mind bhi include hote hain. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Readiness mein sirf equipment aur documents nahi, human body aur mind bhi include hote hain.",
+            "Pressure, immersion, cold, heat, exertion, motion aur stress interact karte hain. Seasickness attention impair kar sakti hai; medicine suitability individual hoti hai; acute illness ya unresolved symptoms mein guess karne ke bajay professional advice lo."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Engineer ko health-information handling privacy, clear escalation aur no hidden self-clearance ke saath design karna chahiye. Dashboard reminder de sakta hai, fitness decide nahi kar sakta."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Self-diagnose, medicine alter ya is lesson se dive decision mat lo. Medical fitness qualified clinician aur responsible program ka domain hai.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "fitness to dive",
+      "definition": {
+        "en": "A context-specific medical and physical judgement made through an appropriate process.",
+        "hinglish": "Appropriate process se kiya gaya context-specific medical aur physical judgement."
+      }
+    },
+    {
+      "term": "seasickness",
+      "definition": {
+        "en": "Motion-related illness that can affect comfort, hydration, attention and participation.",
+        "hinglish": "Motion-related illness jo comfort, hydration, attention aur participation affect kar sakti hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M06-GAS",
+      "latex": "P_1 V_1 = P_2 V_2",
+      "caption": {
+        "en": "Idealized Boyle-law relationship used only to show that gas volume and pressure are coupled.",
+        "hinglish": "Sirf gas volume aur pressure coupling dikhane ke liye idealized Boyle-law relationship."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "P_1, P_2",
+          "name": {
+            "en": "initial and final absolute pressure",
+            "hinglish": "initial aur final absolute pressure"
+          },
+          "unit": "kPa",
+          "meaning": {
+            "en": "absolute pressure values in the idealized model",
+            "hinglish": "idealized model mein absolute pressure values"
+          }
+        },
+        {
+          "symbol": "V_1, V_2",
+          "name": {
+            "en": "initial and final gas volume",
+            "hinglish": "initial aur final gas volume"
+          },
+          "unit": "L",
+          "meaning": {
+            "en": "gas volumes in the idealized model",
+            "hinglish": "idealized model mein gas volumes"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M06-GAS",
+      "title": {
+        "en": "An idealized gas-space comparison",
+        "hinglish": "Idealized gas-space comparison"
+      },
+      "knownValues": [
+        {
+          "en": "P₁ = 100 kPa, V₁ = 1.0 L, P₂ = 200 kPa",
+          "hinglish": "P₁ = 100 kPa, V₁ = 1.0 L, P₂ = 200 kPa"
+        }
+      ],
+      "steps": [
+        {
+          "en": "V₂ = P₁V₁ / P₂.",
+          "hinglish": "V₂ = P₁V₁ / P₂."
+        },
+        {
+          "en": "V₂ = 100 × 1.0 / 200 = 0.50 L.",
+          "hinglish": "V₂ = 100 × 1.0 / 200 = 0.50 L."
+        }
+      ],
+      "result": {
+        "en": "The idealized final gas volume is 0.50 L.",
+        "hinglish": "Idealized final gas volume 0.50 L hai."
+      },
+      "interpretation": {
+        "en": "Real physiology, breathing gas, tissues, equipment and time are not represented; this is not a dive-planning calculation.",
+        "hinglish": "Real physiology, breathing gas, tissues, equipment aur time represent nahi hote; yeh dive-planning calculation nahi hai."
+      },
+      "significantFigures": {
+        "en": "Report two significant figures for the idealized volume.",
+        "hinglish": "Idealized volume ko two significant figures mein report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M06",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "Fitness is a gate, not a self-declaration",
+        "hinglish": "Fitness gate hai, self-declaration nahi"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Environmental and Medical Awareness.",
+        "hinglish": "Environmental aur medical awareness ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A medical-fitness gate showing self-awareness, screening, clinical review and program decision.",
+        "hinglish": "Self-awareness, screening, clinical review aur program decision dikhata medical-fitness gate."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M06"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M06",
+      "type": "dive-medical-fitness",
+      "title": {
+        "en": "Fitness is a gate, not a self-declaration",
+        "hinglish": "Fitness gate hai, self-declaration nahi"
+      },
+      "mechanism": {
+        "en": "Medical fitness, acute illness, exercise capacity, cold or heat stress, seasickness, medications and mental readiness can change whether a person should participate; qualified clinicians and programs decide.",
+        "hinglish": "Medical fitness, acute illness, exercise capacity, cold/heat stress, seasickness, medicines aur mental readiness participation change kar sakte hain; qualified clinicians aur programs decide karte hain."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M06-1",
+          "label": {
+            "en": "Self-awareness",
+            "hinglish": "Self-awareness"
+          },
+          "detail": {
+            "en": "Notice symptoms, illness, medication changes and fitness concerns early.",
+            "hinglish": "Symptoms, illness, medicine changes aur fitness concerns ko early notice karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M06-2",
+          "label": {
+            "en": "Screening",
+            "hinglish": "Screening"
+          },
+          "detail": {
+            "en": "A questionnaire can identify when professional advice is needed.",
+            "hinglish": "Questionnaire identify kar sakta hai ki professional advice kab chahiye."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M06-3",
+          "label": {
+            "en": "Clinical review",
+            "hinglish": "Clinical review"
+          },
+          "detail": {
+            "en": "A clinician familiar with diving medicine considers the person and context.",
+            "hinglish": "Diving medicine se familiar clinician person aur context consider karta hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M06-4",
+          "label": {
+            "en": "Program decision",
+            "hinglish": "Program decision"
+          },
+          "detail": {
+            "en": "The responsible program applies its authorization and documentation rules.",
+            "hinglish": "Responsible program apne authorization aur documentation rules apply karta hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A medical-fitness gate showing self-awareness, screening, clinical review and program decision.",
+        "hinglish": "Self-awareness, screening, clinical review aur program decision dikhata medical-fitness gate."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Any offshore or expedition worker",
+      "classification": "Essential",
+      "reason": {
+        "en": "Report health concerns through the responsible process and respect medical privacy and no-go decisions.",
+        "hinglish": "Responsible process ke through health concerns report karo aur medical privacy/no-go decisions respect karo."
+      }
+    },
+    {
+      "role": "Dive medical professional",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Clinical decisions require appropriate medical training and diving-medicine context.",
+        "hinglish": "Clinical decisions ke liye appropriate medical training aur diving-medicine context chahiye."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M06-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Environmental and Medical Awareness.",
+        "hinglish": "Environmental aur medical awareness ka worked-example result calculate karo."
+      },
+      "answer": 0.5,
+      "unit": "L",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "Real physiology, breathing gas, tissues, equipment and time are not represented; this is not a dive-planning calculation.",
+        "hinglish": "Real physiology, breathing gas, tissues, equipment aur time represent nahi hote; yeh dive-planning calculation nahi hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M06-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M06-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M06-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M06-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-DAN-FITNESS",
+      "authority": "Divers Alert Network",
+      "title": "Fitness to dive",
+      "urlOrDoi": "https://dan.org/health-medicine/travelers-medical-guide/planning-and-preparedness/fitness-to-dive/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-MEDICAL",
+        "CLAIM-D19-SEASICKNESS"
+      ],
+      "scopeAndLimitations": {
+        "en": "General diver-health education; medical decisions belong to an appropriately qualified clinician familiar with diving medicine.",
+        "hinglish": "General diver-health education; medical decisions appropriately qualified diving-medicine clinician ko dene chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-DAN-SCREEN",
+      "authority": "Divers Alert Network",
+      "title": "Preparticipation screening questionnaire",
+      "urlOrDoi": "https://dan.org/health-medicine/travelers-medical-guide/appendix/preparticipation-screening-questionnaire/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-MEDICAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "A screening prompt that may indicate the need for medical evaluation; it is not a self-issued clearance.",
+        "hinglish": "Screening prompt jo medical evaluation ki need indicate kar sakta hai; self-issued clearance nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-NOAA-FITNESS",
+      "authority": "NOAA Office of Marine and Aviation Operations",
+      "title": "Fitness to Dive",
+      "urlOrDoi": "https://www.omao.noaa.gov/omao/fitness-dive",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-MEDICAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "Describes NOAA fitness-to-dive expectations and the need for medical review; it does not diagnose an individual.",
+        "hinglish": "NOAA fitness-to-dive expectations aur medical review ki need describe karta hai; individual diagnosis nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-CDC-MOTION",
+      "authority": "Centers for Disease Control and Prevention",
+      "title": "Motion sickness",
+      "urlOrDoi": "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-SEASICKNESS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Travel-health education; medication choices and individual contraindications require a clinician or pharmacist.",
+        "hinglish": "Travel-health education; medication choices aur individual contraindications clinician ya pharmacist se discuss karni chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

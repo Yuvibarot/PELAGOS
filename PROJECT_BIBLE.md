@@ -1,7 +1,7 @@
 # PELAGOS — Project Bible
 
-**Status:** Phase 13 D13 Marine Biology, Ecology & Conservation batch implemented; human biological, taxonomic, ecological, imagery and conservation-scope review remains required
-**Version:** 0.20.0
+**Status:** Phase 14 D19 Diving, Safety & Expedition Readiness batch implemented; human safety, medical, regulatory-scope, bilingual and accessibility review remains required
+**Version:** 0.21.0
 **Date:** 2026-12-14
 **Tagline:** From the Abyss to the Cosmos.
 
@@ -40,7 +40,7 @@ Levels:
 
 Cross-department prerequisites are represented as a directed graph. The graph must be checked for cycles and broken references during content validation.
 
-The complete machine-readable inventory is `curriculum/manifest.json`; most lesson records remain blueprint contracts. One hundred and sixty-five substantive bilingual lesson packages are now learner-facing with `needs-verification` status: five reference packages plus D01 through D12 and D16 through D18 batches. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
+The complete machine-readable inventory is `curriculum/manifest.json`; most lesson records remain blueprint contracts. One hundred and eighty-seven substantive bilingual lesson packages are now learner-facing with `needs-verification` status: five reference packages plus D01 through D13 and D16 through D19 batches. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
 
 ## Scope and route inventory
 

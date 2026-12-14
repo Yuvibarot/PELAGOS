@@ -1,0 +1,763 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L1-M02-C01-L01",
+  "title": {
+    "en": "Pressure and Human Physiology Concepts",
+    "hinglish": "Pressure aur human physiology concepts"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L1",
+  "moduleId": "D19-L1-M02",
+  "chapterId": "D19-L1-M02-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 42,
+  "prerequisites": [
+    {
+      "id": "D19-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Pressure and Human Physiology Concepts using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Pressure aur human physiology concepts ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Pressure is not an abstract number for a diver: it changes the physical environment around the body and equipment. This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "Pressure is not an abstract number for a diver: it changes the physical environment around the body and equipment.",
+            "For a liquid of approximately constant density, gauge pressure is ρgh. In a real dive context, gas behavior, thermal conditions, equipment, breathing gas and individual physiology make the situation more complex."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "The same reasoning helps engineers label pressure sensors, inspect assumptions and explain why a calculator output cannot establish an allowable depth or a decompression plan."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "This lesson deliberately excludes decompression schedules, ascent rates, equalization instructions and emergency treatment. Those belong to accredited training and qualified medical or operational personnel.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Diver ke liye pressure sirf abstract number nahi hai: yeh body aur equipment ke around physical environment change karta hai. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Diver ke liye pressure sirf abstract number nahi hai: yeh body aur equipment ke around physical environment change karta hai.",
+            "Approximately constant density liquid ke liye gauge pressure ρgh hota hai. Real dive context mein gas behavior, thermal conditions, equipment, breathing gas aur individual physiology situation ko complex banate hain."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Isi reasoning se engineer pressure sensors label kar sakta hai, assumptions inspect kar sakta hai aur samajh sakta hai ki calculator output allowable depth ya decompression plan establish nahi kar sakta."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Yeh lesson jaan-bujhkar decompression schedules, ascent rates, equalization instructions aur emergency treatment exclude karta hai. Yeh accredited training aur qualified medical ya operational personnel ka domain hai.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "barotrauma",
+      "definition": {
+        "en": "Injury associated with pressure differences across an air-containing space; medical evaluation may be required.",
+        "hinglish": "Air-containing space ke across pressure difference se associated injury; medical evaluation required ho sakti hai."
+      }
+    },
+    {
+      "term": "ambient pressure",
+      "definition": {
+        "en": "The pressure surrounding a person or object.",
+        "hinglish": "Person ya object ko surround karne wala pressure."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M02-PRESSURE",
+      "latex": "p_g = \nho g h",
+      "caption": {
+        "en": "Simplified gauge pressure in a constant-density water column.",
+        "hinglish": "Constant-density water column mein simplified gauge pressure."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "p_g",
+          "name": {
+            "en": "gauge pressure",
+            "hinglish": "gauge pressure"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "pressure above the chosen surface reference",
+            "hinglish": "chosen surface reference se upar pressure"
+          }
+        },
+        {
+          "symbol": "ρ",
+          "name": {
+            "en": "fluid density",
+            "hinglish": "fluid density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "density of the water column",
+            "hinglish": "water column ki density"
+          }
+        },
+        {
+          "symbol": "g",
+          "name": {
+            "en": "gravitational acceleration",
+            "hinglish": "gravitational acceleration"
+          },
+          "unit": "m/s²",
+          "meaning": {
+            "en": "local gravitational acceleration used by the model",
+            "hinglish": "model mein use ki gayi local gravitational acceleration"
+          }
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "en": "depth",
+            "hinglish": "depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "vertical distance below the reference surface",
+            "hinglish": "reference surface ke neeche vertical distance"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M02-PRESSURE",
+      "title": {
+        "en": "A ten-metre teaching column",
+        "hinglish": "Ten-metre teaching column"
+      },
+      "knownValues": [
+        {
+          "en": "ρ = 1025 kg/m³, g = 9.81 m/s², h = 10.0 m",
+          "hinglish": "ρ = 1025 kg/m³, g = 9.81 m/s², h = 10.0 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "p_g = 1025 × 9.81 × 10.0 = 100,552.5 Pa.",
+          "hinglish": "p_g = 1025 × 9.81 × 10.0 = 100,552.5 Pa."
+        },
+        {
+          "en": "p_g ≈ 100.6 kPa gauge; adding 101.3 kPa atmospheric reference gives about 201.9 kPa absolute.",
+          "hinglish": "p_g ≈ 100.6 kPa gauge; 101.3 kPa atmospheric reference add karne par about 201.9 kPa absolute."
+        }
+      ],
+      "result": {
+        "en": "The teaching result is 100.6 kPa gauge.",
+        "hinglish": "Teaching result 100.6 kPa gauge hai."
+      },
+      "interpretation": {
+        "en": "It describes pressure at a point in an idealized column; it does not specify a safe dive depth or human response.",
+        "hinglish": "Idealized column ke point par pressure describe hota hai; safe dive depth ya human response specify nahi hota."
+      },
+      "significantFigures": {
+        "en": "Report four significant figures for the pressure estimate.",
+        "hinglish": "Pressure estimate ko four significant figures mein report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M02",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "Pressure changes across a water column",
+        "hinglish": "Water column mein pressure change"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Pressure and Human Physiology Concepts.",
+        "hinglish": "Pressure aur human physiology concepts ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A labelled pressure column with surface, ambient-pressure growth and a medical/training boundary.",
+        "hinglish": "Surface, ambient-pressure growth aur medical/training boundary wala labelled pressure column."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M02"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M02",
+      "type": "dive-pressure-physiology",
+      "title": {
+        "en": "Pressure changes across a water column",
+        "hinglish": "Water column mein pressure change"
+      },
+      "mechanism": {
+        "en": "Hydrostatic pressure rises with depth; gas-filled spaces and human tissues respond differently, so pressure effects require physics, physiology and supervised training.",
+        "hinglish": "Depth ke saath hydrostatic pressure rise hota hai; gas-filled spaces aur human tissues alag respond karte hain, isliye pressure effects ko physics, physiology aur supervised training se samajhna chahiye."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M02-1",
+          "label": {
+            "en": "Surface reference",
+            "hinglish": "Surface reference"
+          },
+          "detail": {
+            "en": "The surface has an atmospheric reference pressure.",
+            "hinglish": "Surface par atmospheric reference pressure hota hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M02-2",
+          "label": {
+            "en": "Increasing ambient pressure",
+            "hinglish": "Increasing ambient pressure"
+          },
+          "detail": {
+            "en": "A constant-density teaching column gives p_g = ρgh.",
+            "hinglish": "Constant-density teaching column p_g = ρgh deta hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M02-3",
+          "label": {
+            "en": "Gas-space response",
+            "hinglish": "Gas-space response"
+          },
+          "detail": {
+            "en": "Compressible gas spaces need equalization concepts; no procedure is supplied here.",
+            "hinglish": "Compressible gas spaces ko equalization concepts chahiye; yahan procedure nahi diya gaya."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M02-4",
+          "label": {
+            "en": "Medical and training gate",
+            "hinglish": "Medical aur training gate"
+          },
+          "detail": {
+            "en": "Medical fitness and supervised competency sit outside a formula.",
+            "hinglish": "Medical fitness aur supervised competency formula ke bahar hote hain."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A labelled pressure column with surface, ambient-pressure growth and a medical/training boundary.",
+        "hinglish": "Surface, ambient-pressure growth aur medical/training boundary wala labelled pressure column."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D19-DIVE-PRESSURE-VISUALIZER",
+      "kind": "dive-pressure-visualizer",
+      "title": {
+        "en": "Pressure and depth visualizer",
+        "hinglish": "Pressure aur depth visualizer"
+      },
+      "purpose": {
+        "en": "Inspect how the constant-density model changes with depth without turning it into an operating limit.",
+        "hinglish": "Depth ke saath constant-density model kaise change hota hai dekho, par ise operating limit mat samjho."
+      },
+      "instructions": [
+        {
+          "en": "Change depth and density.",
+          "hinglish": "Depth aur density change karo."
+        },
+        {
+          "en": "Compare gauge and illustrative absolute pressure.",
+          "hinglish": "Gauge aur illustrative absolute pressure compare karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "depth",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "defaultValue": 10,
+          "unit": "m"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Water density",
+            "hinglish": "Water density"
+          },
+          "type": "number",
+          "min": 1000,
+          "max": 1040,
+          "step": 1,
+          "defaultValue": 1025,
+          "unit": "kg/m³"
+        },
+        {
+          "id": "surfacePressure",
+          "label": {
+            "en": "Surface reference pressure",
+            "hinglish": "Surface reference pressure"
+          },
+          "type": "number",
+          "min": 95,
+          "max": 110,
+          "step": 0.1,
+          "defaultValue": 101.3,
+          "unit": "kPa"
+        }
+      ],
+      "staticFallback": {
+        "en": "A constant-density gauge-pressure visual with an explicit no-dive-limit boundary.",
+        "hinglish": "Explicit no-dive-limit boundary ke saath constant-density gauge-pressure visual."
+      },
+      "assumptions": [
+        {
+          "en": "Density is constant in the model.",
+          "hinglish": "Model mein density constant hai."
+        },
+        {
+          "en": "Surface pressure is an illustrative input.",
+          "hinglish": "Surface pressure illustrative input hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Gas exchange, tissue kinetics, equipment failure, medical status and environment are not modelled.",
+          "hinglish": "Gas exchange, tissue kinetics, equipment failure, medical status aur environment model nahi kiye gaye."
+        },
+        {
+          "en": "Do not use the output to plan, conduct or modify a dive.",
+          "hinglish": "Output ko dive plan, conduct ya modify karne ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "LAB-D19-DIVE-BUOYANCY-DEMONSTRATION",
+      "kind": "dive-buoyancy-demonstration",
+      "title": {
+        "en": "Static buoyancy demonstration",
+        "hinglish": "Static buoyancy demonstration"
+      },
+      "purpose": {
+        "en": "Compare buoyant force and weight in a toy submerged object without turning force balance into a diving instruction.",
+        "hinglish": "Toy submerged object mein buoyant force aur weight compare karo; force balance ko diving instruction mat samjho."
+      },
+      "instructions": [
+        {
+          "en": "Change displaced volume, density and mass.",
+          "hinglish": "Displaced volume, density aur mass change karo."
+        },
+        {
+          "en": "Observe the sign of the idealized net force.",
+          "hinglish": "Idealized net force ka sign observe karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "volume",
+          "label": {
+            "en": "Displaced volume",
+            "hinglish": "Displaced volume"
+          },
+          "type": "number",
+          "min": 0.01,
+          "max": 2,
+          "step": 0.01,
+          "defaultValue": 0.5,
+          "unit": "m³"
+        },
+        {
+          "id": "mass",
+          "label": {
+            "en": "Object mass",
+            "hinglish": "Object mass"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 2000,
+          "step": 1,
+          "defaultValue": 500,
+          "unit": "kg"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Water density",
+            "hinglish": "Water density"
+          },
+          "type": "number",
+          "min": 1000,
+          "max": 1040,
+          "step": 1,
+          "defaultValue": 1025,
+          "unit": "kg/m³"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static buoyancy/weight vector sketch with no trim or stability claim.",
+        "hinglish": "Trim ya stability claim ke bina static buoyancy/weight vector sketch."
+      },
+      "assumptions": [
+        {
+          "en": "The object is fully displaced in a uniform fluid.",
+          "hinglish": "Object uniform fluid mein fully displaced hai."
+        },
+        {
+          "en": "Gravity is fixed at 9.81 m/s².",
+          "hinglish": "Gravity 9.81 m/s² fixed hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Centres of mass/buoyancy, dynamics, breathing gas and equipment configuration are not modelled.",
+          "hinglish": "Centres of mass/buoyancy, dynamics, breathing gas aur equipment configuration model nahi kiye gaye."
+        },
+        {
+          "en": "Do not use the output to select ballast or plan a dive.",
+          "hinglish": "Output ko ballast select ya dive plan karne ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine instrumentation engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Know the unit, reference pressure and model boundary before interpreting a pressure sensor in a field record.",
+        "hinglish": "Field record mein pressure sensor interpret karne se pehle unit, reference pressure aur model boundary samjho."
+      }
+    },
+    {
+      "role": "Diver or dive supervisor",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Physics awareness supports formal training but cannot replace it.",
+        "hinglish": "Physics awareness formal training ko support karti hai par replace nahi karti."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M02-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Pressure and Human Physiology Concepts.",
+        "hinglish": "Pressure aur human physiology concepts ka worked-example result calculate karo."
+      },
+      "answer": 100.6,
+      "unit": "kPa gauge",
+      "tolerance": 0.1,
+      "explanation": {
+        "en": "It describes pressure at a point in an idealized column; it does not specify a safe dive depth or human response.",
+        "hinglish": "Idealized column ke point par pressure describe hota hai; safe dive depth ya human response specify nahi hota."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M02-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M02-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M02-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M02-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-NOAA-PRESSURE",
+      "authority": "NOAA Ocean Service",
+      "title": "How does pressure change with ocean depth?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/pressure.html",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-PRESSURE"
+      ],
+      "scopeAndLimitations": {
+        "en": "This explains the pressure-depth relationship for public education; it is not a dive table, equipment limit or operational plan.",
+        "hinglish": "Yeh public education ke liye pressure-depth relationship explain karta hai; yeh dive table, equipment limit ya operational plan nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-NOAA-DIVING-STANDARDS",
+      "authority": "NOAA Office of Marine and Aviation Operations",
+      "title": "NOAA Diving Standards and Safety Manual",
+      "urlOrDoi": "https://www.omao.noaa.gov/sites/default/files/2025-06/2025%20NDSSM%20NOAA%20Diving%20Standards%20and%20Safety%20Manual.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2025",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-PROGRAM",
+        "CLAIM-D19-EQUIPMENT"
+      ],
+      "scopeAndLimitations": {
+        "en": "A NOAA program manual for NOAA operations; it is not a universal recreational or commercial rulebook.",
+        "hinglish": "Yeh NOAA operations ka program manual hai; universal recreational ya commercial rulebook nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-DAN-FITNESS",
+      "authority": "Divers Alert Network",
+      "title": "Fitness to dive",
+      "urlOrDoi": "https://dan.org/health-medicine/travelers-medical-guide/planning-and-preparedness/fitness-to-dive/",
+      "sourceType": "educational",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-MEDICAL",
+        "CLAIM-D19-SEASICKNESS"
+      ],
+      "scopeAndLimitations": {
+        "en": "General diver-health education; medical decisions belong to an appropriately qualified clinician familiar with diving medicine.",
+        "hinglish": "General diver-health education; medical decisions appropriately qualified diving-medicine clinician ko dene chahiye."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

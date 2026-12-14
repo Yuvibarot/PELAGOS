@@ -1,7 +1,7 @@
 # PELAGOS — Curriculum Manifest
 
-**Status:** Phase 01 blueprint remains canonical; 176 substantive lesson packages are authored but none are published
-**Version:** 0.20.0
+**Status:** Phase 01 blueprint remains canonical; 187 substantive lesson packages are authored but none are published
+**Version:** 0.21.0
 **Generated manifest:** [curriculum/manifest.json](curriculum/manifest.json)
 **Generator:** [scripts/generate-curriculum.mjs](scripts/generate-curriculum.mjs)
 
@@ -11,7 +11,7 @@ This is the academic contract for all 24 departments. The machine-readable manif
 
 The 264 lesson records in the generated manifest are **inventory blueprints**, not 264 authored lessons. Each module currently has one integrated lesson blueprint so the hierarchy and dependency graph are explicit without producing superficial definition pages. `authoredLessonCount` remains `0` until a substantive bilingual content package passes review.
 
-The current authored set is deliberately smaller than the blueprint: five reference lessons plus eleven lessons each for D01–D13 and D16–D18 (176 packages total). All authored packages remain `needs-verification` until the human scientific, bilingual and accessibility review gate is recorded.
+The current authored set is deliberately smaller than the blueprint: five reference lessons plus eleven lessons each for D01–D13 and D16–D19 (187 packages total). All authored packages remain `needs-verification` until the human scientific, bilingual, accessibility and safety review gate is recorded.
 
 ## Stable ID convention
 

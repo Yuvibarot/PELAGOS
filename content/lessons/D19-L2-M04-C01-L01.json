@@ -1,0 +1,575 @@
+{
+  "contentType": "lesson",
+  "id": "D19-L2-M04-C01-L01",
+  "title": {
+    "en": "Hazard Identification and Risk Assessment",
+    "hinglish": "Hazard identification aur risk assessment"
+  },
+  "departmentId": "D19",
+  "levelId": "D19-L2",
+  "moduleId": "D19-L2-M04",
+  "chapterId": "D19-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 45,
+  "prerequisites": [
+    {
+      "id": "D19-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean, physics or D19 lesson supplies the context for this readiness topic.",
+        "hinglish": "Preceding ocean, physics ya D19 lesson is readiness topic ke liye context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Hazard Identification and Risk Assessment using safety-aware language and an explicit operational boundary.",
+      "hinglish": "Hazard identification aur risk assessment ko safety-aware language aur explicit operational boundary ke saath explain karo."
+    },
+    {
+      "en": "Distinguish awareness education from supervised accredited training, medical fitness and operational authorization.",
+      "hinglish": "Awareness education ko supervised accredited training, medical fitness aur operational authorization se distinguish karo."
+    },
+    {
+      "en": "Use the worked example with units and state what decision remains with a qualified person or organization.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki kaunsa decision qualified person ya organization ke paas remain karta hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Risk assessment is a decision-support conversation, not a magic number that makes a dangerous activity safe. This lesson builds safer questions and role boundaries without teaching a person to conduct a dive.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the readiness question",
+          "paragraphs": [
+            "Risk assessment is a decision-support conversation, not a magic number that makes a dangerous activity safe.",
+            "A simple teaching model multiplies likelihood by severity, but real programs consider uncertainty, exposure, controls, competence, rescue resources, environment and legal duties."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Build the safety model",
+          "paragraphs": [
+            "Engineers contribute by making hazards observable: instrument limits, cable paths, pressure boundaries, deck interfaces, battery risks, weather windows and data gaps should be documented and assigned."
+          ],
+          "bullets": [
+            "Separate awareness, supervised competence, medical clearance, certification and operational authorization.",
+            "Write the responsible person or organization beside every decision that this lesson cannot make."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "The example score is not an acceptable-risk threshold. Only the competent organization and responsible supervisor can decide whether a real activity proceeds.",
+            "This package is designed to improve questions and preparation, not to turn an online learner into a diver, medic, supervisor or emergency responder."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Risk assessment decision-support conversation hai, magic number nahi jo dangerous activity ko safe bana de. Yeh lesson safer questions aur role boundaries build karta hai, person ko dive conduct karna nahi sikhata.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Readiness question se start karo",
+          "paragraphs": [
+            "Risk assessment decision-support conversation hai, magic number nahi jo dangerous activity ko safe bana de.",
+            "Simple teaching model likelihood ko severity se multiply karta hai, par real programs uncertainty, exposure, controls, competence, rescue resources, environment aur legal duties consider karte hain."
+          ]
+        },
+        {
+          "id": "system",
+          "heading": "Safety model build karo",
+          "paragraphs": [
+            "Engineers hazards observable bana sakte hain: instrument limits, cable paths, pressure boundaries, deck interfaces, battery risks, weather windows aur data gaps document aur assign karo."
+          ],
+          "bullets": [
+            "Awareness, supervised competence, medical clearance, certification aur operational authorization ko separate rakho.",
+            "Har decision ke saath responsible person ya organization likho jo yeh lesson decide nahi kar sakta."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Example score acceptable-risk threshold nahi hai. Real activity proceed karegi ya nahi, competent organization aur responsible supervisor decide karte hain.",
+            "Yeh package questions aur preparation improve karne ke liye hai, online learner ko diver, medic, supervisor ya emergency responder banane ke liye nahi."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "supervised training",
+      "definition": {
+        "en": "Instruction in which a qualified instructor or program controls the learning environment and observes competence.",
+        "hinglish": "Aisi instruction jahan qualified instructor ya program learning environment control karta hai aur competence observe karta hai."
+      }
+    },
+    {
+      "term": "operational boundary",
+      "definition": {
+        "en": "The point where general education must stop and an authorized procedure, employer system or clinician must take over.",
+        "hinglish": "Woh point jahan general education stop hoti hai aur authorized procedure, employer system ya clinician take over karta hai."
+      }
+    },
+    {
+      "term": "hierarchy of controls",
+      "definition": {
+        "en": "A way to prefer stronger hazard controls before relying only on individual behaviour.",
+        "hinglish": "Hazard controls ko stronger se weaker order mein prefer karne ka framework."
+      }
+    },
+    {
+      "term": "stop-work authority",
+      "definition": {
+        "en": "The organizational expectation that a person can pause an activity when conditions are unsafe or unclear.",
+        "hinglish": "Organizational expectation ki unsafe ya unclear condition mein person activity pause kar sakta hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D19-M04-RISK",
+      "latex": "R_{mathrm{teach}} = L \times S",
+      "caption": {
+        "en": "Illustrative risk-ranking product for learning vocabulary only.",
+        "hinglish": "Sirf learning vocabulary ke liye illustrative risk-ranking product."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "R_teach",
+          "name": {
+            "en": "teaching risk score",
+            "hinglish": "teaching risk score"
+          },
+          "unit": "arbitrary risk unit",
+          "meaning": {
+            "en": "product of illustrative likelihood and severity ratings",
+            "hinglish": "illustrative likelihood aur severity ratings ka product"
+          }
+        },
+        {
+          "symbol": "L",
+          "name": {
+            "en": "likelihood rating",
+            "hinglish": "likelihood rating"
+          },
+          "unit": "1–5 scale",
+          "meaning": {
+            "en": "a teaching estimate, not a probability",
+            "hinglish": "teaching estimate, probability nahi"
+          }
+        },
+        {
+          "symbol": "S",
+          "name": {
+            "en": "severity rating",
+            "hinglish": "severity rating"
+          },
+          "unit": "1–5 scale",
+          "meaning": {
+            "en": "a teaching consequence rating",
+            "hinglish": "teaching consequence rating"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D19-M04-RISK",
+      "title": {
+        "en": "A barrier-review example",
+        "hinglish": "Barrier-review example"
+      },
+      "knownValues": [
+        {
+          "en": "L = 3, S = 4 on an illustrative scale",
+          "hinglish": "L = 3, S = 4 on an illustrative scale"
+        }
+      ],
+      "steps": [
+        {
+          "en": "R_teach = 3 × 4.",
+          "hinglish": "R_teach = 3 × 4."
+        },
+        {
+          "en": "R_teach = 12 arbitrary risk units.",
+          "hinglish": "R_teach = 12 arbitrary risk units."
+        }
+      ],
+      "result": {
+        "en": "The illustrative score is 12 arbitrary risk units.",
+        "hinglish": "Illustrative score 12 arbitrary risk units hai."
+      },
+      "interpretation": {
+        "en": "The important learning output is the missing barrier and owner, not the number alone.",
+        "hinglish": "Important learning output missing barrier aur owner hai, number alone nahi."
+      },
+      "significantFigures": {
+        "en": "No uncertainty interval is implied by this ordinal product.",
+        "hinglish": "Is ordinal product se uncertainty interval imply nahi hota."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D19-M04",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to separate awareness from supervised competence and operational authority.",
+        "hinglish": "Original visual se awareness ko supervised competence aur operational authority se separate karo."
+      },
+      "caption": {
+        "en": "Hazards become manageable through barriers",
+        "hinglish": "Barriers se hazards manageable bante hain"
+      },
+      "altText": {
+        "en": "Simplified diving safety visual for Hazard Identification and Risk Assessment.",
+        "hinglish": "Hazard identification aur risk assessment ke liye simplified diving safety visual."
+      },
+      "staticFallback": {
+        "en": "A four-cell barrier loop from hazard identification through change review.",
+        "hinglish": "Hazard identification se change review tak four-cell barrier loop."
+      },
+      "sourceCredit": "PELAGOS original SVG; official source scope is listed in the lesson references.",
+      "animationId": "ANIM-D19-M04"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D19-M04",
+      "type": "dive-hazard-matrix",
+      "title": {
+        "en": "Hazards become manageable through barriers",
+        "hinglish": "Barriers se hazards manageable bante hain"
+      },
+      "mechanism": {
+        "en": "Risk assessment connects a hazard, possible consequence, likelihood, controls, responsible person and review trigger; a colour or number is never the whole safety case.",
+        "hinglish": "Risk assessment hazard, possible consequence, likelihood, controls, responsible person aur review trigger ko connect karta hai; colour ya number poora safety case nahi hota."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D19-M04-1",
+          "label": {
+            "en": "Name the hazard",
+            "hinglish": "Hazard name karo"
+          },
+          "detail": {
+            "en": "Examples include entanglement, cold stress, lost visibility, boat traffic and equipment failure.",
+            "hinglish": "Examples mein entanglement, cold stress, lost visibility, boat traffic aur equipment failure hain."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D19-M04-2",
+          "label": {
+            "en": "Estimate exposure",
+            "hinglish": "Exposure estimate karo"
+          },
+          "detail": {
+            "en": "Exposure depends on task, environment, people and time.",
+            "hinglish": "Exposure task, environment, people aur time par depend karta hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D19-M04-3",
+          "label": {
+            "en": "Add barriers",
+            "hinglish": "Barriers add karo"
+          },
+          "detail": {
+            "en": "Engineering, administrative and personal controls work together.",
+            "hinglish": "Engineering, administrative aur personal controls saath kaam karte hain."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D19-M04-4",
+          "label": {
+            "en": "Review change",
+            "hinglish": "Change review karo"
+          },
+          "detail": {
+            "en": "Weather, fatigue, illness or equipment change can reopen the assessment.",
+            "hinglish": "Weather, fatigue, illness ya equipment change assessment ko reopen kar sakta hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; no movement is required to understand the barrier or model.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; barrier ya model samajhne ke liye movement required nahi hai."
+      },
+      "staticFallback": {
+        "en": "A four-cell barrier loop from hazard identification through change review.",
+        "hinglish": "Hazard identification se change review tak four-cell barrier loop."
+      },
+      "limitations": [
+        {
+          "en": "The diagram is conceptual and omits site-specific conditions, equipment approvals, medical decisions and emergency actions.",
+          "hinglish": "Diagram conceptual hai aur site-specific conditions, equipment approvals, medical decisions aur emergency actions omit karta hai."
+        },
+        {
+          "en": "Practical competence must be demonstrated in supervised, accredited training under the applicable organization and jurisdiction.",
+          "hinglish": "Practical competence applicable organization aur jurisdiction ke supervised, accredited training mein demonstrate karni hoti hai."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine engineering roles may support diving through instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring and safety evidence.",
+      "hinglish": "Marine engineering roles diving ko instrumentation, data, ROVs, vessel operations, logistics, environmental monitoring aur safety evidence se support kar sakte hain."
+    },
+    {
+      "en": "The safest career decision is often to choose a non-diving role deliberately instead of treating diver status as a default requirement.",
+      "hinglish": "Safest career decision kabhi-kabhi non-diving role deliberately choose karna hota hai, diver status ko default requirement samajhna nahi."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs and surface-support systems; exact equipment and use belong to trained teams.",
+      "hinglish": "Examples mein masks, fins, exposure protection, buoyancy devices, cylinders, regulators, weights, lights, cameras, communications, PFDs aur surface-support systems hain; exact equipment aur use trained teams ka domain hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An online lesson or checklist can make a person ready to dive.",
+        "hinglish": "Online lesson ya checklist person ko dive ke liye ready bana sakta hai."
+      },
+      "correction": {
+        "en": "It can improve awareness and questions, but accredited supervised training, medical processes and program authorization remain separate.",
+        "hinglish": "Yeh awareness aur questions improve kar sakta hai, par accredited supervised training, medical processes aur program authorization separate rehte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Recreational, scientific and commercial diving credentials are interchangeable.",
+        "hinglish": "Recreational, scientific aur commercial diving credentials interchangeable hote hain."
+      },
+      "correction": {
+        "en": "They serve different scopes, organizations and legal or institutional controls.",
+        "hinglish": "Inke scopes, organizations aur legal ya institutional controls different hote hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A pressure or risk number is an operational answer.",
+        "hinglish": "Pressure ya risk number operational answer hota hai."
+      },
+      "correction": {
+        "en": "A number is only meaningful inside a validated model, current procedure, competent team and responsible decision system.",
+        "hinglish": "Number tabhi meaningful hota hai jab validated model, current procedure, competent team aur responsible decision system ho."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and interactives use declared, simplified inputs and are not field measurements or personal advice.",
+      "hinglish": "Examples aur interactives declared, simplified inputs use karte hain; field measurements ya personal advice nahi hain."
+    },
+    {
+      "en": "Local law, employer rules, institution manuals and training-provider requirements may be stricter or different.",
+      "hinglish": "Local law, employer rules, institution manuals aur training-provider requirements stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No decompression schedules, ascent or equalization instructions, unsupervised emergency procedures, pressure-hull instructions or medical clearance decisions are provided.",
+      "hinglish": "Decompression schedules, ascent ya equalization instructions, unsupervised emergency procedures, pressure-hull instructions ya medical clearance decisions provide nahi kiye gaye."
+    },
+    {
+      "en": "All D19 records remain needs-verification until human safety, medical, regulatory-scope, translation and accessibility review is recorded.",
+      "hinglish": "Human safety, medical, regulatory-scope, translation aur accessibility review record hone tak sab D19 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "ROV/AUV systems engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Translate failure modes, energy hazards, launch interfaces and environmental constraints into a reviewed task risk record.",
+        "hinglish": "Failure modes, energy hazards, launch interfaces aur environmental constraints ko reviewed task risk record mein translate karo."
+      }
+    },
+    {
+      "role": "Scientific diver",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Risk decisions must sit inside an institution-approved diving safety system and supervisor structure.",
+        "hinglish": "Risk decisions institution-approved diving safety system aur supervisor structure ke andar hone chahiye."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D19-M04-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Hazard Identification and Risk Assessment.",
+        "hinglish": "Hazard identification aur risk assessment ka worked-example result calculate karo."
+      },
+      "answer": 12,
+      "unit": "arbitrary risk unit",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "The important learning output is the missing barrier and owner, not the number alone.",
+        "hinglish": "Important learning output missing barrier aur owner hai, number alone nahi."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "ASSESS-D19-M04-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one decision that must remain with an accredited trainer, qualified clinician, employer, institution or responsible supervisor.",
+        "hinglish": "Ek aisa decision name karo jo accredited trainer, qualified clinician, employer, institution ya responsible supervisor ke paas rehna chahiye."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure or employer control.",
+        "hinglish": "Strong answer supervised skill assessment, medical fitness, certification scope, site authorization, emergency procedure ya employer control identify karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Diving contexts are not interchangeable: recreational, scientific, commercial and offshore safety training have different owners and scopes.",
+      "Pressure, physiology, environment, fatigue and equipment require qualified human decisions; formulas and checklists cannot authorize a dive.",
+      "Engineers can contribute through reliable data, equipment assurance, risk evidence, communication and role-specific preparation."
+    ],
+    "hinglish": [
+      "Diving contexts interchangeable nahi hain: recreational, scientific, commercial aur offshore safety training ke owners aur scopes different hote hain.",
+      "Pressure, physiology, environment, fatigue aur equipment ko qualified human decisions chahiye; formulas aur checklists dive authorize nahi kar sakte.",
+      "Engineers reliable data, equipment assurance, risk evidence, communication aur role-specific preparation se contribute kar sakte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D19-M04-1",
+      "front": {
+        "en": "What requires supervised accredited training?",
+        "hinglish": "Kis cheez ko supervised accredited training chahiye?"
+      },
+      "back": {
+        "en": "In-water skills, scuba or scientific-diving competence, commercial diving work and offshore practical survival exercises require the applicable supervised program.",
+        "hinglish": "In-water skills, scuba ya scientific-diving competence, commercial diving work aur offshore practical survival exercises ko applicable supervised program chahiye."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M04-2",
+      "front": {
+        "en": "Can a medical questionnaire clear someone to dive?",
+        "hinglish": "Kya medical questionnaire kisi ko dive ke liye clear kar sakta hai?"
+      },
+      "back": {
+        "en": "No. It can signal when qualified medical evaluation is needed; the responsible clinician and program decide.",
+        "hinglish": "Nahi. Yeh qualified medical evaluation ki need signal kar sakta hai; clinician aur program decide karte hain."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    },
+    {
+      "id": "FC-D19-M04-3",
+      "front": {
+        "en": "Why is a non-diving marine role valid?",
+        "hinglish": "Non-diving marine role valid kyun hai?"
+      },
+      "back": {
+        "en": "Ocean work also needs data, instruments, ROVs, vessels, logistics, safety and science specialists who may never enter the water.",
+        "hinglish": "Ocean work mein data, instruments, ROVs, vessels, logistics, safety aur science specialists bhi chahiye jo water enter na karein."
+      },
+      "sourceRequirement": "Use current official diving-program, medical, occupational-safety or training-provider guidance; this lesson is awareness education and never replaces supervised accredited training, medical clearance or an employer safety system."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D19-OSHA",
+      "authority": "U.S. Occupational Safety and Health Administration",
+      "title": "1910 Subpart T — Commercial Diving Operations",
+      "urlOrDoi": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910SubpartT",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-COMMERCIAL",
+        "CLAIM-D19-PROGRAM"
+      ],
+      "scopeAndLimitations": {
+        "en": "A U.S. occupational standard; it is not a universal legal requirement and does not replace the law where the work occurs.",
+        "hinglish": "Yeh U.S. occupational standard hai; universal legal requirement nahi aur work location ke law ko replace nahi karta."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-NOAA-DIVING-STANDARDS",
+      "authority": "NOAA Office of Marine and Aviation Operations",
+      "title": "NOAA Diving Standards and Safety Manual",
+      "urlOrDoi": "https://www.omao.noaa.gov/sites/default/files/2025-06/2025%20NDSSM%20NOAA%20Diving%20Standards%20and%20Safety%20Manual.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2025",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-PROGRAM",
+        "CLAIM-D19-EQUIPMENT"
+      ],
+      "scopeAndLimitations": {
+        "en": "A NOAA program manual for NOAA operations; it is not a universal recreational or commercial rulebook.",
+        "hinglish": "Yeh NOAA operations ka program manual hai; universal recreational ya commercial rulebook nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D19-USCG-PFD",
+      "authority": "U.S. Coast Guard",
+      "title": "Personal flotation devices",
+      "urlOrDoi": "https://www.dco.uscg.mil/CG-ENG-4/PFD/",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D19-PPE",
+        "CLAIM-D19-EXPEDITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "U.S. Coast Guard equipment categories and approval context; vessel and country requirements vary.",
+        "hinglish": "U.S. Coast Guard equipment categories aur approval context; vessel aur country requirements vary karte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D19 authored batch: official safety, medical, scientific-diving, commercial-diving and offshore-training source pages were checked; human safety, regulatory-scope, medical, translation, accessibility and non-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D11-L2-M06-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}
