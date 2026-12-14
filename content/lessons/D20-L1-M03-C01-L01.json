@@ -1,0 +1,616 @@
+{
+  "contentType": "lesson",
+  "id": "D20-L1-M03-C01-L01",
+  "title": {
+    "en": "Field Notes and Evidence",
+    "hinglish": "Field notes aur evidence"
+  },
+  "departmentId": "D20",
+  "levelId": "D20-L1",
+  "moduleId": "D20-L1-M03",
+  "chapterId": "D20-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 36,
+  "prerequisites": [
+    {
+      "id": "D20-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Field Notes and Evidence with a defined question, evidence path and explicit limitation.",
+      "hinglish": "Field notes aur evidence ko defined question, evidence path aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Distinguish observed evidence, derived results, hypotheses, interpretations, permissions and operational decisions.",
+      "hinglish": "Observed evidence, derived results, hypotheses, interpretations, permissions aur operational decisions distinguish karo."
+    },
+    {
+      "en": "Use the worked example or laboratory prompt with units and state who owns the next real-world decision.",
+      "hinglish": "Worked example ya laboratory prompt ko units ke saath use karo aur state karo next real-world decision ka owner kaun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A field note is not a diary entry alone. It is a time-stamped record of an observation plus the context needed to interpret it later. This lesson builds an evidence-aware research habit without claiming to approve a real expedition, permit or study.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Build the research idea",
+          "paragraphs": [
+            "A field note is not a diary entry alone. It is a time-stamped record of an observation plus the context needed to interpret it later.",
+            "Separate “I saw”, “the instrument recorded”, “I think”, “the team changed” and “we do not know”. This language prevents a later report from turning an impression into a measurement."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Turn the idea into a record",
+          "paragraphs": [
+            "Use a field-note template: record ID, UTC time, position/reference, observation, instrument state, environmental context, quality flag, file links, person and later correction history."
+          ],
+          "bullets": [
+            "Name the observation, method, source and uncertainty before interpreting a result.",
+            "Separate measured, derived, simulated, illustrative, proposed and unknown items."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Use a transparent template",
+          "paragraphs": [
+            "The minimum observation log should remain useful when detached from the original team chat, memory or laptop folder.",
+            "A complete-looking note is not automatically true. Preserve provenance and uncertainty, and never silently rewrite an original observation without a correction trail."
+          ],
+          "bullets": [
+            "Record who owns the next decision: researcher, institution, data steward, permit authority, vessel team or reviewer.",
+            "Keep the educational plan separate from maritime operations, field authorization and institutional approval."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Field note sirf diary entry nahi. Yeh time-stamped observation record hai jisme later interpretation ke liye context hota hai. Yeh lesson evidence-aware research habit build karta hai, real expedition, permit ya study approve karne ka claim nahi karta.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Research idea build karo",
+          "paragraphs": [
+            "Field note sirf diary entry nahi. Yeh time-stamped observation record hai jisme later interpretation ke liye context hota hai.",
+            "“Maine dekha”, “instrument ne record kiya”, “mujhe lagta hai”, “team ne change kiya” aur “humein nahi pata” separate rakho. Isse impression measurement nahi ban jata."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Idea ko record mein badlo",
+          "paragraphs": [
+            "Field-note template use karo: record ID, UTC time, position/reference, observation, instrument state, environmental context, quality flag, file links, person aur later correction history."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle observation, method, source aur uncertainty name karo.",
+            "Measured, derived, simulated, illustrative, proposed aur unknown items separate rakho."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Transparent template use karo",
+          "paragraphs": [
+            "Minimum observation log original team chat, memory ya laptop folder se detached hone par bhi useful rehna chahiye.",
+            "Complete-looking note automatically true nahi. Provenance aur uncertainty preserve karo, original observation ko correction trail ke bina silently rewrite mat karo."
+          ],
+          "bullets": [
+            "Next decision ka owner record karo: researcher, institution, data steward, permit authority, vessel team ya reviewer.",
+            "Educational plan ko maritime operations, field authorization aur institutional approval se separate rakho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "research question",
+      "definition": {
+        "en": "A focused, answerable question that links an observation to a defined population, variable, scale and evidence plan.",
+        "hinglish": "Focused aur answerable question jo observation ko defined population, variable, scale aur evidence plan se link karta hai."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A testable, provisional explanation or prediction; it is not automatically a fact or a guarantee.",
+        "hinglish": "Testable provisional explanation ya prediction; automatically fact ya guarantee nahi."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Context that describes what a dataset means, how it was produced, who created it, when, where and under which conditions.",
+        "hinglish": "Dataset ka context: kya meaning hai, kaise bana, kisne, kab, kahan aur kin conditions mein."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability of another qualified person to understand and rerun a documented analysis or assess the same evidence.",
+        "hinglish": "Dusra qualified person documented analysis samajh aur rerun kar sake ya same evidence assess kar sake."
+      }
+    },
+    {
+      "term": "bias",
+      "definition": {
+        "en": "A systematic influence that shifts observations or conclusions away from the target quantity or question.",
+        "hinglish": "Systematic influence jo observation ya conclusion ko target quantity ya question se shift karta hai."
+      }
+    },
+    {
+      "term": "research permit",
+      "definition": {
+        "en": "An authorization defined by the relevant authority for a particular place, species, activity or resource; not a generic expedition pass.",
+        "hinglish": "Relevant authority ka specific place, species, activity ya resource ke liye authorization; generic expedition pass nahi."
+      }
+    },
+    {
+      "term": "provenance",
+      "definition": {
+        "en": "The record of origin, transformation, custody and context for a data item.",
+        "hinglish": "Data item ka origin, transformation, custody aur context record."
+      }
+    },
+    {
+      "term": "audit trail",
+      "definition": {
+        "en": "A history of changes that lets a reader see what changed, when and why.",
+        "hinglish": "Changes ka history jisse reader dekh sake kya, kab aur kyun change hua."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D20-M03-COMPLETE",
+      "latex": "C = n_{complete} / n_{expected}",
+      "caption": {
+        "en": "A teaching completeness fraction for an observation log.",
+        "hinglish": "Observation log ka teaching completeness fraction."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": {
+            "en": "completeness fraction",
+            "hinglish": "completeness fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "completed required fields divided by expected fields",
+            "hinglish": "completed required fields ko expected fields se divide kiya gaya"
+          }
+        },
+        {
+          "symbol": "n_complete",
+          "name": {
+            "en": "completed fields",
+            "hinglish": "completed fields"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "fields with a recorded value or explicit unknown flag",
+            "hinglish": "recorded value ya explicit unknown flag wale fields"
+          }
+        },
+        {
+          "symbol": "n_expected",
+          "name": {
+            "en": "expected fields",
+            "hinglish": "expected fields"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "fields required by the local template",
+            "hinglish": "local template ke required fields"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D20-M03-COMPLETE",
+      "title": {
+        "en": "Checking a field log",
+        "hinglish": "Field log check"
+      },
+      "knownValues": [
+        {
+          "en": "n_complete = 8 fields",
+          "hinglish": "n_complete = 8 fields"
+        },
+        {
+          "en": "n_expected = 10 fields",
+          "hinglish": "n_expected = 10 fields"
+        }
+      ],
+      "steps": [
+        {
+          "en": "C = 8 / 10.",
+          "hinglish": "C = 8 / 10."
+        },
+        {
+          "en": "C = 0.80; identify the two missing fields instead of inventing values.",
+          "hinglish": "C = 0.80; do missing fields identify karo, values invent mat karo."
+        }
+      ],
+      "result": {
+        "en": "The illustrative completeness fraction is 0.80.",
+        "hinglish": "Illustrative completeness fraction 0.80 hai."
+      },
+      "interpretation": {
+        "en": "Completeness is not correctness. A complete record can still contain a biased or miscalibrated measurement.",
+        "hinglish": "Completeness correctness nahi. Complete record biased ya miscalibrated measurement ho sakta hai."
+      },
+      "significantFigures": {
+        "en": "Report two decimal places.",
+        "hinglish": "Two decimal places report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D20-M03",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect research decisions, evidence, uncertainty and responsible ownership.",
+        "hinglish": "Original visual research decisions, evidence, uncertainty aur responsible ownership ko connect karta hai."
+      },
+      "caption": {
+        "en": "From a field note to an auditable evidence chain",
+        "hinglish": "Field note se auditable evidence chain"
+      },
+      "altText": {
+        "en": "Simplified research-methods visual for Field Notes and Evidence.",
+        "hinglish": "Field notes aur evidence ke liye simplified research-methods visual."
+      },
+      "staticFallback": {
+        "en": "An evidence chain linking observation, context, uncertainty and source files.",
+        "hinglish": "Observation, context, uncertainty aur source files ko link karti evidence chain."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D20-M03"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D20-M03",
+      "type": "research-field-evidence",
+      "title": {
+        "en": "From a field note to an auditable evidence chain",
+        "hinglish": "Field note se auditable evidence chain"
+      },
+      "mechanism": {
+        "en": "Field notes preserve the context around an observation so later readers can distinguish what was seen, measured, inferred, changed or left unknown.",
+        "hinglish": "Field notes observation ke around context preserve karte hain taaki later readers dekh sakein kya dekha, measure, infer, change ya unknown raha."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D20-M03-1",
+          "label": {
+            "en": "Observe",
+            "hinglish": "Observe karo"
+          },
+          "detail": {
+            "en": "Describe before explaining.",
+            "hinglish": "Explain karne se pehle describe karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D20-M03-2",
+          "label": {
+            "en": "Record context",
+            "hinglish": "Context record karo"
+          },
+          "detail": {
+            "en": "Time, position, equipment and people make records interpretable.",
+            "hinglish": "Time, position, equipment aur people record ko interpretable banate hain."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D20-M03-3",
+          "label": {
+            "en": "Flag uncertainty",
+            "hinglish": "Uncertainty flag karo"
+          },
+          "detail": {
+            "en": "Unknown is a valid status when evidence is missing.",
+            "hinglish": "Evidence missing ho to unknown valid status hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D20-M03-4",
+          "label": {
+            "en": "Link evidence",
+            "hinglish": "Evidence link karo"
+          },
+          "detail": {
+            "en": "Files, photos, logs and samples need stable identifiers.",
+            "hinglish": "Files, photos, logs aur samples ko stable identifiers chahiye."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion is optional and does not carry hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion optional hai aur hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "An evidence chain linking observation, context, uncertainty and source files.",
+        "hinglish": "Observation, context, uncertainty aur source files ko link karti evidence chain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a conceptual relationship diagram and omits local institutional rules, field constraints, permits, ethics approvals and operational controls.",
+          "hinglish": "Visual conceptual relationship diagram hai; local institutional rules, field constraints, permits, ethics approvals aur operational controls omit karta hai."
+        },
+        {
+          "en": "A research plan becomes real only through responsible investigators, current source documents, approved methods and the authorities that own the work.",
+          "hinglish": "Research plan tabhi real hota hai jab responsible investigators, current source documents, approved methods aur work-owning authorities available hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Research methods connect oceanography, hydrography, robotics, biology, data science, engineering and expedition operations through shared evidence and metadata.",
+      "hinglish": "Research methods oceanography, hydrography, robotics, biology, data science, engineering aur expedition operations ko shared evidence aur metadata se connect karte hain."
+    },
+    {
+      "en": "A strong interdisciplinary team makes interfaces explicit: who observes, who validates, who archives, who interprets and who is authorized to decide.",
+      "hinglish": "Strong interdisciplinary team interfaces explicit banati hai: kaun observe, validate, archive, interpret aur authorized decision karega."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records and technical reports.",
+      "hinglish": "Examples mein papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records aur technical reports hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A hypothesis is a fact waiting to be confirmed.",
+        "hinglish": "Hypothesis confirm hone wali fact hoti hai."
+      },
+      "correction": {
+        "en": "A hypothesis is provisional and should be exposed to evidence that could support, weaken or contradict it.",
+        "hinglish": "Hypothesis provisional hoti hai aur evidence ke saamne rakhni chahiye jo support, weaken ya contradict kar sake."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More data automatically means better science.",
+        "hinglish": "More data automatically better science hota hai."
+      },
+      "correction": {
+        "en": "Data quality, coverage, metadata, bias, uncertainty and question-method fit matter as much as count.",
+        "hinglish": "Data quality, coverage, metadata, bias, uncertainty aur question-method fit count jitne hi important hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An educational expedition plan is an operational mission plan.",
+        "hinglish": "Educational expedition plan operational mission plan hota hai."
+      },
+      "correction": {
+        "en": "The planner is a learning storyboard; maritime operators, institutions and authorities own real operations and approvals.",
+        "hinglish": "Planner learning storyboard hai; real operations aur approvals maritime operators, institutions aur authorities own karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and laboratories use declared, simplified inputs and are not field measurements, peer review, permits or operational schedules.",
+      "hinglish": "Examples aur laboratories declared, simplified inputs use karte hain; field measurements, peer review, permits ya operational schedules nahi."
+    },
+    {
+      "en": "Local law, institution policy, funder rules, journal requirements, community protocols and environmental conditions may be stricter or different.",
+      "hinglish": "Local law, institution policy, funder rules, journal requirements, community protocols aur environmental conditions stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson or laboratory grants ethics approval, research permits, authorship, data access, vessel clearance or maritime operational authority.",
+      "hinglish": "Koi lesson ya laboratory ethics approval, research permits, authorship, data access, vessel clearance ya maritime operational authority grant nahi karta."
+    },
+    {
+      "en": "All D20 records remain needs-verification until human review checks source passages, methods language, bilingual naturalness, accessibility and project boundaries.",
+      "hinglish": "Source passages, methods language, bilingual naturalness, accessibility aur project boundaries ka human review hone tak sab D20 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Expedition data manager",
+      "classification": "Essential",
+      "reason": {
+        "en": "Protect the meaning of observations during collection, transfer and archival.",
+        "hinglish": "Collection, transfer aur archival ke dauran observations ka meaning protect karo."
+      }
+    },
+    {
+      "role": "Scientific communicator",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Report uncertainty and evidence without turning field impressions into facts.",
+        "hinglish": "Field impressions ko facts banaye bina uncertainty aur evidence report karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D20-M03-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Field Notes and Evidence.",
+        "hinglish": "Field notes aur evidence ka worked-example result calculate karo."
+      },
+      "answer": 0.8,
+      "unit": "fraction",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "Completeness is not correctness. A complete record can still contain a biased or miscalibrated measurement.",
+        "hinglish": "Completeness correctness nahi. Complete record biased ya miscalibrated measurement ho sakta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "ASSESS-D20-M03-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one claim, approval or operational decision that this educational package cannot make.",
+        "hinglish": "Ek claim, approval ya operational decision name karo jo yeh educational package nahi kar sakta."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names a research lead, institution, data steward, ethics or permit authority, vessel/operations team or qualified reviewer as the responsible owner.",
+        "hinglish": "Strong answer research lead, institution, data steward, ethics/permit authority, vessel/operations team ya qualified reviewer ko responsible owner name karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Good research matches the question, method, sampling, metadata, analysis and communication to the claim.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility and authorship are part of the evidence record.",
+      "Educational plans and laboratories support preparation; responsible investigators, institutions, authorities and maritime operators own real approvals and operations."
+    ],
+    "hinglish": [
+      "Good research question, method, sampling, metadata, analysis aur communication ko claim se match karta hai.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility aur authorship evidence record ka part hain.",
+      "Educational plans aur laboratories preparation support karte hain; real approvals aur operations responsible investigators, institutions, authorities aur maritime operators own karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D20-M03-1",
+      "front": {
+        "en": "What is the difference between a question and a hypothesis?",
+        "hinglish": "Question aur hypothesis mein difference kya hai?"
+      },
+      "back": {
+        "en": "A question defines what evidence is needed; a hypothesis is a provisional explanation or prediction that can be tested.",
+        "hinglish": "Question batata hai kaunsa evidence chahiye; hypothesis testable provisional explanation ya prediction hoti hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M03-2",
+      "front": {
+        "en": "Why does metadata matter?",
+        "hinglish": "Metadata kyun important hai?"
+      },
+      "back": {
+        "en": "It preserves the meaning, origin, units, timing, method, quality and reuse conditions of a data item.",
+        "hinglish": "Metadata data item ka meaning, origin, units, timing, method, quality aur reuse conditions preserve karta hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M03-3",
+      "front": {
+        "en": "Who owns a real expedition approval?",
+        "hinglish": "Real expedition approval ka owner kaun hai?"
+      },
+      "back": {
+        "en": "The responsible institution, permit authority, vessel/platform operator and qualified project team according to the actual jurisdiction and task.",
+        "hinglish": "Actual jurisdiction aur task ke hisaab se responsible institution, permit authority, vessel/platform operator aur qualified project team."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D20-NOAA-OER-DATA",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "NOAA Ocean Exploration Data Management",
+      "urlOrDoi": "https://www.ncei.noaa.gov/products/ocean-exploration-and-research-oer-data-management",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DATA",
+        "CLAIM-D20-METADATA",
+        "CLAIM-D20-EXPEDITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA Ocean Exploration data stewardship and metadata context; access portals and product availability can change.",
+        "hinglish": "NOAA Ocean Exploration data stewardship aur metadata context; portals aur products change ho sakte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-IOOS-DMP",
+      "authority": "U.S. Integrated Ocean Observing System",
+      "title": "Data Management Planning and Cyberinfrastructure",
+      "urlOrDoi": "https://ioos.noaa.gov/data/data-standards/data-management-planning-coordination/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DMP",
+        "CLAIM-D20-METADATA",
+        "CLAIM-D20-ARCHIVE"
+      ],
+      "scopeAndLimitations": {
+        "en": "IOOS data-management planning guidance for its observing system; it is not a universal grant or institutional template.",
+        "hinglish": "IOOS observing system ke data-management planning guidance; universal grant ya institutional template nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-OCEAN-BEST-PRACTICES",
+      "authority": "IOC Ocean Best Practices System",
+      "title": "Ocean Best Practices System",
+      "urlOrDoi": "https://oceanbestpractices.org/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-METHODS",
+        "CLAIM-D20-INTERDISCIPLINARY"
+      ],
+      "scopeAndLimitations": {
+        "en": "A community repository and practice system for ocean methods; a repository entry is not automatically the correct method for every project.",
+        "hinglish": "Ocean methods ka community repository hai; repository entry har project ke liye automatically correct method nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D20 authored batch: official open-science, research-rigor, ocean-data, metadata, permits, biodiversity-quality and scholarly-reporting sources were checked; human methods, ethics, bilingual, accessibility, local-jurisdiction and educational-vs-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D10-L4-M11-C01-L01",
+    "D11-L4-M11-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

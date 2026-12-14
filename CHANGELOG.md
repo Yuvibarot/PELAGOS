@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.22.0 — Phase 15 D20 Scientific Research & Expedition Planning batch — 2026-12-14
+
+- Added 11 substantive bilingual D20 lesson packages covering scientific questions, study design, sampling, bias, uncertainty, reproducibility, ethics, permits, expedition planning and research communication.
+- Added the local scientific glossary, paper-reading workspace, experiment-planning tool and educational expedition planner.
+- Added 11 research-methods visuals, a provenance-labelled NOAA WOD teaching extract, the D20 practical portfolio and expanded schema, tests and review records.
+- Kept all D20 content `needs-verification`; educational planning is explicitly separate from maritime operations, approvals and permits.
+
 ## 0.21.0 — Phase 14 D19 Diving, Safety & Expedition Readiness batch — 2026-12-14
 
 - Added 11 schema-validated bilingual D19 lesson packages covering water confidence, snorkeling, recreational/scientific/commercial diving distinctions, diving physics, pressure, physiology, equipment identification, medical fitness, BOSIET/HUET awareness, PPE, hazard assessment, expedition preparation, fatigue, seasickness, environmental hazards, safety management, ethics and career readiness.

@@ -429,6 +429,31 @@ test('D19 diving readiness keeps pressure, buoyancy and training boundaries visi
   await expect(page.locator('.diving-career-svg')).toBeVisible();
 });
 
+test('D20 research workspace keeps evidence and operational boundaries visible', async ({ page }) => {
+  await page.goto('/lessons/D20-L1-M01-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: /Asking Scientific Questions/i })).toBeVisible();
+  await expect(page.locator('.research-question-loop-svg')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Scientific glossary/i })).toBeVisible();
+  await page.getByRole('textbox', { name: /Search scientific glossary/i }).fill('metadata');
+  await expect(page.getByText(/1 of 10 terms shown/i)).toBeVisible();
+
+  await page.goto('/lessons/D20-L2-M04-C01-L01');
+  await expect(page.getByRole('heading', { name: /Experiment planning tool/i })).toBeVisible();
+  await expect(page.getByText(/not a power calculation, ethics approval/i)).toBeVisible();
+  await page.goto('/lessons/D20-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Educational expedition planner/i })).toBeVisible();
+  await expect(page.getByText(/does not provide a route, speed, weather window/i)).toBeVisible();
+
+  await page.goto('/lessons/D20-L3-M08-C01-L01');
+  await expect(page.locator('#datasets')).toBeVisible();
+  await expect(page.getByText(/four-row local extract/i).first()).toBeVisible();
+  await page.goto('/lessons/D20-L3-M09-C01-L01');
+  await expect(page.getByRole('heading', { name: /Research paper reading workspace/i })).toBeVisible();
+  await expect(page.getByText(/does not upload a manuscript/i)).toBeVisible();
+  await page.goto('/lessons/D20-L4-M11-C01-L01');
+  await expect(page.locator('.research-open-ethical-science-svg')).toBeVisible();
+});
+
 test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
   await page.goto('/lessons/D18-L1-M01-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();

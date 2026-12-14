@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
 **Snapshot:** 2026-12-14
-**Phase:** Phase 14 — D19 Diving, Safety & Expedition Readiness authoring batch
-**Overall status:** `D19 bilingual safety-awareness lessons, pressure/buoyancy interactives and role-readiness prompts implemented; safety, medical, regulatory-scope, bilingual, accessibility and non-operational review remains queued`
+**Phase:** Phase 15 — D20 Scientific Research & Expedition Planning authoring batch
+**Overall status:** `D20 bilingual research-methods lessons, evidence-workflow visuals, local research laboratories and educational expedition planner implemented; methods, ethics, permit-scope, bilingual, accessibility and non-operational review remains queued`
 
 ## Repository baseline
 
@@ -30,6 +30,7 @@
 - The D12 batch adds 11 structured bilingual lesson packages covering offshore energy, oil and gas infrastructure, offshore wind, subsea pipelines, power and telecommunications cables, umbilicals, route surveys, seabed inspection, subsea positioning, installation surveys, IMR, ROV intervention, geotechnical and environmental investigations, logistics, commercial survey workflows, project documentation, safety culture, contractor interfaces, roles, rotations, career transitions and environmental/commercial trade-offs. It adds 11 procedural subsea visual records, a bounded route-survey scenario, a bounded infrastructure-inspection scenario and one clearly synthetic route/inspection dataset.
 - The D13 batch adds 11 structured bilingual lesson packages covering marine biology, ecology, food webs, habitats, adaptations, deep-sea chemosynthesis, biodiversity, taxonomy, sampling, eDNA, pollution, dead zones, microplastics, MPAs, conservation and ocean technology. It adds 12 original ecological visual records, a searchable species encyclopedia, bounded biodiversity/eDNA laboratories and one clearly synthetic biodiversity-observation dataset.
 - The D19 batch adds 11 structured bilingual lesson packages covering swimming/water confidence, snorkeling, recreational/scientific/commercial diving distinctions, diving physics, pressure, human physiology, equipment identification, medical fitness, BOSIET/HUET awareness, PPE, hazard assessment, expedition preparation, fatigue, seasickness, environmental hazards, safety systems and role-specific career readiness. It adds 11 original safety visual records, pressure and buoyancy interactives, and a role-based readiness conversation surface.
+- The D20 batch adds 11 structured bilingual lesson packages covering scientific questions, hypotheses, literature and paper reading, study design, observational studies, sampling, bias, uncertainty, reproducibility, data management, ethics, permits, environmental responsibility, interdisciplinary teams, expedition objectives, instrument selection, logs, metadata, technical reporting and research communication. It adds 11 original research-methods visual records, a searchable scientific glossary, paper-reading workspace, experiment-planning tool, educational expedition planner, a provenance-labelled NOAA WOD teaching extract and a scientific-research portfolio.
 
 ## Phase 01 and Phase 02 completed
 
@@ -53,9 +54,9 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 187 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 198 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- One hundred and eighty-seven lessons now have authored packages: five reference lessons, eleven each for D01–D13, and eleven each for D16–D19. The remaining 77 curriculum manifest records are still blueprints.
+- One hundred and ninety-eight lessons now have authored packages: eleven integrated packages for each authored department D01–D13 and D16–D20, with five early packages also serving as the original reference lessons. The remaining 66 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
@@ -115,8 +116,9 @@
 | D-028 | D12 adds 11 offshore/subsea packages, 11 subsea visuals, route-survey and infrastructure-inspection laboratories and a labelled synthetic route/inspection dataset | Covers subsea infrastructure, survey, inspection, contractors, environmental/commercial trade-offs and career context without presenting simplified models as engineering approval, integrity decisions, repair instructions or universal requirements | Accepted |
 | D-029 | D13 adds 11 biology/ecology packages, 12 bounded ecological visuals, a sourced species-encyclopedia surface, biodiversity/eDNA laboratories and a labelled synthetic biodiversity dataset | Covers intuitive marine life, ecosystems, sampling, conservation and engineering interfaces while keeping taxonomy, imagery, ecological outcomes and AI-assisted identification explicitly reviewable | Accepted |
 | D-030 | D19 adds 11 diving-readiness packages, 11 safety visuals, pressure and buoyancy teaching models and a role-based readiness conversation | Separates water confidence, recreational/scientific/commercial pathways, medical fitness, offshore training and operational authorization while preventing unsafe procedural instruction | Accepted |
+| D-031 | D20 adds 11 research-methods packages, 11 evidence-workflow visuals, four local research laboratories, a NOAA WOD teaching extract and a scientific-research portfolio | Covers research planning and interdisciplinary expedition preparation while keeping educational planning separate from permits, ethics approvals, data access and maritime operations | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D19 packages, 11 safety visuals, pressure/buoyancy models, role-readiness prompts and official safety/medical/training sources together with the still-open earlier gates: verify safety and medical wording, scientific/commercial/recreational scope, BOSIET/HUET currency, risk examples, pressure units, fatigue/seasickness boundaries, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and non-operational limits. Do not begin D20, D14 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D20 packages, 11 research visuals, four research laboratories, NOAA WOD extract, templates and official methods/data/ethics/permit sources together with the still-open D01–D19 gates: verify method language, source passages, ethics and permit scope, observed-data provenance, unit examples, interdisciplinary role wording, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and educational-vs-operational limits. Do not begin D14, D15 or another phase until these review gates are recorded.
 

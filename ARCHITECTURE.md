@@ -1,8 +1,8 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 14 D19 Diving, Safety & Expedition Readiness authoring batch implemented and automatically validated; human safety, medical, regulatory-scope and accessibility review remains
-**Version:** 0.21.0
-**Date:** 2026-12-13
+**Status:** Phase 15 D20 Scientific Research & Expedition Planning authoring batch implemented and automatically validated; human methods, ethics, permit-scope and accessibility review remains
+**Version:** 0.22.0
+**Date:** 2026-12-14
 
 ## Architecture principles
 
@@ -133,6 +133,8 @@ The D12 offshore/subsea batch adds BOEM, ICPC/UNEP-WCMC, IMCA, operator-case and
 The D13 marine-biology batch adds WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and NOAA-hosted image references, twelve procedural ecological visuals, a local source-scoped species catalogue and three declared laboratory adapters in `src/components/MarineBiologyLaboratory.tsx`: species encyclopedia, biodiversity explorer and marine sampling/eDNA. Remote imagery is optional and always has a local SVG fallback; catalogue ranges are teaching or source-scoped records, and no species label, AI output, eDNA signal, biodiversity metric or MPA fraction is a field inventory, abundance estimate, legal determination, permit or conservation decision.
 
 The D19 diving-readiness batch adds official NOAA, AAUS, OSHA, OPITO, DAN, IMCA, IMO, CDC and USCG source references, eleven procedural safety visuals, and three declared laboratory adapters in `src/components/DivingLaboratory.tsx`: constant-density pressure, static buoyancy and role-based readiness prompts. All D19 surfaces stop at awareness and preparation; they do not provide decompression schedules, unsupervised emergency procedures, medical clearance, pressure-hull guidance, certification or dive authorization.
+
+The D20 scientific-research batch adds official open-science, rigor, ocean-data, metadata, scholarly-reporting, permit and biodiversity-quality source references, eleven procedural research visuals and four declared local adapters in `src/components/ResearchLaboratory.tsx`: the scientific glossary, paper-reading workspace, experiment planner and educational expedition planner. The D20 registry also carries four rows transcribed from an official NOAA WOD sample output with explicit observed-data provenance and limitations, plus a practical research portfolio and report templates. These tools support learning and evidence planning; they do not verify a paper, approve a study, grant a permit, create a maritime route or provide operational expedition planning.
 
 ## Offline and PWA strategy
 

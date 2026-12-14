@@ -1,0 +1,660 @@
+{
+  "contentType": "lesson",
+  "id": "D20-L4-M11-C01-L01",
+  "title": {
+    "en": "Open and Ethical Science",
+    "hinglish": "Open aur ethical science"
+  },
+  "departmentId": "D20",
+  "levelId": "D20-L4",
+  "moduleId": "D20-L4-M11",
+  "chapterId": "D20-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 76,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-RESEARCH-ETHICS",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Open and Ethical Science with a defined question, evidence path and explicit limitation.",
+      "hinglish": "Open aur ethical science ko defined question, evidence path aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Distinguish observed evidence, derived results, hypotheses, interpretations, permissions and operational decisions.",
+      "hinglish": "Observed evidence, derived results, hypotheses, interpretations, permissions aur operational decisions distinguish karo."
+    },
+    {
+      "en": "Use the worked example or laboratory prompt with units and state who owns the next real-world decision.",
+      "hinglish": "Worked example ya laboratory prompt ko units ke saath use karo aur state karo next real-world decision ka owner kaun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Ethical research asks not only “can we collect this?” but also “should we, who is affected, who owns the decision, and how will we reduce harm?” This lesson builds an evidence-aware research habit without claiming to approve a real expedition, permit or study.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Build the research idea",
+          "paragraphs": [
+            "Ethical research asks not only “can we collect this?” but also “should we, who is affected, who owns the decision, and how will we reduce harm?”",
+            "Open science can include open publications, data, code, methods, hardware and participation, but “as open as possible” still respects privacy, safety, intellectual property, threatened species, sacred knowledge, permits and local law."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Turn the idea into a record",
+          "paragraphs": [
+            "Before an expedition or analysis, document responsible investigators, conflicts, contributors, permits, environmental safeguards, access class, license, retention, correction path and who may approve a change."
+          ],
+          "bullets": [
+            "Name the observation, method, source and uncertainty before interpreting a result.",
+            "Separate measured, derived, simulated, illustrative, proposed and unknown items."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Use a transparent template",
+          "paragraphs": [
+            "Expedition summary template: objective | team/contributors | observations | environmental care | permits/conditions | data products | open/restricted reason | limitations | corrections/contact.",
+            "A template cannot grant consent, permit access, settle authorship disputes or approve an environmental impact. Those decisions belong to the responsible institution and authority."
+          ],
+          "bullets": [
+            "Record who owns the next decision: researcher, institution, data steward, permit authority, vessel team or reviewer.",
+            "Keep the educational plan separate from maritime operations, field authorization and institutional approval."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Ethical research sirf “kya hum collect kar sakte hain?” nahi poochti; “kya karna chahiye, kaun affected hai, decision ka owner kaun aur harm kaise reduce hoga?” bhi poochti hai. Yeh lesson evidence-aware research habit build karta hai, real expedition, permit ya study approve karne ka claim nahi karta.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Research idea build karo",
+          "paragraphs": [
+            "Ethical research sirf “kya hum collect kar sakte hain?” nahi poochti; “kya karna chahiye, kaun affected hai, decision ka owner kaun aur harm kaise reduce hoga?” bhi poochti hai.",
+            "Open science open publications, data, code, methods, hardware aur participation include kar sakta hai, par “as open as possible” privacy, safety, intellectual property, threatened species, sacred knowledge, permits aur local law respect karta hai."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Idea ko record mein badlo",
+          "paragraphs": [
+            "Expedition ya analysis se pehle responsible investigators, conflicts, contributors, permits, environmental safeguards, access class, license, retention, correction path aur change approve karne wale ko document karo."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle observation, method, source aur uncertainty name karo.",
+            "Measured, derived, simulated, illustrative, proposed aur unknown items separate rakho."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Transparent template use karo",
+          "paragraphs": [
+            "Expedition summary template: objective | team/contributors | observations | environmental care | permits/conditions | data products | open/restricted reason | limitations | corrections/contact.",
+            "Template consent, permit access, authorship dispute settle ya environmental impact approve nahi kar sakta. Yeh decisions responsible institution aur authority ke hote hain."
+          ],
+          "bullets": [
+            "Next decision ka owner record karo: researcher, institution, data steward, permit authority, vessel team ya reviewer.",
+            "Educational plan ko maritime operations, field authorization aur institutional approval se separate rakho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "research question",
+      "definition": {
+        "en": "A focused, answerable question that links an observation to a defined population, variable, scale and evidence plan.",
+        "hinglish": "Focused aur answerable question jo observation ko defined population, variable, scale aur evidence plan se link karta hai."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A testable, provisional explanation or prediction; it is not automatically a fact or a guarantee.",
+        "hinglish": "Testable provisional explanation ya prediction; automatically fact ya guarantee nahi."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Context that describes what a dataset means, how it was produced, who created it, when, where and under which conditions.",
+        "hinglish": "Dataset ka context: kya meaning hai, kaise bana, kisne, kab, kahan aur kin conditions mein."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability of another qualified person to understand and rerun a documented analysis or assess the same evidence.",
+        "hinglish": "Dusra qualified person documented analysis samajh aur rerun kar sake ya same evidence assess kar sake."
+      }
+    },
+    {
+      "term": "bias",
+      "definition": {
+        "en": "A systematic influence that shifts observations or conclusions away from the target quantity or question.",
+        "hinglish": "Systematic influence jo observation ya conclusion ko target quantity ya question se shift karta hai."
+      }
+    },
+    {
+      "term": "research permit",
+      "definition": {
+        "en": "An authorization defined by the relevant authority for a particular place, species, activity or resource; not a generic expedition pass.",
+        "hinglish": "Relevant authority ka specific place, species, activity ya resource ke liye authorization; generic expedition pass nahi."
+      }
+    },
+    {
+      "term": "research ethics",
+      "definition": {
+        "en": "A structured responsibility to protect people, communities, environments, data, contributors and scientific integrity.",
+        "hinglish": "People, communities, environments, data, contributors aur scientific integrity protect karne ki structured responsibility."
+      }
+    },
+    {
+      "term": "conflict of interest",
+      "definition": {
+        "en": "A relationship or activity that could influence, or appear to influence, scientific judgement and should be transparently disclosed.",
+        "hinglish": "Aisi relationship ya activity jo scientific judgement influence kar sakti ho ya aisa lag sakta ho; transparently disclose karna chahiye."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D20-M11-OPEN",
+      "latex": "O = n_{open} / n_{records}",
+      "caption": {
+        "en": "A teaching fraction of records intentionally made openly reusable under declared conditions.",
+        "hinglish": "Declared conditions ke under openly reusable records ka teaching fraction."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "O",
+          "name": {
+            "en": "open-record fraction",
+            "hinglish": "open-record fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "open records divided by total records",
+            "hinglish": "open records ko total records se divide kiya"
+          }
+        },
+        {
+          "symbol": "n_open",
+          "name": {
+            "en": "open records",
+            "hinglish": "open records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records with an access and reuse decision",
+            "hinglish": "access aur reuse decision wale records"
+          }
+        },
+        {
+          "symbol": "n_records",
+          "name": {
+            "en": "total records",
+            "hinglish": "total records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records in the project package",
+            "hinglish": "project package ke records"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D20-M11-OPEN",
+      "title": {
+        "en": "A responsible sharing inventory",
+        "hinglish": "Responsible sharing inventory"
+      },
+      "knownValues": [
+        {
+          "en": "n_open = 5 records",
+          "hinglish": "n_open = 5 records"
+        },
+        {
+          "en": "n_records = 6 records",
+          "hinglish": "n_records = 6 records"
+        }
+      ],
+      "steps": [
+        {
+          "en": "O = 5 / 6.",
+          "hinglish": "O = 5 / 6."
+        },
+        {
+          "en": "O ≈ 0.833; the sixth record needs a declared restricted-access reason, not silent omission.",
+          "hinglish": "O ≈ 0.833; sixth record ko silent omission ke bajay declared restricted-access reason chahiye."
+        }
+      ],
+      "result": {
+        "en": "The illustrative open-record fraction is 0.833.",
+        "hinglish": "Illustrative open-record fraction 0.833 hai."
+      },
+      "interpretation": {
+        "en": "The fraction is not an ethical score; responsible restriction can be the correct result for a record.",
+        "hinglish": "Fraction ethical score nahi; responsible restriction kisi record ke liye correct result ho sakta hai."
+      },
+      "significantFigures": {
+        "en": "Report three decimal places.",
+        "hinglish": "Three decimal places report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D20-M11",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect research decisions, evidence, uncertainty and responsible ownership.",
+        "hinglish": "Original visual research decisions, evidence, uncertainty aur responsible ownership ko connect karta hai."
+      },
+      "caption": {
+        "en": "Transparency with responsibility and environmental care",
+        "hinglish": "Responsibility aur environmental care ke saath transparency"
+      },
+      "altText": {
+        "en": "Simplified research-methods visual for Open and Ethical Science.",
+        "hinglish": "Open aur ethical science ke liye simplified research-methods visual."
+      },
+      "staticFallback": {
+        "en": "A responsible-open-science cycle from ethics and permissions to sharing, credit and correction.",
+        "hinglish": "Ethics/permissions se sharing, credit aur correction tak responsible open science cycle."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D20-M11"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D20-M11",
+      "type": "research-open-ethical-science",
+      "title": {
+        "en": "Transparency with responsibility and environmental care",
+        "hinglish": "Responsibility aur environmental care ke saath transparency"
+      },
+      "mechanism": {
+        "en": "Open science improves access and scrutiny while still requiring responsible limits for privacy, safety, intellectual property, threatened species, local knowledge, permits and environmental impact.",
+        "hinglish": "Open science access aur scrutiny improve karta hai, par privacy, safety, intellectual property, threatened species, local knowledge, permits aur environmental impact ke responsible limits bhi chahiye."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D20-M11-1",
+          "label": {
+            "en": "Plan ethics",
+            "hinglish": "Ethics plan karo"
+          },
+          "detail": {
+            "en": "Ethics begins before data collection and authorship.",
+            "hinglish": "Ethics data collection aur authorship se pehle start hoti hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D20-M11-2",
+          "label": {
+            "en": "Check permissions",
+            "hinglish": "Permissions check karo"
+          },
+          "detail": {
+            "en": "Permissions belong to the relevant authority and project.",
+            "hinglish": "Permissions relevant authority aur project ke paas hoti hain."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D20-M11-3",
+          "label": {
+            "en": "Share responsibly",
+            "hinglish": "Responsibly share karo"
+          },
+          "detail": {
+            "en": "Open data still needs access, privacy and environmental safeguards.",
+            "hinglish": "Open data ko access, privacy aur environmental safeguards phir bhi chahiye."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D20-M11-4",
+          "label": {
+            "en": "Correct and credit",
+            "hinglish": "Correct aur credit karo"
+          },
+          "detail": {
+            "en": "Contributors, errors and corrections should remain visible.",
+            "hinglish": "Contributors, errors aur corrections visible rehne chahiye."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion is optional and does not carry hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion optional hai aur hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "A responsible-open-science cycle from ethics and permissions to sharing, credit and correction.",
+        "hinglish": "Ethics/permissions se sharing, credit aur correction tak responsible open science cycle."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a conceptual relationship diagram and omits local institutional rules, field constraints, permits, ethics approvals and operational controls.",
+          "hinglish": "Visual conceptual relationship diagram hai; local institutional rules, field constraints, permits, ethics approvals aur operational controls omit karta hai."
+        },
+        {
+          "en": "A research plan becomes real only through responsible investigators, current source documents, approved methods and the authorities that own the work.",
+          "hinglish": "Research plan tabhi real hota hai jab responsible investigators, current source documents, approved methods aur work-owning authorities available hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Research methods connect oceanography, hydrography, robotics, biology, data science, engineering and expedition operations through shared evidence and metadata.",
+      "hinglish": "Research methods oceanography, hydrography, robotics, biology, data science, engineering aur expedition operations ko shared evidence aur metadata se connect karte hain."
+    },
+    {
+      "en": "A strong interdisciplinary team makes interfaces explicit: who observes, who validates, who archives, who interprets and who is authorized to decide.",
+      "hinglish": "Strong interdisciplinary team interfaces explicit banati hai: kaun observe, validate, archive, interpret aur authorized decision karega."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records and technical reports.",
+      "hinglish": "Examples mein papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records aur technical reports hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A hypothesis is a fact waiting to be confirmed.",
+        "hinglish": "Hypothesis confirm hone wali fact hoti hai."
+      },
+      "correction": {
+        "en": "A hypothesis is provisional and should be exposed to evidence that could support, weaken or contradict it.",
+        "hinglish": "Hypothesis provisional hoti hai aur evidence ke saamne rakhni chahiye jo support, weaken ya contradict kar sake."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More data automatically means better science.",
+        "hinglish": "More data automatically better science hota hai."
+      },
+      "correction": {
+        "en": "Data quality, coverage, metadata, bias, uncertainty and question-method fit matter as much as count.",
+        "hinglish": "Data quality, coverage, metadata, bias, uncertainty aur question-method fit count jitne hi important hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An educational expedition plan is an operational mission plan.",
+        "hinglish": "Educational expedition plan operational mission plan hota hai."
+      },
+      "correction": {
+        "en": "The planner is a learning storyboard; maritime operators, institutions and authorities own real operations and approvals.",
+        "hinglish": "Planner learning storyboard hai; real operations aur approvals maritime operators, institutions aur authorities own karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and laboratories use declared, simplified inputs and are not field measurements, peer review, permits or operational schedules.",
+      "hinglish": "Examples aur laboratories declared, simplified inputs use karte hain; field measurements, peer review, permits ya operational schedules nahi."
+    },
+    {
+      "en": "Local law, institution policy, funder rules, journal requirements, community protocols and environmental conditions may be stricter or different.",
+      "hinglish": "Local law, institution policy, funder rules, journal requirements, community protocols aur environmental conditions stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson or laboratory grants ethics approval, research permits, authorship, data access, vessel clearance or maritime operational authority.",
+      "hinglish": "Koi lesson ya laboratory ethics approval, research permits, authorship, data access, vessel clearance ya maritime operational authority grant nahi karta."
+    },
+    {
+      "en": "All D20 records remain needs-verification until human review checks source passages, methods language, bilingual naturalness, accessibility and project boundaries.",
+      "hinglish": "Source passages, methods language, bilingual naturalness, accessibility aur project boundaries ka human review hone tak sab D20 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Research project lead",
+      "classification": "Essential",
+      "reason": {
+        "en": "Own ethics, permissions, contributors, environmental safeguards and correction pathways.",
+        "hinglish": "Ethics, permissions, contributors, environmental safeguards aur correction pathways own karo."
+      }
+    },
+    {
+      "role": "Open-data curator",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Make access decisions, provenance, licenses and restrictions visible.",
+        "hinglish": "Access decisions, provenance, licenses aur restrictions visible banao."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D20-M11-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Open and Ethical Science.",
+        "hinglish": "Open aur ethical science ka worked-example result calculate karo."
+      },
+      "answer": 0.8333333333333334,
+      "unit": "fraction",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "The fraction is not an ethical score; responsible restriction can be the correct result for a record.",
+        "hinglish": "Fraction ethical score nahi; responsible restriction kisi record ke liye correct result ho sakta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "ASSESS-D20-M11-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one claim, approval or operational decision that this educational package cannot make.",
+        "hinglish": "Ek claim, approval ya operational decision name karo jo yeh educational package nahi kar sakta."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names a research lead, institution, data steward, ethics or permit authority, vessel/operations team or qualified reviewer as the responsible owner.",
+        "hinglish": "Strong answer research lead, institution, data steward, ethics/permit authority, vessel/operations team ya qualified reviewer ko responsible owner name karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Good research matches the question, method, sampling, metadata, analysis and communication to the claim.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility and authorship are part of the evidence record.",
+      "Educational plans and laboratories support preparation; responsible investigators, institutions, authorities and maritime operators own real approvals and operations."
+    ],
+    "hinglish": [
+      "Good research question, method, sampling, metadata, analysis aur communication ko claim se match karta hai.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility aur authorship evidence record ka part hain.",
+      "Educational plans aur laboratories preparation support karte hain; real approvals aur operations responsible investigators, institutions, authorities aur maritime operators own karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D20-M11-1",
+      "front": {
+        "en": "What is the difference between a question and a hypothesis?",
+        "hinglish": "Question aur hypothesis mein difference kya hai?"
+      },
+      "back": {
+        "en": "A question defines what evidence is needed; a hypothesis is a provisional explanation or prediction that can be tested.",
+        "hinglish": "Question batata hai kaunsa evidence chahiye; hypothesis testable provisional explanation ya prediction hoti hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M11-2",
+      "front": {
+        "en": "Why does metadata matter?",
+        "hinglish": "Metadata kyun important hai?"
+      },
+      "back": {
+        "en": "It preserves the meaning, origin, units, timing, method, quality and reuse conditions of a data item.",
+        "hinglish": "Metadata data item ka meaning, origin, units, timing, method, quality aur reuse conditions preserve karta hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M11-3",
+      "front": {
+        "en": "Who owns a real expedition approval?",
+        "hinglish": "Real expedition approval ka owner kaun hai?"
+      },
+      "back": {
+        "en": "The responsible institution, permit authority, vessel/platform operator and qualified project team according to the actual jurisdiction and task.",
+        "hinglish": "Actual jurisdiction aur task ke hisaab se responsible institution, permit authority, vessel/platform operator aur qualified project team."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D20-UNESCO-OPEN-SCIENCE",
+      "authority": "UNESCO",
+      "title": "Recommendation on Open Science",
+      "urlOrDoi": "https://www.unesco.org/en/open-science/about",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2021",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-OPEN",
+        "CLAIM-D20-REPRODUCIBILITY",
+        "CLAIM-D20-EQUITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "An international open-science framework; it is not a local university policy, permit or journal submission rule.",
+        "hinglish": "International open-science framework hai; local university policy, permit ya journal submission rule nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-NOAA-PERMITS",
+      "authority": "NOAA Fisheries",
+      "title": "Permits and Forms",
+      "urlOrDoi": "https://www.fisheries.noaa.gov/permits-and-forms",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-PERMITS",
+        "CLAIM-D20-ENVIRONMENT"
+      ],
+      "scopeAndLimitations": {
+        "en": "A U.S. protected-resources permit portal illustrating authorization scope; actual requirements depend on location, species, activity and jurisdiction.",
+        "hinglish": "U.S. protected-resources permit portal authorization scope illustrate karta hai; actual requirements location, species, activity aur jurisdiction par depend karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-ICMJE-RECOMMENDATIONS",
+      "authority": "International Committee of Medical Journal Editors",
+      "title": "Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work",
+      "urlOrDoi": "https://www.icmje.org/recommendations/?lang=En",
+      "sourceType": "technical-doc",
+      "publicationOrVersionDate": "2026",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-REPORTING",
+        "CLAIM-D20-AUTHORSHIP",
+        "CLAIM-D20-CONFLICTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "A journal-recommendation example, primarily for medical journals; it is used for reporting concepts, not as an ocean-research mandate.",
+        "hinglish": "Primarily medical journals ke liye journal-recommendation example; reporting concepts ke liye hai, ocean-research mandate nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-OBIS-QC",
+      "authority": "Ocean Biodiversity Information System",
+      "title": "Quality control",
+      "urlOrDoi": "https://www.obis.org/data/quality/",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DATA",
+        "CLAIM-D20-METADATA",
+        "CLAIM-D20-QUALITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "OBIS marine-biodiversity data-quality and Darwin Core context; it is not a complete quality-control recipe for every dataset.",
+        "hinglish": "OBIS marine-biodiversity data-quality aur Darwin Core context; har dataset ke liye complete QC recipe nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D20 authored batch: official open-science, research-rigor, ocean-data, metadata, permits, biodiversity-quality and scholarly-reporting sources were checked; human methods, ethics, bilingual, accessibility, local-jurisdiction and educational-vs-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D10-L4-M11-C01-L01",
+    "D11-L4-M11-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

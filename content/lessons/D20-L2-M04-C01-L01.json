@@ -1,0 +1,734 @@
+{
+  "contentType": "lesson",
+  "id": "D20-L2-M04-C01-L01",
+  "title": {
+    "en": "Study Design",
+    "hinglish": "Study design"
+  },
+  "departmentId": "D20",
+  "levelId": "D20-L2",
+  "moduleId": "D20-L2-M04",
+  "chapterId": "D20-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 48,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Study Design with a defined question, evidence path and explicit limitation.",
+      "hinglish": "Study design ko defined question, evidence path aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Distinguish observed evidence, derived results, hypotheses, interpretations, permissions and operational decisions.",
+      "hinglish": "Observed evidence, derived results, hypotheses, interpretations, permissions aur operational decisions distinguish karo."
+    },
+    {
+      "en": "Use the worked example or laboratory prompt with units and state who owns the next real-world decision.",
+      "hinglish": "Worked example ya laboratory prompt ko units ke saath use karo aur state karo next real-world decision ka owner kaun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Design is the bridge between a question and a defensible claim. Begin by asking whether the study is exploratory, descriptive, comparative, predictive or causal. This lesson builds an evidence-aware research habit without claiming to approve a real expedition, permit or study.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Build the research idea",
+          "paragraphs": [
+            "Design is the bridge between a question and a defensible claim. Begin by asking whether the study is exploratory, descriptive, comparative, predictive or causal.",
+            "A controlled experiment assigns or manipulates a factor under a defined protocol; an observational study records naturally occurring variation. Neither is automatically superior: the design must fit the question and ethics."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Turn the idea into a record",
+          "paragraphs": [
+            "Pre-specify the unit of observation, exposure or treatment, outcome, comparison, replication, exclusion rule, analysis and stop condition. State likely confounders before looking at the result."
+          ],
+          "bullets": [
+            "Name the observation, method, source and uncertainty before interpreting a result.",
+            "Separate measured, derived, simulated, illustrative, proposed and unknown items."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Use a transparent template",
+          "paragraphs": [
+            "Study-plan template: question | design | units | variables | comparison | sampling | bias controls | analysis | ethics/permits | limitations.",
+            "Randomization, controls or a large sample do not rescue a poorly defined variable or an invalid measurement. Also, a non-significant result is not proof that no effect exists."
+          ],
+          "bullets": [
+            "Record who owns the next decision: researcher, institution, data steward, permit authority, vessel team or reviewer.",
+            "Keep the educational plan separate from maritime operations, field authorization and institutional approval."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Design question aur defensible claim ke beech bridge hai. Pehle poochho study exploratory, descriptive, comparative, predictive ya causal hai. Yeh lesson evidence-aware research habit build karta hai, real expedition, permit ya study approve karne ka claim nahi karta.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Research idea build karo",
+          "paragraphs": [
+            "Design question aur defensible claim ke beech bridge hai. Pehle poochho study exploratory, descriptive, comparative, predictive ya causal hai.",
+            "Controlled experiment defined protocol ke under factor assign ya manipulate karta hai; observational study naturally occurring variation record karta hai. Koi automatically superior nahi; design question aur ethics fit hona chahiye."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Idea ko record mein badlo",
+          "paragraphs": [
+            "Unit of observation, exposure/treatment, outcome, comparison, replication, exclusion rule, analysis aur stop condition pehle specify karo. Result dekhne se pehle confounders state karo."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle observation, method, source aur uncertainty name karo.",
+            "Measured, derived, simulated, illustrative, proposed aur unknown items separate rakho."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Transparent template use karo",
+          "paragraphs": [
+            "Study-plan template: question | design | units | variables | comparison | sampling | bias controls | analysis | ethics/permits | limitations.",
+            "Randomization, controls ya large sample poorly defined variable ya invalid measurement ko rescue nahi karte. Non-significant result no effect ka proof nahi."
+          ],
+          "bullets": [
+            "Next decision ka owner record karo: researcher, institution, data steward, permit authority, vessel team ya reviewer.",
+            "Educational plan ko maritime operations, field authorization aur institutional approval se separate rakho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "research question",
+      "definition": {
+        "en": "A focused, answerable question that links an observation to a defined population, variable, scale and evidence plan.",
+        "hinglish": "Focused aur answerable question jo observation ko defined population, variable, scale aur evidence plan se link karta hai."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A testable, provisional explanation or prediction; it is not automatically a fact or a guarantee.",
+        "hinglish": "Testable provisional explanation ya prediction; automatically fact ya guarantee nahi."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Context that describes what a dataset means, how it was produced, who created it, when, where and under which conditions.",
+        "hinglish": "Dataset ka context: kya meaning hai, kaise bana, kisne, kab, kahan aur kin conditions mein."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability of another qualified person to understand and rerun a documented analysis or assess the same evidence.",
+        "hinglish": "Dusra qualified person documented analysis samajh aur rerun kar sake ya same evidence assess kar sake."
+      }
+    },
+    {
+      "term": "bias",
+      "definition": {
+        "en": "A systematic influence that shifts observations or conclusions away from the target quantity or question.",
+        "hinglish": "Systematic influence jo observation ya conclusion ko target quantity ya question se shift karta hai."
+      }
+    },
+    {
+      "term": "research permit",
+      "definition": {
+        "en": "An authorization defined by the relevant authority for a particular place, species, activity or resource; not a generic expedition pass.",
+        "hinglish": "Relevant authority ka specific place, species, activity ya resource ke liye authorization; generic expedition pass nahi."
+      }
+    },
+    {
+      "term": "confounder",
+      "definition": {
+        "en": "A variable related to both the apparent exposure and outcome that can distort an association.",
+        "hinglish": "Aisa variable jo apparent exposure aur outcome dono se related ho kar association distort kar sakta hai."
+      }
+    },
+    {
+      "term": "replication",
+      "definition": {
+        "en": "Independent or repeated observations that test how stable a result is under the declared design.",
+        "hinglish": "Independent ya repeated observations jo declared design mein result ki stability test karein."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D20-M04-MEAN",
+      "latex": "\\bar{x} = (1/n) \\sum_{i=1}^{n} x_i",
+      "caption": {
+        "en": "The arithmetic mean of n recorded values.",
+        "hinglish": "n recorded values ka arithmetic mean."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "x̄",
+          "name": {
+            "en": "sample mean",
+            "hinglish": "sample mean"
+          },
+          "unit": "same unit as x",
+          "meaning": {
+            "en": "average of the recorded values",
+            "hinglish": "recorded values ka average"
+          }
+        },
+        {
+          "symbol": "x_i",
+          "name": {
+            "en": "observation i",
+            "hinglish": "observation i"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "one observation in the sample",
+            "hinglish": "sample ka ek observation"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "sample count",
+            "hinglish": "sample count"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "number of observations included",
+            "hinglish": "included observations ki sankhya"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D20-M04-MEAN",
+      "title": {
+        "en": "Comparing three teaching observations",
+        "hinglish": "Three teaching observations compare karna"
+      },
+      "knownValues": [
+        {
+          "en": "x₁ = 8, x₂ = 10, x₃ = 12 units",
+          "hinglish": "x₁ = 8, x₂ = 10, x₃ = 12 units"
+        }
+      ],
+      "steps": [
+        {
+          "en": "x̄ = (8 + 10 + 12) / 3.",
+          "hinglish": "x̄ = (8 + 10 + 12) / 3."
+        },
+        {
+          "en": "x̄ = 10 units; the spread and design still need reporting.",
+          "hinglish": "x̄ = 10 units; spread aur design abhi report karna hai."
+        }
+      ],
+      "result": {
+        "en": "The illustrative mean is 10 units.",
+        "hinglish": "Illustrative mean 10 units hai."
+      },
+      "interpretation": {
+        "en": "A mean summarizes these records; it does not establish causality or represent an unmeasured population.",
+        "hinglish": "Mean records summarize karta hai; causality ya unmeasured population represent nahi karta."
+      },
+      "significantFigures": {
+        "en": "Report the same unit as the observations.",
+        "hinglish": "Observations ki same unit report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D20-M04",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect research decisions, evidence, uncertainty and responsible ownership.",
+        "hinglish": "Original visual research decisions, evidence, uncertainty aur responsible ownership ko connect karta hai."
+      },
+      "caption": {
+        "en": "Design choices connect claims to evidence",
+        "hinglish": "Design choices claims ko evidence se connect karte hain"
+      },
+      "altText": {
+        "en": "Simplified research-methods visual for Study Design.",
+        "hinglish": "Study design ke liye simplified research-methods visual."
+      },
+      "staticFallback": {
+        "en": "A claim-to-design ladder showing comparison, replication and inference boundaries.",
+        "hinglish": "Comparison, replication aur inference boundaries dikhati claim-to-design ladder."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D20-M04"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D20-M04",
+      "type": "research-experiment-design",
+      "title": {
+        "en": "Design choices connect claims to evidence",
+        "hinglish": "Design choices claims ko evidence se connect karte hain"
+      },
+      "mechanism": {
+        "en": "Experimental and observational designs answer different questions; controls, comparison groups, replication and explicit exclusions determine what can be inferred.",
+        "hinglish": "Experimental aur observational designs different questions answer karte hain; controls, comparison groups, replication aur explicit exclusions inference decide karte hain."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D20-M04-1",
+          "label": {
+            "en": "Claim",
+            "hinglish": "Claim"
+          },
+          "detail": {
+            "en": "A stronger causal claim needs a design that addresses alternatives.",
+            "hinglish": "Stronger causal claim ko alternatives address karne wala design chahiye."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D20-M04-2",
+          "label": {
+            "en": "Design choice",
+            "hinglish": "Design choice"
+          },
+          "detail": {
+            "en": "Observational designs measure without assigning the exposure.",
+            "hinglish": "Observational design exposure assign kiye bina measure karta hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D20-M04-3",
+          "label": {
+            "en": "Comparison and replication",
+            "hinglish": "Comparison aur replication"
+          },
+          "detail": {
+            "en": "Replication and controls expose variability and competing explanations.",
+            "hinglish": "Replication aur controls variability aur competing explanations expose karte hain."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D20-M04-4",
+          "label": {
+            "en": "Inference boundary",
+            "hinglish": "Inference boundary"
+          },
+          "detail": {
+            "en": "The conclusion must match the design, sample and analysis.",
+            "hinglish": "Conclusion design, sample aur analysis se match hona chahiye."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion is optional and does not carry hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion optional hai aur hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "A claim-to-design ladder showing comparison, replication and inference boundaries.",
+        "hinglish": "Comparison, replication aur inference boundaries dikhati claim-to-design ladder."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a conceptual relationship diagram and omits local institutional rules, field constraints, permits, ethics approvals and operational controls.",
+          "hinglish": "Visual conceptual relationship diagram hai; local institutional rules, field constraints, permits, ethics approvals aur operational controls omit karta hai."
+        },
+        {
+          "en": "A research plan becomes real only through responsible investigators, current source documents, approved methods and the authorities that own the work.",
+          "hinglish": "Research plan tabhi real hota hai jab responsible investigators, current source documents, approved methods aur work-owning authorities available hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D20-EXPERIMENT-PLANNING",
+      "kind": "experiment-planning",
+      "title": {
+        "en": "Experiment planning tool",
+        "hinglish": "Experiment planning tool"
+      },
+      "purpose": {
+        "en": "Select an educational study design and inspect the variables, comparisons and bias controls it would need.",
+        "hinglish": "Educational study design select karo aur required variables, comparisons aur bias controls inspect karo."
+      },
+      "instructions": [
+        {
+          "en": "Choose an exploratory, observational or controlled design.",
+          "hinglish": "Exploratory, observational ya controlled design choose karo."
+        },
+        {
+          "en": "Adjust the toy number of replicates and variables.",
+          "hinglish": "Toy replicates aur variables ki sankhya adjust karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "design",
+          "label": {
+            "en": "Study design",
+            "hinglish": "Study design"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "observational",
+          "unit": "",
+          "options": [
+            {
+              "value": "observational",
+              "label": {
+                "en": "Observational study",
+                "hinglish": "Observational study"
+              }
+            },
+            {
+              "value": "controlled",
+              "label": {
+                "en": "Controlled comparison",
+                "hinglish": "Controlled comparison"
+              }
+            },
+            {
+              "value": "time-series",
+              "label": {
+                "en": "Time-series observation",
+                "hinglish": "Time-series observation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "replicates",
+          "label": {
+            "en": "Replicates",
+            "hinglish": "Replicates"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "defaultValue": 3,
+          "unit": "records"
+        },
+        {
+          "id": "variables",
+          "label": {
+            "en": "Measured variables",
+            "hinglish": "Measured variables"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "defaultValue": 3,
+          "unit": "variables"
+        }
+      ],
+      "staticFallback": {
+        "en": "A planning table with design, variables, replication and bias-control prompts.",
+        "hinglish": "Design, variables, replication aur bias-control prompts wali planning table."
+      },
+      "assumptions": [
+        {
+          "en": "The inputs are planning prompts, not a power calculation.",
+          "hinglish": "Inputs planning prompts hain, power calculation nahi."
+        },
+        {
+          "en": "The learner declares the claim before the design.",
+          "hinglish": "Learner design se pehle claim declare karta hai."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No sample-size guarantee, permit, ethics approval or field protocol is produced.",
+          "hinglish": "Sample-size guarantee, permit, ethics approval ya field protocol produce nahi hota."
+        },
+        {
+          "en": "Do not treat the tool as authorization to conduct research.",
+          "hinglish": "Tool ko research conduct karne ki authorization mat samjho."
+        }
+      ],
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Research methods connect oceanography, hydrography, robotics, biology, data science, engineering and expedition operations through shared evidence and metadata.",
+      "hinglish": "Research methods oceanography, hydrography, robotics, biology, data science, engineering aur expedition operations ko shared evidence aur metadata se connect karte hain."
+    },
+    {
+      "en": "A strong interdisciplinary team makes interfaces explicit: who observes, who validates, who archives, who interprets and who is authorized to decide.",
+      "hinglish": "Strong interdisciplinary team interfaces explicit banati hai: kaun observe, validate, archive, interpret aur authorized decision karega."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records and technical reports.",
+      "hinglish": "Examples mein papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records aur technical reports hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A hypothesis is a fact waiting to be confirmed.",
+        "hinglish": "Hypothesis confirm hone wali fact hoti hai."
+      },
+      "correction": {
+        "en": "A hypothesis is provisional and should be exposed to evidence that could support, weaken or contradict it.",
+        "hinglish": "Hypothesis provisional hoti hai aur evidence ke saamne rakhni chahiye jo support, weaken ya contradict kar sake."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More data automatically means better science.",
+        "hinglish": "More data automatically better science hota hai."
+      },
+      "correction": {
+        "en": "Data quality, coverage, metadata, bias, uncertainty and question-method fit matter as much as count.",
+        "hinglish": "Data quality, coverage, metadata, bias, uncertainty aur question-method fit count jitne hi important hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An educational expedition plan is an operational mission plan.",
+        "hinglish": "Educational expedition plan operational mission plan hota hai."
+      },
+      "correction": {
+        "en": "The planner is a learning storyboard; maritime operators, institutions and authorities own real operations and approvals.",
+        "hinglish": "Planner learning storyboard hai; real operations aur approvals maritime operators, institutions aur authorities own karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and laboratories use declared, simplified inputs and are not field measurements, peer review, permits or operational schedules.",
+      "hinglish": "Examples aur laboratories declared, simplified inputs use karte hain; field measurements, peer review, permits ya operational schedules nahi."
+    },
+    {
+      "en": "Local law, institution policy, funder rules, journal requirements, community protocols and environmental conditions may be stricter or different.",
+      "hinglish": "Local law, institution policy, funder rules, journal requirements, community protocols aur environmental conditions stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson or laboratory grants ethics approval, research permits, authorship, data access, vessel clearance or maritime operational authority.",
+      "hinglish": "Koi lesson ya laboratory ethics approval, research permits, authorship, data access, vessel clearance ya maritime operational authority grant nahi karta."
+    },
+    {
+      "en": "All D20 records remain needs-verification until human review checks source passages, methods language, bilingual naturalness, accessibility and project boundaries.",
+      "hinglish": "Source passages, methods language, bilingual naturalness, accessibility aur project boundaries ka human review hone tak sab D20 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Research scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Match design and inference to the claim rather than copying a familiar method.",
+        "hinglish": "Familiar method copy karne ke bajay design aur inference ko claim se match karo."
+      }
+    },
+    {
+      "role": "Marine data scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Make confounders, comparison groups and analysis choices explicit.",
+        "hinglish": "Confounders, comparison groups aur analysis choices explicit rakho."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D20-M04-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Study Design.",
+        "hinglish": "Study design ka worked-example result calculate karo."
+      },
+      "answer": 10,
+      "unit": "units",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "A mean summarizes these records; it does not establish causality or represent an unmeasured population.",
+        "hinglish": "Mean records summarize karta hai; causality ya unmeasured population represent nahi karta."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "ASSESS-D20-M04-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one claim, approval or operational decision that this educational package cannot make.",
+        "hinglish": "Ek claim, approval ya operational decision name karo jo yeh educational package nahi kar sakta."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names a research lead, institution, data steward, ethics or permit authority, vessel/operations team or qualified reviewer as the responsible owner.",
+        "hinglish": "Strong answer research lead, institution, data steward, ethics/permit authority, vessel/operations team ya qualified reviewer ko responsible owner name karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Good research matches the question, method, sampling, metadata, analysis and communication to the claim.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility and authorship are part of the evidence record.",
+      "Educational plans and laboratories support preparation; responsible investigators, institutions, authorities and maritime operators own real approvals and operations."
+    ],
+    "hinglish": [
+      "Good research question, method, sampling, metadata, analysis aur communication ko claim se match karta hai.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility aur authorship evidence record ka part hain.",
+      "Educational plans aur laboratories preparation support karte hain; real approvals aur operations responsible investigators, institutions, authorities aur maritime operators own karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D20-M04-1",
+      "front": {
+        "en": "What is the difference between a question and a hypothesis?",
+        "hinglish": "Question aur hypothesis mein difference kya hai?"
+      },
+      "back": {
+        "en": "A question defines what evidence is needed; a hypothesis is a provisional explanation or prediction that can be tested.",
+        "hinglish": "Question batata hai kaunsa evidence chahiye; hypothesis testable provisional explanation ya prediction hoti hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M04-2",
+      "front": {
+        "en": "Why does metadata matter?",
+        "hinglish": "Metadata kyun important hai?"
+      },
+      "back": {
+        "en": "It preserves the meaning, origin, units, timing, method, quality and reuse conditions of a data item.",
+        "hinglish": "Metadata data item ka meaning, origin, units, timing, method, quality aur reuse conditions preserve karta hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M04-3",
+      "front": {
+        "en": "Who owns a real expedition approval?",
+        "hinglish": "Real expedition approval ka owner kaun hai?"
+      },
+      "back": {
+        "en": "The responsible institution, permit authority, vessel/platform operator and qualified project team according to the actual jurisdiction and task.",
+        "hinglish": "Actual jurisdiction aur task ke hisaab se responsible institution, permit authority, vessel/platform operator aur qualified project team."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D20-NIH-RIGOR",
+      "authority": "National Institutes of Health",
+      "title": "Scientific Rigor and Reproducibility",
+      "urlOrDoi": "https://oir.nih.gov/system/files/media/file/2026-09/guidelines-conduct_research.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2026",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DESIGN",
+        "CLAIM-D20-BIAS",
+        "CLAIM-D20-REPRODUCIBILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIH research-rigor guidance used as a transparent example of methods, controls, documentation and reproducibility; it is not an ocean-specific regulation.",
+        "hinglish": "NIH research-rigor guidance methods, controls, documentation aur reproducibility ka transparent example hai; ocean-specific regulation nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-OCEAN-BEST-PRACTICES",
+      "authority": "IOC Ocean Best Practices System",
+      "title": "Ocean Best Practices System",
+      "urlOrDoi": "https://oceanbestpractices.org/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-METHODS",
+        "CLAIM-D20-INTERDISCIPLINARY"
+      ],
+      "scopeAndLimitations": {
+        "en": "A community repository and practice system for ocean methods; a repository entry is not automatically the correct method for every project.",
+        "hinglish": "Ocean methods ka community repository hai; repository entry har project ke liye automatically correct method nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-UNESCO-OPEN-SCIENCE",
+      "authority": "UNESCO",
+      "title": "Recommendation on Open Science",
+      "urlOrDoi": "https://www.unesco.org/en/open-science/about",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2021",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-OPEN",
+        "CLAIM-D20-REPRODUCIBILITY",
+        "CLAIM-D20-EQUITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "An international open-science framework; it is not a local university policy, permit or journal submission rule.",
+        "hinglish": "International open-science framework hai; local university policy, permit ya journal submission rule nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D20 authored batch: official open-science, research-rigor, ocean-data, metadata, permits, biodiversity-quality and scholarly-reporting sources were checked; human methods, ethics, bilingual, accessibility, local-jurisdiction and educational-vs-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D10-L4-M11-C01-L01",
+    "D11-L4-M11-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

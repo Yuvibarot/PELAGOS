@@ -1,0 +1,749 @@
+{
+  "contentType": "lesson",
+  "id": "D20-L3-M08-C01-L01",
+  "title": {
+    "en": "Reproducible Workflows",
+    "hinglish": "Reproducible workflows"
+  },
+  "departmentId": "D20",
+  "levelId": "D20-L3",
+  "moduleId": "D20-L3-M08",
+  "chapterId": "D20-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Reproducible Workflows with a defined question, evidence path and explicit limitation.",
+      "hinglish": "Reproducible workflows ko defined question, evidence path aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Distinguish observed evidence, derived results, hypotheses, interpretations, permissions and operational decisions.",
+      "hinglish": "Observed evidence, derived results, hypotheses, interpretations, permissions aur operational decisions distinguish karo."
+    },
+    {
+      "en": "Use the worked example or laboratory prompt with units and state who owns the next real-world decision.",
+      "hinglish": "Worked example ya laboratory prompt ko units ke saath use karo aur state karo next real-world decision ka owner kaun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Reproducibility is a workflow property, not a promise that every ocean process can be repeated exactly. Weather, ecosystems and instruments change; the record should still make the analysis inspectable. This lesson builds an evidence-aware research habit without claiming to approve a real expedition, permit or study.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Build the research idea",
+          "paragraphs": [
+            "Reproducibility is a workflow property, not a promise that every ocean process can be repeated exactly. Weather, ecosystems and instruments change; the record should still make the analysis inspectable.",
+            "Keep raw files immutable, write a data dictionary, record software or spreadsheet versions, store transformation steps, preserve quality flags and distinguish observed, derived, simulated and illustrative outputs."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Turn the idea into a record",
+          "paragraphs": [
+            "A minimal research repository can contain README, data/raw, data/derived, metadata, methods, analysis, figures, report, change log and a license or access note."
+          ],
+          "bullets": [
+            "Name the observation, method, source and uncertainty before interpreting a result.",
+            "Separate measured, derived, simulated, illustrative, proposed and unknown items."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Use a transparent template",
+          "paragraphs": [
+            "Technical report template: question | source/data | methods | quality/uncertainty | result | interpretation | limitation | reproducibility note | references.",
+            "Open does not mean unrestricted. Privacy, security, intellectual property, threatened species, local community knowledge and permit conditions can constrain sharing."
+          ],
+          "bullets": [
+            "Record who owns the next decision: researcher, institution, data steward, permit authority, vessel team or reviewer.",
+            "Keep the educational plan separate from maritime operations, field authorization and institutional approval."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Reproducibility workflow property hai, har ocean process exactly repeat hoga aisa promise nahi. Weather, ecosystems aur instruments change hote hain; record phir bhi analysis inspectable banaye. Yeh lesson evidence-aware research habit build karta hai, real expedition, permit ya study approve karne ka claim nahi karta.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Research idea build karo",
+          "paragraphs": [
+            "Reproducibility workflow property hai, har ocean process exactly repeat hoga aisa promise nahi. Weather, ecosystems aur instruments change hote hain; record phir bhi analysis inspectable banaye.",
+            "Raw files immutable rakho, data dictionary likho, software/spreadsheet versions record karo, transformations store karo, quality flags preserve karo aur observed, derived, simulated, illustrative outputs separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Idea ko record mein badlo",
+          "paragraphs": [
+            "Minimal research repository mein README, data/raw, data/derived, metadata, methods, analysis, figures, report, change log aur license/access note ho sakta hai."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle observation, method, source aur uncertainty name karo.",
+            "Measured, derived, simulated, illustrative, proposed aur unknown items separate rakho."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Transparent template use karo",
+          "paragraphs": [
+            "Technical report template: question | source/data | methods | quality/uncertainty | result | interpretation | limitation | reproducibility note | references.",
+            "Open ka matlab unrestricted nahi. Privacy, security, intellectual property, threatened species, local community knowledge aur permit conditions sharing constrain kar sakte hain."
+          ],
+          "bullets": [
+            "Next decision ka owner record karo: researcher, institution, data steward, permit authority, vessel team ya reviewer.",
+            "Educational plan ko maritime operations, field authorization aur institutional approval se separate rakho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "research question",
+      "definition": {
+        "en": "A focused, answerable question that links an observation to a defined population, variable, scale and evidence plan.",
+        "hinglish": "Focused aur answerable question jo observation ko defined population, variable, scale aur evidence plan se link karta hai."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A testable, provisional explanation or prediction; it is not automatically a fact or a guarantee.",
+        "hinglish": "Testable provisional explanation ya prediction; automatically fact ya guarantee nahi."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Context that describes what a dataset means, how it was produced, who created it, when, where and under which conditions.",
+        "hinglish": "Dataset ka context: kya meaning hai, kaise bana, kisne, kab, kahan aur kin conditions mein."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability of another qualified person to understand and rerun a documented analysis or assess the same evidence.",
+        "hinglish": "Dusra qualified person documented analysis samajh aur rerun kar sake ya same evidence assess kar sake."
+      }
+    },
+    {
+      "term": "bias",
+      "definition": {
+        "en": "A systematic influence that shifts observations or conclusions away from the target quantity or question.",
+        "hinglish": "Systematic influence jo observation ya conclusion ko target quantity ya question se shift karta hai."
+      }
+    },
+    {
+      "term": "research permit",
+      "definition": {
+        "en": "An authorization defined by the relevant authority for a particular place, species, activity or resource; not a generic expedition pass.",
+        "hinglish": "Relevant authority ka specific place, species, activity ya resource ke liye authorization; generic expedition pass nahi."
+      }
+    },
+    {
+      "term": "data dictionary",
+      "definition": {
+        "en": "A field-by-field description of names, units, meanings, missing values and allowed codes.",
+        "hinglish": "Names, units, meanings, missing values aur allowed codes ka field-by-field description."
+      }
+    },
+    {
+      "term": "versioned workflow",
+      "definition": {
+        "en": "A workflow whose inputs, transformations and outputs are associated with identifiable versions.",
+        "hinglish": "Aisa workflow jiske inputs, transformations aur outputs identifiable versions se associated hon."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D20-M08-REPRO",
+      "latex": "P_r = n_{reproducible} / n_{total}",
+      "caption": {
+        "en": "A teaching fraction of workflow records that can be rerun or inspected.",
+        "hinglish": "Rerun ya inspect ho sakne wale workflow records ka teaching fraction."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "P_r",
+          "name": {
+            "en": "workflow evidence fraction",
+            "hinglish": "workflow evidence fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "records with enough evidence divided by total required records",
+            "hinglish": "enough evidence wale records ko total required records se divide kiya"
+          }
+        },
+        {
+          "symbol": "n_reproducible",
+          "name": {
+            "en": "inspectable records",
+            "hinglish": "inspectable records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records with source, method and version evidence",
+            "hinglish": "source, method aur version evidence wale records"
+          }
+        },
+        {
+          "symbol": "n_total",
+          "name": {
+            "en": "required records",
+            "hinglish": "required records"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "records expected by the project template",
+            "hinglish": "project template ke expected records"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D20-M08-REPRO",
+      "title": {
+        "en": "Checking a small research package",
+        "hinglish": "Small research package check"
+      },
+      "knownValues": [
+        {
+          "en": "n_reproducible = 9 records",
+          "hinglish": "n_reproducible = 9 records"
+        },
+        {
+          "en": "n_total = 12 required records",
+          "hinglish": "n_total = 12 required records"
+        }
+      ],
+      "steps": [
+        {
+          "en": "P_r = 9 / 12.",
+          "hinglish": "P_r = 9 / 12."
+        },
+        {
+          "en": "P_r = 0.75; list the three missing records rather than filling them with guesses.",
+          "hinglish": "P_r = 0.75; teen missing records list karo, guesses se fill mat karo."
+        }
+      ],
+      "result": {
+        "en": "The illustrative workflow evidence fraction is 0.75.",
+        "hinglish": "Illustrative workflow evidence fraction 0.75 hai."
+      },
+      "interpretation": {
+        "en": "This is a checklist fraction, not a scientific reproducibility certificate or a data-quality score.",
+        "hinglish": "Yeh checklist fraction hai, scientific reproducibility certificate ya data-quality score nahi."
+      },
+      "significantFigures": {
+        "en": "Report two decimal places.",
+        "hinglish": "Two decimal places report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D20-M08",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect research decisions, evidence, uncertainty and responsible ownership.",
+        "hinglish": "Original visual research decisions, evidence, uncertainty aur responsible ownership ko connect karta hai."
+      },
+      "caption": {
+        "en": "From raw observation to a recoverable result",
+        "hinglish": "Raw observation se recoverable result tak"
+      },
+      "altText": {
+        "en": "Simplified research-methods visual for Reproducible Workflows.",
+        "hinglish": "Reproducible workflows ke liye simplified research-methods visual."
+      },
+      "staticFallback": {
+        "en": "A reproducible data lifecycle from source and raw records to derived output and archive.",
+        "hinglish": "Source/raw records se derived output aur archive tak reproducible data lifecycle."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D20-M08"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D20-M08",
+      "type": "research-reproducible-workflow",
+      "title": {
+        "en": "From raw observation to a recoverable result",
+        "hinglish": "Raw observation se recoverable result tak"
+      },
+      "mechanism": {
+        "en": "A reproducible workflow preserves source data, metadata, transformations, code or calculation steps, versions, outputs and a record of what was not possible.",
+        "hinglish": "Reproducible workflow source data, metadata, transformations, code/calculation steps, versions, outputs aur impossible cheezein preserve karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D20-M08-1",
+          "label": {
+            "en": "Acquire and cite",
+            "hinglish": "Acquire aur cite karo"
+          },
+          "detail": {
+            "en": "Every external dataset needs a source, access date and license/context.",
+            "hinglish": "Har external dataset ko source, access date aur license/context chahiye."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D20-M08-2",
+          "label": {
+            "en": "Preserve raw data",
+            "hinglish": "Raw data preserve karo"
+          },
+          "detail": {
+            "en": "Raw data are retained separately from derived tables.",
+            "hinglish": "Raw data derived tables se separate retain hota hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D20-M08-3",
+          "label": {
+            "en": "Transform visibly",
+            "hinglish": "Transform visibly karo"
+          },
+          "detail": {
+            "en": "Filters, units and exclusions become inspectable transformations.",
+            "hinglish": "Filters, units aur exclusions inspectable transformations bante hain."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D20-M08-4",
+          "label": {
+            "en": "Re-run and archive",
+            "hinglish": "Re-run aur archive karo"
+          },
+          "detail": {
+            "en": "Another person should know which version produced the figure.",
+            "hinglish": "Dusra person samajh sake kaunsi version ne figure produce ki."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion is optional and does not carry hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion optional hai aur hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "A reproducible data lifecycle from source and raw records to derived output and archive.",
+        "hinglish": "Source/raw records se derived output aur archive tak reproducible data lifecycle."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a conceptual relationship diagram and omits local institutional rules, field constraints, permits, ethics approvals and operational controls.",
+          "hinglish": "Visual conceptual relationship diagram hai; local institutional rules, field constraints, permits, ethics approvals aur operational controls omit karta hai."
+        },
+        {
+          "en": "A research plan becomes real only through responsible investigators, current source documents, approved methods and the authorities that own the work.",
+          "hinglish": "Research plan tabhi real hota hai jab responsible investigators, current source documents, approved methods aur work-owning authorities available hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "datasets": [
+    {
+      "id": "DATA-D20-WOD-TEACHING-EXTRACT",
+      "title": {
+        "en": "NOAA World Ocean Database teaching extract",
+        "hinglish": "NOAA World Ocean Database teaching extract"
+      },
+      "description": {
+        "en": "A four-row local extract from the NOAA World Ocean Database sample output for practising provenance, units, plotting and cautious interpretation.",
+        "hinglish": "NOAA World Ocean Database sample output ka four-row local extract jisse provenance, units, plotting aur cautious interpretation practice hoti hai."
+      },
+      "provenance": {
+        "en": "The local CSV transcribes one dated profile header and four depth-temperature pairs from the official sample output; it is not a climatology or representative basin profile.",
+        "hinglish": "Local CSV official sample output ke ek dated profile header aur four depth-temperature pairs transcribe karta hai; climatology ya representative basin profile nahi."
+      },
+      "sourceUrl": "https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt",
+      "sourceCredit": "NOAA NCEI World Ocean Database sample output; local teaching extract",
+      "assetPath": "content/data/D01-WOD-program-sample.csv",
+      "dataStatus": "observed",
+      "columns": [
+        {
+          "id": "longitude",
+          "label": {
+            "en": "Longitude",
+            "hinglish": "Longitude"
+          },
+          "unit": "°"
+        },
+        {
+          "id": "latitude",
+          "label": {
+            "en": "Latitude",
+            "hinglish": "Latitude"
+          },
+          "unit": "°"
+        },
+        {
+          "id": "date",
+          "label": {
+            "en": "Profile date",
+            "hinglish": "Profile date"
+          },
+          "unit": "UTC date"
+        },
+        {
+          "id": "depth",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "temperature",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "°C"
+        }
+      ],
+      "rows": [
+        {
+          "id": "wod-1",
+          "values": [
+            "-172.2700",
+            "61.93000",
+            "1934-08-07",
+            "0.0000",
+            "8.9600"
+          ]
+        },
+        {
+          "id": "wod-2",
+          "values": [
+            "-172.2700",
+            "61.93000",
+            "1934-08-07",
+            "10.0000",
+            "8.9500"
+          ]
+        },
+        {
+          "id": "wod-3",
+          "values": [
+            "-172.2700",
+            "61.93000",
+            "1934-08-07",
+            "25.0000",
+            "0.9000"
+          ]
+        },
+        {
+          "id": "wod-4",
+          "values": [
+            "-172.2700",
+            "61.93000",
+            "1934-08-07",
+            "50.0000",
+            "-1.2300"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Only four rows from one historical profile are bundled; do not infer a basin mean, climate trend or operational forecast.",
+          "hinglish": "Ek historical profile ke sirf four rows bundled hain; basin mean, climate trend ya operational forecast infer mat karo."
+        },
+        {
+          "en": "The file is a teaching extract and not a substitute for the full source archive, quality-control record or current data service.",
+          "hinglish": "File teaching extract hai; full source archive, quality-control record ya current data service ka substitute nahi."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Research methods connect oceanography, hydrography, robotics, biology, data science, engineering and expedition operations through shared evidence and metadata.",
+      "hinglish": "Research methods oceanography, hydrography, robotics, biology, data science, engineering aur expedition operations ko shared evidence aur metadata se connect karte hain."
+    },
+    {
+      "en": "A strong interdisciplinary team makes interfaces explicit: who observes, who validates, who archives, who interprets and who is authorized to decide.",
+      "hinglish": "Strong interdisciplinary team interfaces explicit banati hai: kaun observe, validate, archive, interpret aur authorized decision karega."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records and technical reports.",
+      "hinglish": "Examples mein papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records aur technical reports hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A hypothesis is a fact waiting to be confirmed.",
+        "hinglish": "Hypothesis confirm hone wali fact hoti hai."
+      },
+      "correction": {
+        "en": "A hypothesis is provisional and should be exposed to evidence that could support, weaken or contradict it.",
+        "hinglish": "Hypothesis provisional hoti hai aur evidence ke saamne rakhni chahiye jo support, weaken ya contradict kar sake."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More data automatically means better science.",
+        "hinglish": "More data automatically better science hota hai."
+      },
+      "correction": {
+        "en": "Data quality, coverage, metadata, bias, uncertainty and question-method fit matter as much as count.",
+        "hinglish": "Data quality, coverage, metadata, bias, uncertainty aur question-method fit count jitne hi important hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An educational expedition plan is an operational mission plan.",
+        "hinglish": "Educational expedition plan operational mission plan hota hai."
+      },
+      "correction": {
+        "en": "The planner is a learning storyboard; maritime operators, institutions and authorities own real operations and approvals.",
+        "hinglish": "Planner learning storyboard hai; real operations aur approvals maritime operators, institutions aur authorities own karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and laboratories use declared, simplified inputs and are not field measurements, peer review, permits or operational schedules.",
+      "hinglish": "Examples aur laboratories declared, simplified inputs use karte hain; field measurements, peer review, permits ya operational schedules nahi."
+    },
+    {
+      "en": "Local law, institution policy, funder rules, journal requirements, community protocols and environmental conditions may be stricter or different.",
+      "hinglish": "Local law, institution policy, funder rules, journal requirements, community protocols aur environmental conditions stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson or laboratory grants ethics approval, research permits, authorship, data access, vessel clearance or maritime operational authority.",
+      "hinglish": "Koi lesson ya laboratory ethics approval, research permits, authorship, data access, vessel clearance ya maritime operational authority grant nahi karta."
+    },
+    {
+      "en": "All D20 records remain needs-verification until human review checks source passages, methods language, bilingual naturalness, accessibility and project boundaries.",
+      "hinglish": "Source passages, methods language, bilingual naturalness, accessibility aur project boundaries ka human review hone tak sab D20 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine data scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Make every derived figure traceable to source data and declared transformations.",
+        "hinglish": "Har derived figure ko source data aur declared transformations tak traceable banao."
+      }
+    },
+    {
+      "role": "Open-science research assistant",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Package methods, data and limitations for future collaborators.",
+        "hinglish": "Future collaborators ke liye methods, data aur limitations package karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D20-M08-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Reproducible Workflows.",
+        "hinglish": "Reproducible workflows ka worked-example result calculate karo."
+      },
+      "answer": 0.75,
+      "unit": "fraction",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "This is a checklist fraction, not a scientific reproducibility certificate or a data-quality score.",
+        "hinglish": "Yeh checklist fraction hai, scientific reproducibility certificate ya data-quality score nahi."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "ASSESS-D20-M08-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one claim, approval or operational decision that this educational package cannot make.",
+        "hinglish": "Ek claim, approval ya operational decision name karo jo yeh educational package nahi kar sakta."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names a research lead, institution, data steward, ethics or permit authority, vessel/operations team or qualified reviewer as the responsible owner.",
+        "hinglish": "Strong answer research lead, institution, data steward, ethics/permit authority, vessel/operations team ya qualified reviewer ko responsible owner name karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Good research matches the question, method, sampling, metadata, analysis and communication to the claim.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility and authorship are part of the evidence record.",
+      "Educational plans and laboratories support preparation; responsible investigators, institutions, authorities and maritime operators own real approvals and operations."
+    ],
+    "hinglish": [
+      "Good research question, method, sampling, metadata, analysis aur communication ko claim se match karta hai.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility aur authorship evidence record ka part hain.",
+      "Educational plans aur laboratories preparation support karte hain; real approvals aur operations responsible investigators, institutions, authorities aur maritime operators own karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D20-M08-1",
+      "front": {
+        "en": "What is the difference between a question and a hypothesis?",
+        "hinglish": "Question aur hypothesis mein difference kya hai?"
+      },
+      "back": {
+        "en": "A question defines what evidence is needed; a hypothesis is a provisional explanation or prediction that can be tested.",
+        "hinglish": "Question batata hai kaunsa evidence chahiye; hypothesis testable provisional explanation ya prediction hoti hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M08-2",
+      "front": {
+        "en": "Why does metadata matter?",
+        "hinglish": "Metadata kyun important hai?"
+      },
+      "back": {
+        "en": "It preserves the meaning, origin, units, timing, method, quality and reuse conditions of a data item.",
+        "hinglish": "Metadata data item ka meaning, origin, units, timing, method, quality aur reuse conditions preserve karta hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M08-3",
+      "front": {
+        "en": "Who owns a real expedition approval?",
+        "hinglish": "Real expedition approval ka owner kaun hai?"
+      },
+      "back": {
+        "en": "The responsible institution, permit authority, vessel/platform operator and qualified project team according to the actual jurisdiction and task.",
+        "hinglish": "Actual jurisdiction aur task ke hisaab se responsible institution, permit authority, vessel/platform operator aur qualified project team."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D20-UNESCO-OPEN-SCIENCE",
+      "authority": "UNESCO",
+      "title": "Recommendation on Open Science",
+      "urlOrDoi": "https://www.unesco.org/en/open-science/about",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2021",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-OPEN",
+        "CLAIM-D20-REPRODUCIBILITY",
+        "CLAIM-D20-EQUITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "An international open-science framework; it is not a local university policy, permit or journal submission rule.",
+        "hinglish": "International open-science framework hai; local university policy, permit ya journal submission rule nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-NOAA-OER-DATA",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "NOAA Ocean Exploration Data Management",
+      "urlOrDoi": "https://www.ncei.noaa.gov/products/ocean-exploration-and-research-oer-data-management",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DATA",
+        "CLAIM-D20-METADATA",
+        "CLAIM-D20-EXPEDITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA Ocean Exploration data stewardship and metadata context; access portals and product availability can change.",
+        "hinglish": "NOAA Ocean Exploration data stewardship aur metadata context; portals aur products change ho sakte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-IOOS-DMP",
+      "authority": "U.S. Integrated Ocean Observing System",
+      "title": "Data Management Planning and Cyberinfrastructure",
+      "urlOrDoi": "https://ioos.noaa.gov/data/data-standards/data-management-planning-coordination/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DMP",
+        "CLAIM-D20-METADATA",
+        "CLAIM-D20-ARCHIVE"
+      ],
+      "scopeAndLimitations": {
+        "en": "IOOS data-management planning guidance for its observing system; it is not a universal grant or institutional template.",
+        "hinglish": "IOOS observing system ke data-management planning guidance; universal grant ya institutional template nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D20 authored batch: official open-science, research-rigor, ocean-data, metadata, permits, biodiversity-quality and scholarly-reporting sources were checked; human methods, ethics, bilingual, accessibility, local-jurisdiction and educational-vs-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D10-L4-M11-C01-L01",
+    "D11-L4-M11-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

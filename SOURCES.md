@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 14 verification framework active; 187 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.21.0
+**Status:** Phase 15 verification framework active; 198 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.22.0
 **Date:** 2026-12-14
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -480,6 +480,34 @@ These official and professional source pages were checked on **2026-12-14** whil
 | `LAB-D19-READINESS-CHECKLIST` | Role-based career readiness conversation | Role → preparation topics → responsible owner | Not a qualification, medical clearance, employer eligibility or dive authorization |
 
 The D19 records use these source IDs with explicit scope-and-limitations text. Human review must verify pressure/physiology wording, recreational/scientific/commercial scope, BOSIET/HUET currency, medical and seasickness boundaries, PPE wording, fatigue examples, role checklists, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and no-procedure safety labels before any record can advance beyond `needs-verification`.
+
+## Phase 15 D20 scientific-research checked source records
+
+These source pages were checked on **2026-12-14** while authoring Scientific Research & Expedition Planning. “Checked” means relevant and reachable for the bounded claim; it does not mean PELAGOS has approved a research method, ethics decision, permit, data-release decision, authorship decision or maritime plan.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-D20-UNESCO-OPEN-SCIENCE` | UNESCO | [Recommendation on Open Science](https://www.unesco.org/en/open-science/about) | Open-science access, participation, infrastructure and responsible limits | Checked; international framework, not local policy or permit |
+| `REF-D20-NIH-RIGOR` | National Institutes of Health | [Scientific Rigor and Reproducibility](https://oir.nih.gov/system/files/media/file/2026-09/guidelines-conduct_research.pdf) and [NIH reproducibility policy context](https://grants.nih.gov/policy-and-compliance/policy-topics/reproducibility?nav=tw) | Design, controls, documentation, replication and research-quality language | Checked; NIH example, not ocean-specific regulation |
+| `REF-D20-NOAA-OER-DATA` | NOAA NCEI | [Ocean Exploration Data Management](https://www.ncei.noaa.gov/products/ocean-exploration-and-research-oer-data-management) | Data stewardship, metadata, discovery and archival context | Checked; product availability and access services can change |
+| `REF-D20-IOOS-DMP` | U.S. Integrated Ocean Observing System | [Data Management Planning and Cyberinfrastructure](https://ioos.noaa.gov/data/data-standards/data-management-planning-coordination/) | Data-management planning, metadata and reusable observation workflows | Checked; IOOS guidance is not a universal grant or institution template |
+| `REF-D20-OCEAN-BEST-PRACTICES` | IOC Ocean Best Practices System | [Ocean Best Practices System](https://oceanbestpractices.org/) | Methods literature and practice-discovery context | Checked; a repository entry is not automatically the correct method |
+| `REF-D20-ICMJE-RECOMMENDATIONS` | ICMJE | [Recommendations for scholarly work](https://www.icmje.org/recommendations/?lang=En) | Reporting, contribution, conflicts and correction concepts | Checked; journal example primarily for medical publishing |
+| `REF-D20-NOAA-PERMITS` | NOAA Fisheries | [Permits and Forms](https://www.fisheries.noaa.gov/permits-and-forms) | Jurisdictional permit-awareness example | Checked; U.S. protected-resources portal, not a generic expedition pass |
+| `REF-D20-OBIS-QC` | Ocean Biodiversity Information System | [Quality control](https://www.obis.org/data/quality/) | Marine biodiversity data quality, metadata and Darwin Core context | Checked; not a complete quality-control recipe for every dataset |
+| `DATA-D20-WOD-TEACHING-EXTRACT` | NOAA NCEI | [WOD sample output](https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt) | Four-row local teaching extract for provenance, units and cautious plotting | Checked; observed extract, not climatology, trend or forecast |
+
+### D20 authored evidence records
+
+| ID | Surface | Model/data basis | Key boundary |
+|---|---|---|---|
+| `VIS-D20-M01`–`VIS-D20-M11` | Research-question, observation, evidence, design, sampling, team, uncertainty, reproducibility, communication, proposal and open-science SVGs | Original four-stage evidence-workflow diagrams with labelled frames and static fallbacks | Not a study approval, ethics decision, permit, paper verdict or operational plan |
+| `LAB-D20-RESEARCH-GLOSSARY` | Searchable scientific glossary | Ten local bilingual teaching definitions | Not a governing policy, permit or discipline-specific standard |
+| `LAB-D20-PAPER-READING-WORKSPACE` | Paper-reading workspace | Local section prompts for abstract, methods, results and discussion | Does not upload a manuscript, use external AI or determine correctness |
+| `LAB-D20-EXPERIMENT-PLANNING` | Experiment-planning tool | Design, variables and toy replicate cells | Not a power calculation, ethics approval, sampling permit or field protocol |
+| `LAB-D20-EXPEDITION-PLANNER` | Educational expedition planner | Objective, instruments, roles, handoffs and science products | Not a route, speed, weather window, port clearance, launch sequence, watch plan or vessel authorization |
+
+The D20 records use these source IDs with explicit scope-and-limitations text. Human review must verify methods terminology, source passages, permit and ethics jurisdiction, open-data restrictions, paper-reading prompts, observed-data transcription and units, interdisciplinary role wording, report templates, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and educational-vs-operational boundaries before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

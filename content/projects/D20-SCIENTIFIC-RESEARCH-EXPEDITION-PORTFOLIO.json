@@ -1,0 +1,133 @@
+{
+  "contentType": "practical-project",
+  "id": "D20-SCIENTIFIC-RESEARCH-EXPEDITION-PORTFOLIO",
+  "title": {
+    "en": "Scientific research and expedition evidence portfolio",
+    "hinglish": "Scientific research aur expedition evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a bilingual, provenance-first portfolio around one open oceanographic dataset and one clearly bounded educational expedition question. Read and compare sources, define a question and hypothesis, design observations, record metadata and uncertainty, analyse the local NOAA World Ocean Database teaching extract, and communicate the result in a proposal, observation log, technical report and expedition summary. The project is educational and does not authorize research, permits, vessel operations or field deployment.",
+    "hinglish": "Ek open oceanographic dataset aur ek clearly bounded educational expedition question ke around bilingual, provenance-first portfolio banao. Sources read aur compare karo, question aur hypothesis define karo, observations design karo, metadata aur uncertainty record karo, local NOAA World Ocean Database teaching extract analyse karo, aur result ko proposal, observation log, technical report aur expedition summary mein communicate karo. Yeh project educational hai; research, permits, vessel operations ya field deployment authorize nahi karta."
+  },
+  "prerequisites": [
+    {
+      "id": "D20-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Defines a focused question, variable, hypothesis and evidence boundary.",
+        "hinglish": "Focused question, variable, hypothesis aur evidence boundary define karta hai."
+      }
+    },
+    {
+      "id": "D20-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Supplies sampling and metadata concepts for the observation record.",
+        "hinglish": "Observation record ke liye sampling aur metadata concepts supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Supplies provenance, versioning and reproducible workflow expectations.",
+        "hinglish": "Provenance, versioning aur reproducible workflow expectations supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Supplies literature synthesis and proposal structure.",
+        "hinglish": "Literature synthesis aur proposal structure supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L4-M11-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Supplies ethical, permission, environmental and responsible-sharing boundaries.",
+        "hinglish": "Ethical, permission, environmental aur responsible-sharing boundaries supply karta hai."
+      }
+    },
+    {
+      "id": "D01-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Introduces ocean observations and the provenance-labelled World Ocean Database extract used for practice.",
+        "hinglish": "Practice ke liye ocean observations aur provenance-labelled World Ocean Database extract introduce karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A one-page question map separating observation, question, hypothesis, alternative explanation, variables, units and the evidence that could weaken the hypothesis.",
+      "hinglish": "Observation, question, hypothesis, alternative explanation, variables, units aur hypothesis ko weaken karne wale evidence ko separate karta one-page question map."
+    },
+    {
+      "en": "A paper-reading matrix for at least three sources with citation, question, study type, region, data, method, result, uncertainty, limitation and relevance fields.",
+      "hinglish": "Kam se kam three sources ka paper-reading matrix jisme citation, question, study type, region, data, method, result, uncertainty, limitation aur relevance fields hon."
+    },
+    {
+      "en": "A transparent analysis of content/data/D01-WOD-program-sample.csv with a plot or table, units, source URL, access date, local asset path, observed-versus-derived labels and a statement that four rows cannot represent a basin or trend.",
+      "hinglish": "content/data/D01-WOD-program-sample.csv ka transparent analysis jisme plot ya table, units, source URL, access date, local asset path, observed-versus-derived labels aur statement ho ki four rows basin ya trend represent nahi kar sakte."
+    },
+    {
+      "en": "An experiment or observational design sheet with sampling frame, variables, comparison, replication, likely bias, uncertainty, metadata fields, ethics/permit questions and a limitation register.",
+      "hinglish": "Sampling frame, variables, comparison, replication, likely bias, uncertainty, metadata fields, ethics/permit questions aur limitation register ke saath experiment ya observational design sheet."
+    },
+    {
+      "en": "An educational expedition planner showing objectives, interdisciplinary roles, instrument/data handoffs, environmental responsibility and reporting blocks; do not include a vessel route, speed, weather window or launch sequence.",
+      "hinglish": "Objectives, interdisciplinary roles, instrument/data handoffs, environmental responsibility aur reporting blocks dikhata educational expedition planner; vessel route, speed, weather window ya launch sequence include mat karo."
+    },
+    {
+      "en": "Four reusable templates: research proposal, observation log, technical report and expedition summary, each with an owner, source/provenance field and review boundary.",
+      "hinglish": "Four reusable templates: research proposal, observation log, technical report aur expedition summary; har template mein owner, source/provenance field aur review boundary ho."
+    },
+    {
+      "en": "A bilingual technical report and five-slide academic presentation that distinguish measured values, derived values, hypotheses, interpretations, limitations and next tests.",
+      "hinglish": "Measured values, derived values, hypotheses, interpretations, limitations aur next tests distinguish karta bilingual technical report aur five-slide academic presentation."
+    },
+    {
+      "en": "A reproducibility note listing raw files, transformations, software or spreadsheet version, missing records, access constraints, license, correction path and what another learner could rerun.",
+      "hinglish": "Raw files, transformations, software/spreadsheet version, missing records, access constraints, license, correction path aur another learner kya rerun kar sakta hai list karta reproducibility note."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Question and design fit: the proposed claim matches the observation, variables, sampling frame and method.",
+      "hinglish": "Question aur design fit: proposed claim observation, variables, sampling frame aur method se match karta hai."
+    },
+    {
+      "en": "Evidence discipline: sources, provenance, units, metadata, uncertainty and observed/derived labels are visible.",
+      "hinglish": "Evidence discipline: sources, provenance, units, metadata, uncertainty aur observed/derived labels visible hain."
+    },
+    {
+      "en": "Scientific reasoning: alternative explanations, bias, missingness, limitations and non-causal interpretations are handled honestly.",
+      "hinglish": "Scientific reasoning: alternative explanations, bias, missingness, limitations aur non-causal interpretations honestly handle kiye gaye hain."
+    },
+    {
+      "en": "Research communication: proposal, log, report, presentation and summary are understandable to an interdisciplinary reader.",
+      "hinglish": "Research communication: proposal, log, report, presentation aur summary interdisciplinary reader ke liye understandable hain."
+    },
+    {
+      "en": "Ethics and boundaries: permissions, environmental responsibility, contributor credit, restricted data and educational-versus-operational scope are explicit.",
+      "hinglish": "Ethics aur boundaries: permissions, environmental responsibility, contributor credit, restricted data aur educational-versus-operational scope explicit hain."
+    },
+    {
+      "en": "Reproducibility: another learner can locate the source, follow the stated transformation and identify what remains uncertain without fabricated values.",
+      "hinglish": "Reproducibility: another learner source locate, stated transformation follow aur uncertain parts identify kar sake bina fabricated values ke."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This is an educational research portfolio. It is not a research permit, ethics approval, grant application, vessel plan, navigation plan, launch/recovery sequence, safety case, environmental authorization or operational expedition plan. Use only public or clearly permitted data, do not upload confidential manuscripts or private notes to external services, and ask the responsible institution or authority about real work.",
+    "hinglish": "Yeh educational research portfolio hai. Yeh research permit, ethics approval, grant application, vessel plan, navigation plan, launch/recovery sequence, safety case, environmental authorization ya operational expedition plan nahi. Sirf public ya clearly permitted data use karo, confidential manuscripts ya private notes external services par upload mat karo, aur real work ke liye responsible institution ya authority se poochho."
+  },
+  "sourceRequirements": [
+    "NOAA NCEI World Ocean Database sample output and local teaching-extract provenance",
+    "UNESCO Recommendation on Open Science",
+    "NIH or comparable research-rigor and reproducibility guidance",
+    "NOAA/IOOS or comparable ocean data-management and metadata guidance",
+    "Current local research-ethics, permit and environmental-responsibility requirements"
+  ]
+}

@@ -1,6 +1,6 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11, Phase 12 D12, Phase 13 D13 and Phase 14 D19 batches
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11, Phase 12 D12, Phase 13 D13, Phase 14 D19 and Phase 15 D20 batches
 **Last updated:** 2026-12-14
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
@@ -157,4 +157,12 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-148 | D19 fatigue and safety culture | Workload fractions and culture language can be overread as operational thresholds | Review IMO fatigue scope, human-factors examples and non-prescriptive boundary | Open |
 | RQ-149 | D19 career readiness prompts | Role checklists could be mistaken for employer eligibility or certification | Confirm every role item points to employer, institution, accredited provider or clinician | Open |
 | RQ-150 | D19 bilingual/accessibility/safety boundary | Hinglish, keyboard flow, reduced motion and no-procedure labels require human review | Exercise pressure/buoyancy/readiness labs and all safety visuals at narrow/wide widths | Open |
+| RQ-151 | D20 research questions and hypotheses | Question, hypothesis, observation, interpretation and claim language can blur evidence boundaries | Verify methods terminology, worked examples, falsifiability wording and English/Hinglish parity | Open |
+| RQ-152 | D20 study design, sampling, bias and uncertainty | Toy design cells and ratios must not imply causal validity, power or generalisation | Recalculate examples and review sampling frames, confounders, missingness, uncertainty and limitations | Open |
+| RQ-153 | D20 metadata, reproducibility and data sharing | FAIR/open-science language must preserve provenance, privacy, safety, local knowledge and restricted access | Check UNESCO, NIH, IOOS, NOAA NCEI and OBIS scope; verify templates and correction paths | Open |
+| RQ-154 | D20 paper reading and reporting | Checklist prompts and reporting examples must not substitute for peer review or determine whether a paper is correct | Review ICMJE scope, citation prompts, figure/table interpretation, authorship and conflict wording | Open |
+| RQ-155 | D20 ethics, permits and environmental responsibility | Permit requirements and ethics decisions depend on jurisdiction, species, community, activity and institution | Verify NOAA Fisheries scope and ensure no lesson implies consent, permit access or environmental approval | Open |
+| RQ-156 | D20 interdisciplinary teams and expedition boundary | Educational planner could be mistaken for a vessel route, watch plan or launch authorization | Review roles, instrument-selection handoffs, local planner copy and all non-operational labels | Open |
+| RQ-157 | D20 observed WOD extract and practical portfolio | Four transcribed rows could be mistaken for a climatology, trend or operational observation | Verify source transcription, UTC/date/depth/temperature units, local asset, limitations and provenance | Open |
+| RQ-158 | D20 laboratories, templates, bilingual and accessibility | Glossary, paper workspace, experiment planner, expedition planner and report templates need human review | Test search, controls, keyboard flow, reduced motion, source labels, natural Hinglish and narrow layouts | Open |
 

@@ -1,0 +1,715 @@
+{
+  "contentType": "lesson",
+  "id": "D20-L3-M09-C01-L01",
+  "title": {
+    "en": "Research Communication",
+    "hinglish": "Research communication"
+  },
+  "departmentId": "D20",
+  "levelId": "D20-L3",
+  "moduleId": "D20-L3-M09",
+  "chapterId": "D20-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 60,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "FOUNDATION-OBSERVATION-LITERACY",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Research Communication with a defined question, evidence path and explicit limitation.",
+      "hinglish": "Research communication ko defined question, evidence path aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Distinguish observed evidence, derived results, hypotheses, interpretations, permissions and operational decisions.",
+      "hinglish": "Observed evidence, derived results, hypotheses, interpretations, permissions aur operational decisions distinguish karo."
+    },
+    {
+      "en": "Use the worked example or laboratory prompt with units and state who owns the next real-world decision.",
+      "hinglish": "Worked example ya laboratory prompt ko units ke saath use karo aur state karo next real-world decision ka owner kaun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A research paper is an argument with an evidence trail. Read it by asking what the authors claim, what they measured, how they analysed it and what remains uncertain. This lesson builds an evidence-aware research habit without claiming to approve a real expedition, permit or study.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Build the research idea",
+          "paragraphs": [
+            "A research paper is an argument with an evidence trail. Read it by asking what the authors claim, what they measured, how they analysed it and what remains uncertain.",
+            "Use an IMRaD-style reading map—Introduction, Methods, Results and Discussion—but treat it as a navigation aid, not a guarantee of quality. A polished paper can still have weak sampling, confounding or overclaiming."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Turn the idea into a record",
+          "paragraphs": [
+            "For reports and presentations, show the question, method, data coverage, result, uncertainty, limitation and next test. State whether a result is measured, derived, simulated or proposed."
+          ],
+          "bullets": [
+            "Name the observation, method, source and uncertainty before interpreting a result.",
+            "Separate measured, derived, simulated, illustrative, proposed and unknown items."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Use a transparent template",
+          "paragraphs": [
+            "Technical report and presentation template: one-line claim | evidence panel | method diagram | result figure/table | limitation | audience action/question | references.",
+            "Clear communication is not persuasion by confidence. A negative, inconclusive or null result can be valuable when the methods and uncertainty are reported honestly."
+          ],
+          "bullets": [
+            "Record who owns the next decision: researcher, institution, data steward, permit authority, vessel team or reviewer.",
+            "Keep the educational plan separate from maritime operations, field authorization and institutional approval."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Research paper evidence trail ke saath argument hai. Read karte waqt poochho authors kya claim, kya measure, kaise analyse aur kya uncertain chhodte hain. Yeh lesson evidence-aware research habit build karta hai, real expedition, permit ya study approve karne ka claim nahi karta.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Research idea build karo",
+          "paragraphs": [
+            "Research paper evidence trail ke saath argument hai. Read karte waqt poochho authors kya claim, kya measure, kaise analyse aur kya uncertain chhodte hain.",
+            "IMRaD-style reading map—Introduction, Methods, Results aur Discussion—use karo, par ise quality guarantee mat samjho. Polished paper mein weak sampling, confounding ya overclaiming ho sakta hai."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Idea ko record mein badlo",
+          "paragraphs": [
+            "Reports aur presentations mein question, method, data coverage, result, uncertainty, limitation aur next test dikhao. State karo result measured, derived, simulated ya proposed hai."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle observation, method, source aur uncertainty name karo.",
+            "Measured, derived, simulated, illustrative, proposed aur unknown items separate rakho."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Transparent template use karo",
+          "paragraphs": [
+            "Technical report aur presentation template: one-line claim | evidence panel | method diagram | result figure/table | limitation | audience action/question | references.",
+            "Clear communication confidence se persuasion nahi. Negative, inconclusive ya null result valuable ho sakta hai agar methods aur uncertainty honestly report hon."
+          ],
+          "bullets": [
+            "Next decision ka owner record karo: researcher, institution, data steward, permit authority, vessel team ya reviewer.",
+            "Educational plan ko maritime operations, field authorization aur institutional approval se separate rakho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "research question",
+      "definition": {
+        "en": "A focused, answerable question that links an observation to a defined population, variable, scale and evidence plan.",
+        "hinglish": "Focused aur answerable question jo observation ko defined population, variable, scale aur evidence plan se link karta hai."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A testable, provisional explanation or prediction; it is not automatically a fact or a guarantee.",
+        "hinglish": "Testable provisional explanation ya prediction; automatically fact ya guarantee nahi."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Context that describes what a dataset means, how it was produced, who created it, when, where and under which conditions.",
+        "hinglish": "Dataset ka context: kya meaning hai, kaise bana, kisne, kab, kahan aur kin conditions mein."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability of another qualified person to understand and rerun a documented analysis or assess the same evidence.",
+        "hinglish": "Dusra qualified person documented analysis samajh aur rerun kar sake ya same evidence assess kar sake."
+      }
+    },
+    {
+      "term": "bias",
+      "definition": {
+        "en": "A systematic influence that shifts observations or conclusions away from the target quantity or question.",
+        "hinglish": "Systematic influence jo observation ya conclusion ko target quantity ya question se shift karta hai."
+      }
+    },
+    {
+      "term": "research permit",
+      "definition": {
+        "en": "An authorization defined by the relevant authority for a particular place, species, activity or resource; not a generic expedition pass.",
+        "hinglish": "Relevant authority ka specific place, species, activity ya resource ke liye authorization; generic expedition pass nahi."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D20-M09-SUPPORTED",
+      "latex": "E = n_{supported} / n_{claims}",
+      "caption": {
+        "en": "A teaching fraction for claims that have an identified evidence path.",
+        "hinglish": "Identified evidence path wale claims ka teaching fraction."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": {
+            "en": "support fraction",
+            "hinglish": "support fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "claims with an evidence link divided by claims made",
+            "hinglish": "evidence link wale claims ko made claims se divide kiya"
+          }
+        },
+        {
+          "symbol": "n_supported",
+          "name": {
+            "en": "supported claims",
+            "hinglish": "supported claims"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "claims linked to a source, result or declared inference",
+            "hinglish": "source, result ya declared inference se linked claims"
+          }
+        },
+        {
+          "symbol": "n_claims",
+          "name": {
+            "en": "total claims",
+            "hinglish": "total claims"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "claims in the teaching summary",
+            "hinglish": "teaching summary ke claims"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D20-M09-SUPPORTED",
+      "title": {
+        "en": "Auditing a short presentation",
+        "hinglish": "Short presentation audit"
+      },
+      "knownValues": [
+        {
+          "en": "n_supported = 3 claims",
+          "hinglish": "n_supported = 3 claims"
+        },
+        {
+          "en": "n_claims = 4 claims",
+          "hinglish": "n_claims = 4 claims"
+        }
+      ],
+      "steps": [
+        {
+          "en": "E = 3 / 4.",
+          "hinglish": "E = 3 / 4."
+        },
+        {
+          "en": "E = 0.75; revise or label the unsupported claim before presenting.",
+          "hinglish": "E = 0.75; present karne se pehle unsupported claim revise ya label karo."
+        }
+      ],
+      "result": {
+        "en": "The illustrative support fraction is 0.75.",
+        "hinglish": "Illustrative support fraction 0.75 hai."
+      },
+      "interpretation": {
+        "en": "This is an evidence-audit prompt, not a peer-review score or publication decision.",
+        "hinglish": "Yeh evidence-audit prompt hai, peer-review score ya publication decision nahi."
+      },
+      "significantFigures": {
+        "en": "Report two decimal places.",
+        "hinglish": "Two decimal places report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D20-M09",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect research decisions, evidence, uncertainty and responsible ownership.",
+        "hinglish": "Original visual research decisions, evidence, uncertainty aur responsible ownership ko connect karta hai."
+      },
+      "caption": {
+        "en": "Claim, evidence, figure, limitation and audience",
+        "hinglish": "Claim, evidence, figure, limitation aur audience"
+      },
+      "altText": {
+        "en": "Simplified research-methods visual for Research Communication.",
+        "hinglish": "Research communication ke liye simplified research-methods visual."
+      },
+      "staticFallback": {
+        "en": "A research-reporting chain from claim to evidence, visual, limitation and audience.",
+        "hinglish": "Claim se evidence, visual, limitation aur audience tak research-reporting chain."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D20-M09"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D20-M09",
+      "type": "research-communication",
+      "title": {
+        "en": "Claim, evidence, figure, limitation and audience",
+        "hinglish": "Claim, evidence, figure, limitation aur audience"
+      },
+      "mechanism": {
+        "en": "Research communication translates a method and its evidence for a reader without hiding uncertainty, alternative explanations or the difference between result and implication.",
+        "hinglish": "Research communication method aur evidence ko reader ke liye translate karta hai bina uncertainty, alternatives ya result-implication difference hide kiye."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D20-M09-1",
+          "label": {
+            "en": "Claim",
+            "hinglish": "Claim"
+          },
+          "detail": {
+            "en": "One sentence should not contain several unsupported claims.",
+            "hinglish": "Ek sentence mein several unsupported claims nahi hone chahiye."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D20-M09-2",
+          "label": {
+            "en": "Evidence",
+            "hinglish": "Evidence"
+          },
+          "detail": {
+            "en": "Citations and data identify the evidence path.",
+            "hinglish": "Citations aur data evidence path identify karte hain."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D20-M09-3",
+          "label": {
+            "en": "Figure or table",
+            "hinglish": "Figure ya table"
+          },
+          "detail": {
+            "en": "A figure needs units, scale, caption and provenance.",
+            "hinglish": "Figure ko units, scale, caption aur provenance chahiye."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D20-M09-4",
+          "label": {
+            "en": "Limit and implication",
+            "hinglish": "Limit aur implication"
+          },
+          "detail": {
+            "en": "A limitation helps the reader use the result honestly.",
+            "hinglish": "Limitation reader ko result honestly use karne mein help karti hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion is optional and does not carry hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion optional hai aur hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "A research-reporting chain from claim to evidence, visual, limitation and audience.",
+        "hinglish": "Claim se evidence, visual, limitation aur audience tak research-reporting chain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a conceptual relationship diagram and omits local institutional rules, field constraints, permits, ethics approvals and operational controls.",
+          "hinglish": "Visual conceptual relationship diagram hai; local institutional rules, field constraints, permits, ethics approvals aur operational controls omit karta hai."
+        },
+        {
+          "en": "A research plan becomes real only through responsible investigators, current source documents, approved methods and the authorities that own the work.",
+          "hinglish": "Research plan tabhi real hota hai jab responsible investigators, current source documents, approved methods aur work-owning authorities available hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D20-PAPER-READING-WORKSPACE",
+      "kind": "paper-reading-workspace",
+      "title": {
+        "en": "Research paper reading workspace",
+        "hinglish": "Research paper reading workspace"
+      },
+      "purpose": {
+        "en": "Walk through claim, method, result, limitation and citation prompts without uploading a private paper or calling an external AI service.",
+        "hinglish": "Private paper upload kiye bina aur external AI service call kiye bina claim, method, result, limitation aur citation prompts walk through karo."
+      },
+      "instructions": [
+        {
+          "en": "Choose a paper section to interrogate.",
+          "hinglish": "Paper section choose karo."
+        },
+        {
+          "en": "Check each evidence question and record what remains unknown.",
+          "hinglish": "Har evidence question check karo aur unknown cheezein record karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "section",
+          "label": {
+            "en": "Paper section",
+            "hinglish": "Paper section"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "abstract",
+          "unit": "",
+          "options": [
+            {
+              "value": "abstract",
+              "label": {
+                "en": "Abstract: question and claim",
+                "hinglish": "Abstract: question aur claim"
+              }
+            },
+            {
+              "value": "methods",
+              "label": {
+                "en": "Methods: design and measurements",
+                "hinglish": "Methods: design aur measurements"
+              }
+            },
+            {
+              "value": "results",
+              "label": {
+                "en": "Results: figures and estimates",
+                "hinglish": "Results: figures aur estimates"
+              }
+            },
+            {
+              "value": "discussion",
+              "label": {
+                "en": "Discussion: interpretation and limits",
+                "hinglish": "Discussion: interpretation aur limits"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "A local paper-reading worksheet with section, evidence, limitation and provenance prompts.",
+        "hinglish": "Section, evidence, limitation aur provenance prompts wali local paper-reading worksheet."
+      },
+      "assumptions": [
+        {
+          "en": "The learner supplies a paper or citation separately.",
+          "hinglish": "Learner paper ya citation separately supply karta hai."
+        },
+        {
+          "en": "No paper text is sent to a network service by this laboratory.",
+          "hinglish": "Is laboratory se paper text network service ko nahi bheja jata."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "The workspace does not assess paper quality automatically or replace expert peer review.",
+          "hinglish": "Workspace paper quality automatically assess nahi karta aur expert peer review replace nahi karta."
+        },
+        {
+          "en": "Do not paste confidential manuscripts or sensitive research data into an external service.",
+          "hinglish": "Confidential manuscripts ya sensitive research data external service mein paste mat karo."
+        }
+      ],
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Research methods connect oceanography, hydrography, robotics, biology, data science, engineering and expedition operations through shared evidence and metadata.",
+      "hinglish": "Research methods oceanography, hydrography, robotics, biology, data science, engineering aur expedition operations ko shared evidence aur metadata se connect karte hain."
+    },
+    {
+      "en": "A strong interdisciplinary team makes interfaces explicit: who observes, who validates, who archives, who interprets and who is authorized to decide.",
+      "hinglish": "Strong interdisciplinary team interfaces explicit banati hai: kaun observe, validate, archive, interpret aur authorized decision karega."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records and technical reports.",
+      "hinglish": "Examples mein papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records aur technical reports hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A hypothesis is a fact waiting to be confirmed.",
+        "hinglish": "Hypothesis confirm hone wali fact hoti hai."
+      },
+      "correction": {
+        "en": "A hypothesis is provisional and should be exposed to evidence that could support, weaken or contradict it.",
+        "hinglish": "Hypothesis provisional hoti hai aur evidence ke saamne rakhni chahiye jo support, weaken ya contradict kar sake."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More data automatically means better science.",
+        "hinglish": "More data automatically better science hota hai."
+      },
+      "correction": {
+        "en": "Data quality, coverage, metadata, bias, uncertainty and question-method fit matter as much as count.",
+        "hinglish": "Data quality, coverage, metadata, bias, uncertainty aur question-method fit count jitne hi important hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An educational expedition plan is an operational mission plan.",
+        "hinglish": "Educational expedition plan operational mission plan hota hai."
+      },
+      "correction": {
+        "en": "The planner is a learning storyboard; maritime operators, institutions and authorities own real operations and approvals.",
+        "hinglish": "Planner learning storyboard hai; real operations aur approvals maritime operators, institutions aur authorities own karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and laboratories use declared, simplified inputs and are not field measurements, peer review, permits or operational schedules.",
+      "hinglish": "Examples aur laboratories declared, simplified inputs use karte hain; field measurements, peer review, permits ya operational schedules nahi."
+    },
+    {
+      "en": "Local law, institution policy, funder rules, journal requirements, community protocols and environmental conditions may be stricter or different.",
+      "hinglish": "Local law, institution policy, funder rules, journal requirements, community protocols aur environmental conditions stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson or laboratory grants ethics approval, research permits, authorship, data access, vessel clearance or maritime operational authority.",
+      "hinglish": "Koi lesson ya laboratory ethics approval, research permits, authorship, data access, vessel clearance ya maritime operational authority grant nahi karta."
+    },
+    {
+      "en": "All D20 records remain needs-verification until human review checks source passages, methods language, bilingual naturalness, accessibility and project boundaries.",
+      "hinglish": "Source passages, methods language, bilingual naturalness, accessibility aur project boundaries ka human review hone tak sab D20 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Research analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Read methods and evidence before trusting a conclusion or citation.",
+        "hinglish": "Conclusion ya citation trust karne se pehle methods aur evidence read karo."
+      }
+    },
+    {
+      "role": "Scientific presenter",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Make claims, uncertainty and limitations legible to an interdisciplinary audience.",
+        "hinglish": "Interdisciplinary audience ke liye claims, uncertainty aur limitations legible banao."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D20-M09-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Research Communication.",
+        "hinglish": "Research communication ka worked-example result calculate karo."
+      },
+      "answer": 0.75,
+      "unit": "fraction",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "This is an evidence-audit prompt, not a peer-review score or publication decision.",
+        "hinglish": "Yeh evidence-audit prompt hai, peer-review score ya publication decision nahi."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "ASSESS-D20-M09-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one claim, approval or operational decision that this educational package cannot make.",
+        "hinglish": "Ek claim, approval ya operational decision name karo jo yeh educational package nahi kar sakta."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names a research lead, institution, data steward, ethics or permit authority, vessel/operations team or qualified reviewer as the responsible owner.",
+        "hinglish": "Strong answer research lead, institution, data steward, ethics/permit authority, vessel/operations team ya qualified reviewer ko responsible owner name karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Good research matches the question, method, sampling, metadata, analysis and communication to the claim.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility and authorship are part of the evidence record.",
+      "Educational plans and laboratories support preparation; responsible investigators, institutions, authorities and maritime operators own real approvals and operations."
+    ],
+    "hinglish": [
+      "Good research question, method, sampling, metadata, analysis aur communication ko claim se match karta hai.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility aur authorship evidence record ka part hain.",
+      "Educational plans aur laboratories preparation support karte hain; real approvals aur operations responsible investigators, institutions, authorities aur maritime operators own karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D20-M09-1",
+      "front": {
+        "en": "What is the difference between a question and a hypothesis?",
+        "hinglish": "Question aur hypothesis mein difference kya hai?"
+      },
+      "back": {
+        "en": "A question defines what evidence is needed; a hypothesis is a provisional explanation or prediction that can be tested.",
+        "hinglish": "Question batata hai kaunsa evidence chahiye; hypothesis testable provisional explanation ya prediction hoti hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M09-2",
+      "front": {
+        "en": "Why does metadata matter?",
+        "hinglish": "Metadata kyun important hai?"
+      },
+      "back": {
+        "en": "It preserves the meaning, origin, units, timing, method, quality and reuse conditions of a data item.",
+        "hinglish": "Metadata data item ka meaning, origin, units, timing, method, quality aur reuse conditions preserve karta hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M09-3",
+      "front": {
+        "en": "Who owns a real expedition approval?",
+        "hinglish": "Real expedition approval ka owner kaun hai?"
+      },
+      "back": {
+        "en": "The responsible institution, permit authority, vessel/platform operator and qualified project team according to the actual jurisdiction and task.",
+        "hinglish": "Actual jurisdiction aur task ke hisaab se responsible institution, permit authority, vessel/platform operator aur qualified project team."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D20-ICMJE-RECOMMENDATIONS",
+      "authority": "International Committee of Medical Journal Editors",
+      "title": "Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work",
+      "urlOrDoi": "https://www.icmje.org/recommendations/?lang=En",
+      "sourceType": "technical-doc",
+      "publicationOrVersionDate": "2026",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-REPORTING",
+        "CLAIM-D20-AUTHORSHIP",
+        "CLAIM-D20-CONFLICTS"
+      ],
+      "scopeAndLimitations": {
+        "en": "A journal-recommendation example, primarily for medical journals; it is used for reporting concepts, not as an ocean-research mandate.",
+        "hinglish": "Primarily medical journals ke liye journal-recommendation example; reporting concepts ke liye hai, ocean-research mandate nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-NIH-RIGOR",
+      "authority": "National Institutes of Health",
+      "title": "Scientific Rigor and Reproducibility",
+      "urlOrDoi": "https://oir.nih.gov/system/files/media/file/2026-09/guidelines-conduct_research.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2026",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DESIGN",
+        "CLAIM-D20-BIAS",
+        "CLAIM-D20-REPRODUCIBILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIH research-rigor guidance used as a transparent example of methods, controls, documentation and reproducibility; it is not an ocean-specific regulation.",
+        "hinglish": "NIH research-rigor guidance methods, controls, documentation aur reproducibility ka transparent example hai; ocean-specific regulation nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-UNESCO-OPEN-SCIENCE",
+      "authority": "UNESCO",
+      "title": "Recommendation on Open Science",
+      "urlOrDoi": "https://www.unesco.org/en/open-science/about",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2021",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-OPEN",
+        "CLAIM-D20-REPRODUCIBILITY",
+        "CLAIM-D20-EQUITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "An international open-science framework; it is not a local university policy, permit or journal submission rule.",
+        "hinglish": "International open-science framework hai; local university policy, permit ya journal submission rule nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D20 authored batch: official open-science, research-rigor, ocean-data, metadata, permits, biodiversity-quality and scholarly-reporting sources were checked; human methods, ethics, bilingual, accessibility, local-jurisdiction and educational-vs-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D10-L4-M11-C01-L01",
+    "D11-L4-M11-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

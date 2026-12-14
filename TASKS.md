@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D19 Diving, Safety & Expedition Readiness Phase 14 authoring batch implemented; D01–D13/D16–D19 review gates open before the next department
+**Status:** D20 Scientific Research & Expedition Planning Phase 15 authoring batch implemented; D01–D13/D16–D20 review gates open before D14/D15
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -160,14 +160,19 @@
 - [x] Add five bounded interactive demonstrations: circuit, sensor calibration, sampling, filtering and PID control.
 - [x] Validate D18 record structure, stable IDs, prerequisite references, equation records, numerical answers, source candidates, safety boundaries and laboratory parameters.
 - [ ] Human-review D18 equations, units, worked answers, source passages, bilingual naturalness, electrical/environmental safety wording, accessibility and model boundaries before publication.
-- [ ] Author D20 in a reviewed batch, maintaining the blueprint IDs, only after D19 review gates are recorded.
+- [x] Author the D20 batch: one substantive bilingual package for each of its 11 modules, covering scientific questions, hypotheses, literature and paper reading, study design, sampling, bias, uncertainty, reproducibility, data management, ethics, permits, environmental responsibility, interdisciplinary teams, expedition objectives, instrument selection, logs, metadata, technical reporting and research communication.
+- [x] Add 11 original D20 research-methods SVG visuals, a searchable scientific glossary, paper-reading workspace, experiment-planning tool and educational expedition planner.
+- [x] Add a provenance-labelled NOAA WOD teaching extract, templates for proposals, observation logs, technical reports and expedition summaries, and the D20 scientific-research portfolio.
+- [x] Add checked UNESCO, NIH, NOAA NCEI, IOOS, Ocean Best Practices, ICMJE, NOAA Fisheries and OBIS source candidates with explicit scope limitations.
+- [x] Validate D20 record structure, stable IDs, prerequisite references, equations, numerical answers, source candidates, bilingual structure, observed-data provenance and educational-vs-operational boundaries.
+- [ ] Human-review D20 methods, source passages, ethics/permit scope, WOD extract, data-sharing language, interdisciplinary roles, bilingual naturalness, accessibility and non-operational boundaries before publication.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 
 ## Phase 06 — laboratories and data/AI
 
 - [ ] Extract and unit-test shared pure scientific model functions, then add pressure, sound-refraction and bathymetry labs.
-- [ ] Add D14 and D15 with coding/non-programming separation and local examples, only after the D19 and earlier review gates are recorded.
+- [ ] Add D14 and D15 with coding/non-programming separation and local examples, only after the D20 and earlier review gates are recorded.
 - [ ] Add local retrieval assistant with lesson citations.
 
 ## Phase 07 — optional tracks, careers and release hardening

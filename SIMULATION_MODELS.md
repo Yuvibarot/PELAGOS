@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 14 model register; D01–D13 and D16–D19 visual, dataset and laboratory surfaces implemented, shared scientific-model extraction remains planned
-**Version:** 0.21.0
+**Status:** Phase 15 model register; D01–D13 and D16–D20 visual, dataset and laboratory surfaces implemented, shared scientific-model extraction remains planned
+**Version:** 0.22.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -325,4 +325,25 @@ These surfaces use local procedural SVG, static force/pressure proxies and synth
 | `LAB-D19-DIVE-PRESSURE` | Pressure and depth visualizer | `p_g = ρgh`, `p_abs = p_g + p_surface` | m, kg/m³, kPa | Constant-density teaching proxy; no operational use |
 | `LAB-D19-DIVE-BUOYANCY` | Static buoyancy demonstration | `F_B = ρVg`, `W = mg` | N, m³, kg/m³ | Static force sign only; no trim, stability or ballast instruction |
 | `LAB-D19-READINESS-CHECKLIST` | Career readiness conversation | Role selection → preparation topics → responsible owner | labels, checked topics | Not a certificate, clearance, employer decision or authorization |
+
+## Phase 15 D20 scientific-research visual and laboratory records
+
+| ID | Surface / laboratory | Model basis | Units / outputs | Boundary |
+|---|---|---|---|---|
+| `VIS-D20-M01` | Research-question loop | Observation → variable → question → expectation | labels, stages | Not a causal conclusion or study approval |
+| `VIS-D20-M02` | Observation cycle | Question → operational definition → record → interpretation | labels, stages | Measurement context and quality flags remain required |
+| `VIS-D20-M03` | Field-evidence chain | Observe → context → uncertainty → source | labels, stages | Not a field log, audit or data-quality verdict |
+| `VIS-D20-M04` | Study-design flow | Claim → design → comparison → inference boundary | labels, stages | Not a power calculation, ethics approval or field protocol |
+| `VIS-D20-M05` | Sampling and metadata | Population → frame → sample → metadata | labels, stages | Coverage and missingness limit generalisation |
+| `VIS-D20-M06` | Expedition team handoff | Objective → roles → handoff → report | labels, stages | Educational team map; not maritime operations |
+| `VIS-D20-M07` | Bias and uncertainty | Target → bias → spread → claim | labels, stages | A neat number is not automatically a valid estimate |
+| `VIS-D20-M08` | Reproducible workflow | Source → raw record → transformation → archive | labels, stages | Local teaching workflow; no external execution |
+| `VIS-D20-M09` | Research communication | Claim → evidence → figure → limitation | labels, stages | Communication preserves uncertainty and scope |
+| `VIS-D20-M10` | Proposal synthesis | Search → compare methods → gap → proposal | labels, stages | Not funding, permit or review approval |
+| `VIS-D20-M11` | Open and ethical science | Ethics → permission → sharing → correction | labels, stages | Open science remains subject to privacy, safety and authority |
+| `LAB-D20-RESEARCH-GLOSSARY` | Scientific glossary | Ten local bilingual teaching definitions with search | terms, definitions | Not a governing policy or discipline-specific standard |
+| `LAB-D20-PAPER-READING-WORKSPACE` | Paper-reading workspace | Section prompts for abstract, methods, results and discussion | prompts, check count | No upload, external AI or paper verdict |
+| `LAB-D20-EXPERIMENT-PLANNING` | Experiment-planning tool | Design choice, variables and toy replicate cells | count, planning cells | Not power, ethics, permit or field protocol |
+| `LAB-D20-EXPEDITION-PLANNER` | Educational expedition planner | Objective, instruments, roles, metadata and report handoffs | stations, planning days, labels | Not route, speed, weather, launch, watch or vessel authorization |
+| `DATA-D20-WOD-TEACHING-EXTRACT` | NOAA WOD teaching extract | Four rows transcribed from official sample output | °, UTC date, m, °C | Observed extract; not climatology, trend or forecast |
 

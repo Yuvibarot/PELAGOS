@@ -1,7 +1,7 @@
 # PELAGOS — Validation Record
 
 **Snapshot:** 2026-12-14
-**Phase:** Phase 14 — D19 Diving, Safety & Expedition Readiness authoring batch
+**Phase:** Phase 15 — D20 Scientific Research & Expedition Planning authoring batch
 
 ## Checks run
 
@@ -10,13 +10,13 @@
 | Curriculum/graph/schema validators | Pass | Phase 01 validators remain clean after runtime integration |
 | Type checking | Pass | `npm run typecheck` |
 | Linting | Pass | `npm run lint` |
-| Unit tests | Pass | 4 files, 27 tests after D19 coverage: preferences, search, 187-lesson plus D03–D19 validation, numerical/source checks, and learner-data migration/backup fixtures |
-| Production build | Pass with expected lazy-chunk warning | `npm run build` succeeds; initial JS output 367.97 kB / 109.02 kB gzip, initial CSS 90.91 kB / 15.54 kB gzip, full manifest lazy chunk 535.04 kB / 22.85 kB gzip, authored registry 5,009.41 kB / 693.34 kB gzip, lesson chunk 571.46 kB / 149.31 kB gzip |
-| Playwright shell tests | Pass | 29 tests after D19 safety/pressure/buoyancy/readiness coverage: shell, hierarchy, reference lesson, D01–D19 visuals/laboratories/provenance, dashboard, network-disabled reload, package controls and browser backup round-trip |
+| Unit tests | Pass | 4 files, 29 tests after D20 coverage: preferences, search, 198-lesson plus D03–D20 validation, numerical/source/project checks, and learner-data migration/backup fixtures |
+| Production build | Pass with expected lazy-chunk warning | `npm run build` succeeds; initial JS output 367.97 kB / 109.02 kB gzip, initial CSS 94.23 kB / 16.00 kB gzip, full manifest lazy chunk 535.04 kB / 22.85 kB gzip, authored registry 5,287.08 kB / 725.97 kB gzip, lesson chunk 586.25 kB / 152.96 kB gzip |
+| Playwright shell tests | Pass | 30 tests after D20 evidence-workspace coverage: shell, hierarchy, reference lesson, D01–D20 visuals/laboratories/provenance, dashboard, network-disabled reload, package controls and browser backup round-trip |
 | Responsive behavior | Pass | Playwright mobile viewport check at 390×844; CSS breakpoints cover narrow, tablet and desktop layouts |
 | Reduced motion | Implemented | CSS responds to `prefers-reduced-motion` and locally selected `data-motion="reduced"`; manual browser audit remains queued |
-| Scientific claim review | Queued | D01–D13, D16–D19 source candidates are checked and recorded; human equation, numerical-example, biological/taxonomic, medical, regulatory-scope, imagery, engineering and safety-boundary review is still required |
-| Runtime content validation | Pass | Ajv 2020-12 validates 187 authored lesson JSON records after D19 generation; malformed fixture is rejected |
+| Scientific claim review | Queued | D01–D13, D16–D20 source candidates are checked and recorded; human equation, numerical-example, methods, ethics, permit-scope, biological/taxonomic, medical, regulatory-scope, imagery, engineering and safety-boundary review is still required |
+| Runtime content validation | Pass | Ajv 2020-12 validates 198 authored lesson JSON records after D20 generation; malformed fixture is rejected |
 | D16 raw schema validation | Pass | Direct Ajv validation of all 11 generated D16 JSON packages returns zero failures |
 | D16 laboratory inventory | Pass | Eight requested kinds are authored: vector addition, coordinate transform, trigonometry, differentiation, integration, probability distribution, regression and measurement uncertainty |
 | D16 numerical examples | Automated checks pass; human review queued | Registry and browser checks verify deterministic default lab outputs; all worked examples and assessment answers still require subject-matter sign-off |
@@ -86,7 +86,7 @@
 | D10 dataset provenance | Pass with human review queued | CTD and buoy CSVs are explicitly synthetic, locally bundled, source-scoped to NOAA/observing context and include units, quality labels and limitations |
 | D10 numerical examples | Arithmetic and unit spot-check pass; human review queued | Checked 0.5 s, 2 Hz, 2.2 units, 5.03 MPa, 20 dB, 5%, 0.632 fraction, 0.04 unit, 480 bit/s, 12 observations and 0.141 unit against stored formulas and assessment answers |
 | D10 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments, equipment descriptions, laboratory instructions and source boundaries are present; naturalness review remains open |
-| Lesson/data unit tests | Pass | 4 files, 24 tests: preferences, search, content registry/validator including D03–D11 validation, D11 numerical/source checks and fake-IndexedDB backup fixture |
+| Lesson/data unit tests | Pass | 4 files, 29 tests: preferences, search, content registry/validator including D03–D20 validation, numerical/source/project checks and fake-IndexedDB backup fixture |
 | Curriculum/graph/schema validators | Pass | 24 departments, 96 levels, 264 blueprint modules/chapters/lessons; graph 24 nodes/41 edges; schema 26 definitions/8 record types |
 | Production lesson rendering | Pass | Playwright verifies bilingual lesson, KaTeX output and animation controls |
 | Truthful dashboard state | Pass | Playwright verifies empty dashboard state without invented activity |
@@ -177,7 +177,26 @@
 | D19 bilingual parity | Automated structure pass; human review queued | English/Hinglish objectives, explanations, terms, equations, examples, assessments, laboratories and boundaries are present; naturalness review remains open. |
 | D19 safety boundary | Pass in authored records; human review queued | Packages explicitly exclude decompression schedules, unsupervised emergency procedures, medical clearance, pressure-hull guidance, certification and dive authorization. |
 
+## Phase 15 D20 validation inventory
+
+| Validation area | Result | Notes |
+|---|---|---|
+| D20 raw schema validation | Pass after generator run | All 11 D20 JSON packages pass the content schema; IDs are unique and the registry contains 198 lessons. |
+| D20 visual inventory | Pass after generator run | Eleven research-methods animation types cover questions, observation, field evidence, study design, sampling/metadata, team handoffs, bias/uncertainty, reproducibility, communication, proposal synthesis and open/ethical science. |
+| D20 laboratory inventory | Pass after generator run | Four bounded kinds are authored: scientific glossary, paper-reading workspace, experiment planning and educational expedition planning. |
+| D20 source inventory | Pass with human review queued | UNESCO, NIH, NOAA NCEI, IOOS, Ocean Best Practices, ICMJE, NOAA Fisheries and OBIS candidates are embedded with scope and limitations. |
+| D20 observed-data provenance | Pass with human review queued | `DATA-D20-WOD-TEACHING-EXTRACT` uses a four-row local extract from the official NOAA WOD sample output, declares observed status, units, source URL and limitations, and is not presented as a climatology, trend or forecast. |
+| D20 templates and portfolio | Pass | The practical portfolio contains eight deliverables covering a question map, paper matrix, WOD analysis, study design, educational planner, four reporting templates, bilingual report/presentation and reproducibility note; the record passes the practical-project schema. |
+| D20 numerical examples | Automated checks pass; human review queued | Stored checks cover contrasts, observation rate, log completeness, design cells, sampling counts, planning time, bias proxy, reproducibility fraction, communication evidence, literature synthesis and open-record fraction. |
+| D20 bilingual parity | Automated structure pass; human review queued | English/Hinglish objectives, explanations, terms, equations, examples, assessments, laboratory instructions and boundaries are present; naturalness review remains open. |
+| D20 operational and ethics boundary | Pass in authored records; human review queued | Lessons and tools state that educational plans do not approve studies, grant permits, determine paper correctness, create routes, set weather windows or authorize maritime operations. |
+
+## Audit results
+
+- D20 audit: 11 lesson files, 198 total lesson records, no duplicate IDs, no missing lesson prerequisites, 11 visual types, four laboratory kinds, one observed dataset and all D20 lesson references marked `checked`.
+- Focused Playwright rerun after locator correction: D20 research workspace test passed.
+
 ## Required next validation
 
-Before release, human-review the five reference packages plus the D01 through D13 and D16 through D19 batches, map source passages to claims, review D19 pressure/physiology wording, recreational/scientific/commercial scope, BOSIET/HUET currency, medical and seasickness boundaries, PPE wording, fatigue examples, readiness prompts and no-procedure labels alongside the earlier department gates, perform the target MacBook Air quota/interrupted-download audit and complete the accessibility review. Only then should D20, D14 or another department authoring batch begin.
+Before release, human-review the 198 authored packages across D01 through D13 and D16 through D20, including the five original reference packages, map source passages to claims, review D20 methods/ethics/permit wording, observed-data transcription, templates, research-tool boundaries and natural Hinglish alongside the earlier department gates, perform the target MacBook Air quota/interrupted-download audit and complete the accessibility review. Only then should D14 or D15 begin.
 

@@ -1,0 +1,747 @@
+{
+  "contentType": "lesson",
+  "id": "D20-L2-M06-C01-L01",
+  "title": {
+    "en": "Project and Expedition Logistics",
+    "hinglish": "Project aur expedition logistics"
+  },
+  "departmentId": "D20",
+  "levelId": "D20-L2",
+  "moduleId": "D20-L2-M06",
+  "chapterId": "D20-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 50,
+  "prerequisites": [
+    {
+      "id": "FOUNDATION-QUANTITIES-UNITS",
+      "kind": "concept",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    },
+    {
+      "id": "D20-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This preceding D20 lesson or foundation concept supplies the research-methods context for the next step.",
+        "hinglish": "Preceding D20 lesson ya foundation concept next step ke research-methods context ko supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Project and Expedition Logistics with a defined question, evidence path and explicit limitation.",
+      "hinglish": "Project aur expedition logistics ko defined question, evidence path aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Distinguish observed evidence, derived results, hypotheses, interpretations, permissions and operational decisions.",
+      "hinglish": "Observed evidence, derived results, hypotheses, interpretations, permissions aur operational decisions distinguish karo."
+    },
+    {
+      "en": "Use the worked example or laboratory prompt with units and state who owns the next real-world decision.",
+      "hinglish": "Worked example ya laboratory prompt ko units ke saath use karo aur state karo next real-world decision ka owner kaun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A scientific expedition is a temporary organization: principal investigator, vessel or platform team, instrument specialists, data managers, safety leads and local partners share one evidence plan. This lesson builds an evidence-aware research habit without claiming to approve a real expedition, permit or study.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Build the research idea",
+          "paragraphs": [
+            "A scientific expedition is a temporary organization: principal investigator, vessel or platform team, instrument specialists, data managers, safety leads and local partners share one evidence plan.",
+            "Translate a scientific objective into observations and decision owners. A science plan can describe why a station matters; it does not authorize a vessel route, launch, lifting operation, permit or emergency response."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Turn the idea into a record",
+          "paragraphs": [
+            "Use the expedition brief template: objective | hypothesis/observation | station or target context | instrument/payload | responsible role | data product | permit/environment note | handoff | report output."
+          ],
+          "bullets": [
+            "Name the observation, method, source and uncertainty before interpreting a result.",
+            "Separate measured, derived, simulated, illustrative, proposed and unknown items."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Use a transparent template",
+          "paragraphs": [
+            "Interdisciplinary collaboration works when each role records assumptions, interfaces, dependencies, decision rights and the evidence another role must receive.",
+            "Educational planning cannot replace a vessel master, operations manager, survey lead, regulator, permitting authority or safety management system."
+          ],
+          "bullets": [
+            "Record who owns the next decision: researcher, institution, data steward, permit authority, vessel team or reviewer.",
+            "Keep the educational plan separate from maritime operations, field authorization and institutional approval."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Scientific expedition temporary organization hai: PI, vessel/platform team, instrument specialists, data managers, safety leads aur local partners ek evidence plan share karte hain. Yeh lesson evidence-aware research habit build karta hai, real expedition, permit ya study approve karne ka claim nahi karta.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Research idea build karo",
+          "paragraphs": [
+            "Scientific expedition temporary organization hai: PI, vessel/platform team, instrument specialists, data managers, safety leads aur local partners ek evidence plan share karte hain.",
+            "Scientific objective ko observations aur decision owners mein translate karo. Science plan bata sakta hai station kyun matter karta hai; vessel route, launch, lifting, permit ya emergency response authorize nahi karta."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Idea ko record mein badlo",
+          "paragraphs": [
+            "Expedition brief template use karo: objective | hypothesis/observation | station/target context | instrument/payload | responsible role | data product | permit/environment note | handoff | report output."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle observation, method, source aur uncertainty name karo.",
+            "Measured, derived, simulated, illustrative, proposed aur unknown items separate rakho."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Transparent template use karo",
+          "paragraphs": [
+            "Interdisciplinary collaboration tab kaam karti hai jab har role assumptions, interfaces, dependencies, decision rights aur next role ko required evidence record kare.",
+            "Educational planning vessel master, operations manager, survey lead, regulator, permitting authority ya safety management system replace nahi kar sakti."
+          ],
+          "bullets": [
+            "Next decision ka owner record karo: researcher, institution, data steward, permit authority, vessel team ya reviewer.",
+            "Educational plan ko maritime operations, field authorization aur institutional approval se separate rakho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "research question",
+      "definition": {
+        "en": "A focused, answerable question that links an observation to a defined population, variable, scale and evidence plan.",
+        "hinglish": "Focused aur answerable question jo observation ko defined population, variable, scale aur evidence plan se link karta hai."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A testable, provisional explanation or prediction; it is not automatically a fact or a guarantee.",
+        "hinglish": "Testable provisional explanation ya prediction; automatically fact ya guarantee nahi."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Context that describes what a dataset means, how it was produced, who created it, when, where and under which conditions.",
+        "hinglish": "Dataset ka context: kya meaning hai, kaise bana, kisne, kab, kahan aur kin conditions mein."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability of another qualified person to understand and rerun a documented analysis or assess the same evidence.",
+        "hinglish": "Dusra qualified person documented analysis samajh aur rerun kar sake ya same evidence assess kar sake."
+      }
+    },
+    {
+      "term": "bias",
+      "definition": {
+        "en": "A systematic influence that shifts observations or conclusions away from the target quantity or question.",
+        "hinglish": "Systematic influence jo observation ya conclusion ko target quantity ya question se shift karta hai."
+      }
+    },
+    {
+      "term": "research permit",
+      "definition": {
+        "en": "An authorization defined by the relevant authority for a particular place, species, activity or resource; not a generic expedition pass.",
+        "hinglish": "Relevant authority ka specific place, species, activity ya resource ke liye authorization; generic expedition pass nahi."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D20-M06-TIME",
+      "latex": "T = T_{setup} + T_{obs} + T_{handoff}",
+      "caption": {
+        "en": "A transparent teaching time budget for a science activity.",
+        "hinglish": "Science activity ka transparent teaching time budget."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": {
+            "en": "activity window",
+            "hinglish": "activity window"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "sum of three declared teaching blocks",
+            "hinglish": "teen declared teaching blocks ka sum"
+          }
+        },
+        {
+          "symbol": "T_setup",
+          "name": {
+            "en": "setup time",
+            "hinglish": "setup time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "non-operational preparation block",
+            "hinglish": "non-operational preparation block"
+          }
+        },
+        {
+          "symbol": "T_obs",
+          "name": {
+            "en": "observation time",
+            "hinglish": "observation time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "time allocated to observation",
+            "hinglish": "observation ke liye allocated time"
+          }
+        },
+        {
+          "symbol": "T_handoff",
+          "name": {
+            "en": "handoff time",
+            "hinglish": "handoff time"
+          },
+          "unit": "min",
+          "meaning": {
+            "en": "time allocated for metadata and data transfer",
+            "hinglish": "metadata aur data transfer ka time"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D20-M06-TIME",
+      "title": {
+        "en": "A station science block",
+        "hinglish": "Station science block"
+      },
+      "knownValues": [
+        {
+          "en": "T_setup = 30 min, T_obs = 120 min, T_handoff = 30 min",
+          "hinglish": "T_setup = 30 min, T_obs = 120 min, T_handoff = 30 min"
+        }
+      ],
+      "steps": [
+        {
+          "en": "T = 30 + 120 + 30 min.",
+          "hinglish": "T = 30 + 120 + 30 min."
+        },
+        {
+          "en": "T = 180 min for the teaching block.",
+          "hinglish": "T = 180 min teaching block ke liye."
+        }
+      ],
+      "result": {
+        "en": "The illustrative science block is 180 min.",
+        "hinglish": "Illustrative science block 180 min hai."
+      },
+      "interpretation": {
+        "en": "This is not a vessel schedule, watch plan, deck sequence or launch/recovery authorization.",
+        "hinglish": "Yeh vessel schedule, watch plan, deck sequence ya launch/recovery authorization nahi."
+      },
+      "significantFigures": {
+        "en": "Keep whole minutes because the inputs are whole minutes.",
+        "hinglish": "Whole minutes rakho kyunki inputs whole minutes hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D20-M06",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect research decisions, evidence, uncertainty and responsible ownership.",
+        "hinglish": "Original visual research decisions, evidence, uncertainty aur responsible ownership ko connect karta hai."
+      },
+      "caption": {
+        "en": "Interdisciplinary objectives become a shared expedition plan",
+        "hinglish": "Interdisciplinary objectives shared expedition plan bante hain"
+      },
+      "altText": {
+        "en": "Simplified research-methods visual for Project and Expedition Logistics.",
+        "hinglish": "Project aur expedition logistics ke liye simplified research-methods visual."
+      },
+      "staticFallback": {
+        "en": "An interdisciplinary expedition chain from objectives to equipment, roles, data handoff and review.",
+        "hinglish": "Objectives se equipment, roles, data handoff aur review tak interdisciplinary expedition chain."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D20-M06"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D20-M06",
+      "type": "research-expedition-team",
+      "title": {
+        "en": "Interdisciplinary objectives become a shared expedition plan",
+        "hinglish": "Interdisciplinary objectives shared expedition plan bante hain"
+      },
+      "mechanism": {
+        "en": "A scientific expedition aligns objectives, instruments, people, observations, data handoff, permissions, environmental responsibility and reporting without replacing maritime operations planning.",
+        "hinglish": "Scientific expedition objectives, instruments, people, observations, data handoff, permissions, environmental responsibility aur reporting align karta hai, maritime operations planning replace nahi karta."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D20-M06-1",
+          "label": {
+            "en": "Objective matrix",
+            "hinglish": "Objective matrix"
+          },
+          "detail": {
+            "en": "Each objective names an outcome and evidence need.",
+            "hinglish": "Har objective outcome aur evidence need name karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D20-M06-2",
+          "label": {
+            "en": "Instrument and people match",
+            "hinglish": "Instrument aur people match"
+          },
+          "detail": {
+            "en": "A platform, instrument and specialist must match the question.",
+            "hinglish": "Platform, instrument aur specialist question se match hona chahiye."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D20-M06-3",
+          "label": {
+            "en": "Observation and handoff",
+            "hinglish": "Observation aur handoff"
+          },
+          "detail": {
+            "en": "Roles agree on identifiers, metadata and handoff points.",
+            "hinglish": "Roles identifiers, metadata aur handoff points par agree karte hain."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D20-M06-4",
+          "label": {
+            "en": "Report and review",
+            "hinglish": "Report aur review"
+          },
+          "detail": {
+            "en": "The scientific plan is reviewed against constraints and permissions.",
+            "hinglish": "Scientific plan constraints aur permissions ke against review hota hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion is optional and does not carry hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion optional hai aur hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "An interdisciplinary expedition chain from objectives to equipment, roles, data handoff and review.",
+        "hinglish": "Objectives se equipment, roles, data handoff aur review tak interdisciplinary expedition chain."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a conceptual relationship diagram and omits local institutional rules, field constraints, permits, ethics approvals and operational controls.",
+          "hinglish": "Visual conceptual relationship diagram hai; local institutional rules, field constraints, permits, ethics approvals aur operational controls omit karta hai."
+        },
+        {
+          "en": "A research plan becomes real only through responsible investigators, current source documents, approved methods and the authorities that own the work.",
+          "hinglish": "Research plan tabhi real hota hai jab responsible investigators, current source documents, approved methods aur work-owning authorities available hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D20-EXPEDITION-PLANNER",
+      "kind": "expedition-planner",
+      "title": {
+        "en": "Educational expedition planner",
+        "hinglish": "Educational expedition planner"
+      },
+      "purpose": {
+        "en": "Arrange objectives, people, instruments, metadata and reporting blocks in a bounded science-planning exercise.",
+        "hinglish": "Bounded science-planning exercise mein objectives, people, instruments, metadata aur reporting blocks arrange karo."
+      },
+      "instructions": [
+        {
+          "en": "Choose a science objective family.",
+          "hinglish": "Science objective family choose karo."
+        },
+        {
+          "en": "Change toy station count and planning days.",
+          "hinglish": "Toy station count aur planning days change karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "objective",
+          "label": {
+            "en": "Objective family",
+            "hinglish": "Objective family"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "water-column",
+          "unit": "",
+          "options": [
+            {
+              "value": "water-column",
+              "label": {
+                "en": "Water-column observations",
+                "hinglish": "Water-column observations"
+              }
+            },
+            {
+              "value": "seabed",
+              "label": {
+                "en": "Seabed mapping evidence",
+                "hinglish": "Seabed mapping evidence"
+              }
+            },
+            {
+              "value": "biodiversity",
+              "label": {
+                "en": "Biodiversity observations",
+                "hinglish": "Biodiversity observations"
+              }
+            }
+          ]
+        },
+        {
+          "id": "stations",
+          "label": {
+            "en": "Observation stations",
+            "hinglish": "Observation stations"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "defaultValue": 4,
+          "unit": "stations"
+        },
+        {
+          "id": "days",
+          "label": {
+            "en": "Educational planning days",
+            "hinglish": "Educational planning days"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 14,
+          "step": 1,
+          "defaultValue": 5,
+          "unit": "days"
+        }
+      ],
+      "staticFallback": {
+        "en": "A planning board with science objectives, roles, instruments, handoffs and report blocks.",
+        "hinglish": "Science objectives, roles, instruments, handoffs aur report blocks wala planning board."
+      },
+      "assumptions": [
+        {
+          "en": "The plan is a learning storyboard with declared assumptions.",
+          "hinglish": "Plan declared assumptions wala learning storyboard hai."
+        },
+        {
+          "en": "Maritime authorities and responsible operators own real operations.",
+          "hinglish": "Real operations maritime authorities aur responsible operators own karte hain."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No route, speed, weather window, port clearance, launch sequence or safety approval is produced.",
+          "hinglish": "Route, speed, weather window, port clearance, launch sequence ya safety approval produce nahi hota."
+        },
+        {
+          "en": "Do not use the planner to direct a vessel, aircraft, vehicle or field team.",
+          "hinglish": "Planner ko vessel, aircraft, vehicle ya field team direct karne ke liye use mat karo."
+        }
+      ],
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Research methods connect oceanography, hydrography, robotics, biology, data science, engineering and expedition operations through shared evidence and metadata.",
+      "hinglish": "Research methods oceanography, hydrography, robotics, biology, data science, engineering aur expedition operations ko shared evidence aur metadata se connect karte hain."
+    },
+    {
+      "en": "A strong interdisciplinary team makes interfaces explicit: who observes, who validates, who archives, who interprets and who is authorized to decide.",
+      "hinglish": "Strong interdisciplinary team interfaces explicit banati hai: kaun observe, validate, archive, interpret aur authorized decision karega."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records and technical reports.",
+      "hinglish": "Examples mein papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records aur technical reports hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A hypothesis is a fact waiting to be confirmed.",
+        "hinglish": "Hypothesis confirm hone wali fact hoti hai."
+      },
+      "correction": {
+        "en": "A hypothesis is provisional and should be exposed to evidence that could support, weaken or contradict it.",
+        "hinglish": "Hypothesis provisional hoti hai aur evidence ke saamne rakhni chahiye jo support, weaken ya contradict kar sake."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More data automatically means better science.",
+        "hinglish": "More data automatically better science hota hai."
+      },
+      "correction": {
+        "en": "Data quality, coverage, metadata, bias, uncertainty and question-method fit matter as much as count.",
+        "hinglish": "Data quality, coverage, metadata, bias, uncertainty aur question-method fit count jitne hi important hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An educational expedition plan is an operational mission plan.",
+        "hinglish": "Educational expedition plan operational mission plan hota hai."
+      },
+      "correction": {
+        "en": "The planner is a learning storyboard; maritime operators, institutions and authorities own real operations and approvals.",
+        "hinglish": "Planner learning storyboard hai; real operations aur approvals maritime operators, institutions aur authorities own karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and laboratories use declared, simplified inputs and are not field measurements, peer review, permits or operational schedules.",
+      "hinglish": "Examples aur laboratories declared, simplified inputs use karte hain; field measurements, peer review, permits ya operational schedules nahi."
+    },
+    {
+      "en": "Local law, institution policy, funder rules, journal requirements, community protocols and environmental conditions may be stricter or different.",
+      "hinglish": "Local law, institution policy, funder rules, journal requirements, community protocols aur environmental conditions stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson or laboratory grants ethics approval, research permits, authorship, data access, vessel clearance or maritime operational authority.",
+      "hinglish": "Koi lesson ya laboratory ethics approval, research permits, authorship, data access, vessel clearance ya maritime operational authority grant nahi karta."
+    },
+    {
+      "en": "All D20 records remain needs-verification until human review checks source passages, methods language, bilingual naturalness, accessibility and project boundaries.",
+      "hinglish": "Source passages, methods language, bilingual naturalness, accessibility aur project boundaries ka human review hone tak sab D20 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Expedition science coordinator",
+      "classification": "Essential",
+      "reason": {
+        "en": "Make interdisciplinary objectives and evidence handoffs explicit.",
+        "hinglish": "Interdisciplinary objectives aur evidence handoffs explicit banao."
+      }
+    },
+    {
+      "role": "Research vessel data manager",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Protect metadata and data products across shifts and disciplines.",
+        "hinglish": "Shifts aur disciplines ke across metadata aur data products protect karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D20-M06-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Project and Expedition Logistics.",
+        "hinglish": "Project aur expedition logistics ka worked-example result calculate karo."
+      },
+      "answer": 180,
+      "unit": "min",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "This is not a vessel schedule, watch plan, deck sequence or launch/recovery authorization.",
+        "hinglish": "Yeh vessel schedule, watch plan, deck sequence ya launch/recovery authorization nahi."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "ASSESS-D20-M06-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one claim, approval or operational decision that this educational package cannot make.",
+        "hinglish": "Ek claim, approval ya operational decision name karo jo yeh educational package nahi kar sakta."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names a research lead, institution, data steward, ethics or permit authority, vessel/operations team or qualified reviewer as the responsible owner.",
+        "hinglish": "Strong answer research lead, institution, data steward, ethics/permit authority, vessel/operations team ya qualified reviewer ko responsible owner name karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Good research matches the question, method, sampling, metadata, analysis and communication to the claim.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility and authorship are part of the evidence record.",
+      "Educational plans and laboratories support preparation; responsible investigators, institutions, authorities and maritime operators own real approvals and operations."
+    ],
+    "hinglish": [
+      "Good research question, method, sampling, metadata, analysis aur communication ko claim se match karta hai.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility aur authorship evidence record ka part hain.",
+      "Educational plans aur laboratories preparation support karte hain; real approvals aur operations responsible investigators, institutions, authorities aur maritime operators own karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D20-M06-1",
+      "front": {
+        "en": "What is the difference between a question and a hypothesis?",
+        "hinglish": "Question aur hypothesis mein difference kya hai?"
+      },
+      "back": {
+        "en": "A question defines what evidence is needed; a hypothesis is a provisional explanation or prediction that can be tested.",
+        "hinglish": "Question batata hai kaunsa evidence chahiye; hypothesis testable provisional explanation ya prediction hoti hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M06-2",
+      "front": {
+        "en": "Why does metadata matter?",
+        "hinglish": "Metadata kyun important hai?"
+      },
+      "back": {
+        "en": "It preserves the meaning, origin, units, timing, method, quality and reuse conditions of a data item.",
+        "hinglish": "Metadata data item ka meaning, origin, units, timing, method, quality aur reuse conditions preserve karta hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M06-3",
+      "front": {
+        "en": "Who owns a real expedition approval?",
+        "hinglish": "Real expedition approval ka owner kaun hai?"
+      },
+      "back": {
+        "en": "The responsible institution, permit authority, vessel/platform operator and qualified project team according to the actual jurisdiction and task.",
+        "hinglish": "Actual jurisdiction aur task ke hisaab se responsible institution, permit authority, vessel/platform operator aur qualified project team."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D20-NOAA-OER-DATA",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "NOAA Ocean Exploration Data Management",
+      "urlOrDoi": "https://www.ncei.noaa.gov/products/ocean-exploration-and-research-oer-data-management",
+      "sourceType": "official-data",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DATA",
+        "CLAIM-D20-METADATA",
+        "CLAIM-D20-EXPEDITION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NOAA Ocean Exploration data stewardship and metadata context; access portals and product availability can change.",
+        "hinglish": "NOAA Ocean Exploration data stewardship aur metadata context; portals aur products change ho sakte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-IOOS-DMP",
+      "authority": "U.S. Integrated Ocean Observing System",
+      "title": "Data Management Planning and Cyberinfrastructure",
+      "urlOrDoi": "https://ioos.noaa.gov/data/data-standards/data-management-planning-coordination/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DMP",
+        "CLAIM-D20-METADATA",
+        "CLAIM-D20-ARCHIVE"
+      ],
+      "scopeAndLimitations": {
+        "en": "IOOS data-management planning guidance for its observing system; it is not a universal grant or institutional template.",
+        "hinglish": "IOOS observing system ke data-management planning guidance; universal grant ya institutional template nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-NOAA-PERMITS",
+      "authority": "NOAA Fisheries",
+      "title": "Permits and Forms",
+      "urlOrDoi": "https://www.fisheries.noaa.gov/permits-and-forms",
+      "sourceType": "standard",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-PERMITS",
+        "CLAIM-D20-ENVIRONMENT"
+      ],
+      "scopeAndLimitations": {
+        "en": "A U.S. protected-resources permit portal illustrating authorization scope; actual requirements depend on location, species, activity and jurisdiction.",
+        "hinglish": "U.S. protected-resources permit portal authorization scope illustrate karta hai; actual requirements location, species, activity aur jurisdiction par depend karte hain."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-OCEAN-BEST-PRACTICES",
+      "authority": "IOC Ocean Best Practices System",
+      "title": "Ocean Best Practices System",
+      "urlOrDoi": "https://oceanbestpractices.org/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-METHODS",
+        "CLAIM-D20-INTERDISCIPLINARY"
+      ],
+      "scopeAndLimitations": {
+        "en": "A community repository and practice system for ocean methods; a repository entry is not automatically the correct method for every project.",
+        "hinglish": "Ocean methods ka community repository hai; repository entry har project ke liye automatically correct method nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D20 authored batch: official open-science, research-rigor, ocean-data, metadata, permits, biodiversity-quality and scholarly-reporting sources were checked; human methods, ethics, bilingual, accessibility, local-jurisdiction and educational-vs-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D10-L4-M11-C01-L01",
+    "D11-L4-M11-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}

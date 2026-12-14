@@ -1020,3 +1020,206 @@ kbd { padding: 0.13rem 0.35rem; border: 1px solid var(--line-strong); border-rad
     grid-template-columns: 1fr;
   }
 }
+
+.research-laboratory {
+  border-color: color-mix(in srgb, var(--color-cyan) 34%, var(--line));
+}
+
+.research-paper-boundary,
+.research-planning-boundary {
+  margin: 1rem 0;
+  padding: .85rem 1rem;
+  border-left: 3px solid var(--color-cyan);
+  background: color-mix(in srgb, var(--color-cyan) 8%, transparent);
+  color: var(--color-text);
+}
+
+.research-workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(190px, .7fr) minmax(0, 1.3fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.research-prompt-list,
+.research-plan-card,
+.research-expedition-board {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--color-surface-raised) 82%, transparent);
+}
+
+.research-prompt-list legend {
+  padding: 0 .35rem;
+  color: var(--color-warm);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.research-prompt-list label,
+.research-plan-card li {
+  display: flex;
+  gap: .65rem;
+  align-items: flex-start;
+  margin: .65rem 0;
+}
+
+.research-prompt-list input {
+  accent-color: var(--color-cyan);
+  margin-top: .25rem;
+}
+
+.research-readout {
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  padding: .75rem 1rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--color-teal) 9%, transparent);
+}
+
+.research-readout strong {
+  color: var(--color-teal);
+}
+
+.research-plan-card h4,
+.research-expedition-board h4 {
+  margin: .35rem 0 .6rem;
+  text-transform: capitalize;
+}
+
+.research-plan-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .55rem;
+  margin: 1rem 0;
+}
+
+.research-plan-metrics div {
+  display: grid;
+  gap: .15rem;
+  padding: .65rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.research-plan-metrics strong {
+  color: var(--color-cyan);
+  font-size: 1.35rem;
+}
+
+.research-plan-metrics span {
+  color: var(--color-muted);
+  font-size: .78rem;
+}
+
+.research-plan-flow {
+  display: flex;
+  gap: .35rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+.research-plan-flow span {
+  flex: 1 1 92px;
+  padding: .55rem .45rem;
+  border: 1px solid color-mix(in srgb, var(--color-cyan) 36%, var(--line));
+  border-radius: 9px;
+  color: var(--color-cyan);
+  font-size: .8rem;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.research-expedition-board dl {
+  display: grid;
+  gap: .65rem;
+  margin: 1rem 0;
+}
+
+.research-expedition-board dl div {
+  display: grid;
+  grid-template-columns: minmax(120px, .7fr) 1.3fr;
+  gap: .75rem;
+  padding-bottom: .55rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.research-expedition-board dt {
+  color: var(--color-muted);
+  font-size: .8rem;
+}
+
+.research-expedition-board dd {
+  margin: 0;
+}
+
+.research-glossary-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: end;
+  margin-bottom: 1rem;
+}
+
+.research-glossary-tools .equipment-search {
+  display: grid;
+  gap: .35rem;
+}
+
+.research-glossary-tools input {
+  width: 100%;
+  padding: .7rem .8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 9px;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.research-glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.research-glossary-card {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--color-surface-raised) 82%, transparent);
+}
+
+.research-glossary-card h4 {
+  margin: .25rem 0 .45rem;
+}
+
+.research-glossary-card p {
+  margin: .35rem 0;
+}
+
+.research-glossary-card .hinglish-note {
+  color: var(--color-muted);
+  font-size: .9rem;
+}
+
+@media (max-width: 760px) {
+  .research-workspace-grid,
+  .research-glossary-tools,
+  .research-glossary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-plan-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .research-expedition-board dl div {
+    grid-template-columns: 1fr;
+    gap: .25rem;
+  }
+}

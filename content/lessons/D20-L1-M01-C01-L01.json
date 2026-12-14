@@ -1,0 +1,677 @@
+{
+  "contentType": "lesson",
+  "id": "D20-L1-M01-C01-L01",
+  "title": {
+    "en": "Asking Scientific Questions",
+    "hinglish": "Scientific questions poochna"
+  },
+  "departmentId": "D20",
+  "levelId": "D20-L1",
+  "moduleId": "D20-L1-M01",
+  "chapterId": "D20-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 34,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "en": "Explain Asking Scientific Questions with a defined question, evidence path and explicit limitation.",
+      "hinglish": "Scientific questions poochna ko defined question, evidence path aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Distinguish observed evidence, derived results, hypotheses, interpretations, permissions and operational decisions.",
+      "hinglish": "Observed evidence, derived results, hypotheses, interpretations, permissions aur operational decisions distinguish karo."
+    },
+    {
+      "en": "Use the worked example or laboratory prompt with units and state who owns the next real-world decision.",
+      "hinglish": "Worked example ya laboratory prompt ko units ke saath use karo aur state karo next real-world decision ka owner kaun hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A topic such as “ocean warming” is too broad for one student analysis. A stronger start names a variable, location, time window and comparison. This lesson builds an evidence-aware research habit without claiming to approve a real expedition, permit or study.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Build the research idea",
+          "paragraphs": [
+            "A topic such as “ocean warming” is too broad for one student analysis. A stronger start names a variable, location, time window and comparison.",
+            "Separate observation, interpretation, hypothesis and decision. For example, a temperature profile is an observation; “mixing caused this shape” is an interpretation that needs a method and competing explanations."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Turn the idea into a record",
+          "paragraphs": [
+            "Use the question template: “How does [variable] change with [factor] for [population/region] during [time window], and what evidence would distinguish the leading explanations?”"
+          ],
+          "bullets": [
+            "Name the observation, method, source and uncertainty before interpreting a result.",
+            "Separate measured, derived, simulated, illustrative, proposed and unknown items."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Use a transparent template",
+          "paragraphs": [
+            "A proposal opening should record the observation, gap, question, expected pattern, alternative explanation and what would falsify the expectation.",
+            "A clear question does not guarantee a good study. Sampling, measurement quality, ethics, permits, uncertainty and analysis still determine what can be claimed."
+          ],
+          "bullets": [
+            "Record who owns the next decision: researcher, institution, data steward, permit authority, vessel team or reviewer.",
+            "Keep the educational plan separate from maritime operations, field authorization and institutional approval."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "“Ocean warming” jaisa topic ek student analysis ke liye bahut broad hai. Stronger start variable, location, time window aur comparison name karta hai. Yeh lesson evidence-aware research habit build karta hai, real expedition, permit ya study approve karne ka claim nahi karta.",
+      "sections": [
+        {
+          "id": "concepts",
+          "heading": "Research idea build karo",
+          "paragraphs": [
+            "“Ocean warming” jaisa topic ek student analysis ke liye bahut broad hai. Stronger start variable, location, time window aur comparison name karta hai.",
+            "Observation, interpretation, hypothesis aur decision ko separate rakho. Temperature profile observation hai; “mixing ne yeh shape banayi” interpretation hai jise method aur competing explanations chahiye."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Idea ko record mein badlo",
+          "paragraphs": [
+            "Question template use karo: “[variable] [factor] ke saath [population/region] ke liye [time window] mein kaise change hota hai, aur kaunsa evidence leading explanations ko distinguish karega?”"
+          ],
+          "bullets": [
+            "Result interpret karne se pehle observation, method, source aur uncertainty name karo.",
+            "Measured, derived, simulated, illustrative, proposed aur unknown items separate rakho."
+          ]
+        },
+        {
+          "id": "template",
+          "heading": "Transparent template use karo",
+          "paragraphs": [
+            "Proposal opening mein observation, gap, question, expected pattern, alternative explanation aur kya expectation ko falsify karega record karo.",
+            "Clear question good study guarantee nahi karta. Sampling, measurement quality, ethics, permits, uncertainty aur analysis decide karte hain ki kya claim kiya ja sakta hai."
+          ],
+          "bullets": [
+            "Next decision ka owner record karo: researcher, institution, data steward, permit authority, vessel team ya reviewer.",
+            "Educational plan ko maritime operations, field authorization aur institutional approval se separate rakho."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "research question",
+      "definition": {
+        "en": "A focused, answerable question that links an observation to a defined population, variable, scale and evidence plan.",
+        "hinglish": "Focused aur answerable question jo observation ko defined population, variable, scale aur evidence plan se link karta hai."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A testable, provisional explanation or prediction; it is not automatically a fact or a guarantee.",
+        "hinglish": "Testable provisional explanation ya prediction; automatically fact ya guarantee nahi."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Context that describes what a dataset means, how it was produced, who created it, when, where and under which conditions.",
+        "hinglish": "Dataset ka context: kya meaning hai, kaise bana, kisne, kab, kahan aur kin conditions mein."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability of another qualified person to understand and rerun a documented analysis or assess the same evidence.",
+        "hinglish": "Dusra qualified person documented analysis samajh aur rerun kar sake ya same evidence assess kar sake."
+      }
+    },
+    {
+      "term": "bias",
+      "definition": {
+        "en": "A systematic influence that shifts observations or conclusions away from the target quantity or question.",
+        "hinglish": "Systematic influence jo observation ya conclusion ko target quantity ya question se shift karta hai."
+      }
+    },
+    {
+      "term": "research permit",
+      "definition": {
+        "en": "An authorization defined by the relevant authority for a particular place, species, activity or resource; not a generic expedition pass.",
+        "hinglish": "Relevant authority ka specific place, species, activity ya resource ke liye authorization; generic expedition pass nahi."
+      }
+    },
+    {
+      "term": "operational definition",
+      "definition": {
+        "en": "A rule that says exactly how a concept becomes a recorded variable.",
+        "hinglish": "Rule jo batata hai concept recorded variable kaise banega."
+      }
+    },
+    {
+      "term": "falsifiable expectation",
+      "definition": {
+        "en": "A prediction that could be contradicted by a possible observation under the stated method.",
+        "hinglish": "Aisi prediction jo stated method ke under possible observation se contradict ho sakti hai."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D20-M01-EFFECT",
+      "latex": "Δx = x_{obs} - x_{ref}",
+      "caption": {
+        "en": "A simple contrast between an observed value and a declared reference.",
+        "hinglish": "Observed value aur declared reference ka simple contrast."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "Δx",
+          "name": {
+            "en": "contrast",
+            "hinglish": "contrast"
+          },
+          "unit": "same unit as x",
+          "meaning": {
+            "en": "difference used to make a question concrete",
+            "hinglish": "question ko concrete banane ke liye difference"
+          }
+        },
+        {
+          "symbol": "x_obs",
+          "name": {
+            "en": "observed value",
+            "hinglish": "observed value"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "value recorded by the observation",
+            "hinglish": "observation se recorded value"
+          }
+        },
+        {
+          "symbol": "x_ref",
+          "name": {
+            "en": "reference value",
+            "hinglish": "reference value"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "comparison value with a stated origin",
+            "hinglish": "stated origin wala comparison value"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D20-M01-EFFECT",
+      "title": {
+        "en": "Turning a profile into a question",
+        "hinglish": "Profile ko question mein badalna"
+      },
+      "knownValues": [
+        {
+          "en": "Observed temperature = 3.2 °C",
+          "hinglish": "Observed temperature = 3.2 °C"
+        },
+        {
+          "en": "Reference temperature = 2.5 °C",
+          "hinglish": "Reference temperature = 2.5 °C"
+        }
+      ],
+      "steps": [
+        {
+          "en": "ΔT = 3.2 − 2.5 °C.",
+          "hinglish": "ΔT = 3.2 − 2.5 °C."
+        },
+        {
+          "en": "ΔT = 0.7 °C; now state where, when and how both values were obtained.",
+          "hinglish": "ΔT = 0.7 °C; ab state karo dono values kahan, kab aur kaise obtained hui."
+        }
+      ],
+      "result": {
+        "en": "The teaching contrast is 0.7 °C.",
+        "hinglish": "Teaching contrast 0.7 °C hai."
+      },
+      "interpretation": {
+        "en": "The contrast is not evidence of a trend or cause until the reference, sampling and uncertainty are justified.",
+        "hinglish": "Reference, sampling aur uncertainty justify hone tak contrast trend ya cause ka evidence nahi."
+      },
+      "significantFigures": {
+        "en": "Keep one decimal place because the inputs are given to one decimal place.",
+        "hinglish": "One decimal place rakho kyunki inputs one decimal place tak diye gaye hain."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D20-M01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect research decisions, evidence, uncertainty and responsible ownership.",
+        "hinglish": "Original visual research decisions, evidence, uncertainty aur responsible ownership ko connect karta hai."
+      },
+      "caption": {
+        "en": "Observation to question to testable expectation",
+        "hinglish": "Observation se question aur testable expectation"
+      },
+      "altText": {
+        "en": "Simplified research-methods visual for Asking Scientific Questions.",
+        "hinglish": "Scientific questions poochna ke liye simplified research-methods visual."
+      },
+      "staticFallback": {
+        "en": "A four-stage loop from an ocean observation to a bounded scientific question.",
+        "hinglish": "Ocean observation se bounded scientific question tak four-stage loop."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D20-M01"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D20-M01",
+      "type": "research-question-loop",
+      "title": {
+        "en": "Observation to question to testable expectation",
+        "hinglish": "Observation se question aur testable expectation"
+      },
+      "mechanism": {
+        "en": "A useful question narrows a broad ocean topic into a defined observation, variable, scale, comparison and evidence boundary.",
+        "hinglish": "Useful question broad ocean topic ko defined observation, variable, scale, comparison aur evidence boundary mein narrow karta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D20-M01-1",
+          "label": {
+            "en": "Notice an observation",
+            "hinglish": "Observation notice karo"
+          },
+          "detail": {
+            "en": "Observation starts curiosity but does not prove a cause.",
+            "hinglish": "Observation curiosity start karta hai par cause prove nahi karta."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D20-M01-2",
+          "label": {
+            "en": "Define the variable",
+            "hinglish": "Variable define karo"
+          },
+          "detail": {
+            "en": "Units, location, time and population make the variable inspectable.",
+            "hinglish": "Units, location, time aur population variable ko inspectable banate hain."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D20-M01-3",
+          "label": {
+            "en": "Ask a focused question",
+            "hinglish": "Focused question poochho"
+          },
+          "detail": {
+            "en": "A question identifies what could count as evidence.",
+            "hinglish": "Question batata hai ki kaunsa evidence count ho sakta hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D20-M01-4",
+          "label": {
+            "en": "State an expectation",
+            "hinglish": "Expectation state karo"
+          },
+          "detail": {
+            "en": "A hypothesis or expectation remains provisional until tested against evidence.",
+            "hinglish": "Hypothesis ya expectation evidence ke against test hone tak provisional rehta hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion is optional and does not carry hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion optional hai aur hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "A four-stage loop from an ocean observation to a bounded scientific question.",
+        "hinglish": "Ocean observation se bounded scientific question tak four-stage loop."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a conceptual relationship diagram and omits local institutional rules, field constraints, permits, ethics approvals and operational controls.",
+          "hinglish": "Visual conceptual relationship diagram hai; local institutional rules, field constraints, permits, ethics approvals aur operational controls omit karta hai."
+        },
+        {
+          "en": "A research plan becomes real only through responsible investigators, current source documents, approved methods and the authorities that own the work.",
+          "hinglish": "Research plan tabhi real hota hai jab responsible investigators, current source documents, approved methods aur work-owning authorities available hon."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D20-RESEARCH-GLOSSARY",
+      "kind": "research-glossary",
+      "title": {
+        "en": "Scientific glossary",
+        "hinglish": "Scientific glossary"
+      },
+      "purpose": {
+        "en": "Search a small bilingual glossary of terms used across questions, methods, data stewardship and ethical expedition planning.",
+        "hinglish": "Questions, methods, data stewardship aur ethical expedition planning mein use hone wale terms ka small bilingual glossary search karo."
+      },
+      "instructions": [
+        {
+          "en": "Search a term such as metadata, bias, permit or reproducibility.",
+          "hinglish": "Metadata, bias, permit ya reproducibility jaisa term search karo."
+        },
+        {
+          "en": "Compare the definition with the lesson context and record one example.",
+          "hinglish": "Definition ko lesson context se compare karo aur ek example record karo."
+        },
+        {
+          "en": "Mark terms that require a local policy, authority or disciplinary source before use.",
+          "hinglish": "Un terms ko mark karo jinke use se pehle local policy, authority ya disciplinary source chahiye."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "focus",
+          "label": {
+            "en": "Glossary focus",
+            "hinglish": "Glossary focus"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "all",
+          "unit": "",
+          "options": [
+            {
+              "value": "all",
+              "label": {
+                "en": "All terms",
+                "hinglish": "All terms"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "A searchable local glossary with ten teaching definitions; it is not a substitute for a governing policy, permit or discipline-specific standard.",
+        "hinglish": "Ten teaching definitions wala searchable local glossary; governing policy, permit ya discipline-specific standard ka substitute nahi."
+      },
+      "assumptions": [
+        {
+          "en": "Definitions are concise teaching summaries and can omit specialist nuance.",
+          "hinglish": "Definitions concise teaching summaries hain aur specialist nuance omit kar sakti hain."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "A term can have different meanings across disciplines, institutions and jurisdictions.",
+          "hinglish": "Different disciplines, institutions aur jurisdictions mein term ka meaning different ho sakta hai."
+        }
+      ],
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Research methods connect oceanography, hydrography, robotics, biology, data science, engineering and expedition operations through shared evidence and metadata.",
+      "hinglish": "Research methods oceanography, hydrography, robotics, biology, data science, engineering aur expedition operations ko shared evidence aur metadata se connect karte hain."
+    },
+    {
+      "en": "A strong interdisciplinary team makes interfaces explicit: who observes, who validates, who archives, who interprets and who is authorized to decide.",
+      "hinglish": "Strong interdisciplinary team interfaces explicit banati hai: kaun observe, validate, archive, interpret aur authorized decision karega."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Examples include papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records and technical reports.",
+      "hinglish": "Examples mein papers, notebooks, observation logs, CTDs, sonar, cameras, AUV/ROV data, spreadsheets, versioned code, metadata records aur technical reports hain."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A hypothesis is a fact waiting to be confirmed.",
+        "hinglish": "Hypothesis confirm hone wali fact hoti hai."
+      },
+      "correction": {
+        "en": "A hypothesis is provisional and should be exposed to evidence that could support, weaken or contradict it.",
+        "hinglish": "Hypothesis provisional hoti hai aur evidence ke saamne rakhni chahiye jo support, weaken ya contradict kar sake."
+      }
+    },
+    {
+      "misconception": {
+        "en": "More data automatically means better science.",
+        "hinglish": "More data automatically better science hota hai."
+      },
+      "correction": {
+        "en": "Data quality, coverage, metadata, bias, uncertainty and question-method fit matter as much as count.",
+        "hinglish": "Data quality, coverage, metadata, bias, uncertainty aur question-method fit count jitne hi important hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An educational expedition plan is an operational mission plan.",
+        "hinglish": "Educational expedition plan operational mission plan hota hai."
+      },
+      "correction": {
+        "en": "The planner is a learning storyboard; maritime operators, institutions and authorities own real operations and approvals.",
+        "hinglish": "Planner learning storyboard hai; real operations aur approvals maritime operators, institutions aur authorities own karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples and laboratories use declared, simplified inputs and are not field measurements, peer review, permits or operational schedules.",
+      "hinglish": "Examples aur laboratories declared, simplified inputs use karte hain; field measurements, peer review, permits ya operational schedules nahi."
+    },
+    {
+      "en": "Local law, institution policy, funder rules, journal requirements, community protocols and environmental conditions may be stricter or different.",
+      "hinglish": "Local law, institution policy, funder rules, journal requirements, community protocols aur environmental conditions stricter ya different ho sakte hain."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson or laboratory grants ethics approval, research permits, authorship, data access, vessel clearance or maritime operational authority.",
+      "hinglish": "Koi lesson ya laboratory ethics approval, research permits, authorship, data access, vessel clearance ya maritime operational authority grant nahi karta."
+    },
+    {
+      "en": "All D20 records remain needs-verification until human review checks source passages, methods language, bilingual naturalness, accessibility and project boundaries.",
+      "hinglish": "Source passages, methods language, bilingual naturalness, accessibility aur project boundaries ka human review hone tak sab D20 records needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Ocean research scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Translate curiosity into answerable questions with visible evidence boundaries.",
+        "hinglish": "Curiosity ko answerable questions aur visible evidence boundaries mein translate karo."
+      }
+    },
+    {
+      "role": "Marine data scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Define variables and units before building a chart or model.",
+        "hinglish": "Chart ya model banane se pehle variables aur units define karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D20-M01-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Asking Scientific Questions.",
+        "hinglish": "Scientific questions poochna ka worked-example result calculate karo."
+      },
+      "answer": 0.7,
+      "unit": "°C",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "The contrast is not evidence of a trend or cause until the reference, sampling and uncertainty are justified.",
+        "hinglish": "Reference, sampling aur uncertainty justify hone tak contrast trend ya cause ka evidence nahi."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "ASSESS-D20-M01-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one claim, approval or operational decision that this educational package cannot make.",
+        "hinglish": "Ek claim, approval ya operational decision name karo jo yeh educational package nahi kar sakta."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names a research lead, institution, data steward, ethics or permit authority, vessel/operations team or qualified reviewer as the responsible owner.",
+        "hinglish": "Strong answer research lead, institution, data steward, ethics/permit authority, vessel/operations team ya qualified reviewer ko responsible owner name karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Good research matches the question, method, sampling, metadata, analysis and communication to the claim.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility and authorship are part of the evidence record.",
+      "Educational plans and laboratories support preparation; responsible investigators, institutions, authorities and maritime operators own real approvals and operations."
+    ],
+    "hinglish": [
+      "Good research question, method, sampling, metadata, analysis aur communication ko claim se match karta hai.",
+      "Uncertainty, bias, missingness, permissions, environmental responsibility aur authorship evidence record ka part hain.",
+      "Educational plans aur laboratories preparation support karte hain; real approvals aur operations responsible investigators, institutions, authorities aur maritime operators own karte hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D20-M01-1",
+      "front": {
+        "en": "What is the difference between a question and a hypothesis?",
+        "hinglish": "Question aur hypothesis mein difference kya hai?"
+      },
+      "back": {
+        "en": "A question defines what evidence is needed; a hypothesis is a provisional explanation or prediction that can be tested.",
+        "hinglish": "Question batata hai kaunsa evidence chahiye; hypothesis testable provisional explanation ya prediction hoti hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M01-2",
+      "front": {
+        "en": "Why does metadata matter?",
+        "hinglish": "Metadata kyun important hai?"
+      },
+      "back": {
+        "en": "It preserves the meaning, origin, units, timing, method, quality and reuse conditions of a data item.",
+        "hinglish": "Metadata data item ka meaning, origin, units, timing, method, quality aur reuse conditions preserve karta hai."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    },
+    {
+      "id": "FC-D20-M01-3",
+      "front": {
+        "en": "Who owns a real expedition approval?",
+        "hinglish": "Real expedition approval ka owner kaun hai?"
+      },
+      "back": {
+        "en": "The responsible institution, permit authority, vessel/platform operator and qualified project team according to the actual jurisdiction and task.",
+        "hinglish": "Actual jurisdiction aur task ke hisaab se responsible institution, permit authority, vessel/platform operator aur qualified project team."
+      },
+      "sourceRequirement": "Use current open-science, research-methods, ocean-observation, data-management and research-ethics guidance; this lesson is educational and does not approve permits, maritime operations or human/animal research."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D20-UNESCO-OPEN-SCIENCE",
+      "authority": "UNESCO",
+      "title": "Recommendation on Open Science",
+      "urlOrDoi": "https://www.unesco.org/en/open-science/about",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2021",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-OPEN",
+        "CLAIM-D20-REPRODUCIBILITY",
+        "CLAIM-D20-EQUITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "An international open-science framework; it is not a local university policy, permit or journal submission rule.",
+        "hinglish": "International open-science framework hai; local university policy, permit ya journal submission rule nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-NIH-RIGOR",
+      "authority": "National Institutes of Health",
+      "title": "Scientific Rigor and Reproducibility",
+      "urlOrDoi": "https://oir.nih.gov/system/files/media/file/2026-09/guidelines-conduct_research.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2026",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-DESIGN",
+        "CLAIM-D20-BIAS",
+        "CLAIM-D20-REPRODUCIBILITY"
+      ],
+      "scopeAndLimitations": {
+        "en": "NIH research-rigor guidance used as a transparent example of methods, controls, documentation and reproducibility; it is not an ocean-specific regulation.",
+        "hinglish": "NIH research-rigor guidance methods, controls, documentation aur reproducibility ka transparent example hai; ocean-specific regulation nahi."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D20-OCEAN-BEST-PRACTICES",
+      "authority": "IOC Ocean Best Practices System",
+      "title": "Ocean Best Practices System",
+      "urlOrDoi": "https://oceanbestpractices.org/",
+      "sourceType": "technical-doc",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D20-METHODS",
+        "CLAIM-D20-INTERDISCIPLINARY"
+      ],
+      "scopeAndLimitations": {
+        "en": "A community repository and practice system for ocean methods; a repository entry is not automatically the correct method for every project.",
+        "hinglish": "Ocean methods ka community repository hai; repository entry har project ke liye automatically correct method nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D20 authored batch: official open-science, research-rigor, ocean-data, metadata, permits, biodiversity-quality and scholarly-reporting sources were checked; human methods, ethics, bilingual, accessibility, local-jurisdiction and educational-vs-operational review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D10-L4-M11-C01-L01",
+    "D11-L4-M11-C01-L01",
+    "D13-L4-M11-C01-L01"
+  ]
+}
