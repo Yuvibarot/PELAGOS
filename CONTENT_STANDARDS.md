@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 165 lessons are `needs-verification`, none published
-**Version:** 0.19.0
+**Status:** Authoring contract backed by `content/schema.json`; 176 lessons are `needs-verification`, none published
+**Version:** 0.20.0
 
 ## Lesson completeness contract
 
@@ -132,4 +132,8 @@ The machine-readable contract is [`content/schema.json`](content/schema.json). I
 ## Phase 04 learner-data boundary
 
 Lesson content is immutable package data. Completion, progress, study sessions, quiz attempts, bookmarks, notes, flashcard review state, goals, offline package records and backups belong to the versioned local IndexedDB layer. Content components call typed repositories; content JSON never embeds private learner data. Dashboard numbers are derived from stored records and empty states are shown when no activity exists.
+
+## Phase 13 D13 biology boundary
+
+D13 records must distinguish taxonomy, observation, habitat, depth range, adaptation, proxy, interpretation and conservation decision. WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and profile sources are cited with scope-and-limitation text. Species ranges are teaching or source-scoped records; remote imagery is optional and must retain credit plus a local fallback; eDNA signals, AI-assisted labels and biodiversity metrics are not direct censuses or legal determinations. The species encyclopedia, biodiversity explorer and marine sampling laboratories are educational and unsuitable for field inventory, species handling, environmental approval, protected-status decisions or management authorization.
 

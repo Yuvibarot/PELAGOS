@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 12 model register; D01–D12 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
-**Version:** 0.19.0
+**Status:** Phase 13 model register; D01–D13 visual, dataset and laboratory surfaces plus D16/D17/D18 bounded laboratories implemented, shared scientific-model extraction remains planned
+**Version:** 0.20.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -293,4 +293,18 @@ These surfaces use local procedural SVG, static force/pressure proxies and synth
 | `LAB-D12-ROUTE-SURVEY` | Route-survey scenario | `N = ceil(W/s)+1`, `A=L×W` | m, km, km², count | Synthetic corridor; not survey specification, installation approval or navigation |
 | `LAB-D12-INFRASTRUCTURE-INSPECTION` | Infrastructure-inspection scenario | `f=n_flag/n_total` | m, count, fraction | Synthetic review flags; not a defect, failure probability or repair instruction |
 | `DATA-D12-SYNTHETIC-ROUTE-INSPECTION` | Synthetic route/inspection CSV | Labelled segment, asset, depth and observation rows | km, m, labels | Author-created illustrative data; not a real asset, client, contractor or track |
+
+## Phase 13 D13 marine biology visual, dataset and laboratory records
+
+| ID | Surface | Model | Units / outputs | Boundary |
+|---|---|---|---|---|
+| `VIS-D13-M01/M02/M03` | Ecosystem, food-web and plankton/nekton/benthos SVGs | Organism ↔ habitat ↔ feeding/movement relationship | labels, arrows | Simplified ecology; not a census or complete food web |
+| `VIS-D13-M04/M05` | Coral/kelp habitat and animal-adaptation SVGs | Structure ↔ shelter/flow/trait ↔ ecological context | labels, relative geometry | Not a habitat-health score or universal adaptation proof |
+| `VIS-D13-M06` | Vent chemosynthesis SVG | Chemical energy → microbes → symbiotic community | labels, relative flow | Not a thermal, pressure or chemistry map |
+| `VIS-D13-M07/M08/M09` | Biodiversity, species-ID and eDNA SVGs | Observation → name/proxy → confidence/provenance | counts, labels, fractions | Not a taxonomic verdict, direct census or abundance estimate |
+| `VIS-D13-M10/M11` | Pollution/MPA and ocean-technology SVGs | Source/pathway/exposure/management and sensor/data/review | labels, fractions | Not an impact prediction, permit, legal determination or operational decision |
+| `LAB-D13-SPECIES-ENCYCLOPEDIA` | Searchable local species catalogue | Query → source-scoped taxonomy/habitat/depth/adaptation record | labels, links | Teaching catalogue; not field identification or conservation status |
+| `LAB-D13-BIODIVERSITY-EXPLORER` | Habitat/effort chart | Synthetic observed richness curve and functional-group bars | count, passes, relative bars | Not abundance, richness of a real site or ecosystem-health score |
+| `LAB-D13-MARINE-SAMPLING` | eDNA evidence chain | `p = r_target/r_total` | reads, fraction | Synthetic signal fraction; not abundance, biomass or live-presence probability |
+| `DATA-D13-SYNTHETIC-BIODIVERSITY-OBSERVATIONS` | Synthetic biodiversity CSV | Labelled habitat, depth, group, method and count rows | m, count, labels | Author-created illustrative data; not a real survey, species inventory or management record |
 

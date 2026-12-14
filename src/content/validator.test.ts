@@ -11,8 +11,8 @@ import d09Portfolio from '../../content/projects/D09-MANNED-SUBMERSIBLE-EXPLORAT
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(165);
-    expect(lessonRegistry.size).toBe(165);
+    expect(contentIntegrity.recordCount).toBe(176);
+    expect(lessonRegistry.size).toBe(176);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -122,7 +122,19 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D12-L2-M05-C01-L01')?.laboratories?.[0].kind).toBe('route-survey-scenario');
     expect(lessonRegistry.get('D12-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('infrastructure-inspection');
     expect(lessonRegistry.get('D12-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D13-L1-M02-C01-L01')?.animations[0].type).toBe('marine-food-web');
+    expect(lessonRegistry.get('D13-L1-M03-C01-L01')?.animations[0].type).toBe('plankton-nekton-benthos');
+    expect(lessonRegistry.get('D13-L2-M04-C01-L01')?.animations[0].type).toBe('coral-kelp-habitat');
+    expect(lessonRegistry.get('D13-L2-M06-C01-L01')?.animations[0].type).toBe('vent-chemosynthesis');
+    expect(lessonRegistry.get('D13-L3-M07-C01-L01')?.laboratories?.[0].kind).toBe('species-encyclopedia');
+    expect(lessonRegistry.get('D13-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('marine-sampling');
+    expect(lessonRegistry.get('D13-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('biodiversity-explorer');
+    expect(lessonRegistry.get('D13-L4-M10-C01-L01')?.animations[0].type).toBe('marine-protected-area');
+    expect(lessonRegistry.get('D13-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
     for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D12')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+    }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D13')) {
       for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
     }
   });
@@ -178,6 +190,32 @@ describe('PELAGOS lesson registry', () => {
       expect(lesson?.assessments[0].unit).toBe(unit);
       expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
       expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
+  });
+
+  it('checks D13 worked-example answers, bilingual parity and source records', () => {
+    const expected = [
+      ['D13-L1-M01-C01-L01', 4, 'individuals/m²'],
+      ['D13-L1-M02-C01-L01', 100, 'kJ'],
+      ['D13-L1-M03-C01-L01', 6, 'm³'],
+      ['D13-L2-M04-C01-L01', 0.6, 'fraction'],
+      ['D13-L2-M05-C01-L01', 2, 'kg'],
+      ['D13-L2-M06-C01-L01', 348, '°C'],
+      ['D13-L3-M07-C01-L01', 0.693, 'dimensionless'],
+      ['D13-L3-M08-C01-L01', 0.12, 'fraction'],
+      ['D13-L3-M09-C01-L01', 5, 'mg/L'],
+      ['D13-L4-M10-C01-L01', 0.24, 'fraction'],
+      ['D13-L4-M11-C01-L01', 0.75, 'fraction'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
       expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
     }
   });

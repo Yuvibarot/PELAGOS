@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.0 — Phase 13 D13 Marine Biology, Ecology & Conservation batch — 2026-12-14
+
+- Added 11 schema-validated bilingual D13 lesson packages covering marine biology terminology, ecosystems, food webs, plankton/nekton/benthos, coral and kelp habitats, adaptations, deep-sea organisms, chemosynthesis, biodiversity, taxonomy, sampling, eDNA, pollution, dead zones, microplastics, MPAs, conservation and ocean technology.
+- Added 12 original ecological SVG visual records, a searchable source-scoped species encyclopedia with optional NOAA/USGS imagery and local fallbacks, bounded biodiversity and marine-sampling/eDNA laboratories, and a provenance-labelled synthetic biodiversity CSV.
+- Added WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and NOAA-hosted image source records with explicit limitations; no D13 record is published or scientifically reviewed.
+- Added D13 schema, prerequisite, numerical/source, bilingual-structure, E2E and provenance validation coverage; all D13 claims remain queued for human review.
+
 ## 0.19.0 — Phase 12 D12 Offshore & Subsea Engineering batch — 2026-12-13
 
 - Added 11 schema-validated bilingual D12 lesson packages covering offshore energy, oil and gas infrastructure, offshore wind, pipelines, cables, umbilicals, route surveys, seabed inspection, subsea positioning, IMR, ROV intervention, geotechnical/environmental surveys, logistics, commercial workflows, project documentation, safety culture, contractor interfaces, roles, rotations, career transitions and environmental/commercial trade-offs.

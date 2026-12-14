@@ -1,7 +1,7 @@
 # PELAGOS — Validation Record
 
-**Snapshot:** 2026-12-13
-**Phase:** Phase 12 — D12 Offshore & Subsea Engineering authoring batch
+**Snapshot:** 2026-12-14
+**Phase:** Phase 13 — D13 Marine Biology, Ecology & Conservation authoring batch
 
 ## Checks run
 
@@ -10,13 +10,13 @@
 | Curriculum/graph/schema validators | Pass | Phase 01 validators remain clean after runtime integration |
 | Type checking | Pass | `npm run typecheck` |
 | Linting | Pass | `npm run lint` |
-| Unit tests | Pass | 4 files, 25 tests after D12 coverage: preferences, search, 165-lesson plus D03–D12 validation, numerical/source checks, and learner-data migration/backup fixtures |
-| Production build | Pass with expected lazy-chunk warning | `npm run build` succeeds; initial JS output 367.97 kB / 109.02 kB gzip, initial CSS 84.78 kB / 14.65 kB gzip, full manifest lazy chunk 535.04 kB / 22.85 kB gzip, authored registry 4,445.33 kB / 633.04 kB gzip, lesson chunk 524.67 kB / 138.40 kB gzip |
-| Playwright shell tests | Pass | 27 tests after D12 route/inspection coverage: shell, hierarchy, reference lesson, D01–D12 visuals/laboratories/provenance, D16–D18 laboratories, dashboard, network-disabled reload, package controls and browser backup round-trip |
+| Unit tests | Pass | 4 files, 26 tests after D13 coverage: preferences, search, 176-lesson plus D03–D13 validation, numerical/source checks, and learner-data migration/backup fixtures |
+| Production build | Pass with expected lazy-chunk warning | `npm run build` succeeds; initial JS output 367.97 kB / 109.02 kB gzip, initial CSS 88.88 kB / 15.32 kB gzip, full manifest lazy chunk 535.04 kB / 22.85 kB gzip, authored registry 4,749.05 kB / 661.27 kB gzip, lesson chunk 548.37 kB / 144.57 kB gzip |
+| Playwright shell tests | Pass | 28 tests after D13 encyclopedia/biodiversity/eDNA coverage: shell, hierarchy, reference lesson, D01–D13 visuals/laboratories/provenance, D16–D18 laboratories, dashboard, network-disabled reload, package controls and browser backup round-trip |
 | Responsive behavior | Pass | Playwright mobile viewport check at 390×844; CSS breakpoints cover narrow, tablet and desktop layouts |
 | Reduced motion | Implemented | CSS responds to `prefers-reduced-motion` and locally selected `data-motion="reduced"`; manual browser audit remains queued |
-| Scientific claim review | Queued | D01–D12, D16, D17 and D18 source candidates are checked and recorded; human equation, numerical-example, engineering, environmental-scope, regulatory/safety-boundary and bilingual review is still required |
-| Runtime content validation | Pass | Ajv 2020-12 validates 165 authored lesson JSON records after D12 generation; malformed fixture is rejected |
+| Scientific claim review | Queued | D01–D13, D16, D17 and D18 source candidates are checked and recorded; human equation, numerical-example, biological/taxonomic, environmental-scope, imagery, engineering and safety-boundary review is still required |
+| Runtime content validation | Pass | Ajv 2020-12 validates 176 authored lesson JSON records after D13 generation; malformed fixture is rejected |
 | D16 raw schema validation | Pass | Direct Ajv validation of all 11 generated D16 JSON packages returns zero failures |
 | D16 laboratory inventory | Pass | Eight requested kinds are authored: vector addition, coordinate transform, trigonometry, differentiation, integration, probability distribution, regression and measurement uncertainty |
 | D16 numerical examples | Automated checks pass; human review queued | Registry and browser checks verify deterministic default lab outputs; all worked examples and assessment answers still require subject-matter sign-off |
@@ -25,16 +25,16 @@
 | D17 experiment inventory | Pass | Seven requested kinds are authored: hydrostatic pressure, buoyancy, fluid flow, drag, waves, refraction and rotational motion |
 | D17 numerical examples | Automated structure pass; human review queued | Worked examples and assessment answers are stored with units and explanations; subject-matter sign-off remains open |
 | D17 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments and experiment boundaries are present; naturalness review remains open |
-| D18 raw schema validation | Pass | Direct Ajv validation of all 11 generated D18 JSON packages returns zero failures and no duplicate IDs across 165 lesson packages |
+| D18 raw schema validation | Pass | Direct Ajv validation of all 11 generated D18 JSON packages returns zero failures and no duplicate IDs across 176 lesson packages |
 | D18 laboratory inventory | Pass | Five requested kinds are authored: circuit, sensor calibration, sampling, filtering and PID control |
 | D18 numerical examples | Automated structure pass; human review queued | Worked examples and assessment answers are stored with units and explanations; subject-matter sign-off remains open |
 | D18 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments and laboratory boundaries are present; naturalness review remains open |
-| D01 raw schema validation | Pass | Direct Ajv validation of all 11 D01 JSON packages returns zero failures and no duplicate IDs across 165 lesson packages |
+| D01 raw schema validation | Pass | Direct Ajv validation of all 11 D01 JSON packages returns zero failures and no duplicate IDs across 176 lesson packages |
 | D01 visual inventory | Pass | Ocean cross-section, depth-pressure/temperature/salinity profile, wave/tide, circulation-map and ocean-process SVG visual types are represented with static fallbacks and accessible descriptions |
 | D01 dataset provenance | Pass with human review queued | Four-row observed WOD sample is bundled at `content/data/D01-WOD-program-sample.csv` with local provenance metadata and the official NCEI sample-output URL; it is labelled as an extract, not a climatology |
 | D01 numerical examples | Automated structure pass; human review queued | Worked examples and assessment answers contain units and bounded ocean applications; subject-matter sign-off remains open |
 | D01 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments, regional case studies and visual descriptions are present; naturalness review remains open |
-| D02 raw schema validation | Pass | Direct Ajv validation of all 11 D02 JSON packages returns zero failures and no duplicate IDs across 165 lesson packages |
+| D02 raw schema validation | Pass | Direct Ajv validation of all 11 D02 JSON packages returns zero failures and no duplicate IDs across 176 lesson packages |
 | D02 visual inventory | Pass | Geological cross-section, sediment deposition, trench formation, plate tectonics, synthetic seabed terrain and geophysical-survey SVG visual types are represented with static fallbacks and accessible descriptions |
 | D02 terrain provenance | Pass with human review queued | Nine-cell terrain CSV is explicitly labelled illustrative, carries GEBCO context without claiming GEBCO values, and exposes source, scale, datum and vertical-perspective limitations |
 | D02 numerical examples | Automated structure pass; human review queued | Worked examples and assessment answers contain units and bounded geology/geophysics applications; subject-matter sign-off remains open |
@@ -62,25 +62,25 @@
 | D06 dataset and capstone provenance | Pass with human review queued | Synthetic echo CSV is explicitly author-created, carries local units/interpretation limits and no live endpoint; the acoustic portfolio is schema-validated with an educational non-operational boundary |
 | D06 numerical examples | Arithmetic and unit spot-check pass; human review queued | Checked 6.02 dB re 1 µPa, 29.56° refraction, 62 dB teaching loss, 600 m pulse-echo range, 57.7 m beam width, 50 dB SNR, 1.5 m range resolution, 20,080.16 Hz Doppler shift, 0.368 simplified attenuation fraction and 3 m shadow length against stored formulas and assessment answers |
 | D06 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments, laboratories, instrument families, source boundaries and portfolio deliverables are present; naturalness review remains open |
-| D07 raw schema validation | Pass | Direct Ajv validation of the 10 new D07 packages plus preserved M01 returns zero failures and no duplicate IDs across 165 lesson packages; the navigation portfolio also passes the practical-project schema |
+| D07 raw schema validation | Pass | Direct Ajv validation of the 10 new D07 packages plus preserved M01 returns zero failures and no duplicate IDs across 176 lesson packages; the navigation portfolio also passes the practical-project schema |
 | D07 visual inventory | Pass | Navigation-fusion, reference-frames, GNSS-constellation, dead-reckoning, INS-drift, acoustic-triangulation, uncertainty and sensor-fusion SVG visual types are represented with static fallbacks and explicit non-operational descriptions |
 | D07 laboratory inventory | Pass | Seven requested kinds are authored: GNSS positioning, dead reckoning, INS drift, DVL correction, acoustic triangulation, USBL/LBL geometry and scalar sensor fusion |
 | D07 dataset and capstone provenance | Pass with human review queued | Six-row CSV is explicitly synthetic, carries local frames/units/quality-state labels and no live endpoint; the simulated underwater-navigation portfolio is schema-validated with an educational non-operational boundary |
 | D07 numerical examples | Arithmetic and unit spot-check pass; human review queued | Checked 150 m frame displacement, 4.5 m dead-reckoning bias, 3 m GNSS geometry proxy, 120 m dead-reckoning track, 57.5 m two-range ordinate, 2.69 m uncertainty proxy, 102.59-unit inverse-variance fusion, 144 m DVL-corrected distance and 3.61 m acoustic range residual against stored formulas and assessment answers |
 | D07 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments, laboratories, vehicle examples, source boundaries and capstone deliverables are present; naturalness review remains open |
-| D08 raw schema validation | Pass | Direct Ajv validation of all 11 generated D08 JSON packages returns zero failures and no duplicate IDs across 165 lesson packages; the robotics mission-analysis portfolio also passes the practical-project schema |
+| D08 raw schema validation | Pass | Direct Ajv validation of all 11 generated D08 JSON packages returns zero failures and no duplicate IDs across 176 lesson packages; the robotics mission-analysis portfolio also passes the practical-project schema |
 | D08 visual inventory | Pass | Seven procedural robotics SVG visual types cover vehicle families, architecture, payloads, mission planning, autonomy loops, ROS 2 graphs and reliability, with static fallbacks and explicit non-training boundaries |
 | D08 laboratory inventory | Pass | Four requested kinds are authored: qualitative equipment comparison, vehicle component explorer, educational AUV mission planner and educational ROV movement simulator |
 | D08 dataset and capstone provenance | Pass with human review queued | Five-row CSV is explicitly synthetic, carries local units/quality labels and no live endpoint; the mission-analysis portfolio is schema-validated with an educational non-operational boundary |
 | D08 numerical examples | Arithmetic and unit spot-check pass; human review queued | Checked 800 s travel time, 100.55 N buoyancy proxy, 500 Wh energy, 497.7 Mbit/s data-rate proxy, 1 s acoustic-path delay, 93.3 Wh route budget, 5 m error magnitude, 8 s closing-time proxy, 0.05 s message period, 0.607 reliability proxy and 8 segment count against stored formulas and assessment answers |
 | D08 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments, laboratories, vehicle examples, source boundaries and capstone deliverables are present; naturalness review remains open |
-| D09 raw schema validation | Pass | Direct Ajv validation of 10 new D09 JSON packages plus preserved M02 returns zero failures and no duplicate IDs across 165 lesson packages; the exploration portfolio also passes the practical-project schema |
+| D09 raw schema validation | Pass | Direct Ajv validation of 10 new D09 JSON packages plus preserved M02 returns zero failures and no duplicate IDs across 176 lesson packages; the exploration portfolio also passes the practical-project schema |
 | D09 visual inventory | Pass | Seven procedural submersible SVG visual types cover history/status, architecture, pressure, buoyancy, mission evidence, safety culture and observation provenance, with static fallbacks and explicit no-design/no-emergency boundaries |
 | D09 laboratory inventory | Pass | Four requested kinds are authored: 3D component explorer, depth-pressure visualizer, static buoyancy demonstration and synthetic mission-observation simulator |
 | D09 dataset and capstone provenance | Pass with human review queued | Five-row vehicle-status CSV is explicitly illustrative and source-scoped, with operational/historical/development labels; the exploration portfolio is schema-validated with a non-operational boundary |
 | D09 numerical examples | Arithmetic and unit spot-check pass; human review queued | Checked 1,005,525 Pa at 100 m, 1050 kg/m³ average density, 10,055,250 Pa at 1000 m, 122.6 N net force, 0.20 s acoustic return, 720 Wh toy load, 10 s sampling period, 1200 s logistics proxy, 60.3315 MPa at 6000 m and 8 toy training blocks against stored formulas and assessment answers |
 | D09 bilingual parity | Automated structure pass; human review queued | English/Hinglish fields, objectives, equations, examples, assessments, laboratories, case-study labels, source boundaries and capstone deliverables are present; naturalness review remains open |
-| D10 raw schema validation | Pass | Direct Ajv validation of all 11 generated D10 JSON packages returns zero failures and no duplicate IDs across 165 lesson packages |
+| D10 raw schema validation | Pass | Direct Ajv validation of all 11 generated D10 JSON packages returns zero failures and no duplicate IDs across 176 lesson packages |
 | D10 visual inventory | Pass | Seven procedural instrument SVG visual types cover instrument families, sensor response, CTD profiling, sampling payloads, quality workflows, calibration and observatory integration with static fallbacks and accessible descriptions |
 | D10 encyclopedia and laboratory inventory | Pass | Searchable local catalog covers 23 instrument/platform/quality entries; four bounded laboratories are authored for CTD profiles, ADCP current bins, sensor calibration and buoy monitoring |
 | D10 dataset provenance | Pass with human review queued | CTD and buoy CSVs are explicitly synthetic, locally bundled, source-scoped to NOAA/observing context and include units, quality labels and limitations |
@@ -130,7 +130,7 @@
 
 | Validation area | Result | Notes |
 |---|---|---|
-| D11 raw schema validation | Pass after generator run | All 11 D11 JSON packages pass the content schema; IDs are unique and the registry now contains 165 lessons after D12. |
+| D11 raw schema validation | Pass after generator run | All 11 D11 JSON packages pass the content schema; IDs are unique and the registry now contains 176 lessons after D13. |
 | D11 visual inventory | Pass after generator run | Eleven maritime animation types cover vessel families, anatomy, bridge systems, radar/AIS, motion, deck operations, labs, organisation, safety/environment, regulations and case studies. |
 | D11 laboratory inventory | Pass after generator run | Four bounded kinds are authored: vessel encyclopedia, vessel cross-section, bridge navigation arithmetic and deck equipment evidence chain. |
 | D11 source inventory | Pass with human review queued | IMO SOLAS/STCW/MARPOL, OceanX, Schmidt Ocean Institute, WHOI, NIOT/MoES, NOAA Ocean Exploration and NOAA marine-weather source candidates are embedded with scope and limitations. |
@@ -139,11 +139,24 @@
 | D11 operational boundary | Pass in authored records; human review queued | The app labels visuals and laboratories as educational and unsuitable for real navigation, watchkeeping, lifting, launch/recovery, DP or regulatory decisions. |
 | D11 synthetic-data provenance | Pass | `content/data/D11-synthetic-voyage-watch.csv` is locally bundled and labelled illustrative; it is not a vessel track, forecast, watch log or safety record. |
 
+## Phase 13 D13 validation inventory
+
+| Validation area | Result | Notes |
+|---|---|---|
+| D13 raw schema validation | Pass after generator run | All 11 D13 JSON packages pass the content schema; IDs are unique and the registry contains 176 lessons. |
+| D13 visual inventory | Pass after generator run | Twelve ecological animation types cover ecosystems, food webs, plankton/nekton/benthos, habitats, adaptations, vents, biodiversity, species ID, eDNA, pollution, MPAs and ocean technology. |
+| D13 laboratory inventory | Pass after generator run | Three bounded kinds are authored: species encyclopedia, biodiversity explorer and marine sampling/eDNA. |
+| D13 source inventory | Pass with human review queued | WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and NOAA-hosted image source candidates are embedded with scope and limitations. |
+| D13 numerical examples | Automated checks pass; human review queued | Stored checks cover observation density, trophic transfer proxy, sample volume, habitat cover, group-mass proxy, vent contrast, Shannon index, read fraction, dilution, MPA area fraction and classifier precision. |
+| D13 bilingual parity | Automated structure pass; human review queued | English/Hinglish objectives, explanations, terms, equations, examples, assessments, laboratories and boundaries are present; naturalness review remains open. |
+| D13 provenance and imagery | Pass in authored records; human review queued | Synthetic biodiversity rows are locally bundled and labelled illustrative; remote NOAA/USGS image URLs retain credits and local fallbacks. |
+| D13 operational/conservation boundary | Pass in authored records; human review queued | Encyclopedia, metrics, eDNA and AI visuals are labelled educational and unsuitable for field inventory, protected-species handling, permitting or conservation decisions. |
+
 ## Phase 12 D12 validation inventory
 
 | Validation area | Result | Notes |
 |---|---|---|
-| D12 raw schema validation | Pass after generator run | All 11 D12 JSON packages pass the content schema; IDs are unique and the registry contains 165 lessons. |
+| D12 raw schema validation | Pass after generator run | All 11 D12 JSON packages pass the content schema; IDs are unique and the registry contains 176 lessons. |
 | D12 visual inventory | Pass after generator run | Eleven subsea animation types cover infrastructure, loads, offshore wind, cable routes, positioning, inspection, ROV intervention, geotechnical evidence, environmental monitoring, integrity and trade-offs. |
 | D12 laboratory inventory | Pass after generator run | Two bounded kinds are authored: route-survey scenario and infrastructure-inspection scenario. |
 | D12 source inventory | Pass with human review queued | BOEM, ICPC/UNEP-WCMC, IMCA, Fugro, Acteon and NOAA source candidates are embedded with scope and limitations. |
@@ -154,5 +167,5 @@
 
 ## Required next validation
 
-Before release, human-review the five reference packages plus the D01 through D12 and D16 through D18 batches, map source passages to claims, review D12 engineering equations, survey/inspection workflows, BOEM/ICPC/IMCA scope, case-study boundaries, synthetic CSV provenance and non-operational labels alongside the earlier department gates, perform the target MacBook Air quota/interrupted-download audit and complete the accessibility review. Only then should D13 or another department authoring batch begin.
+Before release, human-review the five reference packages plus the D01 through D13 and D16 through D18 batches, map source passages to claims, review D13 taxonomy, habitat/depth/adaptation wording, eDNA interpretation, biodiversity arithmetic, pollution/dead-zone/MPA scope, image credits/availability, synthetic CSV provenance and non-operational labels alongside the earlier department gates, perform the target MacBook Air quota/interrupted-download audit and complete the accessibility review. Only then should D14 or another department authoring batch begin.
 

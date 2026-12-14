@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
-**Snapshot:** 2026-12-13
-**Phase:** Phase 12 — D12 Offshore & Subsea Engineering authoring batch
-**Overall status:** `D12 source-scoped offshore/subsea lessons, route-survey and infrastructure-inspection laboratories implemented; engineering, environmental, bilingual, accessibility and safety-boundary review remains queued`
+**Snapshot:** 2026-12-14
+**Phase:** Phase 13 — D13 Marine Biology, Ecology & Conservation authoring batch
+**Overall status:** `D13 bilingual marine-biology lessons, source-scoped species encyclopedia, biodiversity and eDNA laboratories implemented; biological, taxonomic, ecological, imagery, bilingual, accessibility and conservation-scope review remains queued`
 
 ## Repository baseline
 
@@ -28,6 +28,7 @@
 - The D10 batch adds 11 structured bilingual lesson packages covering instrument families, CTD and water sampling, ADCP, Argo and buoy platforms, pressure/temperature/conductivity, optical/acoustic/chemical sensors, samplers, data quality, calibration, uncertainty, biofouling, integration, experimental design and reproducibility. It adds seven procedural instrument visual types, a searchable local equipment encyclopedia with 23 instrument/quality entries, CTD/ADCP/calibration/buoy laboratories and two clearly synthetic, provenance-labelled sensor datasets.
 - The D11 batch adds 11 structured bilingual lesson packages covering research-vessel types and anatomy, maritime terminology, bridge and navigation awareness, radar/AIS, propulsion and motion, dynamic positioning concepts, laboratories, deck equipment, cranes/winches, launch/recovery concepts, communications, weather, expedition organisation, crew roles, rotations, safety, environmental responsibility, SOLAS, STCW, MARPOL, source-scoped vessel cases and research-vessel career reality. It adds 11 procedural maritime visual records, a searchable vessel/role encyclopedia, a lightweight cross-section tour, bounded bridge arithmetic and deck-operation evidence laboratories, and one clearly synthetic voyage-watch dataset.
 - The D12 batch adds 11 structured bilingual lesson packages covering offshore energy, oil and gas infrastructure, offshore wind, subsea pipelines, power and telecommunications cables, umbilicals, route surveys, seabed inspection, subsea positioning, installation surveys, IMR, ROV intervention, geotechnical and environmental investigations, logistics, commercial survey workflows, project documentation, safety culture, contractor interfaces, roles, rotations, career transitions and environmental/commercial trade-offs. It adds 11 procedural subsea visual records, a bounded route-survey scenario, a bounded infrastructure-inspection scenario and one clearly synthetic route/inspection dataset.
+- The D13 batch adds 11 structured bilingual lesson packages covering marine biology, ecology, food webs, habitats, adaptations, deep-sea chemosynthesis, biodiversity, taxonomy, sampling, eDNA, pollution, dead zones, microplastics, MPAs, conservation and ocean technology. It adds 12 original ecological visual records, a searchable species encyclopedia, bounded biodiversity/eDNA laboratories and one clearly synthetic biodiversity-observation dataset.
 
 ## Phase 01 and Phase 02 completed
 
@@ -51,9 +52,9 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 165 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 176 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- One hundred and sixty-five lessons now have authored packages: five reference lessons, eleven each for D01–D12, and eleven each for D16–D18. The remaining 99 curriculum manifest records are still blueprints.
+- One hundred and seventy-six lessons now have authored packages: five reference lessons, eleven each for D01–D13, and eleven each for D16–D18. The remaining 88 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
@@ -111,8 +112,9 @@
 | D-026 | D10 adds 11 instrument packages, seven visuals, a searchable equipment encyclopedia, four bounded laboratories and two labelled synthetic datasets | Covers instrument principles, outputs, platform context, calibration and uncertainty without inventing manufacturer specifications or presenting teaching models as field products | Accepted |
 | D-027 | D11 adds 11 research-vessel packages, 11 maritime visuals, a local vessel/role encyclopedia, a lightweight cross-section tour, bridge/deck laboratories and a labelled synthetic watch dataset | Covers vessel operations and maritime awareness without presenting a simplified display, regulation summary or deck arithmetic as operational training or authorization | Accepted |
 | D-028 | D12 adds 11 offshore/subsea packages, 11 subsea visuals, route-survey and infrastructure-inspection laboratories and a labelled synthetic route/inspection dataset | Covers subsea infrastructure, survey, inspection, contractors, environmental/commercial trade-offs and career context without presenting simplified models as engineering approval, integrity decisions, repair instructions or universal requirements | Accepted |
+| D-029 | D13 adds 11 biology/ecology packages, 12 bounded ecological visuals, a sourced species-encyclopedia surface, biodiversity/eDNA laboratories and a labelled synthetic biodiversity dataset | Covers intuitive marine life, ecosystems, sampling, conservation and engineering interfaces while keeping taxonomy, imagery, ecological outcomes and AI-assisted identification explicitly reviewable | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D12 packages, 11 subsea visuals, route-survey and infrastructure-inspection laboratories and synthetic route/inspection dataset together with the still-open earlier gates: verify engineering equations and units, BOEM/ICPC/IMCA and operator case-study passages, environmental/commercial trade-off wording, contractor and career boundaries, synthetic-data labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and non-operational limits. Do not begin D13 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D13 packages, 12 ecological visuals, species encyclopedia records and image credits, biodiversity/eDNA laboratories and synthetic biodiversity dataset together with the still-open earlier gates: verify taxonomy and depth/habitat wording against WoRMS/profile sources, ecosystem and chemosynthesis claims, eDNA interpretation, biodiversity arithmetic, pollution/dead-zone/MPA scope, imagery rights/availability, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and non-operational limits. Do not begin D14 or another phase until these review gates are recorded.
 

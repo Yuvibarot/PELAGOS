@@ -1,8 +1,8 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 12 verification framework active; 165 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.19.0
-**Date:** 2026-12-13
+**Status:** Phase 13 verification framework active; 176 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.20.0
+**Date:** 2026-12-14
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
 
@@ -422,6 +422,35 @@ These official guidance, industry-association, operator-case and institutional p
 | `DATA-D12-SYNTHETIC-ROUTE-INSPECTION` | Synthetic route/inspection CSV | Author-created segment, asset, depth, observation and quality labels | Not a real asset, client, contractor, geographic track or field record |
 
 The D12 records use these source IDs with explicit scope-and-limitations text. Human review must verify hydrostatic/drag/coverage arithmetic, source passages, asset and contractor terminology, ROV/intervention safety scope, environmental and commercial trade-off language, case-study boundaries, synthetic-data labels, career/rotation wording, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and non-operational boundaries before any record can advance beyond `needs-verification`.
+
+## Phase 13 D13 checked source records
+
+These authoritative catalogues, datasets, institutional explainers and image source pages were checked on **2026-12-14** while authoring Marine Biology, Ecology & Conservation. “Checked” means relevant and reachable for the bounded claim; it does not mean PELAGOS taxonomy, species range, imagery rights, eDNA interpretation, AI performance or conservation statement is approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-WORMS-CATALOGUE-2026` / `REF-WORMS-ABOUT-2026` | World Register of Marine Species | [WoRMS catalogue](https://www.marinespecies.org/) and [about WoRMS](https://marinespecies.org/about.php) | Marine names, synonymy and identifier context | Checked; taxonomy changes and is not abundance/status evidence |
+| `REF-OBIS-PORTAL-2026` / `REF-IOC-OBIS-2026` | OBIS / UNESCO-IOC | [OBIS portal](https://obis.org/) and [IOC overview](https://www.ioc.unesco.org/en/obis) | Occurrence, metadata and biodiversity-data context | Checked; occurrence coverage is uneven and not a census |
+| `REF-NOAA-KELP-2026` / `REF-NOAA-CORAL-2026` | NOAA Ocean Service | [Kelp forest explainer](https://oceanservice.noaa.gov/facts/kelp.html) and [coral biology explainer](https://oceanservice.noaa.gov/facts/coral.html) | Habitat structure, kelp and coral context | Checked; not local habitat condition or trend assessment |
+| `REF-NOAA-VENTS-2026` | NOAA Ocean Exploration | [Vents and seeps explainer](https://origin.oceanexplorer.noaa.gov/ocean-fact/seeps-vents/) | Chemosynthesis, vent/seep and deep-sea community context | Checked; site conditions and communities vary |
+| `REF-NOAA-EDNA-2026` | NOAA Ocean Exploration | [eDNA data-to-discovery article](https://oceanexplorer.noaa.gov/news/from-data-to-discovery-unlocking-ocean-secrets-with-edna/) | eDNA detection workflow and interpretation boundary | Checked; sampling controls and reference coverage remain required |
+| `REF-NOAA-HUMPBACK-2026` / `REF-NOAA-GREEN-TURTLE-2026` | NOAA Fisheries | [Humpback whale profile](https://www.fisheries.noaa.gov/species/humpback-whale) and [green turtle profile](https://www.fisheries.noaa.gov/species/green-turtle) | Sourced species traits, habitats, photo-identification and threat context | Checked; population/legal statements are scoped and dated |
+| `REF-NOAA-DEAD-ZONE-2026` / `REF-NOAA-MARINE-DEBRIS-2026` | NOAA Ocean Service / Marine Debris Program | [Dead zone explainer](https://oceanservice.noaa.gov/facts/deadzone.html) and [Marine Debris](https://oceanservice.noaa.gov/hazards/marinedebris/) | Hypoxia, marine debris and microplastics context | Checked; local exposure and effects require local evidence |
+| `REF-NOAA-MPA-FAQ-2026` | National Marine Protected Areas Center | [MPA FAQs](https://marineprotectedareas.noaa.gov/resources/faqs/) | MPA types, networks and management boundaries | Checked; designation alone does not guarantee effectiveness |
+| `REF-NOAA-IMAGE-WHALE-2026` / `REF-NOAA-IMAGE-TURTLE-2026` | NOAA | [NOAA sanctuary image source](https://sanctuaries.noaa.gov/) and [green turtle image source](https://www.fisheries.noaa.gov/feature-story/what-can-you-do-save-green-turtles) | Optional remote image credits with local fallbacks | Checked; availability and reuse terms require human review |
+| `REF-USGS-IMAGE-TUBEWORMS-2026` | U.S. Geological Survey | [Tubeworm image source](https://www.usgs.gov/media/images/tubeworms-colonize-active-hydrothermal-vent-escanaba-trough) | Named-site vent imagery | Checked; illustrative of a site, not a universal community |
+
+### D13 authored evidence records
+
+| ID | Surface | Model/data basis | Key boundary |
+|---|---|---|---|
+| `VIS-D13-M01`–`VIS-D13-M11` | Original ecosystem, food-web, habitat, vent, biodiversity, pollution, MPA and technology SVGs | Bounded relationship diagrams with accessible animation frames and static fallbacks | Not a field observation, complete ecological model, impact prediction or policy decision |
+| `LAB-D13-SPECIES-ENCYCLOPEDIA` | Searchable local species catalogue | Source-scoped names, taxonomy, habitat/depth descriptors, adaptations and optional credited images | Not field identification, abundance, legal status or protected-species handling guidance |
+| `LAB-D13-BIODIVERSITY-EXPLORER` | Habitat and sampling-effort explorer | Author-defined synthetic richness curve and functional-group bars | Not a biodiversity survey, abundance estimate or ecosystem-health score |
+| `LAB-D13-MARINE-SAMPLING` | eDNA evidence laboratory | `p = r_target/r_total` teaching relation and explicit controls/metadata | Not abundance, biomass, live-presence probability or a sample protocol |
+| `DATA-D13-SYNTHETIC-BIODIVERSITY-OBSERVATIONS` | Synthetic biodiversity CSV | Author-created habitat/depth/group/method/count rows | Not a real site, species inventory, occurrence dataset or management record |
+
+The D13 records use these source IDs with explicit scope-and-limitations text. Human review must verify scientific names and synonymy, habitat/depth/adaptation wording, chemosynthesis and eDNA claims, biodiversity arithmetic, pollution/dead-zone/MPA scope, image credit and reuse conditions, synthetic-data labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and conservation boundaries before any record can advance beyond `needs-verification`.
 
 ## Phase 01 source decisions
 

@@ -1,0 +1,615 @@
+{
+  "contentType": "lesson",
+  "id": "D13-L1-M03-C01-L01",
+  "title": {
+    "en": "Plankton, Nekton and Benthos",
+    "hinglish": "Plankton, nekton aur benthos"
+  },
+  "departmentId": "D13",
+  "levelId": "D13-L1",
+  "moduleId": "D13-L1-M03",
+  "chapterId": "D13-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 40,
+  "prerequisites": [
+    {
+      "id": "D13-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean-science or D13 lesson supplies the vocabulary and observation context for this topic.",
+        "hinglish": "Preceding ocean-science ya D13 lesson is topic ke liye vocabulary aur observation context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Plankton, Nekton and Benthos using intuitive biological language and one explicit observation boundary.",
+      "hinglish": "Plankton, nekton aur benthos ko intuitive biological language aur ek explicit observation boundary ke saath explain karo."
+    },
+    {
+      "en": "Connect the biological concept to a camera, sonar, sampler, robot, sensor or data workflow.",
+      "hinglish": "Biological concept ko camera, sonar, sampler, robot, sensor ya data workflow se connect karo."
+    },
+    {
+      "en": "Use the worked example with units and state why the result is not a complete ecological conclusion.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki result complete ecological conclusion kyun nahi hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Plankton, nekton and benthos are useful engineering-facing buckets. A copepod, fish larva or jelly may be planktonic in one life stage; a squid is nektonic; a burrowing worm is benthic. This lesson prioritizes mechanisms, observation design and careful interpretation over memorizing long classification lists.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the biological question",
+          "paragraphs": [
+            "Plankton, nekton and benthos are useful engineering-facing buckets. A copepod, fish larva or jelly may be planktonic in one life stage; a squid is nektonic; a burrowing worm is benthic.",
+            "The terms describe movement and location relative to water and seabed. They do not replace taxonomy, life-history stage, feeding mode or functional group."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Build the model",
+          "paragraphs": [
+            "Terms water aur seabed ke relative movement aur location describe karte hain. Yeh taxonomy, life-history stage, feeding mode ya functional group ko replace nahi karte.",
+            "Sampling gear, camera altitude, sonar geometry and vehicle speed change which bucket is visible. A plankton net, ROV transect and acoustic volume sample different parts of a community."
+          ],
+          "bullets": [
+            "State the observation unit and sampling footprint before comparing records.",
+            "Keep a biological claim separate from the instrument proxy that produced it."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Connect biology to ocean technology",
+          "paragraphs": [
+            "Sampling gear, camera altitude, sonar geometry and vehicle speed change which bucket is visible. A plankton net, ROV transect and acoustic volume sample different parts of a community.",
+            "For engineering students, the useful habit is to carry metadata, uncertainty, calibration and provenance with the biological interpretation."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "A still image can hide movement, scale and depth. Record platform, field of view, timestamp, depth and environmental conditions before comparing observations.",
+            "A field conclusion requires a suitable method, competent interpretation, current source material and the legal or institutional context for the site."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Plankton, nekton aur benthos engineering-facing useful buckets hain. Copepod, fish larva ya jelly ek life stage mein planktonic ho sakta hai; squid nektonic; burrowing worm benthic. Yeh lesson long classification lists yaad karne ke bajay mechanisms, observation design aur careful interpretation ko priority deta hai.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Biological question se start karo",
+          "paragraphs": [
+            "Plankton, nekton aur benthos engineering-facing useful buckets hain. Copepod, fish larva ya jelly ek life stage mein planktonic ho sakta hai; squid nektonic; burrowing worm benthic.",
+            "Is topic ko samajhne ke liye pehle scale, observation aur biological meaning ko clearly separate karo."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Model build karo",
+          "paragraphs": [
+            "Concept ko intuitive biological language mein samjho aur uske mechanism ko declared assumptions ke saath connect karo.",
+            "Engineering students ke liye instrument proxy ko biological claim se alag rakhna important hai."
+          ],
+          "bullets": [
+            "Records compare karne se pehle observation unit aur sampling footprint state karo.",
+            "Jis instrument proxy ne data produce kiya hai, biological claim ko usse separate rakho."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Biology ko ocean technology se connect karo",
+          "paragraphs": [
+            "Camera, sonar, sampler, robot ya data workflow biological observation ko extend kar sakta hai, par context aur uncertainty ko replace nahi karta.",
+            "Metadata, uncertainty, calibration aur provenance ko biological interpretation ke saath carry karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Is teaching model ko field conclusion ya management decision mat samjho. Method, competent interpretation, current source material aur site ka governance context zaroori hai.",
+            "Real ecological claim ke liye suitable method, current source aur review boundary chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "marine ecosystem",
+      "definition": {
+        "en": "A community of organisms interacting with the physical environment in a marine setting.",
+        "hinglish": "Marine setting mein physical environment ke saath interact karne wali organisms ki community."
+      }
+    },
+    {
+      "term": "sampling effort",
+      "definition": {
+        "en": "The amount and design of observation applied to a question.",
+        "hinglish": "Question par apply ki gayi observation ki amount aur design."
+      }
+    },
+    {
+      "term": "proxy",
+      "definition": {
+        "en": "A measured signal used to learn about a target that is not measured directly.",
+        "hinglish": "Directly measured na hone wale target ke baare mein learn karne ke liye measured signal."
+      }
+    },
+    {
+      "term": "plankton",
+      "definition": {
+        "en": "Organisms whose movement is limited relative to currents at the scale of interest.",
+        "hinglish": "Aise organisms jinki movement selected scale par currents ke comparison mein limited ho."
+      }
+    },
+    {
+      "term": "nekton",
+      "definition": {
+        "en": "Actively swimming organisms able to move independently of local currents.",
+        "hinglish": "Actively swimming organisms jo local currents se independently move kar sakte hain."
+      }
+    },
+    {
+      "term": "benthos",
+      "definition": {
+        "en": "Organisms associated with the seafloor or bottom habitat.",
+        "hinglish": "Seafloor ya bottom habitat se associated organisms."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D13-M03-VOLUME",
+      "latex": "V = A \\times z",
+      "caption": {
+        "en": "Teaching sample volume proxy.",
+        "hinglish": "Teaching sample volume proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": {
+            "en": "sample volume",
+            "hinglish": "sample volume"
+          },
+          "unit": "m³",
+          "meaning": {
+            "en": "volume represented by a simple column",
+            "hinglish": "simple column se represented volume"
+          }
+        },
+        {
+          "symbol": "A",
+          "name": {
+            "en": "sample area",
+            "hinglish": "sample area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "plan-view sample area",
+            "hinglish": "plan-view sample area"
+          }
+        },
+        {
+          "symbol": "z",
+          "name": {
+            "en": "sample depth",
+            "hinglish": "sample depth"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "vertical extent",
+            "hinglish": "vertical extent"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D13-M03-VOLUME",
+      "title": {
+        "en": "A water-column slice",
+        "hinglish": "Ek water-column slice"
+      },
+      "knownValues": [
+        {
+          "en": "A = 2 m², z = 3 m",
+          "hinglish": "A = 2 m², z = 3 m"
+        }
+      ],
+      "steps": [
+        {
+          "en": "V = 2 m² × 3 m.",
+          "hinglish": "V = 2 m² × 3 m."
+        },
+        {
+          "en": "V = 6 m³.",
+          "hinglish": "V = 6 m³."
+        }
+      ],
+      "result": {
+        "en": "The simplified sample volume is 6 m³.",
+        "hinglish": "Simplified sample volume 6 m³ hai."
+      },
+      "interpretation": {
+        "en": "Real gear has a shape, flow, retention and detection efficiency; this proxy does not estimate organism abundance.",
+        "hinglish": "Real gear ka shape, flow, retention aur detection efficiency yeh proxy organism abundance estimate nahi karta."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the inputs; this is a teaching model, not a field estimate.",
+        "hinglish": "Inputs jitni precision support karein utni hi report karo; yeh teaching model hai, field estimate nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D13-M03",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect biological relationships, observation scale and technology limits.",
+        "hinglish": "Original visual se biological relationships, observation scale aur technology limits connect karo."
+      },
+      "caption": {
+        "en": "Three ways to describe where life moves",
+        "hinglish": "Life movement describe karne ke teen tareeqe"
+      },
+      "altText": {
+        "en": "Simplified marine biology visual for Plankton, Nekton and Benthos.",
+        "hinglish": "Plankton, nekton aur benthos ke liye simplified marine biology visual."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG; source-scoped context is listed in the lesson references.",
+      "animationId": "ANIM-D13-M03"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D13-M03",
+      "type": "plankton-nekton-benthos",
+      "title": {
+        "en": "Three ways to describe where life moves",
+        "hinglish": "Life movement describe karne ke teen tareeqe"
+      },
+      "mechanism": {
+        "en": "Plankton drift with currents, nekton swim actively and benthos live on or near the seafloor; these are ecological descriptions, not complete taxonomic groups.",
+        "hinglish": "Plankton currents ke saath drift karte hain, nekton actively swim karte hain aur benthos seafloor par ya paas rehte hain; yeh ecological descriptions hain, complete taxonomic groups nahi."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Three ways to describe where life moves · step 1",
+            "hinglish": "Three ways to describe where life moves · step 1"
+          },
+          "detail": {
+            "en": "Plankton drift in the water column.",
+            "hinglish": "Plankton drift in the water column."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Three ways to describe where life moves · step 2",
+            "hinglish": "Three ways to describe where life moves · step 2"
+          },
+          "detail": {
+            "en": "Nekton move against or with flow.",
+            "hinglish": "Nekton move against or with flow."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Three ways to describe where life moves · step 3",
+            "hinglish": "Three ways to describe where life moves · step 3"
+          },
+          "detail": {
+            "en": "Benthos attach, crawl, burrow or rest on the bottom.",
+            "hinglish": "Benthos attach, crawl, burrow or rest on the bottom."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Three ways to describe where life moves · step 4",
+            "hinglish": "Three ways to describe where life moves · step 4"
+          },
+          "detail": {
+            "en": "One species can change its category across life stages or context.",
+            "hinglish": "One species can change its category across life stages or context."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls and the static labels; no motion is required to understand the relationships.",
+        "hinglish": "Step controls aur static labels use karo; relationships samajhne ke liye motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+          "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+        },
+        {
+          "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+          "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "Marine biology informs survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling and responsible expedition planning.",
+      "hinglish": "Marine biology survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling aur responsible expedition planning ko inform karti hai."
+    },
+    {
+      "en": "Engineering contributions are strongest when instruments, algorithms and maps preserve biological uncertainty instead of hiding it behind a confident label.",
+      "hinglish": "Engineering contribution tab strongest hoti hai jab instruments, algorithms aur maps biological uncertainty preserve karein, confident label ke peeche hide na karein."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Relevant tools may include underwater cameras, still-image systems, multibeam or imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products and annotation software; exact fit is question-specific.",
+      "hinglish": "Relevant tools mein underwater cameras, still-image systems, multibeam ya imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products aur annotation software ho sakte hain; exact fit question-specific hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A food web is just a longer food chain.",
+        "hinglish": "Food web sirf ek lambi food chain hai."
+      },
+      "correction": {
+        "en": "A web shows multiple feeding links, competition, omnivory and alternative energy pathways; arrows must be defined before interpretation.",
+        "hinglish": "Web multiple feeding links, competition, omnivory aur alternative energy pathways dikhata hai; interpretation se pehle arrows define karne padte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "eDNA is a direct census of living animals.",
+        "hinglish": "eDNA living animals ka direct census hai."
+      },
+      "correction": {
+        "en": "eDNA detects genetic material in a sampled environment. Transport, persistence, contamination, assay design and reference coverage affect what the signal means.",
+        "hinglish": "eDNA sampled environment mein genetic material detect karta hai. Transport, persistence, contamination, assay design aur reference coverage signal ka meaning affect karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An AI species label is a confirmed identification.",
+        "hinglish": "AI species label confirmed identification hai."
+      },
+      "correction": {
+        "en": "A classifier produces a model output with uncertainty. Expert review, image quality, geographic context, taxonomy and validation data still matter.",
+        "hinglish": "Classifier uncertainty ke saath model output deta hai. Expert review, image quality, geographic context, taxonomy aur validation data phir bhi important hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "D13 distinguishes a living observation, a taxonomic name, an ecological interpretation and a conservation decision. They are connected, but one does not automatically prove the others.",
+      "hinglish": "D13 living observation, taxonomic name, ecological interpretation aur conservation decision ko separate rakhta hai. Yeh connected hain, par ek doosre ko automatically prove nahi karte."
+    },
+    {
+      "en": "Examples, diagrams and interactive controls use bounded educational models. They make relationships visible without representing a complete survey, species inventory, eDNA protocol or management assessment.",
+      "hinglish": "Examples, diagrams aur interactive controls bounded educational models use karte hain. Yeh relationships visible banate hain par complete survey, species inventory, eDNA protocol ya management assessment represent nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+      "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+    },
+    {
+      "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+      "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine ecologist / biodiversity analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects observations, habitat context, sampling effort and ecological questions while reporting uncertainty.",
+        "hinglish": "Observations, habitat context, sampling effort aur ecological questions connect karta hai aur uncertainty report karta hai."
+      }
+    },
+    {
+      "role": "Marine technician / sampling specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains instruments, records metadata and supports careful sample or image workflows under approved procedures.",
+        "hinglish": "Instruments maintain karta hai, metadata record karta hai aur approved procedures ke andar sample ya image workflows support karta hai."
+      }
+    },
+    {
+      "role": "eDNA or molecular data analyst",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Interprets DNA-derived signals with controls, contamination checks, reference databases and assay limitations.",
+        "hinglish": "DNA-derived signals ko controls, contamination checks, reference databases aur assay limitations ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine conservation planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses ecological evidence, stakeholder context, spatial data and monitoring design to evaluate conservation tools.",
+        "hinglish": "Ecological evidence, stakeholder context, spatial data aur monitoring design use karke conservation tools evaluate karta hai."
+      }
+    },
+    {
+      "role": "Computer-vision / robotics researcher",
+      "classification": "Optional",
+      "reason": {
+        "en": "Builds assistive systems for cameras, sonar, sampling robots and image annotation while keeping human validation in the loop.",
+        "hinglish": "Cameras, sonar, sampling robots aur image annotation ke liye assistive systems banata hai aur human validation loop mein rakhta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D13-M03-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Plankton, Nekton and Benthos.",
+        "hinglish": "Plankton, nekton aur benthos ka worked-example result calculate karo."
+      },
+      "answer": 6,
+      "unit": "m³",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "Real gear has a shape, flow, retention and detection efficiency; this proxy does not estimate organism abundance.",
+        "hinglish": "Real gear ka shape, flow, retention aur detection efficiency yeh proxy organism abundance estimate nahi karta."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "ASSESS-D13-M03-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one additional method, metadata field, control, source or reviewer needed before using this teaching result in a real ecological decision.",
+        "hinglish": "Real ecological decision mein is teaching result ko use karne se pehle ek additional method, metadata field, control, source ya reviewer name karo."
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "A strong answer names a method, sample design, source record, control, taxonomic review, uncertainty statement or governance boundary.",
+        "hinglish": "Strong answer method, sample design, source record, control, taxonomic review, uncertainty statement ya governance boundary name karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine life is understood through scales: organism, population, community, ecosystem and observation system.",
+      "A biological label must travel with method, context, uncertainty and source provenance.",
+      "Engineering tools extend observation but do not remove the need for taxonomy, ecology, validation or conservation governance."
+    ],
+    "hinglish": [
+      "Marine life ko scales se samjha jata hai: organism, population, community, ecosystem aur observation system.",
+      "Biological label ko method, context, uncertainty aur source provenance ke saath travel karna chahiye.",
+      "Engineering tools observation extend karte hain par taxonomy, ecology, validation ya conservation governance ki need remove nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D13-M03-1",
+      "front": {
+        "en": "What is the difference between a proxy and a biological conclusion?",
+        "hinglish": "Proxy aur biological conclusion mein kya difference hai?"
+      },
+      "back": {
+        "en": "A proxy is a measured signal; a conclusion requires biological context, method suitability, uncertainty and interpretation.",
+        "hinglish": "Proxy measured signal hai; conclusion ko biological context, method suitability, uncertainty aur interpretation chahiye."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M03-2",
+      "front": {
+        "en": "Why are taxonomy and provenance kept together?",
+        "hinglish": "Taxonomy aur provenance ko saath kyun rakha jata hai?"
+      },
+      "back": {
+        "en": "A name can change and an observation can be ambiguous, so the record should preserve the source, method, confidence and alternatives.",
+        "hinglish": "Name change ho sakta hai aur observation ambiguous ho sakta hai, isliye record source, method, confidence aur alternatives preserve kare."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M03-3",
+      "front": {
+        "en": "How can an engineer support marine conservation?",
+        "hinglish": "Engineer marine conservation ko kaise support kar sakta hai?"
+      },
+      "back": {
+        "en": "By building reliable observations, metadata, models, maps and decision support while keeping uncertainty and governance visible.",
+        "hinglish": "Reliable observations, metadata, models, maps aur decision support build karke aur uncertainty/governance visible rakh kar."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OBIS-PORTAL-2026",
+      "authority": "Ocean Biodiversity Information System / UNESCO-IOC",
+      "title": "Ocean Biodiversity Information System",
+      "urlOrDoi": "https://obis.org/",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D13-C-OCCURRENCE",
+        "D13-C-BIODIVERSITY-DATA",
+        "D13-C-SAMPLING"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "OBIS integrates marine occurrence records and data standards; occurrence coverage is uneven and records do not automatically represent abundance or absence.",
+        "hinglish": "OBIS marine occurrence records aur data standards integrate karta hai; occurrence coverage uneven hai aur records automatically abundance ya absence represent nahi karte."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WORMS-CATALOGUE-2026",
+      "authority": "World Register of Marine Species",
+      "title": "World Register of Marine Species",
+      "urlOrDoi": "https://www.marinespecies.org/",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D13-C-TAXONOMY",
+        "D13-C-SPECIES-IDENTIFICATION"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "WoRMS is an authoritative, continuously updated catalogue of marine names and synonymy; it is not a field guide, abundance estimate or conservation-status authority.",
+        "hinglish": "WoRMS marine names aur synonymy ka authoritative, continuously updated catalogue hai; yeh field guide, abundance estimate ya conservation-status authority nahi hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D13 authored batch: source URLs and schema structure checked; biological, taxonomic, numerical, imagery, data-provenance, translation, accessibility and conservation-scope review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D10-L1-M01-C01-L01",
+    "D12-L3-M08-C01-L01"
+  ]
+}

@@ -1,0 +1,7 @@
+observation_id,habitat,depth_m,group,method,count
+D13-S01,reef,12,fish,camera,18
+D13-S02,reef,14,invertebrate,camera,9
+D13-S03,kelp,8,fish,sonar-assisted,24
+D13-S04,kelp,11,algae,camera,31
+D13-S05,vent,2500,microbe-proxy,water-sample,6
+D13-S06,pelagic,60,plankton,net,42

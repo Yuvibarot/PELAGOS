@@ -1,0 +1,776 @@
+{
+  "contentType": "lesson",
+  "id": "D13-L4-M11-C01-L01",
+  "title": {
+    "en": "Reproducible Ecological Research",
+    "hinglish": "Reproducible ecological research"
+  },
+  "departmentId": "D13",
+  "levelId": "D13-L4",
+  "moduleId": "D13-L4-M11",
+  "chapterId": "D13-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 58,
+  "prerequisites": [
+    {
+      "id": "D13-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean-science or D13 lesson supplies the vocabulary and observation context for this topic.",
+        "hinglish": "Preceding ocean-science ya D13 lesson is topic ke liye vocabulary aur observation context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Reproducible Ecological Research using intuitive biological language and one explicit observation boundary.",
+      "hinglish": "Reproducible ecological research ko intuitive biological language aur ek explicit observation boundary ke saath explain karo."
+    },
+    {
+      "en": "Connect the biological concept to a camera, sonar, sampler, robot, sensor or data workflow.",
+      "hinglish": "Biological concept ko camera, sonar, sampler, robot, sensor ya data workflow se connect karo."
+    },
+    {
+      "en": "Use the worked example with units and state why the result is not a complete ecological conclusion.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki result complete ecological conclusion kyun nahi hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Marine biology is increasingly instrumented. A survey engineer may manage transects, sonar, camera systems, environmental sensors, annotation tools and data pipelines that become biological evidence. This lesson prioritizes mechanisms, observation design and careful interpretation over memorizing long classification lists.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the biological question",
+          "paragraphs": [
+            "Marine biology is increasingly instrumented. A survey engineer may manage transects, sonar, camera systems, environmental sensors, annotation tools and data pipelines that become biological evidence.",
+            "Treat AI-assisted identification as a triage and consistency tool. Keep examples of false positives, false negatives, uncertain labels and the reference set used to train or validate the model."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Build the model",
+          "paragraphs": [
+            "Treat AI-assisted identification as a triage and consistency tool. Keep examples of false positives, false negatives, uncertain labels and the reference set used to train or validate the model.",
+            "A reproducible record links the observation to instrument settings, platform, operator, software version, preprocessing, taxonomy version and review decision. This is where engineering discipline becomes ecological reliability."
+          ],
+          "bullets": [
+            "State the observation unit and sampling footprint before comparing records.",
+            "Keep a biological claim separate from the instrument proxy that produced it."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Connect biology to ocean technology",
+          "paragraphs": [
+            "A reproducible record links the observation to instrument settings, platform, operator, software version, preprocessing, taxonomy version and review decision. This is where engineering discipline becomes ecological reliability.",
+            "For engineering students, the useful habit is to carry metadata, uncertainty, calibration and provenance with the biological interpretation."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "Precision and recall describe a classifier on a defined test set. They do not guarantee field performance when habitats, lighting, species or equipment change.",
+            "A field conclusion requires a suitable method, competent interpretation, current source material and the legal or institutional context for the site."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Marine biology increasingly instrumented ho rahi hai. Survey engineer transects, sonar, camera systems, environmental sensors, annotation tools aur data pipelines manage kar sakta hai jo biological evidence ban jate hain. Yeh lesson long classification lists yaad karne ke bajay mechanisms, observation design aur careful interpretation ko priority deta hai.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Biological question se start karo",
+          "paragraphs": [
+            "Marine biology increasingly instrumented ho rahi hai. Survey engineer transects, sonar, camera systems, environmental sensors, annotation tools aur data pipelines manage kar sakta hai jo biological evidence ban jate hain.",
+            "Is topic ko samajhne ke liye pehle scale, observation aur biological meaning ko clearly separate karo."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Model build karo",
+          "paragraphs": [
+            "Concept ko intuitive biological language mein samjho aur uske mechanism ko declared assumptions ke saath connect karo.",
+            "Engineering students ke liye instrument proxy ko biological claim se alag rakhna important hai."
+          ],
+          "bullets": [
+            "Records compare karne se pehle observation unit aur sampling footprint state karo.",
+            "Jis instrument proxy ne data produce kiya hai, biological claim ko usse separate rakho."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Biology ko ocean technology se connect karo",
+          "paragraphs": [
+            "Camera, sonar, sampler, robot ya data workflow biological observation ko extend kar sakta hai, par context aur uncertainty ko replace nahi karta.",
+            "Metadata, uncertainty, calibration aur provenance ko biological interpretation ke saath carry karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Is teaching model ko field conclusion ya management decision mat samjho. Method, competent interpretation, current source material aur site ka governance context zaroori hai.",
+            "Real ecological claim ke liye suitable method, current source aur review boundary chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "marine ecosystem",
+      "definition": {
+        "en": "A community of organisms interacting with the physical environment in a marine setting.",
+        "hinglish": "Marine setting mein physical environment ke saath interact karne wali organisms ki community."
+      }
+    },
+    {
+      "term": "sampling effort",
+      "definition": {
+        "en": "The amount and design of observation applied to a question.",
+        "hinglish": "Question par apply ki gayi observation ki amount aur design."
+      }
+    },
+    {
+      "term": "proxy",
+      "definition": {
+        "en": "A measured signal used to learn about a target that is not measured directly.",
+        "hinglish": "Directly measured na hone wale target ke baare mein learn karne ke liye measured signal."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D13-M11-PRECISION",
+      "latex": "P = TP / (TP + FP)",
+      "caption": {
+        "en": "Illustrative precision for an assistive classifier.",
+        "hinglish": "Assistive classifier ke liye illustrative precision."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": {
+            "en": "precision",
+            "hinglish": "precision"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "share of positive predictions that are true positives",
+            "hinglish": "positive predictions ka true-positive share"
+          }
+        },
+        {
+          "symbol": "TP",
+          "name": {
+            "en": "true positives",
+            "hinglish": "true positives"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "correct positive labels",
+            "hinglish": "correct positive labels"
+          }
+        },
+        {
+          "symbol": "FP",
+          "name": {
+            "en": "false positives",
+            "hinglish": "false positives"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "incorrect positive labels",
+            "hinglish": "incorrect positive labels"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D13-M11-PRECISION",
+      "title": {
+        "en": "An image triage result",
+        "hinglish": "Image triage result"
+      },
+      "knownValues": [
+        {
+          "en": "TP = 18, FP = 6",
+          "hinglish": "TP = 18, FP = 6"
+        }
+      ],
+      "steps": [
+        {
+          "en": "P = 18 / (18 + 6).",
+          "hinglish": "P = 18 / (18 + 6)."
+        },
+        {
+          "en": "P = 18 / 24 = 0.75, or 75%.",
+          "hinglish": "P = 18 / 24 = 0.75, yaani 75%."
+        }
+      ],
+      "result": {
+        "en": "The illustrative precision is 0.75 (75%).",
+        "hinglish": "Illustrative precision 0.75 (75%) hai."
+      },
+      "interpretation": {
+        "en": "The test set, prevalence, label quality and threshold are not shown; a field deployment would need its own validation and review.",
+        "hinglish": "Test set, prevalence, label quality aur threshold shown nahi hain; field deployment ko apni validation aur review chahiye."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the inputs; this is a teaching model, not a field estimate.",
+        "hinglish": "Inputs jitni precision support karein utni hi report karo; yeh teaching model hai, field estimate nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D13-M11",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect biological relationships, observation scale and technology limits.",
+        "hinglish": "Original visual se biological relationships, observation scale aur technology limits connect karo."
+      },
+      "caption": {
+        "en": "Biology meets ocean technology",
+        "hinglish": "Biology aur ocean technology ka connection"
+      },
+      "altText": {
+        "en": "Simplified marine biology visual for Reproducible Ecological Research.",
+        "hinglish": "Reproducible ecological research ke liye simplified marine biology visual."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG; source-scoped context is listed in the lesson references.",
+      "animationId": "ANIM-D13-M11"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D13-M11",
+      "type": "marine-technology-biology",
+      "title": {
+        "en": "Biology meets ocean technology",
+        "hinglish": "Biology aur ocean technology ka connection"
+      },
+      "mechanism": {
+        "en": "Cameras, sonar, robots, remote sensing and AI extend observation, but reproducibility depends on calibration, metadata, validation, provenance and human review.",
+        "hinglish": "Cameras, sonar, robots, remote sensing aur AI observation extend karte hain, par reproducibility calibration, metadata, validation, provenance aur human review par depend karti hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Biology meets ocean technology · step 1",
+            "hinglish": "Biology meets ocean technology · step 1"
+          },
+          "detail": {
+            "en": "A platform collects a biological proxy.",
+            "hinglish": "A platform collects a biological proxy."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Biology meets ocean technology · step 2",
+            "hinglish": "Biology meets ocean technology · step 2"
+          },
+          "detail": {
+            "en": "Metadata anchor time, position and conditions.",
+            "hinglish": "Metadata anchor time, position and conditions."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Biology meets ocean technology · step 3",
+            "hinglish": "Biology meets ocean technology · step 3"
+          },
+          "detail": {
+            "en": "An algorithm or analyst proposes a label.",
+            "hinglish": "An algorithm or analyst proposes a label."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Biology meets ocean technology · step 4",
+            "hinglish": "Biology meets ocean technology · step 4"
+          },
+          "detail": {
+            "en": "Validation and provenance make the result reusable.",
+            "hinglish": "Validation and provenance make the result reusable."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls and the static labels; no motion is required to understand the relationships.",
+        "hinglish": "Step controls aur static labels use karo; relationships samajhne ke liye motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+          "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+        },
+        {
+          "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+          "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "datasets": [
+    {
+      "id": "DATA-D13-SYNTHETIC-BIODIVERSITY-OBSERVATIONS",
+      "title": {
+        "en": "Synthetic biodiversity observation rows",
+        "hinglish": "Synthetic biodiversity observation rows"
+      },
+      "description": {
+        "en": "Clearly labelled teaching rows connecting habitat, depth, group, observation method and a count.",
+        "hinglish": "Habitat, depth, group, observation method aur count connect karne wale clearly labelled teaching rows."
+      },
+      "provenance": {
+        "en": "Author-created synthetic rows. They do not represent a real site, species survey, abundance estimate or management decision.",
+        "hinglish": "Author-created synthetic rows. Yeh real site, species survey, abundance estimate ya management decision represent nahi karte."
+      },
+      "sourceUrl": "https://obis.org/",
+      "sourceCredit": "PELAGOS synthetic dataset; OBIS data-system context only",
+      "assetPath": "content/data/D13-synthetic-biodiversity-observations.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "observation_id",
+          "label": {
+            "en": "Observation",
+            "hinglish": "Observation"
+          },
+          "unit": "id"
+        },
+        {
+          "id": "habitat",
+          "label": {
+            "en": "Habitat",
+            "hinglish": "Habitat"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "depth_m",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "group",
+          "label": {
+            "en": "Group",
+            "hinglish": "Group"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "method",
+          "label": {
+            "en": "Method",
+            "hinglish": "Method"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "count",
+          "label": {
+            "en": "Teaching count",
+            "hinglish": "Teaching count"
+          },
+          "unit": "count"
+        }
+      ],
+      "rows": [
+        {
+          "id": "D13-S01",
+          "values": [
+            "D13-S01",
+            "reef",
+            "12",
+            "fish",
+            "camera",
+            "18"
+          ]
+        },
+        {
+          "id": "D13-S02",
+          "values": [
+            "D13-S02",
+            "reef",
+            "14",
+            "invertebrate",
+            "camera",
+            "9"
+          ]
+        },
+        {
+          "id": "D13-S03",
+          "values": [
+            "D13-S03",
+            "kelp",
+            "8",
+            "fish",
+            "sonar-assisted",
+            "24"
+          ]
+        },
+        {
+          "id": "D13-S04",
+          "values": [
+            "D13-S04",
+            "kelp",
+            "11",
+            "algae",
+            "camera",
+            "31"
+          ]
+        },
+        {
+          "id": "D13-S05",
+          "values": [
+            "D13-S05",
+            "vent",
+            "2500",
+            "microbe-proxy",
+            "water-sample",
+            "6"
+          ]
+        },
+        {
+          "id": "D13-S06",
+          "values": [
+            "D13-S06",
+            "pelagic",
+            "60",
+            "plankton",
+            "net",
+            "42"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+          "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+        },
+        {
+          "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+          "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine biology informs survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling and responsible expedition planning.",
+      "hinglish": "Marine biology survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling aur responsible expedition planning ko inform karti hai."
+    },
+    {
+      "en": "Engineering contributions are strongest when instruments, algorithms and maps preserve biological uncertainty instead of hiding it behind a confident label.",
+      "hinglish": "Engineering contribution tab strongest hoti hai jab instruments, algorithms aur maps biological uncertainty preserve karein, confident label ke peeche hide na karein."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Relevant tools may include underwater cameras, still-image systems, multibeam or imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products and annotation software; exact fit is question-specific.",
+      "hinglish": "Relevant tools mein underwater cameras, still-image systems, multibeam ya imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products aur annotation software ho sakte hain; exact fit question-specific hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A food web is just a longer food chain.",
+        "hinglish": "Food web sirf ek lambi food chain hai."
+      },
+      "correction": {
+        "en": "A web shows multiple feeding links, competition, omnivory and alternative energy pathways; arrows must be defined before interpretation.",
+        "hinglish": "Web multiple feeding links, competition, omnivory aur alternative energy pathways dikhata hai; interpretation se pehle arrows define karne padte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "eDNA is a direct census of living animals.",
+        "hinglish": "eDNA living animals ka direct census hai."
+      },
+      "correction": {
+        "en": "eDNA detects genetic material in a sampled environment. Transport, persistence, contamination, assay design and reference coverage affect what the signal means.",
+        "hinglish": "eDNA sampled environment mein genetic material detect karta hai. Transport, persistence, contamination, assay design aur reference coverage signal ka meaning affect karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An AI species label is a confirmed identification.",
+        "hinglish": "AI species label confirmed identification hai."
+      },
+      "correction": {
+        "en": "A classifier produces a model output with uncertainty. Expert review, image quality, geographic context, taxonomy and validation data still matter.",
+        "hinglish": "Classifier uncertainty ke saath model output deta hai. Expert review, image quality, geographic context, taxonomy aur validation data phir bhi important hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "D13 distinguishes a living observation, a taxonomic name, an ecological interpretation and a conservation decision. They are connected, but one does not automatically prove the others.",
+      "hinglish": "D13 living observation, taxonomic name, ecological interpretation aur conservation decision ko separate rakhta hai. Yeh connected hain, par ek doosre ko automatically prove nahi karte."
+    },
+    {
+      "en": "Examples, diagrams and interactive controls use bounded educational models. They make relationships visible without representing a complete survey, species inventory, eDNA protocol or management assessment.",
+      "hinglish": "Examples, diagrams aur interactive controls bounded educational models use karte hain. Yeh relationships visible banate hain par complete survey, species inventory, eDNA protocol ya management assessment represent nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+      "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+    },
+    {
+      "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+      "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine ecologist / biodiversity analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects observations, habitat context, sampling effort and ecological questions while reporting uncertainty.",
+        "hinglish": "Observations, habitat context, sampling effort aur ecological questions connect karta hai aur uncertainty report karta hai."
+      }
+    },
+    {
+      "role": "Marine technician / sampling specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains instruments, records metadata and supports careful sample or image workflows under approved procedures.",
+        "hinglish": "Instruments maintain karta hai, metadata record karta hai aur approved procedures ke andar sample ya image workflows support karta hai."
+      }
+    },
+    {
+      "role": "eDNA or molecular data analyst",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Interprets DNA-derived signals with controls, contamination checks, reference databases and assay limitations.",
+        "hinglish": "DNA-derived signals ko controls, contamination checks, reference databases aur assay limitations ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine conservation planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses ecological evidence, stakeholder context, spatial data and monitoring design to evaluate conservation tools.",
+        "hinglish": "Ecological evidence, stakeholder context, spatial data aur monitoring design use karke conservation tools evaluate karta hai."
+      }
+    },
+    {
+      "role": "Computer-vision / robotics researcher",
+      "classification": "Optional",
+      "reason": {
+        "en": "Builds assistive systems for cameras, sonar, sampling robots and image annotation while keeping human validation in the loop.",
+        "hinglish": "Cameras, sonar, sampling robots aur image annotation ke liye assistive systems banata hai aur human validation loop mein rakhta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D13-M11-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Reproducible Ecological Research.",
+        "hinglish": "Reproducible ecological research ka worked-example result calculate karo."
+      },
+      "answer": 0.75,
+      "unit": "fraction",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "The test set, prevalence, label quality and threshold are not shown; a field deployment would need its own validation and review.",
+        "hinglish": "Test set, prevalence, label quality aur threshold shown nahi hain; field deployment ko apni validation aur review chahiye."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "ASSESS-D13-M11-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one additional method, metadata field, control, source or reviewer needed before using this teaching result in a real ecological decision.",
+        "hinglish": "Real ecological decision mein is teaching result ko use karne se pehle ek additional method, metadata field, control, source ya reviewer name karo."
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "A strong answer names a method, sample design, source record, control, taxonomic review, uncertainty statement or governance boundary.",
+        "hinglish": "Strong answer method, sample design, source record, control, taxonomic review, uncertainty statement ya governance boundary name karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine life is understood through scales: organism, population, community, ecosystem and observation system.",
+      "A biological label must travel with method, context, uncertainty and source provenance.",
+      "Engineering tools extend observation but do not remove the need for taxonomy, ecology, validation or conservation governance."
+    ],
+    "hinglish": [
+      "Marine life ko scales se samjha jata hai: organism, population, community, ecosystem aur observation system.",
+      "Biological label ko method, context, uncertainty aur source provenance ke saath travel karna chahiye.",
+      "Engineering tools observation extend karte hain par taxonomy, ecology, validation ya conservation governance ki need remove nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D13-M11-1",
+      "front": {
+        "en": "What is the difference between a proxy and a biological conclusion?",
+        "hinglish": "Proxy aur biological conclusion mein kya difference hai?"
+      },
+      "back": {
+        "en": "A proxy is a measured signal; a conclusion requires biological context, method suitability, uncertainty and interpretation.",
+        "hinglish": "Proxy measured signal hai; conclusion ko biological context, method suitability, uncertainty aur interpretation chahiye."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M11-2",
+      "front": {
+        "en": "Why are taxonomy and provenance kept together?",
+        "hinglish": "Taxonomy aur provenance ko saath kyun rakha jata hai?"
+      },
+      "back": {
+        "en": "A name can change and an observation can be ambiguous, so the record should preserve the source, method, confidence and alternatives.",
+        "hinglish": "Name change ho sakta hai aur observation ambiguous ho sakta hai, isliye record source, method, confidence aur alternatives preserve kare."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M11-3",
+      "front": {
+        "en": "How can an engineer support marine conservation?",
+        "hinglish": "Engineer marine conservation ko kaise support kar sakta hai?"
+      },
+      "back": {
+        "en": "By building reliable observations, metadata, models, maps and decision support while keeping uncertainty and governance visible.",
+        "hinglish": "Reliable observations, metadata, models, maps aur decision support build karke aur uncertainty/governance visible rakh kar."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-OBIS-PORTAL-2026",
+      "authority": "Ocean Biodiversity Information System / UNESCO-IOC",
+      "title": "Ocean Biodiversity Information System",
+      "urlOrDoi": "https://obis.org/",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D13-C-OCCURRENCE",
+        "D13-C-BIODIVERSITY-DATA",
+        "D13-C-SAMPLING"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "OBIS integrates marine occurrence records and data standards; occurrence coverage is uneven and records do not automatically represent abundance or absence.",
+        "hinglish": "OBIS marine occurrence records aur data standards integrate karta hai; occurrence coverage uneven hai aur records automatically abundance ya absence represent nahi karte."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WORMS-CATALOGUE-2026",
+      "authority": "World Register of Marine Species",
+      "title": "World Register of Marine Species",
+      "urlOrDoi": "https://www.marinespecies.org/",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D13-C-TAXONOMY",
+        "D13-C-SPECIES-IDENTIFICATION"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "WoRMS is an authoritative, continuously updated catalogue of marine names and synonymy; it is not a field guide, abundance estimate or conservation-status authority.",
+        "hinglish": "WoRMS marine names aur synonymy ka authoritative, continuously updated catalogue hai; yeh field guide, abundance estimate ya conservation-status authority nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-EDNA-2026",
+      "authority": "NOAA Ocean Exploration",
+      "title": "From data to discovery: unlocking ocean secrets with eDNA",
+      "urlOrDoi": "https://oceanexplorer.noaa.gov/news/from-data-to-discovery-unlocking-ocean-secrets-with-edna/",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D13-C-EDNA",
+        "D13-C-MOLECULAR-SAMPLING"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "NOAA describes an eDNA data journey and its uses for detection; eDNA signals require sampling design, controls and interpretation.",
+        "hinglish": "NOAA eDNA data journey aur detection uses describe karta hai; eDNA signals ko sampling design, controls aur interpretation chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-WORMS-ABOUT-2026",
+      "authority": "World Register of Marine Species",
+      "title": "About WoRMS and Aphia identifiers",
+      "urlOrDoi": "https://marinespecies.org/about.php",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D13-C-TAXONOMY",
+        "D13-C-NAMES"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "WoRMS describes its aim, editorial workflow and stable identifiers; taxonomic opinions and species concepts can change with published evidence.",
+        "hinglish": "WoRMS apna aim, editorial workflow aur stable identifiers describe karta hai; published evidence ke saath taxonomic opinions aur species concepts change ho sakte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D13 authored batch: source URLs and schema structure checked; biological, taxonomic, numerical, imagery, data-provenance, translation, accessibility and conservation-scope review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D10-L1-M01-C01-L01",
+    "D12-L3-M08-C01-L01"
+  ]
+}

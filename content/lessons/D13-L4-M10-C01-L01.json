@@ -1,0 +1,717 @@
+{
+  "contentType": "lesson",
+  "id": "D13-L4-M10-C01-L01",
+  "title": {
+    "en": "Conservation Tools",
+    "hinglish": "Conservation tools"
+  },
+  "departmentId": "D13",
+  "levelId": "D13-L4",
+  "moduleId": "D13-L4-M10",
+  "chapterId": "D13-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 50,
+  "prerequisites": [
+    {
+      "id": "D13-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean-science or D13 lesson supplies the vocabulary and observation context for this topic.",
+        "hinglish": "Preceding ocean-science ya D13 lesson is topic ke liye vocabulary aur observation context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Conservation Tools using intuitive biological language and one explicit observation boundary.",
+      "hinglish": "Conservation tools ko intuitive biological language aur ek explicit observation boundary ke saath explain karo."
+    },
+    {
+      "en": "Connect the biological concept to a camera, sonar, sampler, robot, sensor or data workflow.",
+      "hinglish": "Biological concept ko camera, sonar, sampler, robot, sensor ya data workflow se connect karo."
+    },
+    {
+      "en": "Use the worked example with units and state why the result is not a complete ecological conclusion.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki result complete ecological conclusion kyun nahi hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Marine protected areas range from multiple-use places to highly protected reserves. Engineering learners need to understand the spatial logic, monitoring evidence and stakeholder context without treating one model as a universal policy. This lesson prioritizes mechanisms, observation design and careful interpretation over memorizing long classification lists.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the biological question",
+          "paragraphs": [
+            "Marine protected areas range from multiple-use places to highly protected reserves. Engineering learners need to understand the spatial logic, monitoring evidence and stakeholder context without treating one model as a universal policy.",
+            "An MPA can protect a habitat, species, cultural resource or ecological network. Its effectiveness depends on the objective, design, compliance, enforcement, connectivity, changing climate and monitoring."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Build the model",
+          "paragraphs": [
+            "An MPA can protect a habitat, species, cultural resource or ecological network. Its effectiveness depends on the objective, design, compliance, enforcement, connectivity, changing climate and monitoring.",
+            "GIS, bathymetry, telemetry, vessel traffic, camera transects, acoustic surveys and satellite observations can support planning and evaluation. None replaces local governance or ecological review."
+          ],
+          "bullets": [
+            "State the observation unit and sampling footprint before comparing records.",
+            "Keep a biological claim separate from the instrument proxy that produced it."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Connect biology to ocean technology",
+          "paragraphs": [
+            "GIS, bathymetry, telemetry, vessel traffic, camera transects, acoustic surveys and satellite observations can support planning and evaluation. None replaces local governance or ecological review.",
+            "For engineering students, the useful habit is to carry metadata, uncertainty, calibration and provenance with the biological interpretation."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "Do not describe a protected boundary as a no-take zone unless the legal management rules say so.",
+            "A field conclusion requires a suitable method, competent interpretation, current source material and the legal or institutional context for the site."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Marine protected areas multiple-use places se highly protected reserves tak range karte hain. Engineering learners ko spatial logic, monitoring evidence aur stakeholder context samajhna chahiye bina ek model ko universal policy samjhe. Yeh lesson long classification lists yaad karne ke bajay mechanisms, observation design aur careful interpretation ko priority deta hai.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Biological question se start karo",
+          "paragraphs": [
+            "Marine protected areas multiple-use places se highly protected reserves tak range karte hain. Engineering learners ko spatial logic, monitoring evidence aur stakeholder context samajhna chahiye bina ek model ko universal policy samjhe.",
+            "Is topic ko samajhne ke liye pehle scale, observation aur biological meaning ko clearly separate karo."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Model build karo",
+          "paragraphs": [
+            "Concept ko intuitive biological language mein samjho aur uske mechanism ko declared assumptions ke saath connect karo.",
+            "Engineering students ke liye instrument proxy ko biological claim se alag rakhna important hai."
+          ],
+          "bullets": [
+            "Records compare karne se pehle observation unit aur sampling footprint state karo.",
+            "Jis instrument proxy ne data produce kiya hai, biological claim ko usse separate rakho."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Biology ko ocean technology se connect karo",
+          "paragraphs": [
+            "Camera, sonar, sampler, robot ya data workflow biological observation ko extend kar sakta hai, par context aur uncertainty ko replace nahi karta.",
+            "Metadata, uncertainty, calibration aur provenance ko biological interpretation ke saath carry karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Is teaching model ko field conclusion ya management decision mat samjho. Method, competent interpretation, current source material aur site ka governance context zaroori hai.",
+            "Real ecological claim ke liye suitable method, current source aur review boundary chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "marine ecosystem",
+      "definition": {
+        "en": "A community of organisms interacting with the physical environment in a marine setting.",
+        "hinglish": "Marine setting mein physical environment ke saath interact karne wali organisms ki community."
+      }
+    },
+    {
+      "term": "sampling effort",
+      "definition": {
+        "en": "The amount and design of observation applied to a question.",
+        "hinglish": "Question par apply ki gayi observation ki amount aur design."
+      }
+    },
+    {
+      "term": "proxy",
+      "definition": {
+        "en": "A measured signal used to learn about a target that is not measured directly.",
+        "hinglish": "Directly measured na hone wale target ke baare mein learn karne ke liye measured signal."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D13-M10-COVERAGE",
+      "latex": "p_{MPA} = A_{MPA} / A_{total}",
+      "caption": {
+        "en": "Teaching fraction of a planning area inside an MPA.",
+        "hinglish": "Planning area ka MPA ke andar teaching fraction."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p_{MPA}",
+          "name": {
+            "en": "MPA fraction",
+            "hinglish": "MPA fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "fraction of the teaching area inside the MPA",
+            "hinglish": "teaching area ka MPA ke andar fraction"
+          }
+        },
+        {
+          "symbol": "A_{MPA}",
+          "name": {
+            "en": "protected area",
+            "hinglish": "protected area"
+          },
+          "unit": "km²",
+          "meaning": {
+            "en": "area inside the designated boundary",
+            "hinglish": "designated boundary ke andar area"
+          }
+        },
+        {
+          "symbol": "A_{total}",
+          "name": {
+            "en": "total planning area",
+            "hinglish": "total planning area"
+          },
+          "unit": "km²",
+          "meaning": {
+            "en": "area being compared",
+            "hinglish": "compare kiya ja raha area"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D13-M10-COVERAGE",
+      "title": {
+        "en": "A planning window",
+        "hinglish": "Ek planning window"
+      },
+      "knownValues": [
+        {
+          "en": "A_MPA = 240 km², A_total = 1000 km²",
+          "hinglish": "A_MPA = 240 km², A_total = 1000 km²"
+        }
+      ],
+      "steps": [
+        {
+          "en": "p_MPA = 240 / 1000.",
+          "hinglish": "p_MPA = 240 / 1000."
+        },
+        {
+          "en": "p_MPA = 0.24, or 24%.",
+          "hinglish": "p_MPA = 0.24, yaani 24%."
+        }
+      ],
+      "result": {
+        "en": "The teaching fraction is 0.24 (24%).",
+        "hinglish": "Teaching fraction 0.24 (24%) hai."
+      },
+      "interpretation": {
+        "en": "Area coverage says nothing by itself about ecological representation, protection level, compliance or effectiveness.",
+        "hinglish": "Area coverage se ecological representation, protection level, compliance ya effectiveness apne aap nahi pata chalta."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the inputs; this is a teaching model, not a field estimate.",
+        "hinglish": "Inputs jitni precision support karein utni hi report karo; yeh teaching model hai, field estimate nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D13-M10",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect biological relationships, observation scale and technology limits.",
+        "hinglish": "Original visual se biological relationships, observation scale aur technology limits connect karo."
+      },
+      "caption": {
+        "en": "A protected area is a management tool",
+        "hinglish": "Protected area ek management tool hai"
+      },
+      "altText": {
+        "en": "Simplified marine biology visual for Conservation Tools.",
+        "hinglish": "Conservation tools ke liye simplified marine biology visual."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG; source-scoped context is listed in the lesson references.",
+      "animationId": "ANIM-D13-M10"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D13-M10",
+      "type": "marine-protected-area",
+      "title": {
+        "en": "A protected area is a management tool",
+        "hinglish": "Protected area ek management tool hai"
+      },
+      "mechanism": {
+        "en": "MPAs vary in purpose, boundaries, permitted uses, governance and monitoring; a designation alone does not guarantee an ecological outcome.",
+        "hinglish": "MPAs purpose, boundaries, permitted uses, governance aur monitoring mein vary karte hain; designation alone ecological outcome guarantee nahi karta."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "A protected area is a management tool · step 1",
+            "hinglish": "A protected area is a management tool · step 1"
+          },
+          "detail": {
+            "en": "A conservation objective is stated.",
+            "hinglish": "A conservation objective is stated."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "A protected area is a management tool · step 2",
+            "hinglish": "A protected area is a management tool · step 2"
+          },
+          "detail": {
+            "en": "A boundary includes habitat and human uses.",
+            "hinglish": "A boundary includes habitat and human uses."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "A protected area is a management tool · step 3",
+            "hinglish": "A protected area is a management tool · step 3"
+          },
+          "detail": {
+            "en": "Rules and governance define what changes.",
+            "hinglish": "Rules and governance define what changes."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "A protected area is a management tool · step 4",
+            "hinglish": "A protected area is a management tool · step 4"
+          },
+          "detail": {
+            "en": "Monitoring tests whether the objective is being met.",
+            "hinglish": "Monitoring tests whether the objective is being met."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls and the static labels; no motion is required to understand the relationships.",
+        "hinglish": "Step controls aur static labels use karo; relationships samajhne ke liye motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+          "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+        },
+        {
+          "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+          "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D13-BIODIVERSITY-EXPLORER",
+      "kind": "biodiversity-explorer",
+      "title": {
+        "en": "Biodiversity explorer",
+        "hinglish": "Biodiversity explorer"
+      },
+      "purpose": {
+        "en": "Change habitat and sampling effort to see why observed richness depends on what was sampled and how hard it was searched.",
+        "hinglish": "Habitat aur sampling effort change karke dekho observed richness kis tarah sampled area aur search effort par depend karti hai."
+      },
+      "instructions": [
+        {
+          "en": "Compare a reef, kelp and vent teaching community without interpreting the bars as real abundance.",
+          "hinglish": "Reef, kelp aur vent teaching community compare karo bina bars ko real abundance samjhe."
+        },
+        {
+          "en": "Increase effort and describe why additional observations may reveal more taxa while still missing rare or cryptic organisms.",
+          "hinglish": "Effort badhao aur describe karo ki additional observations zyada taxa kaise reveal kar sakti hain, phir bhi rare ya cryptic organisms miss ho sakte hain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "habitat",
+          "label": {
+            "en": "Teaching habitat",
+            "hinglish": "Teaching habitat"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "defaultValue": "reef",
+          "unit": "",
+          "options": [
+            {
+              "value": "reef",
+              "label": {
+                "en": "Coral reef",
+                "hinglish": "Coral reef"
+              }
+            },
+            {
+              "value": "kelp",
+              "label": {
+                "en": "Kelp forest",
+                "hinglish": "Kelp forest"
+              }
+            },
+            {
+              "value": "vent",
+              "label": {
+                "en": "Hydrothermal vent",
+                "hinglish": "Hydrothermal vent"
+              }
+            },
+            {
+              "value": "pelagic",
+              "label": {
+                "en": "Open ocean",
+                "hinglish": "Open ocean"
+              }
+            }
+          ]
+        },
+        {
+          "id": "effort",
+          "label": {
+            "en": "Sampling effort",
+            "hinglish": "Sampling effort"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "defaultValue": 4,
+          "unit": "passes"
+        }
+      ],
+      "staticFallback": {
+        "en": "If controls are unavailable, use the written distinction between observed richness and total biodiversity.",
+        "hinglish": "Controls unavailable hon to observed richness aur total biodiversity ka written distinction use karo."
+      },
+      "assumptions": [
+        {
+          "en": "D13 distinguishes a living observation, a taxonomic name, an ecological interpretation and a conservation decision. They are connected, but one does not automatically prove the others.",
+          "hinglish": "D13 living observation, taxonomic name, ecological interpretation aur conservation decision ko separate rakhta hai. Yeh connected hain, par ek doosre ko automatically prove nahi karte."
+        },
+        {
+          "en": "Examples, diagrams and interactive controls use bounded educational models. They make relationships visible without representing a complete survey, species inventory, eDNA protocol or management assessment.",
+          "hinglish": "Examples, diagrams aur interactive controls bounded educational models use karte hain. Yeh relationships visible banate hain par complete survey, species inventory, eDNA protocol ya management assessment represent nahi karte."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+          "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+        },
+        {
+          "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+          "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+        }
+      ],
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "Marine biology informs survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling and responsible expedition planning.",
+      "hinglish": "Marine biology survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling aur responsible expedition planning ko inform karti hai."
+    },
+    {
+      "en": "Engineering contributions are strongest when instruments, algorithms and maps preserve biological uncertainty instead of hiding it behind a confident label.",
+      "hinglish": "Engineering contribution tab strongest hoti hai jab instruments, algorithms aur maps biological uncertainty preserve karein, confident label ke peeche hide na karein."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Relevant tools may include underwater cameras, still-image systems, multibeam or imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products and annotation software; exact fit is question-specific.",
+      "hinglish": "Relevant tools mein underwater cameras, still-image systems, multibeam ya imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products aur annotation software ho sakte hain; exact fit question-specific hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A food web is just a longer food chain.",
+        "hinglish": "Food web sirf ek lambi food chain hai."
+      },
+      "correction": {
+        "en": "A web shows multiple feeding links, competition, omnivory and alternative energy pathways; arrows must be defined before interpretation.",
+        "hinglish": "Web multiple feeding links, competition, omnivory aur alternative energy pathways dikhata hai; interpretation se pehle arrows define karne padte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "eDNA is a direct census of living animals.",
+        "hinglish": "eDNA living animals ka direct census hai."
+      },
+      "correction": {
+        "en": "eDNA detects genetic material in a sampled environment. Transport, persistence, contamination, assay design and reference coverage affect what the signal means.",
+        "hinglish": "eDNA sampled environment mein genetic material detect karta hai. Transport, persistence, contamination, assay design aur reference coverage signal ka meaning affect karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An AI species label is a confirmed identification.",
+        "hinglish": "AI species label confirmed identification hai."
+      },
+      "correction": {
+        "en": "A classifier produces a model output with uncertainty. Expert review, image quality, geographic context, taxonomy and validation data still matter.",
+        "hinglish": "Classifier uncertainty ke saath model output deta hai. Expert review, image quality, geographic context, taxonomy aur validation data phir bhi important hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "D13 distinguishes a living observation, a taxonomic name, an ecological interpretation and a conservation decision. They are connected, but one does not automatically prove the others.",
+      "hinglish": "D13 living observation, taxonomic name, ecological interpretation aur conservation decision ko separate rakhta hai. Yeh connected hain, par ek doosre ko automatically prove nahi karte."
+    },
+    {
+      "en": "Examples, diagrams and interactive controls use bounded educational models. They make relationships visible without representing a complete survey, species inventory, eDNA protocol or management assessment.",
+      "hinglish": "Examples, diagrams aur interactive controls bounded educational models use karte hain. Yeh relationships visible banate hain par complete survey, species inventory, eDNA protocol ya management assessment represent nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+      "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+    },
+    {
+      "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+      "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine ecologist / biodiversity analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects observations, habitat context, sampling effort and ecological questions while reporting uncertainty.",
+        "hinglish": "Observations, habitat context, sampling effort aur ecological questions connect karta hai aur uncertainty report karta hai."
+      }
+    },
+    {
+      "role": "Marine technician / sampling specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains instruments, records metadata and supports careful sample or image workflows under approved procedures.",
+        "hinglish": "Instruments maintain karta hai, metadata record karta hai aur approved procedures ke andar sample ya image workflows support karta hai."
+      }
+    },
+    {
+      "role": "eDNA or molecular data analyst",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Interprets DNA-derived signals with controls, contamination checks, reference databases and assay limitations.",
+        "hinglish": "DNA-derived signals ko controls, contamination checks, reference databases aur assay limitations ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine conservation planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses ecological evidence, stakeholder context, spatial data and monitoring design to evaluate conservation tools.",
+        "hinglish": "Ecological evidence, stakeholder context, spatial data aur monitoring design use karke conservation tools evaluate karta hai."
+      }
+    },
+    {
+      "role": "Computer-vision / robotics researcher",
+      "classification": "Optional",
+      "reason": {
+        "en": "Builds assistive systems for cameras, sonar, sampling robots and image annotation while keeping human validation in the loop.",
+        "hinglish": "Cameras, sonar, sampling robots aur image annotation ke liye assistive systems banata hai aur human validation loop mein rakhta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D13-M10-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Conservation Tools.",
+        "hinglish": "Conservation tools ka worked-example result calculate karo."
+      },
+      "answer": 0.24,
+      "unit": "fraction",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "Area coverage says nothing by itself about ecological representation, protection level, compliance or effectiveness.",
+        "hinglish": "Area coverage se ecological representation, protection level, compliance ya effectiveness apne aap nahi pata chalta."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "ASSESS-D13-M10-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one additional method, metadata field, control, source or reviewer needed before using this teaching result in a real ecological decision.",
+        "hinglish": "Real ecological decision mein is teaching result ko use karne se pehle ek additional method, metadata field, control, source ya reviewer name karo."
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "A strong answer names a method, sample design, source record, control, taxonomic review, uncertainty statement or governance boundary.",
+        "hinglish": "Strong answer method, sample design, source record, control, taxonomic review, uncertainty statement ya governance boundary name karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine life is understood through scales: organism, population, community, ecosystem and observation system.",
+      "A biological label must travel with method, context, uncertainty and source provenance.",
+      "Engineering tools extend observation but do not remove the need for taxonomy, ecology, validation or conservation governance."
+    ],
+    "hinglish": [
+      "Marine life ko scales se samjha jata hai: organism, population, community, ecosystem aur observation system.",
+      "Biological label ko method, context, uncertainty aur source provenance ke saath travel karna chahiye.",
+      "Engineering tools observation extend karte hain par taxonomy, ecology, validation ya conservation governance ki need remove nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D13-M10-1",
+      "front": {
+        "en": "What is the difference between a proxy and a biological conclusion?",
+        "hinglish": "Proxy aur biological conclusion mein kya difference hai?"
+      },
+      "back": {
+        "en": "A proxy is a measured signal; a conclusion requires biological context, method suitability, uncertainty and interpretation.",
+        "hinglish": "Proxy measured signal hai; conclusion ko biological context, method suitability, uncertainty aur interpretation chahiye."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M10-2",
+      "front": {
+        "en": "Why are taxonomy and provenance kept together?",
+        "hinglish": "Taxonomy aur provenance ko saath kyun rakha jata hai?"
+      },
+      "back": {
+        "en": "A name can change and an observation can be ambiguous, so the record should preserve the source, method, confidence and alternatives.",
+        "hinglish": "Name change ho sakta hai aur observation ambiguous ho sakta hai, isliye record source, method, confidence aur alternatives preserve kare."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M10-3",
+      "front": {
+        "en": "How can an engineer support marine conservation?",
+        "hinglish": "Engineer marine conservation ko kaise support kar sakta hai?"
+      },
+      "back": {
+        "en": "By building reliable observations, metadata, models, maps and decision support while keeping uncertainty and governance visible.",
+        "hinglish": "Reliable observations, metadata, models, maps aur decision support build karke aur uncertainty/governance visible rakh kar."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-MPA-FAQ-2026",
+      "authority": "National Marine Protected Areas Center",
+      "title": "Marine Protected Areas frequently asked questions",
+      "urlOrDoi": "https://marineprotectedareas.noaa.gov/resources/faqs/",
+      "sourceType": "standard",
+      "supportsClaimIds": [
+        "D13-C-MPA",
+        "D13-C-CONSERVATION"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "NOAA describes MPA types, networks and management boundaries; MPA effectiveness depends on objectives, governance, compliance and monitoring.",
+        "hinglish": "NOAA MPA types, networks aur management boundaries describe karta hai; MPA effectiveness objectives, governance, compliance aur monitoring par depend karti hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OBIS-PORTAL-2026",
+      "authority": "Ocean Biodiversity Information System / UNESCO-IOC",
+      "title": "Ocean Biodiversity Information System",
+      "urlOrDoi": "https://obis.org/",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D13-C-OCCURRENCE",
+        "D13-C-BIODIVERSITY-DATA",
+        "D13-C-SAMPLING"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "OBIS integrates marine occurrence records and data standards; occurrence coverage is uneven and records do not automatically represent abundance or absence.",
+        "hinglish": "OBIS marine occurrence records aur data standards integrate karta hai; occurrence coverage uneven hai aur records automatically abundance ya absence represent nahi karte."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-MPA-FAQ-2026",
+      "authority": "National Marine Protected Areas Center",
+      "title": "Marine Protected Areas frequently asked questions",
+      "urlOrDoi": "https://marineprotectedareas.noaa.gov/resources/faqs/",
+      "sourceType": "standard",
+      "supportsClaimIds": [
+        "D13-C-MPA",
+        "D13-C-CONSERVATION"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "NOAA describes MPA types, networks and management boundaries; MPA effectiveness depends on objectives, governance, compliance and monitoring.",
+        "hinglish": "NOAA MPA types, networks aur management boundaries describe karta hai; MPA effectiveness objectives, governance, compliance aur monitoring par depend karti hai."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D13 authored batch: source URLs and schema structure checked; biological, taxonomic, numerical, imagery, data-provenance, translation, accessibility and conservation-scope review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D10-L1-M01-C01-L01",
+    "D12-L3-M08-C01-L01"
+  ]
+}

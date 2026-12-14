@@ -382,6 +382,34 @@ test('D12 offshore and subsea engineering exposes route and inspection laborator
   await expect(page.getByText(/Synthetic route and inspection observations/i)).toBeVisible();
 });
 
+test('D13 marine biology exposes sourced species, biodiversity and sampling laboratories', async ({ page }) => {
+  const routesAndHeadings = [
+    ['/lessons/D13-L1-M01-C01-L01', /Ocean Life and Habitats/i],
+    ['/lessons/D13-L1-M02-C01-L01', /Food Webs and Adaptation/i],
+    ['/lessons/D13-L2-M04-C01-L01', /Population and Community Ecology/i],
+    ['/lessons/D13-L2-M06-C01-L01', /Deep-Sea Organisms and Chemosynthesis/i],
+    ['/lessons/D13-L4-M10-C01-L01', /Conservation Tools/i],
+    ['/lessons/D13-L4-M11-C01-L01', /Reproducible Ecological Research/i],
+  ] as const;
+  for (const [route, heading] of routesAndHeadings) {
+    await page.goto(route);
+    await expect(page.locator('h1').filter({ hasText: heading })).toBeVisible();
+    await expect(page.locator('.marine-biology-animation-svg')).toBeVisible();
+  }
+  await page.goto('/lessons/D13-L3-M07-C01-L01');
+  await expect(page.getByRole('heading', { name: /Marine species encyclopedia/i })).toBeVisible();
+  await expect(page.getByPlaceholder(/e\.g\. coral/i)).toBeVisible();
+  await expect(page.getByText(/Humpback whale/i).first()).toBeVisible();
+  await page.goto('/lessons/D13-L3-M08-C01-L01');
+  await expect(page.getByRole('heading', { name: /Marine sampling and eDNA evidence/i })).toBeVisible();
+  await expect(page.getByText(/not automatically abundance/i)).toBeVisible();
+  await page.goto('/lessons/D13-L3-M09-C01-L01');
+  await expect(page.getByRole('heading', { name: /Biodiversity explorer/i })).toBeVisible();
+  await expect(page.getByText(/Synthetic curve/i)).toBeVisible();
+  await page.goto('/lessons/D13-L4-M11-C01-L01');
+  await expect(page.getByText(/Synthetic biodiversity observation rows/i).first()).toBeVisible();
+});
+
 test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
   await page.goto('/lessons/D18-L1-M01-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();

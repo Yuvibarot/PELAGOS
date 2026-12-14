@@ -1,0 +1,632 @@
+{
+  "contentType": "lesson",
+  "id": "D13-L2-M04-C01-L01",
+  "title": {
+    "en": "Population and Community Ecology",
+    "hinglish": "Population aur community ecology"
+  },
+  "departmentId": "D13",
+  "levelId": "D13-L2",
+  "moduleId": "D13-L2-M04",
+  "chapterId": "D13-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 46,
+  "prerequisites": [
+    {
+      "id": "D13-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding ocean-science or D13 lesson supplies the vocabulary and observation context for this topic.",
+        "hinglish": "Preceding ocean-science ya D13 lesson is topic ke liye vocabulary aur observation context supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Population and Community Ecology using intuitive biological language and one explicit observation boundary.",
+      "hinglish": "Population aur community ecology ko intuitive biological language aur ek explicit observation boundary ke saath explain karo."
+    },
+    {
+      "en": "Connect the biological concept to a camera, sonar, sampler, robot, sensor or data workflow.",
+      "hinglish": "Biological concept ko camera, sonar, sampler, robot, sensor ya data workflow se connect karo."
+    },
+    {
+      "en": "Use the worked example with units and state why the result is not a complete ecological conclusion.",
+      "hinglish": "Worked example ko units ke saath use karo aur state karo ki result complete ecological conclusion kyun nahi hai."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Communities are not just lists of species. Their structure includes abundance, size classes, interactions, spatial pattern and the physical habitat that makes those interactions possible. This lesson prioritizes mechanisms, observation design and careful interpretation over memorizing long classification lists.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Start with the biological question",
+          "paragraphs": [
+            "Communities are not just lists of species. Their structure includes abundance, size classes, interactions, spatial pattern and the physical habitat that makes those interactions possible.",
+            "Coral is an animal colony with important partnerships, while kelp is a large brown alga. Their habitat effects differ in depth, light, attachment, canopy and disturbance."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Build the model",
+          "paragraphs": [
+            "Coral animal colony hai jiske important partnerships hain, jabki kelp large brown alga hai. Unke habitat effects depth, light, attachment, canopy aur disturbance mein differ karte hain.",
+            "Bathymetry, structure-from-motion, ROV video and acoustic backscatter can describe habitat geometry. Interpretation must preserve scale, resolution, coverage and classification uncertainty."
+          ],
+          "bullets": [
+            "State the observation unit and sampling footprint before comparing records.",
+            "Keep a biological claim separate from the instrument proxy that produced it."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Connect biology to ocean technology",
+          "paragraphs": [
+            "Bathymetry, structure-from-motion, ROV video and acoustic backscatter can describe habitat geometry. Interpretation must preserve scale, resolution, coverage and classification uncertainty.",
+            "For engineering students, the useful habit is to carry metadata, uncertainty, calibration and provenance with the biological interpretation."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Where the explanation stops",
+          "paragraphs": [
+            "A cover percentage is not the same as species richness, biomass, health or ecosystem function. Choose the metric that matches the question.",
+            "A field conclusion requires a suitable method, competent interpretation, current source material and the legal or institutional context for the site."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Communities sirf species lists nahi hoti. Structure mein abundance, size classes, interactions, spatial pattern aur physical habitat include hote hain jo interactions possible banate hain. Yeh lesson long classification lists yaad karne ke bajay mechanisms, observation design aur careful interpretation ko priority deta hai.",
+      "sections": [
+        {
+          "id": "question",
+          "heading": "Biological question se start karo",
+          "paragraphs": [
+            "Communities sirf species lists nahi hoti. Structure mein abundance, size classes, interactions, spatial pattern aur physical habitat include hote hain jo interactions possible banate hain.",
+            "Is topic ko samajhne ke liye pehle scale, observation aur biological meaning ko clearly separate karo."
+          ]
+        },
+        {
+          "id": "concepts",
+          "heading": "Model build karo",
+          "paragraphs": [
+            "Concept ko intuitive biological language mein samjho aur uske mechanism ko declared assumptions ke saath connect karo.",
+            "Engineering students ke liye instrument proxy ko biological claim se alag rakhna important hai."
+          ],
+          "bullets": [
+            "Records compare karne se pehle observation unit aur sampling footprint state karo.",
+            "Jis instrument proxy ne data produce kiya hai, biological claim ko usse separate rakho."
+          ]
+        },
+        {
+          "id": "technology",
+          "heading": "Biology ko ocean technology se connect karo",
+          "paragraphs": [
+            "Camera, sonar, sampler, robot ya data workflow biological observation ko extend kar sakta hai, par context aur uncertainty ko replace nahi karta.",
+            "Metadata, uncertainty, calibration aur provenance ko biological interpretation ke saath carry karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Explanation ki boundary",
+          "paragraphs": [
+            "Is teaching model ko field conclusion ya management decision mat samjho. Method, competent interpretation, current source material aur site ka governance context zaroori hai.",
+            "Real ecological claim ke liye suitable method, current source aur review boundary chahiye."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "marine ecosystem",
+      "definition": {
+        "en": "A community of organisms interacting with the physical environment in a marine setting.",
+        "hinglish": "Marine setting mein physical environment ke saath interact karne wali organisms ki community."
+      }
+    },
+    {
+      "term": "sampling effort",
+      "definition": {
+        "en": "The amount and design of observation applied to a question.",
+        "hinglish": "Question par apply ki gayi observation ki amount aur design."
+      }
+    },
+    {
+      "term": "proxy",
+      "definition": {
+        "en": "A measured signal used to learn about a target that is not measured directly.",
+        "hinglish": "Directly measured na hone wale target ke baare mein learn karne ke liye measured signal."
+      }
+    },
+    {
+      "term": "community",
+      "definition": {
+        "en": "Populations of different organisms living and interacting in a place.",
+        "hinglish": "Ek place mein living aur interacting different organisms ki populations."
+      }
+    },
+    {
+      "term": "coral polyp",
+      "definition": {
+        "en": "An individual coral animal that can live in a colony and build or occupy reef structure.",
+        "hinglish": "Individual coral animal jo colony mein reh sakta hai aur reef structure build ya occupy karta hai."
+      }
+    },
+    {
+      "term": "canopy",
+      "definition": {
+        "en": "A structurally high layer, such as kelp blades, that modifies light and flow below.",
+        "hinglish": "Structurally high layer, jaise kelp blades, jo neeche light aur flow modify kare."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D13-M04-COVER",
+      "latex": "p = A_{cover} / A_{total}",
+      "caption": {
+        "en": "Fractional habitat cover.",
+        "hinglish": "Fractional habitat cover."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": {
+            "en": "cover fraction",
+            "hinglish": "cover fraction"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "fraction of sampled area covered",
+            "hinglish": "sampled area ka covered fraction"
+          }
+        },
+        {
+          "symbol": "A_{cover}",
+          "name": {
+            "en": "covered area",
+            "hinglish": "covered area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "area assigned to the habitat class",
+            "hinglish": "habitat class ko assigned area"
+          }
+        },
+        {
+          "symbol": "A_{total}",
+          "name": {
+            "en": "total area",
+            "hinglish": "total area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "total classified area",
+            "hinglish": "total classified area"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D13-M04-COVER",
+      "title": {
+        "en": "A habitat frame",
+        "hinglish": "Ek habitat frame"
+      },
+      "knownValues": [
+        {
+          "en": "A_cover = 18 m², A_total = 30 m²",
+          "hinglish": "A_cover = 18 m², A_total = 30 m²"
+        }
+      ],
+      "steps": [
+        {
+          "en": "p = 18 / 30.",
+          "hinglish": "p = 18 / 30."
+        },
+        {
+          "en": "p = 0.60, or 60%.",
+          "hinglish": "p = 0.60, yaani 60%."
+        }
+      ],
+      "result": {
+        "en": "The teaching cover fraction is 0.60 (60%).",
+        "hinglish": "Teaching cover fraction 0.60 (60%) hai."
+      },
+      "interpretation": {
+        "en": "Classification rules, observer agreement, image overlap and spatial scale determine what the percentage means.",
+        "hinglish": "Classification rules, observer agreement, image overlap aur spatial scale percentage ka meaning determine karte hain."
+      },
+      "significantFigures": {
+        "en": "Report only the precision supported by the inputs; this is a teaching model, not a field estimate.",
+        "hinglish": "Inputs jitni precision support karein utni hi report karo; yeh teaching model hai, field estimate nahi."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D13-M04",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the original visual to connect biological relationships, observation scale and technology limits.",
+        "hinglish": "Original visual se biological relationships, observation scale aur technology limits connect karo."
+      },
+      "caption": {
+        "en": "Coral and kelp habitat structure",
+        "hinglish": "Coral aur kelp habitat structure"
+      },
+      "altText": {
+        "en": "Simplified marine biology visual for Population and Community Ecology.",
+        "hinglish": "Population aur community ecology ke liye simplified marine biology visual."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG; source-scoped context is listed in the lesson references.",
+      "animationId": "ANIM-D13-M04"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D13-M04",
+      "type": "coral-kelp-habitat",
+      "title": {
+        "en": "Coral and kelp habitat structure",
+        "hinglish": "Coral aur kelp habitat structure"
+      },
+      "mechanism": {
+        "en": "Habitat structure creates surfaces, shelter, flow environments and feeding opportunities that change who can live together.",
+        "hinglish": "Habitat structure surfaces, shelter, flow environments aur feeding opportunities create karta hai jo saath rehne wali life ko change karte hain."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "frame-1",
+          "label": {
+            "en": "Coral and kelp habitat structure · step 1",
+            "hinglish": "Coral and kelp habitat structure · step 1"
+          },
+          "detail": {
+            "en": "A flat bottom offers limited structure.",
+            "hinglish": "A flat bottom offers limited structure."
+          },
+          "value": 0
+        },
+        {
+          "id": "frame-2",
+          "label": {
+            "en": "Coral and kelp habitat structure · step 2",
+            "hinglish": "Coral and kelp habitat structure · step 2"
+          },
+          "detail": {
+            "en": "Coral skeletons create attachment and refuge.",
+            "hinglish": "Coral skeletons create attachment and refuge."
+          },
+          "value": 0.3333333333333333
+        },
+        {
+          "id": "frame-3",
+          "label": {
+            "en": "Coral and kelp habitat structure · step 3",
+            "hinglish": "Coral and kelp habitat structure · step 3"
+          },
+          "detail": {
+            "en": "Kelp canopy adds vertical habitat and flow variation.",
+            "hinglish": "Kelp canopy adds vertical habitat and flow variation."
+          },
+          "value": 0.6666666666666666
+        },
+        {
+          "id": "frame-4",
+          "label": {
+            "en": "Coral and kelp habitat structure · step 4",
+            "hinglish": "Coral and kelp habitat structure · step 4"
+          },
+          "detail": {
+            "en": "Disturbance can reorganise space without defining a universal outcome.",
+            "hinglish": "Disturbance can reorganise space without defining a universal outcome."
+          },
+          "value": 1
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls and the static labels; no motion is required to understand the relationships.",
+        "hinglish": "Step controls aur static labels use karo; relationships samajhne ke liye motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The SVG is an original simplified teaching diagram. It is not a field observation, species-range map or conservation decision.",
+        "hinglish": "SVG original simplified teaching diagram hai. Yeh field observation, species-range map ya conservation decision nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+          "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+        },
+        {
+          "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+          "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "Marine biology informs survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling and responsible expedition planning.",
+      "hinglish": "Marine biology survey design, habitat mapping, environmental monitoring, protected-area evaluation, robotic sampling aur responsible expedition planning ko inform karti hai."
+    },
+    {
+      "en": "Engineering contributions are strongest when instruments, algorithms and maps preserve biological uncertainty instead of hiding it behind a confident label.",
+      "hinglish": "Engineering contribution tab strongest hoti hai jab instruments, algorithms aur maps biological uncertainty preserve karein, confident label ke peeche hide na karein."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Relevant tools may include underwater cameras, still-image systems, multibeam or imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products and annotation software; exact fit is question-specific.",
+      "hinglish": "Relevant tools mein underwater cameras, still-image systems, multibeam ya imaging sonar, CTDs, water samplers, eDNA filters, ROVs, AUVs, gliders, satellite products aur annotation software ho sakte hain; exact fit question-specific hai."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A food web is just a longer food chain.",
+        "hinglish": "Food web sirf ek lambi food chain hai."
+      },
+      "correction": {
+        "en": "A web shows multiple feeding links, competition, omnivory and alternative energy pathways; arrows must be defined before interpretation.",
+        "hinglish": "Web multiple feeding links, competition, omnivory aur alternative energy pathways dikhata hai; interpretation se pehle arrows define karne padte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "eDNA is a direct census of living animals.",
+        "hinglish": "eDNA living animals ka direct census hai."
+      },
+      "correction": {
+        "en": "eDNA detects genetic material in a sampled environment. Transport, persistence, contamination, assay design and reference coverage affect what the signal means.",
+        "hinglish": "eDNA sampled environment mein genetic material detect karta hai. Transport, persistence, contamination, assay design aur reference coverage signal ka meaning affect karte hain."
+      }
+    },
+    {
+      "misconception": {
+        "en": "An AI species label is a confirmed identification.",
+        "hinglish": "AI species label confirmed identification hai."
+      },
+      "correction": {
+        "en": "A classifier produces a model output with uncertainty. Expert review, image quality, geographic context, taxonomy and validation data still matter.",
+        "hinglish": "Classifier uncertainty ke saath model output deta hai. Expert review, image quality, geographic context, taxonomy aur validation data phir bhi important hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "D13 distinguishes a living observation, a taxonomic name, an ecological interpretation and a conservation decision. They are connected, but one does not automatically prove the others.",
+      "hinglish": "D13 living observation, taxonomic name, ecological interpretation aur conservation decision ko separate rakhta hai. Yeh connected hain, par ek doosre ko automatically prove nahi karte."
+    },
+    {
+      "en": "Examples, diagrams and interactive controls use bounded educational models. They make relationships visible without representing a complete survey, species inventory, eDNA protocol or management assessment.",
+      "hinglish": "Examples, diagrams aur interactive controls bounded educational models use karte hain. Yeh relationships visible banate hain par complete survey, species inventory, eDNA protocol ya management assessment represent nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Taxonomy, habitat use, depth records, detection probability and conservation status are updated by evidence and context; a catalogue entry is not a permanent truth or a legal determination.",
+      "hinglish": "Taxonomy, habitat use, depth records, detection probability aur conservation status evidence aur context ke saath update hote hain; catalogue entry permanent truth ya legal determination nahi hai."
+    },
+    {
+      "en": "The laboratories and synthetic observations are educational. They are unsuitable for species release, ecological impact approval, protected-species handling, sample collection permits or operational environmental decisions.",
+      "hinglish": "Laboratories aur synthetic observations educational hain. Yeh species release, ecological impact approval, protected-species handling, sample collection permits ya operational environmental decisions ke liye unsuitable hain."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine ecologist / biodiversity analyst",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects observations, habitat context, sampling effort and ecological questions while reporting uncertainty.",
+        "hinglish": "Observations, habitat context, sampling effort aur ecological questions connect karta hai aur uncertainty report karta hai."
+      }
+    },
+    {
+      "role": "Marine technician / sampling specialist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Maintains instruments, records metadata and supports careful sample or image workflows under approved procedures.",
+        "hinglish": "Instruments maintain karta hai, metadata record karta hai aur approved procedures ke andar sample ya image workflows support karta hai."
+      }
+    },
+    {
+      "role": "eDNA or molecular data analyst",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Interprets DNA-derived signals with controls, contamination checks, reference databases and assay limitations.",
+        "hinglish": "DNA-derived signals ko controls, contamination checks, reference databases aur assay limitations ke saath interpret karta hai."
+      }
+    },
+    {
+      "role": "Marine conservation planner",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses ecological evidence, stakeholder context, spatial data and monitoring design to evaluate conservation tools.",
+        "hinglish": "Ecological evidence, stakeholder context, spatial data aur monitoring design use karke conservation tools evaluate karta hai."
+      }
+    },
+    {
+      "role": "Computer-vision / robotics researcher",
+      "classification": "Optional",
+      "reason": {
+        "en": "Builds assistive systems for cameras, sonar, sampling robots and image annotation while keeping human validation in the loop.",
+        "hinglish": "Cameras, sonar, sampling robots aur image annotation ke liye assistive systems banata hai aur human validation loop mein rakhta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D13-M04-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Population and Community Ecology.",
+        "hinglish": "Population aur community ecology ka worked-example result calculate karo."
+      },
+      "answer": 0.6,
+      "unit": "fraction",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "Classification rules, observer agreement, image overlap and spatial scale determine what the percentage means.",
+        "hinglish": "Classification rules, observer agreement, image overlap aur spatial scale percentage ka meaning determine karte hain."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "ASSESS-D13-M04-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one additional method, metadata field, control, source or reviewer needed before using this teaching result in a real ecological decision.",
+        "hinglish": "Real ecological decision mein is teaching result ko use karne se pehle ek additional method, metadata field, control, source ya reviewer name karo."
+      },
+      "answer": "review",
+      "explanation": {
+        "en": "A strong answer names a method, sample design, source record, control, taxonomic review, uncertainty statement or governance boundary.",
+        "hinglish": "Strong answer method, sample design, source record, control, taxonomic review, uncertainty statement ya governance boundary name karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Marine life is understood through scales: organism, population, community, ecosystem and observation system.",
+      "A biological label must travel with method, context, uncertainty and source provenance.",
+      "Engineering tools extend observation but do not remove the need for taxonomy, ecology, validation or conservation governance."
+    ],
+    "hinglish": [
+      "Marine life ko scales se samjha jata hai: organism, population, community, ecosystem aur observation system.",
+      "Biological label ko method, context, uncertainty aur source provenance ke saath travel karna chahiye.",
+      "Engineering tools observation extend karte hain par taxonomy, ecology, validation ya conservation governance ki need remove nahi karte."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D13-M04-1",
+      "front": {
+        "en": "What is the difference between a proxy and a biological conclusion?",
+        "hinglish": "Proxy aur biological conclusion mein kya difference hai?"
+      },
+      "back": {
+        "en": "A proxy is a measured signal; a conclusion requires biological context, method suitability, uncertainty and interpretation.",
+        "hinglish": "Proxy measured signal hai; conclusion ko biological context, method suitability, uncertainty aur interpretation chahiye."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M04-2",
+      "front": {
+        "en": "Why are taxonomy and provenance kept together?",
+        "hinglish": "Taxonomy aur provenance ko saath kyun rakha jata hai?"
+      },
+      "back": {
+        "en": "A name can change and an observation can be ambiguous, so the record should preserve the source, method, confidence and alternatives.",
+        "hinglish": "Name change ho sakta hai aur observation ambiguous ho sakta hai, isliye record source, method, confidence aur alternatives preserve kare."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    },
+    {
+      "id": "FC-D13-M04-3",
+      "front": {
+        "en": "How can an engineer support marine conservation?",
+        "hinglish": "Engineer marine conservation ko kaise support kar sakta hai?"
+      },
+      "back": {
+        "en": "By building reliable observations, metadata, models, maps and decision support while keeping uncertainty and governance visible.",
+        "hinglish": "Reliable observations, metadata, models, maps aur decision support build karke aur uncertainty/governance visible rakh kar."
+      },
+      "sourceRequirement": "Use the listed authority for context and require biological, taxonomic, numerical, translation, accessibility, data-provenance and conservation-scope review before publication. Do not infer population status, abundance, image rights, species certainty, AI performance or field permission from a teaching record."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-NOAA-KELP-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "What is a kelp forest?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/kelp.html",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D13-C-HABITATS",
+        "D13-C-KELP"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "NOAA habitat explainer used for kelp-forest structure and ecological role; it is not a local kelp survey or trend assessment.",
+        "hinglish": "NOAA habitat explainer kelp-forest structure aur ecological role ke liye use hua; local kelp survey ya trend assessment nahi hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-NOAA-CORAL-2026",
+      "authority": "NOAA Ocean Service",
+      "title": "Are corals animals or plants?",
+      "urlOrDoi": "https://oceanservice.noaa.gov/facts/coral.html",
+      "sourceType": "educational",
+      "supportsClaimIds": [
+        "D13-C-HABITATS",
+        "D13-C-CORAL"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "NOAA explains coral-animal biology and algal partnerships; reef condition varies by site and requires local observations.",
+        "hinglish": "NOAA coral-animal biology aur algal partnerships explain karta hai; reef condition site-specific hai aur local observations chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-OBIS-PORTAL-2026",
+      "authority": "Ocean Biodiversity Information System / UNESCO-IOC",
+      "title": "Ocean Biodiversity Information System",
+      "urlOrDoi": "https://obis.org/",
+      "sourceType": "official-data",
+      "supportsClaimIds": [
+        "D13-C-OCCURRENCE",
+        "D13-C-BIODIVERSITY-DATA",
+        "D13-C-SAMPLING"
+      ],
+      "accessedDate": "2026-12-14",
+      "scopeAndLimitations": {
+        "en": "OBIS integrates marine occurrence records and data standards; occurrence coverage is uneven and records do not automatically represent abundance or absence.",
+        "hinglish": "OBIS marine occurrence records aur data standards integrate karta hai; occurrence coverage uneven hai aur records automatically abundance ya absence represent nahi karte."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D13 authored batch: source URLs and schema structure checked; biological, taxonomic, numerical, imagery, data-provenance, translation, accessibility and conservation-scope review remain required before publication."
+  },
+  "relatedLessonIds": [
+    "D01-L1-M01-C01-L01",
+    "D06-L1-M01-C01-L01",
+    "D08-L2-M04-C01-L01",
+    "D10-L1-M01-C01-L01",
+    "D12-L3-M08-C01-L01"
+  ]
+}

@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 12 D12 Offshore & Subsea Engineering authoring batch implemented and automatically validated; human engineering, environmental and safety-boundary review remains
-**Version:** 0.19.0
+**Status:** Phase 13 D13 Marine Biology, Ecology & Conservation authoring batch implemented and automatically validated; human biological, taxonomic, ecological and conservation-scope review remains
+**Version:** 0.20.0
 **Date:** 2026-12-13
 
 ## Architecture principles
@@ -129,6 +129,8 @@ The D10 instrument batch adds official observing-source references, seven proced
 The D11 maritime batch adds official IMO and vessel-source references, eleven procedural maritime visuals, a searchable local vessel/role encyclopedia, a lightweight selectable cross-section tour, bridge/transit arithmetic and deck-operation evidence laboratories, and one clearly synthetic voyage-watch dataset. `src/components/MaritimeLaboratory.tsx` owns these adapters; no bridge display, navigation-grade calculation, lifting/launch authorization, DP capability or regulatory compliance decision is inferred.
 
 The D12 offshore/subsea batch adds BOEM, ICPC/UNEP-WCMC, IMCA, operator-case and NOAA source references, eleven procedural subsea visuals, and two declared laboratory adapters in `src/components/SubseaEngineeringLaboratory.tsx`: a synthetic route-survey scenario and an infrastructure-inspection evidence scenario. Both use bounded local state and SVG/table fallbacks; no corridor, load, inspection flag, ROV concept, contractor role or environmental trade-off is an installation approval, integrity verdict, repair instruction, permit, navigation aid or professional training claim.
+
+The D13 marine-biology batch adds WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and NOAA-hosted image references, twelve procedural ecological visuals, a local source-scoped species catalogue and three declared laboratory adapters in `src/components/MarineBiologyLaboratory.tsx`: species encyclopedia, biodiversity explorer and marine sampling/eDNA. Remote imagery is optional and always has a local SVG fallback; catalogue ranges are teaching or source-scoped records, and no species label, AI output, eDNA signal, biodiversity metric or MPA fraction is a field inventory, abundance estimate, legal determination, permit or conservation decision.
 
 ## Offline and PWA strategy
 

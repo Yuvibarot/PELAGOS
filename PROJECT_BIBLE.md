@@ -1,8 +1,8 @@
 # PELAGOS — Project Bible
 
-**Status:** Phase 12 D12 Offshore & Subsea Engineering batch implemented; human engineering, environmental and scientific review remains required
-**Version:** 0.19.0
-**Date:** 2026-12-13
+**Status:** Phase 13 D13 Marine Biology, Ecology & Conservation batch implemented; human biological, taxonomic, ecological, imagery and conservation-scope review remains required
+**Version:** 0.20.0
+**Date:** 2026-12-14
 **Tagline:** From the Abyss to the Cosmos.
 
 ## Mission

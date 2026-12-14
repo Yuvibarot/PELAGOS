@@ -643,3 +643,272 @@ kbd { padding: 0.13rem 0.35rem; border: 1px solid var(--line-strong); border-rad
 @media (max-width: 620px) { .dashboard-metrics { grid-template-columns: repeat(2, 1fr); }.dashboard-header h1, .planner-header h1, .offline-header h1 { font-size: clamp(3rem, 15vw, 5rem); }.dashboard-row { grid-template-columns: 1fr; }.dashboard-row > span:last-child { grid-column: auto; }.planner-grid { margin-top: 1rem; } }
 .route-loading { display: grid; place-items: center; gap: 0.6rem; min-height: 50vh; color: var(--color-muted); font-family: var(--font-mono); font-size: 0.65rem; text-transform: uppercase; }
 .data-safety-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }.data-safety-actions input[type="file"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }.backup-list { display: grid; gap: 0.4rem; margin-top: 0.8rem; }.backup-list > div { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; padding-top: 0.5rem; border-top: 1px solid var(--line); color: var(--color-muted); font-family: var(--font-mono); font-size: 0.58rem; }.backup-list button { border: 0; background: transparent; color: var(--color-cyan); cursor: pointer; font: inherit; }
+.marine-biology-laboratory {
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  padding: 1.2rem;
+  background: color-mix(in srgb, var(--color-surface-raised) 82%, var(--color-cyan));
+}
+
+.marine-biology-laboratory .laboratory-heading,
+.marine-biology-laboratory .species-catalog-tools,
+.marine-biology-laboratory .biodiversity-controls,
+.marine-biology-laboratory .sampling-controls {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.marine-biology-laboratory .laboratory-purpose {
+  max-width: 72ch;
+}
+
+.species-catalog-tools,
+.biodiversity-controls,
+.sampling-controls {
+  margin: 1rem 0;
+  padding: .85rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--color-surface) 75%, transparent);
+}
+
+.lab-field {
+  display: grid;
+  gap: .35rem;
+  min-width: 12rem;
+  color: var(--color-muted);
+  font-size: .78rem;
+  letter-spacing: .02em;
+}
+
+.lab-field input,
+.lab-field select {
+  min-height: 2.35rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  padding: .45rem .6rem;
+  color: var(--color-ink);
+  background: var(--color-surface);
+}
+
+.lab-field input[type="range"] {
+  accent-color: var(--color-cyan);
+}
+
+.lab-readout,
+.lab-note,
+.lab-boundary-note,
+.image-credit {
+  color: var(--color-muted);
+  font-size: .82rem;
+}
+
+.species-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.species-card {
+  display: grid;
+  grid-template-columns: minmax(7rem, 10rem) 1fr;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--color-surface);
+}
+
+.species-card-media {
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 45% 35%, color-mix(in srgb, var(--color-cyan) 38%, transparent), transparent 60%), var(--color-abyss-deep);
+}
+
+.species-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 13rem;
+  object-fit: cover;
+}
+
+.species-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: .4rem;
+  text-align: center;
+  color: var(--color-cyan);
+  opacity: .85;
+}
+
+.species-fallback span {
+  display: grid;
+  place-items: center;
+  width: 4.6rem;
+  height: 4.6rem;
+  border: 1px solid var(--color-cyan);
+  border-radius: 50%;
+  font-size: 1.2rem;
+  letter-spacing: .12em;
+}
+
+.species-fallback small {
+  color: var(--color-muted);
+}
+
+.species-card-body {
+  min-width: 0;
+  padding: .9rem;
+}
+
+.species-card-body h4 {
+  margin: .25rem 0 0;
+}
+
+.species-scientific {
+  margin: .15rem 0 .8rem;
+  color: var(--color-cyan);
+}
+
+.species-card-body dl {
+  display: grid;
+  gap: .55rem;
+  margin: 0;
+}
+
+.species-card-body dl div {
+  display: grid;
+  gap: .12rem;
+}
+
+.species-card-body dt,
+.species-card-body h5,
+.species-sources strong {
+  color: var(--color-muted);
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.species-card-body dd {
+  margin: 0;
+  font-size: .84rem;
+}
+
+.species-card-body h5 {
+  margin: .9rem 0 .35rem;
+}
+
+.species-card-body ul {
+  margin: 0;
+  padding-left: 1.05rem;
+  font-size: .84rem;
+}
+
+.species-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .6rem;
+  margin-top: .9rem;
+  padding-top: .65rem;
+  border-top: 1px solid var(--line);
+}
+
+.species-sources strong {
+  flex-basis: 100%;
+}
+
+.species-sources a,
+.image-credit a {
+  color: var(--color-cyan);
+  font-size: .72rem;
+}
+
+.biodiversity-summary,
+.sampling-result,
+.sampling-checks {
+  display: grid;
+  gap: .3rem;
+  margin: 1rem 0;
+  padding: .9rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--color-cyan) 8%, transparent);
+}
+
+.biodiversity-summary strong,
+.sampling-result strong {
+  font-size: 1.35rem;
+}
+
+.biodiversity-summary span,
+.biodiversity-summary small,
+.sampling-result p,
+.sampling-checks {
+  color: var(--color-muted);
+}
+
+.biodiversity-svg {
+  display: block;
+  width: 100%;
+  min-height: 14rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--color-surface);
+}
+
+.sampling-pipeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .6rem;
+  margin: 1rem 0;
+}
+
+.sampling-pipeline div {
+  display: grid;
+  gap: .35rem;
+  padding: .75rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--color-surface);
+}
+
+.sampling-pipeline strong {
+  color: var(--color-cyan);
+}
+
+.marine-biology-animation-svg text {
+  font-family: inherit;
+}
+
+@media (max-width: 900px) {
+  .species-catalog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .species-card {
+    grid-template-columns: 1fr;
+  }
+
+  .species-card-media {
+    min-height: 9rem;
+  }
+
+  .species-card-media img {
+    min-height: 9rem;
+    max-height: 13rem;
+  }
+
+  .sampling-pipeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

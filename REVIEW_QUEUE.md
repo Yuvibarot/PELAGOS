@@ -1,7 +1,7 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11 and Phase 12 D12 batches
-**Last updated:** 2026-12-13
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11, Phase 12 D12 and Phase 13 D13 batches
+**Last updated:** 2026-12-14
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
 
@@ -139,4 +139,14 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-130 | D12 case studies and synthetic dataset | Fugro and Acteon examples are single operator cases; local CSV is author-created | Confirm case-study scope, dates/status, provenance labels and no invented specifications | Open |
 | RQ-131 | D12 careers, contractors and rotations | Roles, rotations, employer requirements and transitions vary by company, flag and jurisdiction | Verify role descriptions and ensure no salary, certification or eligibility claims are implied | Open |
 | RQ-132 | D12 laboratories, visuals, bilingual and accessibility | Route/inspection controls and Hinglish need human review and accessible fallbacks | Test calculations, labels, keyboard flow, reduced motion, captions, static SVGs and boundaries | Open |
+| RQ-133 | D13 taxonomy and names | Species names, synonymy and functional-group labels can change or be ambiguous | Verify every encyclopedia record against WoRMS/profile sources and retain unresolved alternatives | Open |
+| RQ-134 | D13 habitat and depth ranges | Teaching ranges and descriptors could be mistaken for universal species limits | Check each habitat/depth statement against source scope, life stage and regional context | Open |
+| RQ-135 | D13 ecosystems and adaptations | Food-web arrows, coral/kelp roles and adaptation wording compress complex evidence | Review mechanism explanations, trait/function distinction and ecological limitations | Open |
+| RQ-136 | D13 deep-sea biology | Chemosynthesis, symbiosis, extremophile and vent-community statements are site/context dependent | Verify NOAA vent passages and keep thermal/pressure/chemistry boundaries explicit | Open |
+| RQ-137 | D13 biodiversity and metrics | Richness/Shannon examples depend on taxon definitions, effort and detection | Recalculate examples and confirm the models are not health or abundance scores | Open |
+| RQ-138 | D13 eDNA and sampling | Positive/negative signals can be overread as abundance, presence or absence | Review controls, transport/persistence, assay/reference and metadata wording | Open |
+| RQ-139 | D13 pollution and conservation | Dead zones, microplastics, marine debris and MPAs have context-specific causes/outcomes | Verify NOAA scope and remove unsupported impact or effectiveness claims | Open |
+| RQ-140 | D13 imagery and licenses | Remote NOAA/USGS URLs may change and reuse terms need confirmation | Verify image credits, direct URLs, licensing/public-domain status and offline fallbacks | Open |
+| RQ-141 | D13 AI/sonar/camera links | Assistive classification and sensor proxies can be mistaken for confirmed IDs | Review precision example, validation language, provenance and human-in-loop boundary | Open |
+| RQ-142 | D13 laboratories, dataset and bilingual parity | Encyclopedia, biodiversity/eDNA controls, synthetic rows and Hinglish need human review | Test filters, image failure fallback, keyboard flow, reduced motion, units, source links and conservation limits | Open |
 
