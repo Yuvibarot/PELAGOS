@@ -1,6 +1,6 @@
 # PELAGOS — Review Queue
 
-**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11, Phase 12 D12, Phase 13 D13, Phase 14 D19 and Phase 15 D20 batches
+**Status:** Open; no claims scientifically reviewed in Phase 01 foundation or the Phase 11 D11, Phase 12 D12, Phase 13 D13, Phase 14 D19, Phase 15 D20 and Phase 16 D14 batches
 **Last updated:** 2026-12-14
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
@@ -165,4 +165,14 @@ Use this queue for unresolved scientific, safety, career and source questions. A
 | RQ-156 | D20 interdisciplinary teams and expedition boundary | Educational planner could be mistaken for a vessel route, watch plan or launch authorization | Review roles, instrument-selection handoffs, local planner copy and all non-operational labels | Open |
 | RQ-157 | D20 observed WOD extract and practical portfolio | Four transcribed rows could be mistaken for a climatology, trend or operational observation | Verify source transcription, UTC/date/depth/temperature units, local asset, limitations and provenance | Open |
 | RQ-158 | D20 laboratories, templates, bilingual and accessibility | Glossary, paper workspace, experiment planner, expedition planner and report templates need human review | Test search, controls, keyboard flow, reduced motion, source labels, natural Hinglish and narrow layouts | Open |
+| RQ-159 | D14 AI mathematical foundations and metrics | Accuracy, IoU, RMSE, balanced accuracy, precision, uncertainty combination and composite-loss examples must be mathematically and pedagogically sound | Recalculate every worked example and inspect units, rounding, denominators and model-type labels | Open |
+| RQ-160 | D14 leakage, grouping and validation | Row splits can leak site, dive, expedition, camera or time context; cross-validation guidance must not become a universal recipe | Verify scikit-learn scope, examples, group/time split wording, preprocessing boundary and nested-selection caveat | Open |
+| RQ-161 | D14 labels, imbalance and uncertainty | Marine labels can be expert interpretations, disputed or incomplete; metrics can hide class or sampling failure | Review label protocol, imbalance, calibration, abstention, measurement/model/sampling uncertainty and non-use copy | Open |
+| RQ-162 | D14 neural networks, vision and explainability | CNN, detection, segmentation, representation and explainability summaries must not imply understanding or causal evidence | Verify terms, image/sonar scope, IoU interpretation, calibration and CPU example boundaries | Open |
+| RQ-163 | D14 marine degradation and derived products | Enhancement, satellite/oil-spill screening, sonar classification and environmental forecasting need direct-versus-derived and visibility limits | Review water-column, illumination, sensor, scale, retrieval and operational-limitation language | Open |
+| RQ-164 | D14 datasets and licenses | Synthetic rows must never look observed; optional OBIS/NOAA/external data needs record-level conditions | Check CSV, dataset records, CC BY register, attribution, sensitive-location and no-bundled-imagery claims | Open |
+| RQ-165 | D14 practical projects | Species, sonar, forecasting, maintenance and navigation project prompts can invite overclaiming | Review deliverables, split/license requirements, synthetic-data boundary and evidence rubric | Open |
+| RQ-166 | D14 edge AI, digital twins and autonomy | Onboard inference and path planning may be mistaken for deployment readiness or professional piloting | Verify energy/latency/monitoring limits, fallback ownership and explicit “not safe for autonomous vehicle operation” text | Open |
+| RQ-167 | D14 Python examples and notebook | Examples must remain executable on CPU without fabricating observations or requiring cloud access | Run scripts/notebook in a clean environment, inspect dependencies, seeds, output wording and license note | Open |
+| RQ-168 | D14 bilingual, accessibility and labs | Six labs and 11 visuals need parity, keyboard labels, static fallbacks and reduced-motion review | Test English/Hinglish naturalness, focus order, screen-reader labels, narrow layout and all lab boundaries | Open |
 

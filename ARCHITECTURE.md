@@ -1,7 +1,7 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 15 D20 Scientific Research & Expedition Planning authoring batch implemented and automatically validated; human methods, ethics, permit-scope and accessibility review remains
-**Version:** 0.22.0
+**Status:** Phase 16 D14 Artificial Intelligence for Ocean Exploration authoring batch implemented and automatically validated; human scientific-AI, licensing, autonomy-boundary and accessibility review remains
+**Version:** 0.23.0
 **Date:** 2026-12-14
 
 ## Architecture principles
@@ -135,6 +135,8 @@ The D13 marine-biology batch adds WoRMS, OBIS/UNESCO-IOC, NOAA, USGS and NOAA-ho
 The D19 diving-readiness batch adds official NOAA, AAUS, OSHA, OPITO, DAN, IMCA, IMO, CDC and USCG source references, eleven procedural safety visuals, and three declared laboratory adapters in `src/components/DivingLaboratory.tsx`: constant-density pressure, static buoyancy and role-based readiness prompts. All D19 surfaces stop at awareness and preparation; they do not provide decompression schedules, unsupervised emergency procedures, medical clearance, pressure-hull guidance, certification or dive authorization.
 
 The D20 scientific-research batch adds official open-science, rigor, ocean-data, metadata, scholarly-reporting, permit and biodiversity-quality source references, eleven procedural research visuals and four declared local adapters in `src/components/ResearchLaboratory.tsx`: the scientific glossary, paper-reading workspace, experiment planner and educational expedition planner. The D20 registry also carries four rows transcribed from an official NOAA WOD sample output with explicit observed-data provenance and limitations, plus a practical research portfolio and report templates. These tools support learning and evidence planning; they do not verify a paper, approve a study, grant a permit, create a maritime route or provide operational expedition planning.
+
+The D14 marine-AI batch adds scikit-learn, PyTorch, OBIS and NOAA source candidates with explicit scope-and-limitation text, eleven procedural AI workflow visuals in `AnimationPlayer.tsx`, and six declared local adapters in `src/components/AIMarineLaboratory.tsx`: toy classification, object-detection concepts, underwater image enhancement, anomaly detection, model evaluation and grid path planning. Six optional CPU Python examples and a notebook live under `examples/d14/`; `content/data/D14-marine-ai-synthetic.csv` is explicitly synthetic and its reuse conditions are recorded in `content/data/D14-DATASET-LICENSES.md`. These models support reasoning about marine AI; they do not establish observations, grant dataset permission, replace qualified review or make an educational model safe for autonomous vehicle operation.
 
 ## Offline and PWA strategy
 

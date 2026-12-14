@@ -1,8 +1,8 @@
 # PELAGOS — Project State
 
-**Snapshot:** 2026-12-14
-**Phase:** Phase 15 — D20 Scientific Research & Expedition Planning authoring batch
-**Overall status:** `D20 bilingual research-methods lessons, evidence-workflow visuals, local research laboratories and educational expedition planner implemented; methods, ethics, permit-scope, bilingual, accessibility and non-operational review remains queued`
+**Snapshot:** 2026-12-15
+**Phase:** Phase 16 — D14 Artificial Intelligence for Ocean Exploration authoring batch
+**Overall status:** `D14 four-level marine-AI specialization, CPU examples, local interactive laboratories and reproducibility/licensing boundaries implemented; scientific-AI, dataset-license, bilingual, accessibility and autonomy-boundary review remains queued`
 
 ## Repository baseline
 
@@ -31,6 +31,7 @@
 - The D13 batch adds 11 structured bilingual lesson packages covering marine biology, ecology, food webs, habitats, adaptations, deep-sea chemosynthesis, biodiversity, taxonomy, sampling, eDNA, pollution, dead zones, microplastics, MPAs, conservation and ocean technology. It adds 12 original ecological visual records, a searchable species encyclopedia, bounded biodiversity/eDNA laboratories and one clearly synthetic biodiversity-observation dataset.
 - The D19 batch adds 11 structured bilingual lesson packages covering swimming/water confidence, snorkeling, recreational/scientific/commercial diving distinctions, diving physics, pressure, human physiology, equipment identification, medical fitness, BOSIET/HUET awareness, PPE, hazard assessment, expedition preparation, fatigue, seasickness, environmental hazards, safety systems and role-specific career readiness. It adds 11 original safety visual records, pressure and buoyancy interactives, and a role-based readiness conversation surface.
 - The D20 batch adds 11 structured bilingual lesson packages covering scientific questions, hypotheses, literature and paper reading, study design, observational studies, sampling, bias, uncertainty, reproducibility, data management, ethics, permits, environmental responsibility, interdisciplinary teams, expedition objectives, instrument selection, logs, metadata, technical reporting and research communication. It adds 11 original research-methods visual records, a searchable scientific glossary, paper-reading workspace, experiment-planning tool, educational expedition planner, a provenance-labelled NOAA WOD teaching extract and a scientific-research portfolio.
+- The D14 batch adds 11 structured bilingual lesson packages across Foundation, Intermediate, Marine Specialization and Advanced Optional levels. It covers supervised/unsupervised learning, feature engineering, leakage, evaluation, uncertainty, neural networks, computer vision, time series, marine image/sonar/satellite applications, edge AI, digital twins, multimodal and physics-informed learning, reproducible research and educational path planning. It adds 11 original AI workflow visuals, six bounded local laboratories, six CPU-oriented Python examples, a Jupyter notebook, a synthetic dataset/license register and a practical specialization portfolio. No D14 model is safe for autonomous vehicle operation.
 
 ## Phase 01 and Phase 02 completed
 
@@ -54,9 +55,9 @@
 
 ## Explicitly not completed
 
-- No lesson is published or marked `scientifically-reviewed`; all 198 authored packages are `needs-verification` with checked source candidates.
+- No lesson is published or marked `scientifically-reviewed`; all 209 authored packages are `needs-verification` with checked source candidates.
 - The five reference animations are educational SVG/state models, not certified simulators or operational tools.
-- One hundred and ninety-eight lessons now have authored packages: eleven integrated packages for each authored department D01–D13 and D16–D20, with five early packages also serving as the original reference lessons. The remaining 66 curriculum manifest records are still blueprints.
+- Two hundred and nine lessons now have authored packages: eleven integrated packages for each authored department D01–D14 and D16–D20, with five early packages also serving as the original reference lessons. The remaining 55 curriculum manifest records are still blueprints.
 - D16 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D16 claim is scientifically approved or published.
 - D17 lessons and experiments are `needs-verification`; checked source candidates are recorded, but no D17 claim is scientifically approved or published.
 - D18 lessons and laboratories are `needs-verification`; checked source candidates are recorded, but no D18 claim is scientifically approved or published.
@@ -117,8 +118,9 @@
 | D-029 | D13 adds 11 biology/ecology packages, 12 bounded ecological visuals, a sourced species-encyclopedia surface, biodiversity/eDNA laboratories and a labelled synthetic biodiversity dataset | Covers intuitive marine life, ecosystems, sampling, conservation and engineering interfaces while keeping taxonomy, imagery, ecological outcomes and AI-assisted identification explicitly reviewable | Accepted |
 | D-030 | D19 adds 11 diving-readiness packages, 11 safety visuals, pressure and buoyancy teaching models and a role-based readiness conversation | Separates water confidence, recreational/scientific/commercial pathways, medical fitness, offshore training and operational authorization while preventing unsafe procedural instruction | Accepted |
 | D-031 | D20 adds 11 research-methods packages, 11 evidence-workflow visuals, four local research laboratories, a NOAA WOD teaching extract and a scientific-research portfolio | Covers research planning and interdisciplinary expedition preparation while keeping educational planning separate from permits, ethics approvals, data access and maritime operations | Accepted |
+| D-032 | D14 adds 11 marine-AI packages, 11 AI workflow visuals, six local laboratories, CPU examples/notebook, a synthetic dataset license register and a practical portfolio | Covers four progressive AI levels while keeping predictions, enhancement, uncertainty and path planning separate from measurement, licensing, scientific validation and autonomous vehicle operation | Accepted |
 
 ## Recommended next phase
 
-**Exact next action:** Human-review the 11 D20 packages, 11 research visuals, four research laboratories, NOAA WOD extract, templates and official methods/data/ethics/permit sources together with the still-open D01–D19 gates: verify method language, source passages, ethics and permit scope, observed-data provenance, unit examples, interdisciplinary role wording, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and educational-vs-operational limits. Do not begin D14, D15 or another phase until these review gates are recorded.
+**Exact next action:** Human-review the 11 D14 packages, 11 AI visuals, six AI laboratories, six CPU examples/notebook, synthetic dataset/license register and official scikit-learn, PyTorch, OBIS and NOAA source scope, alongside the still-open D01–D13 and D16–D20 gates. Verify mathematical/metric claims, leakage and split guidance, dataset licenses, marine application wording, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and the explicit non-autonomy boundary. Do not begin D15 or another phase until these review gates are recorded.
 

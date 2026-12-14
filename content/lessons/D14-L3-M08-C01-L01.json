@@ -1,0 +1,1015 @@
+{
+  "contentType": "lesson",
+  "id": "D14-L3-M08-C01-L01",
+  "title": {
+    "en": "Marine Domain Shift, Validation and Uncertainty",
+    "hinglish": "Marine domain shift, validation aur uncertainty"
+  },
+  "departmentId": "D14",
+  "levelId": "D14-L3",
+  "moduleId": "D14-L3-M08",
+  "chapterId": "D14-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 82,
+  "prerequisites": [
+    {
+      "id": "D14-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding lesson supplies the data, evaluation or systems boundary needed for this technique.",
+        "hinglish": "Preceding lesson is technique ke liye data, evaluation ya systems boundary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Marine Domain Shift, Validation and Uncertainty with a mathematical foundation, a marine use case and a failure boundary.",
+      "hinglish": "Marine domain shift, validation aur uncertainty ko mathematical foundation, marine use case aur failure boundary ke saath explain karo."
+    },
+    {
+      "en": "Describe inputs, outputs, datasets, algorithms, metrics and uncertainty without treating a prediction as a measurement.",
+      "hinglish": "Inputs, outputs, datasets, algorithms, metrics aur uncertainty describe karo bina prediction ko measurement samjhe."
+    },
+    {
+      "en": "Design a reproducible CPU-scale exercise with a declared split, license, baseline and non-use condition.",
+      "hinglish": "Declared split, license, baseline aur non-use condition ke saath reproducible CPU-scale exercise design karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Marine AI fails silently when the training distribution differs from the deployment distribution in site, season, sensor, depth, illumination, species or operator. This marine specialization lesson uses marine examples while keeping educational simulation separate from field evidence and operational autonomy.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and mathematical foundation",
+          "paragraphs": [
+            "Marine AI fails silently when the training distribution differs from the deployment distribution in site, season, sensor, depth, illumination, species or operator.",
+            "A random image split can put frames from one dive in both train and test. A better design holds out a site, expedition, camera or time period that matches the intended generalization question."
+          ],
+          "bullets": [
+            "Name the input, output, unit, target population and intended use before selecting an algorithm.",
+            "Treat labels, derived products and predictions as different evidence types."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Workflow, data and evaluation",
+          "paragraphs": [
+            "Report class balance, calibration, confusion matrix, per-site performance, confidence coverage, abstention and the shift check. Use a baseline and nested selection where hyperparameter tuning can otherwise see the test data."
+          ],
+          "bullets": [
+            "Use a simple baseline first; keep preprocessing, feature selection and tuning inside the training partition.",
+            "Report the metric with sample counts, split unit, uncertainty, failure modes and dataset license."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine application and career connection",
+          "paragraphs": [
+            "Marine applications include species classification, sonar or seabed image analysis, ocean forecasting, predictive maintenance, satellite interpretation and assistive navigation. The same technique behaves differently across cameras, sensors, sites, seasons, depths and operators.",
+            "Relevant careers include data analyst, oceanographer, hydrographic processor, computer-vision engineer, marine robotics researcher, embedded AI engineer, scientific ML researcher and data steward. The technique is career-relevant only when paired with domain knowledge and review."
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "Failure modes and environmental limits",
+          "paragraphs": [
+            "Common failure modes include leakage, biased labels, class imbalance, missing data, sensor drift, domain shift, uncalibrated confidence, unsupported physical assumptions and an output being mistaken for a measurement.",
+            "This lesson is a CPU-friendly learning package. It does not certify an algorithm, authorize a dataset, replace a qualified operator or make an educational model safe for autonomous vehicle operation."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Marine AI silently fail kar sakta hai jab training distribution deployment distribution se site, season, sensor, depth, illumination, species ya operator mein different ho. Yeh marine specialization lesson marine examples use karta hai par educational simulation ko field evidence aur operational autonomy se separate rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur mathematical foundation",
+          "paragraphs": [
+            "Marine AI silently fail kar sakta hai jab training distribution deployment distribution se site, season, sensor, depth, illumination, species ya operator mein different ho.",
+            "Random image split ek dive ke frames train aur test dono mein daal sakta hai. Better design site, expedition, camera ya time period hold out karta hai jo intended generalization question se match kare."
+          ],
+          "bullets": [
+            "Algorithm select karne se pehle input, output, unit, target population aur intended use name karo.",
+            "Labels, derived products aur predictions ko different evidence types samjho."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Workflow, data aur evaluation",
+          "paragraphs": [
+            "Class balance, calibration, confusion matrix, per-site performance, confidence coverage, abstention aur shift check report karo. Hyperparameter tuning test data dekh sakti ho to baseline aur nested selection use karo."
+          ],
+          "bullets": [
+            "Pehle simple baseline use karo; preprocessing, feature selection aur tuning training partition ke andar rakho.",
+            "Metric ko sample counts, split unit, uncertainty, failure modes aur dataset license ke saath report karo."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine application aur career connection",
+          "paragraphs": [
+            "Marine applications mein species classification, sonar ya seabed image analysis, ocean forecasting, predictive maintenance, satellite interpretation aur assistive navigation hain. Same technique cameras, sensors, sites, seasons, depths aur operators ke across different behave karti hai.",
+            "Relevant careers mein data analyst, oceanographer, hydrographic processor, computer-vision engineer, marine robotics researcher, embedded AI engineer, scientific ML researcher aur data steward hain. Technique tabhi career-relevant hai jab domain knowledge aur review ke saath ho."
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "Failure modes aur environmental limits",
+          "paragraphs": [
+            "Common failure modes mein leakage, biased labels, class imbalance, missing data, sensor drift, domain shift, uncalibrated confidence, unsupported physical assumptions aur output ko measurement samajhna hain.",
+            "Yeh CPU-friendly learning package hai. Yeh algorithm certify nahi karta, dataset authorize nahi karta, qualified operator replace nahi karta aur educational model ko autonomous vehicle operation ke liye safe nahi banata."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "feature",
+      "definition": {
+        "en": "An input variable supplied to a model, measured or derived with declared units and provenance.",
+        "hinglish": "Model ko diya input variable, measured ya derived, declared units aur provenance ke saath."
+      }
+    },
+    {
+      "term": "label",
+      "definition": {
+        "en": "A target class or value assigned by a rule, annotation protocol or measurement process.",
+        "hinglish": "Rule, annotation protocol ya measurement process se assigned target class ya value."
+      }
+    },
+    {
+      "term": "leakage",
+      "definition": {
+        "en": "Information from outside the permitted training boundary that makes evaluation too optimistic.",
+        "hinglish": "Permitted training boundary ke bahar ki information jo evaluation ko overly optimistic bana de."
+      }
+    },
+    {
+      "term": "uncertainty",
+      "definition": {
+        "en": "A stated limit, range or ambiguity around an estimate or claim.",
+        "hinglish": "Estimate ya claim ke around stated limit, range ya ambiguity."
+      }
+    },
+    {
+      "term": "domain shift",
+      "definition": {
+        "en": "A change between the data distribution used for learning and the distribution where a model is assessed or used.",
+        "hinglish": "Learning data distribution aur assessment/use distribution ke beech change."
+      }
+    },
+    {
+      "term": "baseline",
+      "definition": {
+        "en": "A simple reference method used before claiming a complex model adds value.",
+        "hinglish": "Complex model value claim karne se pehle simple reference method."
+      }
+    },
+    {
+      "term": "dataset license",
+      "definition": {
+        "en": "The declared legal conditions and attribution requirements for reuse of a data record.",
+        "hinglish": "Data record reuse ki declared legal conditions aur attribution requirements."
+      }
+    },
+    {
+      "term": "abstention",
+      "definition": {
+        "en": "A designed option to defer a prediction for review instead of forcing an output.",
+        "hinglish": "Prediction force karne ke bajay review ke liye defer karne ka designed option."
+      }
+    },
+    {
+      "term": "unsupervised learning",
+      "definition": {
+        "en": "Learning structure from inputs without a supplied target label; interpretation still needs domain evidence.",
+        "hinglish": "Supplied target label ke bina inputs ka structure learn karna; interpretation ko domain evidence phir bhi chahiye."
+      }
+    },
+    {
+      "term": "clustering",
+      "definition": {
+        "en": "A family of unsupervised methods that groups records under a chosen similarity representation.",
+        "hinglish": "Chosen similarity representation ke under records ko groups mein rakhne wale unsupervised methods."
+      }
+    },
+    {
+      "term": "feature engineering",
+      "definition": {
+        "en": "Selecting or constructing inputs that encode a scientific question without leaking future or held-out information.",
+        "hinglish": "Scientific question encode karne ke liye inputs select/construct karna bina future ya held-out information leak kiye."
+      }
+    },
+    {
+      "term": "regression",
+      "definition": {
+        "en": "Supervised learning for a numeric target, with units, calibration, error and valid-range questions.",
+        "hinglish": "Numeric target ke liye supervised learning jisme units, calibration, error aur valid range important hain."
+      }
+    },
+    {
+      "term": "convolutional neural network",
+      "definition": {
+        "en": "A neural architecture that applies learned local filters to structured arrays such as images or grids.",
+        "hinglish": "Images ya grids jaise structured arrays par learned local filters apply karne wali neural architecture."
+      }
+    },
+    {
+      "term": "segmentation",
+      "definition": {
+        "en": "Predicting a class or value for pixels or cells rather than one label for the whole image.",
+        "hinglish": "Puri image ke ek label ke bajay pixels ya cells ke liye class/value predict karna."
+      }
+    },
+    {
+      "term": "explainability",
+      "definition": {
+        "en": "A diagnostic view of model behaviour or input sensitivity; it is not automatically a causal explanation.",
+        "hinglish": "Model behaviour ya input sensitivity ka diagnostic view; automatically causal explanation nahi."
+      }
+    },
+    {
+      "term": "sensor fusion",
+      "definition": {
+        "en": "Combining measurements with different error, timing and reference-frame properties into a declared estimate.",
+        "hinglish": "Different error, timing aur reference-frame properties wali measurements ko declared estimate mein combine karna."
+      }
+    },
+    {
+      "term": "domain adaptation",
+      "definition": {
+        "en": "Methods that try to transfer a model across a changed data domain while testing what remains valid.",
+        "hinglish": "Changed data domain par model transfer karne ke methods, saath hi valid scope test karna."
+      }
+    },
+    {
+      "term": "self-supervised learning",
+      "definition": {
+        "en": "Learning a representation from constructed targets in unlabelled data; constructed targets are not field truth.",
+        "hinglish": "Unlabelled data ke constructed targets se representation learn karna; constructed targets field truth nahi."
+      }
+    },
+    {
+      "term": "digital twin",
+      "definition": {
+        "en": "A model connected to declared system data and assumptions for a defined purpose and update boundary.",
+        "hinglish": "Defined purpose aur update boundary ke liye system data/assumptions se connected model."
+      }
+    },
+    {
+      "term": "reinforcement learning",
+      "definition": {
+        "en": "Learning a policy from state, action and reward definitions; reward design does not guarantee safe behaviour.",
+        "hinglish": "State, action aur reward definitions se policy learn karna; reward design safe behaviour guarantee nahi karta."
+      }
+    },
+    {
+      "term": "foundation model",
+      "definition": {
+        "en": "A broad pretrained model whose transfer, data provenance and domain fit require task-specific evaluation.",
+        "hinglish": "Broad pretrained model jiske transfer, data provenance aur domain fit ko task-specific evaluation chahiye."
+      }
+    },
+    {
+      "term": "marine AI",
+      "definition": {
+        "en": "An AI workflow whose data, constraints, validation and interpretation are shaped by marine observations and operations.",
+        "hinglish": "Marine observations aur operations ke data, constraints, validation aur interpretation se shaped AI workflow."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D14-M08-BALANCED",
+      "latex": "BA = (TPR + TNR)/2",
+      "caption": {
+        "en": "Balanced accuracy gives equal weight to sensitivity and specificity in a teaching binary case.",
+        "hinglish": "Teaching binary case mein balanced accuracy sensitivity aur specificity ko equal weight deta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "BA",
+          "name": {
+            "en": "balanced accuracy",
+            "hinglish": "balanced accuracy"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "mean of true-positive and true-negative rates",
+            "hinglish": "true-positive aur true-negative rates ka mean"
+          }
+        },
+        {
+          "symbol": "TPR",
+          "name": {
+            "en": "true-positive rate",
+            "hinglish": "true-positive rate"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "sensitivity or recall for positive class",
+            "hinglish": "positive class ki sensitivity ya recall"
+          }
+        },
+        {
+          "symbol": "TNR",
+          "name": {
+            "en": "true-negative rate",
+            "hinglish": "true-negative rate"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "specificity for negative class",
+            "hinglish": "negative class ki specificity"
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D14-M08-BALANCED",
+      "title": {
+        "en": "A site-shift check",
+        "hinglish": "Site-shift check"
+      },
+      "knownValues": [
+        {
+          "en": "TPR = 0.80",
+          "hinglish": "TPR = 0.80"
+        },
+        {
+          "en": "TNR = 0.60",
+          "hinglish": "TNR = 0.60"
+        }
+      ],
+      "steps": [
+        {
+          "en": "BA = (0.80 + 0.60) / 2.",
+          "hinglish": "BA = (0.80 + 0.60) / 2."
+        },
+        {
+          "en": "BA = 0.70; show per-site counts because the aggregate can hide a site failure.",
+          "hinglish": "BA = 0.70; per-site counts dikhao kyunki aggregate site failure hide kar sakta hai."
+        }
+      ],
+      "result": {
+        "en": "The teaching balanced accuracy is 0.70.",
+        "hinglish": "Teaching balanced accuracy 0.70 hai."
+      },
+      "interpretation": {
+        "en": "This is a performance summary, not a transfer guarantee or operational risk threshold.",
+        "hinglish": "Yeh performance summary hai, transfer guarantee ya operational risk threshold nahi."
+      },
+      "significantFigures": {
+        "en": "Report two decimal places.",
+        "hinglish": "Two decimal places report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D14-M08",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a model technique to data, uncertainty and a bounded scientific claim.",
+        "hinglish": "Visual ko model technique ko data, uncertainty aur bounded scientific claim se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Domain shift and uncertainty before deployment",
+        "hinglish": "Deployment se pehle domain shift aur uncertainty"
+      },
+      "altText": {
+        "en": "Simplified Marine Domain Shift, Validation and Uncertainty workflow.",
+        "hinglish": "Marine domain shift, validation aur uncertainty ka simplified workflow."
+      },
+      "staticFallback": {
+        "en": "Conceptual AI workflow: source → shift → uncertainty → validate.",
+        "hinglish": "Conceptual AI workflow: source → shift → uncertainty → validate."
+      },
+      "sourceCredit": "PELAGOS original SVG; source scope is listed in the lesson references.",
+      "animationId": "ANIM-D14-M08"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D14-M08",
+      "type": "ai-domain-shift",
+      "title": {
+        "en": "Domain shift and uncertainty before deployment",
+        "hinglish": "Deployment se pehle domain shift aur uncertainty"
+      },
+      "mechanism": {
+        "en": "A model can score well on familiar data while failing under new water clarity, sensor, season, site, vessel or annotation conditions.",
+        "hinglish": "Model familiar data par achha score karke new water clarity, sensor, season, site, vessel ya annotation conditions mein fail ho sakta hai."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D14-M08-1",
+          "label": {
+            "en": "source",
+            "hinglish": "source"
+          },
+          "detail": {
+            "en": "Source data defines the sampling domain and label process.",
+            "hinglish": "Source data sampling domain aur label process define karta hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D14-M08-2",
+          "label": {
+            "en": "shift",
+            "hinglish": "shift"
+          },
+          "detail": {
+            "en": "Shift is a change in measurement, population or operating context.",
+            "hinglish": "Shift measurement, population ya operating context ka change hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D14-M08-3",
+          "label": {
+            "en": "uncertainty",
+            "hinglish": "uncertainty"
+          },
+          "detail": {
+            "en": "Uncertainty communicates ambiguity, disagreement or limited coverage.",
+            "hinglish": "Uncertainty ambiguity, disagreement ya limited coverage communicate karti hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D14-M08-4",
+          "label": {
+            "en": "validate",
+            "hinglish": "validate"
+          },
+          "detail": {
+            "en": "Validation must include a target-like holdout or an explicit transfer limitation.",
+            "hinglish": "Validation mein target-like holdout ya explicit transfer limitation honi chahiye."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or the static fallback; motion carries no hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "Conceptual AI workflow: source → shift → uncertainty → validate.",
+        "hinglish": "Conceptual AI workflow: source → shift → uncertainty → validate."
+      },
+      "limitations": [
+        {
+          "en": "The visual is a simplified relationship diagram, not a trained model, field validation, safety case or operational control loop.",
+          "hinglish": "Visual simplified relationship diagram hai, trained model, field validation, safety case ya operational control loop nahi."
+        },
+        {
+          "en": "Educational output must not be used to operate an autonomous vehicle or make an environmental or navigation decision.",
+          "hinglish": "Educational output ko autonomous vehicle operate karne ya environmental/navigation decision lene ke liye use nahi karna."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D14-AI-MODEL-EVALUATION",
+      "kind": "ai-model-evaluation",
+      "title": {
+        "en": "Model evaluation and leakage audit",
+        "hinglish": "Model evaluation aur leakage audit"
+      },
+      "purpose": {
+        "en": "Compare metrics and record the split unit, baseline, uncertainty and non-use condition.",
+        "hinglish": "Metrics compare karo aur split unit, baseline, uncertainty aur non-use condition record karo."
+      },
+      "instructions": [
+        {
+          "en": "Change the metric view.",
+          "hinglish": "Metric view change karo."
+        },
+        {
+          "en": "Inspect how class imbalance changes interpretation.",
+          "hinglish": "Class imbalance interpretation kaise change karta hai inspect karo."
+        },
+        {
+          "en": "Write a site/time split rule.",
+          "hinglish": "Site/time split rule likho."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "metric",
+          "label": {
+            "en": "Metric",
+            "hinglish": "Metric"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "balanced",
+          "unit": "",
+          "options": [
+            {
+              "value": "balanced",
+              "label": {
+                "en": "Balanced accuracy",
+                "hinglish": "Balanced accuracy"
+              }
+            },
+            {
+              "value": "precision",
+              "label": {
+                "en": "Precision",
+                "hinglish": "Precision"
+              }
+            },
+            {
+              "value": "recall",
+              "label": {
+                "en": "Recall",
+                "hinglish": "Recall"
+              }
+            },
+            {
+              "value": "f1",
+              "label": {
+                "en": "F1 score",
+                "hinglish": "F1 score"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "A metric card beside a split diagram that labels the test set as unseen.",
+        "hinglish": "Unseen test set label karte split diagram ke saath metric card."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are small, declared and illustrative; no live sensor, vessel or cloud service is connected.",
+          "hinglish": "Inputs small, declared aur illustrative hain; koi live sensor, vessel ya cloud service connected nahi hai."
+        },
+        {
+          "en": "A model output is an aid to reasoning, not evidence that a marine condition or vehicle state is safe.",
+          "hinglish": "Model output reasoning aid hai; marine condition ya vehicle state safe hai iska evidence nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Toy geometry, labels and metrics omit field calibration, environmental variability, governance and qualified review.",
+          "hinglish": "Toy geometry, labels aur metrics field calibration, environmental variability, governance aur qualified review omit karte hain."
+        },
+        {
+          "en": "Do not use the result for navigation, autonomy, environmental enforcement, engineering or emergency response.",
+          "hinglish": "Result ko navigation, autonomy, environmental enforcement, engineering ya emergency response mein use mat karo."
+        }
+      ],
+      "sourceRequirement": "Verify the cited documentation, dataset license, split strategy, numerical assumptions and bilingual wording before publication. This educational model is not safe for autonomous vehicle operation or operational ocean decision-making."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D14-MARINE-AI-SYNTHETIC",
+      "title": {
+        "en": "PELAGOS marine-AI synthetic teaching table",
+        "hinglish": "PELAGOS marine-AI synthetic teaching table"
+      },
+      "description": {
+        "en": "Ten labelled rows for demonstrating a leakage-aware classification, simple time-series and anomaly workflow.",
+        "hinglish": "Ten labelled rows for demonstrating a leakage-aware classification, simple time-series and anomaly workflow. Yeh PELAGOS teaching extract hai."
+      },
+      "provenance": {
+        "en": "PELAGOS-authored synthetic rows generated for CPU teaching; no row is an ocean observation or species label.",
+        "hinglish": "CPU teaching ke liye PELAGOS-authored synthetic rows; koi row ocean observation ya species label nahi hai."
+      },
+      "sourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceCredit": "PELAGOS synthetic teaching data, CC BY 4.0; see content/data/D14-DATASET-LICENSES.md",
+      "assetPath": "content/data/D14-marine-ai-synthetic.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "site",
+          "label": {
+            "en": "Site",
+            "hinglish": "Site"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "blue_ratio",
+          "label": {
+            "en": "Blue-channel ratio",
+            "hinglish": "Blue-channel ratio"
+          },
+          "unit": "dimensionless"
+        },
+        {
+          "id": "temperature",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "°C"
+        },
+        {
+          "id": "label",
+          "label": {
+            "en": "Teaching class",
+            "hinglish": "Teaching class"
+          },
+          "unit": "class"
+        },
+        {
+          "id": "time_index",
+          "label": {
+            "en": "Time index",
+            "hinglish": "Time index"
+          },
+          "unit": "step"
+        },
+        {
+          "id": "sensor_value",
+          "label": {
+            "en": "Sensor value",
+            "hinglish": "Sensor value"
+          },
+          "unit": "arbitrary unit"
+        }
+      ],
+      "rows": [
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-1",
+          "values": [
+            "A",
+            "0.72",
+            "18.2",
+            "water",
+            "0",
+            "10.0"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-2",
+          "values": [
+            "A",
+            "0.68",
+            "18.4",
+            "water",
+            "1",
+            "10.4"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-3",
+          "values": [
+            "A",
+            "0.31",
+            "17.8",
+            "sediment",
+            "2",
+            "10.2"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-4",
+          "values": [
+            "B",
+            "0.77",
+            "20.1",
+            "water",
+            "3",
+            "10.1"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-5",
+          "values": [
+            "B",
+            "0.27",
+            "19.9",
+            "sediment",
+            "4",
+            "10.0"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-6",
+          "values": [
+            "B",
+            "0.74",
+            "20.0",
+            "water",
+            "5",
+            "10.3"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-7",
+          "values": [
+            "C",
+            "0.70",
+            "16.1",
+            "water",
+            "6",
+            "10.2"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-8",
+          "values": [
+            "C",
+            "0.22",
+            "16.0",
+            "sediment",
+            "7",
+            "15.7"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-9",
+          "values": [
+            "C",
+            "0.69",
+            "16.2",
+            "water",
+            "8",
+            "10.4"
+          ]
+        },
+        {
+          "id": "DATA-D14-MARINE-AI-SYNTHETIC-10",
+          "values": [
+            "C",
+            "0.67",
+            "16.3",
+            "water",
+            "9",
+            "10.5"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Synthetic values demonstrate a workflow and cannot support claims about species, sonar, ocean forecasts, machinery or navigation.",
+          "hinglish": "Synthetic values workflow demonstrate karte hain; species, sonar, ocean forecasts, machinery ya navigation par claim support nahi karte."
+        },
+        {
+          "en": "License is for this author-created teaching extract; any optional external dataset requires its own record-level license and attribution check.",
+          "hinglish": "License is author-created teaching extract ke liye hai; optional external dataset ko apna record-level license aur attribution check chahiye."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine examples: species classification, coral or seabed monitoring, sonar image analysis, ocean forecasting, satellite products, oil-spill screening, sensor anomaly detection, predictive maintenance and assistive navigation.",
+      "hinglish": "Marine examples: species classification, coral ya seabed monitoring, sonar image analysis, ocean forecasting, satellite products, oil-spill screening, sensor anomaly detection, predictive maintenance aur assistive navigation."
+    },
+    {
+      "en": "The engineering interface is explicit: sensors produce records, models produce estimates, validation describes error, and qualified people own operational decisions.",
+      "hinglish": "Engineering interface explicit hai: sensors records produce karte hain, models estimates produce karte hain, validation error describe karta hai aur qualified people operational decisions own karte hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "CPU laptop, Python, scikit-learn or PyTorch, versioned notebook, local CSV, sensor metadata, annotation guide and a report with a license field.",
+      "hinglish": "CPU laptop, Python, scikit-learn ya PyTorch, versioned notebook, local CSV, sensor metadata, annotation guide aur license field wala report."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A high accuracy score means the model understands the ocean.",
+        "hinglish": "High accuracy score ka matlab model ocean samajhta hai."
+      },
+      "correction": {
+        "en": "A score is conditional on labels, split, metric, population and measurement context; it does not establish understanding.",
+        "hinglish": "Score labels, split, metric, population aur measurement context par conditional hai; understanding establish nahi karta."
+      }
+    },
+    {
+      "misconception": {
+        "en": "Enhancement or a foundation model restores missing underwater information.",
+        "hinglish": "Enhancement ya foundation model missing underwater information restore karta hai."
+      },
+      "correction": {
+        "en": "Enhancement changes appearance and a foundation model transfers learned patterns; neither guarantees recovery of unmeasured information.",
+        "hinglish": "Enhancement appearance change karta hai aur foundation model learned patterns transfer karta hai; dono unmeasured information recovery guarantee nahi karte."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Examples use small synthetic or documented local inputs and are suitable for learning, not for estimating live marine conditions.",
+      "hinglish": "Examples small synthetic ya documented local inputs use karte hain; learning ke liye suitable hain, live marine conditions estimate karne ke liye nahi."
+    },
+    {
+      "en": "Optional open data must be checked record by record for license, attribution, sensitive locations, provenance and quality.",
+      "hinglish": "Optional open data ko record by record license, attribution, sensitive locations, provenance aur quality ke liye check karna hoga."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No lesson, lab, notebook or project authorizes autonomous navigation, environmental response, engineering maintenance or safety-critical action.",
+      "hinglish": "Koi lesson, lab, notebook ya project autonomous navigation, environmental response, engineering maintenance ya safety-critical action authorize nahi karta."
+    },
+    {
+      "en": "All D14 packages remain needs-verification until human review checks scientific claims, metric definitions, dataset licenses, translations, accessibility and local applicability.",
+      "hinglish": "Scientific claims, metric definitions, dataset licenses, translations, accessibility aur local applicability ka human review hone tak sab D14 packages needs-verification rahenge."
+    },
+    {
+      "en": "The educational model is not safe for autonomous vehicle operation and cannot replace qualified autonomy, navigation, environmental or engineering review.",
+      "hinglish": "Educational model autonomous vehicle operation ke liye safe nahi aur qualified autonomy, navigation, environmental ya engineering review replace nahi kar sakta."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine model validation scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Design site, time and sensor-aware validation.",
+        "hinglish": "Site, time aur sensor-aware validation design karo."
+      }
+    },
+    {
+      "role": "Environmental AI reviewer",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Audit uncertainty, transfer limits and non-use conditions.",
+        "hinglish": "Uncertainty, transfer limits aur non-use conditions audit karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D14-M08-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Marine Domain Shift, Validation and Uncertainty.",
+        "hinglish": "Marine domain shift, validation aur uncertainty ka worked-example result calculate karo."
+      },
+      "answer": 0.7,
+      "unit": "fraction",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "This is a performance summary, not a transfer guarantee or operational risk threshold.",
+        "hinglish": "Yeh performance summary hai, transfer guarantee ya operational risk threshold nahi."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited documentation, dataset license, split strategy, numerical assumptions and bilingual wording before publication. This educational model is not safe for autonomous vehicle operation or operational ocean decision-making."
+    },
+    {
+      "id": "ASSESS-D14-M08-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "State one failure mode and one human review or non-use condition for this technique.",
+        "hinglish": "Is technique ka ek failure mode aur ek human review ya non-use condition state karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names leakage, shift, label uncertainty, sensor limits or unsupported use and assigns review to a qualified person or authority.",
+        "hinglish": "Strong answer leakage, shift, label uncertainty, sensor limits ya unsupported use name karta hai aur qualified person ya authority ko review assign karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited documentation, dataset license, split strategy, numerical assumptions and bilingual wording before publication. This educational model is not safe for autonomous vehicle operation or operational ocean decision-making."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "AI is a conditional model of data, not a substitute for measurement, scientific reasoning or authority.",
+      "Marine validation must respect sampling units, domain shift, uncertainty, licensing and environmental limits.",
+      "Reproducible CPU-scale exercises should state their split, baseline, metrics, failure modes and non-use boundary."
+    ],
+    "hinglish": [
+      "AI data ka conditional model hai, measurement, scientific reasoning ya authority ka substitute nahi.",
+      "Marine validation ko sampling units, domain shift, uncertainty, licensing aur environmental limits respect karne chahiye.",
+      "Reproducible CPU-scale exercises ko split, baseline, metrics, failure modes aur non-use boundary state karni chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D14-M08-1",
+      "front": {
+        "en": "What does leakage mean?",
+        "hinglish": "Leakage ka kya matlab hai?"
+      },
+      "back": {
+        "en": "Information from outside the training boundary enters fitting or feature construction.",
+        "hinglish": "Training boundary ke bahar ki information fitting ya feature construction mein aa jaati hai."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, split strategy, numerical assumptions and bilingual wording before publication. This educational model is not safe for autonomous vehicle operation or operational ocean decision-making."
+    },
+    {
+      "id": "FC-D14-M08-2",
+      "front": {
+        "en": "What is the marine boundary?",
+        "hinglish": "Marine boundary kya hai?"
+      },
+      "back": {
+        "en": "A model output is an educational estimate or reviewed aid, not a navigation command, environmental decision or safety case.",
+        "hinglish": "Model output educational estimate ya reviewed aid hai, navigation command, environmental decision ya safety case nahi."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, split strategy, numerical assumptions and bilingual wording before publication. This educational model is not safe for autonomous vehicle operation or operational ocean decision-making."
+    },
+    {
+      "id": "FC-D14-M08-3",
+      "front": {
+        "en": "Why document a license?",
+        "hinglish": "License document kyun karna hai?"
+      },
+      "back": {
+        "en": "A useful dataset still has reuse, attribution, sensitive-data and provenance conditions.",
+        "hinglish": "Useful dataset ke reuse, attribution, sensitive-data aur provenance conditions phir bhi hote hain."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, split strategy, numerical assumptions and bilingual wording before publication. This educational model is not safe for autonomous vehicle operation or operational ocean decision-making."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D14-SKLEARN-CV",
+      "authority": "scikit-learn developers",
+      "title": "Cross-validation: evaluating estimator performance",
+      "urlOrDoi": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D14-CV",
+        "CLAIM-D14-GROUPS"
+      ],
+      "scopeAndLimitations": {
+        "en": "General cross-validation documentation. Spatial, temporal, platform and expedition grouping must be designed for the actual marine sampling process.",
+        "hinglish": "General cross-validation documentation. Actual marine sampling process ke liye spatial, temporal, platform aur expedition grouping design karna zaroori hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D14-SKLEARN-METRICS",
+      "authority": "scikit-learn developers",
+      "title": "Model evaluation: quantifying the quality of predictions",
+      "urlOrDoi": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D14-METRICS",
+        "CLAIM-D14-IMBALANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "Metric definitions and scorer conventions; metric choice remains a scientific decision tied to the error cost and target population.",
+        "hinglish": "Metric definitions aur scorer conventions; metric choice error cost aur target population se tied scientific decision hai."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D14-SKLEARN-LEAKAGE",
+      "authority": "scikit-learn developers",
+      "title": "Common pitfalls and recommended practices",
+      "urlOrDoi": "https://scikit-learn.org/stable/common_pitfalls",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-14",
+      "supportsClaimIds": [
+        "CLAIM-D14-LEAKAGE",
+        "CLAIM-D14-PIPELINE"
+      ],
+      "scopeAndLimitations": {
+        "en": "A practical scikit-learn guide to leakage, train/test separation and fitting preprocessing only on training data; it is not a marine data standard.",
+        "hinglish": "Leakage, train/test separation aur preprocessing ko sirf training data par fit karne ka practical scikit-learn guide; marine data standard nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-14",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D14 authored batch: official scikit-learn, PyTorch, OBIS and NOAA documentation was checked for scope. Human scientific, license, dataset, translation, accessibility and autonomy-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D01-L2-M06-C01-L01",
+    "D03-L4-M11-C01-L01",
+    "D06-L3-M08-C01-L01",
+    "D07-L4-M11-C01-L01",
+    "D08-L4-M10-C01-L01"
+  ]
+}

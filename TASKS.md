@@ -1,6 +1,6 @@
 # PELAGOS — Prioritized Implementation Backlog
 
-**Status:** D20 Scientific Research & Expedition Planning Phase 15 authoring batch implemented; D01–D13/D16–D20 review gates open before D14/D15
+**Status:** D14 Artificial Intelligence for Ocean Exploration Phase 16 authoring batch implemented; D14 and earlier review gates open before D15
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
 ## Phase 01 — academic and technical foundation
@@ -166,13 +166,19 @@
 - [x] Add checked UNESCO, NIH, NOAA NCEI, IOOS, Ocean Best Practices, ICMJE, NOAA Fisheries and OBIS source candidates with explicit scope limitations.
 - [x] Validate D20 record structure, stable IDs, prerequisite references, equations, numerical answers, source candidates, bilingual structure, observed-data provenance and educational-vs-operational boundaries.
 - [ ] Human-review D20 methods, source passages, ethics/permit scope, WOD extract, data-sharing language, interdisciplinary roles, bilingual naturalness, accessibility and non-operational boundaries before publication.
+- [x] Author the D14 four-level AI specialization: Foundation, Intermediate, Marine Specialization and Advanced Optional, with mathematical foundations, intuitive English/Hinglish, marine applications, datasets, algorithms, metrics, failure modes, environmental limits and career relevance.
+- [x] Add 11 bilingual D14 lesson packages covering classification/regression/clustering, feature engineering, leakage-aware validation, neural networks, computer vision, time series, anomaly detection, explainability, marine AI applications, edge/digital-twin systems, multimodal/physics-informed ML and reproducible autonomous-science boundaries.
+- [x] Add 11 original AI workflow SVG visuals and six bounded local interactive laboratories: classification, object detection, underwater image enhancement, anomaly detection, model evaluation and educational path planning.
+- [x] Add six CPU-oriented executable Python examples, a Jupyter notebook, a synthetic marine-AI CSV with a separate license register, and the D14 practical specialization portfolio.
+- [x] Validate D14 schema records, stable IDs, prerequisite references, numerical answers, source candidates, bilingual structure, dataset provenance/license boundary and explicit non-autonomy wording.
+- [ ] Human-review D14 scientific claims, metric equations, leakage/split guidance, source passages, dataset license scope, marine application wording, bilingual naturalness, accessibility and autonomous-vehicle boundary before publication.
 - [ ] Add reference directories, formula library, equipment, vessel and vehicle records.
 - [ ] Add research library and discovery timeline with dated sources.
 
 ## Phase 06 — laboratories and data/AI
 
 - [ ] Extract and unit-test shared pure scientific model functions, then add pressure, sound-refraction and bathymetry labs.
-- [ ] Add D14 and D15 with coding/non-programming separation and local examples, only after the D20 and earlier review gates are recorded.
+- [ ] Add D15 with coding/non-programming separation and local examples, only after the D14 and earlier review gates are recorded.
 - [ ] Add local retrieval assistant with lesson citations.
 
 ## Phase 07 — optional tracks, careers and release hardening

@@ -1,7 +1,7 @@
 # PELAGOS — Validation Record
 
-**Snapshot:** 2026-12-14
-**Phase:** Phase 15 — D20 Scientific Research & Expedition Planning authoring batch
+**Snapshot:** 2026-12-15
+**Phase:** Phase 16 — D14 Artificial Intelligence for Ocean Exploration authoring batch
 
 ## Checks run
 
@@ -10,13 +10,13 @@
 | Curriculum/graph/schema validators | Pass | Phase 01 validators remain clean after runtime integration |
 | Type checking | Pass | `npm run typecheck` |
 | Linting | Pass | `npm run lint` |
-| Unit tests | Pass | 4 files, 29 tests after D20 coverage: preferences, search, 198-lesson plus D03–D20 validation, numerical/source/project checks, and learner-data migration/backup fixtures |
+| Unit tests | Pass | 4 files, 31 tests: preferences, search, 209-lesson plus D03–D20 validation, numerical/source/project checks, and learner-data migration/backup fixtures |
 | Production build | Pass with expected lazy-chunk warning | `npm run build` succeeds; initial JS output 367.97 kB / 109.02 kB gzip, initial CSS 94.23 kB / 16.00 kB gzip, full manifest lazy chunk 535.04 kB / 22.85 kB gzip, authored registry 5,287.08 kB / 725.97 kB gzip, lesson chunk 586.25 kB / 152.96 kB gzip |
-| Playwright shell tests | Pass | 30 tests after D20 evidence-workspace coverage: shell, hierarchy, reference lesson, D01–D20 visuals/laboratories/provenance, dashboard, network-disabled reload, package controls and browser backup round-trip |
+| Playwright shell tests | Pass for targeted D14 rerun | Targeted D14 marine-AI browser test passed; the existing suite covers shell, hierarchy, D01–D20 visuals/laboratories/provenance, dashboard, network-disabled reload, package controls and browser backup round-trip |
 | Responsive behavior | Pass | Playwright mobile viewport check at 390×844; CSS breakpoints cover narrow, tablet and desktop layouts |
 | Reduced motion | Implemented | CSS responds to `prefers-reduced-motion` and locally selected `data-motion="reduced"`; manual browser audit remains queued |
 | Scientific claim review | Queued | D01–D13, D16–D20 source candidates are checked and recorded; human equation, numerical-example, methods, ethics, permit-scope, biological/taxonomic, medical, regulatory-scope, imagery, engineering and safety-boundary review is still required |
-| Runtime content validation | Pass | Ajv 2020-12 validates 198 authored lesson JSON records after D20 generation; malformed fixture is rejected |
+| Runtime content validation | Pass | Ajv 2020-12 validates 209 authored lesson JSON records after D14 generation; malformed fixture is rejected |
 | D16 raw schema validation | Pass | Direct Ajv validation of all 11 generated D16 JSON packages returns zero failures |
 | D16 laboratory inventory | Pass | Eight requested kinds are authored: vector addition, coordinate transform, trigonometry, differentiation, integration, probability distribution, regression and measurement uncertainty |
 | D16 numerical examples | Automated checks pass; human review queued | Registry and browser checks verify deterministic default lab outputs; all worked examples and assessment answers still require subject-matter sign-off |
@@ -177,11 +177,26 @@
 | D19 bilingual parity | Automated structure pass; human review queued | English/Hinglish objectives, explanations, terms, equations, examples, assessments, laboratories and boundaries are present; naturalness review remains open. |
 | D19 safety boundary | Pass in authored records; human review queued | Packages explicitly exclude decompression schedules, unsupervised emergency procedures, medical clearance, pressure-hull guidance, certification and dive authorization. |
 
+## Phase 16 D14 validation inventory
+
+| D14 raw schema validation | Pass | Direct Ajv validation of all 11 generated D14 JSON packages returns zero failures; runtime registry contains 209 lessons. |
+| D14 prerequisite and ID audit | Pass | D14 IDs are unique, each non-initial lesson points to the preceding lesson, and curriculum/dependency validators report no errors or cycles. |
+| D14 level inventory | Pass | Four levels are represented: Foundation (M01–M03), Intermediate (M04–M06), Marine Specialization (M07–M09) and Advanced Optional (M10–M11). |
+| D14 visual inventory | Pass | Eleven AI workflow types cover scientific boundary, data/labels, responsibility, supervised learning, computer vision, time series, representation, domain shift, edge inference, physics-informed learning and reproducible research. |
+| D14 laboratory inventory | Pass | Six bounded kinds are authored: classification, object detection, image enhancement, anomaly detection, model evaluation and educational path planning. |
+| D14 source inventory | Pass with human review queued | scikit-learn leakage/CV/metrics, PyTorch basics, OBIS policy/manual and NOAA data-management references are embedded with scope and limitations. |
+| D14 dataset/license audit | Pass with human review queued | The bundled CSV is labeled illustrative/synthetic in content, UI documentation and `content/data/D14-DATASET-LICENSES.md`; no external marine imagery or sonar data is bundled. |
+| D14 examples/notebook | Pass | Six Python scripts compile and the notebook parses as JSON; examples are CPU-oriented and state no deployment/autonomy claim. |
+| D14 numerical/bilingual checks | Pass automated; human review queued | Eleven stored answers, English/Hinglish sections, objectives, terms, assessments and boundaries are present; scientific and naturalness sign-off remains open. |
+| D14 browser surface | Pass | Targeted Playwright test passed for visuals, labs, leakage wording, metrics and no-autonomy boundary. |
+
+Known limitation: the production build still reports the existing large authored-registry and lesson chunks; this phase preserves the current architecture and does not silently claim a bundle-size redesign. Full browser-suite rerun remains optional after the targeted D14 pass.
+
 ## Phase 15 D20 validation inventory
 
 | Validation area | Result | Notes |
 |---|---|---|
-| D20 raw schema validation | Pass after generator run | All 11 D20 JSON packages pass the content schema; IDs are unique and the registry contains 198 lessons. |
+| D20 raw schema validation | Pass after generator run | All 11 D20 JSON packages pass the content schema; IDs are unique and the post-D14 registry contains 209 lessons. |
 | D20 visual inventory | Pass after generator run | Eleven research-methods animation types cover questions, observation, field evidence, study design, sampling/metadata, team handoffs, bias/uncertainty, reproducibility, communication, proposal synthesis and open/ethical science. |
 | D20 laboratory inventory | Pass after generator run | Four bounded kinds are authored: scientific glossary, paper-reading workspace, experiment planning and educational expedition planning. |
 | D20 source inventory | Pass with human review queued | UNESCO, NIH, NOAA NCEI, IOOS, Ocean Best Practices, ICMJE, NOAA Fisheries and OBIS candidates are embedded with scope and limitations. |
@@ -193,10 +208,10 @@
 
 ## Audit results
 
-- D20 audit: 11 lesson files, 198 total lesson records, no duplicate IDs, no missing lesson prerequisites, 11 visual types, four laboratory kinds, one observed dataset and all D20 lesson references marked `checked`.
+- D20 audit: 11 lesson files, 209 total lesson records after D14 integration, no duplicate IDs, no missing lesson prerequisites, 11 visual types, four laboratory kinds, one observed dataset and all D20 lesson references marked `checked`.
 - Focused Playwright rerun after locator correction: D20 research workspace test passed.
 
 ## Required next validation
 
-Before release, human-review the 198 authored packages across D01 through D13 and D16 through D20, including the five original reference packages, map source passages to claims, review D20 methods/ethics/permit wording, observed-data transcription, templates, research-tool boundaries and natural Hinglish alongside the earlier department gates, perform the target MacBook Air quota/interrupted-download audit and complete the accessibility review. Only then should D14 or D15 begin.
+Before release, human-review the 209 authored packages across D01 through D14 and D16 through D20, including the five original reference packages. For D14, map source passages to claims, verify metric arithmetic and leakage guidance, inspect dataset licenses, review marine application and non-autonomy wording, and complete the natural Hinglish, keyboard/screen-reader and reduced-motion audit alongside earlier department gates. Perform the target MacBook Air quota/interrupted-download audit. Only after these review gates are recorded should D15 begin.
 

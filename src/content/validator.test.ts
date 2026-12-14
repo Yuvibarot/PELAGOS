@@ -8,12 +8,13 @@ import d07Portfolio from '../../content/projects/D07-UNDERWATER-NAVIGATION-PORTF
 import d08Portfolio from '../../content/projects/D08-MARINE-ROBOTICS-MISSION-ANALYSIS.json';
 import d09Portfolio from '../../content/projects/D09-MANNED-SUBMERSIBLE-EXPLORATION-PORTFOLIO.json';
 import d20Portfolio from '../../content/projects/D20-SCIENTIFIC-RESEARCH-EXPEDITION-PORTFOLIO.json';
+import d14Portfolio from '../../content/projects/D14-MARINE-AI-PRACTICAL-SPECIALIZATION.json';
 
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(198);
-    expect(lessonRegistry.size).toBe(198);
+    expect(contentIntegrity.recordCount).toBe(209);
+    expect(lessonRegistry.size).toBe(209);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -132,6 +133,14 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D13-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('biodiversity-explorer');
     expect(lessonRegistry.get('D13-L4-M10-C01-L01')?.animations[0].type).toBe('marine-protected-area');
     expect(lessonRegistry.get('D13-L4-M11-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D14-L1-M01-C01-L01')?.animations[0].type).toBe('ai-scientific-boundary');
+    expect(lessonRegistry.get('D14-L1-M02-C01-L01')?.laboratories?.[0].kind).toBe('ai-classification');
+    expect(lessonRegistry.get('D14-L2-M04-C01-L01')?.laboratories?.[0].kind).toBe('ai-classification');
+    expect(lessonRegistry.get('D14-L2-M05-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['ai-object-detection', 'ai-image-enhancement']);
+    expect(lessonRegistry.get('D14-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('ai-anomaly-detection');
+    expect(lessonRegistry.get('D14-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('ai-model-evaluation');
+    expect(lessonRegistry.get('D14-L4-M11-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['ai-model-evaluation', 'ai-path-planning']);
+    expect(lessonRegistry.get('D14-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
     expect(lessonRegistry.get('D19-L1-M01-C01-L01')?.animations[0].type).toBe('dive-water-confidence');
     expect(lessonRegistry.get('D19-L1-M02-C01-L01')?.animations[0].type).toBe('dive-pressure-physiology');
     expect(lessonRegistry.get('D19-L1-M02-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['dive-pressure-visualizer', 'dive-buoyancy-demonstration']);
@@ -162,6 +171,9 @@ describe('PELAGOS lesson registry', () => {
       for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
     }
     for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D20')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+    }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D14')) {
       for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
     }
   });
@@ -274,6 +286,31 @@ describe('PELAGOS lesson registry', () => {
     }
   });
 
+  it('checks D14 worked-example answers, bilingual parity, data labels and source records', () => {
+    const expected = [
+      ['D14-L1-M01-C01-L01', 0.74, 'fraction'],
+      ['D14-L1-M02-C01-L01', 0.8, 'fraction'],
+      ['D14-L1-M03-C01-L01', 0.05, 'declared output scale'],
+      ['D14-L2-M04-C01-L01', 0.8, 'fraction'],
+      ['D14-L2-M05-C01-L01', 0.6, 'fraction'],
+      ['D14-L2-M06-C01-L01', 0.707, 'arbitrary target unit'],
+      ['D14-L3-M07-C01-L01', 0.18, 'F1 score'],
+      ['D14-L3-M08-C01-L01', 0.7, 'fraction'],
+      ['D14-L3-M09-C01-L01', 0.6, 'fraction'],
+      ['D14-L4-M10-C01-L01', 0.25, 'loss units'],
+      ['D14-L4-M11-C01-L01', 0.75, 'fraction'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+      expect(lesson?.limitations.some((limitation) => limitation.en.includes('autonomous vehicle'))).toBe(true);
+    }
+  });
+
   it('validates the D03 educational capstone as a separate content record', () => {
     expect(validateContentRecord(capstone, 'D03-CAPSTONE-HYDROGRAPHIC-MAPPING.json')).toEqual([]);
     expect(capstone.contentType).toBe('practical-project');
@@ -320,6 +357,12 @@ describe('PELAGOS lesson registry', () => {
     expect(validateContentRecord(d20Portfolio, 'D20-SCIENTIFIC-RESEARCH-EXPEDITION-PORTFOLIO.json')).toEqual([]);
     expect(d20Portfolio.contentType).toBe('practical-project');
     expect(d20Portfolio.deliverables).toHaveLength(8);
+  });
+
+  it('validates the D14 marine AI portfolio as a separate content record', () => {
+    expect(validateContentRecord(d14Portfolio, 'D14-MARINE-AI-PRACTICAL-SPECIALIZATION.json')).toEqual([]);
+    expect(d14Portfolio.contentType).toBe('practical-project');
+    expect(d14Portfolio.deliverables).toHaveLength(6);
   });
 
   it('checks D04 worked-example answers, bilingual parity and source records', () => {

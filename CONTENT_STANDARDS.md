@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 198 lessons are `needs-verification`, none published
-**Version:** 0.22.0
+**Status:** Authoring contract backed by `content/schema.json`; 209 lessons are `needs-verification`, none published
+**Version:** 0.23.0
 
 ## Lesson completeness contract
 
@@ -144,4 +144,8 @@ D19 records must distinguish water confidence, recreational certification, scien
 ## Phase 15 D20 scientific-research boundary
 
 D20 records must distinguish research questions, hypotheses, observations, derived values, interpretations, sampling frames, bias, uncertainty, reproducibility, metadata, data-management decisions, ethics, permits and maritime operations. UNESCO, NIH, NOAA NCEI, IOOS, Ocean Best Practices, ICMJE, NOAA Fisheries and OBIS references are cited with scope-and-limitation text. The glossary, paper-reading workspace, experiment planner, expedition planner and four templates are educational local tools: they do not approve a study, grant a permit, verify a paper, create a vessel route, set a weather window, authorize a launch, provide a watch plan or make a data-access decision. Observed extracts must preserve provenance and limitations; synthetic and illustrative examples must remain visibly labelled.
+
+## Phase 16 D14 artificial-intelligence boundary
+
+D14 records must name the mathematical foundation, intuition in English and Hinglish, marine application, dataset/provenance and license requirement, input/output, algorithm family, metric, failure modes, environmental and operational limits and relevant careers. Train/test, cross-validation and preprocessing guidance must prevent leakage; group, site, expedition, sensor and time splits must match the scientific generalization question. Synthetic examples must remain synthetic, optional external data must be checked record-by-record, and metrics must not be framed as safety probabilities. The six AI laboratories and CPU examples are educational; enhancement cannot restore unmeasured information, predictions are not measurements, and grid planning is not safe for autonomous vehicle operation. Advanced topics such as multimodal learning, domain adaptation, self-supervision, physics-informed learning, uncertainty estimation, foundation models and autonomous scientific exploration must expose assumptions and transfer limits rather than imply deployment readiness.
 

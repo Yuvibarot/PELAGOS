@@ -1,7 +1,7 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 15 verification framework active; 198 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.22.0
+**Status:** Phase 16 verification framework active; 209 lesson packages carry checked candidates but none are scientifically approved
+**Version:** 0.23.0
 **Date:** 2026-12-14
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
@@ -480,6 +480,33 @@ These official and professional source pages were checked on **2026-12-14** whil
 | `LAB-D19-READINESS-CHECKLIST` | Role-based career readiness conversation | Role → preparation topics → responsible owner | Not a qualification, medical clearance, employer eligibility or dive authorization |
 
 The D19 records use these source IDs with explicit scope-and-limitations text. Human review must verify pressure/physiology wording, recreational/scientific/commercial scope, BOSIET/HUET currency, medical and seasickness boundaries, PPE wording, fatigue examples, role checklists, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and no-procedure safety labels before any record can advance beyond `needs-verification`.
+
+## Phase 16 D14 artificial-intelligence checked source records
+
+| ID | Authority | Source | Claim scope | Status / limitation |
+|---|---|---|---|---|
+| `REF-D14-SKLEARN-LEAKAGE` | scikit-learn developers | [Common pitfalls and recommended practices](https://scikit-learn.org/stable/common_pitfalls) | Leakage, train/test separation, fitting preprocessing on training data and pipelines | Checked; practical library guidance, not a marine data standard |
+| `REF-D14-SKLEARN-CV` | scikit-learn developers | [Cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html) | Cross-validation concepts and estimator evaluation | Checked; spatial, temporal, platform and expedition grouping remain project-specific |
+| `REF-D14-SKLEARN-METRICS` | scikit-learn developers | [Model evaluation](https://scikit-learn.org/stable/modules/model_evaluation.html) | Classification/regression metric definitions and scorer conventions | Checked; metric choice must match error cost and target population |
+| `REF-D14-PYTORCH-BASICS` | PyTorch developers | [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) | CPU-capable tensors, datasets, models, optimization and saving workflow context | Checked; framework tutorial, not marine validation or deployment certification |
+| `REF-D14-OBIS-POLICY` | Ocean Biodiversity Information System | [OBIS data policy](https://portal.obis.org/data/datapolicy/) | Record-level licenses, attribution, sensitive-data restrictions and reuse caution | Checked; license and access conditions vary by dataset |
+| `REF-D14-OBIS-MANUAL` | Ocean Biodiversity Information System | [Data policy and licenses](https://manual.obis.org/policy.html) | Metadata, Darwin Core and accepted-license context | Checked; not universal permission to download or republish every record |
+| `REF-D14-NOAA-DATA` | NOAA NCEI | [Ocean exploration data management](https://www.ncei.noaa.gov/products/ocean-exploration-and-research-oer-data-management) | Provenance, stewardship, metadata and archival context | Checked; product access and reuse conditions can change |
+| `DATA-D14-MARINE-AI-SYNTHETIC` | PELAGOS | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and local [license register](content/data/D14-DATASET-LICENSES.md) | Ten-row synthetic teaching table for CPU exercises | Checked as synthetic/local; not an ocean observation or species/sonar record |
+
+### D14 authored evidence records
+
+| Record | Surface | Evidence type | Boundary |
+|---|---|---|---|
+| `ANIM-D14-M01`–`ANIM-D14-M11` | AI boundary, labels, responsibility, supervised learning, vision, time series, representation, shift, edge, physics and reproducibility SVGs | Original four-stage workflow diagrams with labeled frames and static fallbacks | Not a trained model, validation certificate, safety case or autonomy control loop |
+| `LAB-D14-AI-CLASSIFICATION` | Toy feature-space/classification lab | Local threshold and label visualization | Not a species classifier or environmental decision |
+| `LAB-D14-AI-OBJECT-DETECTION` | Toy object-detection lab | Local boxes and IoU concept | Not image interpretation, target identity or operational detection |
+| `LAB-D14-AI-IMAGE-ENHANCEMENT` | Underwater image-enhancement lab | Local appearance/turbidity proxy | Cannot restore unmeasured information or validate a label |
+| `LAB-D14-AI-ANOMALY-DETECTION` | Sensor anomaly lab | Local baseline and flagged point | A flag is not a sensor/ocean diagnosis |
+| `LAB-D14-AI-MODEL-EVALUATION` | Metric/leakage lab | Local confusion counts and split prompts | Metrics do not authorize autonomy or safety action |
+| `LAB-D14-AI-PATH-PLANNING` | Educational grid path planner | Local BFS route proposal | Not safe for autonomous vehicle operation |
+
+The D14 records use these source IDs with explicit scope-and-limitations text. Human review must verify mathematical and metric claims, leakage/split language, dataset licenses, marine application scope, CPU example behavior, notebook prose, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and the non-autonomy boundary before any record advances beyond `needs-verification`.
 
 ## Phase 15 D20 scientific-research checked source records
 

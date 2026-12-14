@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.23.0 — Phase 16 D14 Artificial Intelligence for Ocean Exploration batch — 2026-12-15
+
+- Added 11 substantive bilingual D14 lessons across Foundation, Intermediate, Marine Specialization and Advanced Optional levels, covering AI/ML foundations, leakage-aware validation, neural networks, computer vision, time series, anomaly detection, marine applications, edge AI, digital twins, multimodal/physics-informed learning and reproducible autonomous-science boundaries.
+- Added 11 original AI workflow visuals and six bounded local laboratories for classification, object-detection concepts, underwater image enhancement, anomaly detection, model evaluation and educational grid path planning.
+- Added six CPU-oriented Python examples, a Jupyter notebook, a synthetic marine-AI teaching table, a CC BY 4.0/license register and a six-deliverable practical specialization portfolio. No external marine imagery or sonar dataset is bundled.
+- Added D14 schema/type/registry, prerequisite, numerical, source, bilingual-parity, project and Playwright coverage. All D14 records remain `needs-verification`; no educational model is presented as safe for autonomous vehicle operation.
+
 ## 0.22.0 — Phase 15 D20 Scientific Research & Expedition Planning batch — 2026-12-14
 
 - Added 11 substantive bilingual D20 lesson packages covering scientific questions, study design, sampling, bias, uncertainty, reproducibility, ethics, permits, expedition planning and research communication.

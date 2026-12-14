@@ -454,6 +454,30 @@ test('D20 research workspace keeps evidence and operational boundaries visible',
   await expect(page.locator('.research-open-ethical-science-svg')).toBeVisible();
 });
 
+test('D14 marine AI specialization exposes metrics, leakage and autonomy boundaries', async ({ page }) => {
+  await page.goto('/lessons/D14-L1-M01-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: /AI as a Scientific Instrument/i })).toBeVisible();
+  await expect(page.locator('.ai-scientific-boundary-svg')).toBeVisible();
+  await expect(page.getByText(/not safe for autonomous vehicle operation/i).first()).toBeVisible();
+
+  await page.goto('/lessons/D14-L2-M05-C01-L01');
+  await expect(page.getByRole('heading', { name: /Object-detection concepts/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Underwater image enhancement/i })).toBeVisible();
+  await expect(page.getByText(/does not restore unmeasured information/i)).toBeVisible();
+
+  await page.goto('/lessons/D14-L2-M06-C01-L01');
+  await expect(page.getByRole('heading', { name: /Sensor anomaly detection/i })).toBeVisible();
+  await expect(page.getByText(/A flag is not a diagnosis/i)).toBeVisible();
+
+  await page.goto('/lessons/D14-L3-M08-C01-L01');
+  await expect(page.getByRole('heading', { name: /Model evaluation and leakage audit/i })).toBeVisible();
+  await expect(page.getByText(/split unit/i).first()).toBeVisible();
+
+  await page.goto('/lessons/D14-L4-M11-C01-L01');
+  await expect(page.getByRole('heading', { name: /Educational path planning/i })).toBeVisible();
+  await expect(page.getByText(/not safe for autonomous vehicle operation/i).last()).toBeVisible();
+});
+
 test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
   await page.goto('/lessons/D18-L1-M01-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();

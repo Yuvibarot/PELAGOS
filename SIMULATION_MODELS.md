@@ -1,7 +1,7 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 15 model register; D01–D13 and D16–D20 visual, dataset and laboratory surfaces implemented, shared scientific-model extraction remains planned
-**Version:** 0.22.0
+**Status:** Phase 16 model register; D01–D14 and D16–D20 visual, dataset and laboratory surfaces implemented, shared scientific-model extraction remains planned
+**Version:** 0.23.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
@@ -325,6 +325,19 @@ These surfaces use local procedural SVG, static force/pressure proxies and synth
 | `LAB-D19-DIVE-PRESSURE` | Pressure and depth visualizer | `p_g = ρgh`, `p_abs = p_g + p_surface` | m, kg/m³, kPa | Constant-density teaching proxy; no operational use |
 | `LAB-D19-DIVE-BUOYANCY` | Static buoyancy demonstration | `F_B = ρVg`, `W = mg` | N, m³, kg/m³ | Static force sign only; no trim, stability or ballast instruction |
 | `LAB-D19-READINESS-CHECKLIST` | Career readiness conversation | Role selection → preparation topics → responsible owner | labels, checked topics | Not a certificate, clearance, employer decision or authorization |
+
+## Phase 16 D14 marine-AI visual and laboratory records
+
+| ID | Laboratory/visual | Model basis | Primary units | Key boundary |
+|---|---|---|---|---|
+| `VIS-D14-M01`–`VIS-D14-M11` | AI boundary, data/labels, responsibility, supervised learning, vision, time series, representation, domain shift, edge, physics and reproducibility | Four-stage procedural SVG workflow | labels, frames, conceptual | Not a trained model, field validation, safety case or autonomy control |
+| `LAB-D14-AI-CLASSIFICATION` | Toy marine feature classification | Threshold over declared synthetic features | ratio, count | Not a species or environmental classifier |
+| `LAB-D14-AI-OBJECT-DETECTION` | Object-detection concept | Predicted/reference rectangles and IoU | pixels, fraction | Not object identity or operational detection |
+| `LAB-D14-AI-IMAGE-ENHANCEMENT` | Underwater image enhancement | Brightness/contrast/turbidity appearance proxy | proxy, factor | Cannot restore unmeasured information |
+| `LAB-D14-AI-ANOMALY-DETECTION` | Sensor anomaly detection | Baseline mean/spread and thresholded flags | arbitrary units, σ proxy | A flag is not a sensor or ocean diagnosis |
+| `LAB-D14-AI-MODEL-EVALUATION` | Metric and leakage audit | Confusion counts and derived metrics | fraction, count | Metrics do not authorize navigation or autonomy |
+| `LAB-D14-AI-PATH-PLANNING` | Educational path planning | Breadth-first search over a small obstacle grid | grid cells, count | No bathymetry/dynamics/assurance; not safe for autonomous vehicle operation |
+| `DATA-D14-MARINE-AI-SYNTHETIC` | Synthetic teaching table | Ten locally authored rows | ratio, °C, arbitrary unit | CC BY 4.0 local teaching data; not observed marine data |
 
 ## Phase 15 D20 scientific-research visual and laboratory records
 

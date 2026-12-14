@@ -1,0 +1,40 @@
+{
+  "contentType": "practical-project",
+  "id": "D14-MARINE-AI-PRACTICAL-SPECIALIZATION",
+  "title": { "en": "Marine AI Practical Specialization Portfolio", "hinglish": "Marine AI practical specialization portfolio" },
+  "brief": { "en": "Build a CPU-scale portfolio across marine species classification, sonar image analysis, ocean forecasting, predictive maintenance and educational underwater path planning. Use synthetic data or individually verified open data, freeze the split before model selection, document the license and report uncertainty. This portfolio is not an autonomous-vehicle controller or operational marine product.", "hinglish": "Marine species classification, sonar image analysis, ocean forecasting, predictive maintenance aur educational underwater path planning ka CPU-scale portfolio banao. Synthetic data ya individually verified open data use karo, model selection se pehle split freeze karo, license document karo aur uncertainty report karo. Yeh portfolio autonomous-vehicle controller ya operational marine product nahi." },
+  "prerequisites": [
+    { "id": "D14-L1-M01-C01-L01", "kind": "lesson", "reason": { "en": "Defines the scientific and operational boundary for marine AI.", "hinglish": "Marine AI ki scientific aur operational boundary define karta hai." } },
+    { "id": "D14-L1-M02-C01-L01", "kind": "lesson", "reason": { "en": "Supplies data, labels, provenance, licenses and leakage controls.", "hinglish": "Data, labels, provenance, licenses aur leakage controls supply karta hai." } },
+    { "id": "D14-L2-M04-C01-L01", "kind": "lesson", "reason": { "en": "Supplies a leakage-aware supervised baseline and metrics.", "hinglish": "Leakage-aware supervised baseline aur metrics supply karta hai." } },
+    { "id": "D14-L2-M05-C01-L01", "kind": "lesson", "reason": { "en": "Supplies computer-vision, enhancement and IoU boundaries.", "hinglish": "Computer-vision, enhancement aur IoU boundaries supply karta hai." } },
+    { "id": "D14-L2-M06-C01-L01", "kind": "lesson", "reason": { "en": "Supplies time-aware forecasting and anomaly-detection design.", "hinglish": "Time-aware forecasting aur anomaly-detection design supply karta hai." } },
+    { "id": "D14-L3-M08-C01-L01", "kind": "lesson", "reason": { "en": "Supplies domain-shift and uncertainty evaluation.", "hinglish": "Domain-shift aur uncertainty evaluation supply karta hai." } },
+    { "id": "D14-L4-M11-C01-L01", "kind": "lesson", "reason": { "en": "Supplies reproducibility, licensing and autonomy non-use conditions.", "hinglish": "Reproducibility, licensing aur autonomy non-use conditions supply karta hai." } }
+  ],
+  "deliverables": [
+    { "en": "A species-classification baseline using synthetic labels or a record-level licensed dataset, with label protocol, class balance, group/site split and confusion matrix.", "hinglish": "Synthetic labels ya record-level licensed dataset ka species-classification baseline, label protocol, class balance, group/site split aur confusion matrix ke saath." },
+    { "en": "A sonar-image analysis memo using a clearly labelled synthetic array or licensed data, distinguishing image enhancement, detection, segmentation and interpretation limits.", "hinglish": "Clearly labelled synthetic array ya licensed data ka sonar-image analysis memo jo enhancement, detection, segmentation aur interpretation limits distinguish kare." },
+    { "en": "An ocean-forecasting exercise with chronological holdout, persistence baseline, forecast horizon, missingness rule, error metric and uncertainty statement.", "hinglish": "Chronological holdout, persistence baseline, forecast horizon, missingness rule, error metric aur uncertainty statement wala ocean-forecasting exercise." },
+    { "en": "A predictive-maintenance exercise on synthetic sensor telemetry with a baseline window, anomaly or failure label rule, false-alarm discussion and human review boundary.", "hinglish": "Synthetic sensor telemetry par predictive-maintenance exercise jisme baseline window, anomaly/failure label rule, false-alarm discussion aur human review boundary ho." },
+    { "en": "An educational underwater path-planning notebook on a small grid with obstacles, path length, failure cases and a statement that it is not safe for autonomous vehicle operation.", "hinglish": "Small grid, obstacles, path length, failure cases aur yeh statement ki yeh autonomous vehicle operation ke liye safe nahi wala educational underwater path-planning notebook." },
+    { "en": "A reproducibility manifest listing source files, dataset license and attribution, code version, environment, seed, split, metrics, limitations and what remains unverified.", "hinglish": "Source files, dataset license/attribution, code version, environment, seed, split, metrics, limitations aur unverified items list karta reproducibility manifest." }
+  ],
+  "rubric": [
+    { "en": "Scientific framing: the target, input, output, units, sampling unit and decision boundary are explicit.", "hinglish": "Scientific framing: target, input, output, units, sampling unit aur decision boundary explicit hain." },
+    { "en": "Leakage control: preprocessing, augmentation, tuning and labels do not use held-out information; the split matches the generalization question.", "hinglish": "Leakage control: preprocessing, augmentation, tuning aur labels held-out information use nahi karte; split generalization question se match karta hai." },
+    { "en": "Evaluation: baseline, metric, denominator, class balance, uncertainty, failure modes and per-group behaviour are reported.", "hinglish": "Evaluation: baseline, metric, denominator, class balance, uncertainty, failure modes aur per-group behaviour report hain." },
+    { "en": "Data responsibility: observed, derived, simulated and synthetic records are separated and each external dataset has a checked license and attribution.", "hinglish": "Data responsibility: observed, derived, simulated aur synthetic records separate hain aur har external dataset ka checked license/attribution hai." },
+    { "en": "Operational boundary: no output is presented as safe for navigation, autonomy, environmental response, engineering or emergency action.", "hinglish": "Operational boundary: koi output navigation, autonomy, environmental response, engineering ya emergency action ke liye safe present nahi kiya gaya." },
+    { "en": "Reproducibility: another learner can rerun the CPU example and identify what evidence is still missing.", "hinglish": "Reproducibility: another learner CPU example rerun karke identify kar sakta hai kaunsa evidence abhi missing hai." }
+  ],
+  "safetyBoundary": { "en": "This is an offline educational portfolio. Its models, metrics, images, forecasts, anomaly flags and grid routes are not safe for autonomous vehicle operation and must not be used for navigation, emergency response, environmental enforcement, engineering maintenance, scientific publication without review or regulatory decisions.", "hinglish": "Yeh offline educational portfolio hai. Iske models, metrics, images, forecasts, anomaly flags aur grid routes autonomous vehicle operation ke liye safe nahi aur navigation, emergency response, environmental enforcement, engineering maintenance, review ke bina scientific publication ya regulatory decisions mein use nahi hone chahiye." },
+  "sourceRequirements": [
+    "scikit-learn common pitfalls and cross-validation documentation",
+    "scikit-learn model-evaluation documentation",
+    "PyTorch Learn the Basics documentation for optional neural-network extension",
+    "OBIS data policy and license/metadata guidance for any optional biodiversity data",
+    "Record-level source license, attribution, provenance and quality documentation for every external dataset",
+    "content/data/D14-DATASET-LICENSES.md for bundled synthetic data"
+  ]
+}
