@@ -1,0 +1,79 @@
+{
+  "contentType": "practical-project",
+  "id": "D10-OCEANOGRAPHIC-INSTRUMENTS-SENSORS-CAPSTONE",
+  "title": {
+    "en": "D10 Oceanographic Instruments & Sensors Integrated Capstone",
+    "hinglish": "D10 Oceanographic Instruments & Sensors integrated capstone"
+  },
+  "brief": {
+    "en": "Design an educational observation plan that selects and interprets marine instruments using physical principle, unit, calibration, uncertainty and deployment context.",
+    "hinglish": "Design an educational observation plan that selects and interprets marine instruments using physical principle, unit, calibration, uncertainty and deployment context. Is portfolio ko source, units, uncertainty aur professional boundary ke saath banao."
+  },
+  "prerequisites": [
+    {
+      "id": "D10-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required concept for the capstone evidence chain.",
+        "hinglish": "Yeh lesson capstone evidence chain ke liye required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D10-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required concept for the capstone evidence chain.",
+        "hinglish": "Yeh lesson capstone evidence chain ke liye required concept provide karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "An instrument-selection matrix for a CTD, ADCP, buoy and one chemical or optical sensor.",
+      "hinglish": "An instrument-selection matrix for a CTD, ADCP, buoy and one chemical or optical sensor. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "A labelled profile or time-series interpretation using synthetic or openly sourced observations.",
+      "hinglish": "A labelled profile or time-series interpretation using synthetic or openly sourced observations. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "A calibration and biofouling risk log with measured versus derived quantities separated.",
+      "hinglish": "A calibration and biofouling risk log with measured versus derived quantities separated. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "A metadata/data-quality dictionary naming units, flags, timing and missingness.",
+      "hinglish": "A metadata/data-quality dictionary naming units, flags, timing and missingness. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "A short report stating what the sensor cannot establish and what field supervision would require.",
+      "hinglish": "A short report stating what the sensor cannot establish and what field supervision would require. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Scientific reasoning: variables, units, assumptions, evidence and uncertainty are explicit.",
+      "hinglish": "Scientific reasoning: variables, units, assumptions, evidence aur uncertainty explicit hain."
+    },
+    {
+      "en": "Integration: the portfolio connects lessons, practice, assessment evidence and a realistic marine or exploration context.",
+      "hinglish": "Integration: portfolio lessons, practice, assessment evidence aur realistic marine ya exploration context connect karta hai."
+    },
+    {
+      "en": "Reproducibility: inputs, sources, transformations, calculations and limitations are recorded.",
+      "hinglish": "Reproducibility: inputs, sources, transformations, calculations aur limitations record kiye gaye hain."
+    },
+    {
+      "en": "Professional boundary: educational work is not presented as certification, authorization, navigation, safety or operational advice.",
+      "hinglish": "Professional boundary: educational work ko certification, authorization, navigation, safety ya operational advice ke roop mein present nahi kiya gaya hai."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This is an educational capstone. It is not a navigation product, engineering approval, medical or diving instruction, vessel procedure, certification, conservation decision or professional accreditation. Subjective work requires self-evaluation or qualified review.",
+    "hinglish": "Yeh educational capstone hai. Yeh navigation product, engineering approval, medical ya diving instruction, vessel procedure, certification, conservation decision ya professional accreditation nahi hai. Subjective work ke liye self-evaluation ya qualified review chahiye."
+  },
+  "sourceRequirements": [
+    "Use the official and technical sources named by D10 lessons; preserve access dates and claim scope.",
+    "Use real data only when its provenance and licence are recorded; label synthetic or illustrative data clearly.",
+    "Record the equations, units, assumptions and model limitations used in every numerical or visual result."
+  ]
+}

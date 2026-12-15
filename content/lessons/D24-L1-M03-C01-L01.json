@@ -1,0 +1,743 @@
+{
+  "contentType": "lesson",
+  "id": "D24-L1-M03-C01-L01",
+  "title": {
+    "en": "Money and Time Basics",
+    "hinglish": "Money and Time Basics"
+  },
+  "departmentId": "D24",
+  "levelId": "D24-L1",
+  "moduleId": "D24-L1-M03",
+  "chapterId": "D24-L1-M03-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 40,
+  "prerequisites": [
+    {
+      "id": "D24-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D24 lesson supplies the career, evidence, funding or professional-boundary vocabulary needed here.",
+        "hinglish": "Preceding D24 lesson career, evidence, funding ya professional-boundary vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Money and Time Basics using a role, study, portfolio or financial-planning example with an explicit evidence boundary.",
+      "hinglish": "Money and Time Basics ko role, study, portfolio ya financial-planning example aur explicit evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Calculate the worked example and state which inputs are confirmed, assumed or still need verification.",
+      "hinglish": "Worked example calculate karke batao ki kaunse inputs confirmed, assumed ya verification ke liye pending hain."
+    },
+    {
+      "en": "Connect the topic to an Indian AI/Data Science learner pursuing marine exploration or an optional astronomy, aviation or space track.",
+      "hinglish": "Topic ko Indian AI/Data Science learner ke marine exploration ya optional astronomy, aviation ya space track se connect karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Study and career decisions need a budget that separates essential monthly costs, one-time costs, confirmed funding and uncertain hopes. This explorer lesson separates evidence, eligibility, supervision, cost and uncertainty.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Work, evidence and decision context",
+          "paragraphs": [
+            "Study and career decisions need a budget that separates essential monthly costs, one-time costs, confirmed funding and uncertain hopes.",
+            "A career record is stronger when it names the actual work, workplace, sea exposure, programming, hardware, qualification, training, physical context, entry pathway and limitations rather than using a prestige label."
+          ],
+          "bullets": [
+            "Do not turn one vacancy into a universal rule.",
+            "Separate demonstrated skill, supervised competence, employer eligibility and regulated authorization."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Source and uncertainty workflow",
+          "paragraphs": [
+            "Read the official programme, scholarship, employer or professional-body page for the current cycle. Record the access date, the exact requirement, who it applies to and what remains unknown.",
+            "Boundary: Illustrative months of runway after one-time costs. Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them."
+          ],
+          "bullets": [
+            "Do not count an unawarded scholarship as funding.",
+            "Do not present a portfolio, online course or simulator as certification or safety authorization."
+          ]
+        },
+        {
+          "id": "practice",
+          "heading": "Worked planning example",
+          "paragraphs": [
+            "[object Object]; [object Object]; [object Object]; [object Object].",
+            "[object Object] → [object Object] → [object Object].",
+            "Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "The same decision discipline helps compare hydrography, subsea operations, marine robotics, ocean observation, GIS, remote sensing, AI and scientific research.",
+            "For sea-based roles, add field, vessel, shift, health, safety, equipment and authorization questions to a data-science portfolio."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional and financial boundary",
+          "paragraphs": [
+            "D24 is a research and planning aid. It does not promise admission, scholarships, employment, income, certification, visa approval or investment returns.",
+            "For current facts, follow the official notice and ask the responsible admissions office, employer, supervisor, regulator or qualified financial professional."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Study and career decisions need a budget that separates essential monthly costs, one-time costs, confirmed funding and uncertain hopes. Yeh explorer lesson evidence, eligibility, supervision, cost aur uncertainty ko separate rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Work, evidence aur decision context",
+          "paragraphs": [
+            "Study and career decisions need a budget that separates essential monthly costs, one-time costs, confirmed funding and uncertain hopes.",
+            "Career record tab strong hota hai jab actual work, workplace, sea exposure, programming, hardware, qualification, training, physical context, entry pathway aur limitations name kiye jaate hain, sirf prestige label nahi."
+          ],
+          "bullets": [
+            "Ek vacancy ko universal rule mat samjho.",
+            "Demonstrated skill, supervised competence, employer eligibility aur regulated authorization ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Source aur uncertainty workflow",
+          "paragraphs": [
+            "Current cycle ke official programme, scholarship, employer ya professional-body page ko padho. Access date, exact requirement, kis par apply hota hai aur kya unknown hai, record karo.",
+            "Boundary: Illustrative months of runway after one-time costs. Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them."
+          ],
+          "bullets": [
+            "Unawarded scholarship ko funding mein count mat karo.",
+            "Portfolio, online course ya simulator ko certification ya safety authorization mat batao."
+          ]
+        },
+        {
+          "id": "practice",
+          "heading": "Worked planning example",
+          "paragraphs": [
+            "[object Object]; [object Object]; [object Object]; [object Object].",
+            "[object Object] → [object Object] → [object Object].",
+            "Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Yahi decision discipline hydrography, subsea operations, marine robotics, ocean observation, GIS, remote sensing, AI aur scientific research compare karne mein help karti hai.",
+            "Sea-based roles ke liye data-science portfolio mein field, vessel, shift, health, safety, equipment aur authorization questions add karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional aur financial boundary",
+          "paragraphs": [
+            "D24 research aur planning aid hai. Yeh admission, scholarship, employment, income, certification, visa approval ya investment returns promise nahi karta.",
+            "Current facts ke liye official notice follow karo aur admissions office, employer, supervisor, regulator ya qualified financial professional se verify karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "evidence",
+      "definition": {
+        "en": "A visible artifact, record, result or supervised observation that supports a claim.",
+        "hinglish": "A visible artifact, record, result or supervised observation that supports a claim."
+      }
+    },
+    {
+      "term": "eligibility",
+      "definition": {
+        "en": "The conditions a programme, scholarship, employer or authority says an applicant must meet.",
+        "hinglish": "The conditions a programme, scholarship, employer or authority says an applicant must meet."
+      }
+    },
+    {
+      "term": "supervised competence",
+      "definition": {
+        "en": "Performance demonstrated under qualified supervision within a defined system.",
+        "hinglish": "Performance demonstrated under qualified supervision within a defined system."
+      }
+    },
+    {
+      "term": "runway",
+      "definition": {
+        "en": "A personal planning estimate of how long declared resources support declared essential costs.",
+        "hinglish": "A personal planning estimate of how long declared resources support declared essential costs."
+      }
+    },
+    {
+      "term": "transferable skill",
+      "definition": {
+        "en": "A capability that can move between domains only after the new domain’s assumptions and gaps are checked.",
+        "hinglish": "A capability that can move between domains only after the new domain’s assumptions and gaps are checked."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D24-M03-RUNWAY",
+      "latex": "R=\\frac{S+F-O}{C}",
+      "caption": {
+        "en": "Illustrative months of runway after one-time costs.",
+        "hinglish": "Illustrative months of runway after one-time costs."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": {
+            "en": "runway",
+            "hinglish": "runway"
+          },
+          "unit": "months",
+          "meaning": {
+            "en": "Months supported by declared savings and confirmed funding.",
+            "hinglish": "Months supported by declared savings and confirmed funding."
+          }
+        },
+        {
+          "symbol": "S",
+          "name": {
+            "en": "savings",
+            "hinglish": "savings"
+          },
+          "unit": "INR",
+          "meaning": {
+            "en": "Available savings.",
+            "hinglish": "Available savings."
+          }
+        },
+        {
+          "symbol": "F",
+          "name": {
+            "en": "confirmed funding",
+            "hinglish": "confirmed funding"
+          },
+          "unit": "INR",
+          "meaning": {
+            "en": "Funding already confirmed, not hoped for.",
+            "hinglish": "Funding already confirmed, not hoped for."
+          }
+        },
+        {
+          "symbol": "O",
+          "name": {
+            "en": "one-time cost",
+            "hinglish": "one-time cost"
+          },
+          "unit": "INR",
+          "meaning": {
+            "en": "Application, travel or setup cost.",
+            "hinglish": "Application, travel or setup cost."
+          }
+        },
+        {
+          "symbol": "C",
+          "name": {
+            "en": "monthly essential cost",
+            "hinglish": "monthly essential cost"
+          },
+          "unit": "INR/month",
+          "meaning": {
+            "en": "Essential cost used for planning.",
+            "hinglish": "Essential cost used for planning."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D24-M03",
+      "title": {
+        "en": "Illustrative runway",
+        "hinglish": "Illustrative runway"
+      },
+      "knownValues": [
+        {
+          "en": "Savings S = ₹500,000",
+          "hinglish": "Savings S = ₹500,000"
+        },
+        {
+          "en": "Confirmed funding F = ₹0",
+          "hinglish": "Confirmed funding F = ₹0"
+        },
+        {
+          "en": "One-time cost O = ₹100,000",
+          "hinglish": "One-time cost O = ₹100,000"
+        },
+        {
+          "en": "Monthly cost C = ₹28,000",
+          "hinglish": "Monthly cost C = ₹28,000"
+        }
+      ],
+      "steps": [
+        {
+          "en": "R = (500000 + 0 - 100000) / 28000",
+          "hinglish": "R = (500000 + 0 - 100000) / 28000"
+        },
+        {
+          "en": "R = 400000 / 28000",
+          "hinglish": "R = 400000 / 28000"
+        },
+        {
+          "en": "R ≈ 14.3 months",
+          "hinglish": "R ≈ 14.3 months"
+        }
+      ],
+      "result": {
+        "en": "R ≈ 14.3 months",
+        "hinglish": "R ≈ 14.3 months"
+      },
+      "interpretation": {
+        "en": "Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them.",
+        "hinglish": "Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them."
+      },
+      "significantFigures": {
+        "en": "Report the inputs, assumptions and an appropriate level of precision.",
+        "hinglish": "Report the inputs, assumptions and an appropriate level of precision."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D24-M03",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a career decision to evidence, constraints and a review boundary.",
+        "hinglish": "Visual ko career decision ko evidence, constraints aur review boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Make the runway visible",
+        "hinglish": "Make the runway visible"
+      },
+      "altText": {
+        "en": "Simplified Money and Time Basics career-planning visual.",
+        "hinglish": "Money and Time Basics ka simplified career-planning visual."
+      },
+      "staticFallback": {
+        "en": "This visual is an educational budgeting aid and not financial advice or a forecast.",
+        "hinglish": "This visual is an educational budgeting aid and not financial advice or a forecast."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; date-sensitive claims remain source-scoped.",
+      "animationId": "ANIM-D24-M03"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D24-M03",
+      "type": "financial-planning",
+      "title": {
+        "en": "Make the runway visible",
+        "hinglish": "Make the runway visible"
+      },
+      "mechanism": {
+        "en": "Make the runway visible is a structured way to connect a career decision to evidence, constraints and a review boundary.",
+        "hinglish": "Make the runway visible is a structured way to connect a career decision to evidence, constraints and a review boundary."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D24-M03-F1",
+          "label": {
+            "en": "income",
+            "hinglish": "income"
+          },
+          "detail": {
+            "en": "income: identify the evidence, decision or limitation shown here.",
+            "hinglish": "income: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D24-M03-F2",
+          "label": {
+            "en": "essential",
+            "hinglish": "essential"
+          },
+          "detail": {
+            "en": "essential: identify the evidence, decision or limitation shown here.",
+            "hinglish": "essential: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D24-M03-F3",
+          "label": {
+            "en": "one-time",
+            "hinglish": "one-time"
+          },
+          "detail": {
+            "en": "one-time: identify the evidence, decision or limitation shown here.",
+            "hinglish": "one-time: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D24-M03-F4",
+          "label": {
+            "en": "buffer",
+            "hinglish": "buffer"
+          },
+          "detail": {
+            "en": "buffer: identify the evidence, decision or limitation shown here.",
+            "hinglish": "buffer: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the static frame or step controls; continuous motion is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous motion optional hai."
+      },
+      "staticFallback": {
+        "en": "This visual is an educational budgeting aid and not financial advice or a forecast.",
+        "hinglish": "This visual is an educational budgeting aid and not financial advice or a forecast."
+      },
+      "limitations": [
+        {
+          "en": "Career pathways, admissions, funding, employer needs and financial conditions change; a current official page controls.",
+          "hinglish": "Career pathways, admissions, funding, employer needs aur financial conditions change karte hain; current official page control karti hai."
+        },
+        {
+          "en": "This visual is a planning aid and does not predict admission, employment, income, certification or investment results.",
+          "hinglish": "Yeh visual planning aid hai; admission, employment, income, certification ya investment results predict nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D24-RUNWAY",
+      "kind": "measurement-uncertainty",
+      "title": {
+        "en": "Personal runway calculator",
+        "hinglish": "Personal runway calculator"
+      },
+      "purpose": {
+        "en": "Change declared savings, one-time cost, confirmed funding and essential monthly cost.",
+        "hinglish": "Change declared savings, one-time cost, confirmed funding and essential monthly cost."
+      },
+      "instructions": [
+        {
+          "en": "Enter only confirmed resources.",
+          "hinglish": "Enter only confirmed resources."
+        },
+        {
+          "en": "Inspect the months-of-runway result.",
+          "hinglish": "Inspect the months-of-runway result."
+        },
+        {
+          "en": "List costs or risks that remain outside this toy model.",
+          "hinglish": "List costs or risks that remain outside this toy model."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "savings",
+          "label": {
+            "en": "Savings",
+            "hinglish": "Savings"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 5000000,
+          "step": 10000,
+          "defaultValue": 500000,
+          "unit": "INR"
+        },
+        {
+          "id": "funding",
+          "label": {
+            "en": "Confirmed funding",
+            "hinglish": "Confirmed funding"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 5000000,
+          "step": 10000,
+          "defaultValue": 0,
+          "unit": "INR"
+        },
+        {
+          "id": "oneTime",
+          "label": {
+            "en": "One-time cost",
+            "hinglish": "One-time cost"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 2000000,
+          "step": 10000,
+          "defaultValue": 100000,
+          "unit": "INR"
+        },
+        {
+          "id": "monthly",
+          "label": {
+            "en": "Monthly essential cost",
+            "hinglish": "Monthly essential cost"
+          },
+          "type": "number",
+          "min": 1000,
+          "max": 300000,
+          "step": 1000,
+          "defaultValue": 28000,
+          "unit": "INR/month"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static budget table with savings, confirmed funding, one-time cost, monthly essentials and runway.",
+        "hinglish": "A static budget table with savings, confirmed funding, one-time cost, monthly essentials and runway."
+      },
+      "assumptions": [
+        {
+          "en": "Only user-declared numbers are used.",
+          "hinglish": "Only user-declared numbers are used."
+        },
+        {
+          "en": "Investment returns, taxes, exchange rates, tuition uncertainty and emergencies are not modelled.",
+          "hinglish": "Investment returns, taxes, exchange rates, tuition uncertainty and emergencies are not modelled."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "This is not financial advice or an investment return calculator.",
+          "hinglish": "This is not financial advice or an investment return calculator."
+        },
+        {
+          "en": "It does not predict admission, scholarship, income or visa outcomes.",
+          "hinglish": "It does not predict admission, scholarship, income or visa outcomes."
+        }
+      ],
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Use this planning method to compare a hydrography, robotics, data, research, astronomy, aviation or space pathway without claiming automatic eligibility.",
+      "hinglish": "Is planning method ko hydrography, robotics, data, research, astronomy, aviation ya space pathway compare karne ke liye use karo bina automatic eligibility claim ke."
+    },
+    {
+      "en": "Pair every attractive outcome with a next evidence action: a project, source check, supervisor conversation or current application notice.",
+      "hinglish": "Har attractive outcome ke saath next evidence action jodo: project, source check, supervisor conversation ya current application notice."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "A dated source log, CV, portfolio repository, notebook, technical report, skill matrix, budget sheet and application tracker.",
+      "hinglish": "Dated source log, CV, portfolio repository, notebook, technical report, skill matrix, budget sheet aur application tracker."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A degree title guarantees a job, scholarship or professional qualification.",
+        "hinglish": "Degree title job, scholarship ya professional qualification guarantee karta hai."
+      },
+      "correction": {
+        "en": "Outcomes depend on current requirements, evidence, competition, supervision, funding, geography and the applicant’s own circumstances.",
+        "hinglish": "Outcome current requirements, evidence, competition, supervision, funding, geography aur applicant ki circumstances par depend karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "The highest salary target is the best career decision.",
+        "hinglish": "Highest salary target hi best career decision hota hai."
+      },
+      "correction": {
+        "en": "Consider learning, safety, health, supervision, portability, values, financial sustainability and evidence of real demand.",
+        "hinglish": "Learning, safety, health, supervision, portability, values, financial sustainability aur real demand ka evidence consider karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "All career, admission, scholarship, employer and financial statements are date-sensitive; source records carry the last checked date.",
+      "hinglish": "Career, admission, scholarship, employer aur financial statements date-sensitive hain; source records last checked date carry karte hain."
+    },
+    {
+      "en": "The numerical examples use declared teaching inputs and do not represent a market statistic, admission probability, salary or investment return.",
+      "hinglish": "Numerical examples declared teaching inputs use karte hain; yeh market statistic, admission probability, salary ya investment return represent nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "D24 is an educational planning system; it does not provide legal, immigration, medical, career-placement or financial advice.",
+      "hinglish": "D24 educational planning system hai; legal, immigration, medical, career-placement ya financial advice provide nahi karta."
+    },
+    {
+      "en": "All D24 packages remain needs-verification until human review checks official-page mappings, dates, translations, accessibility and scope.",
+      "hinglish": "Official-page mappings, dates, translations, accessibility aur scope human review hone tak sab D24 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects evidence, reproducible computation and realistic transition choices.",
+        "hinglish": "Evidence, reproducible computation aur realistic transition choices ko connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Clarifies systems skills, supervised operations and hardware/software boundaries.",
+        "hinglish": "Systems skills, supervised operations aur hardware/software boundaries clarify karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Shows why geodesy, field practice, QA and marine evidence must supplement data skills.",
+        "hinglish": "Geodesy, field practice, QA aur marine evidence ko data skills ke saath supplement karna samjhata hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Links higher study, research evidence and communication to ocean questions.",
+        "hinglish": "Higher study, research evidence aur communication ko ocean questions se jodta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D24-M03-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Money and Time Basics.",
+        "hinglish": "Money and Time Basics ka worked-example result calculate karo."
+      },
+      "answer": 14.3,
+      "unit": "months",
+      "tolerance": 0.0143,
+      "explanation": {
+        "en": "Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them.",
+        "hinglish": "Change the inputs for your own plan; this does not include visa, tuition, tax, emergencies or investment returns unless you enter them."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "ASSESS-D24-M03-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one current source, one uncertainty and one professional boundary for this career decision.",
+        "hinglish": "Is career decision ke liye ek current source, ek uncertainty aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names the current official notice, what is still uncertain and what requires supervised or authorized practice.",
+        "hinglish": "Strong answer current official notice, jo uncertain hai aur supervised ya authorized practice ki requirement name karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Career decisions should be evidence-led, source-dated and explicit about uncertainty.",
+      "AI/Data Science skills transfer only when marine, technical, safety, admission and professional gaps are addressed.",
+      "No employment, scholarship, income or investment outcome is guaranteed."
+    ],
+    "hinglish": [
+      "Career decisions evidence-led, source-dated aur uncertainty ke saath explicit hone chahiye.",
+      "AI/Data Science skills tab transfer hoti hain jab marine, technical, safety, admission aur professional gaps address kiye jaate hain.",
+      "Koi employment, scholarship, income ya investment outcome guaranteed nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D24-M03-1",
+      "front": {
+        "en": "Eligibility",
+        "hinglish": "Eligibility"
+      },
+      "back": {
+        "en": "The current conditions stated by the responsible programme, employer, scholarship or authority.",
+        "hinglish": "The current conditions stated by the responsible programme, employer, scholarship or authority."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "FC-D24-M03-2",
+      "front": {
+        "en": "Portfolio",
+        "hinglish": "Portfolio"
+      },
+      "back": {
+        "en": "Evidence plus context, method, result, limitation and reproducibility.",
+        "hinglish": "Evidence plus context, method, result, limitation and reproducibility."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "FC-D24-M03-3",
+      "front": {
+        "en": "Runway",
+        "hinglish": "Runway"
+      },
+      "back": {
+        "en": "A personal planning ratio based on declared resources and essential costs.",
+        "hinglish": "A personal planning ratio based on declared resources and essential costs."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D24-GATE",
+      "authority": "GATE 2026 Organizing Institute",
+      "title": "Opportunities with GATE qualification",
+      "urlOrDoi": "https://gate2026.iitg.ac.in/opportunities.html",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D24-GATE",
+        "D24-BUDGET"
+      ],
+      "scopeAndLimitations": {
+        "en": "The official GATE page describes possible admission and financial-assistance routes and explicitly says qualification does not guarantee admission, scholarship or a job.",
+        "hinglish": "The official GATE page describes possible admission and financial-assistance routes and explicitly says qualification does not guarantee admission, scholarship or a job."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D24 source candidates were checked against official university, scholarship, employer and public-institution pages. Human review must verify dates, claim scope, bilingual naturalness, accessibility and financial/career boundaries."
+  },
+  "relatedLessonIds": [
+    "D15-L4-M11-C01-L01",
+    "D20-L2-M05-C01-L01",
+    "D14-L4-M11-C01-L01",
+    "D03-L4-M11-C01-L01"
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "contentType": "lesson",
+  "id": "D21-L4-M10-C01-L01",
+  "title": {
+    "en": "Astrophysical Inference: Black Holes, Neutron Stars and Exoplanets",
+    "hinglish": "Astrophysical inference: black holes, neutron stars aur exoplanets"
+  },
+  "departmentId": "D21",
+  "levelId": "D21-L4",
+  "moduleId": "D21-L4-M10",
+  "chapterId": "D21-L4-M10-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 80,
+  "prerequisites": [
+    {
+      "id": "D21-L3-M09-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D21 lesson supplies the scale, radiation, orbit, coordinate, stellar or data vocabulary needed here.",
+        "hinglish": "Preceding D21 lesson yahan required scale, radiation, orbit, coordinate, stellar ya data vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Astrophysical Inference: Black Holes, Neutron Stars and Exoplanets with a unit-aware concept, an observation method and an evidence-status distinction.",
+      "hinglish": "Astrophysical inference: black holes, neutron stars aur exoplanets ko unit-aware concept, observation method aur evidence-status distinction ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is observed, calculated, modelled or hypothesized.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity observed, calculated, modelled ya hypothesized hai."
+    },
+    {
+      "en": "Connect the astronomy idea to marine exploration while naming one limitation and one source requirement.",
+      "hinglish": "Astronomy idea ko marine exploration se connect karo aur ek limitation aur ek source requirement name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Read indirect evidence for black holes, neutron stars and exoplanets through dynamics, spectra, transits, radial velocities and gravitational signals while keeping hypotheses distinct from detections. This researcher lesson separates an observation, a calculation, a model result and a hypothesis before connecting the topic to marine exploration.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Read indirect evidence for black holes, neutron stars and exoplanets through dynamics, spectra, transits, radial velocities and gravitational signals while keeping hypotheses distinct from detections.",
+            "An exoplanet transit is a repeating dip in a host star’s brightness; a rough depth scales with the squared radius ratio. Radial velocity measures a stellar motion signal, not an image of the planet. Neutron stars are supported by compact-object observations such as pulsars and merger signals; black-hole evidence is likewise indirect and model-based. A candidate, a confirmed catalogue entry and a theoretical hypothesis are different statuses."
+          ],
+          "bullets": [
+            "Name the observable and its unit before naming an object or mechanism.",
+            "Use established, model-dependent, hypothesis and unknown as different evidence labels."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data and method",
+          "paragraphs": [
+            "Astronomical evidence can arrive as an image, spectrum, time series, catalogue row or coordinate. The instrument response, calibration, reference frame, time standard, archive version and uncertainty travel with the value.",
+            "Method note: The transit and radius relations are simplified. Stellar activity, limb darkening, cadence, false positives, instrument systematics and population-selection effects matter in real work."
+          ],
+          "bullets": [
+            "A clean visual is not automatically a calibrated observation.",
+            "An AI or physical model can organise evidence without becoming evidence by itself."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: hydrographers and ocean scientists also infer a seabed or current from echoes, profiles and models. The practical lesson is to label direct signal, derived product, interpretation and uncertainty separately.",
+            "The transferable habit is provenance: record when, where, in which frame, with which sensor and under which assumptions an observation was made."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "What the simplified model leaves out",
+          "paragraphs": [
+            "The transit and radius relations are simplified. Stellar activity, limb darkening, cadence, false positives, instrument systematics and population-selection effects matter in real work.",
+            "The browser laboratory, if present, is an educational simulator. It cannot control a telescope, certify a celestial fix, direct a vessel, validate a discovery or replace supervised professional training."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Black holes, neutron stars aur exoplanets ke indirect evidence ko dynamics, spectra, transits, radial velocities aur gravitational signals se padho aur hypotheses ko detections se distinct rakho. Yeh researcher lesson observation, calculation, model result aur hypothesis ko separate karke topic ko marine exploration se connect karta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Black holes, neutron stars aur exoplanets ke indirect evidence ko dynamics, spectra, transits, radial velocities aur gravitational signals se padho aur hypotheses ko detections se distinct rakho.",
+            "Exoplanet transit host star ki brightness mein repeating dip hai; rough depth radius ratio ke square ke saath scale karti hai. Radial velocity stellar motion signal measure karti hai, planet ka image nahi. Neutron stars ko pulsars aur merger signals jaise compact-object observations support karte hain; black-hole evidence bhi indirect aur model-based hai. Candidate, confirmed catalogue entry aur theoretical hypothesis different statuses hain."
+          ],
+          "bullets": [
+            "Object ya mechanism name karne se pehle observable aur unit name karo.",
+            "Established, model-dependent, hypothesis aur unknown ko alag evidence labels ki tarah use karo."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data aur method",
+          "paragraphs": [
+            "Astronomical evidence image, spectrum, time series, catalogue row ya coordinate ki form mein aa sakta hai. Instrument response, calibration, reference frame, time standard, archive version aur uncertainty value ke saath travel karte hain.",
+            "Method note: Transit aur radius relations simplified hain. Real work mein stellar activity, limb darkening, cadence, false positives, instrument systematics aur population-selection effects matter karte hain."
+          ],
+          "bullets": [
+            "Clean visual automatically calibrated observation nahi hota.",
+            "AI ya physical model evidence organise kar sakta hai, khud evidence nahi ban jata."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: hydrographers aur ocean scientists bhi echoes, profiles aur models se seabed ya current infer karte hain. Practical lesson hai direct signal, derived product, interpretation aur uncertainty ko separately label karna.",
+            "Transferable habit provenance hai: observation kab, kahan, kis frame mein, kis sensor se aur kin assumptions ke under bani, record karo."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Simplified model kya leave out karta hai",
+          "paragraphs": [
+            "Transit aur radius relations simplified hain. Real work mein stellar activity, limb darkening, cadence, false positives, instrument systematics aur population-selection effects matter karte hain.",
+            "Browser laboratory educational simulator hai. Yeh telescope control, celestial fix certification, vessel direction, discovery validation ya supervised professional training replace nahi kar sakta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "astronomical unit (AU)",
+      "definition": {
+        "en": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated.",
+        "hinglish": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated."
+      }
+    },
+    {
+      "term": "light-year",
+      "definition": {
+        "en": "The distance light travels in one Julian year; it is a distance, not a time.",
+        "hinglish": "The distance light travels in one Julian year; it is a distance, not a time."
+      }
+    },
+    {
+      "term": "parsec",
+      "definition": {
+        "en": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years.",
+        "hinglish": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years."
+      }
+    },
+    {
+      "term": "spectroscopy",
+      "definition": {
+        "en": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source.",
+        "hinglish": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source."
+      }
+    },
+    {
+      "term": "celestial coordinates",
+      "definition": {
+        "en": "A reference description of sky position such as right ascension and declination or altitude and azimuth.",
+        "hinglish": "A reference description of sky position such as right ascension and declination or altitude and azimuth."
+      }
+    },
+    {
+      "term": "derived product",
+      "definition": {
+        "en": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading.",
+        "hinglish": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A proposed explanation that remains testable and distinct from an established observation.",
+        "hinglish": "A proposed explanation that remains testable and distinct from an established observation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D21-M10-TRANSIT",
+      "latex": "deltaapproxleft(\frac{R_p}{R_*}\right)^2",
+      "caption": {
+        "en": "Small-planet transit-depth proxy.",
+        "hinglish": "Small-planet transit-depth proxy."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "delta",
+          "name": {
+            "en": "transit depth",
+            "hinglish": "transit depth"
+          },
+          "unit": "fraction",
+          "meaning": {
+            "en": "Fractional decrease in brightness.",
+            "hinglish": "Fractional decrease in brightness."
+          }
+        },
+        {
+          "symbol": "R_p",
+          "name": {
+            "en": "planet radius",
+            "hinglish": "planet radius"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "Radius of the transiting body.",
+            "hinglish": "Radius of the transiting body."
+          }
+        },
+        {
+          "symbol": "R_*",
+          "name": {
+            "en": "star radius",
+            "hinglish": "star radius"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "Radius of the host star.",
+            "hinglish": "Radius of the host star."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D21-M10",
+      "title": {
+        "en": "Toy transit radius",
+        "hinglish": "Toy transit radius"
+      },
+      "knownValues": [
+        {
+          "en": "Transit depth",
+          "hinglish": "δ = 0.01"
+        },
+        {
+          "en": "Host radius",
+          "hinglish": "Rstar = 1 R_sun"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Square root",
+          "hinglish": "Rp/Rstar ≈ sqrt(0.01) = 0.10"
+        },
+        {
+          "en": "Report",
+          "hinglish": "Rp ≈ 0.10 R_sun"
+        }
+      ],
+      "result": {
+        "en": "Rp ≈ 0.10 R_sun",
+        "hinglish": "Rp ≈ 0.10 R_sun"
+      },
+      "interpretation": {
+        "en": "This is a screening proxy, not an exoplanet confirmation or a physical-radius publication value.",
+        "hinglish": "This is a screening proxy, not an exoplanet confirmation or a physical-radius publication value."
+      },
+      "significantFigures": {
+        "en": "Use an approximate symbol and keep the host-star assumption visible.",
+        "hinglish": "Use an approximate symbol and keep the host-star assumption visible."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D21-M10",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to distinguish a schematic mechanism from evidence and inference.",
+        "hinglish": "Visual ko schematic mechanism ko evidence aur inference se distinguish karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Indirect astrophysical inference",
+        "hinglish": "Indirect astrophysical inference"
+      },
+      "altText": {
+        "en": "Simplified Astrophysical Inference: Black Holes, Neutron Stars and Exoplanets astronomy visual.",
+        "hinglish": "Astrophysical inference: black holes, neutron stars aur exoplanets ka simplified astronomy visual."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; cited evidence scope is listed in lesson references.",
+      "animationId": "ANIM-D21-INFERENCE"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D21-INFERENCE",
+      "type": "research-bias-uncertainty",
+      "title": {
+        "en": "Indirect astrophysical inference",
+        "hinglish": "Indirect astrophysical inference"
+      },
+      "mechanism": {
+        "en": "Black holes, neutron stars and exoplanets are often inferred from signals, dynamics or spectra rather than photographed as simple objects.",
+        "hinglish": "Black holes, neutron stars and exoplanets are often inferred from signals, dynamics or spectra rather than photographed as simple objects."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D21-INFERENCE-F1",
+          "label": {
+            "en": "signal",
+            "hinglish": "signal"
+          },
+          "detail": {
+            "en": "signal: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "signal: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D21-INFERENCE-F2",
+          "label": {
+            "en": "alternative",
+            "hinglish": "alternative"
+          },
+          "detail": {
+            "en": "alternative: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "alternative: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D21-INFERENCE-F3",
+          "label": {
+            "en": "inference",
+            "hinglish": "inference"
+          },
+          "detail": {
+            "en": "inference: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "inference: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D21-INFERENCE-F4",
+          "label": {
+            "en": "uncertainty",
+            "hinglish": "uncertainty"
+          },
+          "detail": {
+            "en": "uncertainty: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "uncertainty: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls or static frame; no continuous motion is needed to understand the relationship.",
+        "hinglish": "Step controls ya static frame use karo; relationship samajhne ke liye continuous motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Frame labels are explanatory categories, not measurements.",
+          "hinglish": "Frame labels explanatory categories hain, measurements nahi."
+        },
+        {
+          "en": "A real observation requires instrument metadata, calibration, uncertainty, time and reference-frame information.",
+          "hinglish": "Real observation ko instrument metadata, calibration, uncertainty, time aur reference-frame information chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "Marine connection: hydrographers and ocean scientists also infer a seabed or current from echoes, profiles and models. The practical lesson is to label direct signal, derived product, interpretation and uncertainty separately.",
+      "hinglish": "Marine connection: hydrographers aur ocean scientists bhi echoes, profiles aur models se seabed ya current infer karte hain. Practical lesson hai direct signal, derived product, interpretation aur uncertainty ko separately label karna."
+    },
+    {
+      "en": "Use the same evidence discipline for marine images, sonar, satellite products, hydrographic coordinates and sensor time series.",
+      "hinglish": "Marine images, sonar, satellite products, hydrographic coordinates aur sensor time series ke liye bhi same evidence discipline use karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame and calibrated local plot; no remote control or live feed is required.",
+      "hinglish": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame aur calibrated local plot; remote control ya live feed required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A light-year is a unit of time.",
+        "hinglish": "Light-year time ki unit hai."
+      },
+      "correction": {
+        "en": "A light-year is a distance: how far light travels in one year.",
+        "hinglish": "Light-year distance hai: light ek year mein jitna travel karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A model output or AI label is the same as an observation.",
+        "hinglish": "Model output ya AI label observation ke same hai."
+      },
+      "correction": {
+        "en": "Record the raw observable, processing, model assumptions, uncertainty and alternative explanations separately.",
+        "hinglish": "Raw observable, processing, model assumptions, uncertainty aur alternative explanations ko separately record karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Rounded constants and synthetic rows are labelled as teaching content; official archive rows are not bundled in this batch.",
+      "hinglish": "Rounded constants aur synthetic rows teaching content ke roop mein labelled hain; official archive rows is batch mein bundled nahi."
+    },
+    {
+      "en": "The visual and laboratory use declared reference frames, time scales and toy models; changing those assumptions changes the result.",
+      "hinglish": "Visual aur laboratory declared reference frames, time scales aur toy models use karte hain; assumptions change karne se result bhi change hota hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The transit and radius relations are simplified. Stellar activity, limb darkening, cadence, false positives, instrument systematics and population-selection effects matter in real work.",
+      "hinglish": "Transit aur radius relations simplified hain. Real work mein stellar activity, limb darkening, cadence, false positives, instrument systematics aur population-selection effects matter karte hain."
+    },
+    {
+      "en": "All D21 packages remain needs-verification until human review checks astronomy claims, units, source passages, translations, accessibility and marine/navigation boundaries.",
+      "hinglish": "Astronomy claims, units, source passages, translations, accessibility aur marine/navigation boundaries human review hone tak sab D21 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine navigator or hydrographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Celestial frames and almanac awareness explain one independent observation context, but this platform does not provide operational navigation training.",
+        "hinglish": "Celestial frames aur almanac awareness ek independent observation context samjhate hain, lekin platform operational navigation training nahi deta."
+      }
+    },
+    {
+      "role": "Oceanographic researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Radiation, coordinates and observation metadata help interpret satellite, astronomical and marine records together.",
+        "hinglish": "Radiation, coordinates aur observation metadata satellite, astronomical aur marine records ko saath interpret karne mein help karte hain."
+      }
+    },
+    {
+      "role": "Scientific data or AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Archive provenance, image/spectrum features and uncertainty-aware evaluation transfer to astronomy data workflows.",
+        "hinglish": "Archive provenance, image/spectrum features aur uncertainty-aware evaluation astronomy data workflows mein transfer hote hain."
+      }
+    },
+    {
+      "role": "Astronomer or astrophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Core concepts, models, observations and literature boundaries are preparation, not a degree or research qualification.",
+        "hinglish": "Core concepts, models, observations aur literature boundaries preparation hain, degree ya research qualification nahi."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D21-M10-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Astrophysical Inference: Black Holes, Neutron Stars and Exoplanets.",
+        "hinglish": "Astrophysical inference: black holes, neutron stars aur exoplanets ka worked-example result calculate karo."
+      },
+      "answer": 0.1,
+      "unit": "Rstar",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "This is a screening proxy, not an exoplanet confirmation or a physical-radius publication value.",
+        "hinglish": "This is a screening proxy, not an exoplanet confirmation or a physical-radius publication value."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "ASSESS-D21-M10-STATUS",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one established observation, one model-dependent inference and one hypothesis or unknown relevant to this lesson.",
+        "hinglish": "Is lesson se related ek established observation, ek model-dependent inference aur ek hypothesis ya unknown name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer labels the evidence stage and names the source, method or uncertainty needed to support it.",
+        "hinglish": "Strong answer evidence stage label karta hai aur uske support ke liye source, method ya uncertainty name karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Astronomy links radiation, motion, coordinates and models to observations with explicit units and uncertainty.",
+      "Established observations, derived products, model-dependent inferences and hypotheses must not be collapsed into one label.",
+      "Marine connections are about shared evidence and reference-frame habits; these lessons are not operational navigation or mission tools."
+    ],
+    "hinglish": [
+      "Astronomy radiation, motion, coordinates aur models ko explicit units aur uncertainty ke saath observations se link karti hai.",
+      "Established observations, derived products, model-dependent inferences aur hypotheses ko ek label mein collapse nahi karna chahiye.",
+      "Marine connections shared evidence aur reference-frame habits ke baare mein hain; yeh lessons operational navigation ya mission tools nahi hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D21-M10-1",
+      "front": {
+        "en": "Observation",
+        "hinglish": "Observation"
+      },
+      "back": {
+        "en": "What the instrument or archive directly records within its calibration and resolution.",
+        "hinglish": "Instrument ya archive calibration aur resolution ke andar directly kya record karta hai."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M10-2",
+      "front": {
+        "en": "Inference",
+        "hinglish": "Inference"
+      },
+      "back": {
+        "en": "A conclusion drawn from observations through a declared model or comparison.",
+        "hinglish": "Declared model ya comparison ke through observations se nikla conclusion."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M10-3",
+      "front": {
+        "en": "Hypothesis",
+        "hinglish": "Hypothesis"
+      },
+      "back": {
+        "en": "A proposed explanation that remains open to testing and alternatives.",
+        "hinglish": "Testing aur alternatives ke liye open proposed explanation."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D21-NASA-EXOPLANET-ARCHIVE",
+      "authority": "NASA Exoplanet Archive",
+      "title": "NASA Exoplanet Archive",
+      "urlOrDoi": "https://exoplanetarchive.ipac.caltech.edu/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-EXOPLANETS",
+        "D21-DATA-ASTRONOMY"
+      ],
+      "scopeAndLimitations": {
+        "en": "Archive landing page for exoplanet tables, light curves and spectra; product columns, licenses and versions must be checked before reuse.",
+        "hinglish": "Archive landing page for exoplanet tables, light curves and spectra; product columns, licenses and versions must be checked before reuse."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-NASA-GLOSSARY",
+      "authority": "NASA Science",
+      "title": "Universe Glossary",
+      "urlOrDoi": "https://science.nasa.gov/universe/glossary/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-DARK-MATTER",
+        "D21-DARK-ENERGY",
+        "D21-BLACK-HOLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "Glossary vocabulary is used to separate observation, model and hypothesis; it is not a substitute for specialist literature.",
+        "hinglish": "Glossary vocabulary is used to separate observation, model and hypothesis; it is not a substitute for specialist literature."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D21 authored batch: official NASA, IAU, USNO and ESA source pages were checked for scope. Human astronomy, units, source, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D05-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D15-L1-M01-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}

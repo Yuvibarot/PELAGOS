@@ -1,0 +1,56 @@
+{
+  "contentType": "practical-project",
+  "id": "PROJECT-D21-ASTRONOMY-PRACTICAL-SPECIALIZATION",
+  "title": {
+    "en": "Astronomy and Astrophysics Evidence Portfolio",
+    "hinglish": "Astronomy aur Astrophysics evidence portfolio"
+  },
+  "brief": {
+    "en": "Complete a CPU-scale astronomy investigation that moves from units and coordinates through an observation, a model, uncertainty and a bounded claim. Use the bundled synthetic table or a cited official archive subset; do not present a toy result as a discovery or navigation product.",
+    "hinglish": "CPU-scale astronomy investigation complete karo jo units aur coordinates se observation, model, uncertainty aur bounded claim tak jaye. Bundled synthetic table ya cited official archive subset use karo; toy result ko discovery ya navigation product ke roop mein present mat karo."
+  },
+  "prerequisites": [
+    {
+      "id": "D21-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Observational data and coordinate context are needed before the portfolio.",
+        "hinglish": "Portfolio se pehle observational data aur coordinate context chahiye."
+      }
+    },
+    {
+      "id": "D15-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "A small reproducible data workflow supports the analysis.",
+        "hinglish": "Small reproducible data workflow analysis ko support karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    { "en": "A unit and coordinate note for the chosen question.", "hinglish": "Chosen question ke liye unit aur coordinate note." },
+    { "en": "A source and license manifest naming archive/product version, subset, checksum or synthetic status.", "hinglish": "Archive/product version, subset, checksum ya synthetic status name karta source aur license manifest." },
+    { "en": "One static or interactive figure: solar-system scale, orbit, spectrum, HR diagram, coordinate view or light curve.", "hinglish": "Ek static ya interactive figure: solar-system scale, orbit, spectrum, HR diagram, coordinate view ya light curve." },
+    { "en": "A worked numerical check with units and a declared simplified equation.", "hinglish": "Units aur declared simplified equation ke saath worked numerical check." },
+    { "en": "An evidence table separating observed, derived, modelled, inferred and hypothesized statements.", "hinglish": "Observed, derived, modelled, inferred aur hypothesized statements ko separate karta evidence table." },
+    { "en": "A limitation, uncertainty and marine-exploration connection note; no operational navigation claim.", "hinglish": "Limitation, uncertainty aur marine-exploration connection note; operational navigation claim nahi." }
+  ],
+  "rubric": [
+    { "en": "Conceptual correctness: units, coordinates, radiation, motion and object classes are used consistently.", "hinglish": "Conceptual correctness: units, coordinates, radiation, motion aur object classes consistently use kiye gaye hain." },
+    { "en": "Evidence discipline: direct records are separated from model outputs and hypotheses.", "hinglish": "Evidence discipline: direct records ko model outputs aur hypotheses se separate kiya gaya hai." },
+    { "en": "Reproducibility: another learner can identify inputs, code, parameters, source and limitations.", "hinglish": "Reproducibility: doosra learner inputs, code, parameters, source aur limitations identify kar sakta hai." },
+    { "en": "Communication: the figure, bilingual explanation and uncertainty boundary are understandable.", "hinglish": "Communication: figure, bilingual explanation aur uncertainty boundary understandable hain." }
+  ],
+  "safetyBoundary": {
+    "en": "Educational research planning only. The portfolio is not telescope control, celestial-navigation guidance, spacecraft design, maritime routing, planetary-protection approval or evidence of professional competence.",
+    "hinglish": "Sirf educational research planning. Portfolio telescope control, celestial-navigation guidance, spacecraft design, maritime routing, planetary-protection approval ya professional competence ka evidence nahi hai."
+  },
+  "sourceRequirements": [
+    "NASA Solar System Facts and astrophysics data portals",
+    "IAU 2015 Resolution B1 for unit definitions",
+    "USNO celestial-coordinate and navigation data context",
+    "NASA science-instrument, spectroscopy and HR-diagram sources",
+    "NASA Exoplanet Archive or Gaia metadata if external data are used",
+    "content/data/D21-DATASET-LICENSES.md"
+  ]
+}

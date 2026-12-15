@@ -1,0 +1,40 @@
+{
+  "contentType": "practical-project",
+  "id": "D15-MARINE-DATA-SCIENCE-PRACTICAL-SPECIALIZATION",
+  "title": { "en": "Marine Data Science and Scientific Computing Practical Specialization", "hinglish": "Marine Data Science aur Scientific Computing practical specialization" },
+  "brief": { "en": "Build a CPU-scale, reproducible marine data portfolio from a question through metadata, cleaning, analysis, visualization, uncertainty and role-specific communication. Use the bundled synthetic files and the four-row NOAA teaching extract, then document any external NOAA, GEBCO, OBIS, Copernicus Marine or Argo subset record by record. This portfolio is not a navigation, autonomy or operational ocean product.", "hinglish": "Question se metadata, cleaning, analysis, visualization, uncertainty aur role-specific communication tak CPU-scale reproducible marine data portfolio banao. Bundled synthetic files aur four-row NOAA teaching extract use karo; external NOAA, GEBCO, OBIS, Copernicus Marine ya Argo subset ko record by record document karo. Yeh navigation, autonomy ya operational ocean product nahi." },
+  "prerequisites": [
+    { "id": "D15-L1-M01-C01-L01", "kind": "lesson", "reason": { "en": "Introduces Python, NumPy, arrays, units and CPU-scale computation.", "hinglish": "Python, NumPy, arrays, units aur CPU-scale computation introduce karta hai." } },
+    { "id": "D15-L2-M05-C01-L01", "kind": "lesson", "reason": { "en": "Introduces regression, visualisation and residual boundaries.", "hinglish": "Regression, visualisation aur residual boundaries introduce karta hai." } },
+    { "id": "D15-L3-M07-C01-L01", "kind": "lesson", "reason": { "en": "Introduces spatial interpolation, gridding and bathymetry limitations.", "hinglish": "Spatial interpolation, gridding aur bathymetry limitations introduce karta hai." } },
+    { "id": "D15-L4-M10-C01-L01", "kind": "lesson", "reason": { "en": "Introduces uncertainty budgets, checksums and reproducibility manifests.", "hinglish": "Uncertainty budgets, checksums aur reproducibility manifests introduce karta hai." } }
+  ],
+  "deliverables": [
+    { "en": "A Python/NumPy/Pandas notebook that reads the synthetic table, reports schema and units, filters a declared subset, preserves a raw copy and records missingness or outlier decisions.", "hinglish": "Synthetic table read karne wala Python/NumPy/Pandas notebook jo schema aur units report kare, declared subset filter kare, raw copy preserve kare aur missingness/outlier decisions record kare." },
+    { "en": "A CTD profile memo using the NOAA teaching extract: depth-temperature plot, source citation, unit check, observed-data boundary and a statement explaining why four rows cannot support a regional claim.", "hinglish": "NOAA teaching extract par CTD profile memo: depth-temperature plot, source citation, unit check, observed-data boundary aur yeh statement ki four rows regional claim support kyun nahi kar sakti." },
+    { "en": "An ADCP or SST time-series exercise with chronological holdout, persistence baseline, missingness rule, forecast horizon and error metric.", "hinglish": "Chronological holdout, persistence baseline, missingness rule, forecast horizon aur error metric wala ADCP ya SST time-series exercise." },
+    { "en": "A bathymetric gridding exercise using the synthetic grid, with CRS/vertical-datum caveat, interpolation comparison, edge-effect note and educational-only label.", "hinglish": "Synthetic grid ka bathymetric gridding exercise jisme CRS/vertical-datum caveat, interpolation comparison, edge-effect note aur educational-only label ho." },
+    { "en": "A metadata comparison table for CSV, JSON, GeoJSON, GeoTIFF, NetCDF and HDF5, including coordinates, units, time, missing values, provenance and license fields.", "hinglish": "CSV, JSON, GeoJSON, GeoTIFF, NetCDF aur HDF5 ki metadata comparison table jisme coordinates, units, time, missing values, provenance aur license fields hon." },
+    { "en": "A data-quality and uncertainty report that separates measurement error, processing choice, model residual, sampling limitation and correlation from causation.", "hinglish": "Measurement error, processing choice, model residual, sampling limitation aur correlation ko causation se separate karta data-quality aur uncertainty report." },
+    { "en": "A role-based handoff for a hydrographer, AUV operator, marine GIS specialist, researcher or AI engineer, stating what is essential, what is recommended and what remains unverified.", "hinglish": "Hydrographer, AUV operator, marine GIS specialist, researcher ya AI engineer ke liye role-based handoff jo essential, recommended aur unverified items state kare." },
+    { "en": "A reproducibility manifest with code version, environment, seed, file checksums, source URLs, licenses, transformations, outputs and known limitations.", "hinglish": "Code version, environment, seed, file checksums, source URLs, licenses, transformations, outputs aur known limitations wala reproducibility manifest." }
+  ],
+  "rubric": [
+    { "en": "Scientific framing: quantity, unit, spatial/temporal support, sampling unit, source and data status are explicit.", "hinglish": "Scientific framing: quantity, unit, spatial/temporal support, sampling unit, source aur data status explicit hain." },
+    { "en": "Quality and uncertainty: missingness, outliers, calibration, interpolation, uncertainty and residuals are not hidden by a polished plot.", "hinglish": "Quality aur uncertainty: missingness, outliers, calibration, interpolation, uncertainty aur residuals polished plot se hide nahi kiye gaye." },
+    { "en": "Reproducibility: a learner can rerun the CPU example offline and locate every input and transformation.", "hinglish": "Reproducibility: learner CPU example offline rerun karke har input aur transformation locate kar sakta hai." },
+    { "en": "Data responsibility: synthetic, observed, derived and modelled values are separated; external data have record-level attribution and license notes.", "hinglish": "Data responsibility: synthetic, observed, derived aur modelled values separate hain; external data ke record-level attribution aur license notes hain." },
+    { "en": "Communication: charts carry units, labels, sample counts and limitations; correlation is not described as causation.", "hinglish": "Communication: charts units, labels, sample counts aur limitations carry karte hain; correlation ko causation nahi bataya gaya." },
+    { "en": "Operational boundary: no output is presented as safe for navigation, autonomy, environmental response, engineering or regulatory action.", "hinglish": "Operational boundary: koi output navigation, autonomy, environmental response, engineering ya regulatory action ke liye safe present nahi kiya gaya." }
+  ],
+  "safetyBoundary": { "en": "This is an offline educational portfolio. Its plots, grids, forecasts, statistics and data-cleaning decisions are not safe for navigation, autonomous vehicle operation, environmental enforcement, engineering maintenance, emergency response or publication without qualified review.", "hinglish": "Yeh offline educational portfolio hai. Iske plots, grids, forecasts, statistics aur data-cleaning decisions navigation, autonomous vehicle operation, environmental enforcement, engineering maintenance, emergency response ya qualified review ke bina publication ke liye safe nahi." },
+  "sourceRequirements": [
+    "NOAA NCEI World Ocean Database product page and source format",
+    "GEBCO gridded bathymetry data page and current attribution/vertical-datum notes",
+    "OBIS data policy and record-level license/attribution guidance",
+    "Copernicus Marine official data-access documentation",
+    "Argo official data and quality-control documentation",
+    "Climate and Forecast metadata conventions and NetCDF documentation",
+    "content/data/D15-DATASET-LICENSES.md and file checksums"
+  ]
+}

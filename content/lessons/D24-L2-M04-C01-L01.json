@@ -1,0 +1,637 @@
+{
+  "contentType": "lesson",
+  "id": "D24-L2-M04-C01-L01",
+  "title": {
+    "en": "Role-Based Skill Matrices",
+    "hinglish": "Role-Based Skill Matrices"
+  },
+  "departmentId": "D24",
+  "levelId": "D24-L2",
+  "moduleId": "D24-L2-M04",
+  "chapterId": "D24-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 55,
+  "prerequisites": [
+    {
+      "id": "D24-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D24 lesson supplies the career, evidence, funding or professional-boundary vocabulary needed here.",
+        "hinglish": "Preceding D24 lesson career, evidence, funding ya professional-boundary vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Role-Based Skill Matrices using a role, study, portfolio or financial-planning example with an explicit evidence boundary.",
+      "hinglish": "Role-Based Skill Matrices ko role, study, portfolio ya financial-planning example aur explicit evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Calculate the worked example and state which inputs are confirmed, assumed or still need verification.",
+      "hinglish": "Worked example calculate karke batao ki kaunse inputs confirmed, assumed ya verification ke liye pending hain."
+    },
+    {
+      "en": "Connect the topic to an Indian AI/Data Science learner pursuing marine exploration or an optional astronomy, aviation or space track.",
+      "hinglish": "Topic ko Indian AI/Data Science learner ke marine exploration ya optional astronomy, aviation ya space track se connect karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "The same AI and Data Science foundation branches differently: survey roles need geodesy and QA, robotics needs controls and hardware, and research needs methods and evidence. This practitioner lesson separates evidence, eligibility, supervision, cost and uncertainty.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Work, evidence and decision context",
+          "paragraphs": [
+            "The same AI and Data Science foundation branches differently: survey roles need geodesy and QA, robotics needs controls and hardware, and research needs methods and evidence.",
+            "A career record is stronger when it names the actual work, workplace, sea exposure, programming, hardware, qualification, training, physical context, entry pathway and limitations rather than using a prestige label."
+          ],
+          "bullets": [
+            "Do not turn one vacancy into a universal rule.",
+            "Separate demonstrated skill, supervised competence, employer eligibility and regulated authorization."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Source and uncertainty workflow",
+          "paragraphs": [
+            "Read the official programme, scholarship, employer or professional-body page for the current cycle. Record the access date, the exact requirement, who it applies to and what remains unknown.",
+            "Boundary: A simple count of missing declared skill evidence. Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously."
+          ],
+          "bullets": [
+            "Do not count an unawarded scholarship as funding.",
+            "Do not present a portfolio, online course or simulator as certification or safety authorization."
+          ]
+        },
+        {
+          "id": "practice",
+          "heading": "Worked planning example",
+          "paragraphs": [
+            "[object Object]; [object Object].",
+            "[object Object] → [object Object].",
+            "Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "The same decision discipline helps compare hydrography, subsea operations, marine robotics, ocean observation, GIS, remote sensing, AI and scientific research.",
+            "For sea-based roles, add field, vessel, shift, health, safety, equipment and authorization questions to a data-science portfolio."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional and financial boundary",
+          "paragraphs": [
+            "D24 is a research and planning aid. It does not promise admission, scholarships, employment, income, certification, visa approval or investment returns.",
+            "For current facts, follow the official notice and ask the responsible admissions office, employer, supervisor, regulator or qualified financial professional."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "The same AI and Data Science foundation branches differently: survey roles need geodesy and QA, robotics needs controls and hardware, and research needs methods and evidence. Yeh practitioner lesson evidence, eligibility, supervision, cost aur uncertainty ko separate rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Work, evidence aur decision context",
+          "paragraphs": [
+            "The same AI and Data Science foundation branches differently: survey roles need geodesy and QA, robotics needs controls and hardware, and research needs methods and evidence.",
+            "Career record tab strong hota hai jab actual work, workplace, sea exposure, programming, hardware, qualification, training, physical context, entry pathway aur limitations name kiye jaate hain, sirf prestige label nahi."
+          ],
+          "bullets": [
+            "Ek vacancy ko universal rule mat samjho.",
+            "Demonstrated skill, supervised competence, employer eligibility aur regulated authorization ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Source aur uncertainty workflow",
+          "paragraphs": [
+            "Current cycle ke official programme, scholarship, employer ya professional-body page ko padho. Access date, exact requirement, kis par apply hota hai aur kya unknown hai, record karo.",
+            "Boundary: A simple count of missing declared skill evidence. Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously."
+          ],
+          "bullets": [
+            "Unawarded scholarship ko funding mein count mat karo.",
+            "Portfolio, online course ya simulator ko certification ya safety authorization mat batao."
+          ]
+        },
+        {
+          "id": "practice",
+          "heading": "Worked planning example",
+          "paragraphs": [
+            "[object Object]; [object Object].",
+            "[object Object] → [object Object].",
+            "Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Yahi decision discipline hydrography, subsea operations, marine robotics, ocean observation, GIS, remote sensing, AI aur scientific research compare karne mein help karti hai.",
+            "Sea-based roles ke liye data-science portfolio mein field, vessel, shift, health, safety, equipment aur authorization questions add karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional aur financial boundary",
+          "paragraphs": [
+            "D24 research aur planning aid hai. Yeh admission, scholarship, employment, income, certification, visa approval ya investment returns promise nahi karta.",
+            "Current facts ke liye official notice follow karo aur admissions office, employer, supervisor, regulator ya qualified financial professional se verify karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "evidence",
+      "definition": {
+        "en": "A visible artifact, record, result or supervised observation that supports a claim.",
+        "hinglish": "A visible artifact, record, result or supervised observation that supports a claim."
+      }
+    },
+    {
+      "term": "eligibility",
+      "definition": {
+        "en": "The conditions a programme, scholarship, employer or authority says an applicant must meet.",
+        "hinglish": "The conditions a programme, scholarship, employer or authority says an applicant must meet."
+      }
+    },
+    {
+      "term": "supervised competence",
+      "definition": {
+        "en": "Performance demonstrated under qualified supervision within a defined system.",
+        "hinglish": "Performance demonstrated under qualified supervision within a defined system."
+      }
+    },
+    {
+      "term": "runway",
+      "definition": {
+        "en": "A personal planning estimate of how long declared resources support declared essential costs.",
+        "hinglish": "A personal planning estimate of how long declared resources support declared essential costs."
+      }
+    },
+    {
+      "term": "transferable skill",
+      "definition": {
+        "en": "A capability that can move between domains only after the new domain’s assumptions and gaps are checked.",
+        "hinglish": "A capability that can move between domains only after the new domain’s assumptions and gaps are checked."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D24-M04-GAP",
+      "latex": "G=\\max(0,T-E)",
+      "caption": {
+        "en": "A simple count of missing declared skill evidence.",
+        "hinglish": "A simple count of missing declared skill evidence."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": {
+            "en": "gap",
+            "hinglish": "gap"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "Number of target evidence items not yet demonstrated.",
+            "hinglish": "Number of target evidence items not yet demonstrated."
+          }
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "en": "target",
+            "hinglish": "target"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "Required evidence items in the chosen self-audit.",
+            "hinglish": "Required evidence items in the chosen self-audit."
+          }
+        },
+        {
+          "symbol": "E",
+          "name": {
+            "en": "evidence",
+            "hinglish": "evidence"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "Evidence items already demonstrated.",
+            "hinglish": "Evidence items already demonstrated."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D24-M04",
+      "title": {
+        "en": "A skill-gap count",
+        "hinglish": "A skill-gap count"
+      },
+      "knownValues": [
+        {
+          "en": "Target evidence T = 8",
+          "hinglish": "Target evidence T = 8"
+        },
+        {
+          "en": "Demonstrated evidence E = 5",
+          "hinglish": "Demonstrated evidence E = 5"
+        }
+      ],
+      "steps": [
+        {
+          "en": "G = max(0, 8 - 5)",
+          "hinglish": "G = max(0, 8 - 5)"
+        },
+        {
+          "en": "G = 3",
+          "hinglish": "G = 3"
+        }
+      ],
+      "result": {
+        "en": "G = 3 evidence gaps",
+        "hinglish": "G = 3 evidence gaps"
+      },
+      "interpretation": {
+        "en": "Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously.",
+        "hinglish": "Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously."
+      },
+      "significantFigures": {
+        "en": "Report the inputs, assumptions and an appropriate level of precision.",
+        "hinglish": "Report the inputs, assumptions and an appropriate level of precision."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D24-M04",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a career decision to evidence, constraints and a review boundary.",
+        "hinglish": "Visual ko career decision ko evidence, constraints aur review boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "A role branches into different evidence",
+        "hinglish": "A role branches into different evidence"
+      },
+      "altText": {
+        "en": "Simplified Role-Based Skill Matrices career-planning visual.",
+        "hinglish": "Role-Based Skill Matrices ka simplified career-planning visual."
+      },
+      "staticFallback": {
+        "en": "This visual is a self-audit model; it is not a competency certification or hiring score.",
+        "hinglish": "This visual is a self-audit model; it is not a competency certification or hiring score."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; date-sensitive claims remain source-scoped.",
+      "animationId": "ANIM-D24-M04"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D24-M04",
+      "type": "skill-gap",
+      "title": {
+        "en": "A role branches into different evidence",
+        "hinglish": "A role branches into different evidence"
+      },
+      "mechanism": {
+        "en": "A role branches into different evidence is a structured way to connect a career decision to evidence, constraints and a review boundary.",
+        "hinglish": "A role branches into different evidence is a structured way to connect a career decision to evidence, constraints and a review boundary."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D24-M04-F1",
+          "label": {
+            "en": "role",
+            "hinglish": "role"
+          },
+          "detail": {
+            "en": "role: identify the evidence, decision or limitation shown here.",
+            "hinglish": "role: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D24-M04-F2",
+          "label": {
+            "en": "skills",
+            "hinglish": "skills"
+          },
+          "detail": {
+            "en": "skills: identify the evidence, decision or limitation shown here.",
+            "hinglish": "skills: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D24-M04-F3",
+          "label": {
+            "en": "gap",
+            "hinglish": "gap"
+          },
+          "detail": {
+            "en": "gap: identify the evidence, decision or limitation shown here.",
+            "hinglish": "gap: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D24-M04-F4",
+          "label": {
+            "en": "next proof",
+            "hinglish": "next proof"
+          },
+          "detail": {
+            "en": "next proof: identify the evidence, decision or limitation shown here.",
+            "hinglish": "next proof: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the static frame or step controls; continuous motion is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous motion optional hai."
+      },
+      "staticFallback": {
+        "en": "This visual is a self-audit model; it is not a competency certification or hiring score.",
+        "hinglish": "This visual is a self-audit model; it is not a competency certification or hiring score."
+      },
+      "limitations": [
+        {
+          "en": "Career pathways, admissions, funding, employer needs and financial conditions change; a current official page controls.",
+          "hinglish": "Career pathways, admissions, funding, employer needs aur financial conditions change karte hain; current official page control karti hai."
+        },
+        {
+          "en": "This visual is a planning aid and does not predict admission, employment, income, certification or investment results.",
+          "hinglish": "Yeh visual planning aid hai; admission, employment, income, certification ya investment results predict nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Use this planning method to compare a hydrography, robotics, data, research, astronomy, aviation or space pathway without claiming automatic eligibility.",
+      "hinglish": "Is planning method ko hydrography, robotics, data, research, astronomy, aviation ya space pathway compare karne ke liye use karo bina automatic eligibility claim ke."
+    },
+    {
+      "en": "Pair every attractive outcome with a next evidence action: a project, source check, supervisor conversation or current application notice.",
+      "hinglish": "Har attractive outcome ke saath next evidence action jodo: project, source check, supervisor conversation ya current application notice."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "A dated source log, CV, portfolio repository, notebook, technical report, skill matrix, budget sheet and application tracker.",
+      "hinglish": "Dated source log, CV, portfolio repository, notebook, technical report, skill matrix, budget sheet aur application tracker."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A degree title guarantees a job, scholarship or professional qualification.",
+        "hinglish": "Degree title job, scholarship ya professional qualification guarantee karta hai."
+      },
+      "correction": {
+        "en": "Outcomes depend on current requirements, evidence, competition, supervision, funding, geography and the applicant’s own circumstances.",
+        "hinglish": "Outcome current requirements, evidence, competition, supervision, funding, geography aur applicant ki circumstances par depend karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "The highest salary target is the best career decision.",
+        "hinglish": "Highest salary target hi best career decision hota hai."
+      },
+      "correction": {
+        "en": "Consider learning, safety, health, supervision, portability, values, financial sustainability and evidence of real demand.",
+        "hinglish": "Learning, safety, health, supervision, portability, values, financial sustainability aur real demand ka evidence consider karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "All career, admission, scholarship, employer and financial statements are date-sensitive; source records carry the last checked date.",
+      "hinglish": "Career, admission, scholarship, employer aur financial statements date-sensitive hain; source records last checked date carry karte hain."
+    },
+    {
+      "en": "The numerical examples use declared teaching inputs and do not represent a market statistic, admission probability, salary or investment return.",
+      "hinglish": "Numerical examples declared teaching inputs use karte hain; yeh market statistic, admission probability, salary ya investment return represent nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "D24 is an educational planning system; it does not provide legal, immigration, medical, career-placement or financial advice.",
+      "hinglish": "D24 educational planning system hai; legal, immigration, medical, career-placement ya financial advice provide nahi karta."
+    },
+    {
+      "en": "All D24 packages remain needs-verification until human review checks official-page mappings, dates, translations, accessibility and scope.",
+      "hinglish": "Official-page mappings, dates, translations, accessibility aur scope human review hone tak sab D24 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects evidence, reproducible computation and realistic transition choices.",
+        "hinglish": "Evidence, reproducible computation aur realistic transition choices ko connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Clarifies systems skills, supervised operations and hardware/software boundaries.",
+        "hinglish": "Systems skills, supervised operations aur hardware/software boundaries clarify karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Shows why geodesy, field practice, QA and marine evidence must supplement data skills.",
+        "hinglish": "Geodesy, field practice, QA aur marine evidence ko data skills ke saath supplement karna samjhata hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Links higher study, research evidence and communication to ocean questions.",
+        "hinglish": "Higher study, research evidence aur communication ko ocean questions se jodta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D24-M04-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Role-Based Skill Matrices.",
+        "hinglish": "Role-Based Skill Matrices ka worked-example result calculate karo."
+      },
+      "answer": 3,
+      "unit": "count",
+      "tolerance": 0.003,
+      "explanation": {
+        "en": "Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously.",
+        "hinglish": "Prioritize gaps that are prerequisites for the next supervised project; do not chase every tool simultaneously."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "ASSESS-D24-M04-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one current source, one uncertainty and one professional boundary for this career decision.",
+        "hinglish": "Is career decision ke liye ek current source, ek uncertainty aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names the current official notice, what is still uncertain and what requires supervised or authorized practice.",
+        "hinglish": "Strong answer current official notice, jo uncertain hai aur supervised ya authorized practice ki requirement name karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Career decisions should be evidence-led, source-dated and explicit about uncertainty.",
+      "AI/Data Science skills transfer only when marine, technical, safety, admission and professional gaps are addressed.",
+      "No employment, scholarship, income or investment outcome is guaranteed."
+    ],
+    "hinglish": [
+      "Career decisions evidence-led, source-dated aur uncertainty ke saath explicit hone chahiye.",
+      "AI/Data Science skills tab transfer hoti hain jab marine, technical, safety, admission aur professional gaps address kiye jaate hain.",
+      "Koi employment, scholarship, income ya investment outcome guaranteed nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D24-M04-1",
+      "front": {
+        "en": "Eligibility",
+        "hinglish": "Eligibility"
+      },
+      "back": {
+        "en": "The current conditions stated by the responsible programme, employer, scholarship or authority.",
+        "hinglish": "The current conditions stated by the responsible programme, employer, scholarship or authority."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "FC-D24-M04-2",
+      "front": {
+        "en": "Portfolio",
+        "hinglish": "Portfolio"
+      },
+      "back": {
+        "en": "Evidence plus context, method, result, limitation and reproducibility.",
+        "hinglish": "Evidence plus context, method, result, limitation and reproducibility."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "FC-D24-M04-3",
+      "front": {
+        "en": "Runway",
+        "hinglish": "Runway"
+      },
+      "back": {
+        "en": "A personal planning ratio based on declared resources and essential costs.",
+        "hinglish": "A personal planning ratio based on declared resources and essential costs."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D24-FUGRO",
+      "authority": "Fugro",
+      "title": "Marine Surveyor vacancy example",
+      "urlOrDoi": "https://www.fugro.com/careers/jobs/R0032782-marine-surveyor",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D24-FUGRO",
+        "D24-ROLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "One dated vacancy illustrates marine survey, positioning, mapping and data-processing requirements; other locations and grades differ.",
+        "hinglish": "One dated vacancy illustrates marine survey, positioning, mapping and data-processing requirements; other locations and grades differ."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D24-OCEANEERING",
+      "authority": "Oceaneering",
+      "title": "ROV career pathway example",
+      "urlOrDoi": "https://www.oceaneering.com/lp/advance-your-rov-career-journey-with-oceaneering/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D24-OCEANEERING",
+        "D24-ROLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "Career material describes ROV operation and maintenance in one pathway; it does not create a universal certification rule.",
+        "hinglish": "Career material describes ROV operation and maintenance in one pathway; it does not create a universal certification rule."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D24-MBARI",
+      "authority": "MBARI",
+      "title": "Careers and internships",
+      "urlOrDoi": "https://www.mbari.org/about/careers/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D24-MBARI",
+        "D24-ROLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "MBARI describes ocean-technology research, internships and career pathways; specific projects, visas and deadlines vary.",
+        "hinglish": "MBARI describes ocean-technology research, internships and career pathways; specific projects, visas and deadlines vary."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D24 source candidates were checked against official university, scholarship, employer and public-institution pages. Human review must verify dates, claim scope, bilingual naturalness, accessibility and financial/career boundaries."
+  },
+  "relatedLessonIds": [
+    "D15-L4-M11-C01-L01",
+    "D20-L2-M05-C01-L01",
+    "D14-L4-M11-C01-L01",
+    "D03-L4-M11-C01-L01"
+  ]
+}

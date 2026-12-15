@@ -1,0 +1,58 @@
+{
+  "contentType": "practical-project",
+  "id": "PROJECT-D22-AVIATION-AERONAUTICAL-SCIENCE",
+  "title": {
+    "en": "Aviation and Aeronautical Science Evidence Portfolio",
+    "hinglish": "Aviation aur Aeronautical Science evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a CPU-scale educational flight-principles investigation that connects atmosphere, forces, an airfoil, instruments, navigation or control to a declared model, uncertainty and a bounded conclusion. This is an academic portfolio, not flight training or an operating authorization.",
+    "hinglish": "CPU-scale educational flight-principles investigation banao jo atmosphere, forces, airfoil, instruments, navigation ya control ko declared model, uncertainty aur bounded conclusion se connect kare. Yeh academic portfolio hai, flight training ya operating authorization nahi."
+  },
+  "prerequisites": [
+    {
+      "id": "D22-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Aerodynamics and model-limit vocabulary are needed before the portfolio.",
+        "hinglish": "Portfolio se pehle aerodynamics aur model-limit vocabulary chahiye."
+      }
+    },
+    {
+      "id": "D18-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Sampling and instrumentation context supports a defensible evidence chain.",
+        "hinglish": "Sampling aur instrumentation context defensible evidence chain ko support karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    { "en": "A short mission question and aircraft/UAV system boundary with units, reference frame and operating-envelope assumptions.", "hinglish": "Units, reference frame aur operating-envelope assumptions ke saath short mission question aur aircraft/UAV system boundary." },
+    { "en": "A source and terminology manifest using NASA, applicable aviation-authority or peer-reviewed references; do not invent licensing or performance claims.", "hinglish": "NASA, applicable aviation-authority ya peer-reviewed references use karta source aur terminology manifest; licensing ya performance claims invent mat karo." },
+    { "en": "One educational figure or laboratory result for four forces, an airfoil, flight instruments, control surfaces or flight-principles simulation.", "hinglish": "Four forces, airfoil, flight instruments, control surfaces ya flight-principles simulation ka ek educational figure ya laboratory result." },
+    { "en": "A worked numerical check with units, significant figures and a statement of whether the value is measured, derived or modelled.", "hinglish": "Units, significant figures aur measured, derived ya modelled status statement ke saath worked numerical check." },
+    { "en": "An evidence table separating observation, model output, operational rule, hypothesis and unknown.", "hinglish": "Observation, model output, operational rule, hypothesis aur unknown ko separate karta evidence table." },
+    { "en": "A role comparison for pilot, aeronautical engineer, avionics/flight-systems engineer, UAV engineer and technical aviation work.", "hinglish": "Pilot, aeronautical engineer, avionics/flight-systems engineer, UAV engineer aur technical aviation work ka role comparison." },
+    { "en": "A limitation and safety note stating why the portfolio is not certified flight training, aircraft operation, airspace approval or an autonomous-vehicle safety case.", "hinglish": "Portfolio certified flight training, aircraft operation, airspace approval ya autonomous-vehicle safety case kyon nahi hai, iski limitation aur safety note."
+    }
+  ],
+  "rubric": [
+    { "en": "Physics and units: force, pressure, flow, motion and energy quantities are defined consistently.", "hinglish": "Physics aur units: force, pressure, flow, motion aur energy quantities consistently define ki gayi hain." },
+    { "en": "Model discipline: equations state assumptions and where they cease to be accurate.", "hinglish": "Model discipline: equations assumptions aur unki accuracy limit state karti hain." },
+    { "en": "Evidence discipline: instruments, simulations, regulations and research claims are not collapsed into one evidence status.", "hinglish": "Evidence discipline: instruments, simulations, regulations aur research claims ko ek evidence status mein collapse nahi kiya gaya." },
+    { "en": "Career clarity: licensing, engineering, avionics, UAV and safety roles are distinguished without invented eligibility or salary claims.", "hinglish": "Career clarity: licensing, engineering, avionics, UAV aur safety roles ko invented eligibility ya salary claims ke bina distinguish kiya gaya." },
+    { "en": "Communication: the result is reproducible, bilingual, accessible and explicit about non-operational use.", "hinglish": "Communication: result reproducible, bilingual, accessible aur non-operational use ke baare mein explicit hai." }
+  ],
+  "safetyBoundary": {
+    "en": "Educational research only. This portfolio is not a pilot licence, aircraft maintenance authorization, flight-test approval, air-traffic clearance, UAV operating permission, certified simulator or safety case.",
+    "hinglish": "Sirf educational research. Yeh portfolio pilot licence, aircraft maintenance authorization, flight-test approval, air-traffic clearance, UAV operating permission, certified simulator ya safety case nahi hai."
+  },
+  "sourceRequirements": [
+    "NASA aerodynamics, air-property, aircraft-system and control-surface references",
+    "FAA or applicable national aviation-authority weather, ATM and certification sources",
+    "ICAO safety-management guidance",
+    "DGCA India sources when discussing Indian licensing or aviation personnel",
+    "Peer-reviewed aeronautical literature for advanced claims"
+  ]
+}

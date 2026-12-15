@@ -27,7 +27,7 @@ test('department directory is responsive and blueprint status is explicit', asyn
 test('department detail lazy-loads the full blueprint record', async ({ page }) => {
   await page.goto('/departments/D03');
   await expect(page.getByRole('heading', { name: /Hydrography & Ocean Mapping/i })).toBeVisible();
-  await expect(page.getByText('Blueprint only')).toBeVisible();
+  await expect(page.getByText('Needs review')).toBeVisible();
   await expect(page.getByText('D03-L1-M01', { exact: true })).toBeVisible();
 });
 
@@ -478,6 +478,126 @@ test('D14 marine AI specialization exposes metrics, leakage and autonomy boundar
   await expect(page.getByText(/not safe for autonomous vehicle operation/i).last()).toBeVisible();
 });
 
+test('D15 marine data science exposes local workflows and uncertainty boundaries', async ({ page }) => {
+  await page.goto('/lessons/D15-L1-M01-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: /Python and NumPy for Ocean Data/i })).toBeVisible();
+  await expect(page.locator('.research-reproducible-workflow-svg')).toBeVisible();
+  await expect(page.getByText(/not a regional ocean mean/i)).toBeVisible();
+
+  await page.goto('/lessons/D15-L1-M02-C01-L01');
+  await expect(page.getByRole('heading', { name: /Filter and inspect marine rows/i })).toBeVisible();
+  await expect(page.getByText(/rows selected/i)).toBeVisible();
+
+  await page.goto('/lessons/D15-L3-M07-C01-L01');
+  await expect(page.getByRole('heading', { name: /Compare interpolation choices/i })).toBeVisible();
+  await expect(page.locator('.data-lab-warning').first()).toBeVisible();
+
+  await page.goto('/lessons/D15-L4-M10-C01-L01');
+  await expect(page.locator('.research-bias-uncertainty-svg')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Combine measurement uncertainties/i })).toBeVisible();
+  await expect(page.getByText(/not a confidence level/i)).toBeVisible();
+});
+
+test('D21 astronomy exposes scale, radiation, orbit, HR and coordinate interactives', async ({ page }) => {
+  await page.goto('/lessons/D21-L1-M01-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: /Cosmic Scale/i })).toBeVisible();
+  await expect(page.locator('.astronomy-scale-svg')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Cosmic scale converter/i })).toBeVisible();
+
+  await page.goto('/lessons/D21-L1-M02-C01-L01');
+  await expect(page.locator('.astronomy-light-svg')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Spectroscopy and band explorer/i })).toBeVisible();
+
+  await page.goto('/lessons/D21-L1-M03-C01-L01');
+  await expect(page.locator('.astronomy-solar-svg')).toBeVisible();
+  await expect(page.locator('.astro-solar-system-lab-svg')).toBeVisible();
+
+  await page.goto('/lessons/D21-L2-M04-C01-L01');
+  await expect(page.locator('.astronomy-orbit-svg')).toBeVisible();
+  await expect(page.locator('.astro-orbit-lab-svg')).toBeVisible();
+  await expect(page.getByText(/not operational navigation/i).first()).toBeVisible();
+
+  await page.goto('/lessons/D21-L2-M06-C01-L01');
+  await expect(page.locator('.astronomy-coordinates-svg')).toBeVisible();
+  await expect(page.locator('.astro-coordinates-lab-svg')).toBeVisible();
+
+  await page.goto('/lessons/D21-L3-M07-C01-L01');
+  await expect(page.locator('.astronomy-hr-svg')).toBeVisible();
+  await expect(page.locator('.astro-hr-lab-svg')).toBeVisible();
+
+  await page.goto('/lessons/D21-L3-M09-C01-L01');
+  await expect(page.locator('.astronomy-data-svg')).toBeVisible();
+  await expect(page.locator('.astro-data-table')).toBeVisible();
+  await expect(page.getByText(/synthetic/i).first()).toBeVisible();
+
+  await page.goto('/lessons/D21-L4-M11-C01-L01');
+  await expect(page.locator('.astronomy-astrobiology-svg')).toBeVisible();
+  await expect(page.getByText(/not a permit/i).first()).toBeVisible();
+});
+
+test('D22 aviation exposes forces, airfoil, instruments, control and simulator surfaces', async ({ page }) => {
+  await page.goto('/lessons/D22-L1-M02-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: /Four Forces/i })).toBeVisible();
+  await expect(page.locator('.animation-aviation-forces')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Four-forces balance laboratory/i })).toBeVisible();
+
+  await page.goto('/lessons/D22-L2-M04-C01-L01');
+  await expect(page.locator('.animation-aviation-airfoil')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Airfoil and angle-of-attack laboratory/i })).toBeVisible();
+
+  await page.goto('/lessons/D22-L3-M07-C01-L01');
+  await expect(page.locator('.animation-aviation-stability')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Control-surface and moment laboratory/i })).toBeVisible();
+
+  await page.goto('/lessons/D22-L3-M08-C01-L01');
+  await expect(page.locator('.animation-aviation-instruments')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Flight-instrument interpretation laboratory/i })).toBeVisible();
+
+  await page.goto('/lessons/D22-L4-M10-C01-L01');
+  await expect(page.locator('.animation-aviation-research')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Simplified flight-principles simulator/i })).toBeVisible();
+  await expect(page.getByText(/not certified flight training/i).first()).toBeVisible();
+});
+
+test('D23 space science exposes orbit, coverage, attitude, planetary and mission surfaces', async ({ page }) => {
+  await page.goto('/lessons/D23-L1-M02-C01-L01');
+  await expect(page.locator('h1').filter({ hasText: /Orbital Mechanics/i })).toBeVisible();
+  await expect(page.locator('.animation-space-orbit')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Orbital mechanics laboratory/i })).toBeVisible();
+
+  await page.goto('/lessons/D23-L2-M04-C01-L01');
+  await expect(page.locator('.animation-space-systems')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Satellite coverage laboratory/i })).toBeVisible();
+
+  await page.goto('/lessons/D23-L2-M06-C01-L01');
+  await expect(page.locator('.animation-space-attitude')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Attitude-control laboratory/i })).toBeVisible();
+
+  await page.goto('/lessons/D23-L3-M09-C01-L01');
+  await expect(page.locator('.animation-space-planetary')).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Planetary mission visualization laboratory/i })).toBeVisible();
+  await expect(page.getByText(/No landing guidance/i).first()).toBeVisible();
+
+  await page.goto('/lessons/D23-L4-M11-C01-L01');
+  await expect(page.locator('.animation-space-mission')).toBeVisible();
+  await expect(page.getByText(/not a command plan/i).first()).toBeVisible();
+});
+
+test('D24 career explorer exposes roles, skill gaps, study routes and bounded finance tools', async ({ page }) => {
+  await page.goto('/careers');
+  await expect(page.getByRole('heading', { name: /Make the next move with evidence/i })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Career profiles/i })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Choose the work before choosing the label/i })).toBeVisible();
+  await page.getByRole('button', { name: /Skill-gap explorer/i }).click();
+  await expect(page.getByRole('heading', { name: /See what the role asks you to prove/i })).toBeVisible();
+  await page.getByRole('button', { name: /Higher studies & funding/i }).click();
+  await expect(page.getByRole('heading', { name: /Study routes that respect the budget/i })).toBeVisible();
+  await expect(page.getByText(/MEXT Japanese Government Scholarship/i)).toBeVisible();
+  await page.getByRole('button', { name: /Financial growth/i }).click();
+  await expect(page.getByRole('heading', { name: /Make the runway visible/i })).toBeVisible();
+  await expect(page.getByText(/No guaranteed income or return/i)).toBeVisible();
+});
+
 test('D18 circuit, calibration and sampling laboratories render', async ({ page }) => {
   await page.goto('/lessons/D18-L1-M01-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Signals, Circuits and Measurements' })).toBeVisible();
@@ -508,6 +628,30 @@ test('dashboard starts with truthful local empty state', async ({ page }) => {
   await expect(page.getByText(/No lesson is in progress/i)).toBeVisible();
 });
 
+test('assessment centre builds a configurable examination and explains the submitted attempt', async ({ page }) => {
+  await page.goto('/exams');
+  await expect(page.getByRole('heading', { name: /Test the model/i })).toBeVisible();
+  await page.getByLabel('Duration').selectOption('5');
+  await page.getByRole('button', { name: /Start examination/i }).click();
+  await expect(page.getByText(/department examination/i).first()).toBeVisible();
+  await page.locator('.exam-dot').last().click();
+  await page.getByRole('button', { name: /Submit examination/i }).click();
+  await expect(page.getByText(/Automatically correct|Review your reasoning/i)).toBeVisible();
+  await expect(page.getByText(/professional accreditation|human evaluation/i).first()).toBeVisible();
+});
+
+test('offline study assistant retrieves local excerpts and keeps the optional tutor disabled', async ({ page }) => {
+  await page.goto('/offline-assistant');
+  await expect(page.getByRole('heading', { name: /Ask the archive/i })).toBeVisible();
+  await expect(page.getByText(/Offline ready/i)).toBeVisible();
+  await expect(page.getByRole('checkbox', { name: /Enable optional tutor/i })).not.toBeChecked();
+  await page.getByRole('textbox', { name: /Search lessons, glossary terms or instruments/i }).fill('sound speed');
+  await page.getByRole('button', { name: /Search local content/i }).click();
+  await expect(page.getByText(/Cited excerpts/i)).toBeVisible();
+  await expect(page.locator('.assistant-hit').first()).toBeVisible();
+  await expect(page.locator('.assistant-citations').first()).toBeVisible();
+});
+
 test('cached reference lesson remains available with the network disabled', async ({ page, context }) => {
   await page.goto('/lessons/D01-L1-M02-C01-L01');
   await expect(page.locator('h1').filter({ hasText: 'Seawater, Properties and Layers' })).toBeVisible();
@@ -534,7 +678,7 @@ test.describe('local recovery and offline package controls', () => {
 
     await page.evaluate(async () => {
       await new Promise<void>((resolve, reject) => {
-        const request = indexedDB.open('pelagos-learner-data', 2);
+        const request = indexedDB.open('pelagos-learner-data', 3);
         request.onerror = () => reject(request.error);
         request.onsuccess = () => {
           const database = request.result;

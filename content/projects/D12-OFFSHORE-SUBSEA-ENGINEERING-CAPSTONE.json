@@ -1,0 +1,79 @@
+{
+  "contentType": "practical-project",
+  "id": "D12-OFFSHORE-SUBSEA-ENGINEERING-CAPSTONE",
+  "title": {
+    "en": "D12 Offshore & Subsea Engineering Integrated Capstone",
+    "hinglish": "D12 Offshore & Subsea Engineering integrated capstone"
+  },
+  "brief": {
+    "en": "Analyse an educational route-survey or infrastructure-inspection scenario using evidence, contractor roles, positioning, environmental context and explicit engineering boundaries.",
+    "hinglish": "Analyse an educational route-survey or infrastructure-inspection scenario using evidence, contractor roles, positioning, environmental context and explicit engineering boundaries. Is portfolio ko source, units, uncertainty aur professional boundary ke saath banao."
+  },
+  "prerequisites": [
+    {
+      "id": "D12-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required concept for the capstone evidence chain.",
+        "hinglish": "Yeh lesson capstone evidence chain ke liye required concept provide karta hai."
+      }
+    },
+    {
+      "id": "D12-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "This lesson supplies a required concept for the capstone evidence chain.",
+        "hinglish": "Yeh lesson capstone evidence chain ke liye required concept provide karta hai."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A route-survey scope with synthetic observations, coordinate/status notes and coverage assumptions.",
+      "hinglish": "A route-survey scope with synthetic observations, coordinate/status notes and coverage assumptions. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "An inspection evidence table that distinguishes observation, flag, interpretation and required specialist review.",
+      "hinglish": "An inspection evidence table that distinguishes observation, flag, interpretation and required specialist review. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "A subsea-system block diagram connecting cable/pipeline/ROV/positioning interfaces.",
+      "hinglish": "A subsea-system block diagram connecting cable/pipeline/ROV/positioning interfaces. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "A commercial and environmental trade-off memo with no invented salary or certification claim.",
+      "hinglish": "A commercial and environmental trade-off memo with no invented salary or certification claim. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    },
+    {
+      "en": "A handover checklist that is clearly educational and not installation, repair or integrity authorization.",
+      "hinglish": "A handover checklist that is clearly educational and not installation, repair or integrity authorization. Isse English/Hinglish evidence aur limitation note ke saath submit karo."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Scientific reasoning: variables, units, assumptions, evidence and uncertainty are explicit.",
+      "hinglish": "Scientific reasoning: variables, units, assumptions, evidence aur uncertainty explicit hain."
+    },
+    {
+      "en": "Integration: the portfolio connects lessons, practice, assessment evidence and a realistic marine or exploration context.",
+      "hinglish": "Integration: portfolio lessons, practice, assessment evidence aur realistic marine ya exploration context connect karta hai."
+    },
+    {
+      "en": "Reproducibility: inputs, sources, transformations, calculations and limitations are recorded.",
+      "hinglish": "Reproducibility: inputs, sources, transformations, calculations aur limitations record kiye gaye hain."
+    },
+    {
+      "en": "Professional boundary: educational work is not presented as certification, authorization, navigation, safety or operational advice.",
+      "hinglish": "Professional boundary: educational work ko certification, authorization, navigation, safety ya operational advice ke roop mein present nahi kiya gaya hai."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This is an educational capstone. It is not a navigation product, engineering approval, medical or diving instruction, vessel procedure, certification, conservation decision or professional accreditation. Subjective work requires self-evaluation or qualified review.",
+    "hinglish": "Yeh educational capstone hai. Yeh navigation product, engineering approval, medical ya diving instruction, vessel procedure, certification, conservation decision ya professional accreditation nahi hai. Subjective work ke liye self-evaluation ya qualified review chahiye."
+  },
+  "sourceRequirements": [
+    "Use the official and technical sources named by D12 lessons; preserve access dates and claim scope.",
+    "Use real data only when its provenance and licence are recorded; label synthetic or illustrative data clearly.",
+    "Record the equations, units, assumptions and model limitations used in every numerical or visual result."
+  ]
+}

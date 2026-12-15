@@ -1,0 +1,830 @@
+{
+  "contentType": "lesson",
+  "id": "D21-L1-M01-C01-L01",
+  "title": {
+    "en": "Cosmic Scale: Units, Light-Years and Parsecs",
+    "hinglish": "Cosmic scale: units, light-years aur parsecs"
+  },
+  "departmentId": "D21",
+  "levelId": "D21-L1",
+  "moduleId": "D21-L1-M01",
+  "chapterId": "D21-L1-M01-C01",
+  "status": "needs-verification",
+  "difficulty": "introductory",
+  "estimatedMinutes": 35,
+  "prerequisites": [],
+  "objectives": [
+    {
+      "en": "Explain Cosmic Scale: Units, Light-Years and Parsecs with a unit-aware concept, an observation method and an evidence-status distinction.",
+      "hinglish": "Cosmic scale: units, light-years aur parsecs ko unit-aware concept, observation method aur evidence-status distinction ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is observed, calculated, modelled or hypothesized.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity observed, calculated, modelled ya hypothesized hai."
+    },
+    {
+      "en": "Connect the astronomy idea to marine exploration while naming one limitation and one source requirement.",
+      "hinglish": "Astronomy idea ko marine exploration se connect karo aur ek limitation aur ek source requirement name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Build a reliable scale vocabulary for the universe: astronomical units, light-years, parsecs, angular measure, the celestial sphere and the difference between distance and look-back time. This explorer lesson separates an observation, a calculation, a model result and a hypothesis before connecting the topic to marine exploration.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Build a reliable scale vocabulary for the universe: astronomical units, light-years, parsecs, angular measure, the celestial sphere and the difference between distance and look-back time.",
+            "An astronomical unit is useful inside planetary systems; a light-year is a distance based on light travel; a parsec is linked to parallax. A unit conversion changes representation, not the evidence behind a distance estimate. The observable universe is a horizon defined by light and cosmic history, not a simple edge."
+          ],
+          "bullets": [
+            "Name the observable and its unit before naming an object or mechanism.",
+            "Use established, model-dependent, hypothesis and unknown as different evidence labels."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data and method",
+          "paragraphs": [
+            "Astronomical evidence can arrive as an image, spectrum, time series, catalogue row or coordinate. The instrument response, calibration, reference frame, time standard, archive version and uncertainty travel with the value.",
+            "Method note: Rounded conversions are teaching values. Distance methods such as parallax, standard candles and redshift have different assumptions and uncertainty; never treat one number as method-free truth."
+          ],
+          "bullets": [
+            "A clean visual is not automatically a calibrated observation.",
+            "An AI or physical model can organise evidence without becoming evidence by itself."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: latitude/longitude and celestial reference ideas share angle, frame and time discipline with ocean mapping. A research vessel can use astronomical time and sky observations as context, but PELAGOS does not provide a navigation solution.",
+            "The transferable habit is provenance: record when, where, in which frame, with which sensor and under which assumptions an observation was made."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "What the simplified model leaves out",
+          "paragraphs": [
+            "Rounded conversions are teaching values. Distance methods such as parallax, standard candles and redshift have different assumptions and uncertainty; never treat one number as method-free truth.",
+            "The browser laboratory, if present, is an educational simulator. It cannot control a telescope, certify a celestial fix, direct a vessel, validate a discovery or replace supervised professional training."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Universe ke liye reliable scale vocabulary banao: astronomical units, light-years, parsecs, angular measure, celestial sphere aur distance aur look-back time ka difference. Yeh explorer lesson observation, calculation, model result aur hypothesis ko separate karke topic ko marine exploration se connect karta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Universe ke liye reliable scale vocabulary banao: astronomical units, light-years, parsecs, angular measure, celestial sphere aur distance aur look-back time ka difference.",
+            "Astronomical unit planetary systems ke andar useful hai; light-year light travel par based distance hai; parsec parallax se linked hai. Unit conversion representation change karta hai, distance estimate ka evidence nahi. Observable universe light aur cosmic history se defined horizon hai, simple edge nahi."
+          ],
+          "bullets": [
+            "Object ya mechanism name karne se pehle observable aur unit name karo.",
+            "Established, model-dependent, hypothesis aur unknown ko alag evidence labels ki tarah use karo."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data aur method",
+          "paragraphs": [
+            "Astronomical evidence image, spectrum, time series, catalogue row ya coordinate ki form mein aa sakta hai. Instrument response, calibration, reference frame, time standard, archive version aur uncertainty value ke saath travel karte hain.",
+            "Method note: Rounded conversions teaching values hain. Parallax, standard candles aur redshift jaise distance methods ke different assumptions aur uncertainty hote hain; ek number ko method-free truth mat samjho."
+          ],
+          "bullets": [
+            "Clean visual automatically calibrated observation nahi hota.",
+            "AI ya physical model evidence organise kar sakta hai, khud evidence nahi ban jata."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: latitude/longitude aur celestial reference ideas ocean mapping ke saath angle, frame aur time discipline share karte hain. Research vessel astronomical time aur sky observations ko context ke roop mein use kar sakta hai, par PELAGOS navigation solution nahi deta.",
+            "Transferable habit provenance hai: observation kab, kahan, kis frame mein, kis sensor se aur kin assumptions ke under bani, record karo."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Simplified model kya leave out karta hai",
+          "paragraphs": [
+            "Rounded conversions teaching values hain. Parallax, standard candles aur redshift jaise distance methods ke different assumptions aur uncertainty hote hain; ek number ko method-free truth mat samjho.",
+            "Browser laboratory educational simulator hai. Yeh telescope control, celestial fix certification, vessel direction, discovery validation ya supervised professional training replace nahi kar sakta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "astronomical unit (AU)",
+      "definition": {
+        "en": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated.",
+        "hinglish": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated."
+      }
+    },
+    {
+      "term": "light-year",
+      "definition": {
+        "en": "The distance light travels in one Julian year; it is a distance, not a time.",
+        "hinglish": "The distance light travels in one Julian year; it is a distance, not a time."
+      }
+    },
+    {
+      "term": "parsec",
+      "definition": {
+        "en": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years.",
+        "hinglish": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years."
+      }
+    },
+    {
+      "term": "spectroscopy",
+      "definition": {
+        "en": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source.",
+        "hinglish": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source."
+      }
+    },
+    {
+      "term": "celestial coordinates",
+      "definition": {
+        "en": "A reference description of sky position such as right ascension and declination or altitude and azimuth.",
+        "hinglish": "A reference description of sky position such as right ascension and declination or altitude and azimuth."
+      }
+    },
+    {
+      "term": "derived product",
+      "definition": {
+        "en": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading.",
+        "hinglish": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A proposed explanation that remains testable and distinct from an established observation.",
+        "hinglish": "A proposed explanation that remains testable and distinct from an established observation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D21-M01-UNIT",
+      "latex": "d_{km}=d_{AU}\times149,597,870.7",
+      "caption": {
+        "en": "Rounded astronomical-unit conversion for the local teaching model.",
+        "hinglish": "Rounded astronomical-unit conversion for the local teaching model."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "d_{AU}",
+          "name": {
+            "en": "distance in AU",
+            "hinglish": "distance in AU"
+          },
+          "unit": "AU",
+          "meaning": {
+            "en": "Input distance in astronomical units.",
+            "hinglish": "Input distance in astronomical units."
+          }
+        },
+        {
+          "symbol": "d_{km}",
+          "name": {
+            "en": "distance in kilometres",
+            "hinglish": "distance in kilometres"
+          },
+          "unit": "km",
+          "meaning": {
+            "en": "Converted distance using the stated teaching constant.",
+            "hinglish": "Converted distance using the stated teaching constant."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D21-M01",
+      "title": {
+        "en": "Convert 1 AU",
+        "hinglish": "1 AU convert karo"
+      },
+      "knownValues": [
+        {
+          "en": "Input",
+          "hinglish": "1 AU"
+        },
+        {
+          "en": "Teaching constant",
+          "hinglish": "149,597,870.7 km per AU"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Substitute",
+          "hinglish": "d = 1 × 149,597,870.7 km"
+        },
+        {
+          "en": "Report",
+          "hinglish": "d = 149,597,870.7 km ≈ 1.496 × 10^8 km"
+        }
+      ],
+      "result": {
+        "en": "149,597,870.7 km",
+        "hinglish": "149,597,870.7 km"
+      },
+      "interpretation": {
+        "en": "This is a unit conversion, not an observation of a new object distance.",
+        "hinglish": "This is a unit conversion, not an observation of a new object distance."
+      },
+      "significantFigures": {
+        "en": "Use the stated rounded constant and keep the kilometre unit.",
+        "hinglish": "Use the stated rounded constant and keep the kilometre unit."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D21-M01",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to distinguish a schematic mechanism from evidence and inference.",
+        "hinglish": "Visual ko schematic mechanism ko evidence aur inference se distinguish karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Cosmic scale ladder",
+        "hinglish": "Cosmic scale ladder"
+      },
+      "altText": {
+        "en": "Simplified Cosmic Scale: Units, Light-Years and Parsecs astronomy visual.",
+        "hinglish": "Cosmic scale: units, light-years aur parsecs ka simplified astronomy visual."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; cited evidence scope is listed in lesson references.",
+      "animationId": "ANIM-D21-SCALE"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D21-SCALE",
+      "type": "coordinate-grid",
+      "title": {
+        "en": "Cosmic scale ladder",
+        "hinglish": "Cosmic scale ladder"
+      },
+      "mechanism": {
+        "en": "A distance unit is a declared scale, not a decorative label; moving from AU to light-years to parsecs changes the size of the scientific question.",
+        "hinglish": "A distance unit is a declared scale, not a decorative label; moving from AU to light-years to parsecs changes the size of the scientific question."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D21-SCALE-F1",
+          "label": {
+            "en": "AU",
+            "hinglish": "AU"
+          },
+          "detail": {
+            "en": "AU: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "AU: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D21-SCALE-F2",
+          "label": {
+            "en": "light-year",
+            "hinglish": "light-year"
+          },
+          "detail": {
+            "en": "light-year: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "light-year: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D21-SCALE-F3",
+          "label": {
+            "en": "parsec",
+            "hinglish": "parsec"
+          },
+          "detail": {
+            "en": "parsec: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "parsec: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D21-SCALE-F4",
+          "label": {
+            "en": "evidence scale",
+            "hinglish": "evidence scale"
+          },
+          "detail": {
+            "en": "evidence scale: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "evidence scale: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls or static frame; no continuous motion is needed to understand the relationship.",
+        "hinglish": "Step controls ya static frame use karo; relationship samajhne ke liye continuous motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Frame labels are explanatory categories, not measurements.",
+          "hinglish": "Frame labels explanatory categories hain, measurements nahi."
+        },
+        {
+          "en": "A real observation requires instrument metadata, calibration, uncertainty, time and reference-frame information.",
+          "hinglish": "Real observation ko instrument metadata, calibration, uncertainty, time aur reference-frame information chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D21-COSMIC-SCALE",
+      "kind": "vector-addition",
+      "title": {
+        "en": "Cosmic scale converter",
+        "hinglish": "Cosmic scale converter"
+      },
+      "purpose": {
+        "en": "Compare astronomical units, light-minutes and parsecs with explicit rounded teaching constants.",
+        "hinglish": "Compare astronomical units, light-minutes and parsecs with explicit rounded teaching constants."
+      },
+      "instructions": [
+        {
+          "en": "Choose a distance in AU.",
+          "hinglish": "Choose a distance in AU."
+        },
+        {
+          "en": "Inspect the kilometre and light-minute conversion.",
+          "hinglish": "Inspect the kilometre and light-minute conversion."
+        },
+        {
+          "en": "State why a unit conversion is not a distance measurement of an unknown object.",
+          "hinglish": "State why a unit conversion is not a distance measurement of an unknown object."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "au",
+          "label": {
+            "en": "Distance",
+            "hinglish": "Distance"
+          },
+          "type": "number",
+          "min": 0.1,
+          "max": 100,
+          "step": 0.1,
+          "defaultValue": 1,
+          "unit": "AU"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static ladder shows AU → light-year → parsec and keeps the conversion constants visible.",
+        "hinglish": "A static ladder shows AU → light-year → parsec and keeps the conversion constants visible."
+      },
+      "assumptions": [
+        {
+          "en": "The lab uses 1 AU = 149,597,870.7 km and 1 light-year ≈ 63,241.1 AU as teaching constants.",
+          "hinglish": "The lab uses 1 AU = 149,597,870.7 km and 1 light-year ≈ 63,241.1 AU as teaching constants."
+        },
+        {
+          "en": "The parsec relation is rounded for display and does not replace an IAU definition.",
+          "hinglish": "The parsec relation is rounded for display and does not replace an IAU definition."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "It does not estimate an object distance from an image or parallax observation.",
+          "hinglish": "It does not estimate an object distance from an image or parallax observation."
+        },
+        {
+          "en": "It is not a celestial-navigation calculator.",
+          "hinglish": "It is not a celestial-navigation calculator."
+        }
+      ],
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D21-ASTRONOMY-SYNTHETIC",
+      "title": {
+        "en": "Synthetic astronomy teaching table",
+        "hinglish": "Synthetic astronomy teaching table"
+      },
+      "description": {
+        "en": "Small author-created rows for scale, colour, toy spectra, transit depth and coordinate exercises.",
+        "hinglish": "Scale, colour, toy spectra, transit depth aur coordinate exercises ke liye small author-created rows."
+      },
+      "provenance": {
+        "en": "Synthetic values authored by PELAGOS for offline teaching; they are not observations of named astronomical objects.",
+        "hinglish": "PELAGOS ne offline teaching ke liye synthetic values banaye; yeh named astronomical objects ki observations nahi hain."
+      },
+      "sourceUrl": "content/data/D21-astronomy-synthetic.csv",
+      "sourceCredit": "PELAGOS original synthetic data · CC BY 4.0 teaching asset; see the local license register.",
+      "assetPath": "content/data/D21-astronomy-synthetic.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "object_id",
+          "label": {
+            "en": "Object ID",
+            "hinglish": "Object ID"
+          },
+          "unit": "identifier"
+        },
+        {
+          "id": "class",
+          "label": {
+            "en": "Toy class",
+            "hinglish": "Toy class"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "temperature_k",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "K"
+        },
+        {
+          "id": "luminosity_solar",
+          "label": {
+            "en": "Luminosity",
+            "hinglish": "Luminosity"
+          },
+          "unit": "L_sun"
+        },
+        {
+          "id": "ra_deg",
+          "label": {
+            "en": "Right ascension",
+            "hinglish": "Right ascension"
+          },
+          "unit": "degree"
+        },
+        {
+          "id": "dec_deg",
+          "label": {
+            "en": "Declination",
+            "hinglish": "Declination"
+          },
+          "unit": "degree"
+        },
+        {
+          "id": "transit_depth",
+          "label": {
+            "en": "Transit depth",
+            "hinglish": "Transit depth"
+          },
+          "unit": "fraction"
+        }
+      ],
+      "rows": [
+        {
+          "id": "astro-01",
+          "values": [
+            "astro-01",
+            "main-sequence",
+            "5772",
+            "1.00",
+            "0",
+            "0",
+            "0.010"
+          ]
+        },
+        {
+          "id": "astro-02",
+          "values": [
+            "astro-02",
+            "hot-star",
+            "10000",
+            "20.0",
+            "45",
+            "20",
+            "0.004"
+          ]
+        },
+        {
+          "id": "astro-03",
+          "values": [
+            "astro-03",
+            "cool-star",
+            "3500",
+            "0.08",
+            "120",
+            "-30",
+            "0.016"
+          ]
+        },
+        {
+          "id": "astro-04",
+          "values": [
+            "astro-04",
+            "candidate-transit",
+            "5800",
+            "1.10",
+            "210",
+            "15",
+            "0.012"
+          ]
+        },
+        {
+          "id": "astro-05",
+          "values": [
+            "astro-05",
+            "nebula-proxy",
+            "12000",
+            "4.2",
+            "300",
+            "-12",
+            "0.000"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "These rows are synthetic, tiny and uncalibrated; they cannot establish stellar populations, exoplanet detections or sky conditions.",
+          "hinglish": "Yeh rows synthetic, tiny aur uncalibrated hain; yeh stellar populations, exoplanet detections ya sky conditions establish nahi kar sakte."
+        },
+        {
+          "en": "Use NASA Exoplanet Archive, Gaia or another official archive only after checking product metadata, version, access terms and measurement uncertainty.",
+          "hinglish": "NASA Exoplanet Archive, Gaia ya kisi official archive ko use karne se pehle product metadata, version, access terms aur measurement uncertainty check karo."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine connection: latitude/longitude and celestial reference ideas share angle, frame and time discipline with ocean mapping. A research vessel can use astronomical time and sky observations as context, but PELAGOS does not provide a navigation solution.",
+      "hinglish": "Marine connection: latitude/longitude aur celestial reference ideas ocean mapping ke saath angle, frame aur time discipline share karte hain. Research vessel astronomical time aur sky observations ko context ke roop mein use kar sakta hai, par PELAGOS navigation solution nahi deta."
+    },
+    {
+      "en": "Use the same evidence discipline for marine images, sonar, satellite products, hydrographic coordinates and sensor time series.",
+      "hinglish": "Marine images, sonar, satellite products, hydrographic coordinates aur sensor time series ke liye bhi same evidence discipline use karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame and calibrated local plot; no remote control or live feed is required.",
+      "hinglish": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame aur calibrated local plot; remote control ya live feed required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A light-year is a unit of time.",
+        "hinglish": "Light-year time ki unit hai."
+      },
+      "correction": {
+        "en": "A light-year is a distance: how far light travels in one year.",
+        "hinglish": "Light-year distance hai: light ek year mein jitna travel karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A model output or AI label is the same as an observation.",
+        "hinglish": "Model output ya AI label observation ke same hai."
+      },
+      "correction": {
+        "en": "Record the raw observable, processing, model assumptions, uncertainty and alternative explanations separately.",
+        "hinglish": "Raw observable, processing, model assumptions, uncertainty aur alternative explanations ko separately record karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Rounded constants and synthetic rows are labelled as teaching content; official archive rows are not bundled in this batch.",
+      "hinglish": "Rounded constants aur synthetic rows teaching content ke roop mein labelled hain; official archive rows is batch mein bundled nahi."
+    },
+    {
+      "en": "The visual and laboratory use declared reference frames, time scales and toy models; changing those assumptions changes the result.",
+      "hinglish": "Visual aur laboratory declared reference frames, time scales aur toy models use karte hain; assumptions change karne se result bhi change hota hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Rounded conversions are teaching values. Distance methods such as parallax, standard candles and redshift have different assumptions and uncertainty; never treat one number as method-free truth.",
+      "hinglish": "Rounded conversions teaching values hain. Parallax, standard candles aur redshift jaise distance methods ke different assumptions aur uncertainty hote hain; ek number ko method-free truth mat samjho."
+    },
+    {
+      "en": "All D21 packages remain needs-verification until human review checks astronomy claims, units, source passages, translations, accessibility and marine/navigation boundaries.",
+      "hinglish": "Astronomy claims, units, source passages, translations, accessibility aur marine/navigation boundaries human review hone tak sab D21 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine navigator or hydrographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Celestial frames and almanac awareness explain one independent observation context, but this platform does not provide operational navigation training.",
+        "hinglish": "Celestial frames aur almanac awareness ek independent observation context samjhate hain, lekin platform operational navigation training nahi deta."
+      }
+    },
+    {
+      "role": "Oceanographic researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Radiation, coordinates and observation metadata help interpret satellite, astronomical and marine records together.",
+        "hinglish": "Radiation, coordinates aur observation metadata satellite, astronomical aur marine records ko saath interpret karne mein help karte hain."
+      }
+    },
+    {
+      "role": "Scientific data or AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Archive provenance, image/spectrum features and uncertainty-aware evaluation transfer to astronomy data workflows.",
+        "hinglish": "Archive provenance, image/spectrum features aur uncertainty-aware evaluation astronomy data workflows mein transfer hote hain."
+      }
+    },
+    {
+      "role": "Astronomer or astrophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Core concepts, models, observations and literature boundaries are preparation, not a degree or research qualification.",
+        "hinglish": "Core concepts, models, observations aur literature boundaries preparation hain, degree ya research qualification nahi."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D21-M01-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Cosmic Scale: Units, Light-Years and Parsecs.",
+        "hinglish": "Cosmic scale: units, light-years aur parsecs ka worked-example result calculate karo."
+      },
+      "answer": 149597870.7,
+      "unit": "km",
+      "tolerance": 149597.8707,
+      "explanation": {
+        "en": "This is a unit conversion, not an observation of a new object distance.",
+        "hinglish": "This is a unit conversion, not an observation of a new object distance."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "ASSESS-D21-M01-STATUS",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one established observation, one model-dependent inference and one hypothesis or unknown relevant to this lesson.",
+        "hinglish": "Is lesson se related ek established observation, ek model-dependent inference aur ek hypothesis ya unknown name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer labels the evidence stage and names the source, method or uncertainty needed to support it.",
+        "hinglish": "Strong answer evidence stage label karta hai aur uske support ke liye source, method ya uncertainty name karta hai."
+      },
+      "difficulty": "introductory",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Astronomy links radiation, motion, coordinates and models to observations with explicit units and uncertainty.",
+      "Established observations, derived products, model-dependent inferences and hypotheses must not be collapsed into one label.",
+      "Marine connections are about shared evidence and reference-frame habits; these lessons are not operational navigation or mission tools."
+    ],
+    "hinglish": [
+      "Astronomy radiation, motion, coordinates aur models ko explicit units aur uncertainty ke saath observations se link karti hai.",
+      "Established observations, derived products, model-dependent inferences aur hypotheses ko ek label mein collapse nahi karna chahiye.",
+      "Marine connections shared evidence aur reference-frame habits ke baare mein hain; yeh lessons operational navigation ya mission tools nahi hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D21-M01-1",
+      "front": {
+        "en": "Observation",
+        "hinglish": "Observation"
+      },
+      "back": {
+        "en": "What the instrument or archive directly records within its calibration and resolution.",
+        "hinglish": "Instrument ya archive calibration aur resolution ke andar directly kya record karta hai."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M01-2",
+      "front": {
+        "en": "Inference",
+        "hinglish": "Inference"
+      },
+      "back": {
+        "en": "A conclusion drawn from observations through a declared model or comparison.",
+        "hinglish": "Declared model ya comparison ke through observations se nikla conclusion."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M01-3",
+      "front": {
+        "en": "Hypothesis",
+        "hinglish": "Hypothesis"
+      },
+      "back": {
+        "en": "A proposed explanation that remains open to testing and alternatives.",
+        "hinglish": "Testing aur alternatives ke liye open proposed explanation."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D21-IAU-AU-PARSEC",
+      "authority": "International Astronomical Union",
+      "title": "IAU 2015 Resolution B1",
+      "urlOrDoi": "https://www.iau.org/static/resolutions/IAU2015_English.pdf",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-AU-PARSEC"
+      ],
+      "scopeAndLimitations": {
+        "en": "IAU resolution for astronomical-unit and parsec definitions; learner conversions still use rounded constants where stated.",
+        "hinglish": "IAU resolution for astronomical-unit and parsec definitions; learner conversions still use rounded constants where stated."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-NASA-UNIVERSE",
+      "authority": "NASA Science",
+      "title": "What is the Universe?",
+      "urlOrDoi": "https://science.nasa.gov/exoplanets/what-is-the-universe/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-UNIVERSE",
+        "D21-COSMOLOGY"
+      ],
+      "scopeAndLimitations": {
+        "en": "Educational overview of scale and observable-universe vocabulary; it is not a complete cosmology text.",
+        "hinglish": "Educational overview of scale and observable-universe vocabulary; it is not a complete cosmology text."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-USNO-CELNAV",
+      "authority": "U.S. Naval Observatory",
+      "title": "Celestial Navigation Data for Assumed Position and Time",
+      "urlOrDoi": "https://aa.usno.navy.mil/data/celnav",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-CELESTIAL-NAVIGATION",
+        "D21-COORDINATES"
+      ],
+      "scopeAndLimitations": {
+        "en": "USNO data service demonstrates almanac outputs and corrections; PELAGOS does not provide navigation guidance or a certified sight-reduction tool.",
+        "hinglish": "USNO data service demonstrates almanac outputs and corrections; PELAGOS does not provide navigation guidance or a certified sight-reduction tool."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D21 authored batch: official NASA, IAU, USNO and ESA source pages were checked for scope. Human astronomy, units, source, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D05-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D15-L1-M01-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}

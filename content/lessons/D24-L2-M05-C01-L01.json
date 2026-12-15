@@ -1,0 +1,639 @@
+{
+  "contentType": "lesson",
+  "id": "D24-L2-M05-C01-L01",
+  "title": {
+    "en": "Projects, Internships and Research Literacy",
+    "hinglish": "Projects, Internships and Research Literacy"
+  },
+  "departmentId": "D24",
+  "levelId": "D24-L2",
+  "moduleId": "D24-L2-M05",
+  "chapterId": "D24-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 55,
+  "prerequisites": [
+    {
+      "id": "D24-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D24 lesson supplies the career, evidence, funding or professional-boundary vocabulary needed here.",
+        "hinglish": "Preceding D24 lesson career, evidence, funding ya professional-boundary vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Projects, Internships and Research Literacy using a role, study, portfolio or financial-planning example with an explicit evidence boundary.",
+      "hinglish": "Projects, Internships and Research Literacy ko role, study, portfolio ya financial-planning example aur explicit evidence boundary ke saath explain karo."
+    },
+    {
+      "en": "Calculate the worked example and state which inputs are confirmed, assumed or still need verification.",
+      "hinglish": "Worked example calculate karke batao ki kaunse inputs confirmed, assumed ya verification ke liye pending hain."
+    },
+    {
+      "en": "Connect the topic to an Indian AI/Data Science learner pursuing marine exploration or an optional astronomy, aviation or space track.",
+      "hinglish": "Topic ko Indian AI/Data Science learner ke marine exploration ya optional astronomy, aviation ya space track se connect karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "A good internship or project has a defined question, supervisor, artifact, feedback loop, source boundary and permission to describe the result. This practitioner lesson separates evidence, eligibility, supervision, cost and uncertainty.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Work, evidence and decision context",
+          "paragraphs": [
+            "A good internship or project has a defined question, supervisor, artifact, feedback loop, source boundary and permission to describe the result.",
+            "A career record is stronger when it names the actual work, workplace, sea exposure, programming, hardware, qualification, training, physical context, entry pathway and limitations rather than using a prestige label."
+          ],
+          "bullets": [
+            "Do not turn one vacancy into a universal rule.",
+            "Separate demonstrated skill, supervised competence, employer eligibility and regulated authorization."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Source and uncertainty workflow",
+          "paragraphs": [
+            "Read the official programme, scholarship, employer or professional-body page for the current cycle. Record the access date, the exact requirement, who it applies to and what remains unknown.",
+            "Boundary: Planning hours as analysis, preparation and reflection components. The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff."
+          ],
+          "bullets": [
+            "Do not count an unawarded scholarship as funding.",
+            "Do not present a portfolio, online course or simulator as certification or safety authorization."
+          ]
+        },
+        {
+          "id": "practice",
+          "heading": "Worked planning example",
+          "paragraphs": [
+            "[object Object]; [object Object]; [object Object].",
+            "[object Object] → [object Object] → [object Object].",
+            "The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "The same decision discipline helps compare hydrography, subsea operations, marine robotics, ocean observation, GIS, remote sensing, AI and scientific research.",
+            "For sea-based roles, add field, vessel, shift, health, safety, equipment and authorization questions to a data-science portfolio."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional and financial boundary",
+          "paragraphs": [
+            "D24 is a research and planning aid. It does not promise admission, scholarships, employment, income, certification, visa approval or investment returns.",
+            "For current facts, follow the official notice and ask the responsible admissions office, employer, supervisor, regulator or qualified financial professional."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "A good internship or project has a defined question, supervisor, artifact, feedback loop, source boundary and permission to describe the result. Yeh practitioner lesson evidence, eligibility, supervision, cost aur uncertainty ko separate rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Work, evidence aur decision context",
+          "paragraphs": [
+            "A good internship or project has a defined question, supervisor, artifact, feedback loop, source boundary and permission to describe the result.",
+            "Career record tab strong hota hai jab actual work, workplace, sea exposure, programming, hardware, qualification, training, physical context, entry pathway aur limitations name kiye jaate hain, sirf prestige label nahi."
+          ],
+          "bullets": [
+            "Ek vacancy ko universal rule mat samjho.",
+            "Demonstrated skill, supervised competence, employer eligibility aur regulated authorization ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Source aur uncertainty workflow",
+          "paragraphs": [
+            "Current cycle ke official programme, scholarship, employer ya professional-body page ko padho. Access date, exact requirement, kis par apply hota hai aur kya unknown hai, record karo.",
+            "Boundary: Planning hours as analysis, preparation and reflection components. The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff."
+          ],
+          "bullets": [
+            "Unawarded scholarship ko funding mein count mat karo.",
+            "Portfolio, online course ya simulator ko certification ya safety authorization mat batao."
+          ]
+        },
+        {
+          "id": "practice",
+          "heading": "Worked planning example",
+          "paragraphs": [
+            "[object Object]; [object Object]; [object Object].",
+            "[object Object] → [object Object] → [object Object].",
+            "The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Yahi decision discipline hydrography, subsea operations, marine robotics, ocean observation, GIS, remote sensing, AI aur scientific research compare karne mein help karti hai.",
+            "Sea-based roles ke liye data-science portfolio mein field, vessel, shift, health, safety, equipment aur authorization questions add karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional aur financial boundary",
+          "paragraphs": [
+            "D24 research aur planning aid hai. Yeh admission, scholarship, employment, income, certification, visa approval ya investment returns promise nahi karta.",
+            "Current facts ke liye official notice follow karo aur admissions office, employer, supervisor, regulator ya qualified financial professional se verify karo."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "evidence",
+      "definition": {
+        "en": "A visible artifact, record, result or supervised observation that supports a claim.",
+        "hinglish": "A visible artifact, record, result or supervised observation that supports a claim."
+      }
+    },
+    {
+      "term": "eligibility",
+      "definition": {
+        "en": "The conditions a programme, scholarship, employer or authority says an applicant must meet.",
+        "hinglish": "The conditions a programme, scholarship, employer or authority says an applicant must meet."
+      }
+    },
+    {
+      "term": "supervised competence",
+      "definition": {
+        "en": "Performance demonstrated under qualified supervision within a defined system.",
+        "hinglish": "Performance demonstrated under qualified supervision within a defined system."
+      }
+    },
+    {
+      "term": "runway",
+      "definition": {
+        "en": "A personal planning estimate of how long declared resources support declared essential costs.",
+        "hinglish": "A personal planning estimate of how long declared resources support declared essential costs."
+      }
+    },
+    {
+      "term": "transferable skill",
+      "definition": {
+        "en": "A capability that can move between domains only after the new domain’s assumptions and gaps are checked.",
+        "hinglish": "A capability that can move between domains only after the new domain’s assumptions and gaps are checked."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D24-M05-CYCLE",
+      "latex": "H=A+P+R",
+      "caption": {
+        "en": "Planning hours as analysis, preparation and reflection components.",
+        "hinglish": "Planning hours as analysis, preparation and reflection components."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "H",
+          "name": {
+            "en": "total hours",
+            "hinglish": "total hours"
+          },
+          "unit": "hours",
+          "meaning": {
+            "en": "Declared planning and delivery hours.",
+            "hinglish": "Declared planning and delivery hours."
+          }
+        },
+        {
+          "symbol": "A",
+          "name": {
+            "en": "analysis",
+            "hinglish": "analysis"
+          },
+          "unit": "hours",
+          "meaning": {
+            "en": "Technical work hours.",
+            "hinglish": "Technical work hours."
+          }
+        },
+        {
+          "symbol": "P",
+          "name": {
+            "en": "preparation",
+            "hinglish": "preparation"
+          },
+          "unit": "hours",
+          "meaning": {
+            "en": "Reading, setup and communication hours.",
+            "hinglish": "Reading, setup and communication hours."
+          }
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "en": "reflection",
+            "hinglish": "reflection"
+          },
+          "unit": "hours",
+          "meaning": {
+            "en": "Documentation and limitation-review hours.",
+            "hinglish": "Documentation and limitation-review hours."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D24-M05",
+      "title": {
+        "en": "Small project plan",
+        "hinglish": "Small project plan"
+      },
+      "knownValues": [
+        {
+          "en": "Analysis A = 8 h",
+          "hinglish": "Analysis A = 8 h"
+        },
+        {
+          "en": "Preparation P = 4 h",
+          "hinglish": "Preparation P = 4 h"
+        },
+        {
+          "en": "Reflection R = 2 h",
+          "hinglish": "Reflection R = 2 h"
+        }
+      ],
+      "steps": [
+        {
+          "en": "H = A + P + R",
+          "hinglish": "H = A + P + R"
+        },
+        {
+          "en": "H = 8 + 4 + 2",
+          "hinglish": "H = 8 + 4 + 2"
+        },
+        {
+          "en": "H = 14 h",
+          "hinglish": "H = 14 h"
+        }
+      ],
+      "result": {
+        "en": "H = 14 planned hours",
+        "hinglish": "H = 14 planned hours"
+      },
+      "interpretation": {
+        "en": "The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff.",
+        "hinglish": "The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff."
+      },
+      "significantFigures": {
+        "en": "Report the inputs, assumptions and an appropriate level of precision.",
+        "hinglish": "Report the inputs, assumptions and an appropriate level of precision."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D24-M05",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a career decision to evidence, constraints and a review boundary.",
+        "hinglish": "Visual ko career decision ko evidence, constraints aur review boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Project evidence needs supervision and closure",
+        "hinglish": "Project evidence needs supervision and closure"
+      },
+      "altText": {
+        "en": "Simplified Projects, Internships and Research Literacy career-planning visual.",
+        "hinglish": "Projects, Internships and Research Literacy ka simplified career-planning visual."
+      },
+      "staticFallback": {
+        "en": "This visual is a project-planning abstraction; it is not an internship offer or research approval.",
+        "hinglish": "This visual is a project-planning abstraction; it is not an internship offer or research approval."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; date-sensitive claims remain source-scoped.",
+      "animationId": "ANIM-D24-M05"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D24-M05",
+      "type": "portfolio-evidence",
+      "title": {
+        "en": "Project evidence needs supervision and closure",
+        "hinglish": "Project evidence needs supervision and closure"
+      },
+      "mechanism": {
+        "en": "Project evidence needs supervision and closure is a structured way to connect a career decision to evidence, constraints and a review boundary.",
+        "hinglish": "Project evidence needs supervision and closure is a structured way to connect a career decision to evidence, constraints and a review boundary."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D24-M05-F1",
+          "label": {
+            "en": "question",
+            "hinglish": "question"
+          },
+          "detail": {
+            "en": "question: identify the evidence, decision or limitation shown here.",
+            "hinglish": "question: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D24-M05-F2",
+          "label": {
+            "en": "supervisor",
+            "hinglish": "supervisor"
+          },
+          "detail": {
+            "en": "supervisor: identify the evidence, decision or limitation shown here.",
+            "hinglish": "supervisor: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D24-M05-F3",
+          "label": {
+            "en": "artifact",
+            "hinglish": "artifact"
+          },
+          "detail": {
+            "en": "artifact: identify the evidence, decision or limitation shown here.",
+            "hinglish": "artifact: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D24-M05-F4",
+          "label": {
+            "en": "handoff",
+            "hinglish": "handoff"
+          },
+          "detail": {
+            "en": "handoff: identify the evidence, decision or limitation shown here.",
+            "hinglish": "handoff: yahan evidence, decision ya limitation identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the static frame or step controls; continuous motion is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous motion optional hai."
+      },
+      "staticFallback": {
+        "en": "This visual is a project-planning abstraction; it is not an internship offer or research approval.",
+        "hinglish": "This visual is a project-planning abstraction; it is not an internship offer or research approval."
+      },
+      "limitations": [
+        {
+          "en": "Career pathways, admissions, funding, employer needs and financial conditions change; a current official page controls.",
+          "hinglish": "Career pathways, admissions, funding, employer needs aur financial conditions change karte hain; current official page control karti hai."
+        },
+        {
+          "en": "This visual is a planning aid and does not predict admission, employment, income, certification or investment results.",
+          "hinglish": "Yeh visual planning aid hai; admission, employment, income, certification ya investment results predict nahi karta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Use this planning method to compare a hydrography, robotics, data, research, astronomy, aviation or space pathway without claiming automatic eligibility.",
+      "hinglish": "Is planning method ko hydrography, robotics, data, research, astronomy, aviation ya space pathway compare karne ke liye use karo bina automatic eligibility claim ke."
+    },
+    {
+      "en": "Pair every attractive outcome with a next evidence action: a project, source check, supervisor conversation or current application notice.",
+      "hinglish": "Har attractive outcome ke saath next evidence action jodo: project, source check, supervisor conversation ya current application notice."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "A dated source log, CV, portfolio repository, notebook, technical report, skill matrix, budget sheet and application tracker.",
+      "hinglish": "Dated source log, CV, portfolio repository, notebook, technical report, skill matrix, budget sheet aur application tracker."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A degree title guarantees a job, scholarship or professional qualification.",
+        "hinglish": "Degree title job, scholarship ya professional qualification guarantee karta hai."
+      },
+      "correction": {
+        "en": "Outcomes depend on current requirements, evidence, competition, supervision, funding, geography and the applicant’s own circumstances.",
+        "hinglish": "Outcome current requirements, evidence, competition, supervision, funding, geography aur applicant ki circumstances par depend karta hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "The highest salary target is the best career decision.",
+        "hinglish": "Highest salary target hi best career decision hota hai."
+      },
+      "correction": {
+        "en": "Consider learning, safety, health, supervision, portability, values, financial sustainability and evidence of real demand.",
+        "hinglish": "Learning, safety, health, supervision, portability, values, financial sustainability aur real demand ka evidence consider karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "All career, admission, scholarship, employer and financial statements are date-sensitive; source records carry the last checked date.",
+      "hinglish": "Career, admission, scholarship, employer aur financial statements date-sensitive hain; source records last checked date carry karte hain."
+    },
+    {
+      "en": "The numerical examples use declared teaching inputs and do not represent a market statistic, admission probability, salary or investment return.",
+      "hinglish": "Numerical examples declared teaching inputs use karte hain; yeh market statistic, admission probability, salary ya investment return represent nahi karte."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "D24 is an educational planning system; it does not provide legal, immigration, medical, career-placement or financial advice.",
+      "hinglish": "D24 educational planning system hai; legal, immigration, medical, career-placement ya financial advice provide nahi karta."
+    },
+    {
+      "en": "All D24 packages remain needs-verification until human review checks official-page mappings, dates, translations, accessibility and scope.",
+      "hinglish": "Official-page mappings, dates, translations, accessibility aur scope human review hone tak sab D24 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine Data Scientist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Connects evidence, reproducible computation and realistic transition choices.",
+        "hinglish": "Evidence, reproducible computation aur realistic transition choices ko connect karta hai."
+      }
+    },
+    {
+      "role": "Marine Robotics Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Clarifies systems skills, supervised operations and hardware/software boundaries.",
+        "hinglish": "Systems skills, supervised operations aur hardware/software boundaries clarify karta hai."
+      }
+    },
+    {
+      "role": "Hydrographic Surveyor",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Shows why geodesy, field practice, QA and marine evidence must supplement data skills.",
+        "hinglish": "Geodesy, field practice, QA aur marine evidence ko data skills ke saath supplement karna samjhata hai."
+      }
+    },
+    {
+      "role": "Ocean Research Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Links higher study, research evidence and communication to ocean questions.",
+        "hinglish": "Higher study, research evidence aur communication ko ocean questions se jodta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D24-M05-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Projects, Internships and Research Literacy.",
+        "hinglish": "Projects, Internships and Research Literacy ka worked-example result calculate karo."
+      },
+      "answer": 14,
+      "unit": "hours",
+      "tolerance": 0.014,
+      "explanation": {
+        "en": "The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff.",
+        "hinglish": "The reflection block protects against shipping a result without provenance, limitations or a reproducible handoff."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "ASSESS-D24-M05-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one current source, one uncertainty and one professional boundary for this career decision.",
+        "hinglish": "Is career decision ke liye ek current source, ek uncertainty aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names the current official notice, what is still uncertain and what requires supervised or authorized practice.",
+        "hinglish": "Strong answer current official notice, jo uncertain hai aur supervised ya authorized practice ki requirement name karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Career decisions should be evidence-led, source-dated and explicit about uncertainty.",
+      "AI/Data Science skills transfer only when marine, technical, safety, admission and professional gaps are addressed.",
+      "No employment, scholarship, income or investment outcome is guaranteed."
+    ],
+    "hinglish": [
+      "Career decisions evidence-led, source-dated aur uncertainty ke saath explicit hone chahiye.",
+      "AI/Data Science skills tab transfer hoti hain jab marine, technical, safety, admission aur professional gaps address kiye jaate hain.",
+      "Koi employment, scholarship, income ya investment outcome guaranteed nahi hai."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D24-M05-1",
+      "front": {
+        "en": "Eligibility",
+        "hinglish": "Eligibility"
+      },
+      "back": {
+        "en": "The current conditions stated by the responsible programme, employer, scholarship or authority.",
+        "hinglish": "The current conditions stated by the responsible programme, employer, scholarship or authority."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "FC-D24-M05-2",
+      "front": {
+        "en": "Portfolio",
+        "hinglish": "Portfolio"
+      },
+      "back": {
+        "en": "Evidence plus context, method, result, limitation and reproducibility.",
+        "hinglish": "Evidence plus context, method, result, limitation and reproducibility."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    },
+    {
+      "id": "FC-D24-M05-3",
+      "front": {
+        "en": "Runway",
+        "hinglish": "Runway"
+      },
+      "back": {
+        "en": "A personal planning ratio based on declared resources and essential costs.",
+        "hinglish": "A personal planning ratio based on declared resources and essential costs."
+      },
+      "sourceRequirement": "Verify the current admission notice, scholarship call, employer posting, training rule or financial regulation before acting; this lesson is educational career guidance, not an admission, employment, certification or investment promise."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D24-MBARI",
+      "authority": "MBARI",
+      "title": "Careers and internships",
+      "urlOrDoi": "https://www.mbari.org/about/careers/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D24-MBARI",
+        "D24-ROLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "MBARI describes ocean-technology research, internships and career pathways; specific projects, visas and deadlines vary.",
+        "hinglish": "MBARI describes ocean-technology research, internships and career pathways; specific projects, visas and deadlines vary."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D24-INCOIS",
+      "authority": "INCOIS",
+      "title": "Vacancies and research opportunities",
+      "urlOrDoi": "https://vacancies.incois.gov.in/jobs/index.jsp",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D24-INCOIS",
+        "D24-ROLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "INCOIS vacancies are advertisement-specific. Internship completion does not guarantee employment.",
+        "hinglish": "INCOIS vacancies are advertisement-specific. Internship completion does not guarantee employment."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D24 source candidates were checked against official university, scholarship, employer and public-institution pages. Human review must verify dates, claim scope, bilingual naturalness, accessibility and financial/career boundaries."
+  },
+  "relatedLessonIds": [
+    "D15-L4-M11-C01-L01",
+    "D20-L2-M05-C01-L01",
+    "D14-L4-M11-C01-L01",
+    "D03-L4-M11-C01-L01"
+  ]
+}

@@ -2,74 +2,73 @@
 
 **From the Abyss to the Cosmos.**
 
-## Phase 04 status
+## Current status
 
-The PELAGOS visual identity, responsive application shell, schema-driven lesson engine and local-first learning infrastructure are implemented. Five substantive reference lessons are available with `needs-verification` status; the rest of the curriculum remains governed by the Phase 01 blueprint.
+Phase 30 production audit: `PASS_WITH_REVIEW`. The repository contains 24 departments, 264 authored bilingual lessons, 24 practical projects, 264 animations, 126 bounded laboratories, 550 assessments, 792 flashcards and 856 reference records. No scientific claim is marked approved; PELAGOS is an educational platform, not an accredited or operational system.
 
-The repository includes:
+The audit report is [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md). It records the exact checks, bundle warnings and remaining release gates.
 
-- all 24 departments and four learning levels;
-- a generated curriculum manifest with stable module, chapter and lesson blueprint IDs;
-- prerequisites, study estimates, career relevance and source requirements;
-- a validated dependency graph;
-- a JSON Schema content contract;
-- IndexedDB user-data and migration design;
-- route, component, offline, asset and testing architecture;
-- project governance, scientific review and safety boundaries.
-- a responsive React/TypeScript/Vite shell with dark abyss and academic reading modes;
-- original SVG wordmark, favicon and procedural ocean-to-cosmos landing scene;
-- department directory, department blueprint pages, academic navigation, local search, settings and design-system demonstration;
-- unit and Playwright shell tests.
-- five bilingual reference lessons with KaTeX, animations, assessments and flashcards;
-- native IndexedDB progress, sessions, notes, bookmarks, goals, backups and migration boundary;
-- dashboard, planner, prerequisite-aware recommendations and explicit offline department package controls;
-- installable web app metadata, versioned service-worker caches and offline fallback.
+## Included
 
-No lesson is published yet. Inventory entries are not placeholders for learner-facing pages; they are authoring contracts that must be replaced by reviewed bilingual content in later batches.
+- Schema-driven curriculum, lessons, equations, worked examples, assessments, flashcards, references and projects.
+- English, Hinglish and bilingual reading modes with KaTeX equations.
+- Original responsive shell, dark abyss/academic reading modes, search, department directory, academic navigation, notes/bookmarks and design-system demonstration.
+- IndexedDB progress, study time, quiz/exam attempts, goals, notes, bookmarks, flashcard scheduling, offline packages and backup/recovery.
+- PWA metadata, offline fallback, versioned service-worker caches and GitHub Pages deployment configuration.
+- Local assessment centre, learning intelligence and offline study assistant; optional AI tutor is disabled by default.
 
-## Start with the project
+## Local installation
 
-- [AGENTS.md](AGENTS.md) — permanent implementation and safety rules.
-- [PROJECT_BIBLE.md](PROJECT_BIBLE.md) — mission, boundaries and product decisions.
-- [PROJECT_STATE.md](PROJECT_STATE.md) — actual phase status and next action.
-- [CURRICULUM.md](CURRICULUM.md) — curriculum contract and validation commands.
-- [curriculum/manifest.json](curriculum/manifest.json) — generated complete inventory.
-- [curriculum/dependency-graph.json](curriculum/dependency-graph.json) — machine-readable dependency graph.
-- [DEPENDENCY_GRAPH.md](DEPENDENCY_GRAPH.md) — human-readable graph rationale.
-- [content/schema.json](content/schema.json) — validated content schema.
-- [data/INDEXEDDB_SCHEMA.md](data/INDEXEDDB_SCHEMA.md) — local learner-data design.
-- [ARCHITECTURE.md](ARCHITECTURE.md) — routes, components, offline, assets and tests.
-- [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) — visual tokens, modes and accessibility direction.
-- [CONTENT_STANDARDS.md](CONTENT_STANDARDS.md) — lesson and assessment standards.
-- [SOURCES.md](SOURCES.md) — evidence strategy and source families.
-- [REVIEW_QUEUE.md](REVIEW_QUEUE.md) — unresolved scientific and product claims.
-- [TASKS.md](TASKS.md) — Phase 02 and later backlog.
-- [VALIDATION.md](VALIDATION.md) — actual checks and limitations.
-
-## Development and validation commands
-
-Install and run the shell with:
+Requirements: Node.js 22 or newer and npm.
 
 ```sh
-npm install
+git clone <repository-url>
+cd PELAGOS
+npm ci
 npm run dev
-npm run typecheck
-npm run lint
-npm test
-npm run build
-npm run test:e2e
 ```
 
-The curriculum validators remain available through the Node.js runtime:
+Open the local URL printed by Vite. Learner data stays in the browser’s IndexedDB; no login or backend is required.
+
+## Validation commands
 
 ```sh
-node scripts/generate-curriculum.mjs
+npm run typecheck
+npm run lint
+npm test -- --run
+npm run audit:production
+npm run build
+npm run test:e2e
 node scripts/validate-curriculum.mjs
 node scripts/validate-dependency-graph.mjs
 node scripts/validate-content-schema.mjs
+node scripts/validate-assessment-integration.mjs
 ```
 
-## Scientific and professional boundary
+The Playwright suite starts a local production preview. Its network-disabled tests cover cached lessons, offline packages and local backup/recovery. Manual accessibility, scientific review and real deployed-origin tests remain necessary.
 
-PELAGOS is an independent educational resource. It is not accredited, does not provide professional certification or operational navigation, and does not replace supervised training for diving, submersibles, offshore work, aviation, electrical systems or pressure systems.
+## GitHub Pages
 
+The workflow at `.github/workflows/deploy-pages.yml` builds with `VITE_BASE_PATH=/PELAGOS/`, runs typecheck/lint/unit tests, uploads `dist` and deploys through GitHub Pages. Enable Pages for **GitHub Actions** in repository settings. The current `404.html` assumes the repository name is `PELAGOS`; change its `base` constant if the repository is renamed.
+
+For a local base-path build:
+
+```sh
+VITE_BASE_PATH=/PELAGOS/ npm run build
+```
+
+The build must be smoke-tested after deployment, especially deep-link refreshes, service-worker updates and a fresh offline install.
+
+## Documentation
+
+- [PROJECT_STATE.md](PROJECT_STATE.md) — current checkpoint and exact next action.
+- [ARCHITECTURE.md](ARCHITECTURE.md) — routes, components, offline/PWA and performance boundaries.
+- [CONTENT_STANDARDS.md](CONTENT_STANDARDS.md) — lesson and assessment requirements.
+- [SOURCES.md](SOURCES.md) — evidence and licensing policy.
+- [REVIEW_QUEUE.md](REVIEW_QUEUE.md) — unresolved claims and release gates.
+- [VALIDATION.md](VALIDATION.md) — actual validation history.
+- [SIMULATION_MODELS.md](SIMULATION_MODELS.md) — model contracts and limitations.
+
+## Professional boundary
+
+PELAGOS does not provide professional certification, navigation guidance, diving or emergency procedures, pressure-hull/electrical construction instructions, flight training, vehicle piloting, safety authorization, admissions guarantees, salary forecasts or investment guarantees. Educational models and automated assessments require qualified human review for real decisions.

@@ -7,10 +7,13 @@ import { SearchDialog } from './SearchDialog';
 
 const navItems = [
   { href: '/dashboard', label: 'Dashboard' },
+  { href: '/exams', label: 'Assessments' },
   { href: '/curriculum', label: 'Curriculum' },
   { href: '/departments', label: 'Departments' },
+  { href: '/careers', label: 'Careers' },
   { href: '/labs', label: 'Laboratories' },
   { href: '/library', label: 'Library' },
+  { href: '/offline-assistant', label: 'Study assistant' },
 ];
 
 export function AppNavigation() {

@@ -1,0 +1,619 @@
+{
+  "contentType": "lesson",
+  "id": "D22-L2-M05-C01-L01",
+  "title": {
+    "en": "Propulsion and Performance",
+    "hinglish": "Propulsion aur performance"
+  },
+  "departmentId": "D22",
+  "levelId": "D22-L2",
+  "moduleId": "D22-L2-M05",
+  "chapterId": "D22-L2-M05-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 55,
+  "prerequisites": [
+    {
+      "id": "D22-L2-M04-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D22 lesson supplies the aircraft, force, systems, aerodynamics, navigation, control or evidence vocabulary needed here.",
+        "hinglish": "Preceding D22 lesson yahan aircraft, force, systems, aerodynamics, navigation, control ya evidence vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Propulsion and Performance using a unit-aware concept, a system or observation method and an explicit limitation.",
+      "hinglish": "Propulsion aur performance ko unit-aware concept, system ya observation method aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is measured, calculated, modelled or regulated.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity measured, calculated, modelled ya regulated hai."
+    },
+    {
+      "en": "Connect the topic to marine exploration or an aviation career while naming the professional boundary.",
+      "hinglish": "Topic ko marine exploration ya aviation career se connect karo aur professional boundary name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Compare propellers, piston engines, turbofans, turbojets, electric propulsion and hybrid concepts through thrust, power, drag, energy and mission trade-offs. This practitioner lesson keeps physics, measurement, model assumptions, professional training and operational boundaries visible.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Compare propellers, piston engines, turbofans, turbojets, electric propulsion and hybrid concepts through thrust, power, drag, energy and mission trade-offs.",
+            "Propulsion changes stored energy into thrust or shaft power. A propeller accelerates a larger mass of air by a smaller velocity change than a simple jet idealization, while real propulsive efficiency depends on advance ratio, losses and installation. Aircraft performance is not one number: climb, cruise, range, endurance, takeoff and payload produce different trade-offs. Thrust-to-weight is a dimensionless comparison, but it does not by itself determine safe performance."
+          ],
+          "bullets": [
+            "Define the reference frame, unit and aircraft or flow condition before interpreting a result.",
+            "Separate measured quantity, derived estimate, simplified model, operational rule and professional qualification."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems and uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence may come from an instrument, wind-tunnel or flight-test record, simulation, certification document, weather product or research paper. The sensor, calibration, time, reference frame, configuration and uncertainty remain part of the result.",
+            "Model boundary: The performance ratio is a screening metric. Real performance requires propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification and test evidence."
+          ],
+          "bullets": [
+            "A clean diagram or instrument display is not automatically a validated measurement.",
+            "A simulator can build intuition without authorizing an aircraft, UAV, pilot, engineer or air-traffic decision."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: propulsion choices in survey aircraft, ships, AUVs and ROVs all trade energy density, acoustic or environmental impact, payload, endurance, reliability and maintenance.",
+            "The transferable habit is systems thinking: connect vehicle physics, sensor data, environmental conditions, human roles and evidence before making a claim."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary and next practice",
+          "paragraphs": [
+            "The performance ratio is a screening metric. Real performance requires propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification and test evidence.",
+            "When a topic touches flight, maintenance, airspace, weather or safety, use the applicable regulator, approved organization and supervised training pathway. This platform remains an academic primer."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Propellers, piston engines, turbofans, turbojets, electric propulsion aur hybrid concepts ko thrust, power, drag, energy aur mission trade-offs ke through compare karo. Yeh practitioner lesson physics, measurement, model assumptions, professional training aur operational boundaries ko visible rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Propellers, piston engines, turbofans, turbojets, electric propulsion aur hybrid concepts ko thrust, power, drag, energy aur mission trade-offs ke through compare karo.",
+            "Propulsion stored energy ko thrust ya shaft power mein change karta hai. Propeller simple jet idealization ke comparison mein larger air mass ko smaller velocity change se accelerate karta hai, par real propulsive efficiency advance ratio, losses aur installation par depend karti hai. Aircraft performance ek number nahi: climb, cruise, range, endurance, takeoff aur payload different trade-offs create karte hain. Thrust-to-weight dimensionless comparison hai, par akela safe performance determine nahi karta."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle reference frame, unit aur aircraft ya flow condition define karo.",
+            "Measured quantity, derived estimate, simplified model, operational rule aur professional qualification ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems aur uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence instrument, wind-tunnel ya flight-test record, simulation, certification document, weather product ya research paper se aa sakta hai. Sensor, calibration, time, reference frame, configuration aur uncertainty result ka part rehte hain.",
+            "Model boundary: Performance ratio screening metric hai. Real performance ke liye propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification aur test evidence chahiye."
+          ],
+          "bullets": [
+            "Clean diagram ya instrument display automatically validated measurement nahi hota.",
+            "Simulator intuition build kar sakta hai par aircraft, UAV, pilot, engineer ya air-traffic decision authorize nahi karta."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: survey aircraft, ships, AUVs aur ROVs mein propulsion choices energy density, acoustic/environmental impact, payload, endurance, reliability aur maintenance trade karti hain.",
+            "Transferable habit systems thinking hai: claim se pehle vehicle physics, sensor data, environmental conditions, human roles aur evidence ko connect karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary aur next practice",
+          "paragraphs": [
+            "Performance ratio screening metric hai. Real performance ke liye propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification aur test evidence chahiye.",
+            "Flight, maintenance, airspace, weather ya safety topic ke liye applicable regulator, approved organization aur supervised training pathway use karo. Yeh platform academic primer hi hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "airfoil",
+      "definition": {
+        "en": "A wing or blade cross-section used to study the flow and force response of a surface.",
+        "hinglish": "A wing or blade cross-section used to study the flow and force response of a surface."
+      }
+    },
+    {
+      "term": "angle of attack",
+      "definition": {
+        "en": "The angle between a reference chord line and the relative flow direction.",
+        "hinglish": "The angle between a reference chord line and the relative flow direction."
+      }
+    },
+    {
+      "term": "airspeed",
+      "definition": {
+        "en": "Speed of an aircraft relative to the surrounding air, distinct from ground speed.",
+        "hinglish": "Speed of an aircraft relative to the surrounding air, distinct from ground speed."
+      }
+    },
+    {
+      "term": "avionics",
+      "definition": {
+        "en": "Electronic systems used for communication, navigation, sensing, display and control.",
+        "hinglish": "Electronic systems used for communication, navigation, sensing, display and control."
+      }
+    },
+    {
+      "term": "inertial navigation",
+      "definition": {
+        "en": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time.",
+        "hinglish": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time."
+      }
+    },
+    {
+      "term": "stability",
+      "definition": {
+        "en": "The tendency of a vehicle to resist a disturbance or develop a restoring response.",
+        "hinglish": "The tendency of a vehicle to resist a disturbance or develop a restoring response."
+      }
+    },
+    {
+      "term": "flight control surface",
+      "definition": {
+        "en": "An aerodynamic surface that changes a force or moment to influence aircraft motion.",
+        "hinglish": "An aerodynamic surface that changes a force or moment to influence aircraft motion."
+      }
+    },
+    {
+      "term": "safety management system",
+      "definition": {
+        "en": "An organized approach to identifying hazards, managing risk and improving safety performance.",
+        "hinglish": "An organized approach to identifying hazards, managing risk and improving safety performance."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D22-M05-TW",
+      "latex": "T/W=\\frac{T}{W}",
+      "caption": {
+        "en": "Thrust-to-weight ratio for a declared state.",
+        "hinglish": "Thrust-to-weight ratio for a declared state."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": {
+            "en": "thrust",
+            "hinglish": "thrust"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "Propulsive force component.",
+            "hinglish": "Propulsive force component."
+          }
+        },
+        {
+          "symbol": "W",
+          "name": {
+            "en": "weight",
+            "hinglish": "weight"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "Force due to gravity.",
+            "hinglish": "Gravity ki wajah se force."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D22-M05",
+      "title": {
+        "en": "Thrust-to-weight screening ratio",
+        "hinglish": "Thrust-to-weight screening ratio"
+      },
+      "knownValues": [
+        {
+          "en": "Thrust",
+          "hinglish": "T = 20,000 N"
+        },
+        {
+          "en": "Weight",
+          "hinglish": "W = 100,000 N"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Divide",
+          "hinglish": "T/W = 20,000 / 100,000"
+        },
+        {
+          "en": "Report",
+          "hinglish": "T/W = 0.20"
+        }
+      ],
+      "result": {
+        "en": "T/W = 0.20",
+        "hinglish": "T/W = 0.20"
+      },
+      "interpretation": {
+        "en": "This ratio does not establish climb, runway, handling or certification performance.",
+        "hinglish": "Yeh ratio climb, runway, handling ya certification performance establish nahi karta."
+      },
+      "significantFigures": {
+        "en": "Report the aircraft state and whether thrust is static or flight-condition dependent.",
+        "hinglish": "Report the aircraft state and whether thrust is static or flight-condition dependent."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D22-M05",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect an aeronautical mechanism to its measurement, model and professional boundary.",
+        "hinglish": "Visual ko aeronautical mechanism ko measurement, model aur professional boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Propulsion and performance",
+        "hinglish": "Propulsion and performance"
+      },
+      "altText": {
+        "en": "Simplified Propulsion and Performance aviation visual.",
+        "hinglish": "Propulsion aur performance ka simplified aviation visual."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; aviation source scope is listed in lesson references.",
+      "animationId": "ANIM-D22-PROPULSION"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D22-PROPULSION",
+      "type": "propulsion-performance",
+      "title": {
+        "en": "Propulsion and performance",
+        "hinglish": "Propulsion and performance"
+      },
+      "mechanism": {
+        "en": "Propulsion supplies thrust or shaft power while the aircraft trades mass, drag, altitude, speed, energy and mission requirements.",
+        "hinglish": "Propulsion supplies thrust or shaft power while the aircraft trades mass, drag, altitude, speed, energy and mission requirements."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D22-PROPULSION-F1",
+          "label": {
+            "en": "energy",
+            "hinglish": "energy"
+          },
+          "detail": {
+            "en": "energy: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "energy: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D22-PROPULSION-F2",
+          "label": {
+            "en": "thrust",
+            "hinglish": "thrust"
+          },
+          "detail": {
+            "en": "thrust: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "thrust: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D22-PROPULSION-F3",
+          "label": {
+            "en": "drag",
+            "hinglish": "drag"
+          },
+          "detail": {
+            "en": "drag: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "drag: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D22-PROPULSION-F4",
+          "label": {
+            "en": "performance",
+            "hinglish": "performance"
+          },
+          "detail": {
+            "en": "performance: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "performance: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use a static frame or step controls; continuous animation is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous animation optional hai."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Aircraft configurations, atmospheric conditions and control laws vary; this visual uses a declared teaching abstraction.",
+          "hinglish": "Aircraft configurations, atmospheric conditions aur control laws vary karte hain; visual declared teaching abstraction use karta hai."
+        },
+        {
+          "en": "A real aviation claim requires an applicable aircraft manual, regulator or validated engineering source.",
+          "hinglish": "Real aviation claim ke liye applicable aircraft manual, regulator ya validated engineering source chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine connection: propulsion choices in survey aircraft, ships, AUVs and ROVs all trade energy density, acoustic or environmental impact, payload, endurance, reliability and maintenance.",
+      "hinglish": "Marine connection: survey aircraft, ships, AUVs aur ROVs mein propulsion choices energy density, acoustic/environmental impact, payload, endurance, reliability aur maintenance trade karti hain."
+    },
+    {
+      "en": "Use this idea with marine instruments, sonar, hydrographic surveys, satellite observations and autonomous vehicles only after checking domain assumptions and qualified oversight.",
+      "hinglish": "Is idea ko marine instruments, sonar, hydrographic surveys, satellite observations aur autonomous vehicles ke saath use karne se pehle domain assumptions aur qualified oversight check karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger and approved technical documentation.",
+      "hinglish": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger aur approved technical documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Airspeed, heading and altitude are simply what a display says.",
+        "hinglish": "Airspeed, heading aur altitude sirf display par jo dikh raha hai wahi hote hain."
+      },
+      "correction": {
+        "en": "A display is an estimate produced by sensors, calibration, models, reference frames and software; it needs context and fault awareness.",
+        "hinglish": "Display sensors, calibration, models, reference frames aur software se bani estimate hai; context aur fault awareness chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a certificate page makes a learner ready to operate an aircraft.",
+        "hinglish": "Simulator ya certificate page learner ko aircraft operate karne ke liye ready bana deta hai."
+      },
+      "correction": {
+        "en": "Operational readiness requires aircraft-specific, supervised, regulated training and authorization; PELAGOS teaches concepts only.",
+        "hinglish": "Operational readiness ke liye aircraft-specific, supervised, regulated training aur authorization chahiye; PELAGOS sirf concepts teach karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Numerical examples use declared teaching constants and simplified models; they are not aircraft-specific performance data.",
+      "hinglish": "Numerical examples declared teaching constants aur simplified models use karte hain; yeh aircraft-specific performance data nahi hain."
+    },
+    {
+      "en": "Aviation rules, licences, weather products and technical standards are jurisdiction- and date-sensitive and require current official verification.",
+      "hinglish": "Aviation rules, licences, weather products aur technical standards jurisdiction aur date-sensitive hain; current official verification chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The performance ratio is a screening metric. Real performance requires propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification and test evidence.",
+      "hinglish": "Performance ratio screening metric hai. Real performance ke liye propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification aur test evidence chahiye."
+    },
+    {
+      "en": "All D22 packages remain needs-verification until human review checks aeronautical claims, equations, source passages, translations, accessibility, aviation safety and marine-boundary wording.",
+      "hinglish": "Aeronautical claims, equations, source passages, translations, accessibility, aviation safety aur marine-boundary wording human review hone tak sab D22 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Pilot",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Requires supervised, accredited flight training, medical and regulatory pathways outside PELAGOS.",
+        "hinglish": "Pilot banne ke liye supervised, accredited flight training, medical aur regulatory pathways chahiye; PELAGOS unka substitute nahi hai."
+      }
+    },
+    {
+      "role": "Aeronautical Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses mechanics, fluids, structures, propulsion, stability, testing and evidence-based design.",
+        "hinglish": "Mechanics, fluids, structures, propulsion, stability, testing aur evidence-based design use karta hai."
+      }
+    },
+    {
+      "role": "Avionics / Flight-Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses sensors, navigation, control, data buses, software assurance and verification.",
+        "hinglish": "Sensors, navigation, control, data buses, software assurance aur verification use karta hai."
+      }
+    },
+    {
+      "role": "UAV / Autonomy Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses aircraft dynamics, embedded systems, perception, mission planning and risk analysis.",
+        "hinglish": "Aircraft dynamics, embedded systems, perception, mission planning aur risk analysis use karta hai."
+      }
+    },
+    {
+      "role": "Marine Scientist or Survey Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Supports aerial observation, remote sensing, logistics and interpreting aircraft-collected data.",
+        "hinglish": "Aerial observation, remote sensing, logistics aur aircraft-collected data interpretation ko support karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D22-M05-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Propulsion and Performance.",
+        "hinglish": "Propulsion aur performance ka worked-example result calculate karo."
+      },
+      "answer": 0.2,
+      "unit": "ratio",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "This ratio does not establish climb, runway, handling or certification performance.",
+        "hinglish": "Yeh ratio climb, runway, handling ya certification performance establish nahi karta."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "ASSESS-D22-M05-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one evidence limitation and one professional boundary for this aviation topic.",
+        "hinglish": "Is aviation topic ki ek evidence limitation aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies assumptions, source scope, uncertainty, aircraft-specific data, regulator or supervised-training requirements.",
+        "hinglish": "Strong answer assumptions, source scope, uncertainty, aircraft-specific data, regulator ya supervised-training requirements identify karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Aircraft science connects atmosphere, forces, propulsion, systems, navigation, control, instrumentation and human responsibility.",
+      "A simplified equation or display is useful only with its reference frame, unit, assumptions, uncertainty and applicability boundary.",
+      "Pilot licensing, engineering, avionics, UAV technology and safety roles are related but not interchangeable."
+    ],
+    "hinglish": [
+      "Aircraft science atmosphere, forces, propulsion, systems, navigation, control, instrumentation aur human responsibility ko connect karti hai.",
+      "Simplified equation ya display tabhi useful hai jab uska reference frame, unit, assumptions, uncertainty aur applicability boundary visible ho.",
+      "Pilot licensing, engineering, avionics, UAV technology aur safety roles related hain par interchangeable nahi."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D22-M05-1",
+      "front": {
+        "en": "Reference frame",
+        "hinglish": "Reference frame"
+      },
+      "back": {
+        "en": "State the frame, axis, time and unit before comparing aircraft or sensor values.",
+        "hinglish": "Compare karne se pehle frame, axis, time aur unit state karo."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M05-2",
+      "front": {
+        "en": "Model limit",
+        "hinglish": "Model limit"
+      },
+      "back": {
+        "en": "The performance ratio is a screening metric. Real performance requires propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification and test evidence.",
+        "hinglish": "Performance ratio screening metric hai. Real performance ke liye propulsion maps, aircraft mass state, atmosphere, drag polar, control limits, certification aur test evidence chahiye."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M05-3",
+      "front": {
+        "en": "Professional gate",
+        "hinglish": "Professional gate"
+      },
+      "back": {
+        "en": "Academic understanding does not equal a licence, airworthiness approval, clearance or operating authority.",
+        "hinglish": "Academic understanding licence, airworthiness approval, clearance ya operating authority ke equal nahi hoti."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D22-NASA-FOUR-FORCES",
+      "authority": "NASA",
+      "title": "Four Forces on an Airplane",
+      "urlOrDoi": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/four-forces-airplane/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-FORCES",
+        "D22-AIRCRAFT"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA teaching page for force direction and introductory flight mechanics; it is not a flight manual or aircraft-specific performance data.",
+        "hinglish": "NASA teaching page for force direction and introductory flight mechanics; it is not a flight manual or aircraft-specific performance data."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D22-NASA-ATMOSPHERE",
+      "authority": "NASA Glenn Research Center",
+      "title": "Earth Atmosphere Equation",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/",
+      "sourceType": "technical-doc",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-ATMOSPHERE",
+        "D22-PERFORMANCE"
+      ],
+      "scopeAndLimitations": {
+        "en": "Standard-atmosphere model equations and assumptions; they do not predict local weather or aircraft-specific performance.",
+        "hinglish": "Standard-atmosphere model equations and assumptions; they do not predict local weather or aircraft-specific performance."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D22 authored batch: NASA, FAA, ICAO and DGCA source pages were checked for scope. Human aeronautics, licensing, safety, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D17-L1-M01-C01-L01",
+    "D18-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D14-L1-M01-C01-L01",
+    "D21-L2-M04-C01-L01"
+  ]
+}

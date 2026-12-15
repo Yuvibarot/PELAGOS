@@ -1,8 +1,8 @@
 # PELAGOS — Technical Architecture
 
-**Status:** Phase 16 D14 Artificial Intelligence for Ocean Exploration authoring batch implemented and automatically validated; human scientific-AI, licensing, autonomy-boundary and accessibility review remains
-**Version:** 0.23.0
-**Date:** 2026-12-14
+**Status:** Phase 30 production audit implemented with `PASS_WITH_REVIEW`; human scientific, privacy, accessibility, migration and deployment review remains
+**Version:** 0.30.0
+**Date:** 2026-12-15
 
 ## Architecture principles
 
@@ -11,6 +11,13 @@
 - A route or control is not complete until it has real behavior, an accessible state and tests.
 - Heavy visualizations are lazy-loaded and must have a static/table fallback.
 - Scientific claims, model assumptions, sources and review status travel with the content record.
+
+## Phase 30 production hardening
+
+- `vite.config.ts` uses department-level lesson chunks and filters lesson chunks from initial modulepreload. The registry remains eager once an academic content route loads; true lesson-level loading is a queued performance task.
+- `BrowserRouter` uses `import.meta.env.BASE_URL`; `public/404.html`, relative manifest URLs and a scoped version-30 service worker support GitHub Pages deep links and offline fallback behavior.
+- `/notes` is a real local IndexedDB surface for notes and bookmarks; sidebar links are included in the route audit.
+- `scripts/audit-production-readiness.mjs` is the release-gate inventory/schema/route/asset/static-fallback audit. It reports `PASS_WITH_REVIEW`, not scientific approval.
 
 ## Planned stack and dependency policy
 
@@ -24,6 +31,14 @@
 - KaTeX for equations; D3/Plotly only where native SVG/Canvas is insufficient.
 - Vitest for unit/content/model tests; Playwright for route, responsive, accessibility and offline flows.
 - PWA/service-worker tooling only when package update and learner-data preservation behavior is tested.
+
+## Phase 29 runtime boundaries
+
+- `src/data/assessmentCatalog.ts` derives lesson questions, practice examples, chapter tests, department exams and capstone links from validated content. It is the single source for configurable exam construction, numerical-tolerance evaluation, audit counts, weak-topic analysis and prerequisite-aware recommendations.
+- `src/pages/AssessmentPage.tsx` owns setup, timed question navigation, local attempt persistence, answer explanations and subjective self-evaluation. It does not issue credentials or replace human marking.
+- `src/lib/studyAssistant.ts` indexes bundled lesson prose, terminology and reference IDs for local search, cited excerpts and related lessons. It has no network dependency.
+- `src/lib/aiTutor.ts` is an opt-in adapter for a user-configured HTTPS or localhost OpenAI-compatible endpoint. Configuration excludes secrets; a provider key is held only in component memory, redacted inputs are bounded, and local search remains the offline fallback.
+- IndexedDB version 3 adds `examAttempts`; flashcard states carry interval/ease/quality metadata. Existing records are migrated in-place, and backup validation/import/restore accept earlier backup versions while rejecting future versions.
 
 Exact versions are selected in the first executable phase and committed in a lockfile. Phase 01 has no runtime dependency installation.
 
@@ -84,7 +99,7 @@ Generated curriculum output is reproducible from the generator. It is checked in
 
 ## Route structure
 
-Paths below are the target route structure. Phase 02 implements the shell, directory, department blueprint, settings, design-system and trust/academic overview routes; later phases add substantive content. The D12 lesson route now renders route-survey and infrastructure-inspection laboratories. `:id` values are validated stable IDs, not display names.
+Paths below are the target route structure. The shell, directory, department, settings, design-system, trust/academic overview and authored lesson routes are implemented incrementally; the D24 career explorer is available at `/careers`, while future reference-directory routes remain planned. The D12 lesson route now renders route-survey and infrastructure-inspection laboratories. `:id` values are validated stable IDs, not display names.
 
 | Family | Routes | Required state |
 |---|---|---|
@@ -137,6 +152,16 @@ The D19 diving-readiness batch adds official NOAA, AAUS, OSHA, OPITO, DAN, IMCA,
 The D20 scientific-research batch adds official open-science, rigor, ocean-data, metadata, scholarly-reporting, permit and biodiversity-quality source references, eleven procedural research visuals and four declared local adapters in `src/components/ResearchLaboratory.tsx`: the scientific glossary, paper-reading workspace, experiment planner and educational expedition planner. The D20 registry also carries four rows transcribed from an official NOAA WOD sample output with explicit observed-data provenance and limitations, plus a practical research portfolio and report templates. These tools support learning and evidence planning; they do not verify a paper, approve a study, grant a permit, create a maritime route or provide operational expedition planning.
 
 The D14 marine-AI batch adds scikit-learn, PyTorch, OBIS and NOAA source candidates with explicit scope-and-limitation text, eleven procedural AI workflow visuals in `AnimationPlayer.tsx`, and six declared local adapters in `src/components/AIMarineLaboratory.tsx`: toy classification, object-detection concepts, underwater image enhancement, anomaly detection, model evaluation and grid path planning. Six optional CPU Python examples and a notebook live under `examples/d14/`; `content/data/D14-marine-ai-synthetic.csv` is explicitly synthetic and its reuse conditions are recorded in `content/data/D14-DATASET-LICENSES.md`. These models support reasoning about marine AI; they do not establish observations, grant dataset permission, replace qualified review or make an educational model safe for autonomous vehicle operation.
+
+The D15 marine-data batch adds NOAA WOD, GEBCO, OBIS, Copernicus Marine, Argo, CF, xarray, GeoPandas and NetCDF source records with explicit scope-and-license text, eleven data-workflow visuals using existing semantic SVG primitives, and six declared local adapters in `src/components/MarineDataScienceLaboratory.tsx`: filtering, profile visualization, interpolation, time-series analysis, bathymetry and uncertainty. Six CPU Python examples, a notebook, exercises and solutions live under `examples/d15/`; the local synthetic table, synthetic grid and four-row NOAA teaching extract are documented with status, limitations and SHA-256 values. These surfaces teach observation-to-evidence workflows; they do not create observations, certify grids, forecast conditions, establish causation or authorize navigation/operations.
+
+The D21 astronomy batch adds NASA, IAU, USNO and ESA source records with explicit scope text, eleven original astronomy SVG visuals and six declared local adapters in `src/components/AstronomyLaboratory.tsx`: scale conversion, spectroscopy, Solar System/orbit comparison, celestial coordinates, HR diagram reasoning and a synthetic astronomy-data/AI audit. Six standard-library CPU examples, a notebook, exercises and solutions live under `examples/d21/`; the local table is synthetic and its reuse conditions are documented in `content/data/D21-DATASET-LICENSES.md`. These surfaces teach astronomy evidence and model boundaries; they do not provide telescope control, ephemerides, discoveries, celestial navigation, spacecraft routing or marine operations.
+
+The D22 aviation batch adds NASA aeronautics, FAA, ICAO and DGCA source records with explicit jurisdiction and safety scope, eleven original aviation SVG visuals and five declared local adapters in `src/components/AviationLaboratory.tsx`: four-forces, airfoil, flight-instrument, control-surface and simplified flight-principles models. These surfaces teach aircraft physics, systems, navigation awareness, safety culture and career boundaries; they do not provide certified flight training, aircraft operation, airspace clearance, UAV permission, maintenance authorization or an autonomous-vehicle safety case.
+
+The D23 space batch adds NASA, ESA, ISRO and JAXA source records with explicit mission-status and safety scope, eleven original space-science SVG visuals and four declared local adapters in `src/components/SpaceLaboratory.tsx`: circular-orbit trends, satellite-coverage proxy, single-axis attitude response and planetary mission architecture. These surfaces teach space environments, orbital mechanics, launch and propulsion fundamentals, spacecraft subsystems, power, communications, telemetry, attitude, navigation, payloads, planetary exploration, space weather, AI and mission design; they do not provide launch construction, propulsion hardware guidance, spacecraft command, crew procedures, mission operations or an autonomous-vehicle safety case.
+
+The D24 career batch adds source-dated role, skill, study-programme, scholarship and organization records in `src/data/careers.ts`, a lazy `/careers` route in `src/pages/CareerPage.tsx`, eleven career-planning SVG surfaces in `AnimationPlayer.tsx`, and one declared local adapter (`LAB-D24-RUNWAY`) for a user-input runway calculation. The five tabs separate role profiles, skill-gap self-audit, dated higher-study/funding records, application roadmaps and financial literacy. Official pages are evidence candidates rather than universal requirements; the UI labels records as checked/needs-review/unverified, uses no salary estimates, and never turns a degree into automatic eligibility or a budget model into financial advice.
 
 ## Offline and PWA strategy
 

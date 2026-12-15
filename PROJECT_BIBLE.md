@@ -1,7 +1,7 @@
 # PELAGOS — Project Bible
 
-**Status:** Phase 16 D14 Artificial Intelligence for Ocean Exploration batch implemented; scientific-AI, dataset-license, bilingual, accessibility and autonomy-boundary review remains required
-**Version:** 0.23.0
+**Status:** Phase 30 production readiness audit implemented with `PASS_WITH_REVIEW`; scientific, subjective-assessment, privacy, accessibility, migration and deployment review remains required
+**Version:** 0.30.0
 **Date:** 2026-12-15
 **Tagline:** From the Abyss to the Cosmos.
 
@@ -10,6 +10,18 @@
 PELAGOS is a permanent, free-first, offline-capable and bilingual learning ecosystem that helps an AI and Data Science engineering student progress from scientific intuition to advanced preparation for hydrography, ocean mapping, underwater navigation, marine robotics, subsea positioning, scientific expeditions and related careers.
 
 It is an independent learning resource, not an accredited institution, professional certification provider, operational navigation system or substitute for supervised training.
+
+## Phase 30 production boundary
+
+The repository-wide audit has zero structural errors and reports actual content and runtime counts, but it does not promote any scientific claim to approved status. The platform is not release-complete until human scientific review, live citation/licence verification, manual accessibility/device review, real browser migration testing and a deployed GitHub Pages smoke test are recorded.
+
+## Phase 29 assessment and learning intelligence
+
+Phase 29 derives a validated assessment catalog from all 264 authored lessons: 550 lesson-level questions, 264 chapter tests, 24 department examination records and 24 department capstones. The `/exams` route supports chapter, department and mixed modes with department, difficulty, duration and randomization controls. Automatic items use their authored answer and numerical tolerance; scenario and reviewer-assessed items expose model answers and self-evaluation boundaries without claiming accreditation or human-level marking.
+
+Learner data schema version 3 adds `examAttempts` and spaced-repetition fields to the existing IndexedDB repository. The v1/v2 migration path creates the new store without discarding progress, and backup/import/restore preserve it. `/dashboard` and `/planner` use only recorded quiz, flashcard, progress and attempt evidence for weak-topic analysis and daily recommendations.
+
+`/offline-assistant` searches bundled lesson text, terminology and reference IDs without a network request. The optional compatible-provider tutor adapter is disabled by default, never stores provider keys and warns users not to send private notes, credentials or operational data. Offline/local search remains the fallback when a provider is unavailable.
 
 ## Primary learner and constraints
 
@@ -40,11 +52,11 @@ Levels:
 
 Cross-department prerequisites are represented as a directed graph. The graph must be checked for cycles and broken references during content validation.
 
-The complete machine-readable inventory is `curriculum/manifest.json`; most lesson records remain blueprint contracts. Two hundred and nine substantive bilingual lesson packages are now learner-facing with `needs-verification` status: eleven integrated packages for each authored department D01 through D14 and D16 through D20, with five early packages also serving as the original reference lessons. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
+The complete machine-readable inventory is `curriculum/manifest.json`; the hierarchy remains the canonical blueprint contract. Two hundred and sixty-four substantive bilingual lesson packages are now learner-facing with `needs-verification` status: eleven integrated packages for each department D01 through D24, with five early packages also serving as the original reference lessons. The dependency graph is `curriculum/dependency-graph.json` and is explained in `DEPENDENCY_GRAPH.md`.
 
 ## Scope and route inventory
 
-These are planned navigable routes, not a claim that they currently exist.
+These are the permanent route families; entries marked by an authored phase exist, while the remaining routes are planned and must not be mistaken for implemented features.
 
 | Route family | Planned paths |
 |---|---|

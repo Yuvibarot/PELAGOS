@@ -1,0 +1,89 @@
+{
+  "contentType": "practical-project",
+  "id": "D23-SPACE-SCIENCE-EXPLORATION-TECHNOLOGY-PRACTICAL-SPECIALIZATION",
+  "title": {
+    "en": "D23 Space Science & Exploration Technology Evidence Portfolio",
+    "hinglish": "D23 Space Science & Exploration Technology evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a source-scoped, CPU-friendly mission evidence portfolio that compares an orbital system, a planetary exploration architecture and a marine autonomous vehicle while keeping equations, data provenance, uncertainty and operational boundaries explicit.",
+    "hinglish": "Source-scoped, CPU-friendly mission evidence portfolio banao jo orbital system, planetary exploration architecture aur marine autonomous vehicle ko compare kare; equations, data provenance, uncertainty aur operational boundaries explicit rakho."
+  },
+  "prerequisites": [
+    {
+      "id": "D23-L1-M02-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Orbital mechanics vocabulary supports the mission comparison.",
+        "hinglish": "Orbital mechanics vocabulary mission comparison ko support karti hai."
+      }
+    },
+    {
+      "id": "D15-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Data-science fundamentals support reproducible tables and plots.",
+        "hinglish": "Data-science fundamentals reproducible tables aur plots ko support karte hain."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A reference-frame and orbit worksheet with one checked circular-orbit calculation and an explicit two-body limitation.",
+      "hinglish": "Reference-frame aur orbit worksheet jisme checked circular-orbit calculation aur explicit two-body limitation ho."
+    },
+    {
+      "en": "A spacecraft bus/payload block diagram showing power, thermal, data, communications, attitude and mission interfaces.",
+      "hinglish": "Spacecraft bus/payload block diagram banao jisme power, thermal, data, communications, attitude aur mission interfaces dikhen."
+    },
+    {
+      "en": "A cited case-study comparison of one NASA, one ISRO, one ESA and one JAXA mission, with status dates and source scope recorded.",
+      "hinglish": "Ek NASA, ek ISRO, ek ESA aur ek JAXA mission ka cited case-study comparison banao; status dates aur source scope record karo."
+    },
+    {
+      "en": "A small local notebook or script that explores a synthetic telemetry table, documents train/test separation and flags one limitation of an anomaly metric.",
+      "hinglish": "Small local notebook ya script se synthetic telemetry table explore karo, train/test separation document karo aur anomaly metric ki ek limitation flag karo."
+    },
+    {
+      "en": "An orbital satellite-coverage or planetary-delay visualization labelled as a teaching proxy, not a tasking or mission-operations product.",
+      "hinglish": "Orbital satellite-coverage ya planetary-delay visualization banao aur usse teaching proxy label karo, tasking ya mission-operations product nahi."
+    },
+    {
+      "en": "A comparison matrix for an AUV, planetary rover and spacecraft covering environment, energy, communication delay, localization, autonomy, payload and recovery.",
+      "hinglish": "AUV, planetary rover aur spacecraft ka comparison matrix banao jisme environment, energy, communication delay, localization, autonomy, payload aur recovery cover ho."
+    },
+    {
+      "en": "A two-page mission design summary stating the scientific question, observable, architecture, evidence chain, uncertainty and non-operational boundary.",
+      "hinglish": "Do-page mission design summary likho jisme scientific question, observable, architecture, evidence chain, uncertainty aur non-operational boundary ho."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Scientific reasoning: equations, reference frames, mission constraints and model limits are correct and visible.",
+      "hinglish": "Scientific reasoning: equations, reference frames, mission constraints aur model limits correct aur visible hain."
+    },
+    {
+      "en": "Evidence discipline: official mission sources, access dates, status scope, dataset provenance and licensing are recorded.",
+      "hinglish": "Evidence discipline: official mission sources, access dates, status scope, dataset provenance aur licensing record kiye gaye hain."
+    },
+    {
+      "en": "Systems thinking: payload, bus, power, communication, navigation, autonomy, environmental conditions and human oversight are connected without collapsing their roles.",
+      "hinglish": "Systems thinking: payload, bus, power, communication, navigation, autonomy, environmental conditions aur human oversight ko roles collapse kiye bina connect kiya gaya hai."
+    },
+    {
+      "en": "Communication: English and Hinglish explanations distinguish observation, derived product, model, hypothesis and operational authority.",
+      "hinglish": "Communication: English aur Hinglish explanations observation, derived product, model, hypothesis aur operational authority ko distinguish karti hain."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This portfolio is educational. It must not contain launch-vehicle construction, propellant formulation, pressure-system work, spacecraft command sequences, crew emergency procedures, landing guidance, real mission tasking or claims that an AI or autonomy model is safe for spacecraft, rover or marine-vehicle operation.",
+    "hinglish": "Yeh portfolio educational hai. Isme launch-vehicle construction, propellant formulation, pressure-system work, spacecraft command sequences, crew emergency procedures, landing guidance, real mission tasking ya AI/autonomy model ke spacecraft, rover ya marine-vehicle operation ke liye safe hone ke claims nahi hone chahiye."
+  },
+  "sourceRequirements": [
+    "NASA official spacecraft systems, navigation, trajectory, communications and planetary-mission pages.",
+    "ISRO official mission catalogue, Chandrayaan-3 and Aditya-L1 documentation.",
+    "ESA official mission or operations pages for the selected mission record.",
+    "JAXA official Hayabusa2 mission documentation.",
+    "Dataset, code and image licences must be recorded; synthetic tables must be labelled as illustrative."
+  ]
+}

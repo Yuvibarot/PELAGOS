@@ -1,0 +1,711 @@
+{
+  "contentType": "lesson",
+  "id": "D22-L3-M08-C01-L01",
+  "title": {
+    "en": "Flight Instrumentation, Avionics and Data Quality",
+    "hinglish": "Flight instrumentation, avionics aur data quality"
+  },
+  "departmentId": "D22",
+  "levelId": "D22-L3",
+  "moduleId": "D22-L3-M08",
+  "chapterId": "D22-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 70,
+  "prerequisites": [
+    {
+      "id": "D22-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D22 lesson supplies the aircraft, force, systems, aerodynamics, navigation, control or evidence vocabulary needed here.",
+        "hinglish": "Preceding D22 lesson yahan aircraft, force, systems, aerodynamics, navigation, control ya evidence vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Flight Instrumentation, Avionics and Data Quality using a unit-aware concept, a system or observation method and an explicit limitation.",
+      "hinglish": "Flight instrumentation, avionics aur data quality ko unit-aware concept, system ya observation method aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is measured, calculated, modelled or regulated.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity measured, calculated, modelled ya regulated hai."
+    },
+    {
+      "en": "Connect the topic to marine exploration or an aviation career while naming the professional boundary.",
+      "hinglish": "Topic ko marine exploration ya aviation career se connect karo aur professional boundary name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Interpret pitot-static, inertial, GNSS, magnetic, engine and display systems while keeping measured quantities, estimates, calibration and failure modes distinct. This specialist lesson keeps physics, measurement, model assumptions, professional training and operational boundaries visible.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Interpret pitot-static, inertial, GNSS, magnetic, engine and display systems while keeping measured quantities, estimates, calibration and failure modes distinct.",
+            "A flight instrument rarely displays a raw physical quantity without processing. Differential pressure can support an airspeed estimate; static pressure can support an altitude estimate; gyroscopes and accelerometers support attitude and inertial estimates; GNSS supports position and time; magnetometers provide a magnetic reference under assumptions. Avionics integrates these streams, but a plausible display can still be wrong if plumbing, calibration, reference frames, timestamps or software modes fail."
+          ],
+          "bullets": [
+            "Define the reference frame, unit and aircraft or flow condition before interpreting a result.",
+            "Separate measured quantity, derived estimate, simplified model, operational rule and professional qualification."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems and uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence may come from an instrument, wind-tunnel or flight-test record, simulation, certification document, weather product or research paper. The sensor, calibration, time, reference frame, configuration and uncertainty remain part of the result.",
+            "Model boundary: The pressure-to-speed lab assumes incompressible flow and perfect measurement. It omits instrument position error, leaks, blockage, temperature, compressibility, filtering and fault logic."
+          ],
+          "bullets": [
+            "A clean diagram or instrument display is not automatically a validated measurement.",
+            "A simulator can build intuition without authorizing an aircraft, UAV, pilot, engineer or air-traffic decision."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: CTDs, DVLs, INS units and sonar displays also turn raw signals into estimates; quality flags and calibration records must travel with the value.",
+            "The transferable habit is systems thinking: connect vehicle physics, sensor data, environmental conditions, human roles and evidence before making a claim."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary and next practice",
+          "paragraphs": [
+            "The pressure-to-speed lab assumes incompressible flow and perfect measurement. It omits instrument position error, leaks, blockage, temperature, compressibility, filtering and fault logic.",
+            "When a topic touches flight, maintenance, airspace, weather or safety, use the applicable regulator, approved organization and supervised training pathway. This platform remains an academic primer."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Pitot-static, inertial, GNSS, magnetic, engine aur display systems ko samjho aur measured quantities, estimates, calibration aur failure modes ko distinct rakho. Yeh specialist lesson physics, measurement, model assumptions, professional training aur operational boundaries ko visible rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Pitot-static, inertial, GNSS, magnetic, engine aur display systems ko samjho aur measured quantities, estimates, calibration aur failure modes ko distinct rakho.",
+            "Flight instrument usually raw physical quantity ko bina processing display nahi karta. Differential pressure airspeed estimate support kar sakta hai; static pressure altitude estimate support kar sakta hai; gyroscopes aur accelerometers attitude aur inertial estimates support karte hain; GNSS position aur time support karta hai; magnetometers assumptions ke under magnetic reference dete hain. Avionics in streams ko integrate karta hai, par plumbing, calibration, reference frames, timestamps ya software modes fail hone par plausible display bhi wrong ho sakta hai."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle reference frame, unit aur aircraft ya flow condition define karo.",
+            "Measured quantity, derived estimate, simplified model, operational rule aur professional qualification ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems aur uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence instrument, wind-tunnel ya flight-test record, simulation, certification document, weather product ya research paper se aa sakta hai. Sensor, calibration, time, reference frame, configuration aur uncertainty result ka part rehte hain.",
+            "Model boundary: Pressure-to-speed lab incompressible flow aur perfect measurement assume karti hai. Instrument position error, leaks, blockage, temperature, compressibility, filtering aur fault logic omit hote hain."
+          ],
+          "bullets": [
+            "Clean diagram ya instrument display automatically validated measurement nahi hota.",
+            "Simulator intuition build kar sakta hai par aircraft, UAV, pilot, engineer ya air-traffic decision authorize nahi karta."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: CTDs, DVLs, INS units aur sonar displays bhi raw signals ko estimates mein change karte hain; quality flags aur calibration records value ke saath hone chahiye.",
+            "Transferable habit systems thinking hai: claim se pehle vehicle physics, sensor data, environmental conditions, human roles aur evidence ko connect karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary aur next practice",
+          "paragraphs": [
+            "Pressure-to-speed lab incompressible flow aur perfect measurement assume karti hai. Instrument position error, leaks, blockage, temperature, compressibility, filtering aur fault logic omit hote hain.",
+            "Flight, maintenance, airspace, weather ya safety topic ke liye applicable regulator, approved organization aur supervised training pathway use karo. Yeh platform academic primer hi hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "airfoil",
+      "definition": {
+        "en": "A wing or blade cross-section used to study the flow and force response of a surface.",
+        "hinglish": "A wing or blade cross-section used to study the flow and force response of a surface."
+      }
+    },
+    {
+      "term": "angle of attack",
+      "definition": {
+        "en": "The angle between a reference chord line and the relative flow direction.",
+        "hinglish": "The angle between a reference chord line and the relative flow direction."
+      }
+    },
+    {
+      "term": "airspeed",
+      "definition": {
+        "en": "Speed of an aircraft relative to the surrounding air, distinct from ground speed.",
+        "hinglish": "Speed of an aircraft relative to the surrounding air, distinct from ground speed."
+      }
+    },
+    {
+      "term": "avionics",
+      "definition": {
+        "en": "Electronic systems used for communication, navigation, sensing, display and control.",
+        "hinglish": "Electronic systems used for communication, navigation, sensing, display and control."
+      }
+    },
+    {
+      "term": "inertial navigation",
+      "definition": {
+        "en": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time.",
+        "hinglish": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time."
+      }
+    },
+    {
+      "term": "stability",
+      "definition": {
+        "en": "The tendency of a vehicle to resist a disturbance or develop a restoring response.",
+        "hinglish": "The tendency of a vehicle to resist a disturbance or develop a restoring response."
+      }
+    },
+    {
+      "term": "flight control surface",
+      "definition": {
+        "en": "An aerodynamic surface that changes a force or moment to influence aircraft motion.",
+        "hinglish": "An aerodynamic surface that changes a force or moment to influence aircraft motion."
+      }
+    },
+    {
+      "term": "safety management system",
+      "definition": {
+        "en": "An organized approach to identifying hazards, managing risk and improving safety performance.",
+        "hinglish": "An organized approach to identifying hazards, managing risk and improving safety performance."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D22-M08-SPEED",
+      "latex": "V=\\sqrt{\\frac{2q}{\\rho}}",
+      "caption": {
+        "en": "Airspeed proxy from dynamic pressure and density.",
+        "hinglish": "Airspeed proxy from dynamic pressure and density."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": {
+            "en": "speed proxy",
+            "hinglish": "speed proxy"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "Speed inferred from dynamic pressure.",
+            "hinglish": "Dynamic pressure se infer hui speed."
+          }
+        },
+        {
+          "symbol": "q",
+          "name": {
+            "en": "dynamic pressure",
+            "hinglish": "dynamic pressure"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "Difference between total and static pressure in the model.",
+            "hinglish": "Model mein total aur static pressure ka difference."
+          }
+        },
+        {
+          "symbol": "\\rho",
+          "name": {
+            "en": "air density",
+            "hinglish": "air density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "Declared density.",
+            "hinglish": "Declared density."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D22-M08",
+      "title": {
+        "en": "Pressure-derived speed proxy",
+        "hinglish": "Pressure-derived speed proxy"
+      },
+      "knownValues": [
+        {
+          "en": "Dynamic pressure",
+          "hinglish": "q = 1531.25 Pa"
+        },
+        {
+          "en": "Density",
+          "hinglish": "ρ = 1.225 kg/m³"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Substitute",
+          "hinglish": "V = √(2 × 1531.25 / 1.225)"
+        },
+        {
+          "en": "Report",
+          "hinglish": "V = 50 m/s"
+        }
+      ],
+      "result": {
+        "en": "V = 50 m/s",
+        "hinglish": "V = 50 m/s"
+      },
+      "interpretation": {
+        "en": "This is an idealized estimator, not a cockpit instrument validation.",
+        "hinglish": "Yeh idealized estimator hai, cockpit instrument validation nahi."
+      },
+      "significantFigures": {
+        "en": "Keep pressure type, density and model assumptions together.",
+        "hinglish": "Keep pressure type, density and model assumptions together."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D22-M08",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect an aeronautical mechanism to its measurement, model and professional boundary.",
+        "hinglish": "Visual ko aeronautical mechanism ko measurement, model aur professional boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "From pressure and motion to flight display",
+        "hinglish": "From pressure and motion to flight display"
+      },
+      "altText": {
+        "en": "Simplified Flight Instrumentation, Avionics and Data Quality aviation visual.",
+        "hinglish": "Flight instrumentation, avionics aur data quality ka simplified aviation visual."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; aviation source scope is listed in lesson references.",
+      "animationId": "ANIM-D22-INSTRUMENTS"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D22-INSTRUMENTS",
+      "type": "flight-instruments",
+      "title": {
+        "en": "From pressure and motion to flight display",
+        "hinglish": "From pressure and motion to flight display"
+      },
+      "mechanism": {
+        "en": "Pitot-static, inertial, magnetic, GNSS and mission sensors become estimates only after calibration, reference-frame and data-quality reasoning.",
+        "hinglish": "Pitot-static, inertial, magnetic, GNSS and mission sensors become estimates only after calibration, reference-frame and data-quality reasoning."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D22-INSTRUMENTS-F1",
+          "label": {
+            "en": "sensor",
+            "hinglish": "sensor"
+          },
+          "detail": {
+            "en": "sensor: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "sensor: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D22-INSTRUMENTS-F2",
+          "label": {
+            "en": "estimate",
+            "hinglish": "estimate"
+          },
+          "detail": {
+            "en": "estimate: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "estimate: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D22-INSTRUMENTS-F3",
+          "label": {
+            "en": "display",
+            "hinglish": "display"
+          },
+          "detail": {
+            "en": "display: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "display: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D22-INSTRUMENTS-F4",
+          "label": {
+            "en": "check",
+            "hinglish": "check"
+          },
+          "detail": {
+            "en": "check: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "check: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use a static frame or step controls; continuous animation is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous animation optional hai."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Aircraft configurations, atmospheric conditions and control laws vary; this visual uses a declared teaching abstraction.",
+          "hinglish": "Aircraft configurations, atmospheric conditions aur control laws vary karte hain; visual declared teaching abstraction use karta hai."
+        },
+        {
+          "en": "A real aviation claim requires an applicable aircraft manual, regulator or validated engineering source.",
+          "hinglish": "Real aviation claim ke liye applicable aircraft manual, regulator ya validated engineering source chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D22-FLIGHT-INSTRUMENTS",
+      "kind": "flight-instruments",
+      "title": {
+        "en": "Flight-instrument interpretation laboratory",
+        "hinglish": "Flight-instrument interpretation laboratory"
+      },
+      "purpose": {
+        "en": "Convert toy static and dynamic pressure readings into an airspeed proxy while preserving units and sensor limitations.",
+        "hinglish": "Convert toy static and dynamic pressure readings into an airspeed proxy while preserving units and sensor limitations."
+      },
+      "instructions": [
+        {
+          "en": "Choose differential pressure and air density.",
+          "hinglish": "Choose differential pressure and air density."
+        },
+        {
+          "en": "Inspect the dynamic-pressure relation and speed proxy.",
+          "hinglish": "Inspect the dynamic-pressure relation and speed proxy."
+        },
+        {
+          "en": "Explain why pressure instruments need calibration, plumbing and fault checks.",
+          "hinglish": "Explain why pressure instruments need calibration, plumbing and fault checks."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "dynamicPressure",
+          "label": {
+            "en": "Dynamic pressure",
+            "hinglish": "Dynamic pressure"
+          },
+          "type": "number",
+          "min": 100,
+          "max": 5000,
+          "step": 50,
+          "defaultValue": 1531,
+          "unit": "Pa"
+        },
+        {
+          "id": "density",
+          "label": {
+            "en": "Air density",
+            "hinglish": "Air density"
+          },
+          "type": "number",
+          "min": 0.7,
+          "max": 1.3,
+          "step": 0.01,
+          "defaultValue": 1.225,
+          "unit": "kg/m³"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static pitot-static path shows total pressure, static pressure, differential pressure and an estimated speed.",
+        "hinglish": "A static pitot-static path shows total pressure, static pressure, differential pressure and an estimated speed."
+      },
+      "assumptions": [
+        {
+          "en": "The relation q = ½ρV² is inverted with positive pressure and fixed density.",
+          "hinglish": "The relation q = ½ρV² is inverted with positive pressure and fixed density."
+        },
+        {
+          "en": "The display is a teaching estimate and does not model compressibility or instrument error.",
+          "hinglish": "The display is a teaching estimate and does not model compressibility or instrument error."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "It is not an airworthiness test, cockpit display, navigation aid or maintenance procedure.",
+          "hinglish": "It is not an airworthiness test, cockpit display, navigation aid or maintenance procedure."
+        },
+        {
+          "en": "Real systems require approved data, inspection and qualified personnel.",
+          "hinglish": "Real systems require approved data, inspection and qualified personnel."
+        }
+      ],
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine connection: CTDs, DVLs, INS units and sonar displays also turn raw signals into estimates; quality flags and calibration records must travel with the value.",
+      "hinglish": "Marine connection: CTDs, DVLs, INS units aur sonar displays bhi raw signals ko estimates mein change karte hain; quality flags aur calibration records value ke saath hone chahiye."
+    },
+    {
+      "en": "Use this idea with marine instruments, sonar, hydrographic surveys, satellite observations and autonomous vehicles only after checking domain assumptions and qualified oversight.",
+      "hinglish": "Is idea ko marine instruments, sonar, hydrographic surveys, satellite observations aur autonomous vehicles ke saath use karne se pehle domain assumptions aur qualified oversight check karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger and approved technical documentation.",
+      "hinglish": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger aur approved technical documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Airspeed, heading and altitude are simply what a display says.",
+        "hinglish": "Airspeed, heading aur altitude sirf display par jo dikh raha hai wahi hote hain."
+      },
+      "correction": {
+        "en": "A display is an estimate produced by sensors, calibration, models, reference frames and software; it needs context and fault awareness.",
+        "hinglish": "Display sensors, calibration, models, reference frames aur software se bani estimate hai; context aur fault awareness chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a certificate page makes a learner ready to operate an aircraft.",
+        "hinglish": "Simulator ya certificate page learner ko aircraft operate karne ke liye ready bana deta hai."
+      },
+      "correction": {
+        "en": "Operational readiness requires aircraft-specific, supervised, regulated training and authorization; PELAGOS teaches concepts only.",
+        "hinglish": "Operational readiness ke liye aircraft-specific, supervised, regulated training aur authorization chahiye; PELAGOS sirf concepts teach karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Numerical examples use declared teaching constants and simplified models; they are not aircraft-specific performance data.",
+      "hinglish": "Numerical examples declared teaching constants aur simplified models use karte hain; yeh aircraft-specific performance data nahi hain."
+    },
+    {
+      "en": "Aviation rules, licences, weather products and technical standards are jurisdiction- and date-sensitive and require current official verification.",
+      "hinglish": "Aviation rules, licences, weather products aur technical standards jurisdiction aur date-sensitive hain; current official verification chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The pressure-to-speed lab assumes incompressible flow and perfect measurement. It omits instrument position error, leaks, blockage, temperature, compressibility, filtering and fault logic.",
+      "hinglish": "Pressure-to-speed lab incompressible flow aur perfect measurement assume karti hai. Instrument position error, leaks, blockage, temperature, compressibility, filtering aur fault logic omit hote hain."
+    },
+    {
+      "en": "All D22 packages remain needs-verification until human review checks aeronautical claims, equations, source passages, translations, accessibility, aviation safety and marine-boundary wording.",
+      "hinglish": "Aeronautical claims, equations, source passages, translations, accessibility, aviation safety aur marine-boundary wording human review hone tak sab D22 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Pilot",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Requires supervised, accredited flight training, medical and regulatory pathways outside PELAGOS.",
+        "hinglish": "Pilot banne ke liye supervised, accredited flight training, medical aur regulatory pathways chahiye; PELAGOS unka substitute nahi hai."
+      }
+    },
+    {
+      "role": "Aeronautical Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses mechanics, fluids, structures, propulsion, stability, testing and evidence-based design.",
+        "hinglish": "Mechanics, fluids, structures, propulsion, stability, testing aur evidence-based design use karta hai."
+      }
+    },
+    {
+      "role": "Avionics / Flight-Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses sensors, navigation, control, data buses, software assurance and verification.",
+        "hinglish": "Sensors, navigation, control, data buses, software assurance aur verification use karta hai."
+      }
+    },
+    {
+      "role": "UAV / Autonomy Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses aircraft dynamics, embedded systems, perception, mission planning and risk analysis.",
+        "hinglish": "Aircraft dynamics, embedded systems, perception, mission planning aur risk analysis use karta hai."
+      }
+    },
+    {
+      "role": "Marine Scientist or Survey Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Supports aerial observation, remote sensing, logistics and interpreting aircraft-collected data.",
+        "hinglish": "Aerial observation, remote sensing, logistics aur aircraft-collected data interpretation ko support karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D22-M08-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Flight Instrumentation, Avionics and Data Quality.",
+        "hinglish": "Flight instrumentation, avionics aur data quality ka worked-example result calculate karo."
+      },
+      "answer": 50,
+      "unit": "m/s",
+      "tolerance": 0.05,
+      "explanation": {
+        "en": "This is an idealized estimator, not a cockpit instrument validation.",
+        "hinglish": "Yeh idealized estimator hai, cockpit instrument validation nahi."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "ASSESS-D22-M08-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one evidence limitation and one professional boundary for this aviation topic.",
+        "hinglish": "Is aviation topic ki ek evidence limitation aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies assumptions, source scope, uncertainty, aircraft-specific data, regulator or supervised-training requirements.",
+        "hinglish": "Strong answer assumptions, source scope, uncertainty, aircraft-specific data, regulator ya supervised-training requirements identify karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Aircraft science connects atmosphere, forces, propulsion, systems, navigation, control, instrumentation and human responsibility.",
+      "A simplified equation or display is useful only with its reference frame, unit, assumptions, uncertainty and applicability boundary.",
+      "Pilot licensing, engineering, avionics, UAV technology and safety roles are related but not interchangeable."
+    ],
+    "hinglish": [
+      "Aircraft science atmosphere, forces, propulsion, systems, navigation, control, instrumentation aur human responsibility ko connect karti hai.",
+      "Simplified equation ya display tabhi useful hai jab uska reference frame, unit, assumptions, uncertainty aur applicability boundary visible ho.",
+      "Pilot licensing, engineering, avionics, UAV technology aur safety roles related hain par interchangeable nahi."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D22-M08-1",
+      "front": {
+        "en": "Reference frame",
+        "hinglish": "Reference frame"
+      },
+      "back": {
+        "en": "State the frame, axis, time and unit before comparing aircraft or sensor values.",
+        "hinglish": "Compare karne se pehle frame, axis, time aur unit state karo."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M08-2",
+      "front": {
+        "en": "Model limit",
+        "hinglish": "Model limit"
+      },
+      "back": {
+        "en": "The pressure-to-speed lab assumes incompressible flow and perfect measurement. It omits instrument position error, leaks, blockage, temperature, compressibility, filtering and fault logic.",
+        "hinglish": "Pressure-to-speed lab incompressible flow aur perfect measurement assume karti hai. Instrument position error, leaks, blockage, temperature, compressibility, filtering aur fault logic omit hote hain."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M08-3",
+      "front": {
+        "en": "Professional gate",
+        "hinglish": "Professional gate"
+      },
+      "back": {
+        "en": "Academic understanding does not equal a licence, airworthiness approval, clearance or operating authority.",
+        "hinglish": "Academic understanding licence, airworthiness approval, clearance ya operating authority ke equal nahi hoti."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D22-NASA-INSTRUMENTS",
+      "authority": "NASA",
+      "title": "Meteorological Measurement System – Instruments",
+      "urlOrDoi": "https://www.nasa.gov/meteorological-measurement-system-instruments/",
+      "sourceType": "technical-doc",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-INSTRUMENTS",
+        "D22-NAVIGATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "Research aircraft instrumentation example showing air-data, inertial navigation and acquisition; not a universal avionics specification.",
+        "hinglish": "Research aircraft instrumentation example showing air-data, inertial navigation and acquisition; not a universal avionics specification."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D22-NASA-AIR-PROPERTIES",
+      "authority": "NASA Glenn Research Center",
+      "title": "Air Properties Definitions",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/air-properties-definitions/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-ATMOSPHERE",
+        "D22-AERODYNAMICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Standard sea-level values and gas-property definitions for teaching; atmosphere varies with location, weather and altitude.",
+        "hinglish": "Standard sea-level values and gas-property definitions for teaching; atmosphere varies with location, weather and altitude."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D22 authored batch: NASA, FAA, ICAO and DGCA source pages were checked for scope. Human aeronautics, licensing, safety, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D17-L1-M01-C01-L01",
+    "D18-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D14-L1-M01-C01-L01",
+    "D21-L2-M04-C01-L01"
+  ]
+}

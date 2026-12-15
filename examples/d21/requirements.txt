@@ -1,0 +1,2 @@
+# The six scripts use only the Python standard library.
+# Optional plotting or archive work should be installed in a separate environment.

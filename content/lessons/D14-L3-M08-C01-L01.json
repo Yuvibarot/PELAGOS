@@ -488,7 +488,7 @@
   ],
   "laboratories": [
     {
-      "id": "LAB-D14-AI-MODEL-EVALUATION",
+      "id": "LAB-D14-AI-MODEL-EVALUATION-M08",
       "kind": "ai-model-evaluation",
       "title": {
         "en": "Model evaluation and leakage audit",

@@ -500,7 +500,7 @@
   ],
   "laboratories": [
     {
-      "id": "LAB-D14-AI-ANOMALY-DETECTION",
+      "id": "LAB-D14-AI-ANOMALY-DETECTION-M06",
       "kind": "ai-anomaly-detection",
       "title": {
         "en": "Sensor anomaly detection",

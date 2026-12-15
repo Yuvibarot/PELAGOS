@@ -500,7 +500,7 @@
   ],
   "laboratories": [
     {
-      "id": "LAB-D14-AI-CLASSIFICATION",
+      "id": "LAB-D14-AI-CLASSIFICATION-M04",
       "kind": "ai-classification",
       "title": {
         "en": "Leakage-aware classification",

@@ -2,8 +2,12 @@ import { departments } from '../data/curriculum';
 import { getLessonsForDepartment } from '../content/registry';
 import { deleteLearnerRecord, getLearnerRecord, putLearnerRecord, type OfflinePackageRecord } from './learnerDb';
 
-const CACHE_NAME = 'pelagos-content-v1';
-export const OFFLINE_PACKAGE_VERSION = 'phase-04.v1';
+const CACHE_NAME = 'pelagos-content-v30';
+export const OFFLINE_PACKAGE_VERSION = 'phase-30.v1';
+
+function packageUrl(departmentId: string) {
+  return `${import.meta.env.BASE_URL}offline-packages/${departmentId}.json`;
+}
 
 export interface OfflinePackageCatalogItem {
   departmentId: string;
@@ -45,7 +49,7 @@ export async function downloadDepartmentPackage(departmentId: string): Promise<O
     }
     if ('caches' in globalThis) {
       const cache = await caches.open(CACHE_NAME);
-      await cache.put(`/offline-packages/${departmentId}.json`, new Response(payload, { headers: { 'Content-Type': 'application/json' } }));
+      await cache.put(packageUrl(departmentId), new Response(payload, { headers: { 'Content-Type': 'application/json' } }));
     }
     const ready: OfflinePackageRecord = { ...downloading, status: 'ready', downloadedAt: new Date().toISOString() };
     await putLearnerRecord('offlinePackages', ready);
@@ -53,7 +57,7 @@ export async function downloadDepartmentPackage(departmentId: string): Promise<O
   } catch (error) {
     if ('caches' in globalThis) {
       const cache = await caches.open(CACHE_NAME);
-      await cache.delete(`/offline-packages/${departmentId}.json`);
+      await cache.delete(packageUrl(departmentId));
     }
     const failed: OfflinePackageRecord = { ...downloading, status: 'error', errorMessage: error instanceof Error ? error.message : 'Package download failed.' };
     await putLearnerRecord('offlinePackages', failed);
@@ -65,7 +69,7 @@ export async function removeDepartmentPackage(departmentId: string): Promise<voi
   await deleteLearnerRecord('offlinePackages', departmentId);
   if ('caches' in globalThis) {
     const cache = await caches.open(CACHE_NAME);
-    await cache.delete(`/offline-packages/${departmentId}.json`);
+    await cache.delete(packageUrl(departmentId));
   }
 }
 

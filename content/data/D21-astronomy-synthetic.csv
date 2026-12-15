@@ -1,0 +1,6 @@
+object_id,toy_class,temperature_k,luminosity_solar,ra_deg,dec_deg,transit_depth_fraction
+astro-01,main-sequence,5772,1.00,0,0,0.010
+astro-02,hot-star,10000,20.0,45,20,0.004
+astro-03,cool-star,3500,0.08,120,-30,0.016
+astro-04,candidate-transit,5800,1.10,210,15,0.012
+astro-05,nebula-proxy,12000,4.2,300,-12,0.000

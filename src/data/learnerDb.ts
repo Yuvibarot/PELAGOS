@@ -1,10 +1,11 @@
 export const PELAGOS_DB_NAME = 'pelagos-learner-data';
-export const PELAGOS_DB_VERSION = 2;
+export const PELAGOS_DB_VERSION = 3;
 
 export const learnerStoreNames = [
   'progress',
   'studySessions',
   'quizResults',
+  'examAttempts',
   'bookmarks',
   'notes',
   'flashcards',
@@ -40,6 +41,23 @@ export interface QuizResultRecord {
   answer: string | number;
   correct: boolean;
   submittedAt: string;
+  topicId?: string;
+  mode?: 'lesson' | 'chapter' | 'department';
+  selfAssessed?: boolean;
+}
+
+export interface ExamAttemptRecord {
+  id: string;
+  mode: 'chapter' | 'department' | 'mixed';
+  departmentId?: string;
+  chapterId?: string;
+  questionIds: string[];
+  startedAt: string;
+  completedAt: string;
+  durationSeconds: number;
+  autoCorrect: number;
+  autoGradable: number;
+  selfAssessed: number;
 }
 
 export interface BookmarkRecord {
@@ -63,6 +81,9 @@ export interface FlashcardStateRecord {
   reviewCount: number;
   lastReviewedAt: string;
   dueAt?: string;
+  intervalDays?: number;
+  easeFactor?: number;
+  lastQuality?: number;
 }
 
 export interface LearningGoalRecord {
@@ -95,6 +116,7 @@ export interface LearnerSnapshot {
   progress: LessonProgressRecord[];
   studySessions: StudySessionRecord[];
   quizResults: QuizResultRecord[];
+  examAttempts: ExamAttemptRecord[];
   bookmarks: BookmarkRecord[];
   notes: NoteRecord[];
   flashcards: FlashcardStateRecord[];
@@ -112,6 +134,9 @@ function createSchema(database: IDBDatabase) {
   studySessions.createIndex('startedAt', 'startedAt');
   const quizResults = database.createObjectStore('quizResults', { keyPath: 'id' });
   quizResults.createIndex('lessonId', 'lessonId');
+  const examAttempts = database.createObjectStore('examAttempts', { keyPath: 'id' });
+  examAttempts.createIndex('departmentId', 'departmentId');
+  examAttempts.createIndex('startedAt', 'startedAt');
   const bookmarks = database.createObjectStore('bookmarks', { keyPath: 'id' });
   bookmarks.createIndex('lessonId', 'lessonId', { unique: true });
   const notes = database.createObjectStore('notes', { keyPath: 'id' });
@@ -130,6 +155,11 @@ function migrate(database: IDBDatabase, oldVersion: number) {
   if (oldVersion < 1) createSchema(database);
   if (oldVersion < 2 && !database.objectStoreNames.contains('backups')) database.createObjectStore('backups', { keyPath: 'id' });
   if (oldVersion < 2 && !database.objectStoreNames.contains('meta')) database.createObjectStore('meta', { keyPath: 'key' });
+  if (oldVersion < 3 && !database.objectStoreNames.contains('examAttempts')) {
+    const examAttempts = database.createObjectStore('examAttempts', { keyPath: 'id' });
+    examAttempts.createIndex('departmentId', 'departmentId');
+    examAttempts.createIndex('startedAt', 'startedAt');
+  }
 }
 
 export function openLearnerDatabase(): Promise<IDBDatabase> {
@@ -226,11 +256,21 @@ export async function toggleBookmark(lessonId: string, label?: string): Promise<
   return true;
 }
 
-export async function saveFlashcardReview(lessonId: string, cardId: string): Promise<void> {
+export async function saveFlashcardReview(lessonId: string, cardId: string, quality = 3): Promise<void> {
   const id = `${lessonId}:${cardId}`;
   const existing = await getLearnerRecord<FlashcardStateRecord>('flashcards', id);
   const now = new Date().toISOString();
-  await putLearnerRecord<FlashcardStateRecord>('flashcards', { id, lessonId, cardId, reviewCount: (existing?.reviewCount ?? 0) + 1, lastReviewedAt: now });
+  const safeQuality = Math.min(5, Math.max(0, Math.round(quality)));
+  const previousEase = existing?.easeFactor ?? 2.5;
+  const easeFactor = Math.max(1.3, previousEase + (0.1 - (5 - safeQuality) * (0.08 + (5 - safeQuality) * 0.02)));
+  const previousInterval = existing?.intervalDays ?? 0;
+  const intervalDays = safeQuality < 3 ? 1 : previousInterval <= 0 ? 1 : previousInterval === 1 ? 3 : Math.max(1, Math.round(previousInterval * easeFactor));
+  const dueAt = new Date(Date.now() + intervalDays * 24 * 60 * 60 * 1000).toISOString();
+  await putLearnerRecord<FlashcardStateRecord>('flashcards', { id, lessonId, cardId, reviewCount: (existing?.reviewCount ?? 0) + 1, lastReviewedAt: now, dueAt, intervalDays, easeFactor, lastQuality: safeQuality });
+}
+
+export async function saveExamAttempt(record: ExamAttemptRecord): Promise<void> {
+  await putLearnerRecord('examAttempts', record);
 }
 
 export async function saveStudySession(record: StudySessionRecord): Promise<void> {
@@ -245,17 +285,18 @@ export async function createLearningGoal(title: string, targetLessonIds: string[
 }
 
 export async function getLearnerSnapshot(): Promise<LearnerSnapshot> {
-  const [progress, studySessions, quizResults, bookmarks, notes, flashcards, goals, offlinePackages] = await Promise.all([
+  const [progress, studySessions, quizResults, examAttempts, bookmarks, notes, flashcards, goals, offlinePackages] = await Promise.all([
     getLearnerRecords<LessonProgressRecord>('progress'),
     getLearnerRecords<StudySessionRecord>('studySessions'),
     getLearnerRecords<QuizResultRecord>('quizResults'),
+    getLearnerRecords<ExamAttemptRecord>('examAttempts'),
     getLearnerRecords<BookmarkRecord>('bookmarks'),
     getLearnerRecords<NoteRecord>('notes'),
     getLearnerRecords<FlashcardStateRecord>('flashcards'),
     getLearnerRecords<LearningGoalRecord>('goals'),
     getLearnerRecords<OfflinePackageRecord>('offlinePackages'),
   ]);
-  return { progress, studySessions, quizResults, bookmarks, notes, flashcards, goals, offlinePackages };
+  return { progress, studySessions, quizResults, examAttempts, bookmarks, notes, flashcards, goals, offlinePackages };
 }
 
 export async function createLearnerBackup(): Promise<LearnerBackup> {
@@ -299,7 +340,8 @@ function isValidBackupRecord(storeName: Exclude<LearnerStoreName, 'backups' | 'm
   switch (storeName) {
     case 'progress': return strings('lessonId', 'lastOpenedAt', 'updatedAt') && typeof candidate.progressPercent === 'number' && typeof candidate.completed === 'boolean';
     case 'studySessions': return strings('id', 'startedAt', 'endedAt') && typeof candidate.durationSeconds === 'number';
-    case 'quizResults': return strings('id', 'lessonId', 'assessmentId', 'submittedAt') && typeof candidate.correct === 'boolean' && (typeof candidate.answer === 'string' || typeof candidate.answer === 'number');
+    case 'quizResults': return strings('id', 'lessonId', 'assessmentId', 'submittedAt') && typeof candidate.correct === 'boolean' && (typeof candidate.answer === 'string' || typeof candidate.answer === 'number') && (candidate.selfAssessed === undefined || typeof candidate.selfAssessed === 'boolean');
+    case 'examAttempts': return strings('id', 'mode', 'startedAt', 'completedAt') && ['chapter', 'department', 'mixed'].includes(String(candidate.mode)) && Array.isArray(candidate.questionIds) && candidate.questionIds.every((id) => typeof id === 'string') && typeof candidate.durationSeconds === 'number' && typeof candidate.autoCorrect === 'number' && typeof candidate.autoGradable === 'number' && typeof candidate.selfAssessed === 'number';
     case 'bookmarks': return strings('id', 'lessonId', 'createdAt');
     case 'notes': return strings('id', 'lessonId', 'body', 'updatedAt');
     case 'flashcards': return strings('id', 'lessonId', 'cardId', 'lastReviewedAt') && typeof candidate.reviewCount === 'number';

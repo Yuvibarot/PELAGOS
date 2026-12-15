@@ -1,5 +1,51 @@
 # Changelog
 
+## 0.29.0 — Phase 29 integrated academic assessment and learning intelligence — 2026-12-15
+
+- Added a derived assessment catalog connecting all lesson questions, flashcards, worked examples, chapter tests, department examinations and 24 department capstones; added `scripts/validate-assessment-integration.mjs`.
+- Added `/exams` with configurable chapter/department/mixed modes, duration, difficulty, department/chapter selection, randomization, timer, local attempts, numerical tolerances, explanations, model answers and subjective self-evaluation boundaries.
+- Added IndexedDB v3 `examAttempts`, flashcard interval/ease metadata, migration-safe backup/import/restore handling and evidence-based weak-topic analysis, spaced repetition and daily prerequisite-aware recommendations.
+- Added `/offline-assistant` local content/glossary/reference search, related lessons and cited excerpts, plus an optional disabled-by-default compatible AI tutor adapter with in-memory key handling and privacy warnings.
+- Integrated assessment and learning intelligence into the dashboard, planner, top navigation and academic sidebar. No automated assessment is presented as accreditation or human-level subjective evaluation.
+- Automated content, type, lint, unit, integration-audit and build checks pass; the complete 38-test Playwright shell suite passes. Scientific and human review remains open.
+
+## 0.28.0 — Phase 21 D24 Career, Higher Studies & Financial Growth batch — 2026-12-15
+
+- Added 11 substantive bilingual D24 lessons across Explorer, Practitioner, Specialist and Researcher levels covering marine-career responsibilities, degree compatibility, skill gaps, higher studies, scholarships, employers, applications, portfolios, interviews, financial literacy and optional astronomy/aviation/space tracks.
+- Added twelve source-dated career profiles, twelve study-programme records, five funding routes, twelve organization records, a five-tab `/careers` explorer, eleven original career-planning SVG visuals and the bounded `LAB-D24-RUNWAY` declared-input calculator.
+- Added the D24 career evidence portfolio, official university/employer/scholarship source registry, schema/prerequisite/numerical/bilingual/project checks and explicit no-eligibility/no-salary/no-guarantee financial boundaries.
+- All D24 records remain `needs-verification`; no surface is admissions advice, certification, job placement, salary forecast, investment tool or professional operational authorization. D25 is not started automatically.
+
+## 0.27.0 — Phase 20 D23 Space Science & Exploration Technology batch — 2026-12-15
+
+- Added 11 substantive bilingual D23 lessons across Explorer, Practitioner, Specialist and Researcher levels covering space environments, orbital mechanics, satellite orbits and coverage, launch vehicles, propulsion fundamentals, spacecraft subsystems, power, thermal control, communications, telemetry, attitude, guidance/navigation, payloads, Earth observation, space telescopes, planetary exploration, rovers, stations, human-spaceflight concepts, space weather, AI/Data Science and mission design.
+- Added eleven original space-science SVG visuals and four bounded interactive laboratories for circular-orbit trends, satellite-coverage proxies, attitude-control response and planetary mission architecture.
+- Added the D23 space evidence portfolio, NASA/ESA/ISRO/JAXA source records, schema/type extensions, prerequisite/numerical/bilingual/project checks and explicit launch, spacecraft-command, crew and autonomy boundaries.
+- All D23 records remain `needs-verification`; no surface is a launch plan, propulsion construction guide, spacecraft command interface, crew procedure, mission-operation tool or autonomous-vehicle safety case. D24 is not started automatically.
+
+## 0.26.0 — Phase 19 D22 Aviation & Aeronautical Science batch — 2026-12-15
+
+- Added 11 substantive bilingual D22 lessons across Explorer, Practitioner, Specialist and Researcher levels covering aircraft history and types, atmosphere, air properties, four forces, airfoils, angle of attack, stability, control surfaces, propulsion, instruments, avionics, GNSS/INS, navigation, weather, ATM awareness, UAVs, safety culture, aviation AI and pilot/engineering/technical career distinctions.
+- Added eleven original aviation SVG visuals and five bounded interactive laboratories for four-forces balance, airfoil/angle of attack, flight instruments, control-surface moments and simplified flight principles.
+- Added the D22 aviation evidence portfolio, NASA/FAA/ICAO/DGCA source records, schema/type extensions, prerequisite/numerical/bilingual/project checks and aviation-specific safety/licensing boundaries.
+- All D22 records remain `needs-verification`; no surface is certified flight training, aircraft/UAV operation, airspace clearance, maintenance authorization or an autonomous-vehicle safety case. D23 is not started automatically.
+
+## 0.25.0 — Phase 18 D21 Astronomy & Astrophysics batch — 2026-12-15
+
+- Added 11 substantive bilingual D21 lessons across Explorer, Practitioner, Specialist and Researcher levels covering cosmic scale, electromagnetic radiation, spectroscopy, telescopes, Solar System, Keplerian motion, gravitation, celestial coordinates/navigation awareness, stars, galaxies, nebulae, stellar evolution, HR diagrams, compact objects, exoplanets, cosmology, dark matter, dark energy, astrobiology, observational data and AI applications.
+- Added 11 original astronomy SVG visuals and six bounded interactive laboratories for scale, spectroscopy, Solar System/orbits, celestial coordinates, HR diagrams and astronomy-data evidence audits.
+- Added the synthetic astronomy teaching table, local license register, six offline standard-library Python examples, notebook, exercises/solutions and the D21 evidence portfolio.
+- Added astronomy source records for NASA, IAU, USNO and ESA with explicit boundaries; all D21 records remain `needs-verification` and no surface is an ephemeris, telescope control, discovery validator, celestial-navigation aid or marine operational decision.
+- Added D21 schema/prerequisite/numerical/bilingual tests and targeted browser coverage. D22 is not started automatically.
+
+## 0.24.0 — Phase 17 D15 Marine Data Science & Scientific Computing batch — 2026-12-15
+
+- Added 11 substantive bilingual D15 lessons across Foundation, Intermediate, Marine Data Science and Advanced Optional levels, covering Python/NumPy/Pandas, statistics, probability, regression, visualization, time series, forecasting, spatial analysis, interpolation, gridding, multidimensional arrays, uncertainty, reproducibility and scientific data management.
+- Added source-scoped guidance for CSV, JSON, GeoJSON, GeoTIFF, NetCDF, HDF5, CF metadata, xarray, GeoPandas, Rasterio, SciPy, Matplotlib and Plotly, with CTD, ADCP, bathymetry, satellite, biodiversity, oxygen, chlorophyll and climate workflow connections.
+- Added six bounded local data laboratories for filtering, visualization, interpolation, time series, bathymetry and uncertainty, plus 11 data-workflow visual records using original labelled SVG primitives.
+- Added six CPU-oriented Python scripts, a complete notebook, exercises, solutions, a small synthetic marine table, a synthetic bathymetry grid, a provenance-labelled NOAA WOD teaching extract and a SHA-256/license register.
+- Added the D15 role-based learning map and eight-deliverable practical specialization portfolio. All D15 content remains `needs-verification`; no plot, grid, forecast or model is presented as safe for navigation or operational marine decisions.
+
 ## 0.23.0 — Phase 16 D14 Artificial Intelligence for Ocean Exploration batch — 2026-12-15
 
 - Added 11 substantive bilingual D14 lessons across Foundation, Intermediate, Marine Specialization and Advanced Optional levels, covering AI/ML foundations, leakage-aware validation, neural networks, computer vision, time series, anomaly detection, marine applications, edge AI, digital twins, multimodal/physics-informed learning and reproducible autonomous-science boundaries.
@@ -180,4 +226,15 @@
 
 - Created permanent implementation rules and initial project governance documents.
 - Created the first Git repository checkpoint: `ab970bb docs: establish PELAGOS project foundation`.
+
+# 0.30.0 — Phase 30 production readiness audit — 2026-12-15
+
+- Audited all 24 departments against the manifest: 264/264 lessons covered and schema-valid; corrected the D08 manifest/content level mismatch.
+- Removed duplicate animation IDs, scoped conflicting D14 laboratory IDs, and added global content-ID tests.
+- Added the functional `/notes` local notebook route for notes and bookmarks.
+- Added production audit tooling, actual inventory counts, route checks, static-visual checks and explicit release warnings.
+- Added GitHub Pages deployment configuration, SPA fallback, base-path-aware router/PWA/service-worker behavior and version 30 caches.
+- Split lesson content into department chunks and removed lesson chunks from the initial modulepreload.
+- Added production browser checks for routes, reduced motion, keyboard mobile navigation, offline shell and local notebook persistence.
+- Status remains `PASS_WITH_REVIEW`; no scientific or professional claim is promoted to approved status.
 

@@ -488,7 +488,7 @@
   ],
   "laboratories": [
     {
-      "id": "LAB-D14-AI-MODEL-EVALUATION",
+      "id": "LAB-D14-AI-MODEL-EVALUATION-M11",
       "kind": "ai-model-evaluation",
       "title": {
         "en": "Reproducible metric card",
@@ -577,7 +577,7 @@
       "sourceRequirement": "Verify the cited documentation, dataset license, split strategy, numerical assumptions and bilingual wording before publication. This educational model is not safe for autonomous vehicle operation or operational ocean decision-making."
     },
     {
-      "id": "LAB-D14-AI-PATH-PLANNING",
+      "id": "LAB-D14-AI-PATH-PLANNING-M11",
       "kind": "ai-path-planning",
       "title": {
         "en": "Educational path planning",

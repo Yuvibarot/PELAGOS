@@ -1,7 +1,7 @@
 # PELAGOS — Design System
 
-**Status:** Phase 04 shell, lesson and local-learning components implemented; scientific review remains visible
-**Version:** 0.4.0
+**Status:** Phase 30 shell, lesson, local-learning and audit surfaces implemented; scientific/accessibility review remains visible
+**Version:** 0.30.0
 
 ## Experience modes
 

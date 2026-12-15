@@ -1,0 +1,747 @@
+{
+  "contentType": "lesson",
+  "id": "D22-L2-M04-C01-L01",
+  "title": {
+    "en": "Aerodynamics: Airfoils, Angle of Attack and Flow Limits",
+    "hinglish": "Aerodynamics: airfoils, angle of attack aur flow limits"
+  },
+  "departmentId": "D22",
+  "levelId": "D22-L2",
+  "moduleId": "D22-L2-M04",
+  "chapterId": "D22-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 55,
+  "prerequisites": [
+    {
+      "id": "D22-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D22 lesson supplies the aircraft, force, systems, aerodynamics, navigation, control or evidence vocabulary needed here.",
+        "hinglish": "Preceding D22 lesson yahan aircraft, force, systems, aerodynamics, navigation, control ya evidence vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Aerodynamics: Airfoils, Angle of Attack and Flow Limits using a unit-aware concept, a system or observation method and an explicit limitation.",
+      "hinglish": "Aerodynamics: airfoils, angle of attack aur flow limits ko unit-aware concept, system ya observation method aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is measured, calculated, modelled or regulated.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity measured, calculated, modelled ya regulated hai."
+    },
+    {
+      "en": "Connect the topic to marine exploration or an aviation career while naming the professional boundary.",
+      "hinglish": "Topic ko marine exploration ya aviation career se connect karo aur professional boundary name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Use airfoil geometry, dynamic pressure, angle of attack, lift and drag coefficients to understand where simplified aerodynamics helps and where it breaks. This practitioner lesson keeps physics, measurement, model assumptions, professional training and operational boundaries visible.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Use airfoil geometry, dynamic pressure, angle of attack, lift and drag coefficients to understand where simplified aerodynamics helps and where it breaks.",
+            "An airfoil changes a moving flow and develops a net aerodynamic force. Angle of attack is defined relative to the local relative wind, not simply the aircraft nose attitude. A common teaching model is L = ½ρV²SCL and D = ½ρV²SCD. In a limited attached-flow regime, CL may vary approximately with angle of attack; beyond that, separation, stall, 3D effects, Reynolds number, Mach number, roughness and control configuration matter."
+          ],
+          "bullets": [
+            "Define the reference frame, unit and aircraft or flow condition before interpreting a result.",
+            "Separate measured quantity, derived estimate, simplified model, operational rule and professional qualification."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems and uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence may come from an instrument, wind-tunnel or flight-test record, simulation, certification document, weather product or research paper. The sensor, calibration, time, reference frame, configuration and uncertainty remain part of the result.",
+            "Model boundary: The airfoil laboratory is not a wind-tunnel result. It omits Reynolds and Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility and measured uncertainty."
+          ],
+          "bullets": [
+            "A clean diagram or instrument display is not automatically a validated measurement.",
+            "A simulator can build intuition without authorizing an aircraft, UAV, pilot, engineer or air-traffic decision."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: the same “coefficient plus conditions” discipline appears in drag estimates for AUVs, vessels and sensor packages; a coefficient without geometry and flow context is incomplete.",
+            "The transferable habit is systems thinking: connect vehicle physics, sensor data, environmental conditions, human roles and evidence before making a claim."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary and next practice",
+          "paragraphs": [
+            "The airfoil laboratory is not a wind-tunnel result. It omits Reynolds and Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility and measured uncertainty.",
+            "When a topic touches flight, maintenance, airspace, weather or safety, use the applicable regulator, approved organization and supervised training pathway. This platform remains an academic primer."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Airfoil geometry, dynamic pressure, angle of attack, lift aur drag coefficients se samjho ki simplified aerodynamics kahan help karti hai aur kahan break hoti hai. Yeh practitioner lesson physics, measurement, model assumptions, professional training aur operational boundaries ko visible rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Airfoil geometry, dynamic pressure, angle of attack, lift aur drag coefficients se samjho ki simplified aerodynamics kahan help karti hai aur kahan break hoti hai.",
+            "Airfoil moving flow ko change karta hai aur net aerodynamic force develop hoti hai. Angle of attack local relative wind ke relative define hota hai, sirf aircraft nose attitude ke relative nahi. Common teaching model L = ½ρV²SCL aur D = ½ρV²SCD hai. Limited attached-flow regime mein CL angle of attack ke saath approximately vary kar sakta hai; uske baad separation, stall, 3D effects, Reynolds number, Mach number, roughness aur control configuration matter karte hain."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle reference frame, unit aur aircraft ya flow condition define karo.",
+            "Measured quantity, derived estimate, simplified model, operational rule aur professional qualification ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems aur uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence instrument, wind-tunnel ya flight-test record, simulation, certification document, weather product ya research paper se aa sakta hai. Sensor, calibration, time, reference frame, configuration aur uncertainty result ka part rehte hain.",
+            "Model boundary: Airfoil laboratory wind-tunnel result nahi hai. Yeh Reynolds/Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility aur measured uncertainty omit karta hai."
+          ],
+          "bullets": [
+            "Clean diagram ya instrument display automatically validated measurement nahi hota.",
+            "Simulator intuition build kar sakta hai par aircraft, UAV, pilot, engineer ya air-traffic decision authorize nahi karta."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: same “coefficient plus conditions” discipline AUVs, vessels aur sensor packages ke drag estimates mein bhi aati hai; geometry aur flow context ke bina coefficient incomplete hai.",
+            "Transferable habit systems thinking hai: claim se pehle vehicle physics, sensor data, environmental conditions, human roles aur evidence ko connect karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary aur next practice",
+          "paragraphs": [
+            "Airfoil laboratory wind-tunnel result nahi hai. Yeh Reynolds/Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility aur measured uncertainty omit karta hai.",
+            "Flight, maintenance, airspace, weather ya safety topic ke liye applicable regulator, approved organization aur supervised training pathway use karo. Yeh platform academic primer hi hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "airfoil",
+      "definition": {
+        "en": "A wing or blade cross-section used to study the flow and force response of a surface.",
+        "hinglish": "A wing or blade cross-section used to study the flow and force response of a surface."
+      }
+    },
+    {
+      "term": "angle of attack",
+      "definition": {
+        "en": "The angle between a reference chord line and the relative flow direction.",
+        "hinglish": "The angle between a reference chord line and the relative flow direction."
+      }
+    },
+    {
+      "term": "airspeed",
+      "definition": {
+        "en": "Speed of an aircraft relative to the surrounding air, distinct from ground speed.",
+        "hinglish": "Speed of an aircraft relative to the surrounding air, distinct from ground speed."
+      }
+    },
+    {
+      "term": "avionics",
+      "definition": {
+        "en": "Electronic systems used for communication, navigation, sensing, display and control.",
+        "hinglish": "Electronic systems used for communication, navigation, sensing, display and control."
+      }
+    },
+    {
+      "term": "inertial navigation",
+      "definition": {
+        "en": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time.",
+        "hinglish": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time."
+      }
+    },
+    {
+      "term": "stability",
+      "definition": {
+        "en": "The tendency of a vehicle to resist a disturbance or develop a restoring response.",
+        "hinglish": "The tendency of a vehicle to resist a disturbance or develop a restoring response."
+      }
+    },
+    {
+      "term": "flight control surface",
+      "definition": {
+        "en": "An aerodynamic surface that changes a force or moment to influence aircraft motion.",
+        "hinglish": "An aerodynamic surface that changes a force or moment to influence aircraft motion."
+      }
+    },
+    {
+      "term": "safety management system",
+      "definition": {
+        "en": "An organized approach to identifying hazards, managing risk and improving safety performance.",
+        "hinglish": "An organized approach to identifying hazards, managing risk and improving safety performance."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D22-M04-LIFT",
+      "latex": "L=\\frac{1}{2}\\rho V^2 S C_L",
+      "caption": {
+        "en": "Lift coefficient model for a declared flow condition.",
+        "hinglish": "Lift coefficient model for a declared flow condition."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "L",
+          "name": {
+            "en": "lift",
+            "hinglish": "lift"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "Component perpendicular to the relative flow.",
+            "hinglish": "Relative flow ke perpendicular component."
+          }
+        },
+        {
+          "symbol": "\\rho",
+          "name": {
+            "en": "air density",
+            "hinglish": "air density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "Density of the surrounding air.",
+            "hinglish": "Surrounding air ki density."
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "airspeed",
+            "hinglish": "airspeed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "Speed relative to air.",
+            "hinglish": "Air ke relative speed."
+          }
+        },
+        {
+          "symbol": "S",
+          "name": {
+            "en": "reference area",
+            "hinglish": "reference area"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "Declared wing or reference area.",
+            "hinglish": "Declared wing ya reference area."
+          }
+        },
+        {
+          "symbol": "C_L",
+          "name": {
+            "en": "lift coefficient",
+            "hinglish": "lift coefficient"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "Dimensionless geometry/flow coefficient.",
+            "hinglish": "Dimensionless geometry/flow coefficient."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D22-M04",
+      "title": {
+        "en": "Lift proxy",
+        "hinglish": "Lift proxy"
+      },
+      "knownValues": [
+        {
+          "en": "Density",
+          "hinglish": "ρ = 1.225 kg/m³"
+        },
+        {
+          "en": "Speed",
+          "hinglish": "V = 40 m/s"
+        },
+        {
+          "en": "Area",
+          "hinglish": "S = 10 m²"
+        },
+        {
+          "en": "Coefficient",
+          "hinglish": "CL = 0.5"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Dynamic-pressure factor",
+          "hinglish": "½ρV² = ½ × 1.225 × 40² = 980 Pa"
+        },
+        {
+          "en": "Multiply by area and coefficient",
+          "hinglish": "L = 980 × 10 × 0.5 N"
+        },
+        {
+          "en": "Report",
+          "hinglish": "L = 4900 N"
+        }
+      ],
+      "result": {
+        "en": "L = 4900 N",
+        "hinglish": "L = 4900 N"
+      },
+      "interpretation": {
+        "en": "The result is a model output under declared conditions, not measured aircraft lift.",
+        "hinglish": "Result declared conditions ke under model output hai, measured aircraft lift nahi."
+      },
+      "significantFigures": {
+        "en": "Use three or four significant figures; retain the assumptions.",
+        "hinglish": "Use three or four significant figures; retain the assumptions."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D22-M04",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect an aeronautical mechanism to its measurement, model and professional boundary.",
+        "hinglish": "Visual ko aeronautical mechanism ko measurement, model aur professional boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Airfoil and angle of attack",
+        "hinglish": "Airfoil and angle of attack"
+      },
+      "altText": {
+        "en": "Simplified Aerodynamics: Airfoils, Angle of Attack and Flow Limits aviation visual.",
+        "hinglish": "Aerodynamics: airfoils, angle of attack aur flow limits ka simplified aviation visual."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; aviation source scope is listed in lesson references.",
+      "animationId": "ANIM-D22-AERO"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D22-AERO",
+      "type": "airfoil-flow",
+      "title": {
+        "en": "Airfoil and angle of attack",
+        "hinglish": "Airfoil and angle of attack"
+      },
+      "mechanism": {
+        "en": "Changing airfoil geometry, flow direction or angle of attack changes pressure distribution and the lift/drag vector; stall is not a single speed.",
+        "hinglish": "Changing airfoil geometry, flow direction or angle of attack changes pressure distribution and the lift/drag vector; stall is not a single speed."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D22-AERO-F1",
+          "label": {
+            "en": "flow",
+            "hinglish": "flow"
+          },
+          "detail": {
+            "en": "flow: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "flow: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D22-AERO-F2",
+          "label": {
+            "en": "pressure",
+            "hinglish": "pressure"
+          },
+          "detail": {
+            "en": "pressure: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "pressure: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D22-AERO-F3",
+          "label": {
+            "en": "lift",
+            "hinglish": "lift"
+          },
+          "detail": {
+            "en": "lift: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "lift: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D22-AERO-F4",
+          "label": {
+            "en": "limit",
+            "hinglish": "limit"
+          },
+          "detail": {
+            "en": "limit: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "limit: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use a static frame or step controls; continuous animation is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous animation optional hai."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Aircraft configurations, atmospheric conditions and control laws vary; this visual uses a declared teaching abstraction.",
+          "hinglish": "Aircraft configurations, atmospheric conditions aur control laws vary karte hain; visual declared teaching abstraction use karta hai."
+        },
+        {
+          "en": "A real aviation claim requires an applicable aircraft manual, regulator or validated engineering source.",
+          "hinglish": "Real aviation claim ke liye applicable aircraft manual, regulator ya validated engineering source chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D22-AIRFOIL",
+      "kind": "airfoil",
+      "title": {
+        "en": "Airfoil and angle-of-attack laboratory",
+        "hinglish": "Airfoil and angle-of-attack laboratory"
+      },
+      "purpose": {
+        "en": "Explore a toy airfoil section and observe how angle of attack changes a bounded lift-coefficient proxy.",
+        "hinglish": "Explore a toy airfoil section and observe how angle of attack changes a bounded lift-coefficient proxy."
+      },
+      "instructions": [
+        {
+          "en": "Choose angle of attack and camber.",
+          "hinglish": "Choose angle of attack and camber."
+        },
+        {
+          "en": "Inspect the schematic flow and coefficient proxy.",
+          "hinglish": "Inspect the schematic flow and coefficient proxy."
+        },
+        {
+          "en": "Identify where the linear approximation should stop being trusted.",
+          "hinglish": "Identify where the linear approximation should stop being trusted."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "angle",
+          "label": {
+            "en": "Angle of attack",
+            "hinglish": "Angle of attack"
+          },
+          "type": "number",
+          "min": -8,
+          "max": 18,
+          "step": 1,
+          "defaultValue": 4,
+          "unit": "degree"
+        },
+        {
+          "id": "camber",
+          "label": {
+            "en": "Camber proxy",
+            "hinglish": "Camber proxy"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 0.12,
+          "step": 0.01,
+          "defaultValue": 0.04,
+          "unit": "fraction"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static airfoil profile with streamlines, pressure-side labels and a highlighted angle.",
+        "hinglish": "A static airfoil profile with streamlines, pressure-side labels and a highlighted angle."
+      },
+      "assumptions": [
+        {
+          "en": "The coefficient proxy is linear only in a small attached-flow range.",
+          "hinglish": "The coefficient proxy is linear only in a small attached-flow range."
+        },
+        {
+          "en": "Stall is represented as an educational turnover, not a universal stall angle.",
+          "hinglish": "Stall is represented as an educational turnover, not a universal stall angle."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No Reynolds, Mach, surface roughness, 3D wing, gust, transition or validated polar is calculated.",
+          "hinglish": "No Reynolds, Mach, surface roughness, 3D wing, gust, transition or validated polar is calculated."
+        },
+        {
+          "en": "Do not use it to design or operate an aircraft.",
+          "hinglish": "Do not use it to design or operate an aircraft."
+        }
+      ],
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine connection: the same “coefficient plus conditions” discipline appears in drag estimates for AUVs, vessels and sensor packages; a coefficient without geometry and flow context is incomplete.",
+      "hinglish": "Marine connection: same “coefficient plus conditions” discipline AUVs, vessels aur sensor packages ke drag estimates mein bhi aati hai; geometry aur flow context ke bina coefficient incomplete hai."
+    },
+    {
+      "en": "Use this idea with marine instruments, sonar, hydrographic surveys, satellite observations and autonomous vehicles only after checking domain assumptions and qualified oversight.",
+      "hinglish": "Is idea ko marine instruments, sonar, hydrographic surveys, satellite observations aur autonomous vehicles ke saath use karne se pehle domain assumptions aur qualified oversight check karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger and approved technical documentation.",
+      "hinglish": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger aur approved technical documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Airspeed, heading and altitude are simply what a display says.",
+        "hinglish": "Airspeed, heading aur altitude sirf display par jo dikh raha hai wahi hote hain."
+      },
+      "correction": {
+        "en": "A display is an estimate produced by sensors, calibration, models, reference frames and software; it needs context and fault awareness.",
+        "hinglish": "Display sensors, calibration, models, reference frames aur software se bani estimate hai; context aur fault awareness chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a certificate page makes a learner ready to operate an aircraft.",
+        "hinglish": "Simulator ya certificate page learner ko aircraft operate karne ke liye ready bana deta hai."
+      },
+      "correction": {
+        "en": "Operational readiness requires aircraft-specific, supervised, regulated training and authorization; PELAGOS teaches concepts only.",
+        "hinglish": "Operational readiness ke liye aircraft-specific, supervised, regulated training aur authorization chahiye; PELAGOS sirf concepts teach karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Numerical examples use declared teaching constants and simplified models; they are not aircraft-specific performance data.",
+      "hinglish": "Numerical examples declared teaching constants aur simplified models use karte hain; yeh aircraft-specific performance data nahi hain."
+    },
+    {
+      "en": "Aviation rules, licences, weather products and technical standards are jurisdiction- and date-sensitive and require current official verification.",
+      "hinglish": "Aviation rules, licences, weather products aur technical standards jurisdiction aur date-sensitive hain; current official verification chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The airfoil laboratory is not a wind-tunnel result. It omits Reynolds and Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility and measured uncertainty.",
+      "hinglish": "Airfoil laboratory wind-tunnel result nahi hai. Yeh Reynolds/Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility aur measured uncertainty omit karta hai."
+    },
+    {
+      "en": "All D22 packages remain needs-verification until human review checks aeronautical claims, equations, source passages, translations, accessibility, aviation safety and marine-boundary wording.",
+      "hinglish": "Aeronautical claims, equations, source passages, translations, accessibility, aviation safety aur marine-boundary wording human review hone tak sab D22 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Pilot",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Requires supervised, accredited flight training, medical and regulatory pathways outside PELAGOS.",
+        "hinglish": "Pilot banne ke liye supervised, accredited flight training, medical aur regulatory pathways chahiye; PELAGOS unka substitute nahi hai."
+      }
+    },
+    {
+      "role": "Aeronautical Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses mechanics, fluids, structures, propulsion, stability, testing and evidence-based design.",
+        "hinglish": "Mechanics, fluids, structures, propulsion, stability, testing aur evidence-based design use karta hai."
+      }
+    },
+    {
+      "role": "Avionics / Flight-Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses sensors, navigation, control, data buses, software assurance and verification.",
+        "hinglish": "Sensors, navigation, control, data buses, software assurance aur verification use karta hai."
+      }
+    },
+    {
+      "role": "UAV / Autonomy Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses aircraft dynamics, embedded systems, perception, mission planning and risk analysis.",
+        "hinglish": "Aircraft dynamics, embedded systems, perception, mission planning aur risk analysis use karta hai."
+      }
+    },
+    {
+      "role": "Marine Scientist or Survey Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Supports aerial observation, remote sensing, logistics and interpreting aircraft-collected data.",
+        "hinglish": "Aerial observation, remote sensing, logistics aur aircraft-collected data interpretation ko support karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D22-M04-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Aerodynamics: Airfoils, Angle of Attack and Flow Limits.",
+        "hinglish": "Aerodynamics: airfoils, angle of attack aur flow limits ka worked-example result calculate karo."
+      },
+      "answer": 4900,
+      "unit": "N",
+      "tolerance": 4.9,
+      "explanation": {
+        "en": "The result is a model output under declared conditions, not measured aircraft lift.",
+        "hinglish": "Result declared conditions ke under model output hai, measured aircraft lift nahi."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "ASSESS-D22-M04-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one evidence limitation and one professional boundary for this aviation topic.",
+        "hinglish": "Is aviation topic ki ek evidence limitation aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies assumptions, source scope, uncertainty, aircraft-specific data, regulator or supervised-training requirements.",
+        "hinglish": "Strong answer assumptions, source scope, uncertainty, aircraft-specific data, regulator ya supervised-training requirements identify karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Aircraft science connects atmosphere, forces, propulsion, systems, navigation, control, instrumentation and human responsibility.",
+      "A simplified equation or display is useful only with its reference frame, unit, assumptions, uncertainty and applicability boundary.",
+      "Pilot licensing, engineering, avionics, UAV technology and safety roles are related but not interchangeable."
+    ],
+    "hinglish": [
+      "Aircraft science atmosphere, forces, propulsion, systems, navigation, control, instrumentation aur human responsibility ko connect karti hai.",
+      "Simplified equation ya display tabhi useful hai jab uska reference frame, unit, assumptions, uncertainty aur applicability boundary visible ho.",
+      "Pilot licensing, engineering, avionics, UAV technology aur safety roles related hain par interchangeable nahi."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D22-M04-1",
+      "front": {
+        "en": "Reference frame",
+        "hinglish": "Reference frame"
+      },
+      "back": {
+        "en": "State the frame, axis, time and unit before comparing aircraft or sensor values.",
+        "hinglish": "Compare karne se pehle frame, axis, time aur unit state karo."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M04-2",
+      "front": {
+        "en": "Model limit",
+        "hinglish": "Model limit"
+      },
+      "back": {
+        "en": "The airfoil laboratory is not a wind-tunnel result. It omits Reynolds and Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility and measured uncertainty.",
+        "hinglish": "Airfoil laboratory wind-tunnel result nahi hai. Yeh Reynolds/Mach similarity, boundary-layer transition, 3D planform, unsteady flow, compressibility aur measured uncertainty omit karta hai."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M04-3",
+      "front": {
+        "en": "Professional gate",
+        "hinglish": "Professional gate"
+      },
+      "back": {
+        "en": "Academic understanding does not equal a licence, airworthiness approval, clearance or operating authority.",
+        "hinglish": "Academic understanding licence, airworthiness approval, clearance ya operating authority ke equal nahi hoti."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D22-NASA-AERODYNAMIC-FORCES",
+      "authority": "NASA Glenn Research Center",
+      "title": "Aerodynamic Forces",
+      "urlOrDoi": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aerodynamic-forces/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-AERODYNAMICS",
+        "D22-AIRFOIL"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA explanation of pressure integration, lift and drag components; real coefficients require geometry, flow conditions and validated methods.",
+        "hinglish": "NASA explanation of pressure integration, lift and drag components; real coefficients require geometry, flow conditions and validated methods."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D22-NASA-AIR-PROPERTIES",
+      "authority": "NASA Glenn Research Center",
+      "title": "Air Properties Definitions",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/air-properties-definitions/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-ATMOSPHERE",
+        "D22-AERODYNAMICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Standard sea-level values and gas-property definitions for teaching; atmosphere varies with location, weather and altitude.",
+        "hinglish": "Standard sea-level values and gas-property definitions for teaching; atmosphere varies with location, weather and altitude."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D22 authored batch: NASA, FAA, ICAO and DGCA source pages were checked for scope. Human aeronautics, licensing, safety, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D17-L1-M01-C01-L01",
+    "D18-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D14-L1-M01-C01-L01",
+    "D21-L2-M04-C01-L01"
+  ]
+}

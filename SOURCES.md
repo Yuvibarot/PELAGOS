@@ -1,8 +1,8 @@
 # PELAGOS — Scientific Sources and Verification Strategy
 
-**Status:** Phase 16 verification framework active; 209 lesson packages carry checked candidates but none are scientifically approved
-**Version:** 0.23.0
-**Date:** 2026-12-14
+**Status:** Phase 30 verification framework active; 264 lesson packages and derived assessments carry checked candidates but none are scientifically approved
+**Version:** 0.30.0
+**Date:** 2026-12-15
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
 
@@ -14,6 +14,14 @@ This document is a source registry, not a claim that every listed institution ha
 4. Secondary explainers only for orientation, never as sole support for safety, standards, quantitative claims, careers or admissions.
 
 No source is accepted solely because it appears in a search result. Claims must be traceable to a specific passage, table, equation, dataset or standard section.
+
+## Phase 30 source-audit boundary
+
+The production audit checks reference URL/DOI syntax, review-status presence and local dataset-asset existence. It does not make network requests or convert `checked` records into approved evidence. Six D21 local dataset records intentionally use a local asset path in `sourceUrl`; these are flagged as local provenance records, not external citations. Live reachability, exact passage mapping, current licence terms and time-sensitive programme/mission claims remain in the review queue.
+
+## Phase 29 source boundary
+
+Phase 29 adds no new scientific claims or external datasets. Assessment explanations, model answers, tolerances, capstone source requirements and offline assistant excerpts inherit each lesson’s existing reference records and review status. The integration audit verifies that reference IDs remain attached to local excerpts; it does not convert `checked` candidates into approved scientific sources. AI-provider responses are not treated as sources and must be checked against the cited local lesson records.
 
 ## Priority source families
 
@@ -507,6 +515,188 @@ The D19 records use these source IDs with explicit scope-and-limitations text. H
 | `LAB-D14-AI-PATH-PLANNING` | Educational grid path planner | Local BFS route proposal | Not safe for autonomous vehicle operation |
 
 The D14 records use these source IDs with explicit scope-and-limitations text. Human review must verify mathematical and metric claims, leakage/split language, dataset licenses, marine application scope, CPU example behavior, notebook prose, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and the non-autonomy boundary before any record advances beyond `needs-verification`.
+
+## Phase 17 D15 marine-data and scientific-computing checked source records
+
+These source pages were checked on **2026-12-15** while authoring Marine Data Science & Scientific Computing. “Checked” means relevant and reachable for the bounded claim; it does not mean PELAGOS has approved a product, dataset reuse, forecast, grid or operational interpretation.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-D15-NOAA-WOD` | NOAA NCEI | [World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database) and [sample output](https://www.ncei.noaa.gov/data/oceans/woa/WOD/PROGRAMS/sampASC.txt) | Publicly available quality-controlled ocean profile context and local four-row teaching extract | Checked; extract is not a climatology, full profile or regional estimate |
+| `REF-D15-GEBCO` | GEBCO | [Gridded bathymetry data](https://www.gebco.net/data-products/gridded-bathymetry-data) | Global grid, data-source mix, file-size and vertical-datum awareness | Checked; full grid is not bundled and must be read with current attribution and datum notes |
+| `REF-D15-OBIS` | Ocean Biodiversity Information System | [OBIS data policy](https://portal.obis.org/data/datapolicy/) | FAIR/open marine biodiversity data, attribution and record-level reuse caution | Checked; licenses and sensitive-record conditions vary by dataset |
+| `REF-D15-COPERNICUS` | Copernicus Marine Service | [Data access and download](https://help.marine.copernicus.eu/en/articles/16733110-how-to-access-and-download-copernicus-marine-data) | Subset/file/map access and NetCDF/Zarr multidimensional product context | Checked; product terms and metadata must be checked per product |
+| `REF-D15-ARGO` | Argo Program | [Argo data](https://argo.ucsd.edu/data/) | Profiling-float access, profile context and quality-control awareness | Checked; delayed-mode, quality flags and version context remain required |
+| `REF-D15-CF` | CF conventions community | [NetCDF Climate and Forecast Metadata Conventions](https://cfconventions.org/cf-conventions/cf-conventions.html) | Variables, units, coordinates, time and self-describing metadata | Checked; conventions do not guarantee measurement quality |
+| `REF-D15-XARRAY` | xarray developers | [xarray documentation](https://docs.xarray.dev/en/stable/index.html) | Labelled multidimensional arrays and Dataset reasoning | Checked; software documentation, not marine quality assurance |
+| `REF-D15-GEOPANDAS` | GeoPandas developers | [GeoPandas documentation](https://geopandas.org/en/stable/docs.html) | Vector data, CRS, projections and spatial operations | Checked; CRS choice and source limitations remain project-specific |
+| `REF-D15-NETCDF` | Unidata | [NetCDF-C documentation](https://docs.unidata.ucar.edu/netcdf-c/current/) | Scientific container and API context alongside HDF5/NetCDF format limits | Checked; file syntax does not make a variable physically meaningful |
+| `DATA-D15-NOAA-WOD-TEACHING-EXTRACT` | NOAA NCEI / PELAGOS | [Local dataset/license register](content/data/D15-DATASET-LICENSES.md) | Four observed rows for parsing and cautious profile plotting | Checked as a local teaching extract; checksum and small-sample limits are explicit |
+| `DATA-D15-SYNTHETIC-MARINE-TABLE` | PELAGOS | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and [local register](content/data/D15-DATASET-LICENSES.md) | Twelve-row synthetic table for filtering, profiles, time series and uncertainty | Checked as synthetic/local; not an ocean observation |
+| `DATA-D15-SYNTHETIC-BATHY-GRID` | PELAGOS | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and [local register](content/data/D15-DATASET-LICENSES.md) | Twenty-five-cell synthetic grid for interpolation and visualisation | Checked as synthetic/local; no CRS, vertical datum, survey density or navigation validity |
+
+### D15 authored evidence records
+
+| ID | Surface | Model/data basis | Key boundary |
+|---|---|---|---|
+| `ANIM-D15-workflow`–`ANIM-D15-roles` | Reproducible workflow, cleaning lineage, format stack, statistics, time series, spatial grid, multidimensional arrays, uncertainty and role handoff SVGs | Original labelled frame sequences using shared scientific visual primitives | Not a data-quality certificate, forecast, chart, grid, causal inference or operational workflow |
+| `LAB-D15-SAMPLING` | Filtering and inspection laboratory | Local synthetic rows, declared threshold and raw-copy comparison | Not a data-release, QC approval or environmental finding |
+| `LAB-D15-MARINE-OBSERVATION-DASHBOARD` | Profile-variable visualization laboratory | Local synthetic temperature, salinity and oxygen values | Not a climatology or derived marine product |
+| `LAB-D15-BATHYMETRIC-GRIDDING` | Interpolation laboratory | Four-neighbour toy estimates | Interpolation is an estimate; not measured bathymetry or navigation data |
+| `LAB-D15-TIME-SERIES-ANALYSIS` | Time-series window laboratory | Eight-step synthetic series and persistence baseline | Not a forecast or climate trend |
+| `LAB-D15-SEABED-3D-VISUALIZATION` | Bathymetry heatmap laboratory | 5 × 5 synthetic elevation grid | No CRS/datum/uncertainty; educational only |
+| `LAB-D15-MEASUREMENT-UNCERTAINTY` | Root-sum-square laboratory | Two declared independent standard uncertainties | Independence and units must be justified for real measurements |
+
+The D15 records use these source IDs with explicit scope-and-limitations text. Human review must verify formula and unit claims, metadata terminology, numerical examples, source passages, current product/license terms, checksums, correlation-versus-causation wording, notebook execution, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and the distinction between observation, derived product, interpolation, model result and operational decision before any record advances beyond `needs-verification`.
+
+## Phase 18 D21 astronomy and astrophysics checked source records
+
+These official science, standards, archive and navigation-awareness pages were opened and checked on **2026-12-15** while authoring Astronomy & Astrophysics. “Checked” means the page was reachable and relevant to the bounded claim; it does not mean PELAGOS content, equations, object-status labels, source interpretation, translation or navigation use is scientifically approved.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-D21-NASA-SOLAR-SYSTEM` | NASA Science | [Solar System Facts](https://science.nasa.gov/solar-system/solar-system-facts/) | Solar-System scale, object vocabulary and catalogue context | Checked; mission/status details need source-specific review |
+| `REF-D21-NASA-UNIVERSE` | NASA Science | [What is the Universe?](https://science.nasa.gov/exoplanets/what-is-the-universe/) | Universe scale and observable-universe vocabulary | Checked; educational overview, not a full cosmology text |
+| `REF-D21-NASA-ASTROPHYSICS-DATA` | NASA Science | [Astrophysics Data Centers](https://science.nasa.gov/astrophysics/data/) | Archive discovery, observational data and provenance workflow | Checked; each linked archive/product needs its own metadata and terms |
+| `REF-D21-NASA-EM` | NASA Science | [Chapter 6: Electromagnetics](https://science.nasa.gov/learn/basics-of-space-flight/chapter6-2/) | Electromagnetic radiation, waves and photons | Checked; instrument performance is mission-specific |
+| `REF-D21-NASA-SPECTROSCOPY` | NASA Science | [Chapter 12: Science Instruments](https://science.nasa.gov/learn/basics-of-space-flight/chapter12-1/) | Spectrometers, imaging spectrometers and observation methods | Checked; not a local calibration or line-identification certificate |
+| `REF-D21-NASA-HR` | NASA Technical Reports Server | [Hertzsprung–Russell Diagram](https://ntrs.nasa.gov/api/citations/20180000940/downloads/20180000940.pdf) | Temperature/luminosity diagram and stellar groups | Checked; evolutionary tracks and labels are model-dependent |
+| `REF-D21-NASA-GALAXIES` | NASA Science | [Galaxies](https://science.nasa.gov/universe/galaxies/) | Galaxy and stellar-population vocabulary | Checked; distance and classification methods remain source-specific |
+| `REF-D21-IAU-AU-PARSEC` | International Astronomical Union | [IAU 2015 Resolution B1](https://www.iau.org/static/resolutions/IAU2015_English.pdf) | Astronomical-unit and parsec definitions | Checked; displayed conversions may be rounded teaching values |
+| `REF-D21-USNO-CELNAV` | U.S. Naval Observatory | [Celestial Navigation Data for Assumed Position and Time](https://aa.usno.navy.mil/data/celnav) | Almanac outputs, GHA/declination and correction awareness | Checked; PELAGOS does not provide navigation guidance or sight-reduction qualification |
+| `REF-D21-USNO-ALTAZ` | U.S. Naval Observatory | [Computing Altitude and Azimuth](https://aa.usno.navy.mil/faq/alt_az) | RA/Dec and observer-dependent altitude/azimuth context | Checked; local lab is simplified spherical geometry |
+| `REF-D21-NASA-EXOPLANET-ARCHIVE` | NASA Exoplanet Archive | [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) | Exoplanet tables, light curves and spectra as archive candidates | Checked; product version, columns, licenses and uncertainty need per-record review |
+| `REF-D21-ESA-GAIA` | European Space Agency | [Gaia Archive](https://gea.esac.esa.int/archive/) | Astrometry archive context | Checked; no Gaia rows are bundled in D21 |
+| `REF-D21-NASA-GLOSSARY` | NASA Science | [Universe Glossary](https://science.nasa.gov/universe/glossary/) | Black-hole, dark-matter, dark-energy and cosmology vocabulary | Checked; glossary terms do not replace specialist literature |
+| `DATA-D21-ASTRONOMY-SYNTHETIC` | PELAGOS | [Local data/license register](content/data/D21-DATASET-LICENSES.md) | Five-row toy table for scale, HR, coordinates, transit and data-audit exercises; SHA-256 recorded locally | Checked as synthetic/local; not a sky observation or object catalogue |
+
+### D21 authored evidence records
+
+| Record family | Surface | Boundary |
+|---|---|---|
+| `ANIM-D21-SCALE`–`ANIM-D21-ASTROBIOLOGY` | Original labelled astronomy SVGs for scale, radiation, Solar System, orbits, stars, coordinates, HR, cosmology, data, inference and astrobiology | Schematic teaching visuals, not observations, ephemerides, telescope products, discoveries or navigation displays |
+| `LAB-D21-COSMIC-SCALE` | AU/light-minute converter | Unit conversion only; no distance measurement or navigation |
+| `LAB-D21-SPECTROSCOPY` | Toy wavelength and photon-energy explorer | Synthetic line; no calibration or element identification |
+| `LAB-D21-SOLAR-SYSTEM` / `LAB-D21-ORBITAL-MOTION` | Planet comparison and two-body ellipse | Rounded model values; not ephemerides, spacecraft routing or vessel routing |
+| `LAB-D21-CELESTIAL-COORDINATES` | RA/Dec to local-altitude proxy | No refraction, sight reduction or maritime navigation aid |
+| `LAB-D21-HR-DIAGRAM` | Toy HR placement and radius proxy | Not a unique age, mass or stellar-evolution fit |
+| `LAB-D21-ASTRONOMY-DATA` | Synthetic row filter and evidence-status audit | Not a trained classifier, discovery, archive-quality assessment or AI deployment |
+
+The D21 records use these source IDs with explicit scope-and-limitations text. Human review must verify unit definitions, numerical examples, coordinate and orbit equations, spectroscopy/HR/cosmology wording, object status, black-hole/neutron-star/exoplanet evidence, astrobiology alternatives, source passages, synthetic-data terms/checksum, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and the explicit non-operational celestial-navigation boundary before any record advances beyond `needs-verification`.
+
+## Phase 19 D22 aviation and aeronautical checked source records
+
+These source pages were checked on **2026-12-15** while authoring Aviation & Aeronautical Science. “Checked” means relevant and reachable for the bounded claim; it does not mean PELAGOS has approved an aircraft design, flight operation, license, airspace decision, safety case or professional qualification.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-D22-NASA-FOUR-FORCES` | NASA | [Four Forces on an Airplane](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/four-forces-airplane/) | Lift, weight, thrust, drag and centre-of-gravity vocabulary | Checked; introductory education, not flight procedure or performance data |
+| `REF-D22-NASA-AERODYNAMIC-FORCES` | NASA | [Aerodynamic Forces](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aerodynamic-forces/) | Pressure integration, lift/drag components and force definitions | Checked; coefficients and real performance remain configuration-specific |
+| `REF-D22-NASA-AIR-PROPERTIES` | NASA Glenn Research Center | [Air Properties Definitions](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/air-properties-definitions/) | Pressure, density, temperature and viscosity context | Checked; standard values are not local weather or aircraft data |
+| `REF-D22-NASA-ATMOSPHERE` | NASA Glenn Research Center | [Earth Atmosphere Equation](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/) | Standard-atmosphere model and altitude assumptions | Checked; not a weather forecast or aircraft-specific model |
+| `REF-D22-NASA-CONTROL-SURFACES` | NASA | [Principles of Flight: Axes / Control Surfaces](https://www.nasa.gov/wp-content/uploads/2023/06/axes-control-surfaces-5-8.pdf) | Pitch, roll, yaw, elevator, aileron and rudder awareness | Checked; simplified educational diagram |
+| `REF-D22-NASA-INSTRUMENTS` | NASA | [Meteorological Measurement System – Instruments](https://www.nasa.gov/meteorological-measurement-system-instruments/) | Air-data, inertial navigation and acquisition-system examples | Checked; research aircraft example, not a universal avionics specification |
+| `REF-D22-FAA-WEATHER` | Federal Aviation Administration | [Aviation Weather Information](https://www.faa.gov/Air_traffic/publications/atpubs/fs_html/chap5_section_3.html) | Observation, analysis, forecast and hazard distinctions | Checked; not a current pilot briefing |
+| `REF-D22-FAA-ATM` | Federal Aviation Administration | [ATC Clearances and Aircraft Separation](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html) | ATM, separation and authority awareness | Checked; rules are jurisdiction- and situation-specific |
+| `REF-D22-FAA-ACS` | Federal Aviation Administration | [Airman Certification Standards](https://www.faa.gov/training_testing/testing/acs) | Pilot and aviation-mechanic certification pathway context | Checked; FAA scope, not Indian or universal requirements |
+| `REF-D22-ICAO-SAFETY` | International Civil Aviation Organization | [Safety Management](https://www.icao.int/safety-management) | Safety-management, risk and continuous-improvement vocabulary | Checked; State and approved-organization implementation remains separate |
+| `REF-D22-NASA-UAS` | NASA Jet Propulsion Laboratory | [Unmanned Aircraft Systems](https://robotics.jpl.nasa.gov/how-we-do-it/systems/unmanned-aircraft-systems-uas/) | UAS autonomy, navigation and constrained computing research context | Checked; not an operating authorization or operator course |
+| `REF-D22-DGCA-PERSONNEL` | Directorate General of Civil Aviation, India | [For Aviation Personnel](https://www.dgca.gov.in/digigov-portal/jsp/dgca/homePage/forAviationPersonnel.jsp) | Indian aviation personnel and regulator portal context | Checked; current eligibility requires official verification |
+| `REF-D22-DGCA-AME` | Directorate General of Civil Aviation, India | [Aircraft Maintenance Engineer Licence CAR-66](https://www.dgca.gov.in/digigov-portal/Upload?amp=&attachId=ptEbfafqfhXzZ4QqcSqdgA%3D%3D&flag=iframeAttachView) | Maintenance-licence category awareness | Checked; not a complete career guide or authorization |
+
+### D22 authored evidence records
+
+| Record family | Surface | Boundary |
+|---|---|---|
+| `ANIM-D22-HISTORY`–`ANIM-D22-RESEARCH` | Original labelled aviation SVGs for aircraft families, four forces, systems, airfoils, propulsion, navigation/weather, stability/control, instruments, safety and research | Schematic teaching visuals, not flight displays, aircraft procedures, airspace decisions or certification evidence |
+| `LAB-D22-AERODYNAMIC-FORCES` | Four-forces balance | Fixed-density coefficient model; not trim, performance, stall or safety analysis |
+| `LAB-D22-AIRFOIL` | Airfoil and angle-of-attack proxy | Bounded toy coefficient curve; not a wind-tunnel polar or design result |
+| `LAB-D22-FLIGHT-INSTRUMENTS` | Pitot-static pressure-to-speed proxy | No cockpit, airworthiness, calibration or maintenance decision |
+| `LAB-D22-CONTROL-SURFACES` | Control-surface moment proxy | No handling qualities, actuator command, autopilot tuning or pilot training |
+| `LAB-D22-FLIGHT-PRINCIPLES` | Simplified flight-principles simulator | Not certified flight training, aircraft/UAV operation, route planning or autonomous safety evidence |
+
+The D22 records use these source IDs with explicit scope-and-limitations text. Human review must verify equations, air-property constants, source passages, weather/ATM jurisdiction, licensing and career wording, simulator labels, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and the non-operational aviation/marine boundary before any record advances beyond `needs-verification`.
+
+## Phase 20 D23 space-science and exploration checked source records
+
+These source pages were checked on **2026-12-15** while authoring Space Science & Exploration Technology. “Checked” means relevant and reachable for the bounded claim; it does not mean PELAGOS has approved a launch, spacecraft design, mission operation, crew procedure, autonomous system or scientific result.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-D23-NASA-ORBIT` | NASA Science | [Chapter 13: Navigation](https://science.nasa.gov/learn/basics-of-space-flight/chapter13-1/) | Reference trajectories, orbit determination and flight-path control | Checked; educational context, not a navigation product or maneuver instruction |
+| `REF-D23-NASA-TRAJECTORY` | NASA Ames Research Center | [Trajectory Design](https://www.nasa.gov/ames-engineering/spaceflight-division/flight-dynamics/trajectory-design/) | Perturbations, high-fidelity propagation and uncertainty-aware trajectory design | Checked; mission-specific analysis remains required |
+| `REF-D23-NASA-ONBOARD-SYSTEMS` | NASA Science | [Chapter 11: Onboard Systems](https://science.nasa.gov/learn/basics-of-space-flight/chapter11-1/) | Spacecraft structure, power, thermal, data, attitude, telecommunications and propulsion | Checked; introductory subsystem context, not a design specification |
+| `REF-D23-NASA-SMALLSAT` | NASA | [Complete Spacecraft Platforms](https://www.nasa.gov/smallsat-institute/sst-soa/platforms/) | Spacecraft bus services, integration and subsystem categories | Checked; platform capabilities and interfaces vary |
+| `REF-D23-NASA-GNC` | NASA Johnson Space Center | [Guidance, Navigation & Control Subsystems](https://www.nasa.gov/reference/jsc-guidance-navigation-control-subsystems/) | Orbit determination, attitude sensing and mission-analysis context | Checked; no command or control procedure |
+| `REF-D23-NASA-SCAN` | NASA | [Communicating with Missions](https://www.nasa.gov/communicating-with-missions/) | Near Space Network, Deep Space Network, communications and navigation context | Checked; links, schedules and availability are mission-specific |
+| `REF-D23-NASA-AVIONICS` | NASA | [Avionics and Software](https://www.nasa.gov/reference/avionics-and-software/) | Orion command/data, GN&C, communications, power and instrumentation example | Checked; one vehicle example, not a universal architecture |
+| `REF-D23-NASA-PERSEVERANCE` | NASA Science | [Mars Perseverance Rover](https://science.nasa.gov/mission/mars-sample-return/perseverance-rover/) | Robotic planetary exploration, sampling and mission architecture | Checked; mission status and future campaign details are date-sensitive |
+| `REF-D23-ISRO-MISSIONS` | Indian Space Research Organisation | [Spacecraft Missions](https://www.isro.gov.in/ISRO_EN/SpacecraftMissions.html) | Indian mission families and listed status context | Checked; status must be rechecked from current official updates |
+| `REF-D23-ISRO-CHANDRAYAAN3` | Indian Space Research Organisation | [Chandrayaan-3 Details](https://www.isro.gov.in/ISRO_EN/Chandrayaan3_Details.html) | Lander, rover, propulsion module and lunar payload objectives | Checked; not a landing or vehicle-operation manual |
+| `REF-D23-ISRO-ADITYA` | Indian Space Research Organisation | [Aditya-L1 Scientific Mission Brochure](https://www.isro.gov.in/NSPD2025/assets/pdf/Scientific_Mission-Brochure.pdf) | Solar-observatory mission and payload context | Checked; brochure context, not a complete science interpretation |
+| `REF-D23-ESA-MISSIONS` | European Space Agency | [ESOC Past, Current and Future Missions](https://www.esa.int/cs/articles/about-us/directorates/operations/esoc-past-current-and-future-missions) | ESA Earth-observation, astrophysics and planetary mission examples | Checked; mission status is date-sensitive |
+| `REF-D23-ESA-GAIA` | European Space Agency | [Gaia](https://www.esa.int/missions/about-us/directorates/science/gaia) | Astrometric observation and archive/data-product context | Checked; example mission, not a general telescope specification |
+| `REF-D23-JAXA-HAYABUSA2` | Japan Aerospace Exploration Agency | [Asteroid Explorer Hayabusa2](https://www.jaxa.jp/links/20260713/hayabusa2-en/index.html) | Sample return, deep-space exploration and extended-mission context | Checked; future activity and dates require rechecking |
+
+### D23 authored evidence records
+
+| Record family | Surface | Boundary |
+|---|---|---|
+| `ANIM-D23-ENVIRONMENTS`–`ANIM-D23-MISSION` | Original labelled space-science SVGs for environments, orbit, launch, spacecraft systems, power/comms, attitude, navigation, payloads, planetary exploration, autonomy and mission design | Schematic teaching visuals, not mission displays, telemetry products, launch plans or command interfaces |
+| `LAB-D23-ORBITAL-MECHANICS` | Circular-orbit speed and period trends | Two-body estimate; not ephemeris, launch-window, conjunction or navigation analysis |
+| `LAB-D23-SATELLITE-COVERAGE` | Altitude/swath/inclination coverage proxy | Not geographic access, tasking, revisit, cloud, terrain or constellation planning |
+| `LAB-D23-ATTITUDE-CONTROL` | Single-axis torque/inertia response | Not a control law, actuator command, safe mode or pointing certification |
+| `LAB-D23-PLANETARY-MISSION` | Orbiter/lander/rover architecture and delay/power/autonomy proxies | Not landing guidance, rover route, command sequence, crew procedure or autonomy safety evidence |
+
+The D23 records use these source IDs with explicit scope-and-limitations text. Human review must verify orbital and propulsion equations, mission-status passages, spacecraft subsystem and telemetry terminology, payload/product boundaries, space-weather wording, AI/autonomy claims, source passages, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallbacks and the non-operational space/marine boundary before any record advances beyond `needs-verification`.
+
+## Phase 21 D24 career, higher-studies and financial checked source records
+
+These source pages were checked on **2026-12-15** while authoring Career, Higher Studies & Financial Growth. “Checked” means the official page was reachable and relevant to a bounded claim; it does not approve eligibility, admission, scholarship, employment, salary, certification, visa, medical fitness, financial advice or professional authorization. Requirements, vacancies, deadlines and funding must be rechecked for the learner’s cycle.
+
+| ID | Authority | Exact source | Lesson use | Status |
+|---|---|---|---|---|
+| `REF-D24-GATE-OPPORTUNITIES` | GATE 2026 / IIT Guwahati | [Opportunities](https://gate2026.iitg.ac.in/opportunities.html) | Current GATE-linked postgraduate and financial-assistance examples | Checked; current-cycle notice, not automatic admission or funding |
+| `REF-D24-MEXT` | Study in Japan | [MEXT scholarships](https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/) | MEXT route, categories and current-guideline boundary | Checked; award and route remain competitive and cycle-specific |
+| `REF-D24-DAAD` | DAAD | [DAAD scholarships](https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/) | Scholarship database and programme-specific coverage | Checked; one DAAD call cannot be generalised |
+| `REF-D24-ERASMUS` | European Commission | [Erasmus Mundus Joint Masters](https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus) | Joint-master structure and scholarship scope | Checked; consortium eligibility and dates control |
+| `REF-D24-IITM` | IIT Madras | [M.Tech admission brochure](https://mtechadm.iitm.ac.in/pdfs/Mtech_IB_2026.pdf) | Indian programme/application example | Checked; one institute brochure is not a universal Indian requirement |
+| `REF-D24-BREMEN` | University of Bremen | [Marine Geosciences master](https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/marine-geosciences-master) | Marine-geoscience fit and degree-background questions | Checked; current admission decision belongs to the university |
+| `REF-D24-KIEL` | Kiel University / DAAD | [International Marine Geosciences programme](https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4282/) | German marine-science programme discovery | Checked; fees, requirements and dates need current confirmation |
+| `REF-D24-ROSTOCK-MARITIME` | University of Rostock | [Sustainable Maritime Engineering](https://www.uni-rostock.de/sustainable-maritime-engineering/) | Marine systems and engineering route | Checked; fit depends on prerequisites and current intake |
+| `REF-D24-OSAKA-OCEAN` | Osaka University | [Naval Architecture and Ocean Engineering](https://www-naoe.eng.osaka-u.ac.jp/naoe/naoe1/e/welcome/) | Ocean-engineering and supervisor-fit example | Checked; department and international admissions control |
+| `REF-D24-TUMSAT` | Tokyo University of Marine Science and Technology | [Graduate international admission guide](https://www.kaiyodai.ac.jp/international/docs/upload-docs/93fc3c10f4211569e8e9c65ca3131df9daddb996.pdf) | Marine-systems programme and application-document example | Checked; latest guide must replace an old brochure |
+| `REF-D24-MEMORIAL` | Memorial University Marine Institute | [Master of Applied Ocean Technology — Ocean Mapping](https://www.mi.mun.ca/programs/masterofappliedoceantechnologyoceanmapping/) | Direct ocean-mapping/hydrography programme example | Checked; funding and total cost require separate review |
+| `REF-D24-DAL` | Dalhousie University | [Oceanography prospective students](https://www.dal.ca/faculty/science/oceanography/GraduatePrograms1/ProspectiveStudents.html) | Thesis oceanography entry and funding questions | Checked; supervisor/funding availability is not guaranteed |
+| `REF-D24-SOUTHAMPTON` | University of Southampton | [Oceanography MSc](https://www.southampton.ac.uk/courses/oceanography-masters-msc) | UK oceanography route and application context | Checked; international equivalency and total cost need current confirmation |
+| `REF-D24-MIT-WHOI` | MIT–WHOI Joint Program | [Admissions](https://mit.whoi.edu/admissions/apply/) | U.S. doctoral oceanography/applied ocean science and engineering route; application and funding context | Checked; highly competitive, doctoral, and current offer terms control |
+| `REF-D24-RYUKYU-MARINE` | University of the Ryukyus | [Graduate School / Ryukyu marine programme](https://www.u-ryukyu.ac.jp/en/faculty/academics-gs-engineeringandscience/) | Japan marine-science discovery route | Checked; programme-specific admission and funding remain open |
+| `REF-D24-WHOI` | Woods Hole Oceanographic Institution | [Careers](https://careers.whoi.edu/) | Scientific, technical, marine-crew and research-career families | Checked; vacancy and work authorization determine eligibility |
+| `REF-D24-MBARI` | MBARI | [Careers](https://www.mbari.org/about/careers/) | Marine robotics, science, data and technical work signals | Checked; roles and international eligibility vary |
+| `REF-D24-MBARI-INTERNSHIPS` | MBARI | [Internships](https://www.mbari.org/about/careers/internships/) | Internship and early-career pathway signal | Checked; availability and eligibility are date-sensitive |
+| `REF-D24-SCHMIDT-SEA` | Schmidt Ocean Institute | [Careers at sea](https://schmidtocean.org/education/careers-at-sea/) | Sea-career and expedition role examples | Checked; examples are not a universal job specification |
+| `REF-D24-OCEANX-CAREERS` | OceanX | [Ocean careers](https://oceanx.org/education/ocean-careers/) | Ocean-career exploration and role discovery | Checked; education material is not a vacancy or eligibility notice |
+| `REF-D24-NIOT-RECRUITMENT` | NIOT | [Recruitment portal](https://services.niot.res.in/Recruit/) | Indian ocean-technology recruitment route | Checked; each advertisement controls discipline and documents |
+| `REF-D24-CSIR-RECRUITMENT` | CSIR | [Recruitments](https://rab.csir.res.in/recruitments.php) | CSIR-NIO and institute-specific recruitment discovery | Checked; current notice controls |
+| `REF-D24-INCOIS` | INCOIS | [Vacancies](https://vacancies.incois.gov.in/jobs/index.jsp) | Ocean-information and scientific vacancy discovery | Checked; vacancy dates and eligibility change |
+| `REF-D24-NCPOR-RECRUITMENT` | NCPOR | [Recruitment archive](https://www.ncpor.res.in/recruitment/archive) | Polar/ocean project recruitment examples | Checked; project-mode roles are notice-specific |
+| `REF-D24-ISRO` | ISRO | [Career opportunities](https://www.isro.gov.in/CareerOpportunities.html) | Space/EO and scientist-engineer pathway awareness | Checked; centre/ICRB notices control discipline and eligibility |
+| `REF-D24-FUGRO` | Fugro | [Marine surveyor vacancy](https://www.fugro.com/careers/jobs/R0032782-marine-surveyor) | One marine-survey responsibility and skill example | Checked; vacancy is not a universal job specification |
+| `REF-D24-OCEANEERING` | Oceaneering | [ROV career pathway](https://www.oceaneering.com/lp/advance-your-rov-career-journey-with-oceaneering/) | ROV operation/maintenance career signal | Checked; employer, location and role requirements vary |
+| `REF-D24-KONGSBERG` | Kongsberg Discovery | [Coastal monitoring internship](https://www.kongsberg.com/careers/summer-interns/coastal-monitoring/) | Marine autonomy, sensors and monitoring work example | Checked; one internship is not a general hiring route |
+
+### D24 authored evidence records
+
+| Record family | Surface | Boundary |
+|---|---|---|
+| `CAREER-D24-ROLES` | Twelve source-dated role profiles covering work, workplace, sea exposure, programming, hardware, qualification, training, physical context, entry, transferable skills and limitations | Not universal job descriptions, salary data, medical clearance, certification or eligibility decisions |
+| `CAREER-D24-STUDY` | Twelve study-programme records across India, Germany, Japan, Canada, Europe and the UK with budget categories and official URLs | Not admissions advice; programme fit, equivalency, fees, visas and deadlines require current confirmation |
+| `CAREER-D24-FUNDING` | MEXT, DAAD, Erasmus Mundus, GATE-based and supervisor-funded routes | Not a scholarship award or funding guarantee; coverage and dates are cycle-specific |
+| `CAREER-D24-ORGANISATIONS` | OceanX, WHOI, MBARI, Schmidt Ocean Institute, NIOT, CSIR-NIO, INCOIS, NCPOR, ISRO, Fugro, Oceaneering and Kongsberg Discovery | Not a vacancy list, employer endorsement or work-authorization determination |
+| `ANIM-D24-CAREER` | Eleven original role, skills, funding, portfolio, interview, research, learning and financial-planning SVGs | Schematic learning surfaces, not aptitude tests, hiring decisions or financial forecasts |
+| `LAB-D24-RUNWAY` | Declared-input savings + funding − one-time cost divided by essential monthly cost | Not a salary, investment-return, affordability, visa, admissions or financial-advice calculator |
+
+The D24 records use source URLs with explicit scope-and-limitations text. Human review must verify every current requirement, source date, programme/degree compatibility statement, scholarship coverage and deadline, employer wording, physical and training boundary, numerical answer, Roman-script Hinglish naturalness, keyboard/screen-reader behavior, reduced-motion fallback and financial disclaimer before any record advances beyond `needs-verification`.
 
 ## Phase 15 D20 scientific-research checked source records
 

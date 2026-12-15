@@ -1,0 +1,1038 @@
+{
+  "contentType": "lesson",
+  "id": "D15-L3-M07-C01-L01",
+  "title": {
+    "en": "Spatial Analysis, Interpolation and Gridding",
+    "hinglish": "Spatial analysis, interpolation aur gridding"
+  },
+  "departmentId": "D15",
+  "levelId": "D15-L3",
+  "moduleId": "D15-L3-M07",
+  "chapterId": "D15-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 80,
+  "prerequisites": [
+    {
+      "id": "D15-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding lesson supplies the data, tools or reproducibility boundary needed for this lesson.",
+        "hinglish": "Preceding lesson is lesson ke liye data, tools ya reproducibility boundary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Spatial Analysis, Interpolation and Gridding with a unit-aware mathematical foundation and a marine data example.",
+      "hinglish": "Spatial analysis, interpolation aur gridding ko unit-aware mathematical foundation aur marine data example ke saath explain karo."
+    },
+    {
+      "en": "Build or inspect a CPU-scale workflow with declared inputs, outputs, metadata, limitations and provenance.",
+      "hinglish": "Declared inputs, outputs, metadata, limitations aur provenance ke saath CPU-scale workflow build ya inspect karo."
+    },
+    {
+      "en": "Distinguish observation, derived product, interpolation, model result, correlation and causation.",
+      "hinglish": "Observation, derived product, interpolation, model result, correlation aur causation distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Connect coordinates, CRS, vector and raster thinking to bathymetric grids, coastline observations and marine sampling coverage. This marine data science lesson is written for engineering learners who may not yet know scientific computing conventions.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and mathematical foundation",
+          "paragraphs": [
+            "Connect coordinates, CRS, vector and raster thinking to bathymetric grids, coastline observations and marine sampling coverage.",
+            "GeoPandas helps with vector features and CRS-aware operations; Rasterio handles raster windows, transforms and metadata; SciPy provides numerical interpolation tools. A grid is a modelled representation whose resolution, coverage, edge effects and vertical datum must be stated."
+          ],
+          "bullets": [
+            "Name the quantity, unit, sampling unit and data status before calculating.",
+            "Keep observed, derived, modelled and synthetic values visibly separate."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Workflow and tools",
+          "paragraphs": [
+            "Start with four points and a declared coordinate system. Compare nearest, linear and inverse-distance approaches, inspect gaps and never present the result as a chart or navigation surface.",
+            "Use a small local file first, then document how the same reasoning would scale to CTD, ADCP, bathymetry, satellite, biodiversity or climate data. Python, NumPy, Pandas, SciPy, Matplotlib, Plotly, Xarray, GeoPandas and Rasterio are tools with assumptions, not evidence by themselves."
+          ],
+          "bullets": [
+            "Write the transformation before running it.",
+            "Keep a source, license, checksum and limitation record beside the analysis."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine application and role connection",
+          "paragraphs": [
+            "Marine workflows may involve CTD profiles, ADCP currents, bathymetric grids, sea-surface temperature, chlorophyll, dissolved oxygen, biodiversity observations and climate indicators. Each product has a measurement process, processing level, spatial/temporal support and uncertainty.",
+            "Role relevance: Hydrographer, AUV operator, Marine GIS specialist, Marine researcher, AI engineer. The same computation can be essential to one role and only recommended to another."
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "Scientific limitations",
+          "paragraphs": [
+            "Correlation is not causation. Interpolation is not measurement. A clean plot is not proof of data quality. A file format is not a license, and a model output is not automatically a physical observation.",
+            "This CPU-friendly lesson uses small local inputs and cannot authorize navigation, autonomy, environmental response, engineering maintenance, regulatory action or publication without qualified review."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Coordinates, CRS, vector aur raster thinking ko bathymetric grids, coastline observations aur marine sampling coverage se connect karo. Yeh marine data science lesson engineering learners ke liye hai jo scientific computing conventions abhi seekh rahe ho sakte hain.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur mathematical foundation",
+          "paragraphs": [
+            "Coordinates, CRS, vector aur raster thinking ko bathymetric grids, coastline observations aur marine sampling coverage se connect karo.",
+            "GeoPandas vector features aur CRS-aware operations mein help karta hai; Rasterio raster windows, transforms aur metadata handle karta hai; SciPy numerical interpolation tools deta hai. Grid modelled representation hai jiska resolution, coverage, edge effects aur vertical datum state karna zaroori hai."
+          ],
+          "bullets": [
+            "Calculate karne se pehle quantity, unit, sampling unit aur data status name karo.",
+            "Observed, derived, modelled aur synthetic values ko visibly separate rakho."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Workflow aur tools",
+          "paragraphs": [
+            "Chaar points aur declared coordinate system se start karo. Nearest, linear aur inverse-distance approaches compare karo, gaps inspect karo aur result ko chart ya navigation surface mat present karo.",
+            "Pehle small local file use karo, phir document karo ki same reasoning CTD, ADCP, bathymetry, satellite, biodiversity ya climate data par kaise scale hogi. Python, NumPy, Pandas, SciPy, Matplotlib, Plotly, Xarray, GeoPandas aur Rasterio assumptions wale tools hain, evidence nahi."
+          ],
+          "bullets": [
+            "Transformation ko run karne se pehle likho.",
+            "Analysis ke paas source, license, checksum aur limitation record rakho."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine application aur role connection",
+          "paragraphs": [
+            "Marine workflows mein CTD profiles, ADCP currents, bathymetric grids, sea-surface temperature, chlorophyll, dissolved oxygen, biodiversity observations aur climate indicators aa sakte hain. Har product ka measurement process, processing level, spatial/temporal support aur uncertainty hota hai.",
+            "Role relevance: Hydrographer, AUV operator, Marine GIS specialist, Marine researcher, AI engineer. Same computation ek role ke liye essential aur doosre ke liye recommended ho sakta hai."
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "Scientific limitations",
+          "paragraphs": [
+            "Correlation causation nahi hai. Interpolation measurement nahi hai. Clean plot data quality ka proof nahi. File format license nahi, aur model output automatically physical observation nahi.",
+            "Yeh CPU-friendly lesson small local inputs use karta hai aur navigation, autonomy, environmental response, engineering maintenance, regulatory action ya qualified review ke bina publication authorize nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "array",
+      "definition": {
+        "en": "An ordered collection of values with a declared shape and data type.",
+        "hinglish": "Declared shape aur data type wala ordered values collection."
+      }
+    },
+    {
+      "term": "missing data",
+      "definition": {
+        "en": "A value that is unavailable, invalid or intentionally not recorded; it is not automatically zero.",
+        "hinglish": "Unavailable, invalid ya intentionally unrecorded value; automatically zero nahi."
+      }
+    },
+    {
+      "term": "provenance",
+      "definition": {
+        "en": "A record of where data came from, how it changed and which claims it can support.",
+        "hinglish": "Data kahan se aaya, kaise badla aur kaunse claims support kar sakta hai uska record."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Information describing variables, units, coordinates, time, methods, quality and reuse conditions.",
+        "hinglish": "Variables, units, coordinates, time, methods, quality aur reuse conditions describe karne wali information."
+      }
+    },
+    {
+      "term": "interpolation",
+      "definition": {
+        "en": "An estimate between known samples under a chosen model; it is not a new observation.",
+        "hinglish": "Known samples ke beech chosen model se estimate; nayi observation nahi."
+      }
+    },
+    {
+      "term": "uncertainty",
+      "definition": {
+        "en": "A quantitative or qualitative description of what is not known about a value or conclusion.",
+        "hinglish": "Value ya conclusion ke baare mein jo unknown hai uska quantitative ya qualitative description."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability to rerun a documented workflow and inspect whether it gives the same declared result.",
+        "hinglish": "Documented workflow rerun karke same declared result inspect karne ki ability."
+      }
+    },
+    {
+      "term": "correlation",
+      "definition": {
+        "en": "A measure of association under a defined sample and model; it does not by itself establish causation.",
+        "hinglish": "Defined sample aur model mein association ka measure; khud causation establish nahi karta."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D15-M07-IDW",
+      "latex": "\\hat{z}(x)=\\frac{\\sum_i w_i z_i}{\\sum_i w_i},\\quad w_i=\\frac{1}{d_i^p}",
+      "caption": {
+        "en": "Inverse-distance weighting gives closer samples greater influence.",
+        "hinglish": "Inverse-distance weighting paas ke samples ko greater influence deta hai."
+      },
+      "modelType": "empirical",
+      "variables": [
+        {
+          "symbol": "z_i",
+          "name": {
+            "en": "sample value",
+            "hinglish": "sample value"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "Value at sample i.",
+            "hinglish": "Sample i ka value."
+          }
+        },
+        {
+          "symbol": "d_i",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "coordinate unit",
+          "meaning": {
+            "en": "Distance from target to sample i.",
+            "hinglish": "Target se sample i ka distance."
+          }
+        },
+        {
+          "symbol": "p",
+          "name": {
+            "en": "power",
+            "hinglish": "power"
+          },
+          "unit": "dimensionless",
+          "meaning": {
+            "en": "Chosen decay power.",
+            "hinglish": "Chosen decay power."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D15-M07",
+      "title": {
+        "en": "Simple equal-weight estimate",
+        "hinglish": "Equal-weight estimate"
+      },
+      "knownValues": [
+        {
+          "en": "Values",
+          "hinglish": "10, 12, 14"
+        },
+        {
+          "en": "Weights",
+          "hinglish": "equal"
+        }
+      ],
+      "steps": [
+        {
+          "en": "ẑ = (10 + 12 + 14) / 3",
+          "hinglish": "ẑ = (10 + 12 + 14) / 3"
+        },
+        {
+          "en": "ẑ = 12 units",
+          "hinglish": "ẑ = 12 units"
+        }
+      ],
+      "result": {
+        "en": "Estimate = 12 units",
+        "hinglish": "Estimate = 12 units"
+      },
+      "interpretation": {
+        "en": "A smooth estimate does not add an observation and can be poor outside the sampled area.",
+        "hinglish": "Smooth estimate observation add nahi karta aur sampled area ke bahar poor ho sakta hai."
+      },
+      "significantFigures": {
+        "en": "Use the same unit as the source values.",
+        "hinglish": "Source values ka same unit use karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D15-M07",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a scientific-computing operation to its data status and limitation.",
+        "hinglish": "Visual ko scientific-computing operation ko data status aur limitation se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "From points to a spatial grid",
+        "hinglish": "Points se spatial grid"
+      },
+      "altText": {
+        "en": "Simplified Spatial Analysis, Interpolation and Gridding workflow.",
+        "hinglish": "Spatial analysis, interpolation aur gridding ka simplified workflow."
+      },
+      "staticFallback": {
+        "en": "Conceptual sequence: points → CRS → model → grid.",
+        "hinglish": "Conceptual sequence: points → CRS → model → grid."
+      },
+      "sourceCredit": "PELAGOS original SVG; data-source scope is listed in lesson references.",
+      "animationId": "ANIM-D15-spatial"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D15-spatial",
+      "type": "point-cloud-grid",
+      "title": {
+        "en": "From points to a spatial grid",
+        "hinglish": "Points se spatial grid"
+      },
+      "mechanism": {
+        "en": "A simplified data-science workflow shows how measurements become bounded evidence.",
+        "hinglish": "Simplified data-science workflow dikhata hai ki measurements bounded evidence kaise bante hain."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D15-spatial-1",
+          "label": {
+            "en": "points",
+            "hinglish": "points"
+          },
+          "detail": {
+            "en": "Keep coordinates and CRS together.",
+            "hinglish": "Coordinates aur CRS ko saath rakho."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D15-spatial-2",
+          "label": {
+            "en": "CRS",
+            "hinglish": "CRS"
+          },
+          "detail": {
+            "en": "Choose a distance or interpolation model.",
+            "hinglish": "Distance ya interpolation model choose karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D15-spatial-3",
+          "label": {
+            "en": "model",
+            "hinglish": "model"
+          },
+          "detail": {
+            "en": "Inspect coverage, gaps and edge effects.",
+            "hinglish": "Coverage, gaps aur edge effects inspect karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D15-spatial-4",
+          "label": {
+            "en": "grid",
+            "hinglish": "grid"
+          },
+          "detail": {
+            "en": "Label the grid as an estimate with its resolution and limits.",
+            "hinglish": "Grid ko resolution aur limits ke saath estimate label karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion carries no hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "Conceptual sequence: points → CRS → model → grid.",
+        "hinglish": "Conceptual sequence: points → CRS → model → grid."
+      },
+      "limitations": [
+        {
+          "en": "This visual is a simplified relationship diagram, not a quality-control protocol, product specification or scientific conclusion.",
+          "hinglish": "Yeh simplified relationship diagram hai, quality-control protocol, product specification ya scientific conclusion nahi."
+        },
+        {
+          "en": "A plotted or interpolated result cannot replace source records, metadata or qualified review.",
+          "hinglish": "Plotted ya interpolated result source records, metadata ya qualified review replace nahi kar sakta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D15-BATHYMETRIC-GRIDDING",
+      "kind": "bathymetric-gridding",
+      "title": {
+        "en": "Compare interpolation choices",
+        "hinglish": "Interpolation choices compare karo"
+      },
+      "purpose": {
+        "en": "Estimate a center value from four neighbouring samples and expose the assumption of a smooth field.",
+        "hinglish": "Chaar neighbouring samples se center value estimate karo aur smooth-field assumption dekho."
+      },
+      "instructions": [
+        {
+          "en": "Choose a method and compare it with the known synthetic grid values.",
+          "hinglish": "Method choose karke known synthetic grid values se compare karo."
+        },
+        {
+          "en": "Record the input, unit and limitation before interpreting the output.",
+          "hinglish": "Output interpret karne se pehle input, unit aur limitation record karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "method",
+          "label": {
+            "en": "Interpolation method",
+            "hinglish": "Interpolation method"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "nearest",
+          "unit": "",
+          "options": [
+            {
+              "value": "nearest",
+              "label": {
+                "en": "Nearest sample",
+                "hinglish": "Nearest sample"
+              }
+            },
+            {
+              "value": "linear",
+              "label": {
+                "en": "Bilinear estimate",
+                "hinglish": "Bilinear estimate"
+              }
+            },
+            {
+              "value": "idw",
+              "label": {
+                "en": "Inverse-distance estimate",
+                "hinglish": "Inverse-distance estimate"
+              }
+            }
+          ]
+        }
+      ],
+      "staticFallback": {
+        "en": "An interpolated value is model-dependent and must retain sample spacing and uncertainty context.",
+        "hinglish": "Interpolated value model-dependent hai; sample spacing aur uncertainty context retain karo."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are small, local and illustrative; no live data service is connected.",
+          "hinglish": "Inputs small, local aur illustrative hain; koi live data service connected nahi hai."
+        },
+        {
+          "en": "A derived result is an analysis aid, not a measurement or operational decision.",
+          "hinglish": "Derived result analysis aid hai, measurement ya operational decision nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Toy datasets omit field calibration, spatial sampling design, sensor drift and domain-specific quality control.",
+          "hinglish": "Toy datasets field calibration, spatial sampling design, sensor drift aur domain-specific quality control omit karte hain."
+        },
+        {
+          "en": "Do not use the result for navigation, environmental enforcement, engineering or safety-critical action.",
+          "hinglish": "Result ko navigation, environmental enforcement, engineering ya safety-critical action mein use mat karo."
+        }
+      ],
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    },
+    {
+      "id": "LAB-D15-SEABED-3D-VISUALIZATION",
+      "kind": "seabed-3d-visualization",
+      "title": {
+        "en": "Inspect a synthetic bathymetry grid",
+        "hinglish": "Synthetic bathymetry grid inspect karo"
+      },
+      "purpose": {
+        "en": "Scale a local 5 × 5 grid and identify the deepest cell without implying chart validity.",
+        "hinglish": "Local 5 × 5 grid scale karke deepest cell identify karo bina chart validity imply kiye."
+      },
+      "instructions": [
+        {
+          "en": "Change the display contrast and read the declared grid boundary.",
+          "hinglish": "Display contrast change karke declared grid boundary read karo."
+        },
+        {
+          "en": "Record the input, unit and limitation before interpreting the output.",
+          "hinglish": "Output interpret karne se pehle input, unit aur limitation record karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "contrast",
+          "label": {
+            "en": "Display contrast",
+            "hinglish": "Display contrast"
+          },
+          "type": "number",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.1,
+          "defaultValue": 1,
+          "unit": "×"
+        }
+      ],
+      "staticFallback": {
+        "en": "This educational heatmap has no datum, CRS or survey uncertainty and is not for navigation.",
+        "hinglish": "Educational heatmap ka datum, CRS ya survey uncertainty nahi; navigation ke liye nahi."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are small, local and illustrative; no live data service is connected.",
+          "hinglish": "Inputs small, local aur illustrative hain; koi live data service connected nahi hai."
+        },
+        {
+          "en": "A derived result is an analysis aid, not a measurement or operational decision.",
+          "hinglish": "Derived result analysis aid hai, measurement ya operational decision nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Toy datasets omit field calibration, spatial sampling design, sensor drift and domain-specific quality control.",
+          "hinglish": "Toy datasets field calibration, spatial sampling design, sensor drift aur domain-specific quality control omit karte hain."
+        },
+        {
+          "en": "Do not use the result for navigation, environmental enforcement, engineering or safety-critical action.",
+          "hinglish": "Result ko navigation, environmental enforcement, engineering ya safety-critical action mein use mat karo."
+        }
+      ],
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D15-SYNTHETIC-BATHY-GRID",
+      "title": {
+        "en": "PELAGOS synthetic bathymetry grid",
+        "hinglish": "PELAGOS synthetic bathymetry grid"
+      },
+      "description": {
+        "en": "A 5 × 5 educational grid for interpolation and seabed visualisation.",
+        "hinglish": "Interpolation aur seabed visualisation ke liye 5 × 5 educational grid."
+      },
+      "provenance": {
+        "en": "PELAGOS-authored synthetic elevations; not a chart, survey or navigation surface.",
+        "hinglish": "PELAGOS-authored synthetic elevations; chart, survey ya navigation surface nahi."
+      },
+      "sourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceCredit": "PELAGOS synthetic teaching data, CC BY 4.0; see content/data/D15-DATASET-LICENSES.md",
+      "assetPath": "content/data/D15-bathymetry-grid.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "x",
+          "label": {
+            "en": "Grid x",
+            "hinglish": "Grid x"
+          },
+          "unit": "cell"
+        },
+        {
+          "id": "y",
+          "label": {
+            "en": "Grid y",
+            "hinglish": "Grid y"
+          },
+          "unit": "cell"
+        },
+        {
+          "id": "elevation_m",
+          "label": {
+            "en": "Elevation",
+            "hinglish": "Elevation"
+          },
+          "unit": "m"
+        }
+      ],
+      "rows": [
+        {
+          "id": "GRID-1",
+          "values": [
+            "0",
+            "0",
+            "-20"
+          ]
+        },
+        {
+          "id": "GRID-2",
+          "values": [
+            "1",
+            "0",
+            "-24"
+          ]
+        },
+        {
+          "id": "GRID-3",
+          "values": [
+            "2",
+            "0",
+            "-28"
+          ]
+        },
+        {
+          "id": "GRID-4",
+          "values": [
+            "3",
+            "0",
+            "-26"
+          ]
+        },
+        {
+          "id": "GRID-5",
+          "values": [
+            "4",
+            "0",
+            "-22"
+          ]
+        },
+        {
+          "id": "GRID-6",
+          "values": [
+            "0",
+            "1",
+            "-24"
+          ]
+        },
+        {
+          "id": "GRID-7",
+          "values": [
+            "1",
+            "1",
+            "-31"
+          ]
+        },
+        {
+          "id": "GRID-8",
+          "values": [
+            "2",
+            "1",
+            "-38"
+          ]
+        },
+        {
+          "id": "GRID-9",
+          "values": [
+            "3",
+            "1",
+            "-34"
+          ]
+        },
+        {
+          "id": "GRID-10",
+          "values": [
+            "4",
+            "1",
+            "-26"
+          ]
+        },
+        {
+          "id": "GRID-11",
+          "values": [
+            "0",
+            "2",
+            "-27"
+          ]
+        },
+        {
+          "id": "GRID-12",
+          "values": [
+            "1",
+            "2",
+            "-37"
+          ]
+        },
+        {
+          "id": "GRID-13",
+          "values": [
+            "2",
+            "2",
+            "-48"
+          ]
+        },
+        {
+          "id": "GRID-14",
+          "values": [
+            "3",
+            "2",
+            "-41"
+          ]
+        },
+        {
+          "id": "GRID-15",
+          "values": [
+            "4",
+            "2",
+            "-30"
+          ]
+        },
+        {
+          "id": "GRID-16",
+          "values": [
+            "0",
+            "3",
+            "-25"
+          ]
+        },
+        {
+          "id": "GRID-17",
+          "values": [
+            "1",
+            "3",
+            "-33"
+          ]
+        },
+        {
+          "id": "GRID-18",
+          "values": [
+            "2",
+            "3",
+            "-42"
+          ]
+        },
+        {
+          "id": "GRID-19",
+          "values": [
+            "3",
+            "3",
+            "-36"
+          ]
+        },
+        {
+          "id": "GRID-20",
+          "values": [
+            "4",
+            "3",
+            "-27"
+          ]
+        },
+        {
+          "id": "GRID-21",
+          "values": [
+            "0",
+            "4",
+            "-21"
+          ]
+        },
+        {
+          "id": "GRID-22",
+          "values": [
+            "1",
+            "4",
+            "-26"
+          ]
+        },
+        {
+          "id": "GRID-23",
+          "values": [
+            "2",
+            "4",
+            "-31"
+          ]
+        },
+        {
+          "id": "GRID-24",
+          "values": [
+            "3",
+            "4",
+            "-28"
+          ]
+        },
+        {
+          "id": "GRID-25",
+          "values": [
+            "4",
+            "4",
+            "-23"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "A grid cell has no stated CRS, vertical datum, uncertainty or survey density and is not suitable for navigation.",
+          "hinglish": "Grid cell ka CRS, vertical datum, uncertainty ya survey density stated nahi hai aur navigation ke liye suitable nahi."
+        },
+        {
+          "en": "Interpolation smooths or estimates between samples; it cannot create evidence where observations are absent.",
+          "hinglish": "Interpolation samples ke beech smooth ya estimate karta hai; jahan observations absent hain wahan evidence create nahi karta."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Use this method for CTD, ADCP, bathymetric, satellite, chlorophyll, dissolved-oxygen, biodiversity or climate workflows only after checking source, units, quality flags and processing level.",
+      "hinglish": "Is method ko CTD, ADCP, bathymetric, satellite, chlorophyll, dissolved-oxygen, biodiversity ya climate workflows par source, units, quality flags aur processing level check karne ke baad use karo."
+    },
+    {
+      "en": "A reproducible handoff includes a small manifest, figure, code, input checksum, license/attribution, uncertainty statement and known limitations.",
+      "hinglish": "Reproducible handoff mein small manifest, figure, code, input checksum, license/attribution, uncertainty statement aur known limitations hote hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "CPU laptop, Python, NumPy, Pandas, SciPy, Matplotlib, Plotly and optional Xarray, GeoPandas or Rasterio installed locally; no paid GPU or cloud service required.",
+      "hinglish": "CPU laptop, Python, NumPy, Pandas, SciPy, Matplotlib, Plotly aur optional Xarray, GeoPandas ya Rasterio locally installed; paid GPU ya cloud service required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A missing value should be replaced with zero.",
+        "hinglish": "Missing value ko zero se replace karna chahiye."
+      },
+      "correction": {
+        "en": "Missingness has a cause and pattern; preserve the flag and choose an imputation or exclusion rule only when justified.",
+        "hinglish": "Missingness ka cause aur pattern hota hai; flag preserve karo aur justified hone par hi imputation ya exclusion rule choose karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth interpolated surface is more truthful than sparse observations.",
+        "hinglish": "Smooth interpolated surface sparse observations se zyada truthful hai."
+      },
+      "correction": {
+        "en": "Smoothness is a model choice; report sample spacing, edge effects, resolution and uncertainty.",
+        "hinglish": "Smoothness model choice hai; sample spacing, edge effects, resolution aur uncertainty report karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Bundled synthetic tables are CC BY 4.0 teaching assets; the NOAA extract is observed but too small to support regional or temporal claims.",
+      "hinglish": "Bundled synthetic tables CC BY 4.0 teaching assets hain; NOAA extract observed hai par regional ya temporal claims ke liye bahut small hai."
+    },
+    {
+      "en": "External NOAA, GEBCO, OBIS, Copernicus Marine and Argo records require product-level metadata, terms, attribution and quality checks before reuse.",
+      "hinglish": "External NOAA, GEBCO, OBIS, Copernicus Marine aur Argo records ko reuse se pehle product-level metadata, terms, attribution aur quality checks chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A lesson or laboratory cannot replace a qualified data manager, hydrographer, oceanographer, GIS specialist or safety authority.",
+      "hinglish": "Lesson ya laboratory qualified data manager, hydrographer, oceanographer, GIS specialist ya safety authority replace nahi kar sakta."
+    },
+    {
+      "en": "All D15 packages remain needs-verification until human review checks scientific claims, formulas, formats, licenses, translations, accessibility and role boundaries.",
+      "hinglish": "Scientific claims, formulas, formats, licenses, translations, accessibility aur role boundaries ka human review hone tak sab D15 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographer",
+      "classification": "Essential",
+      "reason": {
+        "en": "QC tables, uncertainty, gridding, coordinate-aware plots and reproducible survey processing.",
+        "hinglish": "QC tables, uncertainty, gridding, coordinate-aware plots aur reproducible survey processing."
+      }
+    },
+    {
+      "role": "AUV operator",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Read telemetry, inspect sensor health, understand time series and recognise when an estimate is not a measurement.",
+        "hinglish": "Telemetry read karo, sensor health inspect karo, time series samjho aur estimate ko measurement na samjho."
+      }
+    },
+    {
+      "role": "Marine GIS specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Use CRS-aware vector/raster workflows, spatial joins, interpolation limits and metadata.",
+        "hinglish": "CRS-aware vector/raster workflows, spatial joins, interpolation limits aur metadata use karo."
+      }
+    },
+    {
+      "role": "Marine researcher",
+      "classification": "Essential",
+      "reason": {
+        "en": "Design analyses, quantify uncertainty, document provenance, distinguish correlation from causation and communicate evidence.",
+        "hinglish": "Analysis design, uncertainty, provenance aur correlation-causation distinction essential hain."
+      }
+    },
+    {
+      "role": "AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Prepare arrays and labels, control leakage, manage splits, evaluate models and document deployment boundaries.",
+        "hinglish": "Arrays/labels prepare karo, leakage control karo, splits manage karo aur deployment boundaries document karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D15-M07-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Spatial Analysis, Interpolation and Gridding.",
+        "hinglish": "Spatial analysis, interpolation aur gridding ka worked-example result calculate karo."
+      },
+      "answer": 12,
+      "unit": "unit",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "A smooth estimate does not add an observation and can be poor outside the sampled area.",
+        "hinglish": "Smooth estimate observation add nahi karta aur sampled area ke bahar poor ho sakta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    },
+    {
+      "id": "ASSESS-D15-M07-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one data limitation and one reproducibility or non-use condition for this workflow.",
+        "hinglish": "Is workflow ki ek data limitation aur ek reproducibility ya non-use condition name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names sampling, unit, missingness, source, license, uncertainty or model assumptions and assigns review or non-use appropriately.",
+        "hinglish": "Strong answer sampling, unit, missingness, source, license, uncertainty ya model assumptions name karta hai aur review ya non-use appropriately assign karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Scientific computing starts with a declared quantity, unit, coordinate/time context and data status.",
+      "Small reproducible workflows can teach CTD, ADCP, bathymetry, satellite, biodiversity and climate analysis without pretending to be operational products.",
+      "Correlation, interpolation, visualization and model results require uncertainty, provenance, licensing and qualified interpretation."
+    ],
+    "hinglish": [
+      "Scientific computing declared quantity, unit, coordinate/time context aur data status se start hoti hai.",
+      "Small reproducible workflows CTD, ADCP, bathymetry, satellite, biodiversity aur climate analysis teach kar sakte hain bina operational product pretend kiye.",
+      "Correlation, interpolation, visualization aur model results ko uncertainty, provenance, licensing aur qualified interpretation chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D15-M07-1",
+      "front": {
+        "en": "What must travel with a number?",
+        "hinglish": "Number ke saath kya travel karna chahiye?"
+      },
+      "back": {
+        "en": "Its unit, coordinate/time context, data status, provenance and quality or uncertainty note.",
+        "hinglish": "Unit, coordinate/time context, data status, provenance aur quality/uncertainty note."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    },
+    {
+      "id": "FC-D15-M07-2",
+      "front": {
+        "en": "What does interpolation add?",
+        "hinglish": "Interpolation kya add karta hai?"
+      },
+      "back": {
+        "en": "An estimate under a declared model; it does not add a new observation.",
+        "hinglish": "Declared model ke under estimate; nayi observation nahi."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    },
+    {
+      "id": "FC-D15-M07-3",
+      "front": {
+        "en": "Why is correlation limited?",
+        "hinglish": "Correlation limited kyun hai?"
+      },
+      "back": {
+        "en": "It describes association for a sample and design; a mechanism or intervention is needed for a causal claim.",
+        "hinglish": "Sample aur design ki association describe karta hai; causal claim ke liye mechanism ya intervention chahiye."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D15-GEBCO",
+      "authority": "GEBCO",
+      "title": "Gridded bathymetry data",
+      "urlOrDoi": "https://www.gebco.net/data-products/gridded-bathymetry-data",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "CLAIM-D15-BATHYMETRY",
+        "CLAIM-D15-GRID"
+      ],
+      "scopeAndLimitations": {
+        "en": "GEBCO publishes global terrain models with data and attribution terms. The full grid is not bundled because it is multi-gigabyte and its vertical-datum/source mix must be read before interpretation.",
+        "hinglish": "GEBCO global terrain models aur attribution terms publish karta hai. Full grid multi-gigabyte hai isliye bundled nahi; interpretation se pehle vertical datum/source mix read karo."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D15-GEOPANDAS",
+      "authority": "GeoPandas developers",
+      "title": "GeoPandas documentation",
+      "urlOrDoi": "https://geopandas.org/en/stable/docs.html",
+      "sourceType": "technical-doc",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "CLAIM-D15-GEOPANDAS",
+        "CLAIM-D15-SPATIAL"
+      ],
+      "scopeAndLimitations": {
+        "en": "GeoPandas documents vector data, projections and spatial operations. Coordinate reference system choice and dataset limitations remain the learner’s responsibility.",
+        "hinglish": "GeoPandas vector data, projections aur spatial operations document karta hai. CRS choice aur dataset limitations learner ki responsibility rehte hain."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D15 authored batch: official NOAA, GEBCO, OBIS, Copernicus Marine, Argo, CF, xarray, GeoPandas and NetCDF documentation was checked for scope. Human scientific, license, translation, accessibility and workflow review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L4-M11-C01-L01",
+    "D04-L3-M08-C01-L01",
+    "D05-L3-M08-C01-L01",
+    "D10-L2-M05-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}

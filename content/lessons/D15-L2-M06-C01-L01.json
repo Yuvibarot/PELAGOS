@@ -1,0 +1,1007 @@
+{
+  "contentType": "lesson",
+  "id": "D15-L2-M06-C01-L01",
+  "title": {
+    "en": "Time-Series Analysis and Forecasting",
+    "hinglish": "Time-series analysis aur forecasting"
+  },
+  "departmentId": "D15",
+  "levelId": "D15-L2",
+  "moduleId": "D15-L2-M06",
+  "chapterId": "D15-L2-M06-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 75,
+  "prerequisites": [
+    {
+      "id": "D15-L2-M05-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding lesson supplies the data, tools or reproducibility boundary needed for this lesson.",
+        "hinglish": "Preceding lesson is lesson ke liye data, tools ya reproducibility boundary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Time-Series Analysis and Forecasting with a unit-aware mathematical foundation and a marine data example.",
+      "hinglish": "Time-series analysis aur forecasting ko unit-aware mathematical foundation aur marine data example ke saath explain karo."
+    },
+    {
+      "en": "Build or inspect a CPU-scale workflow with declared inputs, outputs, metadata, limitations and provenance.",
+      "hinglish": "Declared inputs, outputs, metadata, limitations aur provenance ke saath CPU-scale workflow build ya inspect karo."
+    },
+    {
+      "en": "Distinguish observation, derived product, interpolation, model result, correlation and causation.",
+      "hinglish": "Observation, derived product, interpolation, model result, correlation aur causation distinguish karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Treat CTD sequences, ADCP time records, SST products and climate indicators as ordered observations with gaps, sampling intervals and changing regimes. This intermediate lesson is written for engineering learners who may not yet know scientific computing conventions.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and mathematical foundation",
+          "paragraphs": [
+            "Treat CTD sequences, ADCP time records, SST products and climate indicators as ordered observations with gaps, sampling intervals and changing regimes.",
+            "Time order prevents random shuffling from leaking future information into a training set. A persistence baseline, rolling summary and residual plot are often more informative than a complex forecast."
+          ],
+          "bullets": [
+            "Name the quantity, unit, sampling unit and data status before calculating.",
+            "Keep observed, derived, modelled and synthetic values visibly separate."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Workflow and tools",
+          "paragraphs": [
+            "Use Pandas for timestamps and resampling; SciPy for basic signal operations; Matplotlib or Plotly for local exploration. Compare a declared horizon and report missingness, seasonality assumptions, baseline and error metric.",
+            "Use a small local file first, then document how the same reasoning would scale to CTD, ADCP, bathymetry, satellite, biodiversity or climate data. Python, NumPy, Pandas, SciPy, Matplotlib, Plotly, Xarray, GeoPandas and Rasterio are tools with assumptions, not evidence by themselves."
+          ],
+          "bullets": [
+            "Write the transformation before running it.",
+            "Keep a source, license, checksum and limitation record beside the analysis."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine application and role connection",
+          "paragraphs": [
+            "Marine workflows may involve CTD profiles, ADCP currents, bathymetric grids, sea-surface temperature, chlorophyll, dissolved oxygen, biodiversity observations and climate indicators. Each product has a measurement process, processing level, spatial/temporal support and uncertainty.",
+            "Role relevance: Hydrographer, AUV operator, Marine GIS specialist, Marine researcher, AI engineer. The same computation can be essential to one role and only recommended to another."
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "Scientific limitations",
+          "paragraphs": [
+            "Correlation is not causation. Interpolation is not measurement. A clean plot is not proof of data quality. A file format is not a license, and a model output is not automatically a physical observation.",
+            "This CPU-friendly lesson uses small local inputs and cannot authorize navigation, autonomy, environmental response, engineering maintenance, regulatory action or publication without qualified review."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "CTD sequences, ADCP time records, SST products aur climate indicators ko gaps, sampling intervals aur changing regimes wali ordered observations samjho. Yeh intermediate lesson engineering learners ke liye hai jo scientific computing conventions abhi seekh rahe ho sakte hain.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur mathematical foundation",
+          "paragraphs": [
+            "CTD sequences, ADCP time records, SST products aur climate indicators ko gaps, sampling intervals aur changing regimes wali ordered observations samjho.",
+            "Time order future information ko training set mein leak hone se rokta hai. Persistence baseline, rolling summary aur residual plot complex forecast se zyada informative ho sakte hain."
+          ],
+          "bullets": [
+            "Calculate karne se pehle quantity, unit, sampling unit aur data status name karo.",
+            "Observed, derived, modelled aur synthetic values ko visibly separate rakho."
+          ]
+        },
+        {
+          "id": "workflow",
+          "heading": "Workflow aur tools",
+          "paragraphs": [
+            "Timestamps aur resampling ke liye Pandas, basic signal operations ke liye SciPy, local exploration ke liye Matplotlib ya Plotly use karo. Declared horizon compare karo aur missingness, seasonality assumptions, baseline aur error metric report karo.",
+            "Pehle small local file use karo, phir document karo ki same reasoning CTD, ADCP, bathymetry, satellite, biodiversity ya climate data par kaise scale hogi. Python, NumPy, Pandas, SciPy, Matplotlib, Plotly, Xarray, GeoPandas aur Rasterio assumptions wale tools hain, evidence nahi."
+          ],
+          "bullets": [
+            "Transformation ko run karne se pehle likho.",
+            "Analysis ke paas source, license, checksum aur limitation record rakho."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine application aur role connection",
+          "paragraphs": [
+            "Marine workflows mein CTD profiles, ADCP currents, bathymetric grids, sea-surface temperature, chlorophyll, dissolved oxygen, biodiversity observations aur climate indicators aa sakte hain. Har product ka measurement process, processing level, spatial/temporal support aur uncertainty hota hai.",
+            "Role relevance: Hydrographer, AUV operator, Marine GIS specialist, Marine researcher, AI engineer. Same computation ek role ke liye essential aur doosre ke liye recommended ho sakta hai."
+          ]
+        },
+        {
+          "id": "limits",
+          "heading": "Scientific limitations",
+          "paragraphs": [
+            "Correlation causation nahi hai. Interpolation measurement nahi hai. Clean plot data quality ka proof nahi. File format license nahi, aur model output automatically physical observation nahi.",
+            "Yeh CPU-friendly lesson small local inputs use karta hai aur navigation, autonomy, environmental response, engineering maintenance, regulatory action ya qualified review ke bina publication authorize nahi karta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "array",
+      "definition": {
+        "en": "An ordered collection of values with a declared shape and data type.",
+        "hinglish": "Declared shape aur data type wala ordered values collection."
+      }
+    },
+    {
+      "term": "missing data",
+      "definition": {
+        "en": "A value that is unavailable, invalid or intentionally not recorded; it is not automatically zero.",
+        "hinglish": "Unavailable, invalid ya intentionally unrecorded value; automatically zero nahi."
+      }
+    },
+    {
+      "term": "provenance",
+      "definition": {
+        "en": "A record of where data came from, how it changed and which claims it can support.",
+        "hinglish": "Data kahan se aaya, kaise badla aur kaunse claims support kar sakta hai uska record."
+      }
+    },
+    {
+      "term": "metadata",
+      "definition": {
+        "en": "Information describing variables, units, coordinates, time, methods, quality and reuse conditions.",
+        "hinglish": "Variables, units, coordinates, time, methods, quality aur reuse conditions describe karne wali information."
+      }
+    },
+    {
+      "term": "interpolation",
+      "definition": {
+        "en": "An estimate between known samples under a chosen model; it is not a new observation.",
+        "hinglish": "Known samples ke beech chosen model se estimate; nayi observation nahi."
+      }
+    },
+    {
+      "term": "uncertainty",
+      "definition": {
+        "en": "A quantitative or qualitative description of what is not known about a value or conclusion.",
+        "hinglish": "Value ya conclusion ke baare mein jo unknown hai uska quantitative ya qualitative description."
+      }
+    },
+    {
+      "term": "reproducibility",
+      "definition": {
+        "en": "The ability to rerun a documented workflow and inspect whether it gives the same declared result.",
+        "hinglish": "Documented workflow rerun karke same declared result inspect karne ki ability."
+      }
+    },
+    {
+      "term": "correlation",
+      "definition": {
+        "en": "A measure of association under a defined sample and model; it does not by itself establish causation.",
+        "hinglish": "Defined sample aur model mein association ka measure; khud causation establish nahi karta."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D15-M06-RMSE",
+      "latex": "\\mathrm{RMSE}=\\sqrt{\\frac{1}{n}\\sum_{i=1}^{n}(y_i-\\hat{y}_i)^2}",
+      "caption": {
+        "en": "Root mean square error weights larger residuals more heavily.",
+        "hinglish": "Root mean square error bade residuals ko zyada weight karta hai."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "y_i",
+          "name": {
+            "en": "observed value",
+            "hinglish": "observed value"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "Observed value at time i.",
+            "hinglish": "Time i par observed value."
+          }
+        },
+        {
+          "symbol": "\\hat{y}_i",
+          "name": {
+            "en": "predicted value",
+            "hinglish": "predicted value"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "Prediction at time i.",
+            "hinglish": "Time i par prediction."
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "sample count",
+            "hinglish": "sample count"
+          },
+          "unit": "count",
+          "meaning": {
+            "en": "Number of compared timestamps.",
+            "hinglish": "Compared timestamps ki sankhya."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D15-M06",
+      "title": {
+        "en": "Two-error RMSE",
+        "hinglish": "Do errors ka RMSE"
+      },
+      "knownValues": [
+        {
+          "en": "Errors",
+          "hinglish": "0 and 1 units"
+        },
+        {
+          "en": "n",
+          "hinglish": "2"
+        }
+      ],
+      "steps": [
+        {
+          "en": "RMSE = sqrt((0² + 1²) / 2)",
+          "hinglish": "RMSE = sqrt((0² + 1²) / 2)"
+        },
+        {
+          "en": "RMSE = sqrt(0.5) ≈ 0.707 units",
+          "hinglish": "RMSE = sqrt(0.5) ≈ 0.707 units"
+        }
+      ],
+      "result": {
+        "en": "RMSE ≈ 0.707 units",
+        "hinglish": "RMSE ≈ 0.707 units"
+      },
+      "interpretation": {
+        "en": "It is conditional on this sample, horizon and baseline; it is not a universal accuracy.",
+        "hinglish": "Yeh sample, horizon aur baseline par conditional hai; universal accuracy nahi."
+      },
+      "significantFigures": {
+        "en": "Report three significant digits because the example is a square-root result.",
+        "hinglish": "Square-root result ke liye teen significant digits report karo."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D15-M06",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a scientific-computing operation to its data status and limitation.",
+        "hinglish": "Visual ko scientific-computing operation ko data status aur limitation se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "A time series is ordered evidence",
+        "hinglish": "Time series ordered evidence hai"
+      },
+      "altText": {
+        "en": "Simplified Time-Series Analysis and Forecasting workflow.",
+        "hinglish": "Time-series analysis aur forecasting ka simplified workflow."
+      },
+      "staticFallback": {
+        "en": "Conceptual sequence: timestamp → window → baseline → forecast.",
+        "hinglish": "Conceptual sequence: timestamp → window → baseline → forecast."
+      },
+      "sourceCredit": "PELAGOS original SVG; data-source scope is listed in lesson references.",
+      "animationId": "ANIM-D15-time"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D15-time",
+      "type": "depth-profile",
+      "title": {
+        "en": "A time series is ordered evidence",
+        "hinglish": "Time series ordered evidence hai"
+      },
+      "mechanism": {
+        "en": "A simplified data-science workflow shows how measurements become bounded evidence.",
+        "hinglish": "Simplified data-science workflow dikhata hai ki measurements bounded evidence kaise bante hain."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "FRAME-D15-time-1",
+          "label": {
+            "en": "timestamp",
+            "hinglish": "timestamp"
+          },
+          "detail": {
+            "en": "Preserve time order and time zone.",
+            "hinglish": "Time order aur time zone preserve karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "FRAME-D15-time-2",
+          "label": {
+            "en": "window",
+            "hinglish": "window"
+          },
+          "detail": {
+            "en": "Summarise a declared window.",
+            "hinglish": "Declared window summarize karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "FRAME-D15-time-3",
+          "label": {
+            "en": "baseline",
+            "hinglish": "baseline"
+          },
+          "detail": {
+            "en": "Compare against a persistence or climatology baseline.",
+            "hinglish": "Persistence ya climatology baseline se compare karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "FRAME-D15-time-4",
+          "label": {
+            "en": "forecast",
+            "hinglish": "forecast"
+          },
+          "detail": {
+            "en": "Forecast only within the tested horizon and uncertainty.",
+            "hinglish": "Sirf tested horizon aur uncertainty ke andar forecast karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the labelled frame sequence or static fallback; motion carries no hidden data.",
+        "hinglish": "Labelled frame sequence ya static fallback use karo; motion hidden data carry nahi karta."
+      },
+      "staticFallback": {
+        "en": "Conceptual sequence: timestamp → window → baseline → forecast.",
+        "hinglish": "Conceptual sequence: timestamp → window → baseline → forecast."
+      },
+      "limitations": [
+        {
+          "en": "This visual is a simplified relationship diagram, not a quality-control protocol, product specification or scientific conclusion.",
+          "hinglish": "Yeh simplified relationship diagram hai, quality-control protocol, product specification ya scientific conclusion nahi."
+        },
+        {
+          "en": "A plotted or interpolated result cannot replace source records, metadata or qualified review.",
+          "hinglish": "Plotted ya interpolated result source records, metadata ya qualified review replace nahi kar sakta."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D15-TIME-SERIES-ANALYSIS",
+      "kind": "time-series-analysis",
+      "title": {
+        "en": "Explore a time-series window",
+        "hinglish": "Time-series window explore karo"
+      },
+      "purpose": {
+        "en": "Move a window across synthetic observations and compare mean, range and a persistence baseline.",
+        "hinglish": "Synthetic observations par window move karke mean, range aur persistence baseline compare karo."
+      },
+      "instructions": [
+        {
+          "en": "Move the window and report the observed range before suggesting any forecast.",
+          "hinglish": "Window move karke observed range report karo, forecast suggest karne se pehle."
+        },
+        {
+          "en": "Record the input, unit and limitation before interpreting the output.",
+          "hinglish": "Output interpret karne se pehle input, unit aur limitation record karo."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "window",
+          "label": {
+            "en": "Window length",
+            "hinglish": "Window length"
+          },
+          "type": "number",
+          "min": 3,
+          "max": 8,
+          "step": 1,
+          "defaultValue": 4,
+          "unit": "records"
+        }
+      ],
+      "staticFallback": {
+        "en": "A short persistence baseline is a comparison, not a forecast guarantee.",
+        "hinglish": "Short persistence baseline comparison hai, forecast guarantee nahi."
+      },
+      "assumptions": [
+        {
+          "en": "Inputs are small, local and illustrative; no live data service is connected.",
+          "hinglish": "Inputs small, local aur illustrative hain; koi live data service connected nahi hai."
+        },
+        {
+          "en": "A derived result is an analysis aid, not a measurement or operational decision.",
+          "hinglish": "Derived result analysis aid hai, measurement ya operational decision nahi."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Toy datasets omit field calibration, spatial sampling design, sensor drift and domain-specific quality control.",
+          "hinglish": "Toy datasets field calibration, spatial sampling design, sensor drift aur domain-specific quality control omit karte hain."
+        },
+        {
+          "en": "Do not use the result for navigation, environmental enforcement, engineering or safety-critical action.",
+          "hinglish": "Result ko navigation, environmental enforcement, engineering ya safety-critical action mein use mat karo."
+        }
+      ],
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D15-SYNTHETIC-MARINE-TABLE",
+      "title": {
+        "en": "PELAGOS synthetic marine table",
+        "hinglish": "PELAGOS synthetic marine table"
+      },
+      "description": {
+        "en": "Small author-created rows for filtering, time-series and uncertainty laboratories.",
+        "hinglish": "Filtering, time-series aur uncertainty laboratories ke liye author-created small rows."
+      },
+      "provenance": {
+        "en": "PELAGOS-authored synthetic data; no row is an ocean observation.",
+        "hinglish": "PELAGOS-authored synthetic data; koi row ocean observation nahi hai."
+      },
+      "sourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceCredit": "PELAGOS synthetic teaching data, CC BY 4.0; see content/data/D15-DATASET-LICENSES.md",
+      "assetPath": "content/data/D15-marine-data-synthetic.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "record_id",
+          "label": {
+            "en": "Record",
+            "hinglish": "Record"
+          },
+          "unit": "id"
+        },
+        {
+          "id": "site",
+          "label": {
+            "en": "Site",
+            "hinglish": "Site"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "time_index",
+          "label": {
+            "en": "Time index",
+            "hinglish": "Time index"
+          },
+          "unit": "step"
+        },
+        {
+          "id": "depth_m",
+          "label": {
+            "en": "Depth",
+            "hinglish": "Depth"
+          },
+          "unit": "m"
+        },
+        {
+          "id": "temperature_c",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "°C"
+        },
+        {
+          "id": "salinity_psu",
+          "label": {
+            "en": "Salinity",
+            "hinglish": "Salinity"
+          },
+          "unit": "PSU"
+        },
+        {
+          "id": "east_velocity_ms",
+          "label": {
+            "en": "East velocity",
+            "hinglish": "East velocity"
+          },
+          "unit": "m/s"
+        },
+        {
+          "id": "north_velocity_ms",
+          "label": {
+            "en": "North velocity",
+            "hinglish": "North velocity"
+          },
+          "unit": "m/s"
+        },
+        {
+          "id": "chlorophyll_mg_m3",
+          "label": {
+            "en": "Chlorophyll",
+            "hinglish": "Chlorophyll"
+          },
+          "unit": "mg/m³"
+        },
+        {
+          "id": "dissolved_oxygen_umol_kg",
+          "label": {
+            "en": "Dissolved oxygen",
+            "hinglish": "Dissolved oxygen"
+          },
+          "unit": "µmol/kg"
+        }
+      ],
+      "rows": [
+        {
+          "id": "R01",
+          "values": [
+            "R01",
+            "Arabian-Sea",
+            "0",
+            "0",
+            "28.1",
+            "35.8",
+            "0.12",
+            "0.04",
+            "1.8",
+            "198"
+          ]
+        },
+        {
+          "id": "R02",
+          "values": [
+            "R02",
+            "Arabian-Sea",
+            "1",
+            "10",
+            "27.6",
+            "35.9",
+            "0.15",
+            "0.02",
+            "1.9",
+            "194"
+          ]
+        },
+        {
+          "id": "R03",
+          "values": [
+            "R03",
+            "Arabian-Sea",
+            "2",
+            "25",
+            "25.4",
+            "36.1",
+            "0.10",
+            "-0.01",
+            "2.4",
+            "183"
+          ]
+        },
+        {
+          "id": "R04",
+          "values": [
+            "R04",
+            "Arabian-Sea",
+            "3",
+            "50",
+            "22.2",
+            "36.3",
+            "0.06",
+            "-0.03",
+            "2.0",
+            "171"
+          ]
+        },
+        {
+          "id": "R05",
+          "values": [
+            "R05",
+            "Bay-of-Bengal",
+            "0",
+            "0",
+            "29.0",
+            "33.7",
+            "0.04",
+            "0.11",
+            "0.8",
+            "207"
+          ]
+        },
+        {
+          "id": "R06",
+          "values": [
+            "R06",
+            "Bay-of-Bengal",
+            "1",
+            "10",
+            "28.2",
+            "33.9",
+            "0.02",
+            "0.12",
+            "0.9",
+            "202"
+          ]
+        },
+        {
+          "id": "R07",
+          "values": [
+            "R07",
+            "Bay-of-Bengal",
+            "2",
+            "25",
+            "26.0",
+            "34.2",
+            "-0.02",
+            "0.09",
+            "1.1",
+            "191"
+          ]
+        },
+        {
+          "id": "R08",
+          "values": [
+            "R08",
+            "Bay-of-Bengal",
+            "3",
+            "50",
+            "23.4",
+            "34.6",
+            "-0.04",
+            "0.05",
+            "1.3",
+            "179"
+          ]
+        },
+        {
+          "id": "R09",
+          "values": [
+            "R09",
+            "Pacific-demo",
+            "0",
+            "0",
+            "24.5",
+            "34.7",
+            "-0.08",
+            "-0.03",
+            "0.3",
+            "215"
+          ]
+        },
+        {
+          "id": "R10",
+          "values": [
+            "R10",
+            "Pacific-demo",
+            "1",
+            "10",
+            "24.0",
+            "34.8",
+            "-0.07",
+            "-0.02",
+            "0.4",
+            "211"
+          ]
+        },
+        {
+          "id": "R11",
+          "values": [
+            "R11",
+            "Pacific-demo",
+            "2",
+            "25",
+            "23.1",
+            "34.9",
+            "-0.05",
+            "0.01",
+            "0.6",
+            "204"
+          ]
+        },
+        {
+          "id": "R12",
+          "values": [
+            "R12",
+            "Pacific-demo",
+            "3",
+            "50",
+            "21.8",
+            "35.0",
+            "-0.03",
+            "0.03",
+            "0.7",
+            "196"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Values are illustrative and cannot support a claim about regional ocean conditions, trends or ecosystem state.",
+          "hinglish": "Values illustrative hain aur regional ocean conditions, trends ya ecosystem state par claim support nahi karte."
+        },
+        {
+          "en": "Use explicit units, missingness rules and provenance when replacing this table with CTD, ADCP, satellite or biodiversity data.",
+          "hinglish": "Is table ko CTD, ADCP, satellite ya biodiversity data se replace karte waqt units, missingness rules aur provenance explicit rakho."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Use this method for CTD, ADCP, bathymetric, satellite, chlorophyll, dissolved-oxygen, biodiversity or climate workflows only after checking source, units, quality flags and processing level.",
+      "hinglish": "Is method ko CTD, ADCP, bathymetric, satellite, chlorophyll, dissolved-oxygen, biodiversity ya climate workflows par source, units, quality flags aur processing level check karne ke baad use karo."
+    },
+    {
+      "en": "A reproducible handoff includes a small manifest, figure, code, input checksum, license/attribution, uncertainty statement and known limitations.",
+      "hinglish": "Reproducible handoff mein small manifest, figure, code, input checksum, license/attribution, uncertainty statement aur known limitations hote hain."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "CPU laptop, Python, NumPy, Pandas, SciPy, Matplotlib, Plotly and optional Xarray, GeoPandas or Rasterio installed locally; no paid GPU or cloud service required.",
+      "hinglish": "CPU laptop, Python, NumPy, Pandas, SciPy, Matplotlib, Plotly aur optional Xarray, GeoPandas ya Rasterio locally installed; paid GPU ya cloud service required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A missing value should be replaced with zero.",
+        "hinglish": "Missing value ko zero se replace karna chahiye."
+      },
+      "correction": {
+        "en": "Missingness has a cause and pattern; preserve the flag and choose an imputation or exclusion rule only when justified.",
+        "hinglish": "Missingness ka cause aur pattern hota hai; flag preserve karo aur justified hone par hi imputation ya exclusion rule choose karo."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A smooth interpolated surface is more truthful than sparse observations.",
+        "hinglish": "Smooth interpolated surface sparse observations se zyada truthful hai."
+      },
+      "correction": {
+        "en": "Smoothness is a model choice; report sample spacing, edge effects, resolution and uncertainty.",
+        "hinglish": "Smoothness model choice hai; sample spacing, edge effects, resolution aur uncertainty report karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Bundled synthetic tables are CC BY 4.0 teaching assets; the NOAA extract is observed but too small to support regional or temporal claims.",
+      "hinglish": "Bundled synthetic tables CC BY 4.0 teaching assets hain; NOAA extract observed hai par regional ya temporal claims ke liye bahut small hai."
+    },
+    {
+      "en": "External NOAA, GEBCO, OBIS, Copernicus Marine and Argo records require product-level metadata, terms, attribution and quality checks before reuse.",
+      "hinglish": "External NOAA, GEBCO, OBIS, Copernicus Marine aur Argo records ko reuse se pehle product-level metadata, terms, attribution aur quality checks chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A lesson or laboratory cannot replace a qualified data manager, hydrographer, oceanographer, GIS specialist or safety authority.",
+      "hinglish": "Lesson ya laboratory qualified data manager, hydrographer, oceanographer, GIS specialist ya safety authority replace nahi kar sakta."
+    },
+    {
+      "en": "All D15 packages remain needs-verification until human review checks scientific claims, formulas, formats, licenses, translations, accessibility and role boundaries.",
+      "hinglish": "Scientific claims, formulas, formats, licenses, translations, accessibility aur role boundaries ka human review hone tak sab D15 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Hydrographer",
+      "classification": "Essential",
+      "reason": {
+        "en": "QC tables, uncertainty, gridding, coordinate-aware plots and reproducible survey processing.",
+        "hinglish": "QC tables, uncertainty, gridding, coordinate-aware plots aur reproducible survey processing."
+      }
+    },
+    {
+      "role": "AUV operator",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Read telemetry, inspect sensor health, understand time series and recognise when an estimate is not a measurement.",
+        "hinglish": "Telemetry read karo, sensor health inspect karo, time series samjho aur estimate ko measurement na samjho."
+      }
+    },
+    {
+      "role": "Marine GIS specialist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Use CRS-aware vector/raster workflows, spatial joins, interpolation limits and metadata.",
+        "hinglish": "CRS-aware vector/raster workflows, spatial joins, interpolation limits aur metadata use karo."
+      }
+    },
+    {
+      "role": "Marine researcher",
+      "classification": "Essential",
+      "reason": {
+        "en": "Design analyses, quantify uncertainty, document provenance, distinguish correlation from causation and communicate evidence.",
+        "hinglish": "Analysis design, uncertainty, provenance aur correlation-causation distinction essential hain."
+      }
+    },
+    {
+      "role": "AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Prepare arrays and labels, control leakage, manage splits, evaluate models and document deployment boundaries.",
+        "hinglish": "Arrays/labels prepare karo, leakage control karo, splits manage karo aur deployment boundaries document karo."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D15-M06-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Time-Series Analysis and Forecasting.",
+        "hinglish": "Time-series analysis aur forecasting ka worked-example result calculate karo."
+      },
+      "answer": 0.707,
+      "unit": "unit",
+      "tolerance": 0.001,
+      "explanation": {
+        "en": "It is conditional on this sample, horizon and baseline; it is not a universal accuracy.",
+        "hinglish": "Yeh sample, horizon aur baseline par conditional hai; universal accuracy nahi."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    },
+    {
+      "id": "ASSESS-D15-M06-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one data limitation and one reproducibility or non-use condition for this workflow.",
+        "hinglish": "Is workflow ki ek data limitation aur ek reproducibility ya non-use condition name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer names sampling, unit, missingness, source, license, uncertainty or model assumptions and assigns review or non-use appropriately.",
+        "hinglish": "Strong answer sampling, unit, missingness, source, license, uncertainty ya model assumptions name karta hai aur review ya non-use appropriately assign karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Scientific computing starts with a declared quantity, unit, coordinate/time context and data status.",
+      "Small reproducible workflows can teach CTD, ADCP, bathymetry, satellite, biodiversity and climate analysis without pretending to be operational products.",
+      "Correlation, interpolation, visualization and model results require uncertainty, provenance, licensing and qualified interpretation."
+    ],
+    "hinglish": [
+      "Scientific computing declared quantity, unit, coordinate/time context aur data status se start hoti hai.",
+      "Small reproducible workflows CTD, ADCP, bathymetry, satellite, biodiversity aur climate analysis teach kar sakte hain bina operational product pretend kiye.",
+      "Correlation, interpolation, visualization aur model results ko uncertainty, provenance, licensing aur qualified interpretation chahiye."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D15-M06-1",
+      "front": {
+        "en": "What must travel with a number?",
+        "hinglish": "Number ke saath kya travel karna chahiye?"
+      },
+      "back": {
+        "en": "Its unit, coordinate/time context, data status, provenance and quality or uncertainty note.",
+        "hinglish": "Unit, coordinate/time context, data status, provenance aur quality/uncertainty note."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    },
+    {
+      "id": "FC-D15-M06-2",
+      "front": {
+        "en": "What does interpolation add?",
+        "hinglish": "Interpolation kya add karta hai?"
+      },
+      "back": {
+        "en": "An estimate under a declared model; it does not add a new observation.",
+        "hinglish": "Declared model ke under estimate; nayi observation nahi."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    },
+    {
+      "id": "FC-D15-M06-3",
+      "front": {
+        "en": "Why is correlation limited?",
+        "hinglish": "Correlation limited kyun hai?"
+      },
+      "back": {
+        "en": "It describes association for a sample and design; a mechanism or intervention is needed for a causal claim.",
+        "hinglish": "Sample aur design ki association describe karta hai; causal claim ke liye mechanism ya intervention chahiye."
+      },
+      "sourceRequirement": "Verify the cited documentation, dataset license, metadata, numerical assumptions and bilingual wording before publication. Exercises are CPU-scale educational workflows and are not operational ocean products."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D15-ARGO",
+      "authority": "Argo Program",
+      "title": "Argo data",
+      "urlOrDoi": "https://argo.ucsd.edu/data/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "CLAIM-D15-ARGO",
+        "CLAIM-D15-PROFILES"
+      ],
+      "scopeAndLimitations": {
+        "en": "Argo data access and documentation support profiling-float workflows. A teaching exercise must preserve profile, quality-control and delayed-mode context.",
+        "hinglish": "Argo data access aur documentation profiling-float workflows support karte hain. Teaching exercise ko profile, quality-control aur delayed-mode context preserve karna chahiye."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D15-COPERNICUS",
+      "authority": "Copernicus Marine Service",
+      "title": "How to access and download Copernicus Marine data",
+      "urlOrDoi": "https://help.marine.copernicus.eu/en/articles/16733110-how-to-access-and-download-copernicus-marine-data",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "CLAIM-D15-COPERNICUS",
+        "CLAIM-D15-NETCDF"
+      ],
+      "scopeAndLimitations": {
+        "en": "Copernicus Marine describes subset, file and map access and delivers multidimensional products in formats such as NetCDF and Zarr. Access terms and product metadata must be checked for each product.",
+        "hinglish": "Copernicus Marine subset, file aur map access describe karta hai aur NetCDF/Zarr jaise multidimensional formats use karta hai. Har product ke access terms aur metadata check karo."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D15-NOAA-WOD",
+      "authority": "NOAA National Centers for Environmental Information",
+      "title": "World Ocean Database",
+      "urlOrDoi": "https://www.ncei.noaa.gov/products/world-ocean-database",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "CLAIM-D15-WOD",
+        "CLAIM-D15-CTD"
+      ],
+      "scopeAndLimitations": {
+        "en": "WOD is a quality-controlled, publicly available collection of ocean profile data. The bundled four-row file is a teaching extract, not a climatology or complete WOD download.",
+        "hinglish": "WOD quality-controlled publicly available ocean profile collection hai. Bundled four-row file teaching extract hai, climatology ya complete WOD download nahi."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D15 authored batch: official NOAA, GEBCO, OBIS, Copernicus Marine, Argo, CF, xarray, GeoPandas and NetCDF documentation was checked for scope. Human scientific, license, translation, accessibility and workflow review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L4-M11-C01-L01",
+    "D04-L3-M08-C01-L01",
+    "D05-L3-M08-C01-L01",
+    "D10-L2-M05-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}

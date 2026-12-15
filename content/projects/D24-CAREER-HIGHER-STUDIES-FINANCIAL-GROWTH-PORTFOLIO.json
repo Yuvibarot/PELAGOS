@@ -1,0 +1,89 @@
+{
+  "contentType": "practical-project",
+  "id": "D24-CAREER-HIGHER-STUDIES-FINANCIAL-GROWTH-PORTFOLIO",
+  "title": {
+    "en": "D24 Career, Higher Studies & Financial Growth Evidence Portfolio",
+    "hinglish": "D24 Career, Higher Studies aur Financial Growth evidence portfolio"
+  },
+  "brief": {
+    "en": "Build a dated, evidence-led career portfolio for an Indian AI and Data Science undergraduate comparing marine exploration roles, higher-study routes and a personally declared financial plan without promising eligibility, employment or returns.",
+    "hinglish": "Indian AI aur Data Science undergraduate ke liye dated, evidence-led career portfolio banao jo marine exploration roles, higher-study routes aur personally declared financial plan compare kare, bina eligibility, employment ya returns promise kiye."
+  },
+  "prerequisites": [
+    {
+      "id": "D24-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The career-map lesson supplies the role, evidence and source-date vocabulary.",
+        "hinglish": "Career-map lesson role, evidence aur source-date vocabulary provide karta hai."
+      }
+    },
+    {
+      "id": "D15-L1-M01-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "Data provenance and reproducible analysis support the skill-gap and portfolio evidence.",
+        "hinglish": "Data provenance aur reproducible analysis skill-gap aur portfolio evidence ko support karte hain."
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "en": "A comparison matrix for at least four target roles covering responsibilities, workplace, sea exposure, programming, hardware, qualifications, training, physical context, entry path and limitations.",
+      "hinglish": "Kam se kam chaar target roles ka comparison matrix banao: responsibilities, workplace, sea exposure, programming, hardware, qualifications, training, physical context, entry path aur limitations ke saath."
+    },
+    {
+      "en": "A skill-gap map linking current evidence to D16, D17, D03, D07, D08, D14, D15, D18, D19 and D20 skills, with a next proof action for each gap.",
+      "hinglish": "Current evidence ko D16, D17, D03, D07, D08, D14, D15, D18, D19 aur D20 skills se link karte hue skill-gap map banao, aur har gap ke liye next proof action likho."
+    },
+    {
+      "en": "A higher-studies shortlist across India and at least two international regions, recording the exact official requirement, date checked, budget category, funding route and unresolved question for every option.",
+      "hinglish": "India aur kam se kam do international regions ki higher-studies shortlist banao; har option ke liye exact official requirement, checked date, budget category, funding route aur unresolved question record karo."
+    },
+    {
+      "en": "A scholarship and research-assistantship tracker for MEXT, DAAD, Erasmus Mundus, GATE-based opportunities and supervisor-funded routes; mark awards as confirmed only after an official current notice.",
+      "hinglish": "MEXT, DAAD, Erasmus Mundus, GATE-based opportunities aur supervisor-funded routes ka tracker banao; official current notice ke baad hi award ko confirmed mark karo."
+    },
+    {
+      "en": "A role-specific CV, portfolio index and interview sheet containing one project story, one failure, one uncertainty and one domain gap for each target role.",
+      "hinglish": "Role-specific CV, portfolio index aur interview sheet banao jisme har target role ke liye ek project story, ek failure, ek uncertainty aur ek domain gap ho."
+    },
+    {
+      "en": "A personal budget and application runway using declared savings, confirmed funding, one-time costs and essential monthly costs; label unknown costs instead of inventing them.",
+      "hinglish": "Declared savings, confirmed funding, one-time costs aur essential monthly costs se personal budget aur application runway banao; unknown costs ko invent karne ke bajay label karo."
+    },
+    {
+      "en": "A two-page decision memo comparing marine, astronomy, aviation and space options, explaining why the selected next action is evidence-based and what must be rechecked before acting.",
+      "hinglish": "Marine, astronomy, aviation aur space options compare karte hue do-page decision memo likho; selected next action evidence-based kyun hai aur action se pehle kya recheck karna hai, explain karo."
+    }
+  ],
+  "rubric": [
+    {
+      "en": "Evidence discipline: every current requirement, scholarship, employer signal and cost assumption has an official source, access date and scope note.",
+      "hinglish": "Evidence discipline: har current requirement, scholarship, employer signal aur cost assumption ke saath official source, access date aur scope note hai."
+    },
+    {
+      "en": "Compatibility reasoning: the portfolio distinguishes an AI/Data Science degree from the extra mathematics, marine, hardware, safety, field and authorization evidence a pathway may require.",
+      "hinglish": "Compatibility reasoning: portfolio AI/Data Science degree ko extra mathematics, marine, hardware, safety, field aur authorization evidence se separate karke samjhata hai."
+    },
+    {
+      "en": "Financial honesty: the budget uses declared numbers, shows missing costs and risk, and makes no claim about salary, admission, scholarship, investment return or exceptional income.",
+      "hinglish": "Financial honesty: budget declared numbers use karta hai, missing costs aur risk dikhata hai, aur salary, admission, scholarship, investment return ya exceptional income ka claim nahi karta."
+    },
+    {
+      "en": "Communication: the CV, portfolio, interview answers and decision memo are concise, reproducible, bilingual where useful and clear about uncertainty and professional boundaries.",
+      "hinglish": "Communication: CV, portfolio, interview answers aur decision memo concise, reproducible, zarurat par bilingual, aur uncertainty aur professional boundaries ke baare mein clear hain."
+    }
+  ],
+  "safetyBoundary": {
+    "en": "This is an educational career and planning portfolio. It is not legal, immigration, medical, admissions, employment-placement or financial advice; it does not establish qualification, certification, sea-service authorization or job eligibility; and it must not contain unsafe operational instructions. Investment examples are educational only and must not promise returns.",
+    "hinglish": "Yeh educational career aur planning portfolio hai. Yeh legal, immigration, medical, admissions, employment-placement ya financial advice nahi hai; yeh qualification, certification, sea-service authorization ya job eligibility establish nahi karta; aur isme unsafe operational instructions nahi hone chahiye. Investment examples sirf educational hain aur returns promise nahi kar sakte."
+  },
+  "sourceRequirements": [
+    "Use the current official programme page or admissions guide for every higher-studies requirement; retain the access date and do not generalise one programme to a country.",
+    "Use current official MEXT, DAAD, Erasmus Mundus and GATE notices for scholarship claims; mark supervisor funding as unverified until confirmed in writing.",
+    "Use official employer or institute career/recruitment pages for role signals; a vacancy is not a universal job specification.",
+    "Record total-cost assumptions, currency, taxes, travel, visa, insurance and opportunity-cost gaps; never invent salary figures or investment returns.",
+    "Use official finance and investor-education sources for risk, diversification, fees, taxes and regulated advice boundaries."
+  ]
+}

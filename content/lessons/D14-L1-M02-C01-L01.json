@@ -488,7 +488,7 @@
   ],
   "laboratories": [
     {
-      "id": "LAB-D14-AI-CLASSIFICATION",
+      "id": "LAB-D14-AI-CLASSIFICATION-M02",
       "kind": "ai-classification",
       "title": {
         "en": "Classification feature space",

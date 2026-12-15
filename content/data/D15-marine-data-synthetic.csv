@@ -1,0 +1,13 @@
+record_id,site,time_index,depth_m,temperature_c,salinity_psu,east_velocity_ms,north_velocity_ms,chlorophyll_mg_m3,dissolved_oxygen_umol_kg
+R01,Arabian-Sea,0,0,28.1,35.8,0.12,0.04,1.8,198
+R02,Arabian-Sea,1,10,27.6,35.9,0.15,0.02,1.9,194
+R03,Arabian-Sea,2,25,25.4,36.1,0.10,-0.01,2.4,183
+R04,Arabian-Sea,3,50,22.2,36.3,0.06,-0.03,2.0,171
+R05,Bay-of-Bengal,0,0,29.0,33.7,0.04,0.11,0.8,207
+R06,Bay-of-Bengal,1,10,28.2,33.9,0.02,0.12,0.9,202
+R07,Bay-of-Bengal,2,25,26.0,34.2,-0.02,0.09,1.1,191
+R08,Bay-of-Bengal,3,50,23.4,34.6,-0.04,0.05,1.3,179
+R09,Pacific-demo,0,0,24.5,34.7,-0.08,-0.03,0.3,215
+R10,Pacific-demo,1,10,24.0,34.8,-0.07,-0.02,0.4,211
+R11,Pacific-demo,2,25,23.1,34.9,-0.05,0.01,0.6,204
+R12,Pacific-demo,3,50,21.8,35.0,-0.03,0.03,0.7,196

@@ -1,7 +1,7 @@
 # PELAGOS — Curriculum Manifest
 
-**Status:** Phase 01 blueprint remains canonical; 209 substantive lesson packages are authored but none are published
-**Version:** 0.23.0
+**Status:** Phase 30 audit confirms 24-department manifest coverage; 264 substantive lesson packages are authored but none are scientifically published
+**Version:** 0.30.0
 **Generated manifest:** [curriculum/manifest.json](curriculum/manifest.json)
 **Generator:** [scripts/generate-curriculum.mjs](scripts/generate-curriculum.mjs)
 
@@ -9,9 +9,9 @@
 
 This is the academic contract for all 24 departments. The machine-readable manifest contains stable department, learning-level, module, chapter and lesson IDs; prerequisite references; difficulty; estimated study time; learning-objective requirements; career relevance and source requirements.
 
-The 264 lesson records in the generated manifest are **inventory blueprints**, not 264 authored lessons. Each module currently has one integrated lesson blueprint so the hierarchy and dependency graph are explicit without producing superficial definition pages. `authoredLessonCount` remains `0` until a substantive bilingual content package passes review.
+The 264 lesson records in the generated manifest are the canonical module-level inventory and now each has a substantive bilingual authored package. Each module keeps one integrated lesson package so the hierarchy and dependency graph remain explicit without producing superficial definition pages. `needs-verification` remains the honest status until a substantive package passes human review.
 
-The current authored set is deliberately smaller than the blueprint: eleven integrated lesson packages for each authored department D01–D14 and D16–D20, with five of the early packages also serving as the original reference lessons (209 packages total). All authored packages remain `needs-verification` until the human scientific, bilingual, accessibility, safety, dataset-license and autonomy-boundary review gate is recorded.
+The current authored set covers all 24 departments: eleven integrated lesson packages for each department D01–D24, with five of the early packages also serving as the original reference lessons (264 packages total). All authored packages remain `needs-verification` until the human scientific, bilingual, accessibility, safety, dataset-license, career-source and reproducibility review gate is recorded.
 
 ## Stable ID convention
 

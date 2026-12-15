@@ -1,0 +1,852 @@
+{
+  "contentType": "lesson",
+  "id": "D21-L4-M11-C01-L01",
+  "title": {
+    "en": "Astrobiology and an Observation Project",
+    "hinglish": "Astrobiology aur observation project"
+  },
+  "departmentId": "D21",
+  "levelId": "D21-L4",
+  "moduleId": "D21-L4-M11",
+  "chapterId": "D21-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 80,
+  "prerequisites": [
+    {
+      "id": "D21-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D21 lesson supplies the scale, radiation, orbit, coordinate, stellar or data vocabulary needed here.",
+        "hinglish": "Preceding D21 lesson yahan required scale, radiation, orbit, coordinate, stellar ya data vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Astrobiology and an Observation Project with a unit-aware concept, an observation method and an evidence-status distinction.",
+      "hinglish": "Astrobiology aur observation project ko unit-aware concept, observation method aur evidence-status distinction ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is observed, calculated, modelled or hypothesized.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity observed, calculated, modelled ya hypothesized hai."
+    },
+    {
+      "en": "Connect the astronomy idea to marine exploration while naming one limitation and one source requirement.",
+      "hinglish": "Astronomy idea ko marine exploration se connect karo aur ek limitation aur ek source requirement name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Connect planetary environments, chemistry, life-detection reasoning and responsible communication in a small observational project that separates established observations, plausible hypotheses and open questions. This researcher lesson separates an observation, a calculation, a model result and a hypothesis before connecting the topic to marine exploration.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Connect planetary environments, chemistry, life-detection reasoning and responsible communication in a small observational project that separates established observations, plausible hypotheses and open questions.",
+            "Astrobiology is interdisciplinary: it studies the origin, evolution, distribution and future of life in the universe. A biosignature is not a magic life detector; it is a signal whose biological and non-biological explanations must be compared. A disciplined project states the target, sample or archive, instrument observable, alternate explanations, uncertainty, reproducibility plan and communication boundary."
+          ],
+          "bullets": [
+            "Name the observable and its unit before naming an object or mechanism.",
+            "Use established, model-dependent, hypothesis and unknown as different evidence labels."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data and method",
+          "paragraphs": [
+            "Astronomical evidence can arrive as an image, spectrum, time series, catalogue row or coordinate. The instrument response, calibration, reference frame, time standard, archive version and uncertainty travel with the value.",
+            "Method note: No life detection claim is made. The project is a scientific-communication and observation-design exercise; it is not a permit, expedition plan, planetary-protection decision or operational mission design."
+          ],
+          "bullets": [
+            "A clean visual is not automatically a calibrated observation.",
+            "An AI or physical model can organise evidence without becoming evidence by itself."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: extreme ocean environments, hydrothermal vents, ice-covered waters and biosphere sampling offer analogues for habitability questions. Analogue is not evidence of extraterrestrial life; it is a constrained comparison that can guide observations.",
+            "The transferable habit is provenance: record when, where, in which frame, with which sensor and under which assumptions an observation was made."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "What the simplified model leaves out",
+          "paragraphs": [
+            "No life detection claim is made. The project is a scientific-communication and observation-design exercise; it is not a permit, expedition plan, planetary-protection decision or operational mission design.",
+            "The browser laboratory, if present, is an educational simulator. It cannot control a telescope, certify a celestial fix, direct a vessel, validate a discovery or replace supervised professional training."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Planetary environments, chemistry, life-detection reasoning aur responsible communication ko small observational project mein connect karo aur established observations, plausible hypotheses aur open questions separate karo. Yeh researcher lesson observation, calculation, model result aur hypothesis ko separate karke topic ko marine exploration se connect karta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Planetary environments, chemistry, life-detection reasoning aur responsible communication ko small observational project mein connect karo aur established observations, plausible hypotheses aur open questions separate karo.",
+            "Astrobiology interdisciplinary hai: universe mein life ka origin, evolution, distribution aur future study karti hai. Biosignature magic life detector nahi; yeh signal hai jiske biological aur non-biological explanations compare karne hote hain. Disciplined project target, sample ya archive, instrument observable, alternate explanations, uncertainty, reproducibility plan aur communication boundary state karta hai."
+          ],
+          "bullets": [
+            "Object ya mechanism name karne se pehle observable aur unit name karo.",
+            "Established, model-dependent, hypothesis aur unknown ko alag evidence labels ki tarah use karo."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data aur method",
+          "paragraphs": [
+            "Astronomical evidence image, spectrum, time series, catalogue row ya coordinate ki form mein aa sakta hai. Instrument response, calibration, reference frame, time standard, archive version aur uncertainty value ke saath travel karte hain.",
+            "Method note: Koi life detection claim nahi kiya gaya. Project scientific-communication aur observation-design exercise hai; permit, expedition plan, planetary-protection decision ya operational mission design nahi."
+          ],
+          "bullets": [
+            "Clean visual automatically calibrated observation nahi hota.",
+            "AI ya physical model evidence organise kar sakta hai, khud evidence nahi ban jata."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: extreme ocean environments, hydrothermal vents, ice-covered waters aur biosphere sampling habitability questions ke analogues dete hain. Analogue extraterrestrial life ka evidence nahi; constrained comparison hai jo observations guide kar sakta hai.",
+            "Transferable habit provenance hai: observation kab, kahan, kis frame mein, kis sensor se aur kin assumptions ke under bani, record karo."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Simplified model kya leave out karta hai",
+          "paragraphs": [
+            "Koi life detection claim nahi kiya gaya. Project scientific-communication aur observation-design exercise hai; permit, expedition plan, planetary-protection decision ya operational mission design nahi.",
+            "Browser laboratory educational simulator hai. Yeh telescope control, celestial fix certification, vessel direction, discovery validation ya supervised professional training replace nahi kar sakta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "astronomical unit (AU)",
+      "definition": {
+        "en": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated.",
+        "hinglish": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated."
+      }
+    },
+    {
+      "term": "light-year",
+      "definition": {
+        "en": "The distance light travels in one Julian year; it is a distance, not a time.",
+        "hinglish": "The distance light travels in one Julian year; it is a distance, not a time."
+      }
+    },
+    {
+      "term": "parsec",
+      "definition": {
+        "en": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years.",
+        "hinglish": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years."
+      }
+    },
+    {
+      "term": "spectroscopy",
+      "definition": {
+        "en": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source.",
+        "hinglish": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source."
+      }
+    },
+    {
+      "term": "celestial coordinates",
+      "definition": {
+        "en": "A reference description of sky position such as right ascension and declination or altitude and azimuth.",
+        "hinglish": "A reference description of sky position such as right ascension and declination or altitude and azimuth."
+      }
+    },
+    {
+      "term": "derived product",
+      "definition": {
+        "en": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading.",
+        "hinglish": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A proposed explanation that remains testable and distinct from an established observation.",
+        "hinglish": "A proposed explanation that remains testable and distinct from an established observation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D21-M11-SIGNAL",
+      "latex": "SNR=\frac{mu_{signal}}{sigma_{noise}}",
+      "caption": {
+        "en": "Toy signal-to-noise ratio for an observation-design discussion.",
+        "hinglish": "Toy signal-to-noise ratio for an observation-design discussion."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "SNR",
+          "name": {
+            "en": "signal-to-noise ratio",
+            "hinglish": "signal-to-noise ratio"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "Ratio of a declared signal scale to noise spread.",
+            "hinglish": "Ratio of a declared signal scale to noise spread."
+          }
+        },
+        {
+          "symbol": "mu_{signal}",
+          "name": {
+            "en": "signal scale",
+            "hinglish": "signal scale"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "Mean or expected signal proxy.",
+            "hinglish": "Mean or expected signal proxy."
+          }
+        },
+        {
+          "symbol": "sigma_{noise}",
+          "name": {
+            "en": "noise spread",
+            "hinglish": "noise spread"
+          },
+          "unit": "declared unit",
+          "meaning": {
+            "en": "Noise standard-deviation proxy.",
+            "hinglish": "Noise standard-deviation proxy."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D21-M11",
+      "title": {
+        "en": "Toy signal-to-noise ratio",
+        "hinglish": "Toy signal-to-noise ratio"
+      },
+      "knownValues": [
+        {
+          "en": "Signal proxy",
+          "hinglish": "μsignal = 6 units"
+        },
+        {
+          "en": "Noise spread",
+          "hinglish": "σnoise = 2 units"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Divide",
+          "hinglish": "SNR = 6 / 2"
+        },
+        {
+          "en": "Report",
+          "hinglish": "SNR = 3"
+        }
+      ],
+      "result": {
+        "en": "SNR = 3",
+        "hinglish": "SNR = 3"
+      },
+      "interpretation": {
+        "en": "A ratio of 3 in a toy example does not establish detectability, life or instrument adequacy.",
+        "hinglish": "A ratio of 3 in a toy example does not establish detectability, life or instrument adequacy."
+      },
+      "significantFigures": {
+        "en": "Keep the signal and noise definitions with the ratio.",
+        "hinglish": "Keep the signal and noise definitions with the ratio."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D21-M11",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to distinguish a schematic mechanism from evidence and inference.",
+        "hinglish": "Visual ko schematic mechanism ko evidence aur inference se distinguish karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Astrobiology and responsible observation",
+        "hinglish": "Astrobiology and responsible observation"
+      },
+      "altText": {
+        "en": "Simplified Astrobiology and an Observation Project astronomy visual.",
+        "hinglish": "Astrobiology aur observation project ka simplified astronomy visual."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; cited evidence scope is listed in lesson references.",
+      "animationId": "ANIM-D21-ASTROBIOLOGY"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D21-ASTROBIOLOGY",
+      "type": "research-communication",
+      "title": {
+        "en": "Astrobiology and responsible observation",
+        "hinglish": "Astrobiology and responsible observation"
+      },
+      "mechanism": {
+        "en": "Astrobiology connects environments, chemistry, biology and planetary context while keeping plausible, possible and detected claims separate.",
+        "hinglish": "Astrobiology connects environments, chemistry, biology and planetary context while keeping plausible, possible and detected claims separate."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D21-ASTROBIOLOGY-F1",
+          "label": {
+            "en": "environment",
+            "hinglish": "environment"
+          },
+          "detail": {
+            "en": "environment: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "environment: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D21-ASTROBIOLOGY-F2",
+          "label": {
+            "en": "biosignature",
+            "hinglish": "biosignature"
+          },
+          "detail": {
+            "en": "biosignature: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "biosignature: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D21-ASTROBIOLOGY-F3",
+          "label": {
+            "en": "test",
+            "hinglish": "test"
+          },
+          "detail": {
+            "en": "test: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "test: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D21-ASTROBIOLOGY-F4",
+          "label": {
+            "en": "communication",
+            "hinglish": "communication"
+          },
+          "detail": {
+            "en": "communication: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "communication: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls or static frame; no continuous motion is needed to understand the relationship.",
+        "hinglish": "Step controls ya static frame use karo; relationship samajhne ke liye continuous motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Frame labels are explanatory categories, not measurements.",
+          "hinglish": "Frame labels explanatory categories hain, measurements nahi."
+        },
+        {
+          "en": "A real observation requires instrument metadata, calibration, uncertainty, time and reference-frame information.",
+          "hinglish": "Real observation ko instrument metadata, calibration, uncertainty, time aur reference-frame information chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D21-ASTRONOMY-DATA",
+      "kind": "sampling",
+      "title": {
+        "en": "Astronomy data and AI audit",
+        "hinglish": "Astronomy data and AI audit"
+      },
+      "purpose": {
+        "en": "Inspect a small synthetic table and separate classification, inference, provenance and limitations.",
+        "hinglish": "Inspect a small synthetic table and separate classification, inference, provenance and limitations."
+      },
+      "instructions": [
+        {
+          "en": "Choose a toy class threshold.",
+          "hinglish": "Choose a toy class threshold."
+        },
+        {
+          "en": "Inspect how many rows would be selected.",
+          "hinglish": "Inspect how many rows would be selected."
+        },
+        {
+          "en": "Write one validation question before using an archive or ML model.",
+          "hinglish": "Write one validation question before using an archive or ML model."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "threshold",
+          "label": {
+            "en": "Temperature threshold",
+            "hinglish": "Temperature threshold"
+          },
+          "type": "number",
+          "min": 3000,
+          "max": 12000,
+          "step": 100,
+          "defaultValue": 5500,
+          "unit": "K"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static table maps archive row → feature → model → bounded claim.",
+        "hinglish": "A static table maps archive row → feature → model → bounded claim."
+      },
+      "assumptions": [
+        {
+          "en": "Rows are synthetic and labels are author-created.",
+          "hinglish": "Rows are synthetic and labels are author-created."
+        },
+        {
+          "en": "The activity is a reasoning audit, not a trained astronomy model.",
+          "hinglish": "The activity is a reasoning audit, not a trained astronomy model."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "It cannot discover an exoplanet, classify a galaxy or validate a scientific conclusion.",
+          "hinglish": "It cannot discover an exoplanet, classify a galaxy or validate a scientific conclusion."
+        },
+        {
+          "en": "Real datasets need split design, uncertainty and record-level terms.",
+          "hinglish": "Real datasets need split design, uncertainty and record-level terms."
+        }
+      ],
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DATA-D21-ASTRONOMY-SYNTHETIC",
+      "title": {
+        "en": "Synthetic astronomy teaching table",
+        "hinglish": "Synthetic astronomy teaching table"
+      },
+      "description": {
+        "en": "Small author-created rows for scale, colour, toy spectra, transit depth and coordinate exercises.",
+        "hinglish": "Scale, colour, toy spectra, transit depth aur coordinate exercises ke liye small author-created rows."
+      },
+      "provenance": {
+        "en": "Synthetic values authored by PELAGOS for offline teaching; they are not observations of named astronomical objects.",
+        "hinglish": "PELAGOS ne offline teaching ke liye synthetic values banaye; yeh named astronomical objects ki observations nahi hain."
+      },
+      "sourceUrl": "content/data/D21-astronomy-synthetic.csv",
+      "sourceCredit": "PELAGOS original synthetic data · CC BY 4.0 teaching asset; see the local license register.",
+      "assetPath": "content/data/D21-astronomy-synthetic.csv",
+      "dataStatus": "illustrative",
+      "columns": [
+        {
+          "id": "object_id",
+          "label": {
+            "en": "Object ID",
+            "hinglish": "Object ID"
+          },
+          "unit": "identifier"
+        },
+        {
+          "id": "class",
+          "label": {
+            "en": "Toy class",
+            "hinglish": "Toy class"
+          },
+          "unit": "label"
+        },
+        {
+          "id": "temperature_k",
+          "label": {
+            "en": "Temperature",
+            "hinglish": "Temperature"
+          },
+          "unit": "K"
+        },
+        {
+          "id": "luminosity_solar",
+          "label": {
+            "en": "Luminosity",
+            "hinglish": "Luminosity"
+          },
+          "unit": "L_sun"
+        },
+        {
+          "id": "ra_deg",
+          "label": {
+            "en": "Right ascension",
+            "hinglish": "Right ascension"
+          },
+          "unit": "degree"
+        },
+        {
+          "id": "dec_deg",
+          "label": {
+            "en": "Declination",
+            "hinglish": "Declination"
+          },
+          "unit": "degree"
+        },
+        {
+          "id": "transit_depth",
+          "label": {
+            "en": "Transit depth",
+            "hinglish": "Transit depth"
+          },
+          "unit": "fraction"
+        }
+      ],
+      "rows": [
+        {
+          "id": "astro-01",
+          "values": [
+            "astro-01",
+            "main-sequence",
+            "5772",
+            "1.00",
+            "0",
+            "0",
+            "0.010"
+          ]
+        },
+        {
+          "id": "astro-02",
+          "values": [
+            "astro-02",
+            "hot-star",
+            "10000",
+            "20.0",
+            "45",
+            "20",
+            "0.004"
+          ]
+        },
+        {
+          "id": "astro-03",
+          "values": [
+            "astro-03",
+            "cool-star",
+            "3500",
+            "0.08",
+            "120",
+            "-30",
+            "0.016"
+          ]
+        },
+        {
+          "id": "astro-04",
+          "values": [
+            "astro-04",
+            "candidate-transit",
+            "5800",
+            "1.10",
+            "210",
+            "15",
+            "0.012"
+          ]
+        },
+        {
+          "id": "astro-05",
+          "values": [
+            "astro-05",
+            "nebula-proxy",
+            "12000",
+            "4.2",
+            "300",
+            "-12",
+            "0.000"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "en": "These rows are synthetic, tiny and uncalibrated; they cannot establish stellar populations, exoplanet detections or sky conditions.",
+          "hinglish": "Yeh rows synthetic, tiny aur uncalibrated hain; yeh stellar populations, exoplanet detections ya sky conditions establish nahi kar sakte."
+        },
+        {
+          "en": "Use NASA Exoplanet Archive, Gaia or another official archive only after checking product metadata, version, access terms and measurement uncertainty.",
+          "hinglish": "NASA Exoplanet Archive, Gaia ya kisi official archive ko use karne se pehle product metadata, version, access terms aur measurement uncertainty check karo."
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine connection: extreme ocean environments, hydrothermal vents, ice-covered waters and biosphere sampling offer analogues for habitability questions. Analogue is not evidence of extraterrestrial life; it is a constrained comparison that can guide observations.",
+      "hinglish": "Marine connection: extreme ocean environments, hydrothermal vents, ice-covered waters aur biosphere sampling habitability questions ke analogues dete hain. Analogue extraterrestrial life ka evidence nahi; constrained comparison hai jo observations guide kar sakta hai."
+    },
+    {
+      "en": "Use the same evidence discipline for marine images, sonar, satellite products, hydrographic coordinates and sensor time series.",
+      "hinglish": "Marine images, sonar, satellite products, hydrographic coordinates aur sensor time series ke liye bhi same evidence discipline use karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame and calibrated local plot; no remote control or live feed is required.",
+      "hinglish": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame aur calibrated local plot; remote control ya live feed required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A light-year is a unit of time.",
+        "hinglish": "Light-year time ki unit hai."
+      },
+      "correction": {
+        "en": "A light-year is a distance: how far light travels in one year.",
+        "hinglish": "Light-year distance hai: light ek year mein jitna travel karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A model output or AI label is the same as an observation.",
+        "hinglish": "Model output ya AI label observation ke same hai."
+      },
+      "correction": {
+        "en": "Record the raw observable, processing, model assumptions, uncertainty and alternative explanations separately.",
+        "hinglish": "Raw observable, processing, model assumptions, uncertainty aur alternative explanations ko separately record karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Rounded constants and synthetic rows are labelled as teaching content; official archive rows are not bundled in this batch.",
+      "hinglish": "Rounded constants aur synthetic rows teaching content ke roop mein labelled hain; official archive rows is batch mein bundled nahi."
+    },
+    {
+      "en": "The visual and laboratory use declared reference frames, time scales and toy models; changing those assumptions changes the result.",
+      "hinglish": "Visual aur laboratory declared reference frames, time scales aur toy models use karte hain; assumptions change karne se result bhi change hota hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "No life detection claim is made. The project is a scientific-communication and observation-design exercise; it is not a permit, expedition plan, planetary-protection decision or operational mission design.",
+      "hinglish": "Koi life detection claim nahi kiya gaya. Project scientific-communication aur observation-design exercise hai; permit, expedition plan, planetary-protection decision ya operational mission design nahi."
+    },
+    {
+      "en": "All D21 packages remain needs-verification until human review checks astronomy claims, units, source passages, translations, accessibility and marine/navigation boundaries.",
+      "hinglish": "Astronomy claims, units, source passages, translations, accessibility aur marine/navigation boundaries human review hone tak sab D21 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine navigator or hydrographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Celestial frames and almanac awareness explain one independent observation context, but this platform does not provide operational navigation training.",
+        "hinglish": "Celestial frames aur almanac awareness ek independent observation context samjhate hain, lekin platform operational navigation training nahi deta."
+      }
+    },
+    {
+      "role": "Oceanographic researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Radiation, coordinates and observation metadata help interpret satellite, astronomical and marine records together.",
+        "hinglish": "Radiation, coordinates aur observation metadata satellite, astronomical aur marine records ko saath interpret karne mein help karte hain."
+      }
+    },
+    {
+      "role": "Scientific data or AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Archive provenance, image/spectrum features and uncertainty-aware evaluation transfer to astronomy data workflows.",
+        "hinglish": "Archive provenance, image/spectrum features aur uncertainty-aware evaluation astronomy data workflows mein transfer hote hain."
+      }
+    },
+    {
+      "role": "Astronomer or astrophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Core concepts, models, observations and literature boundaries are preparation, not a degree or research qualification.",
+        "hinglish": "Core concepts, models, observations aur literature boundaries preparation hain, degree ya research qualification nahi."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D21-M11-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Astrobiology and an Observation Project.",
+        "hinglish": "Astrobiology aur observation project ka worked-example result calculate karo."
+      },
+      "answer": 3,
+      "unit": "ratio",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "A ratio of 3 in a toy example does not establish detectability, life or instrument adequacy.",
+        "hinglish": "A ratio of 3 in a toy example does not establish detectability, life or instrument adequacy."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "ASSESS-D21-M11-STATUS",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one established observation, one model-dependent inference and one hypothesis or unknown relevant to this lesson.",
+        "hinglish": "Is lesson se related ek established observation, ek model-dependent inference aur ek hypothesis ya unknown name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer labels the evidence stage and names the source, method or uncertainty needed to support it.",
+        "hinglish": "Strong answer evidence stage label karta hai aur uske support ke liye source, method ya uncertainty name karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Astronomy links radiation, motion, coordinates and models to observations with explicit units and uncertainty.",
+      "Established observations, derived products, model-dependent inferences and hypotheses must not be collapsed into one label.",
+      "Marine connections are about shared evidence and reference-frame habits; these lessons are not operational navigation or mission tools."
+    ],
+    "hinglish": [
+      "Astronomy radiation, motion, coordinates aur models ko explicit units aur uncertainty ke saath observations se link karti hai.",
+      "Established observations, derived products, model-dependent inferences aur hypotheses ko ek label mein collapse nahi karna chahiye.",
+      "Marine connections shared evidence aur reference-frame habits ke baare mein hain; yeh lessons operational navigation ya mission tools nahi hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D21-M11-1",
+      "front": {
+        "en": "Observation",
+        "hinglish": "Observation"
+      },
+      "back": {
+        "en": "What the instrument or archive directly records within its calibration and resolution.",
+        "hinglish": "Instrument ya archive calibration aur resolution ke andar directly kya record karta hai."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M11-2",
+      "front": {
+        "en": "Inference",
+        "hinglish": "Inference"
+      },
+      "back": {
+        "en": "A conclusion drawn from observations through a declared model or comparison.",
+        "hinglish": "Declared model ya comparison ke through observations se nikla conclusion."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M11-3",
+      "front": {
+        "en": "Hypothesis",
+        "hinglish": "Hypothesis"
+      },
+      "back": {
+        "en": "A proposed explanation that remains open to testing and alternatives.",
+        "hinglish": "Testing aur alternatives ke liye open proposed explanation."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D21-NASA-UNIVERSE",
+      "authority": "NASA Science",
+      "title": "What is the Universe?",
+      "urlOrDoi": "https://science.nasa.gov/exoplanets/what-is-the-universe/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-UNIVERSE",
+        "D21-COSMOLOGY"
+      ],
+      "scopeAndLimitations": {
+        "en": "Educational overview of scale and observable-universe vocabulary; it is not a complete cosmology text.",
+        "hinglish": "Educational overview of scale and observable-universe vocabulary; it is not a complete cosmology text."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-NASA-ASTROPHYSICS-DATA",
+      "authority": "NASA Science",
+      "title": "Astrophysics Data Centers",
+      "urlOrDoi": "https://science.nasa.gov/astrophysics/data/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-DATA-ASTRONOMY",
+        "D21-OBSERVATIONAL-DATA"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA data-portal context, including links to archives; each archive and product still needs its own metadata and terms.",
+        "hinglish": "NASA data-portal context, including links to archives; each archive and product still needs its own metadata and terms."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-NASA-SOLAR-SYSTEM",
+      "authority": "NASA Science",
+      "title": "Solar System Facts",
+      "urlOrDoi": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-COSMIC-SCALE",
+        "D21-SOLAR-SYSTEM"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA overview used for the bounded count and vocabulary of Solar System objects; current mission or discovery details need their own source.",
+        "hinglish": "NASA overview used for the bounded count and vocabulary of Solar System objects; current mission or discovery details need their own source."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D21 authored batch: official NASA, IAU, USNO and ESA source pages were checked for scope. Human astronomy, units, source, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D05-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D15-L1-M01-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "contentType": "lesson",
+  "id": "D21-L3-M07-C01-L01",
+  "title": {
+    "en": "Stellar Evolution and the Hertzsprung–Russell Diagram",
+    "hinglish": "Stellar evolution aur Hertzsprung–Russell diagram"
+  },
+  "departmentId": "D21",
+  "levelId": "D21-L3",
+  "moduleId": "D21-L3-M07",
+  "chapterId": "D21-L3-M07-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 65,
+  "prerequisites": [
+    {
+      "id": "D21-L2-M06-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D21 lesson supplies the scale, radiation, orbit, coordinate, stellar or data vocabulary needed here.",
+        "hinglish": "Preceding D21 lesson yahan required scale, radiation, orbit, coordinate, stellar ya data vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Stellar Evolution and the Hertzsprung–Russell Diagram with a unit-aware concept, an observation method and an evidence-status distinction.",
+      "hinglish": "Stellar evolution aur Hertzsprung–Russell diagram ko unit-aware concept, observation method aur evidence-status distinction ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is observed, calculated, modelled or hypothesized.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity observed, calculated, modelled ya hypothesized hai."
+    },
+    {
+      "en": "Connect the astronomy idea to marine exploration while naming one limitation and one source requirement.",
+      "hinglish": "Astronomy idea ko marine exploration se connect karo aur ek limitation aur ek source requirement name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Interpret the Hertzsprung–Russell diagram, stellar birth and evolution, supernovae, white dwarfs, neutron stars and black holes as model-informed pathways. This specialist lesson separates an observation, a calculation, a model result and a hypothesis before connecting the topic to marine exploration.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Interpret the Hertzsprung–Russell diagram, stellar birth and evolution, supernovae, white dwarfs, neutron stars and black holes as model-informed pathways.",
+            "The HR diagram is a map of luminosity against surface temperature, usually with temperature decreasing to the right. The main sequence reflects stable hydrogen fusion for a population; giants, supergiants and compact remnants occupy different regions. Evolution depends strongly on mass and composition, and a diagram is a population/model summary rather than a clock that uniquely identifies one star’s age."
+          ],
+          "bullets": [
+            "Name the observable and its unit before naming an object or mechanism.",
+            "Use established, model-dependent, hypothesis and unknown as different evidence labels."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data and method",
+          "paragraphs": [
+            "Astronomical evidence can arrive as an image, spectrum, time series, catalogue row or coordinate. The instrument response, calibration, reference frame, time standard, archive version and uncertainty travel with the value.",
+            "Method note: The lab uses a Stefan–Boltzmann radius proxy. Real stellar evolution requires atmosphere models, extinction correction, composition, mass, binary context and uncertainty propagation."
+          ],
+          "bullets": [
+            "A clean visual is not automatically a calibrated observation.",
+            "An AI or physical model can organise evidence without becoming evidence by itself."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: a profile plot such as temperature–depth or oxygen–depth also becomes meaningful only after axes, sign, units, sampling and model assumptions are made explicit. The HR diagram is a transferable example of scientific visualization.",
+            "The transferable habit is provenance: record when, where, in which frame, with which sensor and under which assumptions an observation was made."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "What the simplified model leaves out",
+          "paragraphs": [
+            "The lab uses a Stefan–Boltzmann radius proxy. Real stellar evolution requires atmosphere models, extinction correction, composition, mass, binary context and uncertainty propagation.",
+            "The browser laboratory, if present, is an educational simulator. It cannot control a telescope, certify a celestial fix, direct a vessel, validate a discovery or replace supervised professional training."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Hertzsprung–Russell diagram, stellar birth aur evolution, supernovae, white dwarfs, neutron stars aur black holes ko model-informed pathways ki tarah interpret karo. Yeh specialist lesson observation, calculation, model result aur hypothesis ko separate karke topic ko marine exploration se connect karta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Hertzsprung–Russell diagram, stellar birth aur evolution, supernovae, white dwarfs, neutron stars aur black holes ko model-informed pathways ki tarah interpret karo.",
+            "HR diagram luminosity ko surface temperature ke against map karta hai, usually temperature right ki taraf decrease hota hai. Main sequence population ke stable hydrogen fusion ko reflect karti hai; giants, supergiants aur compact remnants different regions mein hote hain. Evolution mass aur composition par strongly depend karti hai, aur diagram population/model summary hai, ek star ki age ka unique clock nahi."
+          ],
+          "bullets": [
+            "Object ya mechanism name karne se pehle observable aur unit name karo.",
+            "Established, model-dependent, hypothesis aur unknown ko alag evidence labels ki tarah use karo."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data aur method",
+          "paragraphs": [
+            "Astronomical evidence image, spectrum, time series, catalogue row ya coordinate ki form mein aa sakta hai. Instrument response, calibration, reference frame, time standard, archive version aur uncertainty value ke saath travel karte hain.",
+            "Method note: Lab Stefan–Boltzmann radius proxy use karta hai. Real stellar evolution ko atmosphere models, extinction correction, composition, mass, binary context aur uncertainty propagation chahiye."
+          ],
+          "bullets": [
+            "Clean visual automatically calibrated observation nahi hota.",
+            "AI ya physical model evidence organise kar sakta hai, khud evidence nahi ban jata."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: temperature–depth ya oxygen–depth profile bhi tabhi meaningful banta hai jab axes, sign, units, sampling aur model assumptions explicit hon. HR diagram scientific visualization ka transferable example hai.",
+            "Transferable habit provenance hai: observation kab, kahan, kis frame mein, kis sensor se aur kin assumptions ke under bani, record karo."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Simplified model kya leave out karta hai",
+          "paragraphs": [
+            "Lab Stefan–Boltzmann radius proxy use karta hai. Real stellar evolution ko atmosphere models, extinction correction, composition, mass, binary context aur uncertainty propagation chahiye.",
+            "Browser laboratory educational simulator hai. Yeh telescope control, celestial fix certification, vessel direction, discovery validation ya supervised professional training replace nahi kar sakta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "astronomical unit (AU)",
+      "definition": {
+        "en": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated.",
+        "hinglish": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated."
+      }
+    },
+    {
+      "term": "light-year",
+      "definition": {
+        "en": "The distance light travels in one Julian year; it is a distance, not a time.",
+        "hinglish": "The distance light travels in one Julian year; it is a distance, not a time."
+      }
+    },
+    {
+      "term": "parsec",
+      "definition": {
+        "en": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years.",
+        "hinglish": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years."
+      }
+    },
+    {
+      "term": "spectroscopy",
+      "definition": {
+        "en": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source.",
+        "hinglish": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source."
+      }
+    },
+    {
+      "term": "celestial coordinates",
+      "definition": {
+        "en": "A reference description of sky position such as right ascension and declination or altitude and azimuth.",
+        "hinglish": "A reference description of sky position such as right ascension and declination or altitude and azimuth."
+      }
+    },
+    {
+      "term": "derived product",
+      "definition": {
+        "en": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading.",
+        "hinglish": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A proposed explanation that remains testable and distinct from an established observation.",
+        "hinglish": "A proposed explanation that remains testable and distinct from an established observation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D21-M07-RADIUS",
+      "latex": "\frac{R}{R_odot}=\frac{sqrt{L/L_odot}}{(T/T_odot)^2}",
+      "caption": {
+        "en": "Solar-unit radius proxy from Stefan–Boltzmann scaling.",
+        "hinglish": "Solar-unit radius proxy from Stefan–Boltzmann scaling."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "R/R_odot",
+          "name": {
+            "en": "radius ratio",
+            "hinglish": "radius ratio"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "Radius relative to the Sun.",
+            "hinglish": "Radius relative to the Sun."
+          }
+        },
+        {
+          "symbol": "L/L_odot",
+          "name": {
+            "en": "luminosity ratio",
+            "hinglish": "luminosity ratio"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "Luminosity relative to the Sun.",
+            "hinglish": "Luminosity relative to the Sun."
+          }
+        },
+        {
+          "symbol": "T/T_odot",
+          "name": {
+            "en": "temperature ratio",
+            "hinglish": "temperature ratio"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "Effective temperature relative to the solar reference.",
+            "hinglish": "Effective temperature relative to the solar reference."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D21-M07",
+      "title": {
+        "en": "Solar-reference radius",
+        "hinglish": "Solar-reference radius"
+      },
+      "knownValues": [
+        {
+          "en": "Luminosity",
+          "hinglish": "L/Lsun = 4"
+        },
+        {
+          "en": "Temperature",
+          "hinglish": "T/Tsun = 0.5"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Square root",
+          "hinglish": "sqrt(4) = 2"
+        },
+        {
+          "en": "Temperature term",
+          "hinglish": "(0.5)^2 = 0.25"
+        },
+        {
+          "en": "Divide",
+          "hinglish": "R/Rsun = 2 / 0.25 = 8"
+        }
+      ],
+      "result": {
+        "en": "R/Rsun = 8",
+        "hinglish": "R/Rsun = 8"
+      },
+      "interpretation": {
+        "en": "The proxy places a cooler, more luminous toy star at a larger radius; it is not a full evolutionary fit.",
+        "hinglish": "The proxy places a cooler, more luminous toy star at a larger radius; it is not a full evolutionary fit."
+      },
+      "significantFigures": {
+        "en": "Keep ratios dimensionless and state the solar reference.",
+        "hinglish": "Keep ratios dimensionless and state the solar reference."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D21-M07",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to distinguish a schematic mechanism from evidence and inference.",
+        "hinglish": "Visual ko schematic mechanism ko evidence aur inference se distinguish karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Hertzsprung–Russell reasoning",
+        "hinglish": "Hertzsprung–Russell reasoning"
+      },
+      "altText": {
+        "en": "Simplified Stellar Evolution and the Hertzsprung–Russell Diagram astronomy visual.",
+        "hinglish": "Stellar evolution aur Hertzsprung–Russell diagram ka simplified astronomy visual."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; cited evidence scope is listed in lesson references.",
+      "animationId": "ANIM-D21-HR"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D21-HR",
+      "type": "physics-process",
+      "title": {
+        "en": "Hertzsprung–Russell reasoning",
+        "hinglish": "Hertzsprung–Russell reasoning"
+      },
+      "mechanism": {
+        "en": "Plotting luminosity against temperature reveals populations and evolutionary pathways; the axes, scale and model assumptions must stay visible.",
+        "hinglish": "Plotting luminosity against temperature reveals populations and evolutionary pathways; the axes, scale and model assumptions must stay visible."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D21-HR-F1",
+          "label": {
+            "en": "axes",
+            "hinglish": "axes"
+          },
+          "detail": {
+            "en": "axes: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "axes: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D21-HR-F2",
+          "label": {
+            "en": "main sequence",
+            "hinglish": "main sequence"
+          },
+          "detail": {
+            "en": "main sequence: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "main sequence: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D21-HR-F3",
+          "label": {
+            "en": "giants",
+            "hinglish": "giants"
+          },
+          "detail": {
+            "en": "giants: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "giants: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D21-HR-F4",
+          "label": {
+            "en": "end states",
+            "hinglish": "end states"
+          },
+          "detail": {
+            "en": "end states: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "end states: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls or static frame; no continuous motion is needed to understand the relationship.",
+        "hinglish": "Step controls ya static frame use karo; relationship samajhne ke liye continuous motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Frame labels are explanatory categories, not measurements.",
+          "hinglish": "Frame labels explanatory categories hain, measurements nahi."
+        },
+        {
+          "en": "A real observation requires instrument metadata, calibration, uncertainty, time and reference-frame information.",
+          "hinglish": "Real observation ko instrument metadata, calibration, uncertainty, time aur reference-frame information chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D21-HR-DIAGRAM",
+      "kind": "regression",
+      "title": {
+        "en": "Hertzsprung–Russell diagram",
+        "hinglish": "Hertzsprung–Russell diagram"
+      },
+      "purpose": {
+        "en": "Place a toy star on a temperature–luminosity diagram and compare it with broad stellar populations.",
+        "hinglish": "Place a toy star on a temperature–luminosity diagram and compare it with broad stellar populations."
+      },
+      "instructions": [
+        {
+          "en": "Choose temperature and luminosity.",
+          "hinglish": "Choose temperature and luminosity."
+        },
+        {
+          "en": "Inspect the point on the reversed-temperature axis.",
+          "hinglish": "Inspect the point on the reversed-temperature axis."
+        },
+        {
+          "en": "Use the radius relation only as a declared model inference.",
+          "hinglish": "Use the radius relation only as a declared model inference."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "temperature",
+          "label": {
+            "en": "Effective temperature",
+            "hinglish": "Effective temperature"
+          },
+          "type": "number",
+          "min": 2500,
+          "max": 30000,
+          "step": 100,
+          "defaultValue": 5772,
+          "unit": "K"
+        },
+        {
+          "id": "luminosity",
+          "label": {
+            "en": "Luminosity",
+            "hinglish": "Luminosity"
+          },
+          "type": "number",
+          "min": 0.01,
+          "max": 10000,
+          "step": 0.01,
+          "defaultValue": 1,
+          "unit": "L_sun"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static HR plot labels main sequence, giants and compact end states with a visible model boundary.",
+        "hinglish": "A static HR plot labels main sequence, giants and compact end states with a visible model boundary."
+      },
+      "assumptions": [
+        {
+          "en": "The solar reference temperature is rounded to 5772 K.",
+          "hinglish": "The solar reference temperature is rounded to 5772 K."
+        },
+        {
+          "en": "The radius proxy uses Stefan–Boltzmann scaling with luminosity in solar units.",
+          "hinglish": "The radius proxy uses Stefan–Boltzmann scaling with luminosity in solar units."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "Real stellar classification uses spectra, uncertainty, extinction and models.",
+          "hinglish": "Real stellar classification uses spectra, uncertainty, extinction and models."
+        },
+        {
+          "en": "A toy plot does not determine age, mass or evolution uniquely.",
+          "hinglish": "A toy plot does not determine age, mass or evolution uniquely."
+        }
+      ],
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "Marine connection: a profile plot such as temperature–depth or oxygen–depth also becomes meaningful only after axes, sign, units, sampling and model assumptions are made explicit. The HR diagram is a transferable example of scientific visualization.",
+      "hinglish": "Marine connection: temperature–depth ya oxygen–depth profile bhi tabhi meaningful banta hai jab axes, sign, units, sampling aur model assumptions explicit hon. HR diagram scientific visualization ka transferable example hai."
+    },
+    {
+      "en": "Use the same evidence discipline for marine images, sonar, satellite products, hydrographic coordinates and sensor time series.",
+      "hinglish": "Marine images, sonar, satellite products, hydrographic coordinates aur sensor time series ke liye bhi same evidence discipline use karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame and calibrated local plot; no remote control or live feed is required.",
+      "hinglish": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame aur calibrated local plot; remote control ya live feed required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A light-year is a unit of time.",
+        "hinglish": "Light-year time ki unit hai."
+      },
+      "correction": {
+        "en": "A light-year is a distance: how far light travels in one year.",
+        "hinglish": "Light-year distance hai: light ek year mein jitna travel karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A model output or AI label is the same as an observation.",
+        "hinglish": "Model output ya AI label observation ke same hai."
+      },
+      "correction": {
+        "en": "Record the raw observable, processing, model assumptions, uncertainty and alternative explanations separately.",
+        "hinglish": "Raw observable, processing, model assumptions, uncertainty aur alternative explanations ko separately record karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Rounded constants and synthetic rows are labelled as teaching content; official archive rows are not bundled in this batch.",
+      "hinglish": "Rounded constants aur synthetic rows teaching content ke roop mein labelled hain; official archive rows is batch mein bundled nahi."
+    },
+    {
+      "en": "The visual and laboratory use declared reference frames, time scales and toy models; changing those assumptions changes the result.",
+      "hinglish": "Visual aur laboratory declared reference frames, time scales aur toy models use karte hain; assumptions change karne se result bhi change hota hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The lab uses a Stefan–Boltzmann radius proxy. Real stellar evolution requires atmosphere models, extinction correction, composition, mass, binary context and uncertainty propagation.",
+      "hinglish": "Lab Stefan–Boltzmann radius proxy use karta hai. Real stellar evolution ko atmosphere models, extinction correction, composition, mass, binary context aur uncertainty propagation chahiye."
+    },
+    {
+      "en": "All D21 packages remain needs-verification until human review checks astronomy claims, units, source passages, translations, accessibility and marine/navigation boundaries.",
+      "hinglish": "Astronomy claims, units, source passages, translations, accessibility aur marine/navigation boundaries human review hone tak sab D21 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine navigator or hydrographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Celestial frames and almanac awareness explain one independent observation context, but this platform does not provide operational navigation training.",
+        "hinglish": "Celestial frames aur almanac awareness ek independent observation context samjhate hain, lekin platform operational navigation training nahi deta."
+      }
+    },
+    {
+      "role": "Oceanographic researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Radiation, coordinates and observation metadata help interpret satellite, astronomical and marine records together.",
+        "hinglish": "Radiation, coordinates aur observation metadata satellite, astronomical aur marine records ko saath interpret karne mein help karte hain."
+      }
+    },
+    {
+      "role": "Scientific data or AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Archive provenance, image/spectrum features and uncertainty-aware evaluation transfer to astronomy data workflows.",
+        "hinglish": "Archive provenance, image/spectrum features aur uncertainty-aware evaluation astronomy data workflows mein transfer hote hain."
+      }
+    },
+    {
+      "role": "Astronomer or astrophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Core concepts, models, observations and literature boundaries are preparation, not a degree or research qualification.",
+        "hinglish": "Core concepts, models, observations aur literature boundaries preparation hain, degree ya research qualification nahi."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D21-M07-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Stellar Evolution and the Hertzsprung–Russell Diagram.",
+        "hinglish": "Stellar evolution aur Hertzsprung–Russell diagram ka worked-example result calculate karo."
+      },
+      "answer": 8,
+      "unit": "R/Rsun",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "The proxy places a cooler, more luminous toy star at a larger radius; it is not a full evolutionary fit.",
+        "hinglish": "The proxy places a cooler, more luminous toy star at a larger radius; it is not a full evolutionary fit."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "ASSESS-D21-M07-STATUS",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one established observation, one model-dependent inference and one hypothesis or unknown relevant to this lesson.",
+        "hinglish": "Is lesson se related ek established observation, ek model-dependent inference aur ek hypothesis ya unknown name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer labels the evidence stage and names the source, method or uncertainty needed to support it.",
+        "hinglish": "Strong answer evidence stage label karta hai aur uske support ke liye source, method ya uncertainty name karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Astronomy links radiation, motion, coordinates and models to observations with explicit units and uncertainty.",
+      "Established observations, derived products, model-dependent inferences and hypotheses must not be collapsed into one label.",
+      "Marine connections are about shared evidence and reference-frame habits; these lessons are not operational navigation or mission tools."
+    ],
+    "hinglish": [
+      "Astronomy radiation, motion, coordinates aur models ko explicit units aur uncertainty ke saath observations se link karti hai.",
+      "Established observations, derived products, model-dependent inferences aur hypotheses ko ek label mein collapse nahi karna chahiye.",
+      "Marine connections shared evidence aur reference-frame habits ke baare mein hain; yeh lessons operational navigation ya mission tools nahi hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D21-M07-1",
+      "front": {
+        "en": "Observation",
+        "hinglish": "Observation"
+      },
+      "back": {
+        "en": "What the instrument or archive directly records within its calibration and resolution.",
+        "hinglish": "Instrument ya archive calibration aur resolution ke andar directly kya record karta hai."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M07-2",
+      "front": {
+        "en": "Inference",
+        "hinglish": "Inference"
+      },
+      "back": {
+        "en": "A conclusion drawn from observations through a declared model or comparison.",
+        "hinglish": "Declared model ya comparison ke through observations se nikla conclusion."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M07-3",
+      "front": {
+        "en": "Hypothesis",
+        "hinglish": "Hypothesis"
+      },
+      "back": {
+        "en": "A proposed explanation that remains open to testing and alternatives.",
+        "hinglish": "Testing aur alternatives ke liye open proposed explanation."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D21-NASA-HR",
+      "authority": "NASA Technical Reports Server",
+      "title": "Hertzsprung–Russell Diagram",
+      "urlOrDoi": "https://ntrs.nasa.gov/api/citations/20180000940/downloads/20180000940.pdf",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-HR-DIAGRAM",
+        "D21-STELLAR-EVOLUTION"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA educational diagram relating temperature, luminosity, radius and stellar groups; evolutionary tracks are model-dependent.",
+        "hinglish": "NASA educational diagram relating temperature, luminosity, radius and stellar groups; evolutionary tracks are model-dependent."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-NASA-GLOSSARY",
+      "authority": "NASA Science",
+      "title": "Universe Glossary",
+      "urlOrDoi": "https://science.nasa.gov/universe/glossary/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-DARK-MATTER",
+        "D21-DARK-ENERGY",
+        "D21-BLACK-HOLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "Glossary vocabulary is used to separate observation, model and hypothesis; it is not a substitute for specialist literature.",
+        "hinglish": "Glossary vocabulary is used to separate observation, model and hypothesis; it is not a substitute for specialist literature."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D21 authored batch: official NASA, IAU, USNO and ESA source pages were checked for scope. Human astronomy, units, source, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D05-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D15-L1-M01-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}

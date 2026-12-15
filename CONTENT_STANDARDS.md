@@ -1,7 +1,7 @@
 # PELAGOS — Content and Assessment Standards
 
-**Status:** Authoring contract backed by `content/schema.json`; 209 lessons are `needs-verification`, none published
-**Version:** 0.23.0
+**Status:** Authoring contract backed by `content/schema.json`; 264 lessons are `needs-verification`, none published; Phase 30 production audit is active
+**Version:** 0.30.0
 
 ## Lesson completeness contract
 
@@ -26,6 +26,16 @@ Every substantive lesson must have:
 - authoritative references and source-review record.
 
 Advanced lessons additionally require deeper mathematics, technical limitations, realistic case studies and relevant research literature.
+
+## Phase 29 assessment and learning-intelligence contract
+
+Every lesson assessment, flashcard and worked example must remain reachable from the validated lesson registry. Chapter tests and department examinations are derived records, not duplicate answer keys. Department capstones must carry prerequisites, deliverables, an educational rubric, source requirements and a safety/operational boundary.
+
+Automatic assessment may compare exact categorical answers or numeric answers within the authored tolerance. It must show the explanation and tolerance after submission, preserve the question and attempt locally, and never imply professional accreditation. Scenario, reviewer-assessed and other subjective work must show a model answer or rubric and require learner self-evaluation or qualified human review; it must not claim human-level automated evaluation.
+
+Weak-topic analysis and daily recommendations may use only recorded quiz results, flashcard due dates, reading progress and declared prerequisites. Empty evidence must produce an explicit empty state rather than invented statistics. Spaced-repetition scheduling is a local study aid, not a guarantee of retention.
+
+The offline study assistant may quote only bundled local content with lesson and reference identifiers. Optional external AI is disabled by default, receives data only after explicit user action, must warn against secrets/private notes/credentials, and must degrade to local search when offline or unavailable.
 
 Marine-robotics lessons must distinguish ROV/AUV/USV/glider/hybrid examples from universal specifications, declare link, power, payload, localization and supervision assumptions, and state that browser simulators are educational models rather than professional operator training, maintenance authorization, vehicle certification or safety-critical control.
 
@@ -148,4 +158,24 @@ D20 records must distinguish research questions, hypotheses, observations, deriv
 ## Phase 16 D14 artificial-intelligence boundary
 
 D14 records must name the mathematical foundation, intuition in English and Hinglish, marine application, dataset/provenance and license requirement, input/output, algorithm family, metric, failure modes, environmental and operational limits and relevant careers. Train/test, cross-validation and preprocessing guidance must prevent leakage; group, site, expedition, sensor and time splits must match the scientific generalization question. Synthetic examples must remain synthetic, optional external data must be checked record-by-record, and metrics must not be framed as safety probabilities. The six AI laboratories and CPU examples are educational; enhancement cannot restore unmeasured information, predictions are not measurements, and grid planning is not safe for autonomous vehicle operation. Advanced topics such as multimodal learning, domain adaptation, self-supervision, physics-informed learning, uncertainty estimation, foundation models and autonomous scientific exploration must expose assumptions and transfer limits rather than imply deployment readiness.
+
+## Phase 17 D15 marine-data boundary
+
+D15 records must name the measured or derived quantity, unit, coordinate/time support, sampling unit, data status, source, license/attribution, metadata convention, quality or missingness rule, uncertainty and reproducibility boundary in English and Hinglish. Format teaching must distinguish CSV, JSON, GeoJSON, GeoTIFF, NetCDF and HDF5 representations from the scientific meaning of a variable; CF-style metadata, xarray, GeoPandas, Rasterio, SciPy, Matplotlib and Plotly are tools with assumptions, not evidence or quality certificates. CTD, ADCP, bathymetry, satellite, biodiversity, oxygen, chlorophyll and climate workflows must retain processing level, quality flags and observation/derived/modelled distinctions. Interpolation is not observation, correlation is not causation, a forecast is not a measurement, and a smooth grid is not a chart or navigation surface. The six local laboratories, bundled files, notebooks and capstone are CPU-scale educational material; external NOAA WOD, GEBCO, OBIS, Copernicus Marine and Argo data require product-level metadata, terms, attribution and quality checks.
+
+## Phase 18 D21 astronomy boundary
+
+D21 records must distinguish astronomical units, light-years and parsecs; electromagnetic observations; calibrated images/spectra; catalogue values; derived products; model-dependent inferences; hypotheses and unknowns. Celestial coordinates must state frame, epoch/time context and observer dependence. Keplerian and gravitation examples must identify the two-body or other simplifications, while HR, stellar-evolution, compact-object, exoplanet and cosmology language must not collapse evidence into a single certainty label. Dark matter, dark energy, biosignatures and AI-assisted classifications require explicit distinction between observed pattern, model component, candidate interpretation, alternative explanation and open hypothesis. The local table is synthetic, archive candidates are not bundled, and the six laboratories, eleven visuals, CPU scripts, notebook and portfolio are educational only: no surface is a telescope control, ephemeris, celestial-navigation aid, discovery validator, spacecraft route, planetary-protection decision or marine operational tool.
+
+## Phase 19 D22 aviation boundary
+
+D22 records must distinguish aircraft history and types, atmosphere and air properties, aerodynamic forces, airfoils, angle of attack, stability, control surfaces, propulsion, instruments, avionics, navigation, weather, ATM awareness, UAVs, safety culture and professional pathways. Equations must declare units, reference frames, aircraft/flow conditions and the point where a simplified model ceases to be accurate. Pilot licensing, aeronautical engineering, avionics, maintenance and UAV/autonomy roles are related but not interchangeable; current eligibility and licensing claims require the applicable aviation authority and date. The five laboratories and eleven visuals are educational SVG/state models only: no surface is certified flight training, an aircraft or UAV operating procedure, airspace clearance, maintenance authorization, flight-test approval, airworthiness decision or autonomous-vehicle safety case.
+
+## Phase 20 D23 space-science boundary
+
+D23 records must distinguish space environment, orbit state, launch vehicle concept, propulsion principle, spacecraft bus, payload, power, thermal control, communications, telemetry, attitude, orbit determination, planetary mobility, space weather, AI inference and mission authority. Equations must declare reference body, frame, epoch, units and model boundary; mission status and future activity claims require an official dated source. NASA, ESA, ISRO and JAXA examples are source-scoped and do not establish universal spacecraft architectures. The four laboratories and eleven visuals are educational SVG/state models only: no surface provides launch construction, propellant formulation, pressure-system work, spacecraft command, crew emergency procedure, landing guidance, mission tasking, flight approval or an autonomous-vehicle safety case.
+
+## Phase 21 D24 career, higher-studies and financial boundary
+
+D24 records must distinguish role description, vacancy-specific evidence, workplace, sea exposure, programming, hardware expectations, qualifications, supervised training, physical context, entry pathway, transferable skill and limitation. An AI/Data Science degree must never be treated as automatic eligibility for a marine role, postgraduate programme, regulated activity, scholarship or employer. Every current admission, scholarship, employer and organization claim must carry an official source URL, access date, scope note and review status; programme pages and vacancies are not universal requirements. Budget examples must use declared inputs, show missing costs and avoid invented salary figures, market statistics, investment returns or exceptional-income promises. MEXT, DAAD, Erasmus Mundus, GATE and research-assistantship language must distinguish a route being available from an award being confirmed. The five-tab career explorer, eleven SVGs, skill-gap checklist and `LAB-D24-RUNWAY` are educational planning aids: they do not provide admissions, immigration, medical, legal, employment-placement or financial advice, certification, sea-service authorization, job eligibility or operational training. Astronomy, aviation and space pathways remain optional and must retain their own domain and licensing boundaries.
 

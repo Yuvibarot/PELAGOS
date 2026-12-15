@@ -48,9 +48,10 @@ describe('PELAGOS learner data repository', () => {
 
   it('creates the versioned stores and preserves a progress record in a backup', async () => {
     const database = await openLearnerDatabase();
-    expect(database.version).toBe(2);
+    expect(database.version).toBe(3);
     expect(database.objectStoreNames.contains('progress')).toBe(true);
     expect(database.objectStoreNames.contains('backups')).toBe(true);
+    expect(database.objectStoreNames.contains('examAttempts')).toBe(true);
     const progress: LessonProgressRecord = { lessonId: 'D01-L1-M02-C01-L01', progressPercent: 42, completed: false, lastOpenedAt: new Date().toISOString(), updatedAt: new Date().toISOString() };
     await putLearnerRecord('progress', progress);
     expect(await getLearnerRecords<LessonProgressRecord>('progress')).toEqual([progress]);
@@ -63,9 +64,10 @@ describe('PELAGOS learner data repository', () => {
     const progress: LessonProgressRecord = { lessonId: 'D01-L1-M02-C01-L01', progressPercent: 73, completed: false, lastOpenedAt: new Date().toISOString(), updatedAt: new Date().toISOString() };
     await createVersionOneDatabase(progress);
     const database = await openLearnerDatabase();
-    expect(database.version).toBe(2);
+    expect(database.version).toBe(3);
     expect(database.objectStoreNames.contains('backups')).toBe(true);
     expect(database.objectStoreNames.contains('meta')).toBe(true);
+    expect(database.objectStoreNames.contains('examAttempts')).toBe(true);
     expect(await getLearnerRecords<LessonProgressRecord>('progress')).toEqual([progress]);
   });
 

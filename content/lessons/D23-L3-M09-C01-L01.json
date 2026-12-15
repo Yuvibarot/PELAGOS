@@ -1,0 +1,807 @@
+{
+  "contentType": "lesson",
+  "id": "D23-L3-M09-C01-L01",
+  "title": {
+    "en": "Planetary Exploration, Rovers, Space Stations and Human Spaceflight",
+    "hinglish": "Planetary exploration, rovers, space stations aur human spaceflight"
+  },
+  "departmentId": "D23",
+  "levelId": "D23-L3",
+  "moduleId": "D23-L3-M09",
+  "chapterId": "D23-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 75,
+  "prerequisites": [
+    {
+      "id": "D23-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D23 lesson supplies the space-environment, orbit, subsystem, navigation, payload or mission-design vocabulary needed here.",
+        "hinglish": "Preceding D23 lesson yahan space-environment, orbit, subsystem, navigation, payload ya mission-design vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Planetary Exploration, Rovers, Space Stations and Human Spaceflight using a unit-aware concept, mission system or observation method and an explicit limitation.",
+      "hinglish": "Planetary exploration, rovers, space stations aur human spaceflight ko unit-aware concept, mission system ya observation method aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is observed, calculated, modelled or authority-dependent.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity observed, calculated, modelled ya authority-dependent hai."
+    },
+    {
+      "en": "Connect the topic to marine exploration, space science or an engineering career while naming the professional boundary.",
+      "hinglish": "Topic ko marine exploration, space science ya engineering career se connect karo aur professional boundary name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Planetary missions distribute science, mobility, communications, navigation, power, thermal control and risk across orbiters, landers, rovers, sample-return elements, stations and crewed systems. This specialist lesson keeps physical models, mission evidence, systems boundaries and professional limitations visible.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Planetary missions distribute science, mobility, communications, navigation, power, thermal control and risk across orbiters, landers, rovers, sample-return elements, stations and crewed systems.",
+            "A rover can move and sample locally but depends on a lander, relay or orbiter for communication and context. An orbiter provides repeated remote observations but does not directly touch the surface. A space station supports long-duration human and science operations through life support, logistics, docking, crew systems and ground coordination. Human spaceflight adds physiological, life-support, abort, training and certification requirements that a robotic mission does not share. Perseverance, Chandrayaan-3 and Hayabusa2 offer verified examples of different robotic exploration architectures."
+          ],
+          "bullets": [
+            "Declare the reference frame, unit, timescale and mission context before interpreting a result.",
+            "Separate measured observation, derived product, model output, operational decision and professional authorization."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems and uncertainty",
+          "paragraphs": [
+            "Space-science evidence may come from a payload, telemetry stream, tracking observation, simulation, mission archive, engineering test or scientific paper. Instrument calibration, time tags, geometry, data gaps, processing lineage and uncertainty remain part of the result.",
+            "Model boundary: The architecture comparison is conceptual. It does not provide crew procedures, life-support design, landing guidance, rover commands or mission operations."
+          ],
+          "bullets": [
+            "A clean orbit plot, spacecraft diagram or AI score is not automatically a validated mission product.",
+            "A laboratory can build intuition without authorizing a launch, command, crew decision, spacecraft operation or autonomous action."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: an ROV may be tethered to a vessel, an AUV may operate with delayed recovery, and a planetary rover may face one-way communication delay. The common lesson is to match autonomy, energy, navigation and evidence collection to the environment.",
+            "The transferable habit is systems thinking: connect vehicle physics, environmental conditions, sensor data, communication, human roles and evidence before making a claim."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary and next practice",
+          "paragraphs": [
+            "The architecture comparison is conceptual. It does not provide crew procedures, life-support design, landing guidance, rover commands or mission operations.",
+            "When a topic touches launch, propulsion, spacecraft commanding, human spaceflight or autonomous operation, use applicable agency documentation, approved organizations and supervised training. This platform remains an academic primer."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Planetary missions science, mobility, communications, navigation, power, thermal control aur risk ko orbiters, landers, rovers, sample-return elements, stations aur crewed systems mein distribute karti hain. Yeh specialist lesson physical models, mission evidence, systems boundaries aur professional limitations ko visible rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Planetary missions science, mobility, communications, navigation, power, thermal control aur risk ko orbiters, landers, rovers, sample-return elements, stations aur crewed systems mein distribute karti hain.",
+            "Rover locally move aur sample kar sakta hai par communication aur context ke liye lander, relay ya orbiter par depend karta hai. Orbiter repeated remote observations provide karta hai par surface ko directly touch nahi karta. Space station life support, logistics, docking, crew systems aur ground coordination ke through long-duration human aur science operations support karta hai. Human spaceflight physiological, life-support, abort, training aur certification requirements add karta hai jo robotic mission share nahi karta. Perseverance, Chandrayaan-3 aur Hayabusa2 different robotic exploration architectures ke verified examples hain."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle reference frame, unit, timescale aur mission context declare karo.",
+            "Measured observation, derived product, model output, operational decision aur professional authorization ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems aur uncertainty",
+          "paragraphs": [
+            "Space-science evidence payload, telemetry stream, tracking observation, simulation, mission archive, engineering test ya scientific paper se aa sakta hai. Instrument calibration, time tags, geometry, data gaps, processing lineage aur uncertainty result ka part rehte hain.",
+            "Model boundary: Architecture comparison conceptual hai. Yeh crew procedures, life-support design, landing guidance, rover commands ya mission operations provide nahi karta."
+          ],
+          "bullets": [
+            "Clean orbit plot, spacecraft diagram ya AI score automatically validated mission product nahi hota.",
+            "Laboratory intuition build kar sakti hai par launch, command, crew decision, spacecraft operation ya autonomous action authorize nahi karti."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: ROV vessel se tethered ho sakta hai, AUV delayed recovery ke saath operate kar sakta hai, aur planetary rover one-way communication delay face kar sakta hai. Common lesson yeh hai ki autonomy, energy, navigation aur evidence collection ko environment ke saath match karo.",
+            "Transferable habit systems thinking hai: claim se pehle vehicle physics, environmental conditions, sensor data, communication, human roles aur evidence ko connect karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary aur next practice",
+          "paragraphs": [
+            "Architecture comparison conceptual hai. Yeh crew procedures, life-support design, landing guidance, rover commands ya mission operations provide nahi karta.",
+            "Launch, propulsion, spacecraft commanding, human spaceflight ya autonomous operation topic ke liye applicable agency documentation, approved organizations aur supervised training use karo. Yeh platform academic primer hi hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "orbit",
+      "definition": {
+        "en": "A path of a body around a reference body under gravity and other relevant forces.",
+        "hinglish": "A path of a body around a reference body under gravity and other relevant forces."
+      }
+    },
+    {
+      "term": "spacecraft bus",
+      "definition": {
+        "en": "The shared spacecraft services that support one or more payloads.",
+        "hinglish": "The shared spacecraft services that support one or more payloads."
+      }
+    },
+    {
+      "term": "payload",
+      "definition": {
+        "en": "The instrument, experiment or service carried to produce the mission result.",
+        "hinglish": "The instrument, experiment or service carried to produce the mission result."
+      }
+    },
+    {
+      "term": "attitude",
+      "definition": {
+        "en": "The orientation of a spacecraft relative to a declared reference frame.",
+        "hinglish": "The orientation of a spacecraft relative to a declared reference frame."
+      }
+    },
+    {
+      "term": "telemetry",
+      "definition": {
+        "en": "Engineering or science data sent from a spacecraft or instrument to a receiving system.",
+        "hinglish": "Engineering or science data sent from a spacecraft or instrument to a receiving system."
+      }
+    },
+    {
+      "term": "orbit determination",
+      "definition": {
+        "en": "Estimating the spacecraft state from tracking observations and a dynamical model.",
+        "hinglish": "Estimating the spacecraft state from tracking observations and a dynamical model."
+      }
+    },
+    {
+      "term": "space weather",
+      "definition": {
+        "en": "Variable solar and heliospheric conditions that can affect space systems and environments.",
+        "hinglish": "Variable solar and heliospheric conditions that can affect space systems and environments."
+      }
+    },
+    {
+      "term": "autonomy",
+      "definition": {
+        "en": "The ability of a system to select or execute actions within declared constraints and oversight.",
+        "hinglish": "The ability of a system to select or execute actions within declared constraints and oversight."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D23-M09-LIGHT-TIME",
+      "latex": "t=\\frac{d}{c}",
+      "caption": {
+        "en": "One-way signal travel time.",
+        "hinglish": "One-way signal travel time."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "t",
+          "name": {
+            "en": "one-way delay",
+            "hinglish": "one-way delay"
+          },
+          "unit": "s",
+          "meaning": {
+            "en": "Idealized propagation time.",
+            "hinglish": "Idealized propagation time."
+          }
+        },
+        {
+          "symbol": "d",
+          "name": {
+            "en": "distance",
+            "hinglish": "distance"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "Distance between endpoints.",
+            "hinglish": "Endpoints ke beech distance."
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "signal speed",
+            "hinglish": "signal speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "Declared propagation speed.",
+            "hinglish": "Declared propagation speed."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D23-M09",
+      "title": {
+        "en": "Deep-space communication delay",
+        "hinglish": "Deep-space communication delay"
+      },
+      "knownValues": [
+        {
+          "en": "Distance",
+          "hinglish": "d = 2.4 × 10¹¹ m"
+        },
+        {
+          "en": "Signal speed",
+          "hinglish": "c = 3.0 × 10⁸ m/s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Divide",
+          "hinglish": "t = 2.4 × 10¹¹ / 3.0 × 10⁸"
+        },
+        {
+          "en": "Calculate",
+          "hinglish": "t = 800 s ≈ 13.3 min"
+        }
+      ],
+      "result": {
+        "en": "t = 800 s one way",
+        "hinglish": "t = 800 s one way"
+      },
+      "interpretation": {
+        "en": "The delay changes how a rover, ground team or crew can coordinate; it is not a complete link budget.",
+        "hinglish": "Delay rover, ground team ya crew coordination ko change karta hai; yeh complete link budget nahi hai."
+      },
+      "significantFigures": {
+        "en": "State that this is one-way and uses a rounded distance.",
+        "hinglish": "State that this is one-way and uses a rounded distance."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D23-M09",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect a space-science mechanism to its measurement, model and professional boundary.",
+        "hinglish": "Visual ko space-science mechanism ko measurement, model aur professional boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Planetary exploration architectures",
+        "hinglish": "Planetary exploration architectures"
+      },
+      "altText": {
+        "en": "Simplified Planetary Exploration, Rovers, Space Stations and Human Spaceflight space-science visual.",
+        "hinglish": "Planetary exploration, rovers, space stations aur human spaceflight ka simplified space-science visual."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a mission display, launch procedure, spacecraft command interface or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh mission display, launch procedure, spacecraft command interface ya operational decision aid nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; mission source scope is listed in lesson references.",
+      "animationId": "ANIM-D23-PLANETARY"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D23-PLANETARY",
+      "type": "planetary-exploration",
+      "title": {
+        "en": "Planetary exploration architectures",
+        "hinglish": "Planetary exploration architectures"
+      },
+      "mechanism": {
+        "en": "Orbiters, landers, rovers, sample-return elements and human systems distribute observation, mobility, communication and risk.",
+        "hinglish": "Orbiters, landers, rovers, sample-return elements and human systems distribute observation, mobility, communication and risk."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D23-PLANETARY-F1",
+          "label": {
+            "en": "orbiter",
+            "hinglish": "orbiter"
+          },
+          "detail": {
+            "en": "orbiter: identify the environment, subsystem, measurement or evidence boundary shown in this frame.",
+            "hinglish": "orbiter: is frame mein environment, subsystem, measurement ya evidence boundary identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D23-PLANETARY-F2",
+          "label": {
+            "en": "lander",
+            "hinglish": "lander"
+          },
+          "detail": {
+            "en": "lander: identify the environment, subsystem, measurement or evidence boundary shown in this frame.",
+            "hinglish": "lander: is frame mein environment, subsystem, measurement ya evidence boundary identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D23-PLANETARY-F3",
+          "label": {
+            "en": "rover",
+            "hinglish": "rover"
+          },
+          "detail": {
+            "en": "rover: identify the environment, subsystem, measurement or evidence boundary shown in this frame.",
+            "hinglish": "rover: is frame mein environment, subsystem, measurement ya evidence boundary identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D23-PLANETARY-F4",
+          "label": {
+            "en": "sample",
+            "hinglish": "sample"
+          },
+          "detail": {
+            "en": "sample: identify the environment, subsystem, measurement or evidence boundary shown in this frame.",
+            "hinglish": "sample: is frame mein environment, subsystem, measurement ya evidence boundary identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use a static frame or step controls; continuous motion is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous motion optional hai."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a mission display, launch procedure, spacecraft command interface or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh mission display, launch procedure, spacecraft command interface ya operational decision aid nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Spacecraft configurations, environments, mission rules and data products vary; this visual uses a declared teaching abstraction.",
+          "hinglish": "Spacecraft configurations, environments, mission rules aur data products vary karte hain; visual declared teaching abstraction use karta hai."
+        },
+        {
+          "en": "A real mission claim requires applicable agency documentation, validated engineering analysis and mission-specific review.",
+          "hinglish": "Real mission claim ke liye applicable agency documentation, validated engineering analysis aur mission-specific review chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D23-PLANETARY-MISSION",
+      "kind": "planetary-mission",
+      "title": {
+        "en": "Planetary mission visualization laboratory",
+        "hinglish": "Planetary mission visualization laboratory"
+      },
+      "purpose": {
+        "en": "Compare a conceptual orbiter, lander and rover mission allocation using communication delay, power and autonomy proxies.",
+        "hinglish": "Compare a conceptual orbiter, lander and rover mission allocation using communication delay, power and autonomy proxies."
+      },
+      "instructions": [
+        {
+          "en": "Choose a mission architecture and communication delay.",
+          "hinglish": "Choose a mission architecture and communication delay."
+        },
+        {
+          "en": "Inspect the qualitative resource and autonomy indicators.",
+          "hinglish": "Inspect the qualitative resource and autonomy indicators."
+        },
+        {
+          "en": "Explain why a planetary mission needs environmental, navigation, landing, communications and science validation beyond this sketch.",
+          "hinglish": "Explain why a planetary mission needs environmental, navigation, landing, communications and science validation beyond this sketch."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "architecture",
+          "label": {
+            "en": "Architecture",
+            "hinglish": "Architecture"
+          },
+          "type": "select",
+          "min": 0,
+          "max": 0,
+          "step": 1,
+          "defaultValue": "rover",
+          "unit": "label",
+          "options": [
+            {
+              "value": "orbiter",
+              "label": {
+                "en": "Orbiter",
+                "hinglish": "Orbiter"
+              }
+            },
+            {
+              "value": "lander",
+              "label": {
+                "en": "Lander",
+                "hinglish": "Lander"
+              }
+            },
+            {
+              "value": "rover",
+              "label": {
+                "en": "Rover",
+                "hinglish": "Rover"
+              }
+            }
+          ]
+        },
+        {
+          "id": "delay",
+          "label": {
+            "en": "One-way delay",
+            "hinglish": "One-way delay"
+          },
+          "type": "number",
+          "min": 1,
+          "max": 1500,
+          "step": 1,
+          "defaultValue": 800,
+          "unit": "s"
+        },
+        {
+          "id": "power",
+          "label": {
+            "en": "Available power",
+            "hinglish": "Available power"
+          },
+          "type": "number",
+          "min": 50,
+          "max": 1000,
+          "step": 10,
+          "defaultValue": 250,
+          "unit": "W"
+        },
+        {
+          "id": "autonomy",
+          "label": {
+            "en": "Autonomy proxy",
+            "hinglish": "Autonomy proxy"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "defaultValue": 0.5,
+          "unit": "fraction"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static planetary surface, relay link and vehicle icon show observation, communication and autonomy as separate mission resources.",
+        "hinglish": "A static planetary surface, relay link and vehicle icon show observation, communication and autonomy as separate mission resources."
+      },
+      "assumptions": [
+        {
+          "en": "Architecture labels are conceptual; delay is an educational communication constraint, not a current planetary link estimate.",
+          "hinglish": "Architecture labels are conceptual; delay is an educational communication constraint, not a current planetary link estimate."
+        },
+        {
+          "en": "Power and autonomy indicators are normalized teaching proxies.",
+          "hinglish": "Power and autonomy indicators are normalized teaching proxies."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No landing guidance, rover route, command sequence, hazard map, flight rule or human-mission procedure is provided.",
+          "hinglish": "No landing guidance, rover route, command sequence, hazard map, flight rule or human-mission procedure is provided."
+        },
+        {
+          "en": "It is not a mission operations or autonomous-vehicle safety system.",
+          "hinglish": "It is not a mission operations or autonomous-vehicle safety system."
+        }
+      ],
+      "sourceRequirement": "Verify the cited mission page, equation convention, date-sensitive status and professional scope before publication; this lesson is educational and does not provide launch, spacecraft-operation or human-spaceflight procedures."
+    }
+  ],
+  "applications": [
+    {
+      "en": "Marine connection: an ROV may be tethered to a vessel, an AUV may operate with delayed recovery, and a planetary rover may face one-way communication delay. The common lesson is to match autonomy, energy, navigation and evidence collection to the environment.",
+      "hinglish": "Marine connection: ROV vessel se tethered ho sakta hai, AUV delayed recovery ke saath operate kar sakta hai, aur planetary rover one-way communication delay face kar sakta hai. Common lesson yeh hai ki autonomy, energy, navigation aur evidence collection ko environment ke saath match karo."
+    },
+    {
+      "en": "Use this idea with marine instruments, sonar, hydrographic surveys, satellite observations and autonomous vehicles only after checking domain assumptions, source provenance and qualified oversight.",
+      "hinglish": "Is idea ko marine instruments, sonar, hydrographic surveys, satellite observations aur autonomous vehicles ke saath use karne se pehle domain assumptions, source provenance aur qualified oversight check karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Spacecraft bus, payload, solar array, battery, thermal hardware, antenna, flight computer, attitude sensors, actuators, tracking system, data archive and approved mission documentation.",
+      "hinglish": "Spacecraft bus, payload, solar array, battery, thermal hardware, antenna, flight computer, attitude sensors, actuators, tracking system, data archive aur approved mission documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "An orbit diagram or telemetry value is the complete physical state of a spacecraft.",
+        "hinglish": "Orbit diagram ya telemetry value spacecraft ka complete physical state hota hai."
+      },
+      "correction": {
+        "en": "State interpretation needs frame, epoch, units, covariance, calibration, provenance and model context.",
+        "hinglish": "State interpretation ke liye frame, epoch, units, covariance, calibration, provenance aur model context chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A rover, AUV or AI planner can be transferred directly between environments.",
+        "hinglish": "Rover, AUV ya AI planner ko environments ke beech directly transfer kar sakte hain."
+      },
+      "correction": {
+        "en": "Environment, communication delay, energy, mobility, sensing, authority and failure recovery change the system claim.",
+        "hinglish": "Environment, communication delay, energy, mobility, sensing, authority aur failure recovery system claim ko change karte hain."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Numerical examples use declared teaching constants and simplified models; they are not mission-specific trajectory, spacecraft, telemetry or payload data.",
+      "hinglish": "Numerical examples declared teaching constants aur simplified models use karte hain; yeh mission-specific trajectory, spacecraft, telemetry ya payload data nahi hain."
+    },
+    {
+      "en": "Space agency mission status, technical standards and career pathways are date-sensitive and require current official verification.",
+      "hinglish": "Space agency mission status, technical standards aur career pathways date-sensitive hain; current official verification chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The architecture comparison is conceptual. It does not provide crew procedures, life-support design, landing guidance, rover commands or mission operations.",
+      "hinglish": "Architecture comparison conceptual hai. Yeh crew procedures, life-support design, landing guidance, rover commands ya mission operations provide nahi karta."
+    },
+    {
+      "en": "All D23 packages remain needs-verification until human review checks space-science claims, equations, mission status, translations, accessibility, safety and marine-boundary wording.",
+      "hinglish": "Space-science claims, equations, mission status, translations, accessibility, safety aur marine-boundary wording human review hone tak sab D23 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Space Systems Engineer",
+      "classification": "Essential",
+      "reason": {
+        "en": "Integrates structures, thermal, power, data handling, communications, propulsion and verification into a mission architecture.",
+        "hinglish": "Structures, thermal, power, data handling, communications, propulsion aur verification ko mission architecture mein integrate karta hai."
+      }
+    },
+    {
+      "role": "Flight Dynamics / GNC Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses orbital mechanics, attitude estimation, navigation, maneuver analysis and uncertainty-aware simulation.",
+        "hinglish": "Orbital mechanics, attitude estimation, navigation, maneuver analysis aur uncertainty-aware simulation use karta hai."
+      }
+    },
+    {
+      "role": "Payload or Earth-Observation Scientist",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Defines observable quantities, instrument requirements, calibration, data products and scientific validation.",
+        "hinglish": "Observable quantities, instrument requirements, calibration, data products aur scientific validation define karta hai."
+      }
+    },
+    {
+      "role": "Robotics / Autonomy Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Connects perception, localization, planning, control, communications and fault handling for distant or delayed operations.",
+        "hinglish": "Perception, localization, planning, control, communications aur fault handling ko distant ya delayed operations ke liye connect karta hai."
+      }
+    },
+    {
+      "role": "Astronaut / Crew Operations",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Requires formal selection, medical, technical, mission and supervised training pathways outside an academic primer.",
+        "hinglish": "Astronaut banne ke liye formal selection, medical, technical, mission aur supervised training pathways chahiye; academic primer kaafi nahi hai."
+      }
+    },
+    {
+      "role": "Marine Robotics or Hydrographic Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Transfers systems engineering, autonomy, remote sensing, navigation and reliability habits between underwater and space exploration.",
+        "hinglish": "Systems engineering, autonomy, remote sensing, navigation aur reliability habits underwater aur space exploration ke beech transfer karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D23-M09-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Planetary Exploration, Rovers, Space Stations and Human Spaceflight.",
+        "hinglish": "Planetary exploration, rovers, space stations aur human spaceflight ka worked-example result calculate karo."
+      },
+      "answer": 800,
+      "unit": "s",
+      "tolerance": 0.8,
+      "explanation": {
+        "en": "The delay changes how a rover, ground team or crew can coordinate; it is not a complete link budget.",
+        "hinglish": "Delay rover, ground team ya crew coordination ko change karta hai; yeh complete link budget nahi hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited mission page, equation convention, date-sensitive status and professional scope before publication; this lesson is educational and does not provide launch, spacecraft-operation or human-spaceflight procedures."
+    },
+    {
+      "id": "ASSESS-D23-M09-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one evidence limitation and one professional boundary for this space-science topic.",
+        "hinglish": "Is space-science topic ki ek evidence limitation aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies assumptions, source scope, uncertainty, mission-specific data, agency documentation or supervised-training requirements.",
+        "hinglish": "Strong answer assumptions, source scope, uncertainty, mission-specific data, agency documentation ya supervised-training requirements identify karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited mission page, equation convention, date-sensitive status and professional scope before publication; this lesson is educational and does not provide launch, spacecraft-operation or human-spaceflight procedures."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Space exploration connects environments, orbits, launch, spacecraft subsystems, payloads, communications, navigation, autonomy and mission evidence.",
+      "A simplified equation, orbit plot, telemetry stream or AI metric is useful only with its frame, units, assumptions, uncertainty and applicability boundary.",
+      "Underwater robots, planetary rovers, spacecraft and human systems share systems reasoning but are not interchangeable operational platforms."
+    ],
+    "hinglish": [
+      "Space exploration environments, orbits, launch, spacecraft subsystems, payloads, communications, navigation, autonomy aur mission evidence ko connect karti hai.",
+      "Simplified equation, orbit plot, telemetry stream ya AI metric tabhi useful hai jab frame, units, assumptions, uncertainty aur applicability boundary visible ho.",
+      "Underwater robots, planetary rovers, spacecraft aur human systems systems reasoning share karte hain par interchangeable operational platforms nahi hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D23-M09-1",
+      "front": {
+        "en": "Reference frame",
+        "hinglish": "Reference frame"
+      },
+      "back": {
+        "en": "State the body, frame, epoch, axis, unit and timescale before comparing space observations or states.",
+        "hinglish": "Space observations ya states compare karne se pehle body, frame, epoch, axis, unit aur timescale state karo."
+      },
+      "sourceRequirement": "Verify the cited mission page, equation convention, date-sensitive status and professional scope before publication; this lesson is educational and does not provide launch, spacecraft-operation or human-spaceflight procedures."
+    },
+    {
+      "id": "FC-D23-M09-2",
+      "front": {
+        "en": "Model limit",
+        "hinglish": "Model limit"
+      },
+      "back": {
+        "en": "The architecture comparison is conceptual. It does not provide crew procedures, life-support design, landing guidance, rover commands or mission operations.",
+        "hinglish": "Architecture comparison conceptual hai. Yeh crew procedures, life-support design, landing guidance, rover commands ya mission operations provide nahi karta."
+      },
+      "sourceRequirement": "Verify the cited mission page, equation convention, date-sensitive status and professional scope before publication; this lesson is educational and does not provide launch, spacecraft-operation or human-spaceflight procedures."
+    },
+    {
+      "id": "FC-D23-M09-3",
+      "front": {
+        "en": "Professional gate",
+        "hinglish": "Professional gate"
+      },
+      "back": {
+        "en": "Academic understanding does not equal launch approval, spacecraft command authority, crew certification or autonomous-system safety approval.",
+        "hinglish": "Academic understanding launch approval, spacecraft command authority, crew certification ya autonomous-system safety approval ke equal nahi hoti."
+      },
+      "sourceRequirement": "Verify the cited mission page, equation convention, date-sensitive status and professional scope before publication; this lesson is educational and does not provide launch, spacecraft-operation or human-spaceflight procedures."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D23-NASA-PERSEVERANCE",
+      "authority": "NASA Science",
+      "title": "Mars Perseverance Rover",
+      "urlOrDoi": "https://science.nasa.gov/mission/mars-sample-return/perseverance-rover/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D23-PLANETARY",
+        "D23-AUTONOMY",
+        "D23-PAYLOADS"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA mission page for rover objectives and sample caching; mission status and future campaign details are date-sensitive.",
+        "hinglish": "NASA mission page for rover objectives and sample caching; mission status and future campaign details are date-sensitive."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D23-ISRO-CHANDRAYAAN3",
+      "authority": "Indian Space Research Organisation",
+      "title": "Chandrayaan-3 Details",
+      "urlOrDoi": "https://www.isro.gov.in/ISRO_EN/Chandrayaan3_Details.html",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D23-PLANETARY",
+        "D23-PAYLOADS",
+        "D23-MISSION-DESIGN"
+      ],
+      "scopeAndLimitations": {
+        "en": "ISRO mission description of the lander, rover, propulsion module and payload objectives; it is not a landing or vehicle-operation manual.",
+        "hinglish": "ISRO mission description of the lander, rover, propulsion module and payload objectives; it is not a landing or vehicle-operation manual."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D23-JAXA-HAYABUSA2",
+      "authority": "Japan Aerospace Exploration Agency",
+      "title": "Asteroid Explorer Hayabusa2",
+      "urlOrDoi": "https://www.jaxa.jp/links/20260713/hayabusa2-en/index.html",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D23-PLANETARY",
+        "D23-MISSION-DESIGN"
+      ],
+      "scopeAndLimitations": {
+        "en": "JAXA mission page for sample return and extended exploration; dates and future activities must be rechecked before publication.",
+        "hinglish": "JAXA mission page for sample return and extended exploration; dates and future activities must be rechecked before publication."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D23-ESA-MISSIONS",
+      "authority": "European Space Agency",
+      "title": "ESOC Past, Current and Future Missions",
+      "urlOrDoi": "https://www.esa.int/cs/articles/about-us/directorates/operations/esoc-past-current-and-future-missions",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D23-MISSIONS",
+        "D23-PLANETARY",
+        "D23-EARTH-OBSERVATION"
+      ],
+      "scopeAndLimitations": {
+        "en": "ESA operations catalogue used for mission-family examples such as Gaia, EarthCARE, JUICE and Mars Express; mission status is date-sensitive.",
+        "hinglish": "ESA operations catalogue used for mission-family examples such as Gaia, EarthCARE, JUICE and Mars Express; mission status is date-sensitive."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D23 authored batch: NASA, ESA, ISRO and JAXA source pages were checked for scope. Human space-science, mission-status, translation, accessibility, safety and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D21-L2-M04-C01-L01",
+    "D15-L1-M01-C01-L01",
+    "D14-L1-M01-C01-L01",
+    "D08-L1-M01-C01-L01",
+    "D07-L2-M04-C01-L01"
+  ]
+}

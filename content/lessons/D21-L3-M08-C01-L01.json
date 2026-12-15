@@ -1,0 +1,618 @@
+{
+  "contentType": "lesson",
+  "id": "D21-L3-M08-C01-L01",
+  "title": {
+    "en": "Cosmology: Expansion, Dark Matter and Dark Energy",
+    "hinglish": "Cosmology: expansion, dark matter aur dark energy"
+  },
+  "departmentId": "D21",
+  "levelId": "D21-L3",
+  "moduleId": "D21-L3-M08",
+  "chapterId": "D21-L3-M08-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 65,
+  "prerequisites": [
+    {
+      "id": "D21-L3-M07-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D21 lesson supplies the scale, radiation, orbit, coordinate, stellar or data vocabulary needed here.",
+        "hinglish": "Preceding D21 lesson yahan required scale, radiation, orbit, coordinate, stellar ya data vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Cosmology: Expansion, Dark Matter and Dark Energy with a unit-aware concept, an observation method and an evidence-status distinction.",
+      "hinglish": "Cosmology: expansion, dark matter aur dark energy ko unit-aware concept, observation method aur evidence-status distinction ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is observed, calculated, modelled or hypothesized.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity observed, calculated, modelled ya hypothesized hai."
+    },
+    {
+      "en": "Connect the astronomy idea to marine exploration while naming one limitation and one source requirement.",
+      "hinglish": "Astronomy idea ko marine exploration se connect karo aur ek limitation aur ek source requirement name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Separate observed cosmological patterns from the models and hypotheses used to explain expansion, dark matter, dark energy and the history of the universe. This specialist lesson separates an observation, a calculation, a model result and a hypothesis before connecting the topic to marine exploration.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Separate observed cosmological patterns from the models and hypotheses used to explain expansion, dark matter, dark energy and the history of the universe.",
+            "Cosmology uses redshift, distance indicators, large-scale structure, background radiation and other observations in a model-comparison process. Expansion is an observed relationship in the data, while dark matter and dark energy are names for model components used to account for gravitational and expansion evidence; their underlying nature remains an active research question."
+          ],
+          "bullets": [
+            "Name the observable and its unit before naming an object or mechanism.",
+            "Use established, model-dependent, hypothesis and unknown as different evidence labels."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data and method",
+          "paragraphs": [
+            "Astronomical evidence can arrive as an image, spectrum, time series, catalogue row or coordinate. The instrument response, calibration, reference frame, time standard, archive version and uncertainty travel with the value.",
+            "Method note: This lesson deliberately does not present dark matter or dark energy as directly sampled substances. Competing models, parameter degeneracy and observation/systematic uncertainty remain part of the scientific discussion."
+          ],
+          "bullets": [
+            "A clean visual is not automatically a calibrated observation.",
+            "An AI or physical model can organise evidence without becoming evidence by itself."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: ocean circulation models similarly combine observations, equations, boundary conditions and parameterizations. A model can be useful and still be uncertain; a visualized field is not automatically a direct measurement.",
+            "The transferable habit is provenance: record when, where, in which frame, with which sensor and under which assumptions an observation was made."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "What the simplified model leaves out",
+          "paragraphs": [
+            "This lesson deliberately does not present dark matter or dark energy as directly sampled substances. Competing models, parameter degeneracy and observation/systematic uncertainty remain part of the scientific discussion.",
+            "The browser laboratory, if present, is an educational simulator. It cannot control a telescope, certify a celestial fix, direct a vessel, validate a discovery or replace supervised professional training."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Observed cosmological patterns ko un models aur hypotheses se separate karo jo expansion, dark matter, dark energy aur universe ki history explain karte hain. Yeh specialist lesson observation, calculation, model result aur hypothesis ko separate karke topic ko marine exploration se connect karta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Observed cosmological patterns ko un models aur hypotheses se separate karo jo expansion, dark matter, dark energy aur universe ki history explain karte hain.",
+            "Cosmology redshift, distance indicators, large-scale structure, background radiation aur other observations ko model-comparison process mein use karti hai. Expansion data mein observed relationship hai, jabki dark matter aur dark energy model components ke names hain jo gravitational aur expansion evidence account karne ke liye use hote hain; unki underlying nature active research question hai."
+          ],
+          "bullets": [
+            "Object ya mechanism name karne se pehle observable aur unit name karo.",
+            "Established, model-dependent, hypothesis aur unknown ko alag evidence labels ki tarah use karo."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data aur method",
+          "paragraphs": [
+            "Astronomical evidence image, spectrum, time series, catalogue row ya coordinate ki form mein aa sakta hai. Instrument response, calibration, reference frame, time standard, archive version aur uncertainty value ke saath travel karte hain.",
+            "Method note: Yeh lesson dark matter ya dark energy ko directly sampled substances ki tarah present nahi karta. Competing models, parameter degeneracy aur observation/systematic uncertainty scientific discussion ka part hain."
+          ],
+          "bullets": [
+            "Clean visual automatically calibrated observation nahi hota.",
+            "AI ya physical model evidence organise kar sakta hai, khud evidence nahi ban jata."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: ocean circulation models bhi observations, equations, boundary conditions aur parameterizations combine karte hain. Model useful ho sakta hai aur phir bhi uncertain; visualized field automatically direct measurement nahi hota.",
+            "Transferable habit provenance hai: observation kab, kahan, kis frame mein, kis sensor se aur kin assumptions ke under bani, record karo."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Simplified model kya leave out karta hai",
+          "paragraphs": [
+            "Yeh lesson dark matter ya dark energy ko directly sampled substances ki tarah present nahi karta. Competing models, parameter degeneracy aur observation/systematic uncertainty scientific discussion ka part hain.",
+            "Browser laboratory educational simulator hai. Yeh telescope control, celestial fix certification, vessel direction, discovery validation ya supervised professional training replace nahi kar sakta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "astronomical unit (AU)",
+      "definition": {
+        "en": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated.",
+        "hinglish": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated."
+      }
+    },
+    {
+      "term": "light-year",
+      "definition": {
+        "en": "The distance light travels in one Julian year; it is a distance, not a time.",
+        "hinglish": "The distance light travels in one Julian year; it is a distance, not a time."
+      }
+    },
+    {
+      "term": "parsec",
+      "definition": {
+        "en": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years.",
+        "hinglish": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years."
+      }
+    },
+    {
+      "term": "spectroscopy",
+      "definition": {
+        "en": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source.",
+        "hinglish": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source."
+      }
+    },
+    {
+      "term": "celestial coordinates",
+      "definition": {
+        "en": "A reference description of sky position such as right ascension and declination or altitude and azimuth.",
+        "hinglish": "A reference description of sky position such as right ascension and declination or altitude and azimuth."
+      }
+    },
+    {
+      "term": "derived product",
+      "definition": {
+        "en": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading.",
+        "hinglish": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A proposed explanation that remains testable and distinct from an established observation.",
+        "hinglish": "A proposed explanation that remains testable and distinct from an established observation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D21-M08-REDSHIFT",
+      "latex": "z=\frac{lambda_{obs}-lambda_{rest}}{lambda_{rest}}",
+      "caption": {
+        "en": "Redshift definition for a spectral feature.",
+        "hinglish": "Redshift definition for a spectral feature."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "z",
+          "name": {
+            "en": "redshift",
+            "hinglish": "redshift"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "Fractional wavelength shift.",
+            "hinglish": "Fractional wavelength shift."
+          }
+        },
+        {
+          "symbol": "lambda_{obs}",
+          "name": {
+            "en": "observed wavelength",
+            "hinglish": "observed wavelength"
+          },
+          "unit": "nm",
+          "meaning": {
+            "en": "Measured wavelength.",
+            "hinglish": "Measured wavelength."
+          }
+        },
+        {
+          "symbol": "lambda_{rest}",
+          "name": {
+            "en": "rest wavelength",
+            "hinglish": "rest wavelength"
+          },
+          "unit": "nm",
+          "meaning": {
+            "en": "Reference wavelength.",
+            "hinglish": "Reference wavelength."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D21-M08",
+      "title": {
+        "en": "Toy redshift",
+        "hinglish": "Toy redshift"
+      },
+      "knownValues": [
+        {
+          "en": "Rest wavelength",
+          "hinglish": "λrest = 500 nm"
+        },
+        {
+          "en": "Observed wavelength",
+          "hinglish": "λobs = 550 nm"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Difference",
+          "hinglish": "550 − 500 = 50 nm"
+        },
+        {
+          "en": "Divide",
+          "hinglish": "z = 50 / 500 = 0.10"
+        }
+      ],
+      "result": {
+        "en": "z = 0.10",
+        "hinglish": "z = 0.10"
+      },
+      "interpretation": {
+        "en": "A redshift is a measured spectral shift; interpreting it as expansion or velocity requires a model and regime.",
+        "hinglish": "A redshift is a measured spectral shift; interpreting it as expansion or velocity requires a model and regime."
+      },
+      "significantFigures": {
+        "en": "Report redshift as dimensionless and keep the rest wavelength visible.",
+        "hinglish": "Report redshift as dimensionless and keep the rest wavelength visible."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D21-M08",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to distinguish a schematic mechanism from evidence and inference.",
+        "hinglish": "Visual ko schematic mechanism ko evidence aur inference se distinguish karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Observation, model and hypothesis",
+        "hinglish": "Observation, model and hypothesis"
+      },
+      "altText": {
+        "en": "Simplified Cosmology: Expansion, Dark Matter and Dark Energy astronomy visual.",
+        "hinglish": "Cosmology: expansion, dark matter aur dark energy ka simplified astronomy visual."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; cited evidence scope is listed in lesson references.",
+      "animationId": "ANIM-D21-COSMOLOGY"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D21-COSMOLOGY",
+      "type": "research-bias-uncertainty",
+      "title": {
+        "en": "Observation, model and hypothesis",
+        "hinglish": "Observation, model and hypothesis"
+      },
+      "mechanism": {
+        "en": "Cosmological conclusions combine observations with models; the evidence status of expansion, dark matter and dark energy is not identical.",
+        "hinglish": "Cosmological conclusions combine observations with models; the evidence status of expansion, dark matter and dark energy is not identical."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D21-COSMOLOGY-F1",
+          "label": {
+            "en": "measurement",
+            "hinglish": "measurement"
+          },
+          "detail": {
+            "en": "measurement: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "measurement: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D21-COSMOLOGY-F2",
+          "label": {
+            "en": "pattern",
+            "hinglish": "pattern"
+          },
+          "detail": {
+            "en": "pattern: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "pattern: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D21-COSMOLOGY-F3",
+          "label": {
+            "en": "model",
+            "hinglish": "model"
+          },
+          "detail": {
+            "en": "model: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "model: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D21-COSMOLOGY-F4",
+          "label": {
+            "en": "open question",
+            "hinglish": "open question"
+          },
+          "detail": {
+            "en": "open question: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "open question: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls or static frame; no continuous motion is needed to understand the relationship.",
+        "hinglish": "Step controls ya static frame use karo; relationship samajhne ke liye continuous motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Frame labels are explanatory categories, not measurements.",
+          "hinglish": "Frame labels explanatory categories hain, measurements nahi."
+        },
+        {
+          "en": "A real observation requires instrument metadata, calibration, uncertainty, time and reference-frame information.",
+          "hinglish": "Real observation ko instrument metadata, calibration, uncertainty, time aur reference-frame information chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "Marine connection: ocean circulation models similarly combine observations, equations, boundary conditions and parameterizations. A model can be useful and still be uncertain; a visualized field is not automatically a direct measurement.",
+      "hinglish": "Marine connection: ocean circulation models bhi observations, equations, boundary conditions aur parameterizations combine karte hain. Model useful ho sakta hai aur phir bhi uncertain; visualized field automatically direct measurement nahi hota."
+    },
+    {
+      "en": "Use the same evidence discipline for marine images, sonar, satellite products, hydrographic coordinates and sensor time series.",
+      "hinglish": "Marine images, sonar, satellite products, hydrographic coordinates aur sensor time series ke liye bhi same evidence discipline use karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame and calibrated local plot; no remote control or live feed is required.",
+      "hinglish": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame aur calibrated local plot; remote control ya live feed required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A light-year is a unit of time.",
+        "hinglish": "Light-year time ki unit hai."
+      },
+      "correction": {
+        "en": "A light-year is a distance: how far light travels in one year.",
+        "hinglish": "Light-year distance hai: light ek year mein jitna travel karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A model output or AI label is the same as an observation.",
+        "hinglish": "Model output ya AI label observation ke same hai."
+      },
+      "correction": {
+        "en": "Record the raw observable, processing, model assumptions, uncertainty and alternative explanations separately.",
+        "hinglish": "Raw observable, processing, model assumptions, uncertainty aur alternative explanations ko separately record karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Rounded constants and synthetic rows are labelled as teaching content; official archive rows are not bundled in this batch.",
+      "hinglish": "Rounded constants aur synthetic rows teaching content ke roop mein labelled hain; official archive rows is batch mein bundled nahi."
+    },
+    {
+      "en": "The visual and laboratory use declared reference frames, time scales and toy models; changing those assumptions changes the result.",
+      "hinglish": "Visual aur laboratory declared reference frames, time scales aur toy models use karte hain; assumptions change karne se result bhi change hota hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "This lesson deliberately does not present dark matter or dark energy as directly sampled substances. Competing models, parameter degeneracy and observation/systematic uncertainty remain part of the scientific discussion.",
+      "hinglish": "Yeh lesson dark matter ya dark energy ko directly sampled substances ki tarah present nahi karta. Competing models, parameter degeneracy aur observation/systematic uncertainty scientific discussion ka part hain."
+    },
+    {
+      "en": "All D21 packages remain needs-verification until human review checks astronomy claims, units, source passages, translations, accessibility and marine/navigation boundaries.",
+      "hinglish": "Astronomy claims, units, source passages, translations, accessibility aur marine/navigation boundaries human review hone tak sab D21 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine navigator or hydrographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Celestial frames and almanac awareness explain one independent observation context, but this platform does not provide operational navigation training.",
+        "hinglish": "Celestial frames aur almanac awareness ek independent observation context samjhate hain, lekin platform operational navigation training nahi deta."
+      }
+    },
+    {
+      "role": "Oceanographic researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Radiation, coordinates and observation metadata help interpret satellite, astronomical and marine records together.",
+        "hinglish": "Radiation, coordinates aur observation metadata satellite, astronomical aur marine records ko saath interpret karne mein help karte hain."
+      }
+    },
+    {
+      "role": "Scientific data or AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Archive provenance, image/spectrum features and uncertainty-aware evaluation transfer to astronomy data workflows.",
+        "hinglish": "Archive provenance, image/spectrum features aur uncertainty-aware evaluation astronomy data workflows mein transfer hote hain."
+      }
+    },
+    {
+      "role": "Astronomer or astrophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Core concepts, models, observations and literature boundaries are preparation, not a degree or research qualification.",
+        "hinglish": "Core concepts, models, observations aur literature boundaries preparation hain, degree ya research qualification nahi."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D21-M08-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Cosmology: Expansion, Dark Matter and Dark Energy.",
+        "hinglish": "Cosmology: expansion, dark matter aur dark energy ka worked-example result calculate karo."
+      },
+      "answer": 0.1,
+      "unit": "dimensionless",
+      "tolerance": 0.01,
+      "explanation": {
+        "en": "A redshift is a measured spectral shift; interpreting it as expansion or velocity requires a model and regime.",
+        "hinglish": "A redshift is a measured spectral shift; interpreting it as expansion or velocity requires a model and regime."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "ASSESS-D21-M08-STATUS",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one established observation, one model-dependent inference and one hypothesis or unknown relevant to this lesson.",
+        "hinglish": "Is lesson se related ek established observation, ek model-dependent inference aur ek hypothesis ya unknown name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer labels the evidence stage and names the source, method or uncertainty needed to support it.",
+        "hinglish": "Strong answer evidence stage label karta hai aur uske support ke liye source, method ya uncertainty name karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Astronomy links radiation, motion, coordinates and models to observations with explicit units and uncertainty.",
+      "Established observations, derived products, model-dependent inferences and hypotheses must not be collapsed into one label.",
+      "Marine connections are about shared evidence and reference-frame habits; these lessons are not operational navigation or mission tools."
+    ],
+    "hinglish": [
+      "Astronomy radiation, motion, coordinates aur models ko explicit units aur uncertainty ke saath observations se link karti hai.",
+      "Established observations, derived products, model-dependent inferences aur hypotheses ko ek label mein collapse nahi karna chahiye.",
+      "Marine connections shared evidence aur reference-frame habits ke baare mein hain; yeh lessons operational navigation ya mission tools nahi hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D21-M08-1",
+      "front": {
+        "en": "Observation",
+        "hinglish": "Observation"
+      },
+      "back": {
+        "en": "What the instrument or archive directly records within its calibration and resolution.",
+        "hinglish": "Instrument ya archive calibration aur resolution ke andar directly kya record karta hai."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M08-2",
+      "front": {
+        "en": "Inference",
+        "hinglish": "Inference"
+      },
+      "back": {
+        "en": "A conclusion drawn from observations through a declared model or comparison.",
+        "hinglish": "Declared model ya comparison ke through observations se nikla conclusion."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M08-3",
+      "front": {
+        "en": "Hypothesis",
+        "hinglish": "Hypothesis"
+      },
+      "back": {
+        "en": "A proposed explanation that remains open to testing and alternatives.",
+        "hinglish": "Testing aur alternatives ke liye open proposed explanation."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D21-NASA-UNIVERSE",
+      "authority": "NASA Science",
+      "title": "What is the Universe?",
+      "urlOrDoi": "https://science.nasa.gov/exoplanets/what-is-the-universe/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-UNIVERSE",
+        "D21-COSMOLOGY"
+      ],
+      "scopeAndLimitations": {
+        "en": "Educational overview of scale and observable-universe vocabulary; it is not a complete cosmology text.",
+        "hinglish": "Educational overview of scale and observable-universe vocabulary; it is not a complete cosmology text."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-NASA-GLOSSARY",
+      "authority": "NASA Science",
+      "title": "Universe Glossary",
+      "urlOrDoi": "https://science.nasa.gov/universe/glossary/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-DARK-MATTER",
+        "D21-DARK-ENERGY",
+        "D21-BLACK-HOLES"
+      ],
+      "scopeAndLimitations": {
+        "en": "Glossary vocabulary is used to separate observation, model and hypothesis; it is not a substitute for specialist literature.",
+        "hinglish": "Glossary vocabulary is used to separate observation, model and hypothesis; it is not a substitute for specialist literature."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D21 authored batch: official NASA, IAU, USNO and ESA source pages were checked for scope. Human astronomy, units, source, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D05-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D15-L1-M01-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}

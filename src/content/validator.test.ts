@@ -9,12 +9,18 @@ import d08Portfolio from '../../content/projects/D08-MARINE-ROBOTICS-MISSION-ANA
 import d09Portfolio from '../../content/projects/D09-MANNED-SUBMERSIBLE-EXPLORATION-PORTFOLIO.json';
 import d20Portfolio from '../../content/projects/D20-SCIENTIFIC-RESEARCH-EXPEDITION-PORTFOLIO.json';
 import d14Portfolio from '../../content/projects/D14-MARINE-AI-PRACTICAL-SPECIALIZATION.json';
+import d15Portfolio from '../../content/projects/D15-MARINE-DATA-SCIENCE-PRACTICAL-SPECIALIZATION.json';
+import d21Portfolio from '../../content/projects/D21-ASTRONOMY-ASTROPHYSICS-PRACTICAL-SPECIALIZATION.json';
+import d22Portfolio from '../../content/projects/D22-AVIATION-AERONAUTICAL-SCIENCE-PRACTICAL-SPECIALIZATION.json';
+import d23Portfolio from '../../content/projects/D23-SPACE-SCIENCE-EXPLORATION-TECHNOLOGY-PRACTICAL-SPECIALIZATION.json';
+import { careerProfiles, organisations, scholarshipRoutes, studyProgrammes } from '../data/careers';
+import { getAssessmentCatalogAudit } from '../data/assessmentCatalog';
 
 describe('PELAGOS lesson registry', () => {
   it('loads every authored lesson through the schema validator', () => {
     expect(contentIntegrity.valid).toBe(true);
-    expect(contentIntegrity.recordCount).toBe(209);
-    expect(lessonRegistry.size).toBe(209);
+    expect(contentIntegrity.recordCount).toBe(264);
+    expect(lessonRegistry.size).toBe(264);
     expect(lessonRegistry.get('D01-L1-M01-C01-L01')?.animations[0].type).toBe('ocean-cross-section');
     expect(lessonRegistry.get('D01-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
     expect(lessonRegistry.get('D01-L1-M03-C01-L01')?.animations[0].type).toBe('wave-tide');
@@ -141,6 +147,36 @@ describe('PELAGOS lesson registry', () => {
     expect(lessonRegistry.get('D14-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('ai-model-evaluation');
     expect(lessonRegistry.get('D14-L4-M11-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['ai-model-evaluation', 'ai-path-planning']);
     expect(lessonRegistry.get('D14-L1-M02-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D15-L1-M01-C01-L01')?.animations[0].type).toBe('research-reproducible-workflow');
+    expect(lessonRegistry.get('D15-L1-M02-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['sampling', 'marine-observation-dashboard']);
+    expect(lessonRegistry.get('D15-L1-M03-C01-L01')?.animations[0].type).toBe('research-sampling-metadata');
+    expect(lessonRegistry.get('D15-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('time-series-analysis');
+    expect(lessonRegistry.get('D15-L3-M07-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['bathymetric-gridding', 'seabed-3d-visualization']);
+    expect(lessonRegistry.get('D15-L3-M08-C01-L01')?.animations[0].type).toBe('ctd-profile');
+    expect(lessonRegistry.get('D15-L4-M10-C01-L01')?.laboratories?.[0].kind).toBe('measurement-uncertainty');
+    expect(lessonRegistry.get('D15-L4-M11-C01-L01')?.careerRelevance.some((career) => career.role === 'Hydrographer' && career.classification === 'Essential')).toBe(true);
+    expect(lessonRegistry.get('D15-L1-M03-C01-L01')?.datasets?.[0].dataStatus).toBe('observed');
+    expect(lessonRegistry.get('D21-L1-M01-C01-L01')?.animations[0].id).toBe('ANIM-D21-SCALE');
+    expect(lessonRegistry.get('D21-L1-M02-C01-L01')?.animations[0].id).toBe('ANIM-D21-LIGHT');
+    expect(lessonRegistry.get('D21-L1-M03-C01-L01')?.laboratories?.[0].id).toBe('LAB-D21-SOLAR-SYSTEM');
+    expect(lessonRegistry.get('D21-L2-M04-C01-L01')?.laboratories?.[0].id).toBe('LAB-D21-ORBITAL-MOTION');
+    expect(lessonRegistry.get('D21-L2-M06-C01-L01')?.laboratories?.[0].id).toBe('LAB-D21-CELESTIAL-COORDINATES');
+    expect(lessonRegistry.get('D21-L3-M07-C01-L01')?.laboratories?.[0].id).toBe('LAB-D21-HR-DIAGRAM');
+    expect(lessonRegistry.get('D21-L3-M09-C01-L01')?.datasets?.[0].dataStatus).toBe('illustrative');
+    expect(lessonRegistry.get('D21-L4-M11-C01-L01')?.limitations.some((limitation) => limitation.en.includes('needs-verification'))).toBe(true);
+    expect(lessonRegistry.get('D22-L1-M01-C01-L01')?.animations[0].type).toBe('aviation-history');
+    expect(lessonRegistry.get('D22-L1-M02-C01-L01')?.laboratories?.[0].kind).toBe('aerodynamic-forces');
+    expect(lessonRegistry.get('D22-L2-M04-C01-L01')?.laboratories?.[0].kind).toBe('airfoil');
+    expect(lessonRegistry.get('D22-L3-M07-C01-L01')?.laboratories?.[0].kind).toBe('control-surfaces');
+    expect(lessonRegistry.get('D22-L3-M08-C01-L01')?.laboratories?.[0].kind).toBe('flight-instruments');
+    expect(lessonRegistry.get('D22-L4-M10-C01-L01')?.laboratories?.[0].kind).toBe('flight-principles-simulator');
+    expect(lessonRegistry.get('D22-L4-M11-C01-L01')?.animations[0].type).toBe('aviation-research');
+    expect(lessonRegistry.get('D23-L1-M01-C01-L01')?.animations[0].type).toBe('space-environments');
+    expect(lessonRegistry.get('D23-L1-M02-C01-L01')?.laboratories?.[0].kind).toBe('orbital-mechanics');
+    expect(lessonRegistry.get('D23-L2-M04-C01-L01')?.laboratories?.[0].kind).toBe('satellite-coverage');
+    expect(lessonRegistry.get('D23-L2-M06-C01-L01')?.laboratories?.[0].kind).toBe('attitude-control');
+    expect(lessonRegistry.get('D23-L3-M09-C01-L01')?.laboratories?.[0].kind).toBe('planetary-mission');
+    expect(lessonRegistry.get('D23-L4-M11-C01-L01')?.animations[0].type).toBe('mission-design');
     expect(lessonRegistry.get('D19-L1-M01-C01-L01')?.animations[0].type).toBe('dive-water-confidence');
     expect(lessonRegistry.get('D19-L1-M02-C01-L01')?.animations[0].type).toBe('dive-pressure-physiology');
     expect(lessonRegistry.get('D19-L1-M02-C01-L01')?.laboratories?.map((lab) => lab.kind)).toEqual(['dive-pressure-visualizer', 'dive-buoyancy-demonstration']);
@@ -176,6 +212,56 @@ describe('PELAGOS lesson registry', () => {
     for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D14')) {
       for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
     }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D15')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+    }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D21')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+      expect(lesson.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+    }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D22')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+      expect(lesson.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.limitations.some((limitation) => limitation.en.includes('needs-verification'))).toBe(true);
+    }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D23')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+      expect(lesson.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.limitations.some((limitation) => limitation.en.includes('needs-verification'))).toBe(true);
+    }
+    for (const lesson of [...lessonRegistry.values()].filter((record) => record.departmentId === 'D24')) {
+      for (const prerequisite of lesson.prerequisites.filter((item) => item.kind === 'lesson')) expect(lessonRegistry.has(prerequisite.id)).toBe(true);
+      expect(lesson.language.en.sections.length).toBeGreaterThanOrEqual(5);
+      expect(lesson.language.hinglish.sections.length).toBeGreaterThanOrEqual(5);
+      expect(lesson.limitations.some((limitation) => limitation.en.includes('needs-verification'))).toBe(true);
+      expect(lesson.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+    }
+  });
+
+  it('keeps global animation, media, assessment and flashcard IDs unique', () => {
+    const records = Array.from(lessonRegistry.values());
+    for (const [label, ids] of [
+      ['animation', records.flatMap((lesson) => lesson.animations.map((item) => item.id))],
+      ['media', records.flatMap((lesson) => lesson.media.map((item) => item.id))],
+      ['assessment', records.flatMap((lesson) => lesson.assessments.map((item) => item.id))],
+      ['flashcard', records.flatMap((lesson) => lesson.flashcards.map((item) => item.id))],
+    ] as const) {
+      expect(new Set(ids).size, `${label} IDs must be unique`).toBe(ids.length);
+    }
+  });
+
+  it('connects the authored lesson bank to chapter tests, department examinations and capstones', () => {
+    const audit = getAssessmentCatalogAudit();
+    expect(audit.complete).toBe(true);
+    expect(audit.departments).toBe(24);
+    expect(audit.lessonsWithQuestions).toBe(audit.lessons);
+    expect(audit.lessonsWithFlashcards).toBe(audit.lessons);
+    expect(audit.lessonsWithPractice).toBe(audit.lessons);
+    expect(audit.departmentExams).toBe(24);
+    expect(audit.departmentsMissingCapstone).toEqual([]);
   });
 
   it('rejects malformed content instead of allowing a silent render failure', () => {
@@ -311,6 +397,33 @@ describe('PELAGOS lesson registry', () => {
     }
   });
 
+  it('checks D15 worked-example answers, bilingual parity, data labels and source records', () => {
+    const expected = [
+      ['D15-L1-M01-C01-L01', 12, '°C'],
+      ['D15-L1-M02-C01-L01', 0.2, 'fraction'],
+      ['D15-L1-M03-C01-L01', 24, 'values'],
+      ['D15-L2-M04-C01-L01', 0.6, 'fraction'],
+      ['D15-L2-M05-C01-L01', 2, '(m/s)/s'],
+      ['D15-L2-M06-C01-L01', 0.707, 'unit'],
+      ['D15-L3-M07-C01-L01', 12, 'unit'],
+      ['D15-L3-M08-C01-L01', 24, 'cells'],
+      ['D15-L3-M09-C01-L01', 8, 'kB'],
+      ['D15-L4-M10-C01-L01', 0.05, 'unit'],
+      ['D15-L4-M11-C01-L01', 0.8, 'fraction'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+      expect(lesson?.limitations.some((limitation) => limitation.en.includes('operational') || limitation.en.includes('review'))).toBe(true);
+    }
+  });
+
   it('validates the D03 educational capstone as a separate content record', () => {
     expect(validateContentRecord(capstone, 'D03-CAPSTONE-HYDROGRAPHIC-MAPPING.json')).toEqual([]);
     expect(capstone.contentType).toBe('practical-project');
@@ -363,6 +476,111 @@ describe('PELAGOS lesson registry', () => {
     expect(validateContentRecord(d14Portfolio, 'D14-MARINE-AI-PRACTICAL-SPECIALIZATION.json')).toEqual([]);
     expect(d14Portfolio.contentType).toBe('practical-project');
     expect(d14Portfolio.deliverables).toHaveLength(6);
+  });
+
+  it('validates the D15 marine data science portfolio as a separate content record', () => {
+    expect(validateContentRecord(d15Portfolio, 'D15-MARINE-DATA-SCIENCE-PRACTICAL-SPECIALIZATION.json')).toEqual([]);
+    expect(d15Portfolio.contentType).toBe('practical-project');
+    expect(d15Portfolio.deliverables).toHaveLength(8);
+  });
+
+  it('validates the D21 astronomy portfolio as a separate content record', () => {
+    expect(validateContentRecord(d21Portfolio, 'D21-ASTRONOMY-ASTROPHYSICS-PRACTICAL-SPECIALIZATION.json')).toEqual([]);
+    expect(d21Portfolio.contentType).toBe('practical-project');
+    expect(d21Portfolio.deliverables).toHaveLength(6);
+  });
+
+  it('validates the D22 aviation portfolio as a separate content record', () => {
+    expect(validateContentRecord(d22Portfolio, 'D22-AVIATION-AERONAUTICAL-SCIENCE-PRACTICAL-SPECIALIZATION.json')).toEqual([]);
+    expect(d22Portfolio.contentType).toBe('practical-project');
+    expect(d22Portfolio.deliverables).toHaveLength(7);
+  });
+
+  it('validates the D23 space science portfolio as a separate content record', () => {
+    expect(validateContentRecord(d23Portfolio, 'D23-SPACE-SCIENCE-EXPLORATION-TECHNOLOGY-PRACTICAL-SPECIALIZATION.json')).toEqual([]);
+    expect(d23Portfolio.contentType).toBe('practical-project');
+    expect(d23Portfolio.deliverables).toHaveLength(7);
+  });
+
+  it('checks D21 worked-example answers, evidence boundaries and bilingual parity', () => {
+    const expected = [
+      ['D21-L1-M01-C01-L01', 149597870.7, 'km'],
+      ['D21-L1-M02-C01-L01', 3.97e-19, 'J'],
+      ['D21-L1-M03-C01-L01', 1, 'year'],
+      ['D21-L2-M04-C01-L01', 9820, 'N'],
+      ['D21-L2-M05-C01-L01', 500, 'nm'],
+      ['D21-L2-M06-C01-L01', 89, 'degree'],
+      ['D21-L3-M07-C01-L01', 8, 'R/Rsun'],
+      ['D21-L3-M08-C01-L01', 0.1, 'dimensionless'],
+      ['D21-L3-M09-C01-L01', 0.9, 'fraction'],
+      ['D21-L4-M10-C01-L01', 0.1, 'Rstar'],
+      ['D21-L4-M11-C01-L01', 3, 'ratio'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+      expect(lesson?.limitations.some((limitation) => limitation.en.includes('needs-verification'))).toBe(true);
+    }
+  });
+
+  it('checks D22 worked-example answers, aviation boundaries and source records', () => {
+    const expected = [
+      ['D22-L1-M01-C01-L01', 1.2, 'kg/m³'],
+      ['D22-L1-M02-C01-L01', 11772, 'N'],
+      ['D22-L1-M03-C01-L01', 280, 'W'],
+      ['D22-L2-M04-C01-L01', 4900, 'N'],
+      ['D22-L2-M05-C01-L01', 0.2, 'ratio'],
+      ['D22-L2-M06-C01-L01', 140, 'kn'],
+      ['D22-L3-M07-C01-L01', 600, 'N·m'],
+      ['D22-L3-M08-C01-L01', 50, 'm/s'],
+      ['D22-L3-M09-C01-L01', 12, 'ordinal units'],
+      ['D22-L4-M10-C01-L01', 1.414, 'units'],
+      ['D22-L4-M11-C01-L01', 1020833, 'dimensionless'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+      expect(lesson?.limitations.length).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it('checks D23 worked-example answers, mission boundaries and bilingual parity', () => {
+    const expected = [
+      ['D23-L1-M01-C01-L01', 2722, 'W'],
+      ['D23-L1-M02-C01-L01', 7672, 'm/s'],
+      ['D23-L1-M03-C01-L01', 2039.7, 'm/s'],
+      ['D23-L2-M04-C01-L01', 250, 'W'],
+      ['D23-L2-M05-C01-L01', 20000, 'bit/s'],
+      ['D23-L2-M06-C01-L01', 0.02, 'rad/s²'],
+      ['D23-L3-M07-C01-L01', 3000000, 'm'],
+      ['D23-L3-M08-C01-L01', 5, 'm'],
+      ['D23-L3-M09-C01-L01', 800, 's'],
+      ['D23-L4-M10-C01-L01', 0.9, 'fraction'],
+      ['D23-L4-M11-C01-L01', 0.9411, 'fraction'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+      expect(lesson?.language.en.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.language.hinglish.sections.length).toBeGreaterThanOrEqual(4);
+      expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
+      expect(lesson?.limitations.some((limitation) => limitation.en.includes('needs-verification'))).toBe(true);
+    }
   });
 
   it('checks D04 worked-example answers, bilingual parity and source records', () => {
@@ -556,5 +774,35 @@ describe('PELAGOS lesson registry', () => {
       expect(lesson?.references.every((reference) => reference.reviewStatus === 'checked' && Boolean(reference.urlOrDoi))).toBe(true);
       expect(lesson?.limitations.some((limitation) => limitation.en.includes('approval') || limitation.en.includes('operational'))).toBe(true);
     }
+  });
+
+  it('checks D24 career planning examples and source boundaries', () => {
+    const expected = [
+      ['D24-L1-M01-C01-L01', 0.75, 'fraction'],
+      ['D24-L1-M02-C01-L01', 0.8, 'fraction'],
+      ['D24-L1-M03-C01-L01', 14.3, 'months'],
+      ['D24-L2-M04-C01-L01', 3, 'count'],
+      ['D24-L2-M05-C01-L01', 14, 'hours'],
+      ['D24-L2-M06-C01-L01', 3, 'sections'],
+      ['D24-L3-M07-C01-L01', 300000, 'INR'],
+      ['D24-L3-M08-C01-L01', 3, 'components'],
+      ['D24-L3-M09-C01-L01', 0.75, 'fraction'],
+      ['D24-L4-M10-C01-L01', 3, 'components'],
+      ['D24-L4-M11-C01-L01', 3, 'components'],
+    ] as const;
+    for (const [id, answer, unit] of expected) {
+      const lesson = lessonRegistry.get(id);
+      expect(lesson?.assessments[0].answer).toBe(answer);
+      expect(lesson?.assessments[0].unit).toBe(unit);
+      expect(lesson?.examples[0].result.en).toEqual(expect.any(String));
+      expect(lesson?.examples[0].result.hinglish).toEqual(expect.any(String));
+    }
+    expect(careerProfiles).toHaveLength(12);
+    expect(studyProgrammes).toHaveLength(12);
+    expect(scholarshipRoutes).toHaveLength(5);
+    expect(organisations).toHaveLength(12);
+    expect(careerProfiles.every((profile) => profile.evidence.length > 0 && profile.limitations.length > 0)).toBe(true);
+    expect(studyProgrammes.every((programme) => Boolean(programme.sourceUrl) && Boolean(programme.asOf) && Boolean(programme.budgetFit))).toBe(true);
+    expect(JSON.stringify({ careerProfiles, studyProgrammes, scholarshipRoutes, organisations })).not.toMatch(/salary|guaranteed income|guaranteed return/i);
   });
 });

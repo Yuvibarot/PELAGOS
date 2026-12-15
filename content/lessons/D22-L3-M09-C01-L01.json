@@ -1,0 +1,649 @@
+{
+  "contentType": "lesson",
+  "id": "D22-L3-M09-C01-L01",
+  "title": {
+    "en": "Human Factors, Aviation Safety and Professional Pathways",
+    "hinglish": "Human factors, aviation safety aur professional pathways"
+  },
+  "departmentId": "D22",
+  "levelId": "D22-L3",
+  "moduleId": "D22-L3-M09",
+  "chapterId": "D22-L3-M09-C01",
+  "status": "needs-verification",
+  "difficulty": "advanced",
+  "estimatedMinutes": 70,
+  "prerequisites": [
+    {
+      "id": "D22-L3-M08-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D22 lesson supplies the aircraft, force, systems, aerodynamics, navigation, control or evidence vocabulary needed here.",
+        "hinglish": "Preceding D22 lesson yahan aircraft, force, systems, aerodynamics, navigation, control ya evidence vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Human Factors, Aviation Safety and Professional Pathways using a unit-aware concept, a system or observation method and an explicit limitation.",
+      "hinglish": "Human factors, aviation safety aur professional pathways ko unit-aware concept, system ya observation method aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is measured, calculated, modelled or regulated.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity measured, calculated, modelled ya regulated hai."
+    },
+    {
+      "en": "Connect the topic to marine exploration or an aviation career while naming the professional boundary.",
+      "hinglish": "Topic ko marine exploration ya aviation career se connect karo aur professional boundary name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Understand aviation safety culture, human factors, risk management, reporting and the distinct pathways of pilots, engineers, avionics specialists and technical aviation staff. This specialist lesson keeps physics, measurement, model assumptions, professional training and operational boundaries visible.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Understand aviation safety culture, human factors, risk management, reporting and the distinct pathways of pilots, engineers, avionics specialists and technical aviation staff.",
+            "Aviation safety is a system property, not merely an individual skill. Human factors include workload, fatigue, communication, situation awareness, automation interaction and organizational pressure. A safety-management approach identifies hazards, selects barriers, monitors evidence and learns from reports. Pilot licensing requires supervised training, medical and regulator-defined standards; aeronautical engineering focuses on design, analysis, verification and certification; avionics and maintenance careers follow their own education, authorization and organizational pathways."
+          ],
+          "bullets": [
+            "Define the reference frame, unit and aircraft or flow condition before interpreting a result.",
+            "Separate measured quantity, derived estimate, simplified model, operational rule and professional qualification."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems and uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence may come from an instrument, wind-tunnel or flight-test record, simulation, certification document, weather product or research paper. The sensor, calibration, time, reference frame, configuration and uncertainty remain part of the result.",
+            "Model boundary: Career pathways and legal requirements vary by country, aircraft category, employer and date. This lesson gives distinctions and source locations, not eligibility, salary or licensing advice."
+          ],
+          "bullets": [
+            "A clean diagram or instrument display is not automatically a validated measurement.",
+            "A simulator can build intuition without authorizing an aircraft, UAV, pilot, engineer or air-traffic decision."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: research vessels, diving teams and AUV operations also rely on reporting, stop-work authority, role clarity, fatigue management and learning systems.",
+            "The transferable habit is systems thinking: connect vehicle physics, sensor data, environmental conditions, human roles and evidence before making a claim."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary and next practice",
+          "paragraphs": [
+            "Career pathways and legal requirements vary by country, aircraft category, employer and date. This lesson gives distinctions and source locations, not eligibility, salary or licensing advice.",
+            "When a topic touches flight, maintenance, airspace, weather or safety, use the applicable regulator, approved organization and supervised training pathway. This platform remains an academic primer."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Aviation safety culture, human factors, risk management, reporting aur pilots, engineers, avionics specialists aur technical staff ke distinct pathways samjho. Yeh specialist lesson physics, measurement, model assumptions, professional training aur operational boundaries ko visible rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Aviation safety culture, human factors, risk management, reporting aur pilots, engineers, avionics specialists aur technical staff ke distinct pathways samjho.",
+            "Aviation safety system property hai, sirf individual skill nahi. Human factors mein workload, fatigue, communication, situation awareness, automation interaction aur organizational pressure aate hain. Safety-management approach hazards identify karti hai, barriers select karti hai, evidence monitor karti hai aur reports se learn karti hai. Pilot licensing ke liye supervised training, medical aur regulator-defined standards chahiye; aeronautical engineering design, analysis, verification aur certification par focus karti hai; avionics aur maintenance careers ki apni education, authorization aur organizational pathways hoti hain."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle reference frame, unit aur aircraft ya flow condition define karo.",
+            "Measured quantity, derived estimate, simplified model, operational rule aur professional qualification ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems aur uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence instrument, wind-tunnel ya flight-test record, simulation, certification document, weather product ya research paper se aa sakta hai. Sensor, calibration, time, reference frame, configuration aur uncertainty result ka part rehte hain.",
+            "Model boundary: Career pathways aur legal requirements country, aircraft category, employer aur date ke saath vary karte hain. Yeh lesson distinctions aur source locations deta hai, eligibility, salary ya licensing advice nahi."
+          ],
+          "bullets": [
+            "Clean diagram ya instrument display automatically validated measurement nahi hota.",
+            "Simulator intuition build kar sakta hai par aircraft, UAV, pilot, engineer ya air-traffic decision authorize nahi karta."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: research vessels, diving teams aur AUV operations bhi reporting, stop-work authority, role clarity, fatigue management aur learning systems par rely karte hain.",
+            "Transferable habit systems thinking hai: claim se pehle vehicle physics, sensor data, environmental conditions, human roles aur evidence ko connect karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary aur next practice",
+          "paragraphs": [
+            "Career pathways aur legal requirements country, aircraft category, employer aur date ke saath vary karte hain. Yeh lesson distinctions aur source locations deta hai, eligibility, salary ya licensing advice nahi.",
+            "Flight, maintenance, airspace, weather ya safety topic ke liye applicable regulator, approved organization aur supervised training pathway use karo. Yeh platform academic primer hi hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "airfoil",
+      "definition": {
+        "en": "A wing or blade cross-section used to study the flow and force response of a surface.",
+        "hinglish": "A wing or blade cross-section used to study the flow and force response of a surface."
+      }
+    },
+    {
+      "term": "angle of attack",
+      "definition": {
+        "en": "The angle between a reference chord line and the relative flow direction.",
+        "hinglish": "The angle between a reference chord line and the relative flow direction."
+      }
+    },
+    {
+      "term": "airspeed",
+      "definition": {
+        "en": "Speed of an aircraft relative to the surrounding air, distinct from ground speed.",
+        "hinglish": "Speed of an aircraft relative to the surrounding air, distinct from ground speed."
+      }
+    },
+    {
+      "term": "avionics",
+      "definition": {
+        "en": "Electronic systems used for communication, navigation, sensing, display and control.",
+        "hinglish": "Electronic systems used for communication, navigation, sensing, display and control."
+      }
+    },
+    {
+      "term": "inertial navigation",
+      "definition": {
+        "en": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time.",
+        "hinglish": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time."
+      }
+    },
+    {
+      "term": "stability",
+      "definition": {
+        "en": "The tendency of a vehicle to resist a disturbance or develop a restoring response.",
+        "hinglish": "The tendency of a vehicle to resist a disturbance or develop a restoring response."
+      }
+    },
+    {
+      "term": "flight control surface",
+      "definition": {
+        "en": "An aerodynamic surface that changes a force or moment to influence aircraft motion.",
+        "hinglish": "An aerodynamic surface that changes a force or moment to influence aircraft motion."
+      }
+    },
+    {
+      "term": "safety management system",
+      "definition": {
+        "en": "An organized approach to identifying hazards, managing risk and improving safety performance.",
+        "hinglish": "An organized approach to identifying hazards, managing risk and improving safety performance."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D22-M09-RISK",
+      "latex": "R=L\\times S",
+      "caption": {
+        "en": "Ordinal risk-screening product from likelihood and severity scores.",
+        "hinglish": "Ordinal risk-screening product from likelihood and severity scores."
+      },
+      "modelType": "simplified",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": {
+            "en": "risk score",
+            "hinglish": "risk score"
+          },
+          "unit": "ordinal unit",
+          "meaning": {
+            "en": "Teaching product, not an accepted threshold.",
+            "hinglish": "Teaching product, accepted threshold nahi."
+          }
+        },
+        {
+          "symbol": "L",
+          "name": {
+            "en": "likelihood score",
+            "hinglish": "likelihood score"
+          },
+          "unit": "ordinal",
+          "meaning": {
+            "en": "Declared likelihood category.",
+            "hinglish": "Declared likelihood category."
+          }
+        },
+        {
+          "symbol": "S",
+          "name": {
+            "en": "severity score",
+            "hinglish": "severity score"
+          },
+          "unit": "ordinal",
+          "meaning": {
+            "en": "Declared consequence category.",
+            "hinglish": "Declared consequence category."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D22-M09",
+      "title": {
+        "en": "Ordinal risk screen",
+        "hinglish": "Ordinal risk screen"
+      },
+      "knownValues": [
+        {
+          "en": "Likelihood",
+          "hinglish": "L = 3"
+        },
+        {
+          "en": "Severity",
+          "hinglish": "S = 4"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Multiply categories",
+          "hinglish": "R = 3 × 4"
+        },
+        {
+          "en": "Report",
+          "hinglish": "R = 12 ordinal units"
+        }
+      ],
+      "result": {
+        "en": "R = 12 ordinal units",
+        "hinglish": "R = 12 ordinal units"
+      },
+      "interpretation": {
+        "en": "A score is not a universal acceptable-risk threshold or a safety decision.",
+        "hinglish": "Score universal acceptable-risk threshold ya safety decision nahi hai."
+      },
+      "significantFigures": {
+        "en": "Name the scale owner, definitions and action authority before using a risk matrix.",
+        "hinglish": "Name the scale owner, definitions and action authority before using a risk matrix."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D22-M09",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect an aeronautical mechanism to its measurement, model and professional boundary.",
+        "hinglish": "Visual ko aeronautical mechanism ko measurement, model aur professional boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Aviation safety as a system",
+        "hinglish": "Aviation safety as a system"
+      },
+      "altText": {
+        "en": "Simplified Human Factors, Aviation Safety and Professional Pathways aviation visual.",
+        "hinglish": "Human factors, aviation safety aur professional pathways ka simplified aviation visual."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; aviation source scope is listed in lesson references.",
+      "animationId": "ANIM-D22-SAFETY"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D22-SAFETY",
+      "type": "aviation-safety",
+      "title": {
+        "en": "Aviation safety as a system",
+        "hinglish": "Aviation safety as a system"
+      },
+      "mechanism": {
+        "en": "Safety culture connects hazards, reporting, procedures, competence, design assurance, organizational learning and regulation.",
+        "hinglish": "Safety culture connects hazards, reporting, procedures, competence, design assurance, organizational learning and regulation."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D22-SAFETY-F1",
+          "label": {
+            "en": "hazard",
+            "hinglish": "hazard"
+          },
+          "detail": {
+            "en": "hazard: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "hazard: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D22-SAFETY-F2",
+          "label": {
+            "en": "barrier",
+            "hinglish": "barrier"
+          },
+          "detail": {
+            "en": "barrier: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "barrier: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D22-SAFETY-F3",
+          "label": {
+            "en": "report",
+            "hinglish": "report"
+          },
+          "detail": {
+            "en": "report: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "report: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D22-SAFETY-F4",
+          "label": {
+            "en": "learn",
+            "hinglish": "learn"
+          },
+          "detail": {
+            "en": "learn: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "learn: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use a static frame or step controls; continuous animation is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous animation optional hai."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Aircraft configurations, atmospheric conditions and control laws vary; this visual uses a declared teaching abstraction.",
+          "hinglish": "Aircraft configurations, atmospheric conditions aur control laws vary karte hain; visual declared teaching abstraction use karta hai."
+        },
+        {
+          "en": "A real aviation claim requires an applicable aircraft manual, regulator or validated engineering source.",
+          "hinglish": "Real aviation claim ke liye applicable aircraft manual, regulator ya validated engineering source chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine connection: research vessels, diving teams and AUV operations also rely on reporting, stop-work authority, role clarity, fatigue management and learning systems.",
+      "hinglish": "Marine connection: research vessels, diving teams aur AUV operations bhi reporting, stop-work authority, role clarity, fatigue management aur learning systems par rely karte hain."
+    },
+    {
+      "en": "Use this idea with marine instruments, sonar, hydrographic surveys, satellite observations and autonomous vehicles only after checking domain assumptions and qualified oversight.",
+      "hinglish": "Is idea ko marine instruments, sonar, hydrographic surveys, satellite observations aur autonomous vehicles ke saath use karne se pehle domain assumptions aur qualified oversight check karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger and approved technical documentation.",
+      "hinglish": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger aur approved technical documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Airspeed, heading and altitude are simply what a display says.",
+        "hinglish": "Airspeed, heading aur altitude sirf display par jo dikh raha hai wahi hote hain."
+      },
+      "correction": {
+        "en": "A display is an estimate produced by sensors, calibration, models, reference frames and software; it needs context and fault awareness.",
+        "hinglish": "Display sensors, calibration, models, reference frames aur software se bani estimate hai; context aur fault awareness chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a certificate page makes a learner ready to operate an aircraft.",
+        "hinglish": "Simulator ya certificate page learner ko aircraft operate karne ke liye ready bana deta hai."
+      },
+      "correction": {
+        "en": "Operational readiness requires aircraft-specific, supervised, regulated training and authorization; PELAGOS teaches concepts only.",
+        "hinglish": "Operational readiness ke liye aircraft-specific, supervised, regulated training aur authorization chahiye; PELAGOS sirf concepts teach karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Numerical examples use declared teaching constants and simplified models; they are not aircraft-specific performance data.",
+      "hinglish": "Numerical examples declared teaching constants aur simplified models use karte hain; yeh aircraft-specific performance data nahi hain."
+    },
+    {
+      "en": "Aviation rules, licences, weather products and technical standards are jurisdiction- and date-sensitive and require current official verification.",
+      "hinglish": "Aviation rules, licences, weather products aur technical standards jurisdiction aur date-sensitive hain; current official verification chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "Career pathways and legal requirements vary by country, aircraft category, employer and date. This lesson gives distinctions and source locations, not eligibility, salary or licensing advice.",
+      "hinglish": "Career pathways aur legal requirements country, aircraft category, employer aur date ke saath vary karte hain. Yeh lesson distinctions aur source locations deta hai, eligibility, salary ya licensing advice nahi."
+    },
+    {
+      "en": "All D22 packages remain needs-verification until human review checks aeronautical claims, equations, source passages, translations, accessibility, aviation safety and marine-boundary wording.",
+      "hinglish": "Aeronautical claims, equations, source passages, translations, accessibility, aviation safety aur marine-boundary wording human review hone tak sab D22 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Pilot",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Requires supervised, accredited flight training, medical and regulatory pathways outside PELAGOS.",
+        "hinglish": "Pilot banne ke liye supervised, accredited flight training, medical aur regulatory pathways chahiye; PELAGOS unka substitute nahi hai."
+      }
+    },
+    {
+      "role": "Aeronautical Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses mechanics, fluids, structures, propulsion, stability, testing and evidence-based design.",
+        "hinglish": "Mechanics, fluids, structures, propulsion, stability, testing aur evidence-based design use karta hai."
+      }
+    },
+    {
+      "role": "Avionics / Flight-Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses sensors, navigation, control, data buses, software assurance and verification.",
+        "hinglish": "Sensors, navigation, control, data buses, software assurance aur verification use karta hai."
+      }
+    },
+    {
+      "role": "UAV / Autonomy Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses aircraft dynamics, embedded systems, perception, mission planning and risk analysis.",
+        "hinglish": "Aircraft dynamics, embedded systems, perception, mission planning aur risk analysis use karta hai."
+      }
+    },
+    {
+      "role": "Marine Scientist or Survey Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Supports aerial observation, remote sensing, logistics and interpreting aircraft-collected data.",
+        "hinglish": "Aerial observation, remote sensing, logistics aur aircraft-collected data interpretation ko support karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D22-M09-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Human Factors, Aviation Safety and Professional Pathways.",
+        "hinglish": "Human factors, aviation safety aur professional pathways ka worked-example result calculate karo."
+      },
+      "answer": 12,
+      "unit": "ordinal units",
+      "tolerance": 0.012,
+      "explanation": {
+        "en": "A score is not a universal acceptable-risk threshold or a safety decision.",
+        "hinglish": "Score universal acceptable-risk threshold ya safety decision nahi hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "ASSESS-D22-M09-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one evidence limitation and one professional boundary for this aviation topic.",
+        "hinglish": "Is aviation topic ki ek evidence limitation aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies assumptions, source scope, uncertainty, aircraft-specific data, regulator or supervised-training requirements.",
+        "hinglish": "Strong answer assumptions, source scope, uncertainty, aircraft-specific data, regulator ya supervised-training requirements identify karta hai."
+      },
+      "difficulty": "advanced",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Aircraft science connects atmosphere, forces, propulsion, systems, navigation, control, instrumentation and human responsibility.",
+      "A simplified equation or display is useful only with its reference frame, unit, assumptions, uncertainty and applicability boundary.",
+      "Pilot licensing, engineering, avionics, UAV technology and safety roles are related but not interchangeable."
+    ],
+    "hinglish": [
+      "Aircraft science atmosphere, forces, propulsion, systems, navigation, control, instrumentation aur human responsibility ko connect karti hai.",
+      "Simplified equation ya display tabhi useful hai jab uska reference frame, unit, assumptions, uncertainty aur applicability boundary visible ho.",
+      "Pilot licensing, engineering, avionics, UAV technology aur safety roles related hain par interchangeable nahi."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D22-M09-1",
+      "front": {
+        "en": "Reference frame",
+        "hinglish": "Reference frame"
+      },
+      "back": {
+        "en": "State the frame, axis, time and unit before comparing aircraft or sensor values.",
+        "hinglish": "Compare karne se pehle frame, axis, time aur unit state karo."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M09-2",
+      "front": {
+        "en": "Model limit",
+        "hinglish": "Model limit"
+      },
+      "back": {
+        "en": "Career pathways and legal requirements vary by country, aircraft category, employer and date. This lesson gives distinctions and source locations, not eligibility, salary or licensing advice.",
+        "hinglish": "Career pathways aur legal requirements country, aircraft category, employer aur date ke saath vary karte hain. Yeh lesson distinctions aur source locations deta hai, eligibility, salary ya licensing advice nahi."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M09-3",
+      "front": {
+        "en": "Professional gate",
+        "hinglish": "Professional gate"
+      },
+      "back": {
+        "en": "Academic understanding does not equal a licence, airworthiness approval, clearance or operating authority.",
+        "hinglish": "Academic understanding licence, airworthiness approval, clearance ya operating authority ke equal nahi hoti."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D22-ICAO-SAFETY",
+      "authority": "International Civil Aviation Organization",
+      "title": "Safety Management",
+      "urlOrDoi": "https://www.icao.int/safety-management",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-SAFETY",
+        "D22-HUMAN-FACTORS"
+      ],
+      "scopeAndLimitations": {
+        "en": "ICAO safety-management context for proactive risk and continuous improvement; implementation belongs to States and approved organizations.",
+        "hinglish": "ICAO safety-management context for proactive risk and continuous improvement; implementation belongs to States and approved organizations."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D22-FAA-ACS",
+      "authority": "Federal Aviation Administration",
+      "title": "Airman Certification Standards",
+      "urlOrDoi": "https://www.faa.gov/training_testing/testing/acs",
+      "sourceType": "standard",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-CAREERS",
+        "D22-SAFETY"
+      ],
+      "scopeAndLimitations": {
+        "en": "FAA certification-standard index demonstrates that licensing is a formal pathway; it does not establish Indian or universal requirements.",
+        "hinglish": "FAA certification-standard index demonstrates that licensing is a formal pathway; it does not establish Indian or universal requirements."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D22-DGCA-PERSONNEL",
+      "authority": "Directorate General of Civil Aviation, India",
+      "title": "For Aviation Personnel",
+      "urlOrDoi": "https://www.dgca.gov.in/digigov-portal/jsp/dgca/homePage/forAviationPersonnel.jsp",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-CAREERS",
+        "D22-AVIONICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Indian regulator portal used to scope aviation-personnel and licensing pathways; current eligibility and licensing must be checked with DGCA.",
+        "hinglish": "Indian regulator portal used to scope aviation-personnel and licensing pathways; current eligibility and licensing must be checked with DGCA."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D22 authored batch: NASA, FAA, ICAO and DGCA source pages were checked for scope. Human aeronautics, licensing, safety, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D17-L1-M01-C01-L01",
+    "D18-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D14-L1-M01-C01-L01",
+    "D21-L2-M04-C01-L01"
+  ]
+}

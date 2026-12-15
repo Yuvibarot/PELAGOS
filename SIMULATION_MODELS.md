@@ -1,9 +1,38 @@
 # PELAGOS — Simulation Models
 
-**Status:** Phase 16 model register; D01–D14 and D16–D20 visual, dataset and laboratory surfaces implemented, shared scientific-model extraction remains planned
-**Version:** 0.23.0
+**Status:** Phase 30 model audit; D01–D24 visual, dataset and laboratory surfaces implemented, shared scientific-model extraction remains planned
+**Version:** 0.30.0
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
+
+## Phase 30 audit status
+
+The production audit found 264 animation instances and 126 laboratory instances across 90 laboratory kinds. Each rendered record carries the declarative model-boundary fields required by the schema, and Playwright verifies representative controls/static alternatives. The repository currently has `pureSimulationFixtures: 0`: most calculations remain inline in React laboratory components rather than shared pure model functions with expected-value tests. This is an explicit release limitation and remains open in `REVIEW_QUEUE.md` (RQ-228); no simulator is certified or suitable for operational use.
+
+## Phase 19 D22 aviation laboratories
+
+| ID | Laboratory | Model basis | Primary units | Key assumptions / limitations |
+|---|---|---|---|---|
+| LAB-D22-AERODYNAMIC-FORCES | Four-forces balance | `L=½ρV²SC_L`, `D=½ρV²SC_D`, `W=mg` | N, kg, m/s, m² | Fixed density and coefficients; no trim, stall, gust, compressibility or aircraft-specific geometry |
+| LAB-D22-AIRFOIL | Airfoil and angle of attack | Bounded toy `C_L` versus angle/camber proxy | degree, dimensionless | Attached-flow range and turnover are schematic; no Reynolds/Mach similarity or measured polar |
+| LAB-D22-FLIGHT-INSTRUMENTS | Flight-instrument interpretation | `V=√(2q/ρ)` pressure-to-speed proxy | Pa, kg/m³, m/s | Perfect sensor and incompressible flow; no cockpit, airworthiness or maintenance use |
+| LAB-D22-CONTROL-SURFACES | Control-surface moment | `τ=Fd` about a declared axis | N, m, N·m | Planar moment only; no handling qualities, actuator, autopilot or manoeuvre model |
+| LAB-D22-FLIGHT-PRINCIPLES | Simplified flight principles | Qualitative force/tendency model from speed, angle, throttle and pitch | N, m/s, degree, fraction | Fixed mass/area/coefficients; no terrain, weather, energy, controls, route or operational state |
+
+## Phase 20 D23 space laboratories
+
+| ID | Laboratory | Model basis | Primary units | Key assumptions / limitations |
+|---|---|---|---|---|
+| LAB-D23-ORBITAL-MECHANICS | Orbital mechanics | `v=√(μ/r)` and circular period | km, m/s, min | Spherical Earth and circular two-body model; no ephemeris, drag, perturbations, launch window or navigation use |
+| LAB-D23-SATELLITE-COVERAGE | Satellite coverage | Bounded altitude/swath/inclination coverage proxy | km, degree, normalized proxy | Local schematic only; no geographic access, clouds, terrain, revisit, pointing, latency or constellation model |
+| LAB-D23-ATTITUDE-CONTROL | Attitude control | Single-axis `τ=Iα` response | N·m, kg·m², rad/s², degree | Rigid-body teaching model; no estimator, wheel saturation, flexible modes, actuator command or safe mode |
+| LAB-D23-PLANETARY-MISSION | Planetary mission | Architecture, delay, power and autonomy normalized proxies | s, W, fraction | Conceptual orbiter/lander/rover comparison; no landing, routing, commanding, hazard map or autonomy safety case |
+
+## Phase 21 D24 career-planning laboratory
+
+| ID | Laboratory | Model basis | Primary units | Key assumptions / limitations |
+|---|---|---|---|---|
+| LAB-D24-RUNWAY | Personal application runway | `(savings + confirmed funding − one-time cost) / essential monthly cost` | INR, months | User-declared teaching inputs only; no tuition database, exchange rate, tax, inflation, emergency, visa, investment return, salary, admission or scholarship probability model |
 
 ## Planned laboratory register
 
@@ -36,6 +65,14 @@ Every simulator must ship with model name, equations or algorithm description, u
 | LAB-25 | Marine AI Object Detection | Dataset split, inference and confusion matrix | pixels, %, count | Local sample data; no safety-critical detection claim |
 | LAB-26 | Marine Data Science | Reproducible transform, plot and uncertainty workflow | dataset-specific | Small bundled datasets; provenance always shown |
 | LAB-27 | Astronomy and Orbital Mechanics | Two-body orbit and Kepler relationships | km, s, m/s | Two-body idealization; perturbations omitted |
+
+## D15 authored model notes
+
+The D15 adapters use bounded local arithmetic: threshold selection preserves a raw synthetic table, profile visualization maps declared values to a labelled SVG, interpolation compares a few toy estimates, time series uses a short persistence baseline, bathymetry renders a 5 × 5 synthetic heatmap, and uncertainty uses root-sum-square under an explicit independence assumption. None of these surfaces carries CRS, vertical datum, calibration certificate, forecast validation or navigation authority. The scripts and notebook repeat the same assumptions offline.
+
+## D21 authored model notes
+
+The D21 surfaces use bounded local models: scale conversion uses rounded AU/light-minute constants; spectroscopy uses a synthetic wavelength and photon-energy proxy; Solar System and orbital laboratories use rounded AU/year two-body relations; celestial coordinates use an idealized spherical altitude equation; the HR laboratory uses a solar-unit Stefan–Boltzmann radius proxy; and the astronomy-data lab filters five synthetic rows. The original SVGs label observation, model, inference and hypothesis stages. None of these surfaces is an ephemeris, telescope calibration, celestial-navigation solution, discovery, exoplanet confirmation, life-detection result, spacecraft route or marine operational decision.
 | LAB-28 | Aircraft Flight Principles | Lift/drag and simple longitudinal response | N, m/s, kg/m³ | Steady/incompressible approximation where used; no flight instruction |
 | LAB-29 | Satellite Orbit and Mission | Orbit propagation and ground-track schematic | km, s, ° | Simplified two-body propagation; no mission assurance |
 

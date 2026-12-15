@@ -5,9 +5,12 @@ const items: Array<{ href: string; label: string; icon: IconName }> = [
   { href: '/curriculum', label: 'Curriculum explorer', icon: 'grid' },
   { href: '/knowledge-map', label: 'Prerequisite map', icon: 'orbit' },
   { href: '/departments', label: 'Department directory', icon: 'layers' },
+  { href: '/careers', label: 'Career explorer', icon: 'compass' },
   { href: '/labs', label: 'Virtual laboratories', icon: 'flask' },
   { href: '/library', label: 'Research library', icon: 'book' },
   { href: '/formulas', label: 'Formula library', icon: 'chart' },
+  { href: '/exams', label: 'Assessment centre', icon: 'spark' },
+  { href: '/offline-assistant', label: 'Offline study assistant', icon: 'search' },
 ];
 
 export function AcademicSidebar({ collapsed = false }: { collapsed?: boolean }) {

@@ -1,22 +1,49 @@
 # PELAGOS — Validation Record
 
 **Snapshot:** 2026-12-15
-**Phase:** Phase 16 — D14 Artificial Intelligence for Ocean Exploration authoring batch
+**Phase:** Phase 30 — Comprehensive production readiness audit
+
+## Phase 30 results
+
+| Check | Result | Actual result / limitation |
+|---|---|---|
+| Production audit | PASS_WITH_REVIEW | `npm run audit:production`; zero structural errors; warnings remain for live citations, model extraction and manual accessibility/device review |
+| Curriculum coverage | Pass | 24 departments, 96 levels, 264 manifest lessons; 264 authored lessons found and covered |
+| Content integrity | Pass | Ajv schema validation: 264/264 lessons; 24 practical projects; duplicate animation/media/assessment/flashcard IDs rejected |
+| Assessment inventory | Pass | 550 lesson questions, 264 chapter tests, 24 department examinations, 24 capstones; assessment integration audit clean |
+| Visual/laboratory inventory | Pass with review | 264 animation instances; 126 laboratories across 90 kinds; all have static/model-boundary fields, but only inline UI models exist and `pureSimulationFixtures=0` |
+| References/assets | Pass with review | 856 references pass local URL/DOI syntax; local dataset assets exist; live reachability and licence compatibility are not asserted offline |
+| Routes/notebook | Pass | 27 declared routes audited; `/notes` repaired; notes/bookmarks browser persistence covered |
+| Bundle/PWA | Pass with warning | Department chunks are split and excluded from initial lesson preload; remaining 535 kB manifest and 414 kB lesson renderer exceed Vite’s 500 kB advisory |
+| GitHub Pages build | Pass | `VITE_BASE_PATH=/PELAGOS/ npm run build`; base assets, `dist/404.html`, versioned service worker and relative manifest verified |
+| Accessibility/browser | Automated partial pass | Reduced-motion, accessible animation controls, static alternative presence, keyboard focus and mobile navigation pass Playwright; manual contrast, screen-reader and real-device review remains open |
+| Offline acceptance | Pass in Chromium | Existing network-disabled lesson, offline packages, service-worker shell and local backup flows pass Playwright; fresh-install offline behavior needs a deployed-origin test |
+| Scientific validation | Not release-complete | Numeric structure and deterministic UI checks pass; independent subject-matter verification of formulas, examples and all simulation models remains required |
 
 ## Checks run
+
+## Phase 29 results
+
+| Check | Result | Notes |
+|---|---|---|
+| Assessment integration audit | Pass | `node scripts/validate-assessment-integration.mjs`: 24 departments, 264 lessons, 550 questions, 264 chapter tests, 24 department examinations, 24 capstones; no missing capstones, duplicate question IDs or lesson content gaps |
+| Assessment catalog integration test | Pass | Registry test confirms lesson questions, flashcards and practice examples connect to derived tests and capstones |
+| IndexedDB v3 migration | Pass | Vitest learner repository tests confirm v1 migration creates `examAttempts`, preserves progress and validates new attempt records |
+| Local study assistant | Pass by implementation/typecheck | Bundled lesson/glossary/reference retrieval is local-only; provider adapter is disabled by default and retains offline fallback; human privacy review remains queued |
+| Spaced repetition and recommendations | Pass by implementation/test path | Recall-quality buttons persist interval/ease/due-date fields; dashboard/planner recommendations use actual local evidence and explicit empty states |
 
 | Check | Result | Notes |
 |---|---|---|
 | Curriculum/graph/schema validators | Pass | Phase 01 validators remain clean after runtime integration |
 | Type checking | Pass | `npm run typecheck` |
 | Linting | Pass | `npm run lint` |
-| Unit tests | Pass | 4 files, 31 tests: preferences, search, 209-lesson plus D03–D20 validation, numerical/source/project checks, and learner-data migration/backup fixtures |
-| Production build | Pass with expected lazy-chunk warning | `npm run build` succeeds; initial JS output 367.97 kB / 109.02 kB gzip, initial CSS 94.23 kB / 16.00 kB gzip, full manifest lazy chunk 535.04 kB / 22.85 kB gzip, authored registry 5,287.08 kB / 725.97 kB gzip, lesson chunk 586.25 kB / 152.96 kB gzip |
-| Playwright shell tests | Pass for targeted D14 rerun | Targeted D14 marine-AI browser test passed; the existing suite covers shell, hierarchy, D01–D20 visuals/laboratories/provenance, dashboard, network-disabled reload, package controls and browser backup round-trip |
+| Unit tests | Pass | `npm test -- --run`: 4 files, 41 tests passed |
+| Production build | Pass with expected lazy-chunk warning | `npm run build` succeeds; Vite reports the existing registry import and >500 kB lesson/registry chunks; D24 route is emitted as a 76.35 kB JS chunk (21.92 kB gzip) |
+| Playwright shell tests | Pass | `npx playwright test e2e/shell.spec.ts`: 38 tests passed, including Phase 29 assessment/assistant surfaces, prior department regression surfaces and network-disabled/offline checks |
 | Responsive behavior | Pass | Playwright mobile viewport check at 390×844; CSS breakpoints cover narrow, tablet and desktop layouts |
 | Reduced motion | Implemented | CSS responds to `prefers-reduced-motion` and locally selected `data-motion="reduced"`; manual browser audit remains queued |
-| Scientific claim review | Queued | D01–D13, D16–D20 source candidates are checked and recorded; human equation, numerical-example, methods, ethics, permit-scope, biological/taxonomic, medical, regulatory-scope, imagery, engineering and safety-boundary review is still required |
-| Runtime content validation | Pass | Ajv 2020-12 validates 209 authored lesson JSON records after D14 generation; malformed fixture is rejected |
+| Scientific claim review | Queued | D01–D23 and D24 source candidates are checked and recorded; human equation, numerical-example, methods, ethics, permit-scope, biological/taxonomic, medical, regulatory-scope, imagery, engineering, mission-status, career/admission, scholarship, financial and safety-boundary review is still required |
+| Runtime content validation | Pass | Ajv 2020-12 validates 264 authored lesson JSON records after D24 generation; malformed fixture is rejected |
 | D16 raw schema validation | Pass | Direct Ajv validation of all 11 generated D16 JSON packages returns zero failures |
 | D16 laboratory inventory | Pass | Eight requested kinds are authored: vector addition, coordinate transform, trigonometry, differentiation, integration, probability distribution, regression and measurement uncertainty |
 | D16 numerical examples | Automated checks pass; human review queued | Registry and browser checks verify deterministic default lab outputs; all worked examples and assessment answers still require subject-matter sign-off |
@@ -190,7 +217,20 @@
 | D14 numerical/bilingual checks | Pass automated; human review queued | Eleven stored answers, English/Hinglish sections, objectives, terms, assessments and boundaries are present; scientific and naturalness sign-off remains open. |
 | D14 browser surface | Pass | Targeted Playwright test passed for visuals, labs, leakage wording, metrics and no-autonomy boundary. |
 
-Known limitation: the production build still reports the existing large authored-registry and lesson chunks; this phase preserves the current architecture and does not silently claim a bundle-size redesign. Full browser-suite rerun remains optional after the targeted D14 pass.
+Known limitation: the production build still reports the existing large authored-registry and lesson chunks; this phase preserves the current architecture and does not silently claim a bundle-size redesign. Full browser-suite rerun remains optional after the targeted D21 pass.
+
+## Phase 17 D15 validation inventory
+
+| D15 raw schema validation | Pass | Direct Ajv validation of all 11 generated D15 JSON packages returns zero failures; runtime registry contains 220 lessons. |
+| D15 prerequisite and ID audit | Pass | D15 IDs are unique, each non-initial lesson points to the preceding D15 lesson, and curriculum/dependency validators report no errors or cycles. |
+| D15 level inventory | Pass | Four levels are represented: Foundation (M01–M03), Intermediate (M04–M06), Marine Data Science (M07–M09) and Advanced Optional (M10–M11). |
+| D15 visual inventory | Pass | Eleven data-workflow visuals use existing semantic SVG primitives for reproducible workflow, cleaning lineage, scientific formats, statistics, time series, spatial grids, multidimensional profiles, uncertainty and role handoffs. |
+| D15 laboratory inventory | Pass | Six bounded kinds are authored: filtering, visualization, interpolation, time-series analysis, bathymetry and measurement uncertainty. |
+| D15 source inventory | Pass with human review queued | NOAA WOD, GEBCO, OBIS, Copernicus Marine, Argo, CF, xarray, GeoPandas and NetCDF official/technical records are embedded with scope and limitations. |
+| D15 dataset/license/checksum audit | Pass with human review queued | Two small CC BY 4.0 synthetic files and the existing four-row NOAA WOD teaching extract are locally documented with source status, limitations and SHA-256 values; no large external archive is bundled. |
+| D15 examples/notebook | Pass | Six Python scripts compile and run with local inputs; the notebook parses as JSON and uses no network or paid GPU service. |
+| D15 numerical/bilingual checks | Pass automated; human review queued | Eleven stored answers, formulas, units, English/Hinglish sections, objectives, terms, assessments, data statuses and boundaries are present; scientific and naturalness sign-off remains open. |
+| D15 browser surface | Pass | Targeted Playwright test passed for the lesson visual, filtering, interpolation and uncertainty laboratories; full browser suite remains optional. |
 
 ## Phase 15 D20 validation inventory
 
@@ -208,10 +248,76 @@ Known limitation: the production build still reports the existing large authored
 
 ## Audit results
 
-- D20 audit: 11 lesson files, 209 total lesson records after D14 integration, no duplicate IDs, no missing lesson prerequisites, 11 visual types, four laboratory kinds, one observed dataset and all D20 lesson references marked `checked`.
+- D15/D20 audit: 220 total lesson records after D15 integration, no duplicate IDs, no missing lesson prerequisites, 11 D15 visual records, six D15 laboratory kinds, one observed D15 dataset plus two synthetic files, and all D15 lesson references marked `checked`.
 - Focused Playwright rerun after locator correction: D20 research workspace test passed.
 
 ## Required next validation
 
-Before release, human-review the 209 authored packages across D01 through D14 and D16 through D20, including the five original reference packages. For D14, map source passages to claims, verify metric arithmetic and leakage guidance, inspect dataset licenses, review marine application and non-autonomy wording, and complete the natural Hinglish, keyboard/screen-reader and reduced-motion audit alongside earlier department gates. Perform the target MacBook Air quota/interrupted-download audit. Only after these review gates are recorded should D15 begin.
+Before release, human-review all 264 authored packages across D01 through D24, including the five original reference packages. For D24, map official source passages to role, programme, scholarship, employer and financial claims; verify numerical arithmetic, date/budget language, degree compatibility, no-guarantee boundaries and laboratory limitations, and complete the natural Hinglish, keyboard/screen-reader and reduced-motion audit alongside the still-open D01–D23 gates. Perform the target MacBook Air quota/interrupted-download audit. Only after these review gates are recorded should D25 begin.
+
+## Phase 18 D21 validation inventory
+
+| Validation area | Result | Notes |
+|---|---|---|
+| D21 raw schema validation | Pass | Direct Ajv validation of all 11 generated D21 JSON packages returns zero failures; runtime registry contains 231 lessons after the final test rerun. |
+| D21 prerequisite and ID audit | Pass | D21 IDs are unique, each non-initial lesson points to the preceding D21 lesson, and curriculum/dependency validators report no errors or cycles. |
+| D21 level inventory | Pass | Four levels are represented: Explorer (M01–M03), Practitioner (M04–M06), Specialist (M07–M09) and Researcher (M10–M11). |
+| D21 visual inventory | Pass | Eleven original astronomy SVG surfaces cover cosmic scale, radiation/spectroscopy, Solar System, orbits, stellar populations, coordinates, HR reasoning, cosmology, astronomy data, indirect inference and astrobiology. |
+| D21 laboratory inventory | Pass | Six bounded local adapters cover scale conversion, spectroscopy, Solar System/orbit comparison, celestial coordinates, HR diagrams and synthetic astronomy-data/AI audit. |
+| D21 source inventory | Pass with human review queued | NASA Solar System, universe, electromagnetics, instruments, spectroscopy, HR, galaxies, archive and glossary pages, IAU Resolution B1, USNO coordinate/celestial-navigation pages and ESA Gaia archive are embedded with scope and limitations. |
+| D21 dataset/license audit | Pass with human review queued | Five-row `content/data/D21-astronomy-synthetic.csv` is explicitly illustrative and CC BY 4.0 locally documented; no real archive rows are bundled. SHA-256 is recorded and still needs human license/provenance review. |
+| D21 examples/notebook | Pass | Six standard-library Python scripts run offline and the notebook parses as JSON; no cloud, telescope connection or paid GPU is required. |
+| D21 numerical/bilingual checks | Pass automated; human review queued | Eleven stored answers, formulas, units, English/Hinglish sections, objectives, terms, assessments and evidence-status boundaries are present; astronomy sign-off remains open. |
+| D21 browser surface | Pass | Targeted Playwright test covers scale, radiation, Solar System, orbit, celestial coordinates, HR, astronomy-data and astrobiology visuals/labs. |
+
+Known limitation for D21: all astronomy claims, constants, source passages, coordinate/orbit equations, cosmology wording, object-status labels, dataset terms, bilingual phrasing, accessibility and marine/celestial-navigation boundaries remain `needs-verification` until human review. The astronomy surfaces are not ephemerides, telescope controls, discovery validators, navigation tools or operational mission planners.
+
+## Phase 19 D22 validation inventory
+
+| Validation area | Result | Notes |
+|---|---|---|
+| D22 raw schema validation | Pass | Direct Ajv validation of all 11 generated D22 JSON packages returns zero failures; runtime registry contains 242 lesson records after generation. |
+| D22 prerequisite and ID audit | Pass | D22 IDs are unique, each non-initial lesson points to the preceding D22 lesson, and curriculum/dependency validators report no errors or cycles. |
+| D22 level inventory | Pass | Four levels are represented: Explorer (M01–M03), Practitioner (M04–M06), Specialist (M07–M09) and Researcher (M10–M11). |
+| D22 visual inventory | Pass | Eleven original aviation SVG surfaces cover aircraft history, four forces, systems, airfoils, propulsion, navigation/weather, stability/control, instruments, safety and research. |
+| D22 laboratory inventory | Pass | Five bounded local adapters cover four-forces balance, airfoil/angle of attack, flight-instrument interpretation, control-surface moments and simplified flight principles. |
+| D22 source inventory | Pass with human review queued | NASA aeronautics, NASA Glenn, FAA weather/ATM/ACS, ICAO safety-management and DGCA personnel/AME records are embedded with jurisdiction and limitations. |
+| D22 portfolio validation | Pass | The aviation evidence portfolio validates as a practical-project record with seven deliverables and explicit non-operational boundary. |
+| D22 numerical/bilingual checks | Pass automated; human review queued | Eleven stored answers, formulas, units, English/Hinglish sections, objectives, terms, assessments and professional/safety boundaries are present; aeronautical sign-off remains open. |
+| D22 browser surface | Pass | Targeted D22 route coverage and the full 34-test shell suite verify aviation visual and laboratory rendering, prior department regression surfaces, responsive layout, keyboard labels and offline behavior. |
+
+Known limitation for D22: all aeronautical claims, constants, source passages, force/airfoil/instrument equations, weather/ATM and licensing wording, bilingual phrasing, accessibility and aviation/marine boundaries remain `needs-verification` until human review. The aviation surfaces are not certified flight training, aircraft or UAV operation, airspace clearance, maintenance authorization, flight-test approval or autonomous-vehicle safety cases.
+
+## Phase 20 D23 validation inventory
+
+| Validation area | Result | Notes |
+|---|---|---|
+| D23 raw schema validation | Pass | Direct Ajv validation of all 11 generated D23 JSON packages returns zero failures; runtime registry contains 253 lesson records after generation. |
+| D23 prerequisite and ID audit | Pass | D23 IDs are unique, each non-initial lesson points to the preceding D23 lesson, and curriculum/dependency validators report no errors or cycles. |
+| D23 level inventory | Pass | Four levels are represented: Explorer (M01–M03), Practitioner (M04–M06), Specialist (M07–M09) and Researcher (M10–M11). |
+| D23 visual inventory | Pass | Eleven original space-science SVG surfaces cover environments, orbit, launch, spacecraft systems, power/communications, attitude, navigation, payloads, planetary exploration, autonomy and mission design. |
+| D23 laboratory inventory | Pass | Four bounded local adapters cover circular-orbit trends, satellite-coverage proxy, attitude-control response and planetary mission architecture. |
+| D23 source inventory | Pass with human review queued | NASA, ESA, ISRO and JAXA official source records are embedded with mission-status scope and non-operational limitations. |
+| D23 portfolio validation | Pass | The space evidence portfolio validates as a practical-project record with seven deliverables and explicit launch/spacecraft/crew/autonomy boundaries. |
+| D23 numerical/bilingual checks | Pass automated; human review queued | Eleven stored answers, formulas, units, English/Hinglish sections, objectives, terms, assessments and mission/safety boundaries are present; space-science sign-off remains open. |
+| D23 browser surface | Pass | Targeted D23 route coverage and the full 35-test shell suite verify orbit, coverage, attitude, planetary-mission and mission-design visuals/laboratories plus responsive, keyboard and offline behavior. |
+
+Known limitation for D23: all space-science claims, mission-status dates, constants, orbital/propulsion/telemetry equations, payload/product wording, AI/autonomy language, bilingual phrasing, accessibility and space/marine boundaries remain `needs-verification` until human review. The space surfaces are not launch plans, spacecraft command interfaces, mission-operation tools, crew training, landing guidance or autonomous-vehicle safety cases.
+
+## Phase 21 D24 validation inventory
+
+| Validation area | Result | Notes |
+|---|---|---|
+| D24 raw schema validation | Pass | Direct Ajv validation of all 11 generated D24 JSON packages returns zero failures; runtime registry contains 264 lesson records after generation. |
+| D24 prerequisite and ID audit | Pass | D24 IDs are unique, each non-initial lesson points to the preceding D24 lesson, and curriculum/dependency validators report no errors or cycles. |
+| D24 level inventory | Pass | Four levels are represented: Explorer (M01–M03), Practitioner (M04–M06), Specialist (M07–M09) and Researcher (M10–M11). |
+| D24 career inventory | Pass | Twelve requested profiles are present: hydrographic surveyor, offshore survey engineer, subsea positioning specialist, AUV operator, ROV pilot technician, oceanographic technician, marine GIS specialist, remote sensing scientist, marine robotics engineer, submersible operations specialist, marine AI engineer and marine data scientist. |
+| D24 study/funding inventory | Pass with human review queued | Twelve study-programme records cover India, Germany, Japan, Canada, Europe and the UK; MEXT, DAAD, Erasmus Mundus, GATE-based and supervisor-funded routes are source-dated and explicitly non-guaranteed. |
+| D24 organization inventory | Pass with human review queued | OceanX, WHOI, MBARI, Schmidt Ocean Institute, NIOT, CSIR-NIO, INCOIS, NCPOR, ISRO, Fugro, Oceaneering and Kongsberg Discovery records carry official source candidates and scope notes. |
+| D24 visual/laboratory inventory | Pass | Eleven original career-planning SVG surfaces and `LAB-D24-RUNWAY` use bounded local state, static visual fallback and declared-input limits; no salary or investment-return model is included. |
+| D24 portfolio validation | Pass | The D24 evidence portfolio validates as a practical-project record with seven deliverables and explicit admissions, authorization and financial boundaries. |
+| D24 numerical/bilingual checks | Pass automated; human review queued | Eleven stored answers, formulas, units, English/Hinglish sections, objectives, terms, assessments and no-guarantee boundaries are present; career/admissions/financial sign-off remains open. |
+| D24 browser surface | Pass | Targeted D24 route and the full 36-test shell suite verify role profiles, skill gap, study/funding, roadmaps, optional tracks, bounded finance controls and responsive/offline regression behavior. |
+
+Known limitation for D24: all role responsibilities, physical requirements, qualification language, programme compatibility, scholarship coverage/deadlines, employer signals, source dates, cost assumptions, translations, accessibility and financial boundaries remain `needs-verification` until human review. The explorer is not admissions advice, a recruiter, a certification provider, a salary forecast, an investment tool or professional operational authorization.
 

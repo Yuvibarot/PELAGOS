@@ -7200,7 +7200,7 @@
               ]
             },
             {
-              "id": "D08-L3-M09",
+              "id": "D08-L4-M09",
               "name": "Multi-Sensor Perception",
               "difficulty": "advanced",
               "estimatedStudyHours": 48,
@@ -7233,11 +7233,11 @@
               ],
               "chapters": [
                 {
-                  "id": "D08-L3-M09-C01",
+                  "id": "D08-L4-M09-C01",
                   "title": "Multi-Sensor Perception: integrated concepts and evidence",
                   "lessons": [
                     {
-                      "id": "D08-L3-M09-C01-L01",
+                      "id": "D08-L4-M09-C01-L01",
                       "title": "Multi-Sensor Perception: foundations and evidence",
                       "status": "blueprint",
                       "difficulty": "advanced",
@@ -7295,7 +7295,7 @@
                 "FOUNDATION-QUANTITIES-UNITS",
                 "FOUNDATION-OBSERVATION-LITERACY",
                 "FOUNDATION-RESEARCH-ETHICS",
-                "D08-L3-M09-C01-L01"
+                "D08-L4-M09-C01-L01"
               ],
               "careerRelevance": [
                 {
@@ -7334,7 +7334,7 @@
                         "FOUNDATION-QUANTITIES-UNITS",
                         "FOUNDATION-OBSERVATION-LITERACY",
                         "FOUNDATION-RESEARCH-ETHICS",
-                        "D08-L3-M09-C01-L01"
+                        "D08-L4-M09-C01-L01"
                       ],
                       "learningObjectives": [
                         "Explain the central purpose and vocabulary of Marine Autonomy Research.",

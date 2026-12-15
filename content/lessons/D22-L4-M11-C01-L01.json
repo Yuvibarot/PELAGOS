@@ -1,0 +1,685 @@
+{
+  "contentType": "lesson",
+  "id": "D22-L4-M11-C01-L01",
+  "title": {
+    "en": "Aeronautical Research Reading and Career Portfolio",
+    "hinglish": "Aeronautical research reading aur career portfolio"
+  },
+  "departmentId": "D22",
+  "levelId": "D22-L4",
+  "moduleId": "D22-L4-M11",
+  "chapterId": "D22-L4-M11-C01",
+  "status": "needs-verification",
+  "difficulty": "research",
+  "estimatedMinutes": 85,
+  "prerequisites": [
+    {
+      "id": "D22-L4-M10-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D22 lesson supplies the aircraft, force, systems, aerodynamics, navigation, control or evidence vocabulary needed here.",
+        "hinglish": "Preceding D22 lesson yahan aircraft, force, systems, aerodynamics, navigation, control ya evidence vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Aeronautical Research Reading and Career Portfolio using a unit-aware concept, a system or observation method and an explicit limitation.",
+      "hinglish": "Aeronautical research reading aur career portfolio ko unit-aware concept, system ya observation method aur explicit limitation ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is measured, calculated, modelled or regulated.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity measured, calculated, modelled ya regulated hai."
+    },
+    {
+      "en": "Connect the topic to marine exploration or an aviation career while naming the professional boundary.",
+      "hinglish": "Topic ko marine exploration ya aviation career se connect karo aur professional boundary name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Read aeronautical claims critically and assemble a portfolio that distinguishes pilot licensing, aeronautical engineering, avionics, UAV technology and aviation research careers. This researcher lesson keeps physics, measurement, model assumptions, professional training and operational boundaries visible.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Read aeronautical claims critically and assemble a portfolio that distinguishes pilot licensing, aeronautical engineering, avionics, UAV technology and aviation research careers.",
+            "A strong aeronautical reading record identifies the research question, vehicle or flow regime, measurement system, model, validation set, uncertainty, operating envelope and conclusion boundary. A pilot is trained and licensed to operate within a regulated scope; an aeronautical engineer designs or analyses systems; an avionics engineer develops and verifies electronics and software; a maintenance or technical professional works under approved organizational procedures; and a research scientist frames questions and evidence. These paths can collaborate without being interchangeable."
+          ],
+          "bullets": [
+            "Define the reference frame, unit and aircraft or flow condition before interpreting a result.",
+            "Separate measured quantity, derived estimate, simplified model, operational rule and professional qualification."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems and uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence may come from an instrument, wind-tunnel or flight-test record, simulation, certification document, weather product or research paper. The sensor, calibration, time, reference frame, configuration and uncertainty remain part of the result.",
+            "Model boundary: A portfolio or paper-reading template demonstrates evidence habits; it does not award a licence, engineering authority, employer eligibility or professional competence."
+          ],
+          "bullets": [
+            "A clean diagram or instrument display is not automatically a validated measurement.",
+            "A simulator can build intuition without authorizing an aircraft, UAV, pilot, engineer or air-traffic decision."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: aviation skills can support airborne oceanography, coastal mapping, search-and-rescue research, weather observation and logistics, while marine-domain competence remains essential for interpreting the ocean target.",
+            "The transferable habit is systems thinking: connect vehicle physics, sensor data, environmental conditions, human roles and evidence before making a claim."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary and next practice",
+          "paragraphs": [
+            "A portfolio or paper-reading template demonstrates evidence habits; it does not award a licence, engineering authority, employer eligibility or professional competence.",
+            "When a topic touches flight, maintenance, airspace, weather or safety, use the applicable regulator, approved organization and supervised training pathway. This platform remains an academic primer."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Aeronautical claims ko critically padho aur pilot licensing, aeronautical engineering, avionics, UAV technology aur aviation research careers ko distinguish karta portfolio banao. Yeh researcher lesson physics, measurement, model assumptions, professional training aur operational boundaries ko visible rakhta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Aeronautical claims ko critically padho aur pilot licensing, aeronautical engineering, avionics, UAV technology aur aviation research careers ko distinguish karta portfolio banao.",
+            "Strong aeronautical reading record research question, vehicle ya flow regime, measurement system, model, validation set, uncertainty, operating envelope aur conclusion boundary identify karta hai. Pilot regulated scope ke andar operate karne ke liye trained aur licensed hota hai; aeronautical engineer systems design ya analyse karta hai; avionics engineer electronics aur software develop aur verify karta hai; maintenance ya technical professional approved organizational procedures ke under work karta hai; aur research scientist questions aur evidence frame karta hai. Yeh paths collaborate kar sakte hain par interchangeable nahi hain."
+          ],
+          "bullets": [
+            "Result interpret karne se pehle reference frame, unit aur aircraft ya flow condition define karo.",
+            "Measured quantity, derived estimate, simplified model, operational rule aur professional qualification ko separate rakho."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Method, systems aur uncertainty",
+          "paragraphs": [
+            "Aeronautical evidence instrument, wind-tunnel ya flight-test record, simulation, certification document, weather product ya research paper se aa sakta hai. Sensor, calibration, time, reference frame, configuration aur uncertainty result ka part rehte hain.",
+            "Model boundary: Portfolio ya paper-reading template evidence habits demonstrate karta hai; licence, engineering authority, employer eligibility ya professional competence award nahi karta."
+          ],
+          "bullets": [
+            "Clean diagram ya instrument display automatically validated measurement nahi hota.",
+            "Simulator intuition build kar sakta hai par aircraft, UAV, pilot, engineer ya air-traffic decision authorize nahi karta."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Marine connection: aviation skills airborne oceanography, coastal mapping, search-and-rescue research, weather observation aur logistics support kar sakti hain, par ocean target interpret karne ke liye marine-domain competence essential rehti hai.",
+            "Transferable habit systems thinking hai: claim se pehle vehicle physics, sensor data, environmental conditions, human roles aur evidence ko connect karo."
+          ]
+        },
+        {
+          "id": "boundary",
+          "heading": "Professional boundary aur next practice",
+          "paragraphs": [
+            "Portfolio ya paper-reading template evidence habits demonstrate karta hai; licence, engineering authority, employer eligibility ya professional competence award nahi karta.",
+            "Flight, maintenance, airspace, weather ya safety topic ke liye applicable regulator, approved organization aur supervised training pathway use karo. Yeh platform academic primer hi hai."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "airfoil",
+      "definition": {
+        "en": "A wing or blade cross-section used to study the flow and force response of a surface.",
+        "hinglish": "A wing or blade cross-section used to study the flow and force response of a surface."
+      }
+    },
+    {
+      "term": "angle of attack",
+      "definition": {
+        "en": "The angle between a reference chord line and the relative flow direction.",
+        "hinglish": "The angle between a reference chord line and the relative flow direction."
+      }
+    },
+    {
+      "term": "airspeed",
+      "definition": {
+        "en": "Speed of an aircraft relative to the surrounding air, distinct from ground speed.",
+        "hinglish": "Speed of an aircraft relative to the surrounding air, distinct from ground speed."
+      }
+    },
+    {
+      "term": "avionics",
+      "definition": {
+        "en": "Electronic systems used for communication, navigation, sensing, display and control.",
+        "hinglish": "Electronic systems used for communication, navigation, sensing, display and control."
+      }
+    },
+    {
+      "term": "inertial navigation",
+      "definition": {
+        "en": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time.",
+        "hinglish": "Navigation based on measured acceleration and rotation, with errors that can accumulate over time."
+      }
+    },
+    {
+      "term": "stability",
+      "definition": {
+        "en": "The tendency of a vehicle to resist a disturbance or develop a restoring response.",
+        "hinglish": "The tendency of a vehicle to resist a disturbance or develop a restoring response."
+      }
+    },
+    {
+      "term": "flight control surface",
+      "definition": {
+        "en": "An aerodynamic surface that changes a force or moment to influence aircraft motion.",
+        "hinglish": "An aerodynamic surface that changes a force or moment to influence aircraft motion."
+      }
+    },
+    {
+      "term": "safety management system",
+      "definition": {
+        "en": "An organized approach to identifying hazards, managing risk and improving safety performance.",
+        "hinglish": "An organized approach to identifying hazards, managing risk and improving safety performance."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D22-M11-RE",
+      "latex": "Re=\\frac{\\rho V c}{\\mu}",
+      "caption": {
+        "en": "Reynolds number as a flow-regime comparison.",
+        "hinglish": "Reynolds number as a flow-regime comparison."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "Re",
+          "name": {
+            "en": "Reynolds number",
+            "hinglish": "Reynolds number"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "Ratio comparing inertial and viscous effects.",
+            "hinglish": "Inertial aur viscous effects ka comparison ratio."
+          }
+        },
+        {
+          "symbol": "\\rho",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "Fluid density.",
+            "hinglish": "Fluid density."
+          }
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "en": "speed",
+            "hinglish": "speed"
+          },
+          "unit": "m/s",
+          "meaning": {
+            "en": "Characteristic flow speed.",
+            "hinglish": "Characteristic flow speed."
+          }
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "en": "length scale",
+            "hinglish": "length scale"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "Characteristic chord or body length.",
+            "hinglish": "Characteristic chord ya body length."
+          }
+        },
+        {
+          "symbol": "\\mu",
+          "name": {
+            "en": "dynamic viscosity",
+            "hinglish": "dynamic viscosity"
+          },
+          "unit": "Pa·s",
+          "meaning": {
+            "en": "Dynamic viscosity.",
+            "hinglish": "Dynamic viscosity."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D22-M11",
+      "title": {
+        "en": "Reynolds-number screening",
+        "hinglish": "Reynolds-number screening"
+      },
+      "knownValues": [
+        {
+          "en": "Density",
+          "hinglish": "ρ = 1.225 kg/m³"
+        },
+        {
+          "en": "Speed",
+          "hinglish": "V = 30 m/s"
+        },
+        {
+          "en": "Length",
+          "hinglish": "c = 0.5 m"
+        },
+        {
+          "en": "Viscosity",
+          "hinglish": "μ = 1.8 × 10⁻⁵ Pa·s"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Multiply numerator",
+          "hinglish": "ρVc = 1.225 × 30 × 0.5 = 18.375"
+        },
+        {
+          "en": "Divide",
+          "hinglish": "Re = 18.375 / 0.000018 = 1,020,833"
+        },
+        {
+          "en": "Report",
+          "hinglish": "Re ≈ 1.02 × 10⁶"
+        }
+      ],
+      "result": {
+        "en": "Re ≈ 1.02 × 10⁶",
+        "hinglish": "Re ≈ 1.02 × 10⁶"
+      },
+      "interpretation": {
+        "en": "The number supports similarity reasoning, not a complete transition or stall prediction.",
+        "hinglish": "Number similarity reasoning support karta hai, complete transition ya stall prediction nahi."
+      },
+      "significantFigures": {
+        "en": "Keep fluid, length scale, temperature and reference condition visible.",
+        "hinglish": "Keep fluid, length scale, temperature and reference condition visible."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D22-M11",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to connect an aeronautical mechanism to its measurement, model and professional boundary.",
+        "hinglish": "Visual ko aeronautical mechanism ko measurement, model aur professional boundary se connect karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Aeronautical research and careers",
+        "hinglish": "Aeronautical research and careers"
+      },
+      "altText": {
+        "en": "Simplified Aeronautical Research Reading and Career Portfolio aviation visual.",
+        "hinglish": "Aeronautical research reading aur career portfolio ka simplified aviation visual."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; aviation source scope is listed in lesson references.",
+      "animationId": "ANIM-D22-RESEARCH"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D22-RESEARCH",
+      "type": "aviation-research",
+      "title": {
+        "en": "Aeronautical research and careers",
+        "hinglish": "Aeronautical research and careers"
+      },
+      "mechanism": {
+        "en": "Research turns a design question into evidence while separating pilot licensing, engineering competence and technical support roles.",
+        "hinglish": "Research turns a design question into evidence while separating pilot licensing, engineering competence and technical support roles."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D22-RESEARCH-F1",
+          "label": {
+            "en": "question",
+            "hinglish": "question"
+          },
+          "detail": {
+            "en": "question: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "question: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D22-RESEARCH-F2",
+          "label": {
+            "en": "discipline",
+            "hinglish": "discipline"
+          },
+          "detail": {
+            "en": "discipline: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "discipline: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D22-RESEARCH-F3",
+          "label": {
+            "en": "evidence",
+            "hinglish": "evidence"
+          },
+          "detail": {
+            "en": "evidence: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "evidence: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D22-RESEARCH-F4",
+          "label": {
+            "en": "role",
+            "hinglish": "role"
+          },
+          "detail": {
+            "en": "role: identify the physical quantity, information flow or evidence boundary shown in this frame.",
+            "hinglish": "role: is frame mein physical quantity, information flow ya evidence boundary identify karo."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use a static frame or step controls; continuous animation is optional.",
+        "hinglish": "Static frame ya step controls use karo; continuous animation optional hai."
+      },
+      "staticFallback": {
+        "en": "This original SVG is schematic and is not a flight display, aircraft procedure, certified simulator or operational decision aid.",
+        "hinglish": "Yeh original SVG schematic hai; yeh flight display, aircraft procedure, certified simulator ya operational decision aid nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Aircraft configurations, atmospheric conditions and control laws vary; this visual uses a declared teaching abstraction.",
+          "hinglish": "Aircraft configurations, atmospheric conditions aur control laws vary karte hain; visual declared teaching abstraction use karta hai."
+        },
+        {
+          "en": "A real aviation claim requires an applicable aircraft manual, regulator or validated engineering source.",
+          "hinglish": "Real aviation claim ke liye applicable aircraft manual, regulator ya validated engineering source chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [],
+  "applications": [
+    {
+      "en": "Marine connection: aviation skills can support airborne oceanography, coastal mapping, search-and-rescue research, weather observation and logistics, while marine-domain competence remains essential for interpreting the ocean target.",
+      "hinglish": "Marine connection: aviation skills airborne oceanography, coastal mapping, search-and-rescue research, weather observation aur logistics support kar sakti hain, par ocean target interpret karne ke liye marine-domain competence essential rehti hai."
+    },
+    {
+      "en": "Use this idea with marine instruments, sonar, hydrographic surveys, satellite observations and autonomous vehicles only after checking domain assumptions and qualified oversight.",
+      "hinglish": "Is idea ko marine instruments, sonar, hydrographic surveys, satellite observations aur autonomous vehicles ke saath use karne se pehle domain assumptions aur qualified oversight check karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger and approved technical documentation.",
+      "hinglish": "Aircraft structure, airfoil, propulsion, pitot-static system, inertial sensors, GNSS, avionics display, control surfaces, data logger aur approved technical documentation."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "Airspeed, heading and altitude are simply what a display says.",
+        "hinglish": "Airspeed, heading aur altitude sirf display par jo dikh raha hai wahi hote hain."
+      },
+      "correction": {
+        "en": "A display is an estimate produced by sensors, calibration, models, reference frames and software; it needs context and fault awareness.",
+        "hinglish": "Display sensors, calibration, models, reference frames aur software se bani estimate hai; context aur fault awareness chahiye."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A simulator or a certificate page makes a learner ready to operate an aircraft.",
+        "hinglish": "Simulator ya certificate page learner ko aircraft operate karne ke liye ready bana deta hai."
+      },
+      "correction": {
+        "en": "Operational readiness requires aircraft-specific, supervised, regulated training and authorization; PELAGOS teaches concepts only.",
+        "hinglish": "Operational readiness ke liye aircraft-specific, supervised, regulated training aur authorization chahiye; PELAGOS sirf concepts teach karta hai."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Numerical examples use declared teaching constants and simplified models; they are not aircraft-specific performance data.",
+      "hinglish": "Numerical examples declared teaching constants aur simplified models use karte hain; yeh aircraft-specific performance data nahi hain."
+    },
+    {
+      "en": "Aviation rules, licences, weather products and technical standards are jurisdiction- and date-sensitive and require current official verification.",
+      "hinglish": "Aviation rules, licences, weather products aur technical standards jurisdiction aur date-sensitive hain; current official verification chahiye."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "A portfolio or paper-reading template demonstrates evidence habits; it does not award a licence, engineering authority, employer eligibility or professional competence.",
+      "hinglish": "Portfolio ya paper-reading template evidence habits demonstrate karta hai; licence, engineering authority, employer eligibility ya professional competence award nahi karta."
+    },
+    {
+      "en": "All D22 packages remain needs-verification until human review checks aeronautical claims, equations, source passages, translations, accessibility, aviation safety and marine-boundary wording.",
+      "hinglish": "Aeronautical claims, equations, source passages, translations, accessibility, aviation safety aur marine-boundary wording human review hone tak sab D22 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Pilot",
+      "classification": "Specialist-only",
+      "reason": {
+        "en": "Requires supervised, accredited flight training, medical and regulatory pathways outside PELAGOS.",
+        "hinglish": "Pilot banne ke liye supervised, accredited flight training, medical aur regulatory pathways chahiye; PELAGOS unka substitute nahi hai."
+      }
+    },
+    {
+      "role": "Aeronautical Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses mechanics, fluids, structures, propulsion, stability, testing and evidence-based design.",
+        "hinglish": "Mechanics, fluids, structures, propulsion, stability, testing aur evidence-based design use karta hai."
+      }
+    },
+    {
+      "role": "Avionics / Flight-Systems Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses sensors, navigation, control, data buses, software assurance and verification.",
+        "hinglish": "Sensors, navigation, control, data buses, software assurance aur verification use karta hai."
+      }
+    },
+    {
+      "role": "UAV / Autonomy Engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Uses aircraft dynamics, embedded systems, perception, mission planning and risk analysis.",
+        "hinglish": "Aircraft dynamics, embedded systems, perception, mission planning aur risk analysis use karta hai."
+      }
+    },
+    {
+      "role": "Marine Scientist or Survey Engineer",
+      "classification": "Optional",
+      "reason": {
+        "en": "Supports aerial observation, remote sensing, logistics and interpreting aircraft-collected data.",
+        "hinglish": "Aerial observation, remote sensing, logistics aur aircraft-collected data interpretation ko support karta hai."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D22-M11-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Aeronautical Research Reading and Career Portfolio.",
+        "hinglish": "Aeronautical research reading aur career portfolio ka worked-example result calculate karo."
+      },
+      "answer": 1020833,
+      "unit": "dimensionless",
+      "tolerance": 1020.833,
+      "explanation": {
+        "en": "The number supports similarity reasoning, not a complete transition or stall prediction.",
+        "hinglish": "Number similarity reasoning support karta hai, complete transition ya stall prediction nahi."
+      },
+      "difficulty": "research",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "ASSESS-D22-M11-BOUNDARY",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one evidence limitation and one professional boundary for this aviation topic.",
+        "hinglish": "Is aviation topic ki ek evidence limitation aur ek professional boundary name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer identifies assumptions, source scope, uncertainty, aircraft-specific data, regulator or supervised-training requirements.",
+        "hinglish": "Strong answer assumptions, source scope, uncertainty, aircraft-specific data, regulator ya supervised-training requirements identify karta hai."
+      },
+      "difficulty": "research",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Aircraft science connects atmosphere, forces, propulsion, systems, navigation, control, instrumentation and human responsibility.",
+      "A simplified equation or display is useful only with its reference frame, unit, assumptions, uncertainty and applicability boundary.",
+      "Pilot licensing, engineering, avionics, UAV technology and safety roles are related but not interchangeable."
+    ],
+    "hinglish": [
+      "Aircraft science atmosphere, forces, propulsion, systems, navigation, control, instrumentation aur human responsibility ko connect karti hai.",
+      "Simplified equation ya display tabhi useful hai jab uska reference frame, unit, assumptions, uncertainty aur applicability boundary visible ho.",
+      "Pilot licensing, engineering, avionics, UAV technology aur safety roles related hain par interchangeable nahi."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D22-M11-1",
+      "front": {
+        "en": "Reference frame",
+        "hinglish": "Reference frame"
+      },
+      "back": {
+        "en": "State the frame, axis, time and unit before comparing aircraft or sensor values.",
+        "hinglish": "Compare karne se pehle frame, axis, time aur unit state karo."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M11-2",
+      "front": {
+        "en": "Model limit",
+        "hinglish": "Model limit"
+      },
+      "back": {
+        "en": "A portfolio or paper-reading template demonstrates evidence habits; it does not award a licence, engineering authority, employer eligibility or professional competence.",
+        "hinglish": "Portfolio ya paper-reading template evidence habits demonstrate karta hai; licence, engineering authority, employer eligibility ya professional competence award nahi karta."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    },
+    {
+      "id": "FC-D22-M11-3",
+      "front": {
+        "en": "Professional gate",
+        "hinglish": "Professional gate"
+      },
+      "back": {
+        "en": "Academic understanding does not equal a licence, airworthiness approval, clearance or operating authority.",
+        "hinglish": "Academic understanding licence, airworthiness approval, clearance ya operating authority ke equal nahi hoti."
+      },
+      "sourceRequirement": "Verify the cited aviation source, unit convention, assumptions and jurisdiction before publication; this record is educational and not operational guidance."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D22-NASA-AERODYNAMIC-FORCES",
+      "authority": "NASA Glenn Research Center",
+      "title": "Aerodynamic Forces",
+      "urlOrDoi": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aerodynamic-forces/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-AERODYNAMICS",
+        "D22-AIRFOIL"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA explanation of pressure integration, lift and drag components; real coefficients require geometry, flow conditions and validated methods.",
+        "hinglish": "NASA explanation of pressure integration, lift and drag components; real coefficients require geometry, flow conditions and validated methods."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D22-NASA-AIR-PROPERTIES",
+      "authority": "NASA Glenn Research Center",
+      "title": "Air Properties Definitions",
+      "urlOrDoi": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/air-properties-definitions/",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-ATMOSPHERE",
+        "D22-AERODYNAMICS"
+      ],
+      "scopeAndLimitations": {
+        "en": "Standard sea-level values and gas-property definitions for teaching; atmosphere varies with location, weather and altitude.",
+        "hinglish": "Standard sea-level values and gas-property definitions for teaching; atmosphere varies with location, weather and altitude."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D22-NASA-UAS",
+      "authority": "NASA Jet Propulsion Laboratory",
+      "title": "Unmanned Aircraft Systems",
+      "urlOrDoi": "https://robotics.jpl.nasa.gov/how-we-do-it/systems/unmanned-aircraft-systems-uas/",
+      "sourceType": "technical-doc",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D22-UAV",
+        "D22-AI"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA research UAS overview for autonomy, navigation and constrained onboard computing; it is not an authorization or operator-training standard.",
+        "hinglish": "NASA research UAS overview for autonomy, navigation and constrained onboard computing; it is not an authorization or operator-training standard."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D22 authored batch: NASA, FAA, ICAO and DGCA source pages were checked for scope. Human aeronautics, licensing, safety, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D17-L1-M01-C01-L01",
+    "D18-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D14-L1-M01-C01-L01",
+    "D21-L2-M04-C01-L01"
+  ]
+}

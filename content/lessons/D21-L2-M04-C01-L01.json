@@ -1,0 +1,738 @@
+{
+  "contentType": "lesson",
+  "id": "D21-L2-M04-C01-L01",
+  "title": {
+    "en": "Orbits and Gravitation: Kepler to Marine Celestial Navigation",
+    "hinglish": "Orbits aur gravitation: Kepler se marine celestial navigation tak"
+  },
+  "departmentId": "D21",
+  "levelId": "D21-L2",
+  "moduleId": "D21-L2-M04",
+  "chapterId": "D21-L2-M04-C01",
+  "status": "needs-verification",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 50,
+  "prerequisites": [
+    {
+      "id": "D21-L1-M03-C01-L01",
+      "kind": "lesson",
+      "reason": {
+        "en": "The preceding D21 lesson supplies the scale, radiation, orbit, coordinate, stellar or data vocabulary needed here.",
+        "hinglish": "Preceding D21 lesson yahan required scale, radiation, orbit, coordinate, stellar ya data vocabulary supply karta hai."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "en": "Explain Orbits and Gravitation: Kepler to Marine Celestial Navigation with a unit-aware concept, an observation method and an evidence-status distinction.",
+      "hinglish": "Orbits aur gravitation: Kepler se marine celestial navigation tak ko unit-aware concept, observation method aur evidence-status distinction ke saath explain karo."
+    },
+    {
+      "en": "Work through the numerical example and identify which quantity is observed, calculated, modelled or hypothesized.",
+      "hinglish": "Numerical example solve karke identify karo ki kaunsi quantity observed, calculated, modelled ya hypothesized hai."
+    },
+    {
+      "en": "Connect the astronomy idea to marine exploration while naming one limitation and one source requirement.",
+      "hinglish": "Astronomy idea ko marine exploration se connect karo aur ek limitation aur ek source requirement name karo."
+    }
+  ],
+  "language": {
+    "en": {
+      "introduction": "Derive the intuition behind Kepler’s laws and Newtonian gravitation, then connect celestial coordinates and time to marine observation without presenting an operational navigation method. This practitioner lesson separates an observation, a calculation, a model result and a hypothesis before connecting the topic to marine exploration.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept and evidence foundation",
+          "paragraphs": [
+            "Derive the intuition behind Kepler’s laws and Newtonian gravitation, then connect celestial coordinates and time to marine observation without presenting an operational navigation method.",
+            "Kepler’s laws describe empirical regularities: ellipses, equal areas and period–size relation. Newton’s law provides a force model, F = GMm/r², whose ideal two-body form explains why orbital speed and distance are linked. Celestial navigation uses observed altitude and predicted body coordinates to constrain position, but real work requires corrections, time standards, instruments, training and independent checks."
+          ],
+          "bullets": [
+            "Name the observable and its unit before naming an object or mechanism.",
+            "Use established, model-dependent, hypothesis and unknown as different evidence labels."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data and method",
+          "paragraphs": [
+            "Astronomical evidence can arrive as an image, spectrum, time series, catalogue row or coordinate. The instrument response, calibration, reference frame, time standard, archive version and uncertainty travel with the value.",
+            "Method note: The local orbit and altitude examples omit oblateness, refraction, tides, relativistic corrections, vessel motion and instrument error. They are scientific intuition, not route or position guidance."
+          ],
+          "bullets": [
+            "A clean visual is not automatically a calibrated observation.",
+            "An AI or physical model can organise evidence without becoming evidence by itself."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "For ocean work, celestial coordinates are a reference-frame lesson, not a replacement for GNSS, inertial or acoustic systems. A research expedition can compare astronomical, geodetic and onboard time references while keeping each measurement’s uncertainty visible.",
+            "The transferable habit is provenance: record when, where, in which frame, with which sensor and under which assumptions an observation was made."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "What the simplified model leaves out",
+          "paragraphs": [
+            "The local orbit and altitude examples omit oblateness, refraction, tides, relativistic corrections, vessel motion and instrument error. They are scientific intuition, not route or position guidance.",
+            "The browser laboratory, if present, is an educational simulator. It cannot control a telescope, certify a celestial fix, direct a vessel, validate a discovery or replace supervised professional training."
+          ]
+        }
+      ]
+    },
+    "hinglish": {
+      "introduction": "Kepler laws aur Newtonian gravitation ki intuition derive karo, phir celestial coordinates aur time ko marine observation se connect karo bina operational navigation method present kiye. Yeh practitioner lesson observation, calculation, model result aur hypothesis ko separate karke topic ko marine exploration se connect karta hai.",
+      "sections": [
+        {
+          "id": "concept",
+          "heading": "Concept aur evidence foundation",
+          "paragraphs": [
+            "Kepler laws aur Newtonian gravitation ki intuition derive karo, phir celestial coordinates aur time ko marine observation se connect karo bina operational navigation method present kiye.",
+            "Kepler laws empirical regularities describe karte hain: ellipses, equal areas aur period–size relation. Newton law force model deta hai, F = GMm/r², jiska ideal two-body form batata hai ki orbital speed aur distance linked hain. Celestial navigation observed altitude aur predicted body coordinates se position constrain karti hai, par real work ko corrections, time standards, instruments, training aur independent checks chahiye."
+          ],
+          "bullets": [
+            "Object ya mechanism name karne se pehle observable aur unit name karo.",
+            "Established, model-dependent, hypothesis aur unknown ko alag evidence labels ki tarah use karo."
+          ]
+        },
+        {
+          "id": "method",
+          "heading": "Observation, data aur method",
+          "paragraphs": [
+            "Astronomical evidence image, spectrum, time series, catalogue row ya coordinate ki form mein aa sakta hai. Instrument response, calibration, reference frame, time standard, archive version aur uncertainty value ke saath travel karte hain.",
+            "Method note: Local orbit aur altitude examples oblateness, refraction, tides, relativistic corrections, vessel motion aur instrument error omit karte hain. Yeh scientific intuition hai, route ya position guidance nahi."
+          ],
+          "bullets": [
+            "Clean visual automatically calibrated observation nahi hota.",
+            "AI ya physical model evidence organise kar sakta hai, khud evidence nahi ban jata."
+          ]
+        },
+        {
+          "id": "marine",
+          "heading": "Marine exploration connection",
+          "paragraphs": [
+            "Ocean work ke liye celestial coordinates reference-frame lesson hain, GNSS, inertial ya acoustic systems ka replacement nahi. Research expedition astronomical, geodetic aur onboard time references compare kar sakti hai aur har measurement ki uncertainty visible rakhti hai.",
+            "Transferable habit provenance hai: observation kab, kahan, kis frame mein, kis sensor se aur kin assumptions ke under bani, record karo."
+          ]
+        },
+        {
+          "id": "boundaries",
+          "heading": "Simplified model kya leave out karta hai",
+          "paragraphs": [
+            "Local orbit aur altitude examples oblateness, refraction, tides, relativistic corrections, vessel motion aur instrument error omit karte hain. Yeh scientific intuition hai, route ya position guidance nahi.",
+            "Browser laboratory educational simulator hai. Yeh telescope control, celestial fix certification, vessel direction, discovery validation ya supervised professional training replace nahi kar sakta."
+          ]
+        }
+      ]
+    }
+  },
+  "terminology": [
+    {
+      "term": "astronomical unit (AU)",
+      "definition": {
+        "en": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated.",
+        "hinglish": "A distance unit defined from the Earth–Sun scale; the exact definition and rounded teaching conversion must be stated."
+      }
+    },
+    {
+      "term": "light-year",
+      "definition": {
+        "en": "The distance light travels in one Julian year; it is a distance, not a time.",
+        "hinglish": "The distance light travels in one Julian year; it is a distance, not a time."
+      }
+    },
+    {
+      "term": "parsec",
+      "definition": {
+        "en": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years.",
+        "hinglish": "A distance unit tied to the parallax angle of one arcsecond; 1 pc is about 3.26 light-years."
+      }
+    },
+    {
+      "term": "spectroscopy",
+      "definition": {
+        "en": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source.",
+        "hinglish": "Measuring how radiation is distributed with wavelength or frequency to infer properties of a source."
+      }
+    },
+    {
+      "term": "celestial coordinates",
+      "definition": {
+        "en": "A reference description of sky position such as right ascension and declination or altitude and azimuth.",
+        "hinglish": "A reference description of sky position such as right ascension and declination or altitude and azimuth."
+      }
+    },
+    {
+      "term": "derived product",
+      "definition": {
+        "en": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading.",
+        "hinglish": "A value calculated from observations, calibration, a model or a retrieval rather than a direct detector reading."
+      }
+    },
+    {
+      "term": "hypothesis",
+      "definition": {
+        "en": "A proposed explanation that remains testable and distinct from an established observation.",
+        "hinglish": "A proposed explanation that remains testable and distinct from an established observation."
+      }
+    }
+  ],
+  "equations": [
+    {
+      "id": "EQ-D21-M04-GRAVITY",
+      "latex": "F=\frac{GMm}{r^2}",
+      "caption": {
+        "en": "Newtonian gravitational-force model for two point masses.",
+        "hinglish": "Newtonian gravitational-force model for two point masses."
+      },
+      "modelType": "standard",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": {
+            "en": "gravitational force",
+            "hinglish": "gravitational force"
+          },
+          "unit": "N",
+          "meaning": {
+            "en": "Magnitude of the idealized force.",
+            "hinglish": "Magnitude of the idealized force."
+          }
+        },
+        {
+          "symbol": "G",
+          "name": {
+            "en": "gravitational constant",
+            "hinglish": "gravitational constant"
+          },
+          "unit": "N m^2 kg^{-2}",
+          "meaning": {
+            "en": "Universal constant.",
+            "hinglish": "Universal constant."
+          }
+        },
+        {
+          "symbol": "M,m",
+          "name": {
+            "en": "masses",
+            "hinglish": "masses"
+          },
+          "unit": "kg",
+          "meaning": {
+            "en": "Central and orbiting masses.",
+            "hinglish": "Central and orbiting masses."
+          }
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "en": "separation",
+            "hinglish": "separation"
+          },
+          "unit": "m",
+          "meaning": {
+            "en": "Distance between mass centres.",
+            "hinglish": "Distance between mass centres."
+          }
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "EX-D21-M04",
+      "title": {
+        "en": "Idealized gravity force",
+        "hinglish": "Idealized gravity force"
+      },
+      "knownValues": [
+        {
+          "en": "M",
+          "hinglish": "5.97 × 10^24 kg"
+        },
+        {
+          "en": "m",
+          "hinglish": "1000 kg"
+        },
+        {
+          "en": "r",
+          "hinglish": "6.37 × 10^6 m"
+        },
+        {
+          "en": "G",
+          "hinglish": "6.674 × 10^-11 N m²/kg²"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Substitute",
+          "hinglish": "F = GMm/r²"
+        },
+        {
+          "en": "Evaluate",
+          "hinglish": "F ≈ 9.82 × 10^3 N"
+        },
+        {
+          "en": "Interpret",
+          "hinglish": "This is an idealized force magnitude near Earth’s surface."
+        }
+      ],
+      "result": {
+        "en": "9.82 × 10^3 N",
+        "hinglish": "9.82 × 10^3 N"
+      },
+      "interpretation": {
+        "en": "The result is a model check, not a vessel load, trajectory or navigation output.",
+        "hinglish": "The result is a model check, not a vessel load, trajectory or navigation output."
+      },
+      "significantFigures": {
+        "en": "Use three significant figures because the example inputs are rounded.",
+        "hinglish": "Use three significant figures because the example inputs are rounded."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "MEDIA-D21-M04",
+      "kind": "interactive-animation",
+      "purpose": {
+        "en": "Use the visual to distinguish a schematic mechanism from evidence and inference.",
+        "hinglish": "Visual ko schematic mechanism ko evidence aur inference se distinguish karne ke liye use karo."
+      },
+      "caption": {
+        "en": "Orbit as motion under gravity",
+        "hinglish": "Orbit as motion under gravity"
+      },
+      "altText": {
+        "en": "Simplified Orbits and Gravitation: Kepler to Marine Celestial Navigation astronomy visual.",
+        "hinglish": "Orbits aur gravitation: Kepler se marine celestial navigation tak ka simplified astronomy visual."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "sourceCredit": "PELAGOS original SVG surface; cited evidence scope is listed in lesson references.",
+      "animationId": "ANIM-D21-ORBIT"
+    }
+  ],
+  "animations": [
+    {
+      "id": "ANIM-D21-ORBIT",
+      "type": "physics-process",
+      "title": {
+        "en": "Orbit as motion under gravity",
+        "hinglish": "Orbit as motion under gravity"
+      },
+      "mechanism": {
+        "en": "Keplerian motion is a useful first model; real ephemerides include reference frames, perturbations, time scales and observation uncertainty.",
+        "hinglish": "Keplerian motion is a useful first model; real ephemerides include reference frames, perturbations, time scales and observation uncertainty."
+      },
+      "controls": [
+        "play",
+        "pause",
+        "restart",
+        "step-forward",
+        "step-back",
+        "speed"
+      ],
+      "frames": [
+        {
+          "id": "ANIM-D21-ORBIT-F1",
+          "label": {
+            "en": "position",
+            "hinglish": "position"
+          },
+          "detail": {
+            "en": "position: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "position: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 0
+        },
+        {
+          "id": "ANIM-D21-ORBIT-F2",
+          "label": {
+            "en": "velocity",
+            "hinglish": "velocity"
+          },
+          "detail": {
+            "en": "velocity: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "velocity: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 1
+        },
+        {
+          "id": "ANIM-D21-ORBIT-F3",
+          "label": {
+            "en": "period",
+            "hinglish": "period"
+          },
+          "detail": {
+            "en": "period: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "period: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 2
+        },
+        {
+          "id": "ANIM-D21-ORBIT-F4",
+          "label": {
+            "en": "model limits",
+            "hinglish": "model limits"
+          },
+          "detail": {
+            "en": "model limits: use the frame to state what is observed, calculated or assumed.",
+            "hinglish": "model limits: is frame se batao ki kya observe, calculate ya assume kiya gaya hai."
+          },
+          "value": 3
+        }
+      ],
+      "reducedMotion": {
+        "en": "Use the step controls or static frame; no continuous motion is needed to understand the relationship.",
+        "hinglish": "Step controls ya static frame use karo; relationship samajhne ke liye continuous motion zaroori nahi hai."
+      },
+      "staticFallback": {
+        "en": "The diagram is schematic and not a scale drawing, ephemeris, telescope image or navigation display.",
+        "hinglish": "Diagram schematic hai; yeh scale drawing, ephemeris, telescope image ya navigation display nahi hai."
+      },
+      "limitations": [
+        {
+          "en": "Frame labels are explanatory categories, not measurements.",
+          "hinglish": "Frame labels explanatory categories hain, measurements nahi."
+        },
+        {
+          "en": "A real observation requires instrument metadata, calibration, uncertainty, time and reference-frame information.",
+          "hinglish": "Real observation ko instrument metadata, calibration, uncertainty, time aur reference-frame information chahiye."
+        }
+      ]
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "LAB-D21-ORBITAL-MOTION",
+      "kind": "trigonometry",
+      "title": {
+        "en": "Orbital motion laboratory",
+        "hinglish": "Orbital motion laboratory"
+      },
+      "purpose": {
+        "en": "Move a point on a toy elliptical orbit and inspect the Keplerian period proxy.",
+        "hinglish": "Move a point on a toy elliptical orbit and inspect the Keplerian period proxy."
+      },
+      "instructions": [
+        {
+          "en": "Choose a semi-major axis and phase.",
+          "hinglish": "Choose a semi-major axis and phase."
+        },
+        {
+          "en": "Read the toy x/y position and period estimate.",
+          "hinglish": "Read the toy x/y position and period estimate."
+        },
+        {
+          "en": "Name one assumption that real ephemerides add.",
+          "hinglish": "Name one assumption that real ephemerides add."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "semiMajorAxis",
+          "label": {
+            "en": "Semi-major axis",
+            "hinglish": "Semi-major axis"
+          },
+          "type": "number",
+          "min": 0.5,
+          "max": 5,
+          "step": 0.1,
+          "defaultValue": 1,
+          "unit": "AU"
+        },
+        {
+          "id": "phase",
+          "label": {
+            "en": "Orbital phase",
+            "hinglish": "Orbital phase"
+          },
+          "type": "number",
+          "min": 0,
+          "max": 360,
+          "step": 5,
+          "defaultValue": 45,
+          "unit": "degree"
+        }
+      ],
+      "staticFallback": {
+        "en": "A static ellipse with the star at one focus and a point labelled as a model position.",
+        "hinglish": "A static ellipse with the star at one focus and a point labelled as a model position."
+      },
+      "assumptions": [
+        {
+          "en": "The orbit is a two-body educational ellipse with a solar-mass central body.",
+          "hinglish": "The orbit is a two-body educational ellipse with a solar-mass central body."
+        },
+        {
+          "en": "The plotted position is normalized to the semi-major axis.",
+          "hinglish": "The plotted position is normalized to the semi-major axis."
+        }
+      ],
+      "limitations": [
+        {
+          "en": "No perturbation, relativistic correction, spacecraft state, uncertainty or ephemeris is calculated.",
+          "hinglish": "No perturbation, relativistic correction, spacecraft state, uncertainty or ephemeris is calculated."
+        },
+        {
+          "en": "This is not operational navigation.",
+          "hinglish": "This is not operational navigation."
+        }
+      ],
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "datasets": [],
+  "applications": [
+    {
+      "en": "For ocean work, celestial coordinates are a reference-frame lesson, not a replacement for GNSS, inertial or acoustic systems. A research expedition can compare astronomical, geodetic and onboard time references while keeping each measurement’s uncertainty visible.",
+      "hinglish": "Ocean work ke liye celestial coordinates reference-frame lesson hain, GNSS, inertial ya acoustic systems ka replacement nahi. Research expedition astronomical, geodetic aur onboard time references compare kar sakti hai aur har measurement ki uncertainty visible rakhti hai."
+    },
+    {
+      "en": "Use the same evidence discipline for marine images, sonar, satellite products, hydrographic coordinates and sensor time series.",
+      "hinglish": "Marine images, sonar, satellite products, hydrographic coordinates aur sensor time series ke liye bhi same evidence discipline use karo."
+    }
+  ],
+  "equipment": [
+    {
+      "en": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame and calibrated local plot; no remote control or live feed is required.",
+      "hinglish": "Telescope, detector, spectrograph, archive table, timestamp, coordinate frame aur calibrated local plot; remote control ya live feed required nahi."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": {
+        "en": "A light-year is a unit of time.",
+        "hinglish": "Light-year time ki unit hai."
+      },
+      "correction": {
+        "en": "A light-year is a distance: how far light travels in one year.",
+        "hinglish": "Light-year distance hai: light ek year mein jitna travel karti hai."
+      }
+    },
+    {
+      "misconception": {
+        "en": "A model output or AI label is the same as an observation.",
+        "hinglish": "Model output ya AI label observation ke same hai."
+      },
+      "correction": {
+        "en": "Record the raw observable, processing, model assumptions, uncertainty and alternative explanations separately.",
+        "hinglish": "Raw observable, processing, model assumptions, uncertainty aur alternative explanations ko separately record karo."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "en": "Rounded constants and synthetic rows are labelled as teaching content; official archive rows are not bundled in this batch.",
+      "hinglish": "Rounded constants aur synthetic rows teaching content ke roop mein labelled hain; official archive rows is batch mein bundled nahi."
+    },
+    {
+      "en": "The visual and laboratory use declared reference frames, time scales and toy models; changing those assumptions changes the result.",
+      "hinglish": "Visual aur laboratory declared reference frames, time scales aur toy models use karte hain; assumptions change karne se result bhi change hota hai."
+    }
+  ],
+  "limitations": [
+    {
+      "en": "The local orbit and altitude examples omit oblateness, refraction, tides, relativistic corrections, vessel motion and instrument error. They are scientific intuition, not route or position guidance.",
+      "hinglish": "Local orbit aur altitude examples oblateness, refraction, tides, relativistic corrections, vessel motion aur instrument error omit karte hain. Yeh scientific intuition hai, route ya position guidance nahi."
+    },
+    {
+      "en": "All D21 packages remain needs-verification until human review checks astronomy claims, units, source passages, translations, accessibility and marine/navigation boundaries.",
+      "hinglish": "Astronomy claims, units, source passages, translations, accessibility aur marine/navigation boundaries human review hone tak sab D21 packages needs-verification rahenge."
+    }
+  ],
+  "careerRelevance": [
+    {
+      "role": "Marine navigator or hydrographer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Celestial frames and almanac awareness explain one independent observation context, but this platform does not provide operational navigation training.",
+        "hinglish": "Celestial frames aur almanac awareness ek independent observation context samjhate hain, lekin platform operational navigation training nahi deta."
+      }
+    },
+    {
+      "role": "Oceanographic researcher",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Radiation, coordinates and observation metadata help interpret satellite, astronomical and marine records together.",
+        "hinglish": "Radiation, coordinates aur observation metadata satellite, astronomical aur marine records ko saath interpret karne mein help karte hain."
+      }
+    },
+    {
+      "role": "Scientific data or AI engineer",
+      "classification": "Recommended",
+      "reason": {
+        "en": "Archive provenance, image/spectrum features and uncertainty-aware evaluation transfer to astronomy data workflows.",
+        "hinglish": "Archive provenance, image/spectrum features aur uncertainty-aware evaluation astronomy data workflows mein transfer hote hain."
+      }
+    },
+    {
+      "role": "Astronomer or astrophysicist",
+      "classification": "Essential",
+      "reason": {
+        "en": "Core concepts, models, observations and literature boundaries are preparation, not a degree or research qualification.",
+        "hinglish": "Core concepts, models, observations aur literature boundaries preparation hain, degree ya research qualification nahi."
+      }
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ASSESS-D21-M04-NUMERIC",
+      "type": "numeric",
+      "prompt": {
+        "en": "Calculate the worked-example result for Orbits and Gravitation: Kepler to Marine Celestial Navigation.",
+        "hinglish": "Orbits aur gravitation: Kepler se marine celestial navigation tak ka worked-example result calculate karo."
+      },
+      "answer": 9820,
+      "unit": "N",
+      "tolerance": 9.82,
+      "explanation": {
+        "en": "The result is a model check, not a vessel load, trajectory or navigation output.",
+        "hinglish": "The result is a model check, not a vessel load, trajectory or navigation output."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "automatic",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "ASSESS-D21-M04-STATUS",
+      "type": "scenario",
+      "prompt": {
+        "en": "Name one established observation, one model-dependent inference and one hypothesis or unknown relevant to this lesson.",
+        "hinglish": "Is lesson se related ek established observation, ek model-dependent inference aur ek hypothesis ya unknown name karo."
+      },
+      "answer": "qualified",
+      "explanation": {
+        "en": "A strong answer labels the evidence stage and names the source, method or uncertainty needed to support it.",
+        "hinglish": "Strong answer evidence stage label karta hai aur uske support ke liye source, method ya uncertainty name karta hai."
+      },
+      "difficulty": "intermediate",
+      "gradingMode": "self-assessed",
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "revisionSummary": {
+    "en": [
+      "Astronomy links radiation, motion, coordinates and models to observations with explicit units and uncertainty.",
+      "Established observations, derived products, model-dependent inferences and hypotheses must not be collapsed into one label.",
+      "Marine connections are about shared evidence and reference-frame habits; these lessons are not operational navigation or mission tools."
+    ],
+    "hinglish": [
+      "Astronomy radiation, motion, coordinates aur models ko explicit units aur uncertainty ke saath observations se link karti hai.",
+      "Established observations, derived products, model-dependent inferences aur hypotheses ko ek label mein collapse nahi karna chahiye.",
+      "Marine connections shared evidence aur reference-frame habits ke baare mein hain; yeh lessons operational navigation ya mission tools nahi hain."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "FC-D21-M04-1",
+      "front": {
+        "en": "Observation",
+        "hinglish": "Observation"
+      },
+      "back": {
+        "en": "What the instrument or archive directly records within its calibration and resolution.",
+        "hinglish": "Instrument ya archive calibration aur resolution ke andar directly kya record karta hai."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M04-2",
+      "front": {
+        "en": "Inference",
+        "hinglish": "Inference"
+      },
+      "back": {
+        "en": "A conclusion drawn from observations through a declared model or comparison.",
+        "hinglish": "Declared model ya comparison ke through observations se nikla conclusion."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    },
+    {
+      "id": "FC-D21-M04-3",
+      "front": {
+        "en": "Hypothesis",
+        "hinglish": "Hypothesis"
+      },
+      "back": {
+        "en": "A proposed explanation that remains open to testing and alternatives.",
+        "hinglish": "Testing aur alternatives ke liye open proposed explanation."
+      },
+      "sourceRequirement": "Verify the cited official source, units, assumptions and evidence boundary before publication."
+    }
+  ],
+  "references": [
+    {
+      "id": "REF-D21-USNO-CELNAV",
+      "authority": "U.S. Naval Observatory",
+      "title": "Celestial Navigation Data for Assumed Position and Time",
+      "urlOrDoi": "https://aa.usno.navy.mil/data/celnav",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-CELESTIAL-NAVIGATION",
+        "D21-COORDINATES"
+      ],
+      "scopeAndLimitations": {
+        "en": "USNO data service demonstrates almanac outputs and corrections; PELAGOS does not provide navigation guidance or a certified sight-reduction tool.",
+        "hinglish": "USNO data service demonstrates almanac outputs and corrections; PELAGOS does not provide navigation guidance or a certified sight-reduction tool."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-USNO-ALTAZ",
+      "authority": "U.S. Naval Observatory",
+      "title": "Computing Altitude and Azimuth from Greenwich Apparent Sidereal Time",
+      "urlOrDoi": "https://aa.usno.navy.mil/faq/alt_az",
+      "sourceType": "educational",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-CELESTIAL-COORDINATES"
+      ],
+      "scopeAndLimitations": {
+        "en": "USNO coordinate-conversion explanation; the local laboratory is a simplified geometry exercise and not an operational solution.",
+        "hinglish": "USNO coordinate-conversion explanation; the local laboratory is a simplified geometry exercise and not an operational solution."
+      },
+      "reviewStatus": "checked"
+    },
+    {
+      "id": "REF-D21-NASA-SOLAR-SYSTEM",
+      "authority": "NASA Science",
+      "title": "Solar System Facts",
+      "urlOrDoi": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceType": "official-data",
+      "publicationOrVersionDate": "2026-12-15",
+      "accessedDate": "2026-12-15",
+      "supportsClaimIds": [
+        "D21-COSMIC-SCALE",
+        "D21-SOLAR-SYSTEM"
+      ],
+      "scopeAndLimitations": {
+        "en": "NASA overview used for the bounded count and vocabulary of Solar System objects; current mission or discovery details need their own source.",
+        "hinglish": "NASA overview used for the bounded count and vocabulary of Solar System objects; current mission or discovery details need their own source."
+      },
+      "reviewStatus": "checked"
+    }
+  ],
+  "review": {
+    "status": "needs-verification",
+    "lastReviewedDate": "2026-12-15",
+    "reviewer": "PELAGOS content pipeline",
+    "notes": "D21 authored batch: official NASA, IAU, USNO and ESA source pages were checked for scope. Human astronomy, units, source, translation, accessibility and marine-boundary review remains required."
+  },
+  "relatedLessonIds": [
+    "D03-L1-M01-C01-L01",
+    "D05-L1-M01-C01-L01",
+    "D07-L1-M02-C01-L01",
+    "D15-L1-M01-C01-L01",
+    "D14-L1-M01-C01-L01"
+  ]
+}
