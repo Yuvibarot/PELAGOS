@@ -48,8 +48,8 @@
             "A single return also needs a bottom-detection decision. Multiple returns, vegetation, bubbles, steep slopes, soft sediment and noise can make “the bottom” a processing and interpretation question rather than a single obvious pixel."
           ],
           "bullets": [
-            "Soundings ki line continuous swath nahi.",
-            "Bottom detection uncertainty ke saath measurement decision hai."
+            "A line of soundings is not a continuous swath.",
+            "Bottom detection is a measurement decision with uncertainty."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "NOAA notes that sound-speed profiles affect depth and apparent sounding position because oblique rays refract through layers. An incorrect profile can bend a swath into systematic artefacts even when the raw timing looks precise."
           ],
           "bullets": [
-            "Wide theoretical swath hamesha usable swath nahi.",
-            "Sound speed geometry ko bhi affect karta hai, sirf scalar conversion ko nahi."
+            "A wide theoretical swath is not always usable swath.",
+            "Sound speed affects geometry, not only a scalar conversion."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "A wreck workflow may use side scan to find a target, multibeam to measure its relief and a calibrated position to locate it. The interpretation remains a fusion of sensor strengths, not a claim that one image answers every question."
           ],
           "bullets": [
-            "Backscatter brightness khud material label nahi.",
-            "Feature detection aur depth measurement distinguish karo."
+            "Backscatter brightness is not a material label by itself.",
+            "Feature detection and depth measurement should be distinguished."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "single",
           "heading": "Single-beam soundings",
           "paragraphs": [
-            "A line of soundings is not a continuous swath.",
-            "Bottom detection is a measurement decision with uncertainty."
+            "Single-beam sounder aam taur par vessel ke track ke neeche ya paas depth naapta hai. Profiles, reconnaissance aur uthle paani ke liye yeh upyogi hai. Lines ke beech kya hai, seedhe nahi dikhta, isliye spacing ka zikr zaroor karo.",
+            "Ek echo mein bhi tal pehchaanna aasaan nahi hota. Multiple returns, vegetation, bubbles, steep slope, soft sediment ya noise ki wajah se kaunsa return chunna hai, is par sochna padta hai."
+          ],
+          "bullets": [
+            "Soundings ki line continuous swath nahi.",
+            "Bottom detection uncertainty ke saath measurement decision hai."
           ]
         },
         {
           "id": "multi",
           "heading": "Multibeam swaths aur sound speed",
           "paragraphs": [
-            "A wide theoretical swath is not always usable swath.",
-            "Sound speed affects geometry, not only a scalar conversion."
+            "Multibeam mein track ke aar-paar kai beams se ek patti ya swath milti hai. Depth, beam angle aur tal ki banavat se iski width badalti hai. Samatal tal par w = 2d tan(θ/2) ek andaaza deta hai. Beam pattern, refraction, motion aur quality ko alag jaanchna padta hai.",
+            "NOAA ke mutaabik layers mein tirchhi rays mudti hain, isliye sound-speed profile depth aur position dono par asar daalti hai. Timing sahi hone par bhi galat profile se swath mein jhootha mod dikh sakta hai."
+          ],
+          "bullets": [
+            "Wide theoretical swath hamesha usable swath nahi.",
+            "Sound speed geometry ko bhi affect karta hai, sirf scalar conversion ko nahi."
           ]
         },
         {
           "id": "side",
           "heading": "Side scan complementary evidence ke roop mein",
           "paragraphs": [
-            "Backscatter brightness is not a material label by itself.",
-            "Feature detection and depth measurement should be distinguished."
+            "Side scan mein backscatter aur acoustic shadow se texture, objects aur contrast dikhte hain. Image se apne aap sounding jaisi depth nahi milti. NOAA feature detection aur coverage ke liye ise single-beam ya multibeam ke saath istemaal karne ka varnan karta hai.",
+            "Wreck ki khoj mein side scan se feature dhoondh sakte hain, multibeam se uska relief naap sakte hain aur calibrated position se jagah tay kar sakte hain. Har sensor alag saboot deta hai."
+          ],
+          "bullets": [
+            "Backscatter brightness khud material label nahi.",
+            "Feature detection aur depth measurement distinguish karo."
           ]
         }
       ]
@@ -548,15 +560,15 @@
       "id": "D03-L2-M05-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Single-Beam and Multibeam Echo Sounding relationship to compute the requested quantity.",
-        "hinglish": "Worked Single-Beam and Multibeam Echo Sounding relationship use karke requested quantity compute karo."
+        "en": "A vertical echo returns in 0.8 s. With constant speed 1500 m/s, find the one-way range.",
+        "hinglish": "Vertical echo 0.8 s mein lauti. Constant speed 1500 m/s par ek taraf ki doori nikaalo."
       },
       "answer": 600,
       "unit": "m",
-      "tolerance": 12,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 600 m; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 600 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "d = ct/2 because the measured time includes the return path. d = 1500 × 0.8 / 2 = 600 m. A real system must account for sound-speed profile, draft, motion, latency and datum corrections.",
+        "hinglish": "d = ct/2 kyunki measured time return path ko bhi include karta hai. d = 1500 × 0.8 / 2 = 600 m. Real system ko sound-speed profile, draft, motion, latency aur datum corrections account karne honge."
       },
       "difficulty": "intermediate",
       "gradingMode": "automatic",

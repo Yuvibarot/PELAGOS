@@ -48,8 +48,8 @@
             "The distinction matters because repeating a line may reduce some random contributions while leaving a common datum or calibration bias unchanged. A professional budget states the measurand, probability or uncertainty meaning, coverage factor if used, units and how components were estimated."
           ],
           "bullets": [
-            "Uncertainty measurand aur method se linked hoti hai.",
-            "Bias ko square root mein add karne se woh random nahi ban jaata."
+            "Uncertainty is linked to a measurand and method.",
+            "A bias is not made random by adding it to a square root."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "S-44 does not itself grant an individual competence certificate or decide every project’s acceptance. The responsible authority or client specification determines whether achieved data meet the required standard. PELAGOS teaches the vocabulary and reasoning, not a professional sign-off."
           ],
           "bullets": [
-            "Standards requirements define karte hain; field judgement replace nahi karte.",
-            "Survey order ya category intended use aur specification se tied hona chahiye."
+            "Standards define requirements; they do not replace field judgement.",
+            "A survey order or category must be tied to an intended use and specification."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "The laboratory combines four bounded components to show the arithmetic. It does not estimate a real survey’s uncertainty because it has no field calibration, environmental observations, correlation model or standards-based acceptance context."
           ],
           "bullets": [
-            "Input support se zyada precision report mat karo.",
-            "Small uncertainty number missing datum ya poor data lineage ko rescue nahi kar sakta."
+            "Do not report more precision than the input supports.",
+            "A small uncertainty number cannot rescue a missing datum or poor data lineage."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "components",
           "heading": "Components, biases aur correlations",
           "paragraphs": [
-            "Uncertainty is linked to a measurand and method.",
-            "A bias is not made random by adding it to a square root."
+            "Budget mein sensor repeatability, sound speed, water level, motion aur position ke contributions alag rakho. Kuch random hote hain, kuch bias jaise aur kuch lines ke beech correlated hote hain. Root-sum-square yahaan independent standard components ke liye hai.",
+            "Line dohraane se random error ka asar ghat sakta hai, lekin common datum ya calibration bias reh sakta hai. Budget mein kya naapa, uncertainty ka matlab, coverage factor agar ho, units aur har estimate ka tareeka likho."
+          ],
+          "bullets": [
+            "Uncertainty measurand aur method se linked hoti hai.",
+            "Bias ko square root mein add karne se woh random nahi ban jaata."
           ]
         },
         {
           "id": "standards",
           "heading": "S-44 kya contribute karta hai",
           "paragraphs": [
-            "Standards define requirements; they do not replace field judgement.",
-            "A survey order or category must be tied to an intended use and specification."
+            "S-44 mein intended use ke hisaab se minimum survey standards hain. Horizontal aur vertical uncertainty aur bathymetric coverage jaise parameters se performance jaanchi jaati hai. Kisi ek sensor brand ya recipe par zor nahi hai.",
+            "S-44 se kisi vyakti ko competence certificate nahi milta. Authority ya client ki specification tay karti hai ki data acceptable hai ya nahi. PELAGOS mein hum yeh reasoning seekhte hain. Professional approval alag hai."
+          ],
+          "bullets": [
+            "Standards requirements define karte hain; field judgement replace nahi karte.",
+            "Survey order ya category intended use aur specification se tied hona chahiye."
           ]
         },
         {
           "id": "reporting",
           "heading": "Uncertainty ko data ke saath report karo",
           "paragraphs": [
-            "Do not report more precision than the input supports.",
-            "A small uncertainty number cannot rescue a missing datum or poor data lineage."
+            "Har cell mein sirf ek depth dene se variation chhup sakta hai. Report mein sounding density, uncertainty, coverage, vertical reference, cell size, interpolation, flags, gaps aur validation comparison do. Isse observation se result tak ka raasta saaf hota hai.",
+            "Lab chaar components jod kar hisaab samjhaati hai. Field calibration, environment data, correlations aur acceptance criteria ke bina ise real survey ki uncertainty nahi maan sakte."
+          ],
+          "bullets": [
+            "Input support se zyada precision report mat karo.",
+            "Small uncertainty number missing datum ya poor data lineage ko rescue nahi kar sakta."
           ]
         }
       ]
@@ -557,15 +569,15 @@
       "id": "D03-L3-M07-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Uncertainty Budgets and Standards relationship to compute the requested quantity.",
-        "hinglish": "Worked Uncertainty Budgets and Standards relationship use karke requested quantity compute karo."
+        "en": "Combine independent standard uncertainties of 0.30, 0.20, 0.25 and 0.15 m using root sum of squares. Give two decimal places.",
+        "hinglish": "0.30, 0.20, 0.25 aur 0.15 m ki independent standard uncertainties ko root sum of squares se jodo. Do decimal places tak bataao."
       },
       "answer": 0.46,
       "unit": "m",
-      "tolerance": 0.0092,
+      "tolerance": 0.005,
       "explanation": {
-        "en": "The worked example gives approximately 0.46 m; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 0.46 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "u c = √(0.30² + 0.20² + 0.25² + 0.15²). u c = √0.215 ≈ 0.46 m; a rounded lesson report is 0.5 m. State that independence, standard-component meaning and coverage are assumptions.",
+        "hinglish": "u c = √(0.30² + 0.20² + 0.25² + 0.15²). u c = √0.215 ≈ 0.46 m; rounded lesson report 0.5 m hai. State karo ki independence, standard-component meaning aur coverage assumptions hain."
       },
       "difficulty": "advanced",
       "gradingMode": "automatic",

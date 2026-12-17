@@ -1,8 +1,10 @@
 import type { ReactNode, SVGProps } from 'react';
 
-export type IconName = 'arrow-up-right' | 'atom' | 'book' | 'chart' | 'chevron-down' | 'chevron-right' | 'close' | 'compass' | 'flask' | 'grid' | 'layers' | 'map' | 'menu' | 'moon' | 'orbit' | 'search' | 'settings' | 'ship' | 'spark' | 'sun' | 'wave' | 'x';
+export type IconName = 'play' | 'pause' | 'arrow-up-right' | 'atom' | 'book' | 'chart' | 'chevron-down' | 'chevron-right' | 'close' | 'compass' | 'flask' | 'grid' | 'layers' | 'map' | 'menu' | 'moon' | 'orbit' | 'search' | 'settings' | 'ship' | 'spark' | 'sun' | 'wave' | 'x';
 
 const paths: Record<IconName, ReactNode> = {
+  play: <path d="M7 4l12 8-12 8Z" fill="currentColor" />,
+  pause: <path d="M8 5v14M16 5v14" strokeWidth="3" />,
   'arrow-up-right': <><path d="M5 19 19 5" /><path d="M8 5h11v11" /></>,
   atom: <><circle cx="12" cy="12" r="2" /><path d="M12 2c2.5 0 4.5 4.5 4.5 10S14.5 22 12 22s-4.5-4.5-4.5-10S9.5 2 12 2Z" /><path d="M3.3 7c1.25-2.15 5.93-1.3 10.32 1.25 4.39 2.55 6.94 6.75 5.69 8.9-1.25 2.15-5.93 1.3-10.32-1.25C4.6 13.35 2.05 9.15 3.3 7Z" /></>,
   book: <><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z" /><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /></>,

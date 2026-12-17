@@ -3,6 +3,23 @@
 **Status:** Phase 30 production readiness audit implemented with `PASS_WITH_REVIEW`; scientific, accessibility, deployment and migration review gates remain open before any next phase
 **Priority rule:** scientific correctness, safety and data preservation precede breadth.
 
+## Visual review checkpoint · 2026-12-17
+
+- [x] Rework both themes, site mark, phone icons, typography, 24 field covers, three scenes, echo demonstration, reader, diagram player and study pages.
+- [x] Sweep all lessons at 360 and 1440 px in both themes. Test scene and player controls at 360, 820 and 1440 px. Recheck navigation widths after wrapping the career sections.
+- [x] Check the local `/PELAGOS/` build with networking disabled. Check a waiting worker, cache retirement and retained notebook records in Chromium.
+- [ ] Test with iOS Safari and Android Chrome on hardware, both orientations, 200% zoom, screen readers, keyboard, touch gestures and increased text size. Check contrast against each scene while the artwork is loading.
+- [ ] Have a scientific reviewer compare each frame and its static alternative to the lesson. Check the illustrated scenes, process diagrams and laboratories individually, starting with acoustics and hydrography. Add independent quantitative tests for each model.
+- [ ] Verify D01/D02 translation parity and inspect repeated assessment prompts. Review each problem link in [SOURCES.md](SOURCES.md), starting with the four 404s. Update generators and records together after confirming exact source passages.
+- [ ] Check upgrades from historical learner databases using consented test copies. Verify the deployed origin only after publication is authorized.
+
+### Visual inventory and next review
+
+- [x] Replace the remaining 221 lesson drawings with interactive, animated scenes. Keep the earlier 43 process diagrams and all authored lesson files.
+- [x] Test all 221 in Abyss and Reading at 360 and 1440 px. Exercise a downloaded D01 profile offline. Verify reduced-motion interaction with touch emulation.
+- [ ] Compare D06-L3-M09 and D24-L1-M01 controls with their visual descriptions using VoiceOver on iOS Safari and TalkBack on Android Chrome. Repeat across families with text size increased.
+- [ ] Review the 126 separate laboratory placements for accuracy, phone legibility, keyboard controls and static alternatives.
+
 ## Phase 30 — comprehensive production readiness audit
 
 - [x] Audit all 24 departments against the curriculum manifest; correct the D08 manifest/content mismatch.

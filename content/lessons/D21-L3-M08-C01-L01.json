@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M08-REDSHIFT",
-      "latex": "z=\frac{lambda_{obs}-lambda_{rest}}{lambda_{rest}}",
+      "latex": "z=\\frac{\\lambda_{obs}-\\lambda_{rest}}{\\lambda_{rest}}",
       "caption": {
         "en": "Redshift definition for a spectral feature.",
         "hinglish": "Redshift definition for a spectral feature."
@@ -202,7 +202,7 @@
           }
         },
         {
-          "symbol": "lambda_{obs}",
+          "symbol": "λ_{obs}",
           "name": {
             "en": "observed wavelength",
             "hinglish": "observed wavelength"
@@ -214,7 +214,7 @@
           }
         },
         {
-          "symbol": "lambda_{rest}",
+          "symbol": "λ_{rest}",
           "name": {
             "en": "rest wavelength",
             "hinglish": "rest wavelength"

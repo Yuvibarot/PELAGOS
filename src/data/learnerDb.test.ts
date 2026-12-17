@@ -1,5 +1,5 @@
 import 'fake-indexeddb/auto';
-import { closeLearnerDatabase, createLearnerBackup, getLearnerRecords, openLearnerDatabase, PELAGOS_DB_NAME, putLearnerRecord, validateLearnerBackup, type LessonProgressRecord } from './learnerDb';
+import { saveLessonProgress, closeLearnerDatabase, createLearnerBackup, getLearnerRecords, openLearnerDatabase, PELAGOS_DB_NAME, putLearnerRecord, validateLearnerBackup, type LessonProgressRecord } from './learnerDb';
 
 function deleteDatabase(): Promise<void> {
   return new Promise((resolve, reject) => {
@@ -69,6 +69,18 @@ describe('PELAGOS learner data repository', () => {
     expect(database.objectStoreNames.contains('meta')).toBe(true);
     expect(database.objectStoreNames.contains('examAttempts')).toBe(true);
     expect(await getLearnerRecords<LessonProgressRecord>('progress')).toEqual([progress]);
+  });
+
+  it('preserves the highest reading position and first completion across tabs and reopens', async () => {
+    const completedAt = '2026-12-15T08:00:00Z';
+    const progress = { lessonId: 'D01-L1-M01-C01-L01', progressPercent: 96, completed: true, completedAt,
+      lastOpenedAt: completedAt, updatedAt: completedAt };
+    await saveLessonProgress(progress);
+    await Promise.all([
+      saveLessonProgress({ ...progress, progressPercent: 98, completedAt: new Date().toISOString() }),
+      saveLessonProgress({ ...progress, progressPercent: 0, completed: false, completedAt: undefined }),
+    ]);
+    expect(await getLearnerRecords('progress')).toEqual([{ ...progress, progressPercent: 98 }]);
   });
 
   it('rejects future-version and malformed backups before touching learner data', () => {

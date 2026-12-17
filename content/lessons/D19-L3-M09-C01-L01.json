@@ -142,7 +142,7 @@
   "equations": [
     {
       "id": "EQ-D19-M09-COMPETENCE",
-      "latex": "Q = N_{mathrm{verified}} / N_{mathrm{scope}}",
+      "latex": "Q = N_{\\mathrm{verified}} / N_{\\mathrm{scope}}",
       "caption": {
         "en": "A pathway-mapping fraction; not a qualification or license.",
         "hinglish": "Pathway-mapping fraction; qualification ya license nahi."

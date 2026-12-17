@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M10-TRANSIT",
-      "latex": "deltaapproxleft(\frac{R_p}{R_*}\right)^2",
+      "latex": "\\delta\\approx\\left(\\frac{R_p}{R_*}\\right)^2",
       "caption": {
         "en": "Small-planet transit-depth proxy.",
         "hinglish": "Small-planet transit-depth proxy."
@@ -190,7 +190,7 @@
       "modelType": "simplified",
       "variables": [
         {
-          "symbol": "delta",
+          "symbol": "δ",
           "name": {
             "en": "transit depth",
             "hinglish": "transit depth"

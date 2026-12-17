@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M03-TIME",
-      "latex": "T_{mathrm{total}} = T_{mathrm{travel}} + T_{mathrm{induction}} + T_{mathrm{buffer}}",
+      "latex": "T_{\\mathrm{total}} = T_{\\mathrm{travel}} + T_{\\mathrm{induction}} + T_{\\mathrm{buffer}}",
       "caption": {
         "en": "A transparent expedition time budget, not an operating schedule.",
         "hinglish": "Transparent expedition time budget, operating schedule nahi."

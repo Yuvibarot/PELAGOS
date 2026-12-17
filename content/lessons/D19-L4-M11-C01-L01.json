@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M11-EXPECTED",
-      "latex": "L_{mathrm{teach}} = p \times I",
+      "latex": "L_{\\mathrm{teach}} = p \\times I",
       "caption": {
         "en": "Illustrative expected-impact product for comparing research questions, not for operational risk acceptance.",
         "hinglish": "Research questions compare karne ke liye illustrative expected-impact product, operational risk acceptance ke liye nahi."

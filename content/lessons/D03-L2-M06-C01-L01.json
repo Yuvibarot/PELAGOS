@@ -48,8 +48,8 @@
             "A simple coverage percentage can tell how many cells in a stated grid contain selected data. It cannot tell whether the cells are accurate, representative, correctly referenced or safe for navigation. Metadata measures and measurement-quality measures must not be collapsed into one “confidence” number."
           ],
           "bullets": [
-            "Flagging deletion ke equal nahi.",
-            "Acceptance criteria results inspect karne se pehle written honi chahiye."
+            "Flagging is not the same as deletion.",
+            "Acceptance criteria must be written before results are inspected."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "Repeat lines and cross-lines provide evidence about repeatability and systematic differences. If all lines share the same offset, deleting individual points may hide the problem. Good QC makes it easier to discover a systematic error, not merely a prettier surface."
           ],
           "bullets": [
-            "Sirf global threshold nahi, local context aur physics use karo.",
-            "Real seabed feature outlier jaisa dikh sakta hai."
+            "Use local context and physics, not only a global threshold.",
+            "A real seabed feature can look like an outlier."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "The synthetic sounding strip includes accepted, review and flagged states to practise this language. It is not a chart. The educational boundary is intentionally prominent because a visually convincing chart-like graphic can create dangerous false confidence."
           ],
           "bullets": [
-            "Har derived product ko provenance chain chahiye.",
-            "Defined area, rule aur quality statement ke bina “complete” meaningless hai."
+            "Every derived product needs a provenance chain.",
+            "“Complete” is meaningless without a defined area, rule and quality statement."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "checks",
           "heading": "Acquisition aur processing ke checks",
           "paragraphs": [
-            "Flagging is not the same as deletion.",
-            "Acceptance criteria must be written before results are inspected."
+            "Acquisition mein navigation, samay, motion, sound speed, water level, line, coverage aur artefacts dekhe jaate hain. Processing mein bottom picks, spikes, gaps, refraction, tide, cross-lines, datum conversion aur metadata jaanche jaate hain. Ek hi dikkat ki kai wajah ho sakti hain, isliye flag ke saath evidence bachao.",
+            "Coverage percentage se sirf itna pata chalta hai ki kitne grid cells mein chuna hua data hai. Accuracy, sahi reference, representativeness ya navigation safety isse tay nahi hote. Metadata ki completeness aur measurement quality ko alag rakho."
+          ],
+          "bullets": [
+            "Flagging deletion ke equal nahi.",
+            "Acceptance criteria results inspect karne se pehle written honi chahiye."
           ]
         },
         {
           "id": "outlier",
           "heading": "Outliers, gaps aur repeat observations",
           "paragraphs": [
-            "Use local context and physics, not only a global threshold.",
-            "A real seabed feature can look like an outlier."
+            "Kisi rule ke hisaab se aas-paas ke points ya physics se alag value outlier ho sakti hai. Galat return ke alawa asli object, steep edge, timing ya processing bhi wajah ho sakti hai. Original value, rule, flag ka kaaran, reviewer aur final decision rakho.",
+            "Repeat aur cross-lines se repeatability aur systematic farq dikhta hai. Sabhi lines mein ek jaisa offset ho to kuch points hataane se dikkat chhup jaayegi. QC ka maksad galti dhoondhna hai."
+          ],
+          "bullets": [
+            "Sirf global threshold nahi, local context aur physics use karo.",
+            "Real seabed feature outlier jaisa dikh sakta hai."
           ]
         },
         {
           "id": "deliverables",
           "heading": "Deliverables aur data status",
           "paragraphs": [
-            "Every derived product needs a provenance chain.",
-            "“Complete” is meaningless without a defined area, rule and quality statement."
+            "Deliverable mein maksad, coverage, coordinate aur vertical reference, units, resolution, uncertainty, processing version, observations, gaps aur release status batao. Grid ka provisional, internal, research ya charting darja authority aur specification par nirbhar hai.",
+            "Synthetic strip ke accepted, review aur flagged states par practice karo. Chart jaisi sundar tasveer bhi galat bharosa de sakti hai. Is strip ko navigation ke liye istemaal mat karo."
+          ],
+          "bullets": [
+            "Har derived product ko provenance chain chahiye.",
+            "Defined area, rule aur quality statement ke bina “complete” meaningless hai."
           ]
         }
       ]
@@ -134,7 +146,7 @@
   "equations": [
     {
       "id": "EQ-D03-M06-COVERAGE",
-      "latex": "C = \frac{N_{filled}}{N_{total}}\times100",
+      "latex": "C = \\frac{N_{filled}}{N_{total}}\\times100",
       "caption": {
         "en": "A stated-grid occupancy percentage is a metadata measure of selected filled cells.",
         "hinglish": "Stated-grid occupancy percentage selected filled cells ka metadata measure hai."
@@ -734,15 +746,15 @@
       "id": "D03-L2-M06-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Quality Control and Deliverables relationship to compute the requested quantity.",
-        "hinglish": "Worked Quality Control and Deliverables relationship use karke requested quantity compute karo."
+        "en": "Of 300 grid cells, 240 contain selected soundings. What percentage is occupied?",
+        "hinglish": "300 mein se 240 cells mein soundings hain. Kitne pratishat cells bhare hain?"
       },
       "answer": 80,
       "unit": "%",
-      "tolerance": 1.6,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 80 %; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 80 % deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "C = (240/300) × 100. C = 80%. Add that occupancy does not describe accuracy, resolution, datum correctness or geological completeness.",
+        "hinglish": "C = (240/300) × 100. C = 80%. Add karo ki occupancy accuracy, resolution, datum correctness ya geological completeness describe nahi karta."
       },
       "difficulty": "intermediate",
       "gradingMode": "automatic",

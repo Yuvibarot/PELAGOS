@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M07-ASSURANCE",
-      "latex": "B = N_{mathrm{verified}} / N_{mathrm{expected}}",
+      "latex": "B = N_{\\mathrm{verified}} / N_{\\mathrm{expected}}",
       "caption": {
         "en": "A teaching barrier-verification fraction, not a safety guarantee.",
         "hinglish": "Teaching barrier-verification fraction, safety guarantee nahi."

@@ -5,6 +5,33 @@
 
 Every simulator must ship with model name, equations or algorithm description, units, parameters, initial conditions, assumptions, limitations, sources, controls, static fallback and an explicit banner that it is educational rather than certified operational, navigation, diving or emergency software.
 
+## Schematic lesson illustrations · 2026-12-17
+
+All 221 entries use a normalized phase and a normalized adjustment in [0, 1]. The default adjustment is 0.5. Four-stage diagrams instead follow the player position and selecting stage i sets phase to i / 3 for i = 0 through 3. Moving a marker or varying an illustrative scale does not produce a calibrated engineering estimate.
+
+| Source group | Scenes | Examples of visual behavior |
+|---|---:|---|
+| earth | 22 | Basin sections, sediment fans, synthetic profiles and terrain meshes |
+| mapping | 20 | Swath spacing, overlays, coordinate grids and interpolation |
+| signals | 28 | Beam footprints, waveform sampling and navigation tracks |
+| platforms | 32 | Vehicle parts, relative position, field of view and instrument links |
+| life | 13 | Food webs, organisms and transport of particles |
+| cosmos | 26 | Spectra, orbital phase, transit and observation geometry |
+| analysis | 28 | Synthetic observations, missing samples, spread and prediction windows |
+| flight | 8 | Forces, airfoil flow and instrument movement |
+| workflows | 44 | Selectable stages, schedules, hazard matrix and illustrative costs |
+
+For D15-L3-M07 the interpolated field is a weighted mean of 60 deterministic sample values. A grid centre at distance d from a sample uses weight 1/d² in diagram coordinates. At zero distance use the sample directly. Density changes the grid resolution. D06 beam endpoints interpolate between the footprint edges. These constructions neglect real measurement uncertainty, georeferencing and propagation effects.
+
+The rendering checks detect invalid coordinates, repeated states, inert controls and missing coverage. Quantitative validation against measurements, independent scientific review and the separate laboratory fixtures remain open.
+
+## Illustrated process views · 2026-12-16
+
+- **Home echo experiment.** Vertical distance d runs from 100 to 1,200 m in 25 m steps. Set c = 1,500 m/s and compute t = 2d/c. For 100, 600 and 1,200 m the round trips take 0.13, 0.80 and 1.60 s rounded to two decimals. Playback takes three times the physical interval. Manual positions show d/c and 2d/c. This schematic exaggerates distances and ignores variable sound speed, refraction, motion and instrument offsets.
+- **Player.** Phase p runs from 0 to 1. The pulse trace uses 1 − |2p − 1| of the vertical distance. In D03 subtract positive-up water height from positive-down surface depth, giving 24.6 − 0.8 = 23.8 m. The floating block has a fixed downward arrow and an upward arrow proportional to immersed height, equal at half immersion by construction. These are prescribed positions.
+- **Relative traces.** D01, D16, D17 and D18 include normalized profiles, sample markers, residuals, streamlines and uncertainty bands. They use synthetic geometry without physical calibration or probabilistic coverage. The shear x′ = x + k y, y′ = y with k = p preserves area. The quadratic tangent uses the derivative of the plotted polynomial.
+- **Tests.** See `src/simulations/hydrography.test.ts` for sign and assessment checks, `e2e/expeditions.spec.ts` for echo endpoints and manual stepping, and `e2e/lesson-layout.spec.ts` for initial diagram framing. Individual scientific review remains open.
+
 ## Phase 30 audit status
 
 The production audit found 264 animation instances and 126 laboratory instances across 90 laboratory kinds. Each rendered record carries the declarative model-boundary fields required by the schema, and Playwright verifies representative controls/static alternatives. The repository currently has `pureSimulationFixtures: 0`: most calculations remain inline in React laboratory components rather than shared pure model functions with expected-value tests. This is an explicit release limitation and remains open in `REVIEW_QUEUE.md` (RQ-228); no simulator is certified or suitable for operational use.
@@ -156,7 +183,7 @@ These records are implemented inline in validated lesson packages and rendered b
 | `VIS-D03-M07-SYNTHETIC-SOUNDINGS` | Illustrative sounding strip | Nine procedurally authored local x/y/depth/water-level/quality rows | m, code, state | Synthetic data with no geographic datum, tide-station relationship or survey lineage |
 | `LAB-D03-M04-LINE-PLAN` | Survey line planning | `N=ceil(W/[s(1-o)])+1` | m, %, lines | Bounded planning estimate; no route optimization or achieved coverage |
 | `LAB-D03-M05-BEAM-COVERAGE` | Beam footprint and coverage | `w=2d tan(θ/2)` | m, degree, % | Idealized swath; no production beam model |
-| `LAB-D03-M06-TIDAL-CORRECTION` | Tidal correction and chart datum | `D_chart=D_surface+h_water` under stated sign convention | m | Sign-convention exercise; no official reduction |
+| `D03-M06-LAB-TIDE` | Tidal correction and chart datum | `D_chart = D_surface − h_water` with depth positive down and height positive up. See `src/simulations/hydrography.ts` | m | Sign-convention exercise; no official reduction |
 | `LAB-D03-M07-UNCERTAINTY` | Sounding uncertainty budget | Root-sum-square of four independent teaching components | m | Independence and standard-component assumptions are explicit |
 | `LAB-D03-M09-POINT-CLOUD` | Point-cloud cleaning | Reversible flag count and retention percentage | points, % | Flag is review state, not automatic deletion |
 | `LAB-D03-M09-GRID` | Bathymetric gridding | Cell mean plus occupancy metadata | m, cells, % | Cell size, interpolation and uncertainty remain external inputs |

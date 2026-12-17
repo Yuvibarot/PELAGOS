@@ -48,8 +48,8 @@
             "Calibration is therefore a model-fitting and evidence problem. The team chooses observations that make a parameter visible, compares independent passes or surfaces, estimates an offset and records the conditions under which it was determined."
           ],
           "bullets": [
-            "Calibration parameters installation aur configuration par depend karte hain.",
-            "Patch test magical button ya universal constant nahi."
+            "Calibration parameters depend on the installation and configuration.",
+            "A patch test is not a magical button or a universal constant."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "Alignment errors can produce depth-dependent or across-track patterns. The important habit is to inspect the spatial signature of an error and compare it against a physical or system hypothesis rather than tuning parameters until a picture looks smooth."
           ],
           "bullets": [
-            "Latency position shift kar sakti hai bina true depth change kiye.",
-            "Residual pattern investigate karne ka evidence hai, automatic parameter label nahi."
+            "Latency may shift position without changing true depth.",
+            "A residual pattern is evidence to investigate, not an automatic parameter label."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "Educationally, the learner should be able to explain what a patch test seeks to estimate, what evidence would identify an error and why a calibration result has scope. That is different from conducting a real test on a vessel."
           ],
           "bullets": [
-            "Calibration result ko processed grid ke andar hide mat karo.",
-            "Operational tests competent personnel aur project procedures require karte hain."
+            "Do not hide a calibration result inside a processed grid.",
+            "Operational tests require competent personnel and project procedures."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "why",
           "heading": "Installation geometry kyun matter karti hai",
           "paragraphs": [
-            "Calibration parameters depend on the installation and configuration.",
-            "A patch test is not a magical button or a universal constant."
+            "Transducer, motion sensor, GNSS antenna aur vessel reference point ki jagah aur disha alag hoti hain. Lever arm, angle, latency aur clock alignment par sounding ki jagah aur beam ka intersection nirbhar karte hain. Galti ho to smooth surface mein bhi systematic error reh sakta hai.",
+            "Calibration mein aise observations chunte hain jinse khaas parameter ka asar dikhe. Independent passes ya surfaces compare karke offset ka andaaza lagaate hain aur us waqt ki conditions likhte hain."
+          ],
+          "bullets": [
+            "Calibration parameters installation aur configuration par depend karte hain.",
+            "Patch test magical button ya universal constant nahi."
           ]
         },
         {
           "id": "latency",
           "heading": "Timing offset distance offset banta hai",
           "paragraphs": [
-            "Latency may shift position without changing true depth.",
-            "A residual pattern is evidence to investigate, not an automatic parameter label."
+            "5 m/s par chalti vessel ki sounding ko 0.20 s der ka timestamp mile to along-track farq 1.0 m hoga. Asli patch test mein geometry, slope, beam angle, motion, clock aur vessel ke movement ka asar bhi hota hai.",
+            "Alignment ki galti depth ke saath ya track ke aar-paar pattern bana sakti hai. Tasveer smooth hone tak settings badalne ke bajaay pattern ko kisi physical wajah se mila kar dekho."
+          ],
+          "bullets": [
+            "Latency position shift kar sakti hai bina true depth change kiye.",
+            "Residual pattern investigate karne ka evidence hai, automatic parameter label nahi."
           ]
         },
         {
           "id": "process",
           "heading": "Calibration records dataset ka part hain",
           "paragraphs": [
-            "Do not hide a calibration result inside a processed grid.",
-            "Operational tests require competent personnel and project procedures."
+            "Calibration record mein sensor setup, reference, date, environment, processing version, parameter, uncertainty aur acceptance decision rakho. Installation badalne par puraani calibration laagu na bhi ho. Raw comparison aur chuni hui values dono bachaao.",
+            "Samjhaao ki patch test kya estimate karta hai, kaunsa saboot galti ki taraf ishaara karega aur result ki seema kya hai. Yeh classroom analysis hai. Vessel par test karna alag kaam hai."
+          ],
+          "bullets": [
+            "Calibration result ko processed grid ke andar hide mat karo.",
+            "Operational tests competent personnel aur project procedures require karte hain."
           ]
         }
       ]
@@ -454,15 +466,15 @@
       "id": "D03-L3-M08-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Patch Tests and Calibration Concepts relationship to compute the requested quantity.",
-        "hinglish": "Worked Patch Tests and Calibration Concepts relationship use karke requested quantity compute karo."
+        "en": "At 5 m/s, what is the magnitude of the along-track offset for a 0.20 s timing error?",
+        "hinglish": "5 m/s par 0.20 s ki timing error se along-track farq kitna hoga?"
       },
       "answer": 1,
       "unit": "m",
-      "tolerance": 0.02,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 1 m; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 1 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "Δx = vΔt = 5 × 0.20. Δx = 1.0 m. State that this is one component of a calibration problem, not a complete patch-test solution.",
+        "hinglish": "Δx = vΔt = 5 × 0.20. Δx = 1.0 m. State karo ki yeh calibration problem ka ek component hai, complete patch-test solution nahi."
       },
       "difficulty": "advanced",
       "gradingMode": "automatic",

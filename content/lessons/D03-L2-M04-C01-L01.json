@@ -48,8 +48,8 @@
             "S-44 provides a standards context based on intended use and measurable parameters, but it does not tell every project how to set up equipment or process data. A responsible authority or project specification remains necessary."
           ],
           "bullets": [
-            "Scale aur quality statement ke bina “high resolution” incomplete hai.",
-            "Final product acquisition decisions ko start se influence karna chahiye."
+            "“High resolution” is incomplete without a scale and quality statement.",
+            "The final product should influence acquisition decisions from the start."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "The laboratory makes this trade visible. It is deliberately not a route optimizer: it does not know shoals, traffic, weather, fuel, turn radius, restricted areas or data gaps. Those require professional planning tools and mission-specific review."
           ],
           "bullets": [
-            "Overlap ko reason ke saath plan karo, decorative percentage ke roop mein nahi.",
-            "Line count coverage certificate nahi hai."
+            "Plan overlap with a reason, not as a decorative percentage.",
+            "Line count is not a coverage certificate."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "A transparent plan records decisions and triggers: what would cause a line to be repeated, what constitutes a gap, which observations must be collected again and which outputs are provisional. That is the beginning of quality assurance rather than a promise of perfection."
           ],
           "bullets": [
-            "Redundancy evidence hai, default mein wasted track nahi.",
-            "Adaptive plan ko original plan aur change ka reason preserve karna chahiye."
+            "Redundancy is evidence, not wasted track by default.",
+            "An adaptive plan must preserve the original plan and the reason for change."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "purpose",
           "heading": "Purpose aur scale se start karo",
           "paragraphs": [
-            "“High resolution” is incomplete without a scale and quality statement.",
-            "The final product should influence acquisition decisions from the start."
+            "Navigation, cable route, wreck, habitat aur regional science ke liye coverage aur resolution alag ho sakte hain. Spacing se pehle boundary, feature ka size, vertical reference, horizontal control, quality aur final product likho.",
+            "S-44 intended use aur naapne layak parameters ka sandarbh deta hai. Har project ka setup aur processing alag hota hai. Isliye responsible authority ya project specification ki zaroorat rehti hai."
+          ],
+          "bullets": [
+            "Scale aur quality statement ke bina “high resolution” incomplete hai.",
+            "Final product acquisition decisions ko start se influence karna chahiye."
           ]
         },
         {
           "id": "geometry",
           "heading": "Line spacing, overlap aur turns",
           "paragraphs": [
-            "Plan overlap with a reason, not as a decorative percentage.",
-            "Line count is not a coverage certificate."
+            "Parallel lines ke liye width ko effective spacing se baant kar kinaaron ki lines ka hisaab lagao. Zyada overlap se gaps kam ho sakte hain, par distance aur time badhenge. Actual swath depth, beam angle, slope, sound speed aur quality filters par nirbhar hai.",
+            "Lab isi len-den ko dikhati hai. Ismein shoals, traffic, mausam, fuel, turning radius, restricted areas ya data gaps ki jaankari nahi hai. Real planning ke liye mission-specific review aur professional tools chahiye."
+          ],
+          "bullets": [
+            "Overlap ko reason ke saath plan karo, decorative percentage ke roop mein nahi.",
+            "Line count coverage certificate nahi hai."
           ]
         },
         {
           "id": "risk",
           "heading": "Risk, redundancy aur adaptive planning",
           "paragraphs": [
-            "Redundancy is evidence, not wasted track by default.",
-            "An adaptive plan must preserve the original plan and the reason for change."
+            "Independent check ke liye control lines, cross-lines, repeat lines aur calibration ka samay rakha jaata hai. Pura swath dikhne par bhi outer beams, sound speed ya systematic error se dikkat ho sakti hai. Mil rahi quality se pata chalta hai ki aur data chahiye ya nahi.",
+            "Plan mein pehle se likho ki gap kise maanenge, kaunsi line kyun dohraayenge, kya phir se naapna hai aur kaunsa output provisional hai. In faislon ko jaanch paana quality assurance ki shuruaat hai."
+          ],
+          "bullets": [
+            "Redundancy evidence hai, default mein wasted track nahi.",
+            "Adaptive plan ko original plan aur change ka reason preserve karna chahiye."
           ]
         }
       ]
@@ -577,15 +589,15 @@
       "id": "D03-L2-M04-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Survey Planning relationship to compute the requested quantity.",
-        "hinglish": "Worked Survey Planning relationship use karke requested quantity compute karo."
+        "en": "Cover 800 m with parallel lines including both edges. Nominal spacing is 100 m and overlap reduces it by 20%. How many lines?",
+        "hinglish": "800 m mein dono kinaaron ko shaamil karo. 100 m spacing ko overlap se 20% ghataao. Kitni lines chahiye?"
       },
       "answer": 11,
       "unit": "lines",
-      "tolerance": 0.22,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 11 lines; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 11 lines deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "Effective spacing = 100 × (1 − 0.2) = 80 m. N = ceil(800/80) + 1 = 11 lines in the generic model. State that turns, boundaries, hazards, gaps and achieved coverage are outside this simple count.",
+        "hinglish": "Effective spacing = 100 × (1 − 0.2) = 80 m. N = ceil(800/80) + 1 = 11 lines generic model mein. State karo ki turns, boundaries, hazards, gaps aur achieved coverage is simple count ke bahar hain."
       },
       "difficulty": "intermediate",
       "gradingMode": "automatic",

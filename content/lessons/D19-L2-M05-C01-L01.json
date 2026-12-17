@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M05-COMPLETENESS",
-      "latex": "C = N_{mathrm{complete}} / N_{mathrm{required}}",
+      "latex": "C = N_{\\mathrm{complete}} / N_{\\mathrm{required}}",
       "caption": {
         "en": "A document-completeness fraction for a teaching record.",
         "hinglish": "Teaching record ke liye document-completeness fraction."

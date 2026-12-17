@@ -1,10 +1,11 @@
+import { FieldArt } from '../components/FieldArt';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AcademicSidebar } from '../components/AcademicSidebar';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { LocalizedPair, LocalizedTextBlock } from '../components/ContentText';
 import { buildExam, capstoneProjectsByDepartment, chapterTests, departmentExams, evaluateQuestion, getQuestionsForExam, practiceExercises, type AssessmentQuestion, type AssessmentScope, type DifficultyFilter } from '../data/assessmentCatalog';
-import { saveExamAttempt, saveQuizResult } from '../data/learnerDb';
+import { saveExamAttempt, type QuizResultRecord } from '../data/learnerDb';
 import { departments } from '../data/curriculum';
 
 type ExamConfig = { scope: AssessmentScope; departmentId: string; chapterId: string; difficulty: DifficultyFilter; durationMinutes: number; randomize: boolean };
@@ -21,26 +22,29 @@ export function AssessmentPage() {
   const [timeLeft, setTimeLeft] = useState(0);
   const [result, setResult] = useState<ResultState>();
   const [error, setError] = useState<string>();
+  const finishing = useRef(false);
   const finishRef = useRef<() => void>(() => undefined);
 
   const chapters = useMemo(() => chapterTests.filter((test) => !config.departmentId || test.departmentId === config.departmentId), [config.departmentId]);
   const currentQuestion = exam?.questions[currentIndex];
 
   const finishExam = useCallback(async () => {
-    if (!exam || result) return;
+    if (!exam || result || finishing.current) return;
+    finishing.current = true;
+    const results: QuizResultRecord[] = [];
     const completedAt = new Date();
     let autoCorrect = 0;
     let autoGradable = 0;
-    let selfAssessed = 0;
+    const selfAssessed = 0;
     for (const question of exam.questions) {
       const rawAnswer = answers[question.id];
       const evaluated = evaluateQuestion(question, rawAnswer);
       if (evaluated !== null) {
         autoGradable += 1;
         if (evaluated) autoCorrect += 1;
-        await saveQuizResult({ id: `exam:${exam.id}:${question.id}:${completedAt.getTime()}`, lessonId: question.lessonId, assessmentId: question.id, answer: question.type === 'numeric' ? Number(rawAnswer) : rawAnswer ?? '', correct: evaluated, submittedAt: completedAt.toISOString(), topicId: question.lessonId, mode: exam.scope === 'mixed' ? 'lesson' : exam.scope });
-      } else if (rawAnswer?.trim()) {
-        selfAssessed += 1;
+        // Count unanswered questions in the score, but only use attempted
+        // questions as evidence for the learner's weak topics.
+        if (rawAnswer?.trim()) results.push({ id: `exam:${exam.id}:${question.id}:${completedAt.getTime()}`, lessonId: question.lessonId, assessmentId: question.id, answer: question.type === 'numeric' ? Number(rawAnswer) : rawAnswer ?? '', correct: evaluated, submittedAt: completedAt.toISOString(), topicId: question.lessonId, mode: exam.scope === 'mixed' ? 'lesson' : exam.scope });
       }
     }
     const startedAt = new Date(exam.startedAt);
@@ -48,7 +52,7 @@ export function AssessmentPage() {
     const nextResult: ResultState = { answers, evaluations: {}, autoCorrect, autoGradable, selfAssessed, attemptId, startedAt: exam.startedAt, completedAt: completedAt.toISOString(), durationSeconds: Math.max(0, Math.round((completedAt.getTime() - startedAt.getTime()) / 1000)) };
     setResult(nextResult);
     try {
-      await saveExamAttempt({ id: attemptId, mode: exam.scope, departmentId: config.departmentId || undefined, chapterId: config.chapterId || undefined, questionIds: exam.questions.map((question) => question.id), startedAt: exam.startedAt, completedAt: completedAt.toISOString(), durationSeconds: nextResult.durationSeconds, autoCorrect, autoGradable, selfAssessed });
+      await saveExamAttempt({ id: attemptId, mode: exam.scope, departmentId: config.departmentId || undefined, chapterId: config.chapterId || undefined, questionIds: exam.questions.map((question) => question.id), startedAt: exam.startedAt, completedAt: completedAt.toISOString(), durationSeconds: nextResult.durationSeconds, autoCorrect, autoGradable, selfAssessed }, results);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : 'The attempt could not be saved locally.');
     }
@@ -57,15 +61,18 @@ export function AssessmentPage() {
   finishRef.current = () => { void finishExam(); };
   useEffect(() => {
     if (!exam || result) return;
-    const timer = window.setInterval(() => setTimeLeft((current) => {
-      if (current <= 1) {
-        window.clearInterval(timer);
-        finishRef.current();
-        return 0;
-      }
-      return current - 1;
-    }), 1000);
-    return () => window.clearInterval(timer);
+    const deadline = Date.parse(exam.startedAt) + exam.durationMinutes * 60_000;
+    function tick() {
+      const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      setTimeLeft(remaining);
+      if (!remaining) finishRef.current();
+    }
+    const timer = window.setInterval(tick, 1000);
+    document.addEventListener('visibilitychange', tick);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', tick);
+    };
   }, [exam, result]);
 
   function updateConfig<K extends keyof ExamConfig>(key: K, value: ExamConfig[K]) {
@@ -86,6 +93,7 @@ export function AssessmentPage() {
       setError('No authored questions match this configuration. Try another department or difficulty.');
       return;
     }
+    finishing.current = false;
     setError(undefined);
     setResult(undefined);
     setAnswers({});
@@ -102,8 +110,8 @@ export function AssessmentPage() {
   }
 
   if (exam && !result && currentQuestion) return <ExamRunner exam={exam} question={currentQuestion} currentIndex={currentIndex} answers={answers} timeLeft={timeLeft} setAnswer={(value) => setAnswers((current) => ({ ...current, [currentQuestion.id]: value }))} goTo={setCurrentIndex} onSubmit={() => finishRef.current()} onLeave={leaveExam} />;
-  if (result && exam) return <ExamResults exam={exam} result={result} onSelfEvaluate={async (questionId, matched) => { const evaluations = { ...result.evaluations, [questionId]: matched }; const selfAssessed = Object.values(evaluations).filter(Boolean).length; const next = { ...result, evaluations, selfAssessed }; setResult(next); try { await saveExamAttempt({ id: result.attemptId, mode: exam.scope, departmentId: config.departmentId || undefined, chapterId: config.chapterId || undefined, questionIds: exam.questions.map((question) => question.id), startedAt: result.startedAt, completedAt: result.completedAt, durationSeconds: result.durationSeconds, autoCorrect: result.autoCorrect, autoGradable: result.autoGradable, selfAssessed }); } catch (reason) { setError(reason instanceof Error ? reason.message : 'The self-evaluation could not be saved.'); } }} onNewExam={leaveExam} />;
-  return <div className="catalogue-page assessment-page"><AcademicSidebar /><div className="catalogue-main"><Breadcrumbs items={[{ label: 'PELAGOS', href: '/' }, { label: 'Assessment centre' }]} /><header className="assessment-header"><div><span className="eyebrow">Integrated academic assessment</span><h1>Test the model.</h1><p>Build a chapter, department or mixed examination from the authored lesson bank. Results are local learning evidence, not accreditation.</p></div><Link className="button button-secondary" to="/offline-assistant">Open study assistant</Link></header><section className="assessment-setup"><div className="assessment-setup-copy"><span className="eyebrow">Exam configuration</span><h2>Choose your depth and scope.</h2><p>Questions are selected from validated lesson content. Randomization is deterministic for the session and does not change the underlying answer key.</p></div><div className="assessment-form"><label>Mode<select value={config.scope} onChange={(event) => updateConfig('scope', event.target.value as AssessmentScope)}><option value="chapter">Chapter test</option><option value="department">Department examination</option><option value="mixed">Mixed curriculum</option></select></label><label>Department<select value={config.departmentId} onChange={(event) => updateConfig('departmentId', event.target.value)}><option value="">All departments</option>{departments.map((department) => <option value={department.id} key={department.id}>{department.id} · {department.name}</option>)}</select></label>{config.scope === 'chapter' ? <label>Chapter<select value={config.chapterId} onChange={(event) => updateConfig('chapterId', event.target.value)}><option value="">Choose a chapter</option>{chapters.map((chapter) => <option value={chapter.chapterId} key={chapter.id}>{chapter.chapterId}</option>)}</select></label> : null}<label>Difficulty<select value={config.difficulty} onChange={(event) => updateConfig('difficulty', event.target.value as DifficultyFilter)}><option value="all">All authored levels</option><option value="introductory">Introductory</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option><option value="research">Research</option></select></label><label>Duration<select value={config.durationMinutes} onChange={(event) => updateConfig('durationMinutes', Number(event.target.value))}><option value="5">5 minutes</option><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">60 minutes</option></select></label><label className="assessment-check"><input type="checkbox" checked={config.randomize} onChange={(event) => updateConfig('randomize', event.target.checked)} /> Randomize question order</label><button className="button button-primary" type="button" onClick={startExam}>Start examination</button></div></section>{error ? <p className="form-error" role="alert">{error}</p> : null}<section className="assessment-boundary-card"><span className="eyebrow">Assessment boundary</span><p>Automatically graded items use the authored answer and stated numerical tolerance. Scenario and reviewer-assessed items are never presented as human-level evaluation; compare them with the model answer and rubric, and seek a qualified human reviewer for formal work.</p></section><section className="assessment-catalogue"><div><span className="eyebrow">Connected catalogue</span><strong>{chapterTests.length} chapter tests</strong></div><div><span className="eyebrow">Department examinations</span><strong>{departmentExams.length} department records</strong></div><div><span className="eyebrow">Practice exercises</span><strong>{practiceExercises.length} worked practice records</strong></div></section><CapstonePreview departmentId={config.departmentId} /></div></div>;
+  if (result && exam) return <>{error && <p role="alert" className="form-error">{error}</p>}<ExamResults exam={exam} result={result} onSelfEvaluate={async (questionId, matched) => { const evaluations = { ...result.evaluations, [questionId]: matched }; const selfAssessed = Object.values(evaluations).filter(Boolean).length; const next = { ...result, evaluations, selfAssessed }; setResult(next); try { await saveExamAttempt({ id: result.attemptId, mode: exam.scope, departmentId: config.departmentId || undefined, chapterId: config.chapterId || undefined, questionIds: exam.questions.map((question) => question.id), startedAt: result.startedAt, completedAt: result.completedAt, durationSeconds: result.durationSeconds, autoCorrect: result.autoCorrect, autoGradable: result.autoGradable, selfAssessed }); } catch (reason) { setError(reason instanceof Error ? reason.message : 'The self-evaluation could not be saved.'); } }} onNewExam={leaveExam} /></>;
+  return <div className="catalogue-page assessment-page"><AcademicSidebar /><div className="catalogue-main"><Breadcrumbs items={[{ label: 'PELAGOS', href: '/' }, { label: 'Assessment centre' }]} /><header className="assessment-header study-mast"><FieldArt id={config.departmentId || 'D01'} /><div><span className="eyebrow">Integrated academic assessment</span><h1>Test the model.</h1><p>Build a chapter, department or mixed examination from the authored lesson bank. Results are local learning evidence, not accreditation.</p></div><Link className="button button-secondary" to="/offline-assistant">Open study assistant</Link></header><section className="assessment-setup"><div className="assessment-setup-copy"><span className="eyebrow">Exam configuration</span><h2>Choose your depth and scope.</h2><p>Questions are selected from validated lesson content. Randomization is deterministic for the session and does not change the underlying answer key.</p></div><div className="assessment-form"><label>Mode<select value={config.scope} onChange={(event) => updateConfig('scope', event.target.value as AssessmentScope)}><option value="chapter">Chapter test</option><option value="department">Department examination</option><option value="mixed">Mixed curriculum</option></select></label><label>Department<select value={config.departmentId} onChange={(event) => updateConfig('departmentId', event.target.value)}><option value="">All departments</option>{departments.map((department) => <option value={department.id} key={department.id}>{department.id} · {department.name}</option>)}</select></label>{config.scope === 'chapter' ? <label>Chapter<select value={config.chapterId} onChange={(event) => updateConfig('chapterId', event.target.value)}><option value="">Choose a chapter</option>{chapters.map((chapter) => <option value={chapter.chapterId} key={chapter.id}>{chapter.chapterId}</option>)}</select></label> : null}<label>Difficulty<select value={config.difficulty} onChange={(event) => updateConfig('difficulty', event.target.value as DifficultyFilter)}><option value="all">All authored levels</option><option value="introductory">Introductory</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option><option value="research">Research</option></select></label><label>Duration<select value={config.durationMinutes} onChange={(event) => updateConfig('durationMinutes', Number(event.target.value))}><option value="5">5 minutes</option><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">60 minutes</option></select></label><label className="assessment-check"><input type="checkbox" checked={config.randomize} onChange={(event) => updateConfig('randomize', event.target.checked)} /> Randomize question order</label><button className="button button-primary" type="button" onClick={startExam}>Start examination</button></div></section>{error ? <p className="form-error" role="alert">{error}</p> : null}<section className="assessment-boundary-card"><span className="eyebrow">Assessment boundary</span><p>Automatically graded items use the authored answer and stated numerical tolerance. Scenario and reviewer-assessed items are never presented as human-level evaluation; compare them with the model answer and rubric, and seek a qualified human reviewer for formal work.</p></section><section className="assessment-catalogue"><div><span className="eyebrow">Connected catalogue</span><strong>{chapterTests.length} chapter tests</strong></div><div><span className="eyebrow">Department examinations</span><strong>{departmentExams.length} department records</strong></div><div><span className="eyebrow">Practice exercises</span><strong>{practiceExercises.length} worked practice records</strong></div></section><CapstonePreview departmentId={config.departmentId} /></div></div>;
 }
 
 function CapstonePreview({ departmentId }: { departmentId: string }) {
@@ -122,5 +130,5 @@ function ExamRunner({ exam, question, currentIndex, answers, timeLeft, setAnswer
 function ExamResults({ exam, result, onSelfEvaluate, onNewExam }: { exam: ExamState; result: ResultState; onSelfEvaluate: (questionId: string, matched: boolean) => Promise<void>; onNewExam: () => void }) {
   const questions = getQuestionsForExam(exam.questions.map((question) => question.id));
   const percentage = result.autoGradable > 0 ? Math.round((result.autoCorrect / result.autoGradable) * 100) : undefined;
-  return <div className="catalogue-page assessment-page"><AcademicSidebar /><div className="catalogue-main"><Breadcrumbs items={[{ label: 'PELAGOS', href: '/' }, { label: 'Assessment result' }]} /><header className="assessment-header"><div><span className="eyebrow">Attempt saved locally</span><h1>{percentage === undefined ? 'Review your reasoning.' : `${percentage}% automatically correct.`}</h1><p>{result.autoGradable > 0 ? `${result.autoCorrect} of ${result.autoGradable} automatically gradable items matched the authored answer.` : 'This attempt contains no automatically gradable items.'} {result.selfAssessed ? `${result.selfAssessed} subjective item${result.selfAssessed === 1 ? '' : 's'} self-evaluated.` : ''}</p></div><button className="button button-primary" type="button" onClick={onNewExam}>Build another examination</button></header><section className="assessment-boundary-card"><span className="eyebrow">Interpretation</span><p>These results describe this attempt only. They do not certify competence, provide professional accreditation or replace human evaluation of subjective scientific work.</p></section><div className="assessment-results">{questions.map((question) => { const raw = result.answers[question.id] ?? ''; const evaluated = evaluateQuestion(question, raw); const selfEvaluated = result.evaluations[question.id] ?? false; return <article className="assessment-result-card" key={question.id}><div><span className="eyebrow">{question.id} · {question.gradingMode}</span><h2><LocalizedTextBlock text={question.prompt} /></h2><p className="result-response"><strong>Your response:</strong> {raw || 'No response recorded.'}</p>{evaluated !== null ? <p className={evaluated ? 'assessment-feedback is-correct' : 'assessment-feedback is-review'}>{evaluated ? 'Matched authored answer' : 'Needs review'}{question.type === 'numeric' ? ` · expected ${String(question.answer)} ${question.unit ?? ''} ± ${question.tolerance ?? 0}` : ''}</p> : <div className="self-evaluation-box"><strong>Model answer and self-evaluation</strong><LocalizedTextBlock text={question.explanation} /><label><input type="checkbox" checked={selfEvaluated} onChange={(event) => void onSelfEvaluate(question.id, event.target.checked)} /> My response addresses the model answer, assumptions and limitations</label></div>}<div className="assessment-explanation"><strong>Explanation</strong><LocalizedTextBlock text={question.explanation} /><span className="assessment-boundary">{question.gradingMode === 'automatic' ? `Automatic comparison; tolerance is ${question.tolerance ?? 'not applicable'}.` : 'Self-evaluation is a study aid, not human-level marking.'}</span></div></div></article>; })}</div></div></div>;
+  return <div className="catalogue-page assessment-page"><AcademicSidebar /><div className="catalogue-main"><Breadcrumbs items={[{ label: 'PELAGOS', href: '/' }, { label: 'Assessment result' }]} /><header className="assessment-header"><div><span className="eyebrow">Attempt summary</span><h1>{percentage === undefined ? 'Review your reasoning.' : `${percentage}% automatically correct.`}</h1><p>{result.autoGradable > 0 ? `${result.autoCorrect} of ${result.autoGradable} automatically gradable items matched the authored answer. Blanks count toward the total.` : 'This attempt contains no automatically gradable items.'} {result.selfAssessed ? `${result.selfAssessed} subjective item${result.selfAssessed === 1 ? '' : 's'} self-evaluated.` : ''}</p></div><button className="button button-primary" type="button" onClick={onNewExam}>Build another examination</button></header><section className="assessment-boundary-card"><span className="eyebrow">Interpretation</span><p>These results describe this attempt only. They do not certify competence, provide professional accreditation or replace human evaluation of subjective scientific work.</p></section><div className="assessment-results">{questions.map((question) => { const raw = result.answers[question.id] ?? ''; const evaluated = evaluateQuestion(question, raw); const selfEvaluated = result.evaluations[question.id] ?? false; return <article className="assessment-result-card" key={question.id}><div><span className="eyebrow">{question.id} · {question.gradingMode}</span><h2><LocalizedTextBlock text={question.prompt} /></h2><p className="result-response"><strong>Your response:</strong> {raw || 'No response recorded.'}</p>{evaluated !== null ? <p className={evaluated ? 'assessment-feedback is-correct' : 'assessment-feedback is-review'}>{evaluated ? 'Matched authored answer' : 'Needs review'}{question.type === 'numeric' ? ` · expected ${String(question.answer)} ${question.unit ?? ''} ± ${question.tolerance ?? 0}` : ''}</p> : <div className="self-evaluation-box"><strong>Model answer and self-evaluation</strong><LocalizedTextBlock text={question.explanation} /><label><input type="checkbox" checked={selfEvaluated} onChange={(event) => void onSelfEvaluate(question.id, event.target.checked)} /> My response addresses the model answer, assumptions and limitations</label></div>}<div className="assessment-explanation"><strong>Explanation</strong><LocalizedTextBlock text={question.explanation} /><span className="assessment-boundary">{question.gradingMode === 'automatic' ? `Automatic comparison; tolerance is ${question.tolerance ?? 'not applicable'}.` : 'Self-evaluation is a study aid, not human-level marking.'}</span></div></div></article>; })}</div></div></div>;
 }

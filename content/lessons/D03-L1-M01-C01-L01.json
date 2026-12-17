@@ -56,8 +56,8 @@
             "Hydrographic survey objectives vary. A national charting office may prioritize safety of navigation; a scientist may map geomorphology; a cable-route or wind-farm project may need a fit-for-purpose terrain and obstruction inventory. The intended use determines the specification, density, coverage and review depth."
           ],
           "bullets": [
-            "Reference state kiye bina depth chart depth nahi hoti.",
-            "Dense point cloud bhi biased ya poorly referenced ho sakta hai."
+            "Depth is not the same as chart depth until the reference is stated.",
+            "A dense point cloud can still be biased or poorly referenced."
           ]
         },
         {
@@ -68,8 +68,8 @@
             "The numeric model is useful because it exposes units and assumptions. It does not include transducer draft, latency, refraction, motion, water level or sensor uncertainty. Those corrections are not optional decoration: they are part of making observations comparable."
           ],
           "bullets": [
-            "One-way range aur round-trip travel distance ko distinguish karo.",
-            "Geometry aur refraction matter karne par stated sound-speed profile use karo."
+            "Always distinguish one-way range from round-trip travel distance.",
+            "Use a stated sound-speed profile when geometry and refraction matter."
           ]
         },
         {
@@ -80,8 +80,8 @@
             "Hydrographers therefore ask two questions together: what does this measurement say, and what would make that interpretation wrong? That habit links beginner arithmetic to professional quality assurance without pretending that a classroom exercise is a survey deliverable."
           ],
           "bullets": [
-            "Product ka purpose state hona chahiye.",
-            "Map data aur metadata se supported argument hota hai."
+            "A product must state what it is for.",
+            "A map is an argument supported by data and metadata."
           ]
         }
       ]
@@ -93,24 +93,36 @@
           "id": "object",
           "heading": "Sounding context ke saath measurement hai",
           "paragraphs": [
-            "Depth is not the same as chart depth until the reference is stated.",
-            "A dense point cloud can still be biased or poorly referenced."
+            "Sirf 24.6 m likhne se gehraai ka matlab saaf nahi hota. Sounding ke saath jagah, samay, vertical reference aur measurement ka tareeka chahiye. Tab pata chalega ki naap paani ki us waqt ki satah se hai, chart datum se ya ellipsoid se judi kisi satah se.",
+            "Chart banane wali agency ke liye suraksha zaroori hai. Scientist ko tal ki banavat samajhni ho sakti hai, jabki cable ya wind project mein dhalan aur rukavaton ki jaankari chahiye. Isi kaam ke hisaab se coverage, sounding density aur review ki zaroorat tay hoti hai."
+          ],
+          "bullets": [
+            "Reference state kiye bina depth chart depth nahi hoti.",
+            "Dense point cloud bhi biased ya poorly referenced ho sakta hai."
           ]
         },
         {
           "id": "echo",
           "heading": "Echo range kaise banta hai",
           "paragraphs": [
-            "Always distinguish one-way range from round-trip travel distance.",
-            "Use a stated sound-speed profile when geometry and refraction matter."
+            "Echo sounder pulse ke lautne ka samay naapta hai. Seedhi beam aur ek samaan sound speed maan kar, speed aur samay ka gunan poora aana-jaana hai. Ek taraf ki doori ke liye ise do se baanto. Tirchhi beam aur alag-alag layers mein ray ka raasta bhi samajhna padta hai.",
+            "Units check karne ke liye yeh model kaafi hai. Lekin transducer ki gehraai, latency, refraction, vessel motion, water level aur sensor uncertainty ismein shaamil nahi hain. Alag observations ko compare karne se pehle inka asar samajhna zaroori hai."
+          ],
+          "bullets": [
+            "One-way range aur round-trip travel distance ko distinguish karo.",
+            "Geometry aur refraction matter karne par stated sound-speed profile use karo."
           ]
         },
         {
           "id": "workflow",
           "heading": "Observation se usable evidence tak",
           "paragraphs": [
-            "A product must state what it is for.",
-            "A map is an argument supported by data and metadata."
+            "Acquisition settings, navigation, sensor offsets, motion, environment, quality flags aur processing ka record rakho. Soundings se point cloud, grid, contours, chart layer ya terrain model bana sakte hain. Har kadam par purani seemaon ka asar aage bhi rehta hai.",
+            "Har measurement par do sawaal poochho. Isse kya pata chalta hai? Kaunsi galti se yeh interpretation badal sakti hai? Isi aadat se quality assurance ki shuruaat hoti hai. Class mein ki gayi calculation ek survey deliverable nahi hai."
+          ],
+          "bullets": [
+            "Product ka purpose state hona chahiye.",
+            "Map data aur metadata se supported argument hota hai."
           ]
         }
       ]
@@ -142,7 +154,7 @@
   "equations": [
     {
       "id": "EQ-D03-M01-RANGE",
-      "latex": "r = \frac{ct}{2}",
+      "latex": "r = \\frac{ct}{2}",
       "caption": {
         "en": "A simple echo-ranging model converts round-trip travel time to one-way range.",
         "hinglish": "Simple echo-ranging model round-trip travel time ko one-way range mein convert karta hai."
@@ -462,15 +474,15 @@
       "id": "D03-L1-M01-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked What Hydrographers Measure relationship to compute the requested quantity.",
-        "hinglish": "Worked What Hydrographers Measure relationship use karke requested quantity compute karo."
+        "en": "Find the one-way range for a vertical round trip lasting 2.4 s at 1500 m/s in uniform water.",
+        "hinglish": "Uniform paani mein pulse 1500 m/s se seedhe jaakar 2.4 s mein lauti. Ek taraf ki doori kitni hai?"
       },
       "answer": 1800,
       "unit": "m",
-      "tolerance": 36,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 1800 m; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 1800 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "Use r = ct/2 because the pulse travels down and back. r = (1500 × 2.4) / 2 = 1800 m. Name the omitted effects: sound-speed variation, motion, draft, latency, water level and uncertainty.",
+        "hinglish": "r = ct/2 use karo kyunki pulse down aur back travel karta hai. r = (1500 × 2.4) / 2 = 1800 m. Omitted effects name karo: sound-speed variation, motion, draft, latency, water level aur uncertainty."
       },
       "difficulty": "introductory",
       "gradingMode": "automatic",

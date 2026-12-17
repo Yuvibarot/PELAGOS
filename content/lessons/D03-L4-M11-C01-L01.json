@@ -48,8 +48,8 @@
             "When using an open bathymetric dataset, record version, resolution, coordinate reference, vertical reference, compilation method, source type, access date, licence and limitations. A learner should be able to say whether a cell came from direct sounding, a compilation or an estimate before interpreting a sharp-looking feature."
           ],
           "bullets": [
-            "Open ka matlab uncertainty-free nahi.",
-            "Dataset version aur provenance claim ka part hain."
+            "Open does not mean uncertainty-free.",
+            "Dataset version and provenance are part of the claim."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "A quality record should allow another learner to reproduce a number such as RMSE, trace a rejected point back to its original row and understand why a contour or grid has gaps. Reproducibility does not guarantee truth, but it makes disagreement testable."
           ],
           "bullets": [
-            "Original file aur possible ho to checksum ya version preserve karo.",
-            "Reproducible result scientifically wrong ho sakta hai; review phir bhi zaroori hai."
+            "Preserve the original file and checksum or version where possible.",
+            "A reproducible result can still be scientifically wrong; review remains necessary."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "Advanced work adds a quality narrative, a sounding uncertainty budget, a chart-like educational visualization with prominent non-navigation labeling, a comparison against an independent check or synthetic reference and a reproducibility note. The learner must submit evidence, not just a polished image."
           ],
           "bullets": [
-            "Required deliverables mein assumptions, limitations aur source IDs include karo.",
-            "Capstone academic preparation demonstrate karta hai, Category A/B certification nahi."
+            "Required deliverables must include assumptions, limitations and source IDs.",
+            "The capstone demonstrates academic preparation, not Category A/B certification."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "open",
           "heading": "GEBCO, Seabed 2030 aur open mapping",
           "paragraphs": [
-            "Open does not mean uncertainty-free.",
-            "Dataset version and provenance are part of the claim."
+            "GEBCO global bathymetric grids aur source-type metadata deta hai. IHO-IOC GEBCO ke tahat Seabed 2030 ka lakshya 2030 tak poore ocean floor ki mapping mein sahyog karna hai. Global compilation ko local survey ya official chart ka darja apne aap nahi milta.",
+            "Version, resolution, coordinate aur vertical reference, compilation method, source type, access date, licence aur limitations likho. Koi sharp feature dekh kar pehle poochho ki cell direct sounding, compilation ya estimate se aaya hai."
+          ],
+          "bullets": [
+            "Open ka matlab uncertainty-free nahi.",
+            "Dataset version aur provenance claim ka part hain."
           ]
         },
         {
           "id": "repro",
           "heading": "Reproducible bathymetric evidence",
           "paragraphs": [
-            "Preserve the original file and checksum or version where possible.",
-            "A reproducible result can still be scientifically wrong; review remains necessary."
+            "Reproducible kaam mein fixed inputs, steps, parameters, jahaan mumkin ho repeatable outputs, tests, visual checks aur decision history rehti hai. Raw aur derived data alag rakho. Synthetic, observed, provisional aur reviewed labels saaf dikhaao.",
+            "Doosra learner RMSE dobara nikaal sake, rejected point ki original row tak pahunch sake aur contour ya grid ke gaps samjha sake. Result ko dohraana uski sachchai ki guarantee nahi deta, par farq ki jaanch aasaan hoti hai."
+          ],
+          "bullets": [
+            "Original file aur possible ho to checksum ya version preserve karo.",
+            "Reproducible result scientifically wrong ho sakta hai; review phir bhi zaroori hai."
           ]
         },
         {
           "id": "capstone",
           "heading": "Beginner-to-advanced hydrographic mapping capstone",
           "paragraphs": [
-            "Required deliverables must include assumptions, limitations and source IDs.",
-            "The capstone demonstrates academic preparation, not Category A/B certification."
+            "Pehle synthetic table mein units aur flags dekho, local x/y plot karo aur datum convention likho. Phir tidal reduction, line spacing, cell mean aur occupancy report par kaam karo. Samjhaao ki flagged point ko turant kyun nahi hataaya.",
+            "Advanced submission mein quality narrative, uncertainty budget, sirf shiksha ke liye chihnit non-navigation map, independent ya synthetic reference se comparison aur reproducibility note do. Tasveer ke saath apne faislon ka saboot bhi chahiye."
+          ],
+          "bullets": [
+            "Required deliverables mein assumptions, limitations aur source IDs include karo.",
+            "Capstone academic preparation demonstrate karta hai, Category A/B certification nahi."
           ]
         }
       ]
@@ -665,15 +677,15 @@
       "id": "D03-L4-M11-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Bathymetric Data Quality and Reproducibility relationship to compute the requested quantity.",
-        "hinglish": "Worked Bathymetric Data Quality and Reproducibility relationship use karke requested quantity compute karo."
+        "en": "Find the RMSE of errors 0.2, −0.1 and 0.3 m to two decimal places.",
+        "hinglish": "0.2, −0.1 aur 0.3 m errors ka RMSE do decimal places tak nikaalo."
       },
       "answer": 0.22,
       "unit": "m RMSE",
-      "tolerance": 0.0044,
+      "tolerance": 0.005,
       "explanation": {
-        "en": "The worked example gives approximately 0.22 m RMSE; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 0.22 m RMSE deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "Square and sum: 0.2² + (−0.1)² + 0.3² = 0.14 m². RMSE = √(0.14/3) ≈ 0.216 m. Report about 0.22 m and state the reference, sample selection and limitations.",
+        "hinglish": "Square aur sum: 0.2² + (−0.1)² + 0.3² = 0.14 m². RMSE = √(0.14/3) ≈ 0.216 m. About 0.22 m report karo aur reference, sample selection aur limitations state karo."
       },
       "difficulty": "research",
       "gradingMode": "automatic",

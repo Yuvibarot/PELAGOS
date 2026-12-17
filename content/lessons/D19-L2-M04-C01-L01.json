@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M04-RISK",
-      "latex": "R_{mathrm{teach}} = L \times S",
+      "latex": "R_{\\mathrm{teach}} = L \\times S",
       "caption": {
         "en": "Illustrative risk-ranking product for learning vocabulary only.",
         "hinglish": "Sirf learning vocabulary ke liye illustrative risk-ranking product."

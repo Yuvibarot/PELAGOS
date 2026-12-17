@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M02-PRESSURE",
-      "latex": "p_g = \nho g h",
+      "latex": "p_g = \\rho g h",
       "caption": {
         "en": "Simplified gauge pressure in a constant-density water column.",
         "hinglish": "Constant-density water column mein simplified gauge pressure."

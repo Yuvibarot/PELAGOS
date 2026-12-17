@@ -48,8 +48,8 @@
             "Point-cloud cleaning should be auditable. Keep the original point, the test or threshold, the flag, the reviewer and the final state. A clean-looking cloud without those records is visually persuasive but scientifically weak."
           ],
           "bullets": [
-            "Flag reversible review state hai.",
-            "Local slope aur feature edges global outlier rules ko challenge karte hain."
+            "A flag is a reversible review state.",
+            "Local slope and feature edges challenge global outlier rules."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "A small cell can preserve detail but reveal gaps; a large cell can look complete while smoothing a feature. The correct resolution depends on sounding density, feature scale, uncertainty and intended use. “More pixels” is not automatically more information."
           ],
           "bullets": [
-            "Grid cell mean har point ki truth nahi.",
-            "Contours source surface ke assumptions aur gaps inherit karti hain."
+            "A grid cell mean is not the same as truth at every point.",
+            "Contours inherit the assumptions and gaps of their source surface."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "The synthetic dataset is intentionally small. It lets the learner average soundings, identify a review point and discuss occupancy without pretending to reproduce a real seabed. The workflow is more important than the decorative surface."
           ],
           "bullets": [
-            "Interpretation measurement ke upar ek layer hai.",
-            "Same morphology ke more than one plausible cause ho sakte hain."
+            "Interpretation is a layer above measurement.",
+            "The same morphology can have more than one plausible cause."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "pointcloud",
           "heading": "Point clouds aur cleaning",
           "paragraphs": [
-            "A flag is a reversible review state.",
-            "Local slope and feature edges challenge global outlier rules."
+            "Point cloud mein har sounding ki position, depth, samay, quality aur source history rehti hai. Cleaning mein noise flag karna, duplicates alag karna aur objects ya seabed classify karna shaamil hai. Original observation hamesha bachao. Tez dhalan ya asli object ke paas automatic threshold ke baad review zaroori hai.",
+            "Har point ke saath original value, test ya threshold, flag, reviewer aur final state rakho. Inke bina saaf dikhne wale cloud ki jaanch mushkil hai."
+          ],
+          "bullets": [
+            "Flag reversible review state hai.",
+            "Local slope aur feature edges global outlier rules ko challenge karte hain."
           ]
         },
         {
           "id": "grid",
           "heading": "Gridding, interpolation aur contours",
           "paragraphs": [
-            "A grid cell mean is not the same as truth at every point.",
-            "Contours inherit the assumptions and gaps of their source surface."
+            "Gridding mein observations ko cells ya nodes se jodte hain. Cell size, binning, weighted mean, minimum ya maximum, interpolation, uncertainty aur gaps par faisle lene padte hain. Contour surface se nikalti hai. Woh ek aur sounding nahi hai.",
+            "Chhote cells detail aur gaps dikhaate hain. Bade cells feature ko smooth kar sakte hain. Resolution ko sounding density, feature size, uncertainty aur use ke hisaab se chuno. Zyada pixels se apne aap nayi jaankari nahi aati."
+          ],
+          "bullets": [
+            "Grid cell mean har point ki truth nahi.",
+            "Contours source surface ke assumptions aur gaps inherit karti hain."
           ]
         },
         {
           "id": "classification",
           "heading": "Seabed classification aur terrain interpretation",
           "paragraphs": [
-            "Interpretation is a layer above measurement.",
-            "The same morphology can have more than one plausible cause."
+            "Terrain se aakaar dikhta hai. Material ya habitat samajhne ke liye backscatter, samples aur geology bhi dekho. Ridge, channel, mound ya shadow ki pehchaan ko scale, reference, local context aur independent data se jaancho. Label ke saath evidence ka darja bhi do.",
+            "Chhote synthetic dataset se mean nikaalo, review waala point dhoondho aur occupancy samjhaao. Isse processing ka tareeka samajh aata hai. Real seabed ki tasveer ka daawa nahi kar sakte."
+          ],
+          "bullets": [
+            "Interpretation measurement ke upar ek layer hai.",
+            "Same morphology ke more than one plausible cause ho sakte hain."
           ]
         }
       ]
@@ -134,7 +146,7 @@
   "equations": [
     {
       "id": "EQ-D03-M09-MEAN",
-      "latex": "\bar{z} = \frac{z_1+z_2+z_3}{3}",
+      "latex": "\\bar{z} = \\frac{z_1+z_2+z_3}{3}",
       "caption": {
         "en": "A simple cell mean aggregates three soundings for an illustrative grid cell.",
         "hinglish": "Simple cell mean illustrative grid cell ke liye three soundings aggregate karta hai."
@@ -844,15 +856,15 @@
       "id": "D03-L3-M09-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Modern Seafloor Mapping Workflows relationship to compute the requested quantity.",
-        "hinglish": "Worked Modern Seafloor Mapping Workflows relationship use karke requested quantity compute karo."
+        "en": "What is the unweighted mean of soundings 12, 14 and 13 m in one grid cell?",
+        "hinglish": "Ek cell mein 12, 14 aur 13 m ki soundings ka simple mean kya hai?"
       },
       "answer": 13,
       "unit": "m",
-      "tolerance": 0.26,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 13 m; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 13 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "z bar = (12 + 14 + 13) / 3. z bar = 13 m. State cell size, selection rule, gaps and uncertainty before interpreting the value.",
+        "hinglish": "z bar = (12 + 14 + 13) / 3. z bar = 13 m. Value interpret karne se pehle cell size, selection rule, gaps aur uncertainty state karo."
       },
       "difficulty": "advanced",
       "gradingMode": "automatic",

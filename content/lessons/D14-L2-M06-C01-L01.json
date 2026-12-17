@@ -285,7 +285,7 @@
   "equations": [
     {
       "id": "EQ-D14-M06-RMSE",
-      "latex": "RMSE = sqrt((1/n) Σ(y_i - ŷ_i)^2)",
+      "latex": "\\mathrm{RMSE}=\\sqrt{\\frac{1}{n}\\sum_{i=1}^{n}(y_i-\\hat y_i)^2}",
       "caption": {
         "en": "Root mean square error summarizes prediction residuals in the target unit.",
         "hinglish": "Root mean square error prediction residuals ko target unit mein summarize karta hai."

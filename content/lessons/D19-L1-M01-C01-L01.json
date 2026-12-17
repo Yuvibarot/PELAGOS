@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M01-PATHWAY",
-      "latex": "P = N_{mathrm{observed}} / N_{mathrm{required}}",
+      "latex": "P = N_{\\mathrm{observed}} / N_{\\mathrm{required}}",
       "caption": {
         "en": "A teaching completeness fraction for a training conversation, not a certification score.",
         "hinglish": "Training conversation ke liye teaching completeness fraction, certification score nahi."

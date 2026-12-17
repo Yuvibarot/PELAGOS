@@ -173,7 +173,7 @@
   "equations": [
     {
       "id": "EQ-D21-M01-UNIT",
-      "latex": "d_{km}=d_{AU}\times149,597,870.7",
+      "latex": "d_{km}=d_{AU}\\times149\\,597\\,870.7",
       "caption": {
         "en": "Rounded astronomical-unit conversion for the local teaching model.",
         "hinglish": "Rounded astronomical-unit conversion for the local teaching model."

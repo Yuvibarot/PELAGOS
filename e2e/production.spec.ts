@@ -1,10 +1,11 @@
 import { expect, test } from '@playwright/test';
 
 test('core production routes render without falling into the wildcard shell', async ({ page }) => {
-  const routes = ['/dashboard', '/planner', '/exams', '/offline-assistant', '/offline', '/departments', '/careers', '/notes', '/settings', '/design-system', '/curriculum', '/labs', '/library', '/formulas'];
+  const routes = ['/', '/about', '/knowledge-map', '/sources', '/review-queue', '/quiz', '/ai-tutor', '/departments/D01', '/levels/D01-L1', '/modules/D01-L1-M01', '/chapters/D01-L1-M01-C01', '/lessons/D01-L1-M01-C01-L01', '/dashboard', '/planner', '/exams', '/offline-assistant', '/offline', '/departments', '/careers', '/notes', '/settings', '/design-system', '/curriculum', '/labs', '/library', '/formulas'];
   for (const route of routes) {
     await page.goto(route);
-    await expect(page.locator('body')).not.toContainText('This route is charted, not completed.');
+    await expect(page.locator('h1').first(), route).toBeVisible();
+    await expect(page.locator('body'), route).not.toContainText(/Page not found|This page could not load|Unable to open this lesson/i);
   }
 });
 
@@ -39,7 +40,8 @@ test('offline shell exposes the versioned service worker contract', async ({ pag
   expect(source).toContain('pelagos-shell-v30');
   expect(source).toContain('pelagos-content-v30');
   await page.goto('/offline');
-  await expect(page.getByRole('heading', { name: /Offline/i }).first()).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Carry the field notebook/i })).toBeVisible();
+  await expect(page.locator('.offline-package-card')).toHaveCount(24);
 });
 
 test('mobile navigation remains keyboard-addressable', async ({ page }) => {

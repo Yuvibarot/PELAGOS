@@ -3,6 +3,18 @@
 **Status:** Phase 30 shell, lesson, local-learning and audit surfaces implemented; scientific/accessibility review remains visible
 **Version:** 0.30.0
 
+## Scientific illustration controls · 2026-12-17
+
+Render small details with theme-aware linework on a full-width stage. Use numbered focus points with 44 px touch targets, matching text buttons and a visible selection ring. Provide a named parameter with endpoint labels or a set of selectable workflow stages. The separate timeline controls animation position. Keep explanatory prose and original SVG notes outside the image so they can wrap. Use a second encoding such as a dash pattern for overlapping traces. Check both palettes, keyboard focus, zoom and reduced motion.
+
+## Expedition identity · 2026-12-16
+
+The orbital wave and star repeat in the top bar, favicon and install icons. DM Sans Variable is used for controls and long explanations. Instrument Serif marks headings and scene titles. The two type families and licences ship locally. See [SOURCES.md](SOURCES.md).
+
+Use `src/expedition.css` after base component rules. Abyss uses navy surfaces and luminous cyan. Reading uses cool paper, dark ink and deep teal. Keep diagrams on theme-aware scientific surfaces with visible text labels and zoom controls. Photographic concept art belongs in discovery and orientation. Bind departmental art to stable IDs with `FieldArt`.
+
+Scene changes are deliberate. Offer subject buttons, arrow keys and horizontal swipes. Keep text still during exploration. Respect the motion pause control and operating-system preference. Lesson animation starts only on request. Reduced motion uses discrete positions. Check both themes on mobile and desktop, including standby, zoomed, empty and offline states.
+
 ## Experience modes
 
 1. **Exploration mode:** cinematic landing, atlas and discovery experiences; restrained motion, strong orientation and clear controls.
@@ -22,15 +34,15 @@ The mode is a user choice. Reading pages must not force cinematic effects, and r
 
 ```css
 :root {
-  --color-abyss: #06111b;
-  --color-midnight: #0b1e2d;
-  --color-surface: #102b3b;
-  --color-surface-raised: #153a4e;
-  --color-cyan: #5fe7f2;
-  --color-teal: #31b7ad;
-  --color-amber: #f2bd68;
-  --color-warm-white: #f2f5f4;
-  --color-muted: #a7bac1;
+  --color-abyss: #04101e;
+  --color-midnight: #0c1f32;
+  --color-surface: #0c2033;
+  --color-surface-raised: #12304a;
+  --color-cyan: #67eee0;
+  --color-teal: #42d5cc;
+  --color-amber: #ffd292;
+  --color-warm: #f5fbff;
+  --color-muted: #aec4d7;
   --color-danger: #f17e77;
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -46,7 +58,7 @@ The mode is a user choice. Reading pages must not force cinematic effects, and r
 }
 ```
 
-The Phase 02 shell uses a bundled-system-font stack with readable fallbacks rather than a remote CDN. Future font bundling remains an asset-license task.
+The production build includes local typefaces with system fallbacks.
 
 ## Layout and responsive behavior
 

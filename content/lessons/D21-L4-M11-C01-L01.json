@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M11-SIGNAL",
-      "latex": "SNR=\frac{mu_{signal}}{sigma_{noise}}",
+      "latex": "SNR=\\frac{\\mu_{signal}}{\\sigma_{noise}}",
       "caption": {
         "en": "Toy signal-to-noise ratio for an observation-design discussion.",
         "hinglish": "Toy signal-to-noise ratio for an observation-design discussion."
@@ -202,7 +202,7 @@
           }
         },
         {
-          "symbol": "mu_{signal}",
+          "symbol": "μ_{signal}",
           "name": {
             "en": "signal scale",
             "hinglish": "signal scale"
@@ -214,7 +214,7 @@
           }
         },
         {
-          "symbol": "sigma_{noise}",
+          "symbol": "σ_{noise}",
           "name": {
             "en": "noise spread",
             "hinglish": "noise spread"

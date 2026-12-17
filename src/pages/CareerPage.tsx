@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { FieldArt } from '../components/FieldArt';
+import { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AcademicSidebar } from '../components/AcademicSidebar';
 import { Breadcrumbs } from '../components/Breadcrumbs';
@@ -18,11 +19,18 @@ const tabs: Array<{ id: CareerTab; label: string }> = [
 
 export function CareerPage() {
   const [tab, setTab] = useState<CareerTab>('roles');
-  return <div className="career-layout"><AcademicSidebar /><main className="career-main"><Breadcrumbs items={[{ label: 'PELAGOS', href: '/' }, { label: 'Career, higher studies & financial growth' }]} /><CareerHero onSelect={setTab} /><nav className="career-tabs" aria-label="Career explorer sections">{tabs.map((item) => <button key={item.id} type="button" className={tab === item.id ? 'career-tab career-tab-active' : 'career-tab'} onClick={() => setTab(item.id)} aria-selected={tab === item.id}>{item.label}</button>)}</nav>{tab === 'roles' ? <RolesSection /> : tab === 'skills' ? <SkillGapSection /> : tab === 'study' ? <StudySection /> : tab === 'roadmap' ? <RoadmapSection /> : <MoneySection />}</main></div>;
+  const menu = useRef<HTMLElement>(null);
+  function jumpToSection(next: CareerTab) {
+    setTab(next);
+    const target = menu.current;
+    target?.querySelector<HTMLButtonElement>('[data-section="' + next + '"]')?.focus({ preventScroll: true });
+    target?.scrollIntoView({ block: 'start' });
+  }
+  return <div className="career-layout"><AcademicSidebar /><main className="career-main"><Breadcrumbs items={[{ label: 'PELAGOS', href: '/' }, { label: 'Career, higher studies & financial growth' }]} /><CareerHero onSelect={jumpToSection} /><nav ref={menu} className="career-tabs" aria-label="Career explorer sections">{tabs.map((item) => <button key={item.id} type="button" className={tab === item.id ? 'career-tab career-tab-active' : 'career-tab'} onClick={() => setTab(item.id)} data-section={item.id} aria-pressed={tab === item.id}>{item.label}</button>)}</nav>{tab === 'roles' ? <RolesSection /> : tab === 'skills' ? <SkillGapSection /> : tab === 'study' ? <StudySection /> : tab === 'roadmap' ? <RoadmapSection /> : <MoneySection />}</main></div>;
 }
 
 function CareerHero({ onSelect }: { onSelect: (tab: CareerTab) => void }) {
-  return <header className="career-hero"><div className="career-hero-copy"><span className="eyebrow">D24 / source-dated career systems</span><h1>Make the next move with evidence.</h1><p>A practical navigator for an Indian AI and Data Science undergraduate who wants marine exploration, international work, scientific technology and financial resilience.</p><div className="career-hero-actions"><button className="button button-primary" type="button" onClick={() => onSelect('skills')}>Find a skill gap <Icon name="arrow-up-right" size={15} /></button><button className="button button-secondary" type="button" onClick={() => onSelect('study')}>Compare study routes</button></div></div><aside className="career-hero-note"><Icon name="compass" size={24} /><span className="eyebrow">Read this first</span><h2>No automatic equivalence.</h2><p>An AI/Data Science degree can open doors, but it does not automatically qualify someone for hydrography, sea service, ROV operation, regulated work, research admission or every job.</p><StatusPill tone="amber">Facts checked {d24AsOf}</StatusPill></aside></header>;
+  return <header className="career-hero"><div className="career-hero-copy"><span className="eyebrow">D24 / source-dated career systems</span><h1>Make the next move with evidence.</h1><p>A practical navigator for an Indian AI and Data Science undergraduate who wants marine exploration, international work, scientific technology and financial resilience.</p><div className="career-hero-actions"><button className="button button-primary" type="button" onClick={() => onSelect('skills')}>Find a skill gap <Icon name="arrow-up-right" size={15} /></button><button className="button button-secondary" type="button" onClick={() => onSelect('study')}>Compare study routes</button></div></div><aside className="career-hero-note"><FieldArt id="D24" /><span className="eyebrow">Read this first</span><h2>No automatic equivalence.</h2><p>An AI/Data Science degree can open doors, but it does not automatically qualify someone for hydrography, sea service, ROV operation, regulated work, research admission or every job.</p><StatusPill tone="amber">Facts checked {d24AsOf}</StatusPill></aside></header>;
 }
 
 function RolesSection() {

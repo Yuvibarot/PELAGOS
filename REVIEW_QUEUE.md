@@ -1,9 +1,19 @@
 # PELAGOS — Review Queue
 
 **Status:** Open; no claims scientifically reviewed in Phase 01 foundation, authored department batches, Phase 29 assessment surfaces or Phase 30 production audit
-**Last updated:** 2026-12-15
+**Last updated:** 2026-12-17
 
 Use this queue for unresolved scientific, safety, career and source questions. A queued item must not be presented as a reviewed claim.
+
+## Outstanding checks through 2026-12-17
+
+1. On physical phones and tablets check cropping, gesture controls, dynamic text, zoom, focus order, contrast, native forms and installation. Verify VoiceOver and TalkBack announcements for playback, pulse and download state.
+2. Check HTTP 404 references for D19, D21, D23 and D24. Follow the [first-response register](SOURCES.md) for all other non-200 outcomes. Confirm the edition, source passage, date, permissions and claim before editing generators. D21 needs a separate check of the resolution identifiers for the astronomical unit and parsec.
+3. Inspect 22 short D01 and D02 Hinglish explanations, 5,609 matching localized nodes and 550 questions with 421 distinct English prompts. Technical terms can legitimately match.
+4. Verify 43 process views and 221 new interactive illustrations against their frame explanations in each language. Confirm intermediate and final states, legibility after zoom and scientific assumptions. Add numerical fixtures for remaining laboratory kinds.
+5. Check historical IndexedDB profiles and the published origin separately. The local update retained test records. This does not prove all historical migrations or phone storage behavior.
+
+For the new illustrations start with D06 beam geometry, D07 reference and estimate tracks, D15 scattered data interpolation and D19 independent training pathways. Verify the relationship between each highlight, authored caption, diagram notes and static fallback. Browser checks establish interaction and layout only.
 
 ## Phase 30 production gate
 

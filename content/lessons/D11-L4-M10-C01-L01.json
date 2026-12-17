@@ -188,7 +188,7 @@
   "equations": [
     {
       "id": "EQ-D11-M10-COVERAGE",
-      "latex": "N = n_stations × n_repeats",
+      "latex": "N = n_{\\mathrm{stations}} \\times n_{\\mathrm{repeats}}",
       "caption": {
         "en": "A simple station-by-repeat count for a sampling plan.",
         "hinglish": "Sampling plan mein station-by-repeat ka simple count."

@@ -1,8 +1,16 @@
 # PELAGOS — Project State
 
-**Snapshot:** 2026-12-15
+**Snapshot:** 2026-12-17
 **Phase:** Phase 30 — Comprehensive production readiness audit
 **Overall status:** `PASS_WITH_REVIEW; structural/runtime checks pass, but scientific source review, full simulation-model validation, manual accessibility/device review and live deployment verification remain open`
+
+## Visual refresh and repository recheck · 2026-12-17
+
+The current local build includes three interactive expeditions, a pulse experiment, 24 department illustrations, revised dark and reading modes, a shared diagram player and updated study tools. All 264 lessons have an SVG in the browser sweep. The player renders 43 process diagrams and 221 new illustrated scenes. The latter have focus markers, interactive parameters or selectable stages, and original diagram notes in wrapping HTML. The 126 laboratory placements across 90 kinds remain separate. SHA-256 checks matched all 315 files under content and curriculum against the start of this visual pass. No new course was started.
+
+The local checks passed with 50 unit and 57 Chromium tests. The [validation record](VALIDATION.md) covers all 884 new visual, theme and viewport combinations. The automated production result is `PASS_WITH_REVIEW`. The later [readiness report](PRODUCTION_READINESS.md) supersedes the earlier bundle and acceptance numbers below. The publication workflow has been prepared locally. Nothing was pushed or deployed.
+
+**Next check** — Open a fresh production preview on a physical phone and test the three scenes, D06-L3-M09 array spacing, D24-L1-M01 stage selection, device motion settings and a D01 offline download. Continue the [review queue](REVIEW_QUEUE.md) before a release decision.
 
 ## Phase 30 checkpoint
 

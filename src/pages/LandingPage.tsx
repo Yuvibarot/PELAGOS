@@ -1,23 +1,59 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Brand } from '../components/Brand';
+import { Expedition } from '../components/Expedition';
+import { FieldArt } from '../components/FieldArt';
 import { Icon } from '../components/Icon';
 import { OceanCosmosScene } from '../components/OceanCosmosScene';
-import { ScientificCard } from '../components/ScientificCard';
-import { StatusPill } from '../components/StatusPill';
-import { curriculum, departments, oceanCoreDepartments, optionalDepartments } from '../data/curriculum';
+import { departments, getLesson, lessonIndex } from '../data/curriculum';
+
+const collections = [
+  { label: 'Ocean science', ids: ['D01', 'D02', 'D03', 'D13'] },
+  { label: 'Technology', ids: ['D08', 'D14', 'D06', 'D10'] },
+  { label: 'Beyond Earth', ids: ['D21', 'D22', 'D23', 'D05'] },
+];
 
 export function LandingPage() {
+  const [group, setGroup] = useState(0);
   return <main className="landing-page">
-    <section className="landing-hero page-shell-wide">
-      <div className="landing-hero-copy"><div className="landing-kicker"><span className="signal-dot" /> Independent scientific learning system <StatusPill tone="amber">Phase 02 shell</StatusPill></div><h1>From the <em>abyss</em><br />to the cosmos.</h1><p className="landing-lede">A field notebook for ocean science, mapping, navigation, marine robotics and the ideas that connect Earth to everything beyond it.</p><div className="landing-actions"><Link className="button button-primary" to="/curriculum">Enter the institute <Icon name="arrow-up-right" size={16} /></Link><Link className="text-link" to="/departments">Read the academic map <Icon name="chevron-right" size={16} /></Link></div><div className="landing-meta"><span><strong>{departments.length}</strong> departments</span><span><strong>{curriculum.departments.reduce((total, dept) => total + dept.levels.length, 0)}</strong> learning levels</span><span><strong>{curriculum.policy.authoredLessonCount}</strong> lessons published</span></div></div>
+    <Expedition />
+    <section className="discover page-shell" aria-labelledby="discover-title">
+      <div className="discover-heading">
+        <div><span className="eyebrow">Academic departments</span><h2 id="discover-title">Find your field.</h2></div>
+        <Link to="/departments">View all {departments.length} <Icon name="arrow-up-right" size={17} /></Link>
+      </div>
+      <div className="field-switch" role="group" aria-label="Explore subjects">
+        {collections.map((item, i) => <button key={item.label} aria-pressed={group === i}
+          onClick={() => setGroup(i)}>{item.label}</button>)}
+      </div>
+      <div className="field-grid" key={group}>
+        {collections[group].ids.map((id) => <Link key={id} className="field-link" to={'/departments/' + id}>
+          <FieldArt id={id} />
+          <div><small>{id} · {lessonIndex.filter((lesson) => lesson.departmentId === id).length} lessons</small>
+            <h3>{departments.find((dept) => dept.id === id)?.name}</h3></div>
+          <Icon name="arrow-up-right" size={19} />
+        </Link>)}
+      </div>
+    </section>
+    <section className="echo-feature page-shell" aria-labelledby="echo-heading">
+      <div><span className="eyebrow">Interactive lab · Echo sounding</span>
+        <h2 id="echo-heading">How deep is the ocean here?</h2>
+        <p>Move the seafloor and watch the echo time change. A sound pulse travels down to the bottom and back to the ship. How long would it take at twice the depth?</p>
+        <Link to="/labs" className="text-link">Explore all {lessonIndex.reduce((count, lesson) => count + lesson.labs.length, 0)} lab activities <Icon name="arrow-up-right" size={17} /></Link>
+      </div>
       <OceanCosmosScene />
     </section>
-    <section className="signal-section page-shell" aria-labelledby="signal-heading"><div className="section-intro"><span className="eyebrow">01 / The signal</span><h2 id="signal-heading">Learn the instrument before you read the chart.</h2><p>PELAGOS is organized around the way field knowledge actually connects: a pressure profile becomes an instrument reading, a reading becomes a map, a map becomes a mission.</p></div><div className="signal-grid"><ScientificCard eyebrow="Ocean core" title="A connected academic spine" description="Oceanography, hydrography, sonar, navigation and robotics remain the primary route through the institute." icon="wave" accent="cyan"><Link className="card-link" to="/departments">Explore the ocean core <Icon name="arrow-up-right" size={15} /></Link></ScientificCard><ScientificCard eyebrow="Evidence first" title="Every claim has a place" description="Source requirements, assumptions, limitations and review status are part of the interface — not hidden in a footnote." icon="book" accent="amber"><Link className="card-link" to="/sources">Read the methodology <Icon name="arrow-up-right" size={15} /></Link></ScientificCard><ScientificCard eyebrow="Local by design" title="Your field notebook, yours" description="The application is designed for a local-first study loop, with explicit offline packages and no mandatory account." icon="compass" accent="teal"><Link className="card-link" to="/settings">Set your reading mode <Icon name="arrow-up-right" size={15} /></Link></ScientificCard></div></section>
-    <section className="track-section page-shell" aria-labelledby="track-heading"><div className="track-heading"><div><span className="eyebrow">02 / The tracks</span><h2 id="track-heading">A map with a clear center of gravity.</h2></div><Link className="text-link" to="/curriculum">Open curriculum explorer <Icon name="arrow-up-right" size={15} /></Link></div><div className="track-grid"><TrackCard label="Ocean core" count={oceanCoreDepartments.length} description="The primary path: systems, measurements and missions below the surface." departments={oceanCoreDepartments.slice(0, 6).map((department) => department.name)} accent="cyan" /><TrackCard label="Technology core" count={curriculum.departments.filter((department) => department.focus === 'technology-core').length} description="Mathematics, physics, electronics, AI and data science for field technology." departments={curriculum.departments.filter((department) => department.focus === 'technology-core').slice(0, 6).map((department) => department.name)} accent="teal" /><TrackCard label="Optional beyond" count={optionalDepartments.length} description="Astronomy, aviation and space as independent electives beyond the ocean core." departments={optionalDepartments.map((department) => department.name)} accent="amber" /></div></section>
-    <section className="landing-footer-note page-shell"><Brand compact /><div><p>Designed for the curious, the careful and the field-bound.</p><span>PELAGOS is an independent educational resource — not a professional certification system.</span></div><Link className="icon-link" to="/about" aria-label="About PELAGOS"><Icon name="arrow-up-right" /></Link></section>
+    <section className="discover page-shell" aria-labelledby="trail-title">
+      <div className="discover-heading">
+        <div><span className="eyebrow">A three-lesson introduction</span><h2 id="trail-title">From ship to chart.</h2></div>
+        <Link to="/curriculum">All {lessonIndex.length} lessons <Icon name="arrow-up-right" size={17} /></Link>
+      </div>
+      {['D01-L1-M02-C01-L01', 'D06-L1-M01-C01-L01', 'D03-L1-M01-C01-L01'].map((id, i) => {
+        const lesson = getLesson(id)!;
+        return <Link to={'/lessons/' + id} key={id} className="trail-stop">
+          <small>0{i + 1}</small><FieldArt id={id} /><strong>{lesson.title.en}</strong>
+          <span>{lesson.estimatedMinutes} min</span><Icon name="arrow-up-right" size={18} />
+        </Link>;
+      })}
+    </section>
   </main>;
-}
-
-function TrackCard({ label, count, description, departments: names, accent }: { label: string; count: number; description: string; departments: string[]; accent: 'cyan' | 'teal' | 'amber' }) {
-  return <article className={`track-card track-${accent}`}><div className="track-card-top"><span className="eyebrow">{label}</span><strong>{String(count).padStart(2, '0')}</strong></div><p>{description}</p><ul>{names.map((name) => <li key={name}>{name}</li>)}</ul></article>;
 }

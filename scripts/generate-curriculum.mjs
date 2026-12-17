@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile, readdir, readFile } from 'node:fs/promises';
 
 const levels = [
   { id: 'L1', name: 'Explorer', difficulty: 'introductory', lessonMinutes: 25, hours: 18 },
@@ -119,13 +119,25 @@ function careerRecords(key) {
   return commonCareers[key].map(([role, classification, reason]) => ({ role, classification, reason }));
 }
 
+const authoredLessonIds = (await readdir('content/lessons')).filter((file) => file.endsWith('.json'));
+
+const authored = new Map(await Promise.all(authoredLessonIds.map(async (file) => {
+  const data = await readFile('content/lessons/' + file);
+  const { id, title, difficulty, estimatedMinutes, status, prerequisites, laboratories = [] } = JSON.parse(data);
+  return [id, {
+    id, title, difficulty, estimatedMinutes, status, bytes: data.length,
+    requires: prerequisites.filter((p) => p.kind === 'lesson').map((p) => p.id),
+    labs: laboratories.map(({ id, kind, title }) => ({ id, kind, title })),
+  }];
+})));
+
 function createManifest() {
   return {
     schemaVersion: '1.0.0',
     generatedAt: '2026-12-12',
     status: 'blueprint',
     policy: {
-      authoredLessonCount: 0,
+      authoredLessonCount: authoredLessonIds.length,
       inventoryLessonPolicy: 'One integrated lesson blueprint per module at foundation stage. Expansion requires substantive objectives and must not split trivial definitions into pages.',
       contentStatusMeaning: 'Blueprint records are inventory, not published educational content.',
     },
@@ -146,8 +158,10 @@ function createManifest() {
         careerRelevance: careerRecords(careerKey),
         levels: levelNames.map((levelId) => {
           const level = levels.find((entry) => entry.id === levelId);
-          const start = levelId === 'L1' ? 0 : levelId === 'L2' ? 3 : levelId === 'L3' ? 6 : 9;
-          const end = levelId === 'L4' ? moduleNames.length : start + 3;
+          // D08 begins its research level at ROS 2 (M09). Preserve existing lesson IDs.
+          const researchStart = id === 'D08' ? 8 : 9;
+          const start = levelId === 'L1' ? 0 : levelId === 'L2' ? 3 : levelId === 'L3' ? 6 : researchStart;
+          const end = levelId === 'L4' ? moduleNames.length : levelId === 'L3' ? researchStart : start + 3;
           const modules = moduleNames.slice(start, end).map((moduleName) => {
             const moduleId = `${id}-${levelId}-M${String(moduleNumber++).padStart(2, '0')}`;
             const chapterId = `${moduleId}-C01`;
@@ -212,6 +226,7 @@ const summary = {
       modules: level.modules.map((module) => ({
         id: module.id,
         name: module.name,
+        lesson: authored.get(module.chapters[0].lessons[0].id),
         chapterId: module.chapters[0].id,
         lessonId: module.chapters[0].lessons[0].id,
       })),

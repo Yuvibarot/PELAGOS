@@ -19,14 +19,19 @@ function terms(query: string) {
 }
 
 function searchableText(lesson: LessonRecord) {
-  return [lesson.title.en, lesson.title.hinglish, lesson.terminology.map((item) => `${item.term} ${item.definition.en} ${item.definition.hinglish}`).join(' '), lesson.language.en.introduction, lesson.language.en.sections.map((section) => `${section.heading} ${section.paragraphs.join(' ')}`).join(' ')].join(' ').toLowerCase();
+  return [lesson.title.en, lesson.title.hinglish, lesson.terminology.map((item) => `${item.term} ${item.definition.en} ${item.definition.hinglish}`).join(' '), lesson.language.hinglish.introduction, lesson.language.hinglish.sections.map((section) => [section.heading, ...section.paragraphs].join(' ')).join(' '), lesson.language.en.introduction, lesson.language.en.sections.map((section) => `${section.heading} ${section.paragraphs.join(' ')}`).join(' ')].join(' ').toLowerCase();
 }
 
 function makeExcerpt(lesson: LessonRecord, queryTerms: string[]) {
-  const sections = lesson.language.en.sections;
-  const match = sections.find((section) => queryTerms.some((term) => `${section.heading} ${section.paragraphs.join(' ')}`.toLowerCase().includes(term)));
-  const source = match?.paragraphs[0] ?? lesson.language.en.introduction;
-  return source.length > 300 ? `${source.slice(0, 297)}…` : source;
+  const paragraphs = [lesson.language.en, lesson.language.hinglish].flatMap((body) =>
+    [body.introduction, ...body.sections.flatMap((section) => section.paragraphs)]);
+  const [best] = paragraphs.map((text) => {
+    const lower = text.toLowerCase();
+    const offsets = queryTerms.map((term) => lower.indexOf(term)).filter((index) => index >= 0);
+    return { text, score: offsets.length, position: Math.min(...offsets, text.length) };
+  }).sort((a, b) => b.score - a.score);
+  const start = best.score ? Math.max(0, best.position - 80) : 0;
+  return (start ? '…' : '') + best.text.slice(start, start + 296) + (best.text.length > start + 296 ? '…' : '');
 }
 
 export function searchLocalStudyIndex(query: string, limit = 8): LocalSearchHit[] {

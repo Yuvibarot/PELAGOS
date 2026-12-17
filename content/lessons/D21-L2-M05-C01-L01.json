@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M05-WIEN",
-      "latex": "lambda_{max}=\frac{b}{T}",
+      "latex": "\\lambda_{max}=\\frac{b}{T}",
       "caption": {
         "en": "Wien-like teaching relation between thermal peak wavelength and temperature.",
         "hinglish": "Wien-like teaching relation between thermal peak wavelength and temperature."
@@ -190,7 +190,7 @@
       "modelType": "standard",
       "variables": [
         {
-          "symbol": "lambda_{max}",
+          "symbol": "λ_{max}",
           "name": {
             "en": "peak wavelength",
             "hinglish": "peak wavelength"

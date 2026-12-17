@@ -1,3 +1,4 @@
+import katex from 'katex';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -70,6 +71,9 @@ function checkUrl(value, location) {
 }
 
 const manifest = readJson('curriculum/manifest.json');
+const summary = readJson('curriculum/summary.json');
+const catalog = summary.departments.flatMap((department) => department.levels.flatMap((level) =>
+  level.modules.map((module) => ({ ...module, departmentId: department.id, levelId: level.id }))));
 const schema = readJson('content/schema.json');
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 addFormats(ajv);
@@ -87,7 +91,13 @@ for (const department of manifest.departments) {
   for (const level of department.levels ?? []) {
     for (const module of level.modules ?? []) {
       for (const chapter of module.chapters ?? []) {
-        for (const lesson of chapter.lessons ?? []) manifestLessonIds.push(lesson.id);
+        for (const lesson of chapter.lessons ?? []) {
+          manifestLessonIds.push(lesson.id);
+          if (!lesson.id.startsWith(chapter.id + '-') || !chapter.id.startsWith(module.id + '-') ||
+              !module.id.startsWith(level.id + '-') || !level.id.startsWith(department.id + '-')) {
+            recordIssue('error', 'Inconsistent hierarchy for ' + lesson.id);
+          }
+        }
       }
     }
   }
@@ -96,6 +106,14 @@ uniqueIds(manifestLessonIds.map((id) => ({ id })), 'manifest lesson');
 const manifestLessonSet = new Set(manifestLessonIds);
 
 const lessonIds = uniqueIds(lessons.map(({ record }) => record), 'authored lesson');
+uniqueIds(catalog, 'catalogue lesson', (module) => module.lesson?.id);
+if (catalog.length !== lessons.length || summary.policy.authoredLessonCount !== lessons.length ||
+    manifest.policy.authoredLessonCount !== lessons.length) recordIssue('error', 'Stale lesson count. Regenerate curriculum.');
+for (const id of manifestLessonSet) if (!lessonIds.has(id)) recordIssue('error', 'Missing authored lesson ' + id);
+
+const prerequisites = new Map();
+const shortTranslations = [];
+let equationCount = 0;
 for (const { file, record } of lessons) {
   const location = `content/lessons/${file}`;
   if (!validate(record)) recordIssue('error', `${location}: schema validation failed (${validate.errors?.length ?? 0} errors)`);
@@ -105,6 +123,31 @@ for (const { file, record } of lessons) {
     if (!Array.isArray(record[field]) || record[field].length === 0) recordIssue('error', `${location}: missing ${field}`);
   }
   checkLocalized(record, location);
+  const module = catalog.find((item) => item.lessonId === record.id);
+  const requires = (record.prerequisites ?? []).filter((item) => item.kind === 'lesson').map((item) => item.id);
+  prerequisites.set(record.id, requires);
+  for (const id of [...requires, ...record.relatedLessonIds ?? []]) {
+    if (!lessonIds.has(id) || id === record.id) recordIssue('error', location + ' invalid lesson link ' + id);
+  }
+  const { id, title, difficulty, estimatedMinutes, status } = record;
+  const labs = (record.laboratories ?? []).map(({ id, kind, title }) => ({ id, kind, title }));
+  const bytes = fs.statSync(path.join(lessonDirectory, file)).size;
+  if (file !== id + '.json' || module?.id !== record.moduleId || module?.departmentId !== record.departmentId ||
+      module?.chapterId !== record.chapterId || !module?.id.startsWith(module.levelId + '-') ||
+      JSON.stringify(module?.lesson) !== JSON.stringify({ id, title, difficulty, estimatedMinutes, status, bytes, requires, labs })) {
+    recordIssue('error', location + ' does not match the catalogue. Regenerate curriculum.');
+  }
+  const textSize = (language) => record.language?.[language]?.sections?.flatMap((section) => section.paragraphs).join(' ').length ?? 0;
+  if (textSize('hinglish') < textSize('en') * 0.5) shortTranslations.push(id);
+  for (const equation of record.equations ?? []) {
+    equationCount++;
+    try {
+      if (Array.from(equation.latex).some((c) => c.charCodeAt(0) < 32)) throw new Error('Control character');
+      katex.renderToString(equation.latex, { displayMode: true, throwOnError: true, trust: false, strict: 'ignore' });
+    } catch (error) {
+      recordIssue('error', location + ' equation ' + equation.id + ' ' + error.message);
+    }
+  }
   for (const reference of record.references ?? []) {
     checkUrl(reference.urlOrDoi, `${location} reference ${reference.id}`);
     if (!reference.reviewStatus) recordIssue('error', `${location} reference ${reference.id}: missing review status`);
@@ -126,6 +169,9 @@ for (const { file, record } of lessons) {
     if (!lab.staticFallback || !lab.assumptions?.length || !lab.limitations?.length || !lab.sourceRequirement) recordIssue('error', `${location} laboratory ${lab.id}: incomplete model boundary contract`);
   }
   for (const assessment of record.assessments ?? []) {
+    if (assessment.type === 'single-choice' && (assessment.options ?? []).filter((option) => option.id === assessment.answer).length !== 1) {
+      recordIssue('error', location + ' invalid choice key ' + assessment.id);
+    }
     if (assessment.type === 'numeric' && (!Number.isFinite(assessment.answer) || !Number.isFinite(assessment.tolerance) || assessment.tolerance < 0 || !assessment.unit)) recordIssue('error', `${location} assessment ${assessment.id}: invalid numeric grading contract`);
   }
   for (const dataset of record.datasets ?? []) {
@@ -138,6 +184,19 @@ for (const { file, record } of lessons) {
     }
   }
 }
+
+const finished = new Set();
+const visiting = new Set();
+function checkPrerequisites(id) {
+  if (visiting.has(id)) return recordIssue('error', 'Prerequisite cycle through ' + id);
+  if (finished.has(id)) return;
+  visiting.add(id);
+  for (const next of prerequisites.get(id) ?? []) checkPrerequisites(next);
+  visiting.delete(id);
+  finished.add(id);
+}
+for (const id of lessonIds) checkPrerequisites(id);
+if (shortTranslations.length) warnings.push('Hinglish explanation under half the English text length. Review ' + shortTranslations.join(', '));
 
 for (const { file, record } of projects) {
   if (!validate(record)) recordIssue('error', `content/projects/${file}: schema validation failed`);
@@ -160,7 +219,7 @@ for (const route of ['/','/dashboard','/planner','/exams','/offline-assistant','
 const sidebarSource = fs.readFileSync(path.join(root, 'src/components/AcademicSidebar.tsx'), 'utf8');
 for (const link of [...sidebarSource.matchAll(/to="([^"]+)"/g)].map((match) => match[1])) if (!declaredRoutes.has(link)) recordIssue('error', `Sidebar link ${link} has no declared route`);
 
-if (!fs.existsSync(path.join(root, 'public/offline.html'))) recordIssue('error', 'Missing offline fallback document');
+if (!fs.existsSync(path.join(root, 'public/offline-fallback.html'))) recordIssue('error', 'Missing offline fallback document');
 if (!fs.existsSync(path.join(root, 'public/404.html'))) recordIssue('error', 'Missing GitHub Pages SPA fallback');
 const serviceWorker = fs.readFileSync(path.join(root, 'public/sw.js'), 'utf8');
 if (!serviceWorker.includes('pelagos-shell-v30') || !serviceWorker.includes('pelagos-content-v30')) recordIssue('error', 'Service worker cache version is not Phase 30');
@@ -190,7 +249,10 @@ const audit = {
     manifestLessonCoverage: manifestLessonIds.filter((id) => lessonIds.has(id)).length,
     schemaValidatedLessons: lessons.filter(({ record }) => validate(record)).length,
     routeDeclarations: declaredRoutes.size,
-    pureSimulationFixtures: 0,
+    parsedBlockEquations: equationCount,
+    shortTranslationFlags: shortTranslations.length,
+    uniqueEnglishPrompts: new Set(allAssessments.map((item) => item.prompt.en.trim())).size,
+    uniqueReferenceTargets: new Set(lessons.flatMap(({ record }) => record.references.map((item) => item.urlOrDoi))).size,
   },
   errors: [...new Set(errors)],
   warnings: [...new Set(warnings)],

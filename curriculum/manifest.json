@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-12",
   "status": "blueprint",
   "policy": {
-    "authoredLessonCount": 0,
+    "authoredLessonCount": 264,
     "inventoryLessonPolicy": "One integrated lesson blueprint per module at foundation stage. Expansion requires substantive objectives and must not split trivial definitions into pages.",
     "contentStatusMeaning": "Blueprint records are inventory, not published educational content."
   },
@@ -7198,15 +7198,23 @@
                   ]
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "D08-L4",
+          "name": "Researcher",
+          "difficulty": "research",
+          "modules": [
             {
               "id": "D08-L4-M09",
               "name": "Multi-Sensor Perception",
-              "difficulty": "advanced",
-              "estimatedStudyHours": 48,
+              "difficulty": "research",
+              "estimatedStudyHours": 32,
               "prerequisites": [
                 "FOUNDATION-QUANTITIES-UNITS",
                 "FOUNDATION-OBSERVATION-LITERACY",
+                "FOUNDATION-RESEARCH-ETHICS",
                 "D08-L3-M08-C01-L01"
               ],
               "careerRelevance": [
@@ -7240,11 +7248,12 @@
                       "id": "D08-L4-M09-C01-L01",
                       "title": "Multi-Sensor Perception: foundations and evidence",
                       "status": "blueprint",
-                      "difficulty": "advanced",
-                      "estimatedMinutes": 60,
+                      "difficulty": "research",
+                      "estimatedMinutes": 75,
                       "prerequisites": [
                         "FOUNDATION-QUANTITIES-UNITS",
                         "FOUNDATION-OBSERVATION-LITERACY",
+                        "FOUNDATION-RESEARCH-ETHICS",
                         "D08-L3-M08-C01-L01"
                       ],
                       "learningObjectives": [
@@ -7278,14 +7287,7 @@
                   ]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "D08-L4",
-          "name": "Researcher",
-          "difficulty": "research",
-          "modules": [
+            },
             {
               "id": "D08-L4-M10",
               "name": "Marine Autonomy Research",

@@ -1,7 +1,40 @@
 # PELAGOS — Validation Record
 
-**Snapshot:** 2026-12-15
+**Snapshot:** 2026-12-17
 **Phase:** Phase 30 — Comprehensive production readiness audit
+
+## Illustration coverage and content preservation · 2026-12-17
+
+| Check | Result |
+|---|---|
+| Inventory | The lesson registry matches all 221 new visual entries and their notes. The previous 43 process diagrams make 264 lesson visuals in total. |
+| Content | SHA-256 lists for all 315 files under `content/` and `curriculum/` matched the snapshot taken immediately before this pass. Compared 902 original SVG text entries across 221 records to the new wrapping notes. All matched in order. |
+| Type checks, lint and unit tests | `npm run typecheck` and `npm run lint` passed. `npm test` passed 50 tests across 7 files. The scene test checks seven combinations of phase and adjustment per scene, finite SVG markup, marker bounds and response to changes. |
+| Browser checks | `npm run test:e2e -- --workers=3 --retries=0 --reporter=dot` passed 57 of 57 Chromium tests. The lesson layout sweep covers all 264 lessons at 360 × 850 and 1440 × 850 in Abyss and Reading. The 221 new scenes passed 884 combinations of palette, geometry, accessible labels, pin and legend selection, adjustment endpoints, workflow stages where applicable, reset, stepping, restart, playback and pause. |
+| Touch and motion | Supplementary Chromium emulation at 360 × 812 with touch and reduced motion tested the second focus pin, available step control and page width for all 221 scenes in both palettes. All 442 combinations passed. This was a local check outside the permanent suite. |
+| Offline | Downloaded D01, disabled networking, opened and reloaded the seawater profile in a new tab, focused the probe, moved the slider by keyboard and reset it. The separate offline gallery also loaded all 221 records at phone and desktop widths. |
+| Builds and repeatability | The root production build and a separate `VITE_BASE_PATH=/PELAGOS/` build passed. The latter emitted 391.59 kB for the lesson route script (109.04 kB gzip). `npm run check:generated` matched 281 files. |
+| Review | `npm run audit:production` returned `PASS_WITH_REVIEW`, 0 errors and 11 warnings. These checks cover UI behavior and structural integrity. Physical phones, assistive technology, source review and independent model validation remain open. |
+
+Earlier dated entries describe the builds at those checkpoints.
+
+## 2026-12-16 · Local visual and reliability checks
+
+| Check | Result |
+|---|---|
+| TypeScript, ESLint, Vitest | Typecheck and lint exited 0. All 48 tests in 6 files passed. |
+| Inventory | 24 departments, 96 levels, 264 modules, 264 chapters and 264 lessons. Dependency graph has 24 nodes and 41 edges. Graph, curriculum, schema and assessment validators returned no errors. |
+| Repeatability | `npm run check:generated` compared 281 files with zero mismatches. `npm audit --omit=dev` reported zero known vulnerabilities at check time. |
+| Production | `npm run audit:production` returned `PASS_WITH_REVIEW` with 0 errors and 11 warnings. All 303 block expressions parsed. Equation semantics require separate review. |
+| Browser regression | `npm run test:e2e -- --workers=3 --retries=0 --reporter=dot` passed 57/57 Chromium tests. The production build ran as part of the suite. |
+| Reader | `e2e/lesson-layout.spec.ts` checks both themes at 360 and 1440 px for all 264 initial diagrams and document widths. No SVG fallback, out-of-frame text beyond the 3 px tolerance, math error or page exception. This samples the initial frame, without verifying every moving label. |
+| Solid colour checks | Compared seven foreground tokens against three surfaces and action text against cyan in each theme using relative luminance. The minimum of 22 pairs was 6.03∶1 in Abyss and 5.64∶1 in Reading. This excludes alpha blending and artwork. |
+| Site | Loaded 26 representative URLs at 320, 390, 768, 1024, 1200 and 1440 px in both themes. The follow-up sweep found no page overflow or unintended offscreen controls in the inspected set. Checked 820 px interactions in the suite. |
+| Offline | A separate `VITE_BASE_PATH=/PELAGOS/` build loaded all three scene images, both icon PNGs, 24 department covers, bundled fonts and a previously unvisited downloaded D01 lesson after a fresh offline navigation and reload. Network disabled in Playwright. |
+| Updates | Tested two local builds under one scope and a simulated worker revision. The new worker waited for the previous tab to close. Immediate reopen could retain the old build. After a short delay the old shell was removed and an unrelated cache, bookmark and saved note survived. Verified the new dismissible notice. |
+| Evidence | HTTP checks and scientific caveats are recorded in [SOURCES.md](SOURCES.md) and [REVIEW_QUEUE.md](REVIEW_QUEUE.md). Chromium emulation cannot establish physical Mac, tablet or phone performance, assistive technology compatibility or deployment readiness. |
+
+The following sections preserve earlier runs.
 
 ## Phase 30 results
 

@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M09-PRECISION",
-      "latex": "mathrm{precision}=\frac{TP}{TP+FP}",
+      "latex": "\\mathrm{precision}=\\frac{TP}{TP+FP}",
       "caption": {
         "en": "Precision for a binary classification audit.",
         "hinglish": "Precision for a binary classification audit."

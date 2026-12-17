@@ -7,7 +7,10 @@ test('landing page exposes the PELAGOS identity and local search', async ({ page
   await page.getByRole('button', { name: /search pelagos/i }).click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.getByRole('textbox', { name: /search pelagos/i }).fill('hydrography');
-  await expect(page.getByRole('link', { name: /Hydrography & Ocean Mapping/i })).toBeVisible();
+  const department = page.getByRole('dialog').getByRole('link', { name: /Hydrography & Ocean Mapping/i });
+  await expect(department).toHaveAttribute('href', '/departments/D03');
+  await department.click();
+  await expect(page.locator('h1')).toContainText('Hydrography');
 });
 test('settings switches to reading mode and persists on reload', async ({ page }) => {
   await page.goto('/settings');
@@ -16,11 +19,11 @@ test('settings switches to reading mode and persists on reload', async ({ page }
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'reading');
 });
-test('department directory is responsive and blueprint status is explicit', async ({ page }) => {
+test('department directory is responsive and review status is explicit', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/departments');
-  await expect(page.getByRole('heading', { name: /Departments with a common tide/i })).toBeVisible();
-  await expect(page.getByText('Blueprint').first()).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Explore the departments/i })).toBeVisible();
+  await expect(page.getByText('Needs review').first()).toBeVisible();
   await expect(page.getByRole('button', { name: /open navigation/i })).toBeVisible();
 });
 

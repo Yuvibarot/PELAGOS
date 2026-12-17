@@ -1,3 +1,4 @@
+import manifestUrl from '../../curriculum/manifest.json?url&no-inline';
 import summary from '../../curriculum/summary.json';
 
 export type CurriculumManifest = typeof import('../../curriculum/manifest.json');
@@ -27,8 +28,9 @@ export function findDepartmentSummary(id: string | undefined) {
 }
 
 export async function loadCurriculumManifest(): Promise<CurriculumManifest> {
-  const module = await import('../../curriculum/manifest.json');
-  return module.default as CurriculumManifest;
+  const response = await fetch(manifestUrl);
+  if (!response.ok) throw new Error('Unable to load the curriculum manifest');
+  return response.json() as Promise<CurriculumManifest>;
 }
 
 export async function loadDepartment(id: string | undefined): Promise<Department | undefined> {
@@ -37,30 +39,39 @@ export async function loadDepartment(id: string | undefined): Promise<Department
   return manifest.departments.find((department) => department.id === id);
 }
 
+export const lessonIndex = departments.flatMap((department) =>
+  department.levels.flatMap((level) => level.modules.map((module) => ({
+    ...module.lesson, departmentId: department.id, level: level.name, moduleId: module.id,
+  }))),
+);
+export type LessonSummary = (typeof lessonIndex)[number];
+export const lessonRegistry = new Map(lessonIndex.map((lesson) => [lesson.id, lesson]));
+export function getLesson(id?: string) {
+  return id ? lessonRegistry.get(id) : undefined;
+}
+export function getLessonsForDepartment(id: string) {
+  return lessonIndex.filter((lesson) => lesson.departmentId === id);
+}
+
 export function flattenSearchRecords() {
   return departments.flatMap((department) => [
     {
       id: department.id,
       title: department.name,
       eyebrow: `${department.id} · Department`,
-      description: `${department.levels.length} learning levels · ${department.levels.flatMap((level) => level.modules).length} blueprint modules`,
+      description: `${department.levels.length} levels · ${getLessonsForDepartment(department.id).length} lessons`,
       href: `/departments/${department.id}`,
       kind: 'department' as const,
+      keywords: '',
     },
-    ...department.levels.flatMap((level) => level.modules.flatMap((module) => [{
-      id: module.id,
-      title: module.name,
-      eyebrow: `${department.id} · ${level.id} · Module blueprint`,
-      description: `Lesson blueprint ${module.lessonId} · ${level.difficulty}`,
-      href: `/departments/${department.id}`,
-      kind: 'module' as const,
+    ...department.levels.flatMap((level) => level.modules.flatMap(({ id, name, lesson }) => [{
+      id, title: name, eyebrow: `${id} · Module`, keywords: '',
+      description: level.name, href: `/modules/${id}`, kind: 'module' as const,
     }, {
-      id: module.lessonId,
-      title: `${module.name}: foundations and evidence`,
-      eyebrow: `${department.id} · ${level.id} · Lesson blueprint`,
-      description: 'Blueprint learning objectives, prerequisites and source requirements.',
-      href: `/departments/${department.id}`,
-      kind: 'lesson' as const,
+      id: lesson.id, title: lesson.title.en, eyebrow: `${lesson.id} · Lesson`,
+      description: `${level.name} · ${lesson.estimatedMinutes} min`,
+      keywords: [lesson.title.hinglish, ...lesson.labs.map((lab) => lab.title.en)].join(' '),
+      href: `/lessons/${lesson.id}`, kind: 'lesson' as const,
     }])),
   ]);
 }

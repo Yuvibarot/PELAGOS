@@ -48,8 +48,8 @@
             "A bathymetric surface alone may show a change that is actually tide, datum, vessel motion, gridding, sound-speed or line-offset error. Research design therefore includes repeat measurements, control lines, environmental observations and a processing plan before the expedition begins."
           ],
           "bullets": [
-            "Feature scale aur time scale state karo.",
-            "Aisi observations design karo jo first interpretation ko falsify kar sake."
+            "State the feature scale and time scale.",
+            "Design observations that could falsify the first interpretation."
           ]
         },
         {
@@ -60,8 +60,8 @@
             "The PELAGOS visual uses a low-memory procedural surface so it works offline on modest hardware. It is not a real 3D engine, an interpolated GEBCO tile or a certified seabed model. The educational objective is scale literacy and provenance discipline."
           ],
           "bullets": [
-            "Vertical exaggeration display choice hai.",
-            "Axes ke bina 3D scene visually persuasive aur quantitatively ambiguous ho sakta hai."
+            "Vertical exaggeration is a display choice.",
+            "A 3D scene without axes can be visually persuasive and quantitatively ambiguous."
           ]
         },
         {
@@ -72,8 +72,8 @@
             "For environmental surveys, classification and repeatability can matter as much as depth accuracy. The final design should state what the map can support, what it cannot support and which authority or client decides acceptance. PELAGOS capstone work stops at educational evidence synthesis."
           ],
           "bullets": [
-            "Use case resolution aur evidence determine karta hai.",
-            "Research map automatically official chart nahi hota."
+            "Use case determines resolution and evidence.",
+            "A research map is not automatically an official chart."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "question",
           "heading": "Hypothesis ko observations mein turn karo",
           "paragraphs": [
-            "State the feature scale and time scale.",
-            "Design observations that could falsify the first interpretation."
+            "Sawaal tal mein badlaav, sediment, habitat, wreck, volcano ya cable corridor ka ho sakta hai. Feature ka size, minimum resolution, samay ka antar, independent observations aur doosri sambhaavit wajah pehle tay karo.",
+            "Dikh raha farq tide, datum, vessel motion, grid, sound speed ya line offset ki galti bhi ho sakta hai. Isliye expedition se pehle repeat measurements, control lines, environment readings aur processing ka plan banta hai."
+          ],
+          "bullets": [
+            "Feature scale aur time scale state karo.",
+            "Aisi observations design karo jo first interpretation ko falsify kar sake."
           ]
         },
         {
           "id": "3d",
           "heading": "Honest scale ke saath 3D seabed visualization",
           "paragraphs": [
-            "Vertical exaggeration is a display choice.",
-            "A 3D scene without axes can be visually persuasive and quantitatively ambiguous."
+            "3D mein channels, mounds aur slopes aasaani se dikhte hain. Perspective aur vertical exaggeration se unka aakaar badla hua lagta hai. Measured relief ko display factor se guna karne par apparent relief milta hai. Caption mein axes, units, datum, camera ki disha aur exaggeration do.",
+            "PELAGOS ki surface kam memory mein offline banti hai. Yeh procedural illustration hai. Ismein real 3D engine, GEBCO tile ya certified seabed model nahi hai. Maqsad scale aur source ko samajhna hai."
+          ],
+          "bullets": [
+            "Vertical exaggeration display choice hai.",
+            "Axes ke bina 3D scene visually persuasive aur quantitatively ambiguous ho sakta hai."
           ]
         },
         {
           "id": "case",
           "heading": "Professional workflow case studies",
           "paragraphs": [
-            "Use case determines resolution and evidence.",
-            "A research map is not automatically an official chart."
+            "Cable route mein reconnaissance, detailed depth, side-scan targets, geohazards aur terrain uncertainty ko saath dekhte hain. Offshore wind mein foundations, export cables, tal ki movement aur environmental limits ke scale alag ho sakte hain. Wreck ki khoj, measurement aur chart approval bhi alag kaam hain.",
+            "Environmental survey mein classification aur repeatability bhi depth accuracy jitni zaroori ho sakti hain. Likho ki map se kya pata chalta hai, kya nahi aur kaun approval de sakta hai. Capstone sirf evidence ko jodne ki practice hai."
+          ],
+          "bullets": [
+            "Use case resolution aur evidence determine karta hai.",
+            "Research map automatically official chart nahi hota."
           ]
         }
       ]
@@ -734,15 +746,15 @@
       "id": "D03-L4-M10-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Research Survey Design relationship to compute the requested quantity.",
-        "hinglish": "Worked Research Survey Design relationship use karke requested quantity compute karo."
+        "en": "What apparent relief does 3× vertical exaggeration show for 18 m measured relief?",
+        "hinglish": "18 m ke measured relief ko 3× dikhaane par apparent relief kitna hoga?"
       },
       "answer": 54,
       "unit": "m apparent relief",
-      "tolerance": 1.08,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 54 m apparent relief; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 54 m apparent relief deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "R display = 3 × 18. R display = 54 m apparent relief. Caption the figure with measured relief, exaggeration, axes, units and datum.",
+        "hinglish": "R display = 3 × 18. R display = 54 m apparent relief. Figure caption mein measured relief, exaggeration, axes, units aur datum likho."
       },
       "difficulty": "research",
       "gradingMode": "automatic",

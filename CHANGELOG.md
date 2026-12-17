@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased · 2026-12-17
+
+- Replaced the remaining 221 lesson drawings with locally rendered animated SVG scenes across nine subject groups. Preserved all lesson and curriculum files and moved existing diagram text into wrapping notes.
+- Added focus points, adjustable parameters, selectable workflow steps, contrast-aware palettes and touch controls. Kept the 43 earlier process views and separate labs.
+- Added registry, rendering and interaction tests, including an offline profile control check. See [validation](VALIDATION.md).
+
+## Unreleased · 2026-12-16
+
+- Rebuilt discovery around three original scene illustrations, subject hotspots, manual swipe and keyboard controls, pause, atmospheric particles and an adjustable echo experiment. Added two local type families and a matching browser and installed-app mark.
+- Added department imagery and revised the directory, catalogue, learner dashboard, notebook, assessment setup, assistant, planning, settings, careers, offline controls, reader and lab surfaces. Added timeline scrubbing, zoom, reduced-motion stepping and 43 process diagrams using shared models.
+- During the preceding repository review, corrected curriculum metadata, generator drift, lesson cross-links, formula rendering, D03 datum reduction and bilingual explanations, buoyancy signs and assessment persistence. Preserved stable learner IDs. Added reproducibility checks.
+- Split lesson delivery from the landing bundle, verified package files, scoped the shell cache by build and base path, and added update feedback. Added Pages configuration checks and responsive browser coverage.
+- Kept the academic inventory unchanged. Scientific review, hardware testing and external hosting remain open.
+
 ## 0.29.0 — Phase 29 integrated academic assessment and learning intelligence — 2026-12-15
 
 - Added a derived assessment catalog connecting all lesson questions, flashcards, worked examples, chapter tests, department examinations and 24 department capstones; added `scripts/validate-assessment-integration.mjs`.

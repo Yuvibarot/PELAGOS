@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { AcademicSidebar } from '../components/AcademicSidebar';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { StatusPill } from '../components/StatusPill';
-import { getLesson } from '../content/registry';
+import { getLesson } from '../data/curriculum';
 import { loadCurriculumManifest, type CurriculumChapter, type CurriculumModule, type Level } from '../data/curriculum';
 
 export function HierarchyPage({ kind }: { kind: 'level' | 'module' | 'chapter' }) {
@@ -13,6 +13,7 @@ export function HierarchyPage({ kind }: { kind: 'level' | 'module' | 'chapter' }
   const [loading, setLoading] = useState(true);
   useEffect(() => {
     let active = true;
+    setLoading(true);
     void loadCurriculumManifest().then((manifest) => {
       let found: Level | CurriculumModule | CurriculumChapter | undefined;
       for (const department of manifest.departments) for (const level of department.levels) {
@@ -23,7 +24,7 @@ export function HierarchyPage({ kind }: { kind: 'level' | 'module' | 'chapter' }
         }
       }
       if (active) setRecord(found);
-    }).finally(() => { if (active) setLoading(false); });
+    }).catch(() => { if (active) setRecord(undefined); }).finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
   }, [kind, requestedId]);
   if (loading) return <HierarchyFrame><div className="loading-panel"><span className="signal-dot" />Loading academic record…</div></HierarchyFrame>;

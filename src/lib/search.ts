@@ -10,8 +10,13 @@ function rankRecords(source: SearchRecord[], query: string, limit: number): Sear
   const terms = normalized.split(/\s+/).filter(Boolean);
   return source
     .map((record) => {
-      const haystack = `${record.title} ${record.eyebrow} ${record.description}`.toLowerCase();
-      const score = terms.reduce((total, term) => total + (haystack.includes(term) ? (record.title.toLowerCase().includes(term) ? 4 : 1) : 0), 0);
+      const haystack = `${record.title} ${record.eyebrow} ${record.description} ${record.keywords}`.toLowerCase();
+      const title = record.title.toLowerCase();
+      const score = record.id.toLowerCase() === normalized ? 1000
+        : terms.every((term) => haystack.includes(term))
+          ? (title.startsWith(normalized) ? 10 : 0) + (record.kind === 'module' ? 0 : 2)
+            + terms.reduce((total, term) => total + (title.includes(term) ? 4 : 1), 0)
+          : 0;
       return { record, score };
     })
     .filter(({ score }) => score > 0)
@@ -22,17 +27,4 @@ function rankRecords(source: SearchRecord[], query: string, limit: number): Sear
 
 export function searchPelagos(query: string, limit = 8): SearchRecord[] {
   return rankRecords(records, query, limit);
-}
-
-export async function searchPelagosWithLessons(query: string, limit = 8): Promise<SearchRecord[]> {
-  const { lessonRegistry } = await import('../content/registry');
-  const authoredLessonRecords = Array.from(lessonRegistry.values()).map((lesson) => ({
-    id: lesson.id,
-    title: lesson.title.en,
-    eyebrow: `${lesson.departmentId} · Authored reference lesson`,
-    description: `${lesson.difficulty} · ${lesson.estimatedMinutes} minutes · ${lesson.status}`,
-    href: `/lessons/${lesson.id}`,
-    kind: 'lesson' as const,
-  }));
-  return rankRecords([...records, ...authoredLessonRecords], query, limit);
 }

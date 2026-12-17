@@ -177,10 +177,10 @@
     },
     {
       "id": "D17-M04-EQ02",
-      "latex": "F_B=\\int_S -p\\mathbf{n}\\,dA=\\rho_f V_d\\mathbf{g}",
+      "latex": "\\mathbf{F}_B=\\int_S -p\\mathbf{n}\\,dA=-\\rho_f V_d\\mathbf{g}",
       "caption": {
-        "en": "Surface-pressure integral represented by the Archimedean displaced-volume result.",
-        "hinglish": "Surface-pressure integral ko Archimedean displaced-volume result se represent karna."
+        "en": "For a closed surface with outward normals in a uniform, static fluid, the net pressure force points opposite to gravity. Its magnitude equals the weight of displaced fluid.",
+        "hinglish": "Ek samaan density ke sthir fluid mein surface ka normal baahar ki taraf lo. Net pressure force gravity ke ulte, yaani upar lagta hai. Iska magnitude displaced fluid ke weight ke barabar hai."
       },
       "modelType": "simplified",
       "variables": [
@@ -194,6 +194,66 @@
           "meaning": {
             "en": "resultant pressure force",
             "hinglish": "resultant pressure force"
+          }
+        },
+        {
+          "symbol": "p",
+          "name": {
+            "en": "pressure",
+            "hinglish": "pressure"
+          },
+          "unit": "Pa",
+          "meaning": {
+            "en": "fluid pressure at a surface patch",
+            "hinglish": "surface ke is hisse par pressure"
+          }
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "en": "unit normal",
+            "hinglish": "unit normal"
+          },
+          "unit": "1",
+          "meaning": {
+            "en": "points out of the displaced volume",
+            "hinglish": "displaced volume se baahar ki taraf"
+          }
+        },
+        {
+          "symbol": "dA",
+          "name": {
+            "en": "area element",
+            "hinglish": "area element"
+          },
+          "unit": "m²",
+          "meaning": {
+            "en": "small surface patch",
+            "hinglish": "surface ka chhota hissa"
+          }
+        },
+        {
+          "symbol": "ρ_f",
+          "name": {
+            "en": "density",
+            "hinglish": "density"
+          },
+          "unit": "kg/m³",
+          "meaning": {
+            "en": "constant fluid density",
+            "hinglish": "fluid ki constant density"
+          }
+        },
+        {
+          "symbol": "g",
+          "name": {
+            "en": "gravitational acceleration",
+            "hinglish": "gravity ka acceleration"
+          },
+          "unit": "m/s²",
+          "meaning": {
+            "en": "downward vector",
+            "hinglish": "neeche ki taraf vector"
           }
         },
         {

@@ -2,9 +2,63 @@
 
 **Status:** Phase 30 verification framework active; 264 lesson packages and derived assessments carry checked candidates but none are scientifically approved
 **Version:** 0.30.0
-**Date:** 2026-12-15
+**Date:** 2026-12-17
 
 This document is a source registry, not a claim that every listed institution has reviewed PELAGOS. Source records must be completed with the exact page/document title, stable URL or DOI, access date, version/publication date and the claims they support before content is marked `Scientifically reviewed`.
+
+## Lesson illustrations · 2026-12-17
+
+The 221 scenes use original local SVG primitives and synthetic illustrative values. No external image, dataset, font, service or source record was added in this pass. The labels and cautions formerly embedded in the SVGs are retained in `src/components/atlas/diagramNotes.ts`. The existing source review status applies to all lessons. No scientific passage or real instrument specification was newly verified.
+
+## Visual assets and reference checks · 2026-12-16
+
+Three concept panoramas and 24 department illustrations were created with OpenAI image generation and encoded as WebP in `src/assets/expeditions`. The two subject sheets use three columns and four rows per sheet, ordered D01–D12 and D13–D24. These images decorate navigation and are unsuitable as observations, identification keys, mission photographs or engineering references. The orbital wave logo, canvas particles and teaching SVGs are implemented locally.
+
+DM Sans Variable and Instrument Serif are served from the Fontsource packages in `package-lock.json`. Both included licences state SIL Open Font License 1.1. The build copies them into `dist/font-licenses.txt`.
+
+**Earlier repository check** — Requested 266 distinct URLs from 856 records with redirects reported separately. First responses included 231 HTTP 200, 2 HTTP 202, 8 redirects, 14 HTTP 403, 4 HTTP 404, 1 HTTP 500 and 6 transport failures. Successful delivery alone cannot verify a claim or usage rights. Check each original address below manually. A blocked automated request may still work for a person.
+
+| Department | First result | Original target |
+|---|---|---|
+| D01 | 301 | [oceanservice.noaa.gov](<https://oceanservice.noaa.gov/education/tutorial_currents/lessons/currents_tutorial.pdf>) |
+| D01 | 403 | [www.noaa.gov](<https://www.noaa.gov/understanding-el-nino>) |
+| D01 | 301 | [noaa.gov](<https://noaa.gov/explainers/science-behind-tsunamis>) |
+| D02 | 202 | [www.usgs.gov](<https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move>) |
+| D02 | 302 | [doi.org](<https://doi.org/10.2110/jsr.2009.046>) |
+| D02 | 500 | [web.whoi.edu](<https://web.whoi.edu/iioe2/wp-content/uploads/sites/90/2017/09/Humphris_Indian_Ocean_talk.pdf>) |
+| D05 | 202 | [www.usgs.gov](<https://www.usgs.gov/landsat-missions/landsat-satellite-missions>) |
+| D05 | 403 | [www.earthdata.nasa.gov](<https://www.earthdata.nasa.gov/s3fs-public/2024-02/ESDS-RFC-050-EOSDIS-Processing%20Levels-v1.pdf>) |
+| D05 | 403 | [www.earthdata.nasa.gov](<https://www.earthdata.nasa.gov/s3fs-public/2025-04/MOD09_User_Guide_V5.pdf>) |
+| D05 | 302 | [developers.google.com](<https://developers.google.com/earth-engine/guides/image_overview>) |
+| D05 | ETIMEDOUT | [modis.gsfc.nasa.gov](<https://modis.gsfc.nasa.gov/about/specifications.php>) |
+| D05 | ETIMEDOUT | [modis.gsfc.nasa.gov](<https://modis.gsfc.nasa.gov/data/>) |
+| D05 | 301 | [new.esa.int](<https://new.esa.int/missions/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1-3>) |
+| D06 | 403 | [dosits.org](<https://dosits.org/science/advanced-topics/introduction-to-decibels/>) |
+| D06 | 403 | [dosits.org](<https://dosits.org/science/movement/how-does-sound-move/refraction/>) |
+| D06 | 403 | [dosits.org](<https://dosits.org/science/movement/sofar-channel/sound-travel-in-the-sofar-channel/>) |
+| D06 | 403 | [dosits.org](<https://dosits.org/science/advanced-topics/sonar-equation/>) |
+| D06 | 403 | [dosits.org](<https://dosits.org/science/advanced-topics/detection-threshold-for-sonar/>) |
+| D09 | 403 | [www.noaa.gov](<https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat>) |
+| D09 | UNABLE_TO_VERIFY_LEAF_SIGNATURE | [www.history.navy.mil](<https://www.history.navy.mil/our-collections/artifacts/ship-and-shore/boats-and-small-craft/bathyscape-trieste.html>) |
+| D09 | UNABLE_TO_VERIFY_LEAF_SIGNATURE | [www.history.navy.mil](<https://www.history.navy.mil/content/history/nhhc/our-collections/art/exhibits/exploration-and-technology/bathyscaphe-trieste.html>) |
+| D10 | ENOTFOUND | [legacy.repository.oceanbestpractices.org](<https://legacy.repository.oceanbestpractices.org/bitstream/handle/11329/176/m004_english%5B1%5D.pdf?isAllowed=y&sequence=1>) |
+| D13 | TimeoutError | [marinespecies.org](<https://marinespecies.org/about.php>) |
+| D16, D17, D18 | 302 | [doi.org](<https://doi.org/10.6028/NIST.SP.811e2008>) |
+| D18 | 403 | [ctms.engin.umich.edu](<https://ctms.engin.umich.edu/CTMS/index.php?example=Introduction&section=ControlDigital&section=ControlPID>) |
+| D18 | 403 | [www.raspberrypi.com](<https://www.raspberrypi.com/documentation/computers/raspberry-pi.html>) |
+| D19 | 404 | [www.omao.noaa.gov](<https://www.omao.noaa.gov/sites/default/files/2025-06/2025%20NDSSM%20NOAA%20Diving%20Standards%20and%20Safety%20Manual.pdf>) |
+| D19 | 403 | [www.padi.com](<https://www.padi.com/us/en/support/scuba-certification-faqs>) |
+| D19 | 403 | [www.osha.gov](<https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910SubpartT>) |
+| D21 | 302 | [ntrs.nasa.gov](<https://ntrs.nasa.gov/api/citations/20180000940/downloads/20180000940.pdf>) |
+| D21 | 404 | [www.iau.org](<https://www.iau.org/static/resolutions/IAU2015_English.pdf>) |
+| D22 | 403 | [www.icao.int](<https://www.icao.int/safety-management>) |
+| D23 | 404 | [www.isro.gov.in](<https://www.isro.gov.in/NSPD2025/assets/pdf/Scientific_Mission-Brochure.pdf>) |
+| D24 | 301 | [erasmus-plus.ec.europa.eu](<https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus>) |
+| D24 | 404 | [www.oceaneering.com](<https://www.oceaneering.com/lp/advance-your-rov-career-journey-with-oceaneering/>) |
+
+**Candidates for evidence review** — Compare [ISRO Aditya-L1 material](https://www.isro.gov.in/media_isro/pdf/AdityaL1_Mission_Brochure.pdf), the [NOAA manual](https://www.omao.noaa.gov/sites/default/files/2025-06/2025%20NDSSM%20NOAA%20Diving%20Standards%20and%20Safety%20Manual%20.pdf), [IAU resolution catalogue](https://iau.org/Iau/Publications/List-of-Resolutions), [Oceaneering training page](https://www.oceaneering.com/rov-services/rov-personnel-training/) and [Ocean Best Practices record](https://repository.oceanbestpractices.org/handle/11329/176) against the cited passages before replacing any references. The visual refresh did not substitute these candidates.
+
+For the earlier sign checks, see the [NOAA Hydrographic Manual, §4.9.3](https://nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/hydrographic-manual/hydro-man-4th-edition.pdf#page=157) and [OpenStax on buoyancy](https://openstax.org/books/college-physics/pages/11-7-archimedes-principle). The dependency review used the [KaTeX advisory](https://github.com/advisories/GHSA-238p-pmpm-9mq7).
 
 ## Source hierarchy
 

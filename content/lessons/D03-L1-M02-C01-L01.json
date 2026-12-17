@@ -48,8 +48,8 @@
             "For a hydrographic line, a small horizontal error can shift a sounding relative to a shoal, obstruction or contour. The correct question is not “what are the coordinates?” but “coordinates in which frame, at what epoch, from which positioning solution, with what uncertainty?”"
           ],
           "bullets": [
-            "WGS 84 reference system context hai, har field solution ki guarantee nahi.",
-            "Longitude conventions aur coordinate order explicit honi chahiye."
+            "WGS 84 is a reference system context, not a guarantee of every field solution.",
+            "Longitude conventions and coordinate order must be explicit."
           ]
         },
         {
@@ -60,20 +60,20 @@
             "Tidal datums are local and connected to observations and control points. A water level above chart datum changes the relationship between depth below the instantaneous surface and depth below chart datum. The sign convention must be written before arithmetic begins."
           ],
           "bullets": [
-            "Datum surface ya reference hai, khud correction value nahi.",
-            "Local tidal datum ko different oceanographic conditions across bina evidence extend mat karo."
+            "A datum is a surface or reference, not a correction value by itself.",
+            "Do not extend a local tidal datum across different oceanographic conditions without evidence."
           ]
         },
         {
           "id": "reduction",
           "heading": "A small tidal-reduction exercise",
           "paragraphs": [
-            "Suppose an echo sounder reports 24.6 m below the instantaneous water surface and the water level is 0.8 m above the chosen chart datum. Under the stated positive-above-datum convention, the bottom is 25.4 m below chart datum. A negative water level would reduce that chart-referenced depth in this simple convention.",
+            "Suppose an echo sounder reports 24.6 m below the instantaneous water surface and the water level is 0.8 m above the chosen chart datum. Under the stated positive-above-datum convention, the bottom is 23.8 m below chart datum. A negative water level would increase that chart-referenced depth for the same measured depth in this simple convention.",
             "That arithmetic is not a chart-production approval. A real reduction needs time synchronization, the chosen datum, water-level observations or an accepted model, latency and uncertainty. The synthetic sounding strip in this lesson is deliberately local and illustrative so the learner can practise carrying metadata with each value."
           ],
           "bullets": [
-            "Equation ke saath datum aur sign convention likho.",
-            "Missing datum ke saath plausible number incomplete evidence hai."
+            "Write the datum and sign convention beside the equation.",
+            "A plausible number with a missing datum is incomplete evidence."
           ]
         }
       ]
@@ -85,24 +85,36 @@
           "id": "geodesy",
           "heading": "Horizontal positions reference-dependent hoti hain",
           "paragraphs": [
-            "WGS 84 is a reference system context, not a guarantee of every field solution.",
-            "Longitude conventions and coordinate order must be explicit."
+            "Latitude aur longitude ko samajhne ke liye reference surface jaanna zaroori hai. Geodetic frame ellipsoid, origin, orientation aur unhe zameen par kaise saakaar kiya gaya hai, yeh batata hai. Coordinate order, units, epoch aur projection bhi likho.",
+            "Position mein chhoti si galti se sounding kisi uthle hisse, rukavat ya contour ke doosri taraf dikh sakti hai. Isliye coordinates ke saath frame, samay, positioning solution aur uski uncertainty poochho."
+          ],
+          "bullets": [
+            "WGS 84 reference system context hai, har field solution ki guarantee nahi.",
+            "Longitude conventions aur coordinate order explicit honi chahiye."
           ]
         },
         {
           "id": "vertical",
           "heading": "Vertical datums aur chart datum",
           "paragraphs": [
-            "A datum is a surface or reference, not a correction value by itself.",
-            "Do not extend a local tidal datum across different oceanographic conditions without evidence."
+            "Height ya depth ka zero jis satah par tay kiya jaata hai, use vertical datum kehte hain. Reference ellipsoidal, orthometric ya tidal ho sakta hai. Chart datum chart ki soundings ka zero hai. Yeh zaroori nahi ki woh mean sea level ho ya har jagah ek hi ho.",
+            "Local observations aur control points se tidal datum tay hota hai. Jab paani datum se upar hota hai, surface se tal tak ki doori mein paani ki woh extra parat bhi shaamil hoti hai. Hisaab se pehle likho ki kis disha ko positive maana hai."
+          ],
+          "bullets": [
+            "Datum surface ya reference hai, khud correction value nahi.",
+            "Local tidal datum ko different oceanographic conditions across bina evidence extend mat karo."
           ]
         },
         {
           "id": "reduction",
           "heading": "Small tidal-reduction exercise",
           "paragraphs": [
-            "Write the datum and sign convention beside the equation.",
-            "A plausible number with a missing datum is incomplete evidence."
+            "Maan lo surface se tal 24.6 m neeche hai aur surface datum se 0.8 m upar hai. Upar ki height positive hai aur gehraai neeche ki taraf positive. Datum se tal ki gehraai 24.6 − 0.8 = 23.8 m hai. Agar water level negative ho, to use ghataane par gehraai badhegi.",
+            "Yeh sirf class ka hisaab hai. Asli reduction mein clocks ka taal-mel, datum, water-level observations ya accepted model, latency aur uncertainty chahiye. Synthetic strip mein har value ke saath yeh metadata rakhne ki practice karo."
+          ],
+          "bullets": [
+            "Equation ke saath datum aur sign convention likho.",
+            "Missing datum ke saath plausible number incomplete evidence hai."
           ]
         }
       ]
@@ -134,10 +146,10 @@
   "equations": [
     {
       "id": "EQ-D03-M02-DATUM",
-      "latex": "D_{chart} = D_{surface} + h_{water}",
+      "latex": "D_{chart} = D_{surface} - h_{water}",
       "caption": {
-        "en": "Under the stated convention, positive water level above chart datum is added to depth below the instantaneous surface.",
-        "hinglish": "Stated convention mein chart datum se upar positive water level ko instantaneous surface depth mein add kiya jaata hai."
+        "en": "Under the stated convention, positive water level above chart datum is subtracted from depth below the instantaneous surface.",
+        "hinglish": "Stated convention mein chart datum se upar positive water level ko instantaneous surface depth se ghataaya jaata hai."
       },
       "modelType": "simplified",
       "variables": [
@@ -199,12 +211,12 @@
       ],
       "steps": [
         {
-          "en": "Write D chart = D surface + h water for the stated convention.",
-          "hinglish": "Stated convention ke liye D chart = D surface + h water likho."
+          "en": "Write D chart = D surface − h water for the stated convention.",
+          "hinglish": "Stated convention ke liye D chart = D surface − h water likho."
         },
         {
-          "en": "D chart = 24.6 + 0.8 = 25.4 m.",
-          "hinglish": "D chart = 24.6 + 0.8 = 25.4 m."
+          "en": "D chart = 24.6 − 0.8 = 23.8 m.",
+          "hinglish": "D chart = 24.6 − 0.8 = 23.8 m."
         },
         {
           "en": "Record the local datum, time and uncertainty before treating the result as evidence.",
@@ -212,8 +224,8 @@
         }
       ],
       "result": {
-        "en": "The teaching reduction is 25.4 m below chart datum.",
-        "hinglish": "Teaching reduction chart datum se 25.4 m neeche hai."
+        "en": "The teaching reduction is 23.8 m below chart datum.",
+        "hinglish": "Teaching reduction chart datum se 23.8 m neeche hai."
       },
       "interpretation": {
         "en": "The result follows one explicit sign convention and is not a charted navigation value.",
@@ -653,15 +665,15 @@
       "id": "D03-L1-M02-Q01",
       "type": "numeric",
       "prompt": {
-        "en": "Use the worked Soundings, Datums and Charts relationship to compute the requested quantity.",
-        "hinglish": "Worked Soundings, Datums and Charts relationship use karke requested quantity compute karo."
+        "en": "Depth below the surface is 24.6 m. The surface is 0.8 m above chart datum. How far below datum is the bottom?",
+        "hinglish": "Surface se tal 24.6 m neeche hai. Surface datum se 0.8 m upar hai. Datum se tal kitna neeche hai?"
       },
-      "answer": 25.4,
+      "answer": 23.8,
       "unit": "m",
-      "tolerance": 0.508,
+      "tolerance": 0.000001,
       "explanation": {
-        "en": "The worked example gives approximately 25.4 m; show the equation, reference, assumptions and interpretation.",
-        "hinglish": "Worked example approximately 25.4 m deta hai; equation, reference, assumptions aur interpretation dikhao."
+        "en": "Write D chart = D surface − h water for the stated convention. D chart = 24.6 − 0.8 = 23.8 m. Record the local datum, time and uncertainty before treating the result as evidence.",
+        "hinglish": "Stated convention ke liye D chart = D surface − h water likho. D chart = 24.6 − 0.8 = 23.8 m. Result ko evidence maan-ne se pehle local datum, time aur uncertainty record karo."
       },
       "difficulty": "introductory",
       "gradingMode": "automatic",

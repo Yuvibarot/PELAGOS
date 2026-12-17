@@ -168,7 +168,14 @@ export function openLearnerDatabase(): Promise<IDBDatabase> {
   databasePromise = new Promise((resolve, reject) => {
     const request = indexedDB.open(PELAGOS_DB_NAME, PELAGOS_DB_VERSION);
     request.onupgradeneeded = (event) => migrate(request.result, (event as IDBVersionChangeEvent).oldVersion);
-    request.onsuccess = () => resolve(request.result);
+    request.onsuccess = () => {
+      const db = request.result;
+      db.onversionchange = () => {
+        db.close();
+        databasePromise = undefined;
+      };
+      resolve(db);
+    };
     request.onerror = () => reject(request.error ?? new Error('Unable to open learner data database.'));
     request.onblocked = () => reject(new Error('A previous PELAGOS data connection is blocking migration.'));
   });
@@ -234,7 +241,24 @@ export async function deleteLearnerRecord(storeName: LearnerStoreName, key: IDBV
 }
 
 export async function saveLessonProgress(record: LessonProgressRecord): Promise<void> {
-  await putLearnerRecord('progress', { ...record, progressPercent: Math.min(100, Math.max(0, record.progressPercent)) });
+  // Read and merge in a single transaction so another tab cannot undo completion.
+  const database = await openLearnerDatabase();
+  const transaction = database.transaction('progress', 'readwrite');
+  const store = transaction.objectStore('progress');
+  await new Promise<void>((resolve, reject) => {
+    transaction.oncomplete = () => resolve();
+    transaction.onabort = () => reject(transaction.error ?? new Error('Could not save progress.'));
+    const request = store.get(record.lessonId);
+    request.onsuccess = () => {
+      const prior: LessonProgressRecord | undefined = request.result;
+      store.put({
+        ...record,
+        progressPercent: Math.min(100, Math.max(prior?.progressPercent ?? 0, record.progressPercent)),
+        completed: prior?.completed || record.completed,
+        completedAt: prior?.completedAt ?? record.completedAt,
+      });
+    };
+  });
 }
 
 export async function saveQuizResult(record: QuizResultRecord): Promise<void> {
@@ -269,8 +293,20 @@ export async function saveFlashcardReview(lessonId: string, cardId: string, qual
   await putLearnerRecord<FlashcardStateRecord>('flashcards', { id, lessonId, cardId, reviewCount: (existing?.reviewCount ?? 0) + 1, lastReviewedAt: now, dueAt, intervalDays, easeFactor, lastQuality: safeQuality });
 }
 
-export async function saveExamAttempt(record: ExamAttemptRecord): Promise<void> {
-  await putLearnerRecord('examAttempts', record);
+export async function saveExamAttempt(record: ExamAttemptRecord, results: QuizResultRecord[] = []): Promise<void> {
+  const db = await openLearnerDatabase();
+  const transaction = db.transaction(['examAttempts', 'quizResults'], 'readwrite');
+  await new Promise<void>((resolve, reject) => {
+    transaction.oncomplete = () => resolve();
+    transaction.onabort = () => reject(transaction.error ?? new Error('Attempt could not be saved.'));
+    try {
+      transaction.objectStore('examAttempts').put(record);
+      for (const result of results) transaction.objectStore('quizResults').put(result);
+    } catch (error) {
+      transaction.abort();
+      reject(error);
+    }
+  });
 }
 
 export async function saveStudySession(record: StudySessionRecord): Promise<void> {
@@ -327,7 +363,7 @@ export async function restoreLearnerBackup(backupId: string): Promise<void> {
 export function validateLearnerBackup(input: unknown): input is LearnerBackup {
   if (!input || typeof input !== 'object') return false;
   const candidate = input as Partial<LearnerBackup>;
-  if (typeof candidate.id !== 'string' || typeof candidate.createdAt !== 'string' || typeof candidate.schemaVersion !== 'number' || candidate.schemaVersion < 1 || candidate.schemaVersion > PELAGOS_DB_VERSION || !candidate.stores || typeof candidate.stores !== 'object') return false;
+  if (typeof candidate.id !== 'string' || typeof candidate.createdAt !== 'string' || typeof candidate.schemaVersion !== 'number' || !Number.isInteger(candidate.schemaVersion) || candidate.schemaVersion < 1 || candidate.schemaVersion > PELAGOS_DB_VERSION || !candidate.stores || typeof candidate.stores !== 'object' || Array.isArray(candidate.stores)) return false;
   const stores = candidate.stores as Record<string, unknown>;
   const validStoreNames = new Set<LearnerStoreName>(learnerStoreNames.filter((name) => name !== 'backups' && name !== 'meta'));
   return Object.entries(stores).every(([storeName, records]) => validStoreNames.has(storeName as LearnerStoreName) && Array.isArray(records) && records.every((record) => isValidBackupRecord(storeName as Exclude<LearnerStoreName, 'backups' | 'meta'>, record)));
@@ -338,8 +374,8 @@ function isValidBackupRecord(storeName: Exclude<LearnerStoreName, 'backups' | 'm
   const candidate = record as Record<string, unknown>;
   const strings = (...keys: string[]) => keys.every((key) => typeof candidate[key] === 'string');
   switch (storeName) {
-    case 'progress': return strings('lessonId', 'lastOpenedAt', 'updatedAt') && typeof candidate.progressPercent === 'number' && typeof candidate.completed === 'boolean';
-    case 'studySessions': return strings('id', 'startedAt', 'endedAt') && typeof candidate.durationSeconds === 'number';
+    case 'progress': return strings('lessonId', 'lastOpenedAt', 'updatedAt') && typeof candidate.progressPercent === 'number' && candidate.progressPercent >= 0 && candidate.progressPercent <= 100 && typeof candidate.completed === 'boolean';
+    case 'studySessions': return strings('id', 'startedAt', 'endedAt') && typeof candidate.durationSeconds === 'number' && Number.isFinite(candidate.durationSeconds) && candidate.durationSeconds >= 0;
     case 'quizResults': return strings('id', 'lessonId', 'assessmentId', 'submittedAt') && typeof candidate.correct === 'boolean' && (typeof candidate.answer === 'string' || typeof candidate.answer === 'number') && (candidate.selfAssessed === undefined || typeof candidate.selfAssessed === 'boolean');
     case 'examAttempts': return strings('id', 'mode', 'startedAt', 'completedAt') && ['chapter', 'department', 'mixed'].includes(String(candidate.mode)) && Array.isArray(candidate.questionIds) && candidate.questionIds.every((id) => typeof id === 'string') && typeof candidate.durationSeconds === 'number' && typeof candidate.autoCorrect === 'number' && typeof candidate.autoGradable === 'number' && typeof candidate.selfAssessed === 'number';
     case 'bookmarks': return strings('id', 'lessonId', 'createdAt');

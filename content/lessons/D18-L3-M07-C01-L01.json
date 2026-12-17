@@ -22,7 +22,7 @@
       }
     },
     {
-      "id": "D16-L3-M05-C01-L01",
+      "id": "D16-L2-M05-C01-L01",
       "kind": "concept",
       "reason": {
         "en": "This prerequisite supplies the quantities, signal vocabulary or evidence discipline required here.",
@@ -641,6 +641,6 @@
   },
   "relatedLessonIds": [
     "D18-L2-M06-C01-L01",
-    "D16-L3-M05-C01-L01"
+    "D16-L2-M05-C01-L01"
   ]
 }

@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M02-PHOTON",
-      "latex": "E=\frac{hc}{lambda}",
+      "latex": "E=\\frac{hc}{\\lambda}",
       "caption": {
         "en": "Photon-energy relation for a stated wavelength.",
         "hinglish": "Photon-energy relation for a stated wavelength."
@@ -226,7 +226,7 @@
           }
         },
         {
-          "symbol": "lambda",
+          "symbol": "λ",
           "name": {
             "en": "wavelength",
             "hinglish": "wavelength"

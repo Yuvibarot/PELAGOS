@@ -18,6 +18,7 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
     savePreferences(preferences);
     document.documentElement.dataset.theme = preferences.theme;
     document.documentElement.dataset.motion = preferences.motion;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', preferences.theme === 'reading' ? '#f5f9fb' : '#04101e');
   }, [preferences]);
 
   const value = useMemo<PreferencesContextValue>(() => ({

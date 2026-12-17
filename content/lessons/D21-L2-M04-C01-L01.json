@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M04-GRAVITY",
-      "latex": "F=\frac{GMm}{r^2}",
+      "latex": "F=\\frac{GMm}{r^2}",
       "caption": {
         "en": "Newtonian gravitational-force model for two point masses.",
         "hinglish": "Newtonian gravitational-force model for two point masses."

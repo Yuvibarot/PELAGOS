@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M03-KEPLER",
-      "latex": "Tapprox a^{3/2}",
+      "latex": "T\\approx a^{3/2}",
       "caption": {
         "en": "Toy Kepler third-law relation in years and AU for a solar-mass central body.",
         "hinglish": "Toy Kepler third-law relation in years and AU for a solar-mass central body."

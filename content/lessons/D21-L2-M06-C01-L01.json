@@ -182,7 +182,7 @@
   "equations": [
     {
       "id": "EQ-D21-M06-ALTITUDE",
-      "latex": "sin h=sin\u000barphisindelta+cos\u000barphicosdeltacos H",
+      "latex": "\\sin h=\\sin\\varphi\\sin\\delta+\\cos\\varphi\\cos\\delta\\cos H",
       "caption": {
         "en": "Idealized altitude relation for a spherical observer geometry.",
         "hinglish": "Idealized altitude relation for a spherical observer geometry."
@@ -202,7 +202,7 @@
           }
         },
         {
-          "symbol": "\u000barphi",
+          "symbol": "φ",
           "name": {
             "en": "observer latitude",
             "hinglish": "observer latitude"
@@ -214,7 +214,7 @@
           }
         },
         {
-          "symbol": "delta",
+          "symbol": "δ",
           "name": {
             "en": "declination",
             "hinglish": "declination"

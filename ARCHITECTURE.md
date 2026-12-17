@@ -2,7 +2,22 @@
 
 **Status:** Phase 30 production audit implemented with `PASS_WITH_REVIEW`; human scientific, privacy, accessibility, migration and deployment review remains
 **Version:** 0.30.0
-**Date:** 2026-12-15
+**Date:** 2026-12-17
+
+## Lesson illustration registry · 2026-12-17
+
+The lesson route passes the stable module ID and authored animation to `AnimationPlayer`. The module selects one of the 221 entries in `src/components/atlas/index.ts`. The other 43 records use `ProcessDiagram`. The atlas and notes load with the reader route.
+
+- Each scene returns an SVG fragment and two named positions in a 640 × 340 coordinate system. The renderer manages theme variables, unique gradients, zoom, touch targets and keyboard controls.
+- Only the player owns playback time. Step selection seeks to the corresponding fraction of the timeline. For other models, the illustration owns its independent adjustment. Inspecting pauses playback. Offscreen playback suspends and reduced motion offers discrete frames.
+- Keep the scene, original notes and coverage tests in sync when changing this inventory. No learner schema, service worker or network dependency has been added.
+
+## Rendering and offline delivery · 2026-12-16
+
+- `Expedition` owns manual scene selection and a small canvas particle layer. The layer suspends offscreen, in a hidden document or with reduced motion. `FieldArt` selects a cover by stable department number. Local WebP and WOFF2 assets use the Vite base URL.
+- `AnimationPlayer` separates continuous position from the nearest authored frame. `ProcessDiagram` covers 43 records. Controls support zoom, scrub, restart, speed, manual steps and reduced motion. A route boundary isolates load failures.
+- The directory uses summary metadata. `lessonLoader` fetches one hashed JSON file and validates its ID and schema. Exams, full library tools, formulas and the offline assistant can request the full registry. Open those tools online before relying on them offline.
+- The build hashes the worker template, shell and static dependencies. Shell and lesson caches are scoped by base path. Updates wait until all older clients close. A dismissible notice explains when to reopen. Activation removes prior shells in scope and preserves lesson data and IndexedDB. Package readiness checks current content hashes. `offline-fallback.html` is distinct from the download manager at `/offline`.
 
 ## Architecture principles
 
@@ -14,7 +29,7 @@
 
 ## Phase 30 production hardening
 
-- `vite.config.ts` uses department-level lesson chunks and filters lesson chunks from initial modulepreload. The registry remains eager once an academic content route loads; true lesson-level loading is a queued performance task.
+- Vite keeps the bulk lesson registry out of the initial module preload. The individual reader fetches a single record on demand.
 - `BrowserRouter` uses `import.meta.env.BASE_URL`; `public/404.html`, relative manifest URLs and a scoped version-30 service worker support GitHub Pages deep links and offline fallback behavior.
 - `/notes` is a real local IndexedDB surface for notes and bookmarks; sidebar links are included in the route audit.
 - `scripts/audit-production-readiness.mjs` is the release-gate inventory/schema/route/asset/static-fallback audit. It reports `PASS_WITH_REVIEW`, not scientific approval.

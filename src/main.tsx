@@ -1,7 +1,11 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
+import '@fontsource-variable/dm-sans/wght.css';
+import '@fontsource/instrument-serif/latin-400.css';
+import '@fontsource/instrument-serif/latin-400-italic.css';
 import './styles.css';
+import './expedition.css';
 import { registerServiceWorker } from './pwa/registerServiceWorker';
 
 // GitHub Pages serves an SPA fallback through 404.html. Restore the original

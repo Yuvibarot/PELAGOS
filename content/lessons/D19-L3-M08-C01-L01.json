@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M08-WORKLOAD",
-      "latex": "F_{mathrm{load}} = T_{mathrm{task}} / T_{mathrm{available}}",
+      "latex": "F_{\\mathrm{load}} = T_{\\mathrm{task}} / T_{\\mathrm{available}}",
       "caption": {
         "en": "A teaching workload ratio used to reveal schedule pressure.",
         "hinglish": "Schedule pressure reveal karne wala teaching workload ratio."

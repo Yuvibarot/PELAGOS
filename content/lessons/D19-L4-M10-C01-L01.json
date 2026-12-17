@@ -135,7 +135,7 @@
   "equations": [
     {
       "id": "EQ-D19-M10-EVIDENCE",
-      "latex": "E = N_{mathrm{evidence}} / N_{mathrm{claims}}",
+      "latex": "E = N_{\\mathrm{evidence}} / N_{\\mathrm{claims}}",
       "caption": {
         "en": "A teaching coverage fraction for an evidence review.",
         "hinglish": "Evidence review ke liye teaching coverage fraction."
